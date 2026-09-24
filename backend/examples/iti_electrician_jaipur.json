@@ -5,6 +5,7 @@
   "request": {
     "answers": {
       "qualification": "iti",
+      "trade": "electrician",
       "skills": [
         "electrical_wiring",
         "electrical_basics",
@@ -30,8 +31,8 @@
           "en": "Electrician (house & building)"
         },
         "reason": {
-          "hi": "बिल्डर, ठेकेदार, फ़ैक्टरी और घरों को हमेशा सुरक्षित काम करने वाले ट्रेन्ड इलेक्ट्रीशियन चाहिए। इसके लिए सभी 4 ज़रूरी हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Builders, contractors, factories and households always need safe, trained electricians. You already have all 4 skills it needs. Matches your interest in field work."
+          "hi": "बिल्डर, ठेकेदार, फ़ैक्टरी और घरों को हमेशा सुरक्षित काम करने वाले ट्रेन्ड इलेक्ट्रीशियन चाहिए। इसके लिए सभी 4 ज़रूरी हुनर आपके पास पहले से हैं। इसमें आपकी ITI इलेक्ट्रीशियन की ट्रेनिंग काम आएगी। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Builders, contractors, factories and households always need safe, trained electricians. You already have all 4 skills it needs. It uses your ITI electrician training. Matches your interest in field work."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
@@ -46,8 +47,40 @@
           "en": "Solar PV installer / technician"
         },
         "reason": {
-          "hi": "रूफ़टॉप सोलर योजनाएँ और सोलर कंपनियाँ ट्रेन्ड इंस्टॉलर और मेंटेनेंस टेक्नीशियन रखती हैं। इसके लिए ज़रूरी 4 में से 3 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Rooftop solar schemes and solar companies need trained installers and maintenance technicians. You already have 3 of the 4 skills it needs. Matches your interest in field work."
+          "hi": "रूफ़टॉप सोलर योजनाएँ और सोलर कंपनियाँ ट्रेन्ड इंस्टॉलर और मेंटेनेंस टेक्नीशियन रखती हैं। इसके लिए ज़रूरी 4 में से 3 हुनर आपके पास पहले से हैं। इसमें आपकी ITI इलेक्ट्रीशियन की ट्रेनिंग काम आएगी। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Rooftop solar schemes and solar companies need trained installers and maintenance technicians. You already have 3 of the 4 skills it needs. It uses your ITI electrician training. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "telecom_tower_technician",
+        "title": {
+          "hi": "टेलीकॉम टावर / फ़ील्ड टेक्नीशियन",
+          "en": "Telecom tower / field technician"
+        },
+        "reason": {
+          "hi": "टावर कंपनियाँ और टेलीकॉम ठेकेदार साइट मेंटेनेंस के लिए ITI/डिप्लोमा टेक्नीशियन रखते हैं। इसके लिए ज़रूरी 4 में से 2 हुनर आपके पास पहले से हैं। इसमें आपकी ITI इलेक्ट्रीशियन की ट्रेनिंग काम आएगी। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Tower companies and telecom contractors hire ITI/diploma technicians for site maintenance. You already have 2 of the 4 skills it needs. It uses your ITI electrician training. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "ev_technician",
+        "title": {
+          "hi": "EV सर्विस टेक्नीशियन (ई-रिक्शा, ई-स्कूटर)",
+          "en": "EV service technician (e-rickshaw, e-scooter)"
+        },
+        "reason": {
+          "hi": "ई-रिक्शा और इलेक्ट्रिक स्कूटर डीलरों को बैटरी, मोटर और चार्जर समझने वाले टेक्नीशियन चाहिए। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। इसमें आपकी ITI इलेक्ट्रीशियन की ट्रेनिंग काम आएगी। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "E-rickshaw and electric scooter dealers need technicians who understand batteries, motors and chargers. You already have 1 of the 4 skills it needs. It uses your ITI electrician training. Matches your interest in field work."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
@@ -64,22 +97,6 @@
         "reason": {
           "hi": "बिल्डर, होटल और घरों को पाइपलाइन और बाथरूम फ़िटिंग के लिए ट्रेन्ड प्लंबर चाहिए। इसके लिए ज़रूरी 3 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
           "en": "Builders, hotels and households need trained plumbers for pipelines and bathroom fittings. You already have 2 of the 3 skills it needs. Matches your interest in field work."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "telecom_tower_technician",
-        "title": {
-          "hi": "टेलीकॉम टावर / फ़ील्ड टेक्नीशियन",
-          "en": "Telecom tower / field technician"
-        },
-        "reason": {
-          "hi": "टावर कंपनियाँ और टेलीकॉम ठेकेदार साइट मेंटेनेंस के लिए ITI/डिप्लोमा टेक्नीशियन रखते हैं। इसके लिए ज़रूरी 4 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Tower companies and telecom contractors hire ITI/diploma technicians for site maintenance. You already have 2 of the 4 skills it needs. Matches your interest in field work."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
@@ -128,22 +145,6 @@
         "reason": {
           "hi": "ई-कॉमर्स और FMCG कंपनियों के गोदाम पिकिंग, पैकिंग, छँटाई और लोडिंग के लिए लोग रखते हैं। इसके लिए ज़रूरी 3 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
           "en": "Warehouses of e-commerce and FMCG firms hire staff for picking, packing, sorting and loading. You already have 2 of the 3 skills it needs. Matches your interest in field work."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "cnc_operator",
-        "title": {
-          "hi": "CNC / VMC ऑपरेटर",
-          "en": "CNC / VMC operator"
-        },
-        "reason": {
-          "hi": "ऑटो-पार्ट और इंजीनियरिंग यूनिट ट्रेन्ड CNC/VMC ऑपरेटर रखती हैं; प्रोग्रामर को ज़्यादा मिलता है। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Auto-part and engineering units hire trained CNC/VMC operators; programmers earn more. You will learn all 4 skills it needs on this path. Matches your interest in field work."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",

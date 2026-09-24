@@ -203,8 +203,11 @@ def test_alembic_migration_runs_on_sqlite(tmp_path):
         for t in ("users", "user_answers", "course_progress", "outcomes"):
             assert s.execute(select(func.count()).select_from(m.Base.metadata.tables[t])).scalar() == 0
     assert all(not r.missing for r in reports)
+    with make_sessionmaker(engine)() as s:  # 0004: roles.preferred_trades
+        assert s.get(m.Role, "solar_technician").preferred_trades == ["electrician", "wireman", "electrical"]
     from coursedigi_backend.migrate import downgrade
 
+    downgrade(url, "0003")  # drop roles.preferred_trades (batch mode on SQLite)
     downgrade(url, "0001")  # drop courses.mode (batch mode on SQLite)
     downgrade(url, "base")
 
@@ -269,3 +272,17 @@ def test_role_preferred_subjects_and_min_training_hours(factory, tmp_path):
         assert s.get(m.Role, "data_entry").preferred_subjects is None  # not declared
         assert s.get(m.Role, "field_sales") is None  # bad min_training_hours -> row skipped
     assert any("astrology" in w for w in rep.warnings)
+
+
+def test_role_preferred_trades(factory):
+    from coursedigi_backend.recommender import load_snapshot
+
+    with factory() as s:
+        rep = load_taxonomy(s, FIX / "skills.yaml", FIX / "roles.yaml")[1]
+        s.commit()
+        assert s.get(m.Role, "solar_technician").preferred_trades == ["electrician", "wireman", "electrical"]
+        assert s.get(m.Role, "data_entry").preferred_trades is None  # not declared
+        snap = load_snapshot(s)
+    assert snap.roles["solar_technician"].preferred_trades == ("electrician", "wireman", "electrical")
+    assert snap.roles["data_entry"].preferred_trades == ()
+    assert any("not_a_trade" in w for w in rep.warnings)  # unknown trade id dropped with a warning

@@ -8,7 +8,7 @@ import { navigate, useLocation } from '../lib/router';
 import { useAsync } from '../lib/useAsync';
 import * as api from '../api';
 import type { Answers } from '../api';
-import { QUESTIONS, firstUnanswered, sanitizeAnswers, visibleQuestions, type Question } from '../config/questions';
+import { QUESTIONS, firstUnanswered, questionOptions, sanitizeAnswers, visibleQuestions, type Question } from '../config/questions';
 import { AuthGate } from '../components/AuthGate';
 import { PageTitle } from '../components/PageTitle';
 import { Pill } from '../components/PillButton';
@@ -108,7 +108,10 @@ function QuestionScreen({ qid }: { qid: string }) {
     else if (idx > 0) navigate(`/onboarding/${visible[idx - 1].id}`);
   };
 
-  const title = <PageTitle className="question__title">{t(`q.${q.id}.title`)}</PageTitle>;
+  // e.g. the trade question is worded for ITI or for Diploma
+  const variant = q.variant?.(live);
+  const sfx = variant ? `_${variant}` : '';
+  const title = <PageTitle className="question__title">{t(`q.${q.id}.title${sfx}`)}</PageTitle>;
 
   return (
     <section className="shell narrow page">
@@ -120,7 +123,7 @@ function QuestionScreen({ qid }: { qid: string }) {
         </div>
       </div>
       <form noValidate onSubmit={submit} className="stack question">
-        <QuestionInput q={q} title={title} value={value} error={error} onChange={(v) => { setValue(v); setError(undefined); }} />
+        <QuestionInput q={q} answers={live} help={t(`q.${q.id}.help${sfx}`)} title={title} value={value} error={error} onChange={(v) => { setValue(v); setError(undefined); }} />
         {saveError && <div role="alert"><FieldError>{saveError}</FieldError></div>}
         <Pill type="submit" arrow block disabled={busy} aria-busy={busy || undefined}>
           {busy ? t('common.saving') : ret ? t('onboarding.saveReturn') : idx === visible.length - 1 ? t('onboarding.seeRoadmap') : t('common.next')}
@@ -136,10 +139,9 @@ function QuestionScreen({ qid }: { qid: string }) {
   );
 }
 
-function QuestionInput({ q, title, value, error, onChange }: { q: Question; title: JSX.Element; value: Value; error?: string; onChange(v: Value): void }) {
+function QuestionInput({ q, answers, help, title, value, error, onChange }: { q: Question; answers: Answers; help: string; title: JSX.Element; value: Value; error?: string; onChange(v: Value): void }) {
   const { t, pick } = useI18n();
   const skills = useAsync(() => (q.kind === 'skills' ? api.getSkillsConfig() : Promise.resolve(null)), [q.kind]);
-  const help = t(`q.${q.id}.help`);
 
   if (q.kind === 'city') {
     return (
@@ -169,10 +171,10 @@ function QuestionInput({ q, title, value, error, onChange }: { q: Question; titl
       );
     options = skills.data.skills.map((s) => ({ value: s.id, label: pick(s.label), desc: s.hint && pick(s.hint) }));
   } else {
-    options = q.options!.map((o) => ({
+    options = questionOptions(q, answers).map((o) => ({
       value: o,
       label: t(`q.${q.id}.opt.${o}`),
-      desc: q.described ? t(`q.${q.id}.desc.${o}`) : undefined,
+      desc: q.described || q.hints?.includes(o) ? t(`q.${q.id}.desc.${o}`) : undefined,
     }));
   }
 

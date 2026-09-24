@@ -37,12 +37,12 @@
       "roles": [
         "electrician",
         "solar_technician",
-        "plumber",
         "telecom_tower_technician",
+        "ev_technician",
+        "plumber",
         "fitter",
         "four_wheeler_technician",
-        "warehouse_associate",
-        "cnc_operator"
+        "warehouse_associate"
       ],
       "selectedRoleId": "electrician",
       "steps": 0,
@@ -142,23 +142,23 @@
     },
     "diploma_mechanical_lucknow": {
       "roles": [
+        "fitter",
+        "cnc_operator",
+        "quality_inspector",
+        "production_operator",
         "electrician",
         "network_support",
         "telecom_tower_technician",
-        "fitter",
-        "cnc_operator",
-        "plumber",
-        "four_wheeler_technician",
-        "two_wheeler_technician"
+        "plumber"
       ],
-      "selectedRoleId": "electrician",
-      "steps": 4,
-      "totalWeeks": 4,
+      "selectedRoleId": "fitter",
+      "steps": 2,
+      "totalWeeks": 12,
       "totalCostInr": 0,
       "notes": [
         "We don't have job-post data for Uttar Pradesh yet, so jobs are ranked on your answers only.",
-        "Employers usually expect about 40 hours of training for this job, so we added Assistant Electrician and Solar PV Installer (Suryamitra) to go deeper.",
-        "Every course on your path is free."
+        "Every course on your path is free.",
+        "Where possible, we picked courses taught in Hindi."
       ]
     }
   }

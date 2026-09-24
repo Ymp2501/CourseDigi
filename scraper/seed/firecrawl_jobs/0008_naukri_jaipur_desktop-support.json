@@ -1,0 +1,307 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:45:03Z",
+ "city": "jaipur",
+ "role_hint": "it_helpdesk",
+ "query": null,
+ "page_url": "https://www.naukri.com/desktop-support-jobs-in-jaipur?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/desktop-support-jobs-in-jaipur?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "10",
+   "postings": [
+    {
+     "title": "IT Consulting Associate",
+     "company": "Khubinova Ventures",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Software Implementation",
+      "Technical Support",
+      "Software Support",
+      "IT Consulting",
+      "Technology Consulting",
+      "IT Support",
+      "MS Office",
+      "Information Technology"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-it-consulting-associate-khubinova-ventures-jaipur-0-to-2-years-080926024784",
+     "snippet": "Provide technical support and troubleshoot client issues. . Test software / products, i..."
+    },
+    {
+     "title": "Technical Support Executive",
+     "company": "Ezytm Technologies",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Helpdesk",
+      "Technical Support Executive",
+      "Customer service",
+      "technical",
+      "technical support"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-technical-support-executive-ezytm-technologies-jaipur-0-to-3-years-300522508409",
+     "snippet": "Technical Support Executive We are Looking for a Technical Support Executive who is..."
+    },
+    {
+     "title": "Call Centre Executive",
+     "company": "Prem Motors",
+     "location": "Jaipur, Gwalior, New Delhi, Agra, Gurugram",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "12th / Graduate",
+     "skills_listed": [
+      "Help Desk",
+      "Customer Service",
+      "data analysis",
+      "customer relationship",
+      "access controls",
+      "Telephony support",
+      "Vendor Management",
+      "Information"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-call-centre-executive-prem-motors-pvt-ltd-malviya-nagar-industrial-area-jaipur-rajasthan-gwalior-new-delhi-agra-gurugram-jaipur-0-to-3-years-210618500403",
+     "snippet": "Call Centre Executive Job Description - 12th / Graduate with 0 - 3 years in auto sector..."
+    },
+    {
+     "title": "Hiring Fresher Desktop Support Engineer/Service Desk Engineer",
+     "company": "Nextgen HR Consultant",
+     "location": "Jaipur, Noida, Agra, Faridabad, Gurugram, Greater Noida, Delhi / NCR",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.5-3.5 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Networking",
+      "Desktop Support",
+      "Technical Support",
+      "Fresher Hiring",
+      "IT Support",
+      "Electronics and Communication",
+      "Hardware Networking",
+      "EEE"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-fresher-desktop-support-engineer-service-desk-engineer-nextgen-hr-consultant-noida-agra-faridabad-gurugram-jaipur-greater-noida-delhi-ncr-0-to-1-years-240826003123",
+     "snippet": "Hiring Fresher Desktop Support Engineer Salary: 20 K to 30 K.* Experience: Both Freshe..."
+    },
+    {
+     "title": "Hiring Fresher Desktop Support Engineer",
+     "company": "Nextgen HR Consultant",
+     "location": "Jaipur, Karauli, Udaipur, Deeg",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.5-3 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Networking",
+      "Desktop Support",
+      "Technical Support",
+      "Fresher Hiring",
+      "IT Support",
+      "Electronics and Communication",
+      "Hardware Networking",
+      "EEE"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-fresher-desktop-support-engineer-nextgen-hr-consultant-karauli-udaipur-deeg-jaipur-0-to-1-years-070926002401",
+     "snippet": "Hiring Fresher Desktop Support Engineer Salary: 20 K to 30 K.* Experience: Both Freshe..."
+    },
+    {
+     "title": "It Executive",
+     "company": "Seeds Fincap",
+     "location": "Jaipur, Sikar, Karnal",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "Diploma / Graduate in IT, Computer Science or related field",
+     "skills_listed": [
+      "System Support",
+      "LAN Troubleshooting",
+      "Printer Support",
+      "Laptop Support",
+      "Hardware Support",
+      "Network Support",
+      "IT Support",
+      "Hardware Installation"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-it-executive-seeds-fincap-sikar-jaipur-karnal-0-to-3-years-160926035308",
+     "snippet": "Eligibility: Diploma / Graduate in IT, Computer Science or related fieldBTech freshers ..."
+    },
+    {
+     "title": "Fresher Exp | Voice | Non Voice Jobs in Call Center",
+     "company": "Best Placement Services",
+     "location": "Jaipur, Gurugram, Mumbai (All Areas)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.25-3 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Call Center",
+      "Blended Process",
+      "Desktop Support",
+      "Desktop Administration",
+      "Technical Support",
+      "Domestic BPO",
+      "Domestic Calling",
+      "Non Voice"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-fresher-exp-voice-non-voice-jobs-in-call-center-best-placement-services-gurugram-jaipur-mumbai-all-areas-0-to-2-years-171224914605",
+     "snippet": ". Good analytical and problem solving skillsFreshers can apply Call [phone] 01725000..."
+    },
+    {
+     "title": "Tele Callers",
+     "company": "Prem Motors",
+     "location": "Jaipur, Gwalior, New Delhi, Agra, Gurugram",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "12th / Graduate",
+     "skills_listed": [
+      "Help Desk",
+      "Customer Service",
+      "data analysis",
+      "customer relationship",
+      "access controls",
+      "Telephony support",
+      "Vendor Management",
+      "Information"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-tele-callers-prem-motors-pvt-ltd-malviya-nagar-industrial-area-jaipur-rajasthan-gwalior-new-delhi-agra-gurugram-jaipur-0-to-3-years-210618500397",
+     "snippet": "Tele Callers - 12th / Graduate with 0 - 3 years in auto sector preferably Maruti to fol..."
+    },
+    {
+     "title": "Junior Executive - Customer Relations",
+     "company": "Indigifts",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "15,000/month",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Internship",
+     "posted_text": "Starts in 1-3 months",
+     "job_url": "https://www.naukri.com/job-listings-junior-executive-customer-relations-indigifts-private-limited-jaipur-0-to-1-years-190526501918",
+     "snippet": ""
+    },
+    {
+     "title": "Inventory & Operations Executive (Jaipur)",
+     "company": "Zari Silk India",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.75-2.25 Lacs PA",
+     "education_text": "Graduate in any stream",
+     "skills_listed": [
+      "Multitasking",
+      "MIS Reporting",
+      "Excel",
+      "Google Sheets",
+      "Inventory Control",
+      "IT Support",
+      "Data Entry",
+      "Pivot Table"
+     ],
+     "employment_type": "",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-inventory-operations-executive-jaipur-zari-silk-india-private-limited-jaipur-0-to-3-years-220926010508",
+     "snippet": "Freshers with good computer and Excel skills are welcome to apply"
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Desktop Support Jobs In Jaipur - 10 Desktop Support Job Vacancies In Jaipur - Naukri.com",
+   "sourceURL": "https://www.naukri.com/desktop-support-jobs-in-jaipur?experience=0",
+   "url": "https://www.naukri.com/desktop-support-jobs-in-jaipur?experience=0",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d294-0c72-741f-8c5c-db4e9bc5393b"
+  }
+ },
+ "checks": "10 postings (page says 10 vacancies); Jaipur present in all locations (some multi-city); mix of IT support + BPO/tele; phone in snippet scrubbed"
+}

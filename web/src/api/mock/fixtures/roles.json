@@ -1,10 +1,10 @@
 {
-  "_comment": "ILLUSTRATIVE entry-level roles for the mock engine. minQualification uses ranks: other=0, class12=1, iti=1, diploma=2, graduate=3, engineering=3, postgraduate=4. englishMin: low|medium|high. demandByTier: city tier 1/2/3 -> high|medium|low. {city} in text is replaced with the user's city name.",
+  "_comment": "ILLUSTRATIVE entry-level roles for the mock engine. minQualification uses ranks: other=0, class12=1, iti=1, diploma=2, graduate=3, engineering=3, postgraduate=4. englishMin: low|medium|high. demandByTier: city tier 1/2/3 -> high|medium|low. {city} in text is replaced with the user's city name. preferredTrades: ITI trade / diploma branch ids (Answers.trade) that get a small score boost.",
   "roles": [
     {
       "id": "it_support",
       "title": { "hi": "IT सपोर्ट / हेल्पडेस्क एग्ज़ीक्यूटिव", "en": "IT support / helpdesk executive" },
-      "minQualification": 1, "englishMin": "medium", "interests": ["computers", "people"],
+      "minQualification": 1, "englishMin": "medium", "interests": ["computers", "people"], "preferredTrades": ["copa", "electronics_mechanic", "computer_it", "electronics"],
       "requiredSkills": ["computer_basics", "internet_email", "hardware_basics", "networking_basics", "it_troubleshooting", "customer_handling", "cyber_safety"],
       "recommendedPaid": "google-it-support",
       "deviceForWork": { "hi": "ऑफ़िस में कंप्यूटर मिलता है", "en": "Office provides a computer" },
@@ -19,7 +19,7 @@
     {
       "id": "qa_tester",
       "title": { "hi": "मैनुअल QA टेस्टर (सॉफ़्टवेयर जाँचना)", "en": "Manual QA tester" },
-      "minQualification": 2, "englishMin": "medium", "interests": ["computers"],
+      "minQualification": 2, "englishMin": "medium", "interests": ["computers"], "preferredTrades": ["computer_it"],
       "requiredSkills": ["computer_basics", "ms_office", "excel_basic", "testing_basics", "sql_basics", "english_writing"],
       "deviceForWork": { "hi": "ऑफ़िस में कंप्यूटर मिलता है; घर से काम के लिए अपना लैपटॉप चाहिए", "en": "Office provides a computer; remote work needs your own laptop" },
       "reason": { "hi": "ऐप और वेबसाइट में गलतियाँ ढूँढना — बिना कोडिंग के IT में आने का एक आसान रास्ता।", "en": "Finding mistakes in apps and websites — an entry into IT that doesn't need coding." },
@@ -33,7 +33,7 @@
     {
       "id": "data_entry",
       "title": { "hi": "डेटा एंट्री ऑपरेटर", "en": "Data entry operator" },
-      "minQualification": 1, "englishMin": "low", "interests": ["computers", "numbers"],
+      "minQualification": 1, "englishMin": "low", "interests": ["computers", "numbers"], "preferredTrades": ["copa", "computer_it"],
       "requiredSkills": ["computer_basics", "typing_english", "typing_hindi", "ms_office", "excel_basic"],
       "recommendedPaid": "nielit-ccc",
       "deviceForWork": { "hi": "ऑफ़िस में कंप्यूटर मिलता है", "en": "Office provides a computer" },

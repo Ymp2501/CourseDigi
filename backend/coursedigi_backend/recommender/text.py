@@ -18,6 +18,38 @@ SUBJECT = {
     "education": Bi("education", "शिक्षा (एजुकेशन)"),
     "engineering": Bi("engineering", "इंजीनियरिंग"),
 }
+# ITI trades and diploma branches (web `Trade`, shared/CONTRACT.md §2), as used in reasons.
+TRADE = {
+    # ITI
+    "electrician": Bi("electrician", "इलेक्ट्रीशियन"),
+    "wireman": Bi("wireman", "वायरमैन"),
+    "fitter": Bi("fitter", "फ़िटर"),
+    "turner": Bi("turner", "टर्नर"),
+    "machinist": Bi("machinist", "मशीनिस्ट"),
+    "welder": Bi("welder", "वेल्डर"),
+    "mechanic_motor_vehicle": Bi("motor vehicle mechanic", "मोटर मैकेनिक"),
+    "mechanic_diesel": Bi("diesel mechanic", "डीज़ल मैकेनिक"),
+    "mechanic_two_wheeler": Bi("two-wheeler mechanic", "टू-व्हीलर मैकेनिक"),
+    "electronics_mechanic": Bi("electronics mechanic", "इलेक्ट्रॉनिक्स मैकेनिक"),
+    "refrigeration_ac": Bi("fridge & AC mechanic", "फ़्रिज और AC मैकेनिक"),
+    "copa": Bi("COPA (computer operator)", "COPA (कंप्यूटर ऑपरेटर)"),
+    "plumber": Bi("plumber", "प्लंबर"),
+    "carpenter": Bi("carpenter", "बढ़ई (कारपेंटर)"),
+    "draughtsman_civil": Bi("civil draughtsman", "ड्राफ़्ट्समैन सिविल"),
+    "draughtsman_mechanical": Bi("mechanical draughtsman", "ड्राफ़्ट्समैन मैकेनिकल"),
+    "sewing_technology": Bi("sewing technology", "सिलाई (सुइंग टेक्नोलॉजी)"),
+    "cosmetology": Bi("beauty (cosmetology)", "ब्यूटी (कॉस्मेटोलॉजी)"),
+    # diploma branches
+    "mechanical": Bi("mechanical", "मैकेनिकल"),
+    "civil": Bi("civil", "सिविल"),
+    "electrical": Bi("electrical", "इलेक्ट्रिकल"),
+    "electronics": Bi("electronics", "इलेक्ट्रॉनिक्स"),
+    "computer_it": Bi("computer / IT", "कंप्यूटर / IT"),
+    "automobile": Bi("automobile", "ऑटोमोबाइल"),
+    "chemical": Bi("chemical", "केमिकल"),
+    "pharmacy": Bi("pharmacy (D.Pharm)", "फ़ार्मेसी (D.Pharm)"),
+    "textile": Bi("textile", "टेक्सटाइल"),
+}
 TEACHING_QUAL = {"bed": "B.Ed", "deled": "D.El.Ed", "ctet": "CTET", "stet": "STET"}
 RECOGNITION = {
     "government": Bi("government-recognised", "सरकारी मान्यता वाला"),
@@ -97,6 +129,12 @@ def teaching_qual_used(names: list[str]) -> Bi:
 
 def subject_used(subject: Bi) -> Bi:
     return Bi(f"It uses your {subject.en} degree.", f"इसमें आपकी {subject.hi} की पढ़ाई काम आएगी।")
+
+
+def trade_used(qualification: str, trade: Bi) -> Bi:
+    if qualification == "iti":
+        return Bi(f"It uses your ITI {trade.en} training.", f"इसमें आपकी ITI {trade.hi} की ट्रेनिंग काम आएगी।")
+    return Bi(f"It uses your {trade.en} diploma.", f"इसमें आपका {trade.hi} डिप्लोमा काम आएगा।")
 
 
 STRETCH_REASON = Bi("It needs a little more English than you have now.", "इसके लिए अभी से थोड़ी ज़्यादा अंग्रेज़ी चाहिए।")

@@ -13,7 +13,7 @@ from dataclasses import dataclass, field
 from typing import Any, Iterable, Mapping
 
 from . import text as T
-from .config import DEVICE_RANK, ENGLISH_RANK, QUAL_RANK, RECOGNITION_RANK, RecConfig
+from .config import DEVICE_RANK, ENGLISH_RANK, QUAL_RANK, RECOGNITION_RANK, TRADES_BY_QUALIFICATION, RecConfig
 from .snapshot import Bi, CityDef, CourseDef, RoleDef, Snapshot
 
 QUALIFICATIONS = set(QUAL_RANK)
@@ -37,6 +37,9 @@ class RecommendationError(ValueError):
 class Answers:
     qualification: str | None = None
     subject: str | None = None
+    # ITI trade / diploma branch. Only kept when it belongs to the qualification (else None):
+    # an unknown or stale value is ignored, never an error.
+    trade: str | None = None
     teaching_quals: tuple[str, ...] = ()
     skills: tuple[str, ...] = ()
     english: str | None = None
@@ -50,9 +53,14 @@ class Answers:
     @classmethod
     def from_web(cls, d: Mapping[str, Any]) -> "Answers":
         """Build from the web `Answers` object (camelCase). Missing optional answers get defaults."""
+        qualification = d.get("qualification")
+        trade = d.get("trade")
+        if not isinstance(trade, str) or trade not in TRADES_BY_QUALIFICATION.get(qualification or "", ()):
+            trade = None
         return cls(
-            qualification=d.get("qualification"),
+            qualification=qualification,
             subject=d.get("subject"),
+            trade=trade,
             teaching_quals=tuple(d.get("teachingQuals") or ()),
             skills=tuple(d.get("skills") or ()),
             english=d.get("english"),
@@ -110,7 +118,7 @@ def skill_closure(snap: Snapshot, skills: Iterable[str]) -> set[str]:
 
 def implied_skills(snap: Snapshot, a: Answers, cfg: RecConfig) -> set[str]:
     """Skills implied by the answers (rules in implied_skills.yaml); unknown ids ignored."""
-    ans = {"qualification": a.qualification, "subject": a.subject, "english": a.english, "teaching": a.teaching_quals, "device": a.device}
+    ans = {"qualification": a.qualification, "subject": a.subject, "trade": a.trade, "english": a.english, "teaching": a.teaching_quals, "device": a.device}
     out: set[str] = set()
     for rule in cfg.implied_rules:
         if rule.matches(ans):
@@ -579,6 +587,14 @@ class RoleEval:
     plan: Plan
     score: float = 0.0
     subject: str | None = None  # degree subject this role uses ("commerce", "engineering", ...)
+    trade: str | None = None  # ITI trade / diploma branch this role uses ("electrician", "mechanical", ...)
+
+
+def trade_match(role: RoleDef, a: Answers) -> str | None:
+    """The user's trade if the role lists it in preferred_trades (ITI / diploma only), else None."""
+    if a.trade and a.trade != "other" and a.qualification in TRADES_BY_QUALIFICATION and a.trade in role.preferred_trades:
+        return a.trade
+    return None
 
 
 def subject_match(role: RoleDef, a: Answers, cfg: RecConfig) -> str | None:
@@ -613,7 +629,8 @@ def evaluate_roles(snap: Snapshot, a: Answers, held: set[str], area: Area, cfg: 
             continue
         info = role_demand(snap, area, role.id, cfg)
         have, need = skill_gap(snap, role, info, held, cfg)
-        evals.append(RoleEval(role, fit, info, have, need, plan_path(snap, need, held, a, cfg, role), subject=subject_match(role, a, cfg)))
+        evals.append(RoleEval(role, fit, info, have, need, plan_path(snap, need, held, a, cfg, role),
+                              subject=subject_match(role, a, cfg), trade=trade_match(role, a)))
     max_w = max((e.info.weighted for e in evals), default=0.0)
     for e in evals:
         demand = 0.5 if not area.has_data else (math.log1p(e.info.weighted) / math.log1p(max_w) if max_w > 0 else 0.0)
@@ -625,9 +642,10 @@ def evaluate_roles(snap: Snapshot, a: Answers, held: set[str], area: Area, cfg: 
         e.score = round(
             cfg.w_demand * demand + cfg.w_interest * interest + cfg.w_skills * skills + cfg.w_weeks * weeks
             + (cfg.w_subject if e.subject else 0.0)
+            + (cfg.w_trade if e.trade else 0.0)
             - (cfg.stretch_penalty if e.fit == "stretch" else 0.0) - cfg.uncovered_penalty * uncovered_req
-            # a role that uses the degree subject is not "overqualified" work
-            - (0.0 if e.subject else cfg.overqualification_penalty * max(0, QUAL_RANK[a.qualification or "other"] - QUAL_RANK.get(e.role.min_qualification, 0))),
+            # a role that uses the degree subject or the trade is not "overqualified" work
+            - (0.0 if e.subject or e.trade else cfg.overqualification_penalty * max(0, QUAL_RANK[a.qualification or "other"] - QUAL_RANK.get(e.role.min_qualification, 0))),
             6,
         )
     evals.sort(key=lambda e: (-e.score, e.role.sort_order, e.role.id))
@@ -639,6 +657,8 @@ def role_reason(snap: Snapshot, e: RoleEval, a: Answers, held: set[str]) -> Bi:
     parts: list[Bi | None] = [e.role.summary if (e.role.summary.en or e.role.summary.hi) else None]
     if req:
         parts.append(T.have_skills(sum(1 for s in req if s in held), len(req)))
+    if e.trade and e.trade in T.TRADE:
+        parts.append(T.trade_used(a.qualification or "", T.TRADE[e.trade]))
     if e.subject and e.subject in T.SUBJECT:
         parts.append(T.subject_used(T.SUBJECT[e.subject]))
     matched = [i for i in e.role.interests if i in set(a.interests)]

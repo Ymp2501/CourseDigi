@@ -27,7 +27,10 @@ role score, (c) extra skills added to the gap when many local postings ask for t
 ## Input
 
 The web `Answers`. Required: `qualification`, `english`, `device`, `cityId` (else error `validation`).
-Defaults: `relocation=city`, `hours=5to10`, `budget=0`, `interests=[]`. Unknown skill ids are ignored
+Defaults: `relocation=city`, `hours=5to10`, `budget=0`, `interests=[]`. `trade` (ITI trade / diploma branch,
+ids in CONTRACT §2) is kept only when it belongs to the qualification (an ITI trade with `iti`, a branch with
+`diploma`); anything else — unknown id, stale value after the qualification changed — is ignored, never an
+error. Unknown skill ids are ignored
 (e.g. old ids from the web mock); an unknown `cityId` is a `validation` error. Optional `roleId` selects
 the role whose path is built.
 
@@ -35,7 +38,7 @@ the role whose path is built.
 implies knowing computer basics). Implied skills come from a rules file,
 `coursedigi_backend/recommender/implied_skills.yaml` (override the path with `COURSEDIGI_IMPLIED_SKILLS`, or
 inline via `COURSEDIGI_RECS_CONFIG={"implied_rules": {"rules": [...]}}`). Each rule has `when` (answer → any-of
-values; several keys must all match; keys `qualification | subject | english | teaching | device`) and
+values; several keys must all match; keys `qualification | subject | trade | english | teaching | device`) and
 `skills`. Skill ids missing from the taxonomy are ignored (a test checks the default file against
 `shared/taxonomy/skills.yaml`). Default rules:
 
@@ -51,10 +54,29 @@ values; several keys must all match; keys `qualification | subject | english | t
 | owns_smartphone | any device answer | `smartphone_internet` | they are using the app |
 | trained_teacher | B.Ed / D.El.Ed | `teaching_kids`, `child_development` | teaching practice + child psychology |
 | tet_passed | CTET / STET | `child_development` | examined |
+| iti_electrician | ITI electrician / wireman | `electrical_wiring`, `electrical_safety` | core practicals of the trade |
+| iti_welder | ITI welder | `welding` | the whole trade |
+| iti_fitter | ITI fitter | `fitting_benchwork`, `measuring_instruments` | bench fitting with vernier/micrometer |
+| iti_turner_machinist | ITI turner / machinist | `machining`, `measuring_instruments` | lathe / milling work |
+| iti_mmv | ITI mechanic motor vehicle | `four_wheeler_service` | servicing light motor vehicles |
+| iti_two_wheeler | ITI two-wheeler mechanic | `two_wheeler_service` | |
+| iti_electronics | ITI electronics mechanic | `electronics_basics` | |
+| iti_refrigeration_ac | ITI refrigeration & AC | `ac_refrigeration` | |
+| iti_copa | ITI COPA | `computer_basics`, `ms_word`, `excel_basic` | examined in COPA |
+| iti_plumber | ITI plumber | `plumbing` | |
+| iti_draughtsman | ITI draughtsman civil / mechanical | `engineering_drawing` | |
+| iti_sewing | ITI sewing technology | `tailoring`, `sewing_machine_operation` | |
+| iti_cosmetology | ITI cosmetology | `beauty_basics` | |
+| diploma_engineering_drawing | diploma mechanical / civil / automobile | `engineering_drawing` | first-year Engineering Graphics |
+| diploma_electrical | diploma electrical | `electrical_safety` | |
+| diploma_electronics | diploma electronics (ECE) | `electronics_basics` | |
+| diploma_computer | diploma computer / IT | `computer_basics`, `internet_email` | |
+| diploma_pharmacy | D.Pharm | `pharmacy_dispensing` | core of the course |
 
 The table is deliberately **conservative**: an implied skill is never taught, so a wrong guess leaves a real
-gap. No trade skills are implied for ITI or diploma, because the trade/branch is not asked; `diploma` implies
-only `basic_maths` (a diploma may be pharmacy or fashion, not engineering). Skills held count towards
+gap. Trade skills come only from the `trade` answer, never from the qualification alone (`diploma` by itself
+implies only `basic_maths`: a diploma may be pharmacy or fashion, not engineering); ITI mechanic diesel,
+carpenter, diploma chemical / textile and "other" imply nothing specific. Skills held count towards
 "You already have N of M skills" in the reasons.
 
 ## 1. Eligibility (per role)
@@ -103,7 +125,8 @@ score = w_demand   × demand      demand = log(1+weighted) / log(1+max weighted 
       − stretch_penalty          if fit = stretch
       − uncovered_penalty × (required skills no allowed course can teach)
       + w_subject                if the role uses the user's degree subject (below)
-      − overqualification_penalty × (user qualification rank − role minimum rank)   [not applied when the role uses the degree]
+      + w_trade                  if the role lists the user's ITI trade / diploma branch in preferred_trades
+      − overqualification_penalty × (user qualification rank − role minimum rank)   [not applied when the role uses the degree or the trade]
 ```
 
 **Subject affinity** (graduates / postgraduates / engineers only). A role "uses the degree" when:
@@ -117,6 +140,14 @@ score = w_demand   × demand      demand = log(1+weighted) / log(1+max weighted 
   web dev, data, electrical, mechanical, automotive).
 
 The reason then says "It uses your commerce degree." ("इसमें आपकी कॉमर्स की पढ़ाई काम आएगी।").
+
+**Trade affinity** (ITI / diploma only). A role "uses the trade" when the user's `trade` is in the role's
+`preferred_trades` (optional roles.yaml key, e.g. `electrician: [electrician, wireman, electrical]`,
+`fitter: [fitter, mechanical]`); `other` never matches. `w_trade` (0.25) is larger than `w_subject` because a
+trade is more specific than a degree subject, and the overqualification penalty is dropped for these roles (an
+ITI plumber applying for a plumber job, whose minimum is `other`, is not overqualified). Reason: "It uses your
+ITI electrician training." ("इसमें आपकी ITI इलेक्ट्रीशियन की ट्रेनिंग काम आएगी।") / "It uses your mechanical
+diploma." ("इसमें आपका मैकेनिकल डिप्लोमा काम आएगा।").
 
 Sorted by score (rounded to 6 decimals), then the role's order in roles.yaml, then id; the top `max_roles`
 are returned. If a requested `roleId` is eligible but outside the top list it is appended, so
@@ -234,6 +265,7 @@ change.
 | `engineering_subjects` | science, computer | subjects an engineering degree satisfies for `accepted_subjects` |
 | `engineering_preferred_subjects` | computer | subjects an engineering degree counts as for the subject boost |
 | `w_subject` | 0.15 | boost when the role uses the degree subject |
+| `w_trade` | 0.25 | boost when the role lists the user's ITI trade / diploma branch (`preferred_trades`) |
 | `subject_field_affinity` | see §3 | subject → field ids, for roles without subject lists |
 | `min_effort_hours` | 10 | floor on course hours in the effort model |
 | `extra_skill_weight` | 0.8 | value of a demand-added gap skill (required = 1.0) |
@@ -271,8 +303,9 @@ change.
 * Subject eligibility is only as fine as the web question (6 subjects): roles.yaml must use those values;
   the loader maps common degree names (e.g. "bca", "zoology") onto them with a warning, so "science" also
   admits a physics graduate to a role meant for life sciences.
-* The ITI trade and diploma branch are not asked, so no trade skills are implied and roles are not matched to
-  the trade (a mechanical diploma holder may see electrician first). A "trade / branch" question would fix it.
+* The trade / branch list is short (18 ITI trades, 9 diploma branches + "other"); "other" gets no boost and
+  no implied skills. `preferred_trades` is a hand-made mapping; a trade is a soft boost, not a filter, so an ITI
+  electrician still sees non-electrical jobs when they score well.
 * The readiness target is hours, not competence; the top-up only re-teaches skills learned on the path.
 * The effort model cannot fix catalogue gaps: if the only course for a skill is long and off-topic (e.g. no
   short stand-alone "workplace safety" course), it is still picked — or left uncovered if it does not fit.

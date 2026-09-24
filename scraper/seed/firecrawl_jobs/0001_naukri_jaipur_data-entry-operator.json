@@ -1,0 +1,308 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:36:17Z",
+ "city": "jaipur",
+ "role_hint": "data_entry_operator",
+ "query": null,
+ "page_url": "https://www.naukri.com/data-entry-operator-jobs-in-jaipur?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/data-entry-operator-jobs-in-jaipur?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "184 Data Entry Operator Jobs In Jaipur",
+   "postings": [
+    {
+     "title": "Any Fresher",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "education_text": "BCom",
+     "skills_listed": [
+      "Administration",
+      "BCom",
+      "Computer Operator",
+      "Office Operations",
+      "Remote",
+      "KPO",
+      "Part Time",
+      "Excel"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-any-fresher-hindco-recruitment-consultants-jaipur-0-to-1-years-230926934466",
+     "snippet": "Must know English and Hindi - Scheduling appointments & meetings, and coordinating with..."
+    },
+    {
+     "title": "Typist",
+     "company": "Mothers Publication (A Unit Of Mothers Education Hub)",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "non voice process",
+      "computer operating",
+      "clerical work",
+      "transcription",
+      "back office",
+      "data processing",
+      "office assistance",
+      "accounting"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-typist-mothers-publication-a-unit-of-mothers-education-hub-jaipur-0-to-3-years-050625501062",
+     "snippet": "The specific typing speed requirement may vary by employer . Proofreading: Review and e..."
+    },
+    {
+     "title": "Office Assistant",
+     "company": "Rajasthan Hospital (The Gujarate Research And Medical Institute)",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "computer operating",
+      "clerical work",
+      "back office",
+      "administration",
+      "customer service",
+      "presentation skills",
+      "office assistance",
+      "accounting"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-rajasthan-hospital-the-gujarate-research-and-medical-institute-jaipur-0-to-3-years-280526501554",
+     "snippet": "Rajasthan Hospital (The Gujarate Research And Medical Institute) is looking for Office ..."
+    },
+    {
+     "title": "Office Assistant",
+     "company": "Dwarka Gems Ltd.",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "computer operating",
+      "clerical work",
+      "back office",
+      "administration",
+      "customer service",
+      "presentation skills",
+      "office assistance",
+      "accounting"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-dwarka-gems-ltd-jaipur-0-to-3-years-140726502378",
+     "snippet": "Assist in preparing reports, presentations, and other documents as required"
+    },
+    {
+     "title": "Data Entry Operater",
+     "company": "Kirans Boutique",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Basic",
+      "Data entry",
+      "Data entry operation",
+      "Data"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operater-kirans-boutique-jaipur-0-to-3-years-050924504644",
+     "snippet": "Kirans Boutique is looking for Data Entry Work to join our dynamic team and embark on a..."
+    },
+    {
+     "title": "Junior Accountant / Junior Assistant",
+     "company": "Navsarjan Power Infra",
+     "location": "Jaipur(Bagru)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.25-3 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Tally Prime/ERP MS Excel & MS Office Basic GST & TDS Knowledge Data Entry & Documentation Good Communication",
+      "Accounting",
+      "Financial Operations",
+      "Auditing",
+      "Budgeting",
+      "Gst",
+      "Finance Operation",
+      "Finance"
+     ],
+     "employment_type": "",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-junior-accountant-junior-assistant-navsarjan-power-infra-jaipur-0-to-1-years-150726010815",
+     "snippet": "Fresher Junior Accountant required. Handle basic accounting, Tally entries, invoices, d..."
+    },
+    {
+     "title": "Data Entry Operator",
+     "company": "Tech Soft Jaipur",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry Operator",
+      "Data",
+      "Data entry",
+      "Data entry operation",
+      "Operating"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operator-tech-soft-jaipur-jaipur-0-to-2-years-060225502712",
+     "snippet": "Proven data entry work experience, as a Data Entry Operator or Office Clerk . Experienc..."
+    },
+    {
+     "title": "Assistant Accountant (Tally Entry Operator)",
+     "company": "Gemprosper pvt. Ltd.",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Tally",
+      "Tally ERP",
+      "Accounting",
+      "Book Keeping",
+      "Accounts Reconciliation",
+      "TDS",
+      "Ledger",
+      "General Accounting"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-assistant-accountant-tally-entry-operator-gemprosper-pvt-ltd-jaipur-0-to-1-years-110926904514",
+     "snippet": "Freshers welcome to apply No specific educational qualification is required the role ca..."
+    },
+    {
+     "title": "ERP Data Entry Executive",
+     "company": "Goel Construction Company Jaipur",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "erp",
+      "material inward",
+      "ms excel",
+      "erp software",
+      "construction",
+      "data entry",
+      "Software",
+      "Excel"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-erp-data-entry-executive-goel-construction-company-jaipur-0-to-3-years-290726502714",
+     "snippet": "Graduate / Diploma (any stream)0 3 years (Freshers can apply)Required Skills . Preferen..."
+    },
+    {
+     "title": "Computer Operator",
+     "company": "[redacted]",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Excel",
+      "Computer",
+      "Operating",
+      "Communications"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-computer-operator-dwarka-jewel-jaipur-0-to-3-years-111024501998",
+     "snippet": "60 words per min typing and good with English"
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Data Entry Operator Jobs In Jaipur - 184 Data Entry Operator Job Vacancies In Jaipur - Naukri.com",
+   "sourceURL": "https://www.naukri.com/data-entry-operator-jobs-in-jaipur?experience=0",
+   "url": "https://www.naukri.com/data-entry-operator-jobs-in-jaipur?experience=0",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d28e-17c6-75fd-940c-80a92323161e"
+  }
+ },
+ "checks": "10 postings; all Jaipur, 0-3 yrs; companies plausible (local firms); page title says 184 results; mix of data entry/office asst/accounts titles"
+}

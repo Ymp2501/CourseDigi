@@ -37,3 +37,20 @@ def test_personas_on_shared_data(shared, name):
     out = recommend(snap, answers)
     errs = TsTypes().check(out, "Roadmap")
     assert not errs, errs[:10]
+
+
+def test_trade_personas_on_shared_data(shared):
+    """The trade / branch answer steers ITI and diploma holders to roles that use it."""
+    snap, _ = shared
+    iti = recommend(snap, PERSONAS["iti_electrician_jaipur"]["answers"])
+    assert iti["roles"][0]["roleId"] == "electrician"
+    assert "ITI electrician training" in iti["roles"][0]["reason"]["en"]
+    dip = recommend(snap, PERSONAS["diploma_mechanical_lucknow"]["answers"])
+    top = dip["roles"][0]
+    assert top["roleId"] != "electrician"
+    assert "mechanical" in snap.roles[top["roleId"]].preferred_trades
+    assert "It uses your mechanical diploma." in top["reason"]["en"]
+    # every role in roles.yaml that lists trades uses known ids (validate.py checks the file too)
+    from coursedigi_backend.recommender.config import TRADES
+
+    assert all(set(r.preferred_trades) <= TRADES for r in snap.roles.values())

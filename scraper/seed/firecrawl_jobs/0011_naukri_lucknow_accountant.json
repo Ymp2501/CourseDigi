@@ -1,0 +1,314 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:45:03Z",
+ "city": "lucknow",
+ "role_hint": "accounts_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/accountant-jobs-in-lucknow?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/accountant-jobs-in-lucknow?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "105 Accountant Jobs In Lucknow",
+   "postings": [
+    {
+     "title": "Accounts Payable",
+     "company": "Genpact",
+     "location": "Lucknow, Kanpur, Agra",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "Graduate in Commerce",
+     "skills_listed": [
+      "Accounts Payable",
+      "GRN",
+      "Invoice Processing",
+      "P2P Cycle",
+      "Purchase Order",
+      "PO Creation",
+      "PTP",
+      "P2P"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-payable-genpact-kanpur-lucknow-agra-0-to-2-years-140926013683",
+     "snippet": ""
+    },
+    {
+     "title": "Jr. Accounts Executive",
+     "company": "VJ Group Lucknow",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "accounts receivable",
+      "tds",
+      "accounts payable",
+      "sap",
+      "journal entries",
+      "general accounting",
+      "gst",
+      "auditing"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-jr-accounts-executive-v-j-group-lucknow-0-to-2-years-180724501250",
+     "snippet": ""
+    },
+    {
+     "title": "Accountant Staff",
+     "company": "Suryansh Infradevelopers",
+     "location": "Lucknow",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.5-2.5 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Accounting",
+      "General Accounting",
+      "Book Keeping",
+      "Journal Entries",
+      "Accounts Payable",
+      "General Ledger",
+      "Payables",
+      "Journal"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-accountant-staff-suryansh-infradevelopers-lucknow-0-to-4-years-050926008545",
+     "snippet": ""
+    },
+    {
+     "title": "Accounts Officer",
+     "company": "Thakur Publication",
+     "location": "Lucknow (Vikas Nagar +2)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Communication Skills",
+      "Tally ERP",
+      "Accounting",
+      "Tally",
+      "General Accounting",
+      "Book Keeping",
+      "Ledger Posting"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-officer-thakur-publication-lucknow-0-to-2-years-160926041454",
+     "snippet": ""
+    },
+    {
+     "title": "Bank Officer Business Account",
+     "company": "AU Small Finance Bank",
+     "location": "Lucknow",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "aml",
+      "casa",
+      "cold calling",
+      "administration",
+      "banking products",
+      "customer retention",
+      "account opening",
+      "banking"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-bank-officer-business-account-au-financiers-india-limited-lucknow-0-to-3-years-150926501647",
+     "snippet": ""
+    },
+    {
+     "title": "Assistant Professor - Accounts",
+     "company": "Rama Pg College",
+     "location": "Lucknow",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Accounts",
+      "Teaching",
+      "professor",
+      "design",
+      "accounting",
+      "Assistance"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-assistant-professor-accounts-rama-pg-college-lucknow-0-to-1-years-210926909354",
+     "snippet": ""
+    },
+    {
+     "title": "Assistant Accountant",
+     "company": "Aniltech Fabricators",
+     "location": "Lucknow (Chinhat)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.25-2.25 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Cash Handling",
+      "Accounting",
+      "Cash Voucher",
+      "Journal Voucher",
+      "Vendor Reconciliation",
+      "Purchase Entry",
+      "Maintain Day Book",
+      "Journal Entries"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-assistant-accountant-aniltech-fabricators-lucknow-0-to-3-years-<US_BANK_NUMBER>",
+     "snippet": ""
+    },
+    {
+     "title": "Accounts Officer",
+     "company": "Shree Vardhmaan Services",
+     "location": "Lucknow",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Tally",
+      "ACCOUNT",
+      "Accounting",
+      "GST",
+      "Accounts Finalisation",
+      "TDS",
+      "Finance",
+      "ICWA Inter"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-officer-shree-vardhmaan-services-lucknow-lucknow-0-to-3-years-080726009421",
+     "snippet": ""
+    },
+    {
+     "title": "Trainee Account Specialist",
+     "company": "Walking Tree",
+     "location": "Lucknow",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Client Servicing",
+      "Client Management",
+      "Communication Skills",
+      "Client Coordination",
+      "Convincing Power",
+      "Client Handling",
+      "Coordination",
+      "Training"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-trainee-account-specialist-walkingtree-technologies-pvt-ltd-lucknow-0-to-3-years-230926940814",
+     "snippet": ""
+    },
+    {
+     "title": "Chartered Accountant (0-3 Years), Lucknow",
+     "company": "Shobhit Mediworld Llp",
+     "location": "Lucknow",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Book Keeping",
+      "GST",
+      "Taxation",
+      "Finance",
+      "Budgeting",
+      "Accounting"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chartered-accountant-0-3-years-lucknow-shobhit-mediworld-llp-lucknow-0-to-3-years-310826026158",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Accountant Jobs In Lucknow - 105 Accountant Job Vacancies In Lucknow - Naukri.com",
+   "sourceURL": "https://www.naukri.com/accountant-jobs-in-lucknow?experience=0",
+   "url": "https://www.naukri.com/accountant-jobs-in-lucknow?experience=0",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d295-445d-71d8-8491-3d86e9eb139c"
+  }
+ },
+ "checks": "10 postings of 105; all Lucknow; plausible (Genpact, AU SFB); includes an asst professor + CA role (non-target)"
+}

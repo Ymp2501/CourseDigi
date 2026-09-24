@@ -1,0 +1,421 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:45:03Z",
+ "city": "lucknow",
+ "role_hint": "it_helpdesk",
+ "query": null,
+ "page_url": "https://www.naukri.com/desktop-support-jobs-in-lucknow?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/desktop-support-jobs-in-lucknow?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "1 - 15 of 15",
+   "postings": [
+    {
+     "title": "Human Resource Intern : : Fresher : Apply Now",
+     "company": "KVC CONSULTANTS LTD",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Recruitment",
+      "BCOM",
+      "BBA",
+      "Selection",
+      "Hiring",
+      "HR",
+      "MBA",
+      "ICSE"
+     ],
+     "employment_type": "",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-intern-fresher-apply-now-kvc-consultants-ltd-lucknow-0-to-2-years-240725000283",
+     "snippet": ""
+    },
+    {
+     "title": "Fresher/Chat process/CSE/Customer Service/TSE/International BPO",
+     "company": "Ritu placements",
+     "location": "Lucknow, Kolkata, Indore, Jabalpur, Ranchi, Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.5-3.25 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "International Call Center",
+      "Semi Voice",
+      "US Process",
+      "CSE",
+      "Customer Handling",
+      "Hospitality",
+      "Customer Service",
+      "Solving Queries"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-fresher-chat-process-cse-customer-service-tse-international-bpo-ritu-placements-kolkata-indore-jabalpur-lucknow-ranchi-jaipur-0-to-5-years-080926032175",
+     "snippet": ""
+    },
+    {
+     "title": "Computer Operator and Programming Assistant",
+     "company": "Switch Mobility Automotive",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "computer operating",
+      "c++",
+      "c",
+      "windows xp",
+      "production",
+      "operating systems",
+      "networking",
+      "dbms"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-computer-operator-and-programming-assistant-switch-mobility-lucknow-0-to-2-years-280526501046",
+     "snippet": ""
+    },
+    {
+     "title": "Domestic Premium VOICE Process IN Hazratganj - Lucknow -- Call",
+     "company": "LARGEST ITES MNC",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.75-3 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Support",
+      "BPO",
+      "college",
+      "voice",
+      "BBA",
+      "BPO Non Voice",
+      "Fluent English",
+      "kkc"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-domestic-voice-process-in-hazratganj-lucknow-call-kvc-consultants-ltd-lucknow-0-to-5-years-310726029173",
+     "snippet": ""
+    },
+    {
+     "title": "Walk-in || Customer Care Executive",
+     "company": "Niftel Communications",
+     "location": "Lucknow (Hazratganj)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-1.75 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Spoken English",
+      "Fluent English",
+      "Excellent Communication in English",
+      "CSE",
+      "2026",
+      "Fresher",
+      "Customer Retention",
+      "BPO Customer Service"
+     ],
+     "employment_type": "Walk-in",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-niftel-communications-lucknow-0-to-2-years-100826022006",
+     "snippet": ""
+    },
+    {
+     "title": "Domestic NON VOICE / VOICE Process -- Lucknow - Call -",
+     "company": "LEADING BPO -- IN LUCKNOW - NON / VOICE",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.25-2.5 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Support",
+      "BPO",
+      "college",
+      "voice",
+      "Fluent English",
+      "kkc",
+      "icfai",
+      "BBD"
+     ],
+     "employment_type": "",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-domestic-non-voice-voice-process-lucknow-call-riddhima-kvc-consultants-ltd-lucknow-0-to-5-years-250526008762",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Support Representative/Tech support/International BPO/CSE",
+     "company": "Ritu placements",
+     "location": "Lucknow, Kolkata, Bhopal, Siliguri, Ranchi, Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.25-3.25 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Care Service",
+      "US Process",
+      "CSE",
+      "Customer Handling",
+      "International BPO",
+      "Email Support",
+      "Process Training",
+      "Aviation"
+     ],
+     "employment_type": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-representative-tech-support-international-bpo-cse-ritu-placements-kolkata-bhopal-siliguri-lucknow-ranchi-jaipur-0-to-5-years-200926009186",
+     "snippet": ""
+    },
+    {
+     "title": "Operator PLC System",
+     "company": "Switch Mobility Automotive",
+     "location": "Lucknow",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "c++",
+      "electronics",
+      "c",
+      "windows xp",
+      "plc",
+      "operating systems",
+      "networking",
+      "dbms"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-operator-plc-system-switch-mobility-lucknow-0-to-1-years-280526501585",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Support Executive/Tech support/Email/voice/International BPO",
+     "company": "Teleperformance (TP)",
+     "location": "Lucknow, Kolkata, Chandigarh, Indore, Pune, Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.5-3.5 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Service",
+      "Voice Process",
+      "English Language",
+      "Email Process",
+      "Customer Handling",
+      "Blended Process",
+      "Handling Customer Queries",
+      "Solving Queries"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-tech-support-email-voice-international-bpo-ritu-placements-kolkata-chandigarh-indore-pune-lucknow-jaipur-0-to-5-years-120926009858",
+     "snippet": ""
+    },
+    {
+     "title": "Hiring For VOICE / Blended Profile",
+     "company": "LARGEST ITES MNC",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.75-3 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Support",
+      "BPO",
+      "college",
+      "voice",
+      "BPO Non Voice",
+      "Fluent English",
+      "",
+      "BBD"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-voice-blended-profile-lucknow-kvc-consultants-ltd-lucknow-0-to-5-years-130526025462",
+     "snippet": ""
+    },
+    {
+     "title": "Hiring For VOICE / Blended Profile",
+     "company": "LARGEST ITES MNC",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.75-3 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Support",
+      "BPO",
+      "college",
+      "voice",
+      "BBA",
+      "BPO Non Voice",
+      "Fluent English",
+      "",
+      ""
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-voice-blended-profile-lucknow-kvc-consultants-ltd-lucknow-0-to-5-years-280726034702",
+     "snippet": ""
+    },
+    {
+     "title": "Relationship Associate - Credit Life",
+     "company": "Axis Max Life Insurance",
+     "location": "Lucknow, Prayagraj, Varanasi, Ghaziabad, Kanpur, Agra",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "switching",
+      "network engineering",
+      "customer service",
+      "networking",
+      "business development",
+      "sales",
+      "customer support",
+      "routing"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-associate-credit-life-axis-max-life-insurance-limited-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-3-years-170826500358",
+     "snippet": ""
+    },
+    {
+     "title": "Relationship Associate - Credit Life",
+     "company": "Axis Max Life Insurance",
+     "location": "Lucknow, Prayagraj, Varanasi, Ghaziabad, Kanpur, Agra",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "switching",
+      "network engineering",
+      "customer service",
+      "networking",
+      "business development",
+      "sales",
+      "customer support",
+      "routing"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-associate-credit-life-axis-max-life-insurance-limited-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-5-years-110826508986",
+     "snippet": ""
+    },
+    {
+     "title": "Voice Support Executive",
+     "company": "Good Life Placements (GLP) Private Limited",
+     "location": "Lucknow, Prayagraj, Bhopal, Gwalior, Shillong, Kanpur, Jamshedpur, Jaipur, Raipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-4.75 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Service",
+      "US Calling",
+      "Solving Queries",
+      "US Voice Process",
+      "BPO Voice",
+      "Voice Process",
+      "Voice Support",
+      "US Process"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-voice-support-executive-good-life-placements-glp-prayagraj-bhopal-gwalior-shillong-kanpur-lucknow-jamshedpur-jaipur-raipur-0-to-5-years-050526044464",
+     "snippet": ""
+    },
+    {
+     "title": "SEO Intern",
+     "company": "Deedok It Solutions",
+     "location": "Lucknow",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Internship",
+     "posted_text": "3 months duration",
+     "job_url": "https://www.naukri.com/job-listings-seo-intern-deedok-web-hosting-company-lucknow-0-to-1-years-020925501274",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Desktop Support Jobs In Lucknow - 15 Desktop Support Job Vacancies In Lucknow - Naukri.com",
+   "sourceURL": "https://www.naukri.com/desktop-support-jobs-in-lucknow?experience=0",
+   "url": "https://www.naukri.com/desktop-support-jobs-in-lucknow?experience=0",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d294-803a-77d9-9603-1e93a714aba6"
+  }
+ },
+ "checks": "15 postings (page says 15); all include Lucknow; mostly BPO/voice rather than IT support -> weak IT-support demand in Lucknow; companies plausible"
+}

@@ -55,6 +55,14 @@ LANGS = {"en", "hi"}
 COURSE_DEVICES = {"phone", "computer"}
 COURSE_MODES = {"online", "in_person", "blended"}
 SUBJECTS = {"commerce", "arts", "science", "computer", "education", "other"}
+# web `Trade` values (CONTRACT.md §2): ITI trades + diploma branches. "other" is a valid answer
+# but meaningless in preferred_trades.
+ITI_TRADES = {"electrician", "wireman", "fitter", "turner", "machinist", "welder", "mechanic_motor_vehicle",
+              "mechanic_diesel", "mechanic_two_wheeler", "electronics_mechanic", "refrigeration_ac", "copa",
+              "plumber", "carpenter", "draughtsman_civil", "draughtsman_mechanical", "sewing_technology", "cosmetology"}
+DIPLOMA_BRANCHES = {"mechanical", "civil", "electrical", "electronics", "computer_it", "automobile", "chemical",
+                    "pharmacy", "textile"}
+TRADES = ITI_TRADES | DIPLOMA_BRANCHES
 RECOGNITION = {"government", "industry", "university", "completion"}
 
 errors = []
@@ -265,6 +273,12 @@ def validate_roles(doc, skills):
             subj = r.get(key, [])
             if not isinstance(subj, list) or any(x not in SUBJECTS for x in subj):
                 err(f"{where}: {key} must be a subset of {sorted(SUBJECTS)} (web Subject values)")
+        trades = r.get("preferred_trades", [])
+        if not isinstance(trades, list) or any(x not in TRADES for x in trades):
+            bad = [x for x in trades if x not in TRADES] if isinstance(trades, list) else trades
+            err(f"{where}: preferred_trades must be a subset of the trade ids in CONTRACT.md §2 (bad: {bad})")
+        elif len(set(trades)) != len(trades):
+            err(f"{where}: preferred_trades has duplicates")
         mth = r.get("min_training_hours")
         if mth is not None and (not isinstance(mth, (int, float)) or isinstance(mth, bool) or mth <= 0):
             err(f"{where}: min_training_hours must be a positive number")

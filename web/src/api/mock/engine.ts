@@ -19,6 +19,8 @@ interface RoleDef {
   minQualification: number;
   englishMin: EnglishLevel;
   interests: string[];
+  /** ITI trades / diploma branches (Answers.trade) that suit this role: small score boost. */
+  preferredTrades?: string[];
   requiredSkills: string[];
   recommendedPaid?: string;
   reason: Bilingual;
@@ -74,6 +76,8 @@ function skillsHeld(a: Answers): Set<string> {
   const s = new Set(a.skills ?? []);
   if (a.subject === 'computer' || a.qualification === 'engineering') s.add('computer_basics');
   if (a.subject === 'commerce') s.add('accounting_basics');
+  if (a.trade === 'copa' || a.trade === 'computer_it') s.add('computer_basics');
+  if (a.trade === 'computer_it') s.add('internet_email');
   const tq = a.teachingQuals ?? [];
   if (tq.includes('bed') || tq.includes('deled')) {
     s.add('teaching_kids');
@@ -110,6 +114,7 @@ export function matchRoles(a: Answers): RoleMatch[] {
       const score =
         (fit === 'good' ? 100 : 0) +
         r.interests.filter((i) => interests.has(i)).length * 10 +
+        (a.trade && r.preferredTrades?.includes(a.trade) ? 15 : 0) +
         LEVEL_RANK[demandLevel] * 3;
       return {
         match: {

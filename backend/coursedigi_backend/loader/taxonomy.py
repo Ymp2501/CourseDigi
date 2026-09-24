@@ -10,6 +10,7 @@ from sqlalchemy.orm import Session
 
 from ..models import Field, Role, RoleKeyword, RoleSkill, Skill, SkillPrerequisite
 from .common import LoadReport, RowError, bilingual, check_id, file_sha256, record_load, replace_children, str_list, upsert
+from ..recommender.config import TRADES
 
 CATEGORIES = {"foundation", "digital", "language", "domain", "soft", "trade"}
 QUALIFICATIONS = {"other", "class12", "iti", "diploma", "graduate", "engineering", "postgraduate"}
@@ -197,6 +198,7 @@ def load_roles(session: Session, path: Path) -> LoadReport:
             if raw_subjects and not subjects:
                 report.warn(f"{where}: no usable accepted_subjects left - subject restriction DROPPED (fix roles.yaml)")
             preferred = _subjects(report, where, "preferred_subjects", str_list(raw.get("preferred_subjects"), "preferred_subjects"))
+            trades = _known(report, where, "preferred_trades", str_list(raw.get("preferred_trades"), "preferred_trades"), TRADES)
             mth = raw.get("min_training_hours")
             if mth is not None and (isinstance(mth, bool) or not isinstance(mth, (int, float)) or mth < 0):
                 raise RowError(f"min_training_hours must be a non-negative number, got {mth!r}")
@@ -219,6 +221,7 @@ def load_roles(session: Session, path: Path) -> LoadReport:
                 id=rid, field_id=field_id, title_en=t_en, title_hi=t_hi, summary_en=s_en or "", summary_hi=s_hi or "",
                 min_qualification=minq, accepted_subjects=subjects,
                 preferred_subjects=(preferred or None) if "preferred_subjects" in raw else None,
+                preferred_trades=trades or None,
                 min_training_hours=int(mth) if mth is not None else None, requires_teaching_qual=tq, english_min=eng,
                 device_min=dev, interests=interests, salary_min_inr=sal_min, salary_max_inr=sal_max, sort_order=i, active=True,
             )

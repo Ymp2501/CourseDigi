@@ -1,0 +1,309 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:40:11Z",
+ "city": "lucknow",
+ "role_hint": "telecaller",
+ "query": null,
+ "page_url": "https://www.workindia.in/telecalling-jobs-in-lucknow/",
+ "request": {
+  "url": "https://www.workindia.in/telecalling-jobs-in-lucknow/",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "15 job postings found.",
+   "postings": [
+    {
+     "title": "Bpo Tele Calling",
+     "company": "Rezalio & Company",
+     "location": "Aishbagh Road, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 10000 - Rs. 17000",
+     "education_text": "12th Pass",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/bpo_tele_calling-aishbagh_road-lucknow-11319018/",
+     "snippet": ""
+    },
+    {
+     "title": "Salesman",
+     "company": "Stationery studio",
+     "location": "Arjunganj, Lucknow",
+     "experience_text": "",
+     "salary_text": "Rs. 6000 - Rs. 7000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/salesman-arjunganj-lucknow-11318877/",
+     "snippet": ""
+    },
+    {
+     "title": "Delivery Partner Big Basket",
+     "company": "big basket",
+     "location": "Gomti Nagar, Lucknow",
+     "experience_text": "",
+     "salary_text": "Rs. 38000 - Rs. 53000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/delivery_partner_big_basket-gomti_nagar-lucknow-11318673/",
+     "snippet": ""
+    },
+    {
+     "title": "Delivery Boy Biker Xpress Bess",
+     "company": "big basket",
+     "location": "Alambagh, Lucknow",
+     "experience_text": "",
+     "salary_text": "Rs. 38000 - Rs. 53000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/delivery_boy_biker_xpress_bess-alambagh-lucknow-11318494/",
+     "snippet": ""
+    },
+    {
+     "title": "Sponsorship / Partnership Manager",
+     "company": "MANN FOUNDATION",
+     "location": "Ashiyana, Lucknow",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 25000 - Rs. 30000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/sponsorship__partnership_manager-ashiyana-lucknow-11317765/",
+     "snippet": ""
+    },
+    {
+     "title": "Work From Home - Customer Support",
+     "company": "Swiggy customer support",
+     "location": "Lucknow (remote)",
+     "experience_text": "",
+     "salary_text": "Rs. 31500 - Rs. 38500",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/work_from_home__customer_support<PRIVATE_PERSON>-lucknow-11317722/",
+     "snippet": ""
+    },
+    {
+     "title": "Bpo Telecaller",
+     "company": "Sanskriti Herbals",
+     "location": "Husainganj, Lucknow",
+     "experience_text": "",
+     "salary_text": "Rs. 10000 - Rs. 16000",
+     "education_text": "Tenth Pass / Female Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/bpo_telecaller-husainganj-lucknow-6127203/",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "i RISO",
+     "location": "Indira Nagar, Lucknow",
+     "experience_text": "",
+     "salary_text": "Rs. 8000 - Rs. 12000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/telecaller-indira_nagar-lucknow-11317500/",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Care Executive (Cce)",
+     "company": "<PRIVATE_PERSON> (Subhadra Jobs Consultancy)",
+     "location": "Gomti Nagar, Lucknow",
+     "experience_text": "",
+     "salary_text": "Rs. 13000 - Rs. 18000",
+     "education_text": "12th Pass",
+     "skills_listed": [
+      "Speak Good English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/customer_care_executive_cce-gomti_nagar-lucknow-11133615/",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Care Executive",
+     "company": "<PRIVATE_PERSON> (SUBHADRA JOBS CONSULTANCY)",
+     "location": "Hazratganj, Lucknow",
+     "experience_text": "",
+     "salary_text": "Rs. 16000 - Rs. 20000",
+     "education_text": "Graduate",
+     "skills_listed": [
+      "Speak Good English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/customer_care_executive-hazratganj-lucknow-11316571/",
+     "snippet": ""
+    },
+    {
+     "title": "Field Collection Executive",
+     "company": "Fatak Pay Digital Pvt.Ltd",
+     "location": "Gomti Nagar, Lucknow",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 15000 - Rs. 16000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/field_collection_executive-gomti_nagar-lucknow-11315965/",
+     "snippet": ""
+    },
+    {
+     "title": "Salesman",
+     "company": "GUPTA KIRANA STORE",
+     "location": "Lalkuan, Lucknow",
+     "experience_text": "",
+     "salary_text": "Rs. 8000 - Rs. 12000",
+     "education_text": "12th Pass",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/salesman-lalkuan-lucknow-11313653/",
+     "snippet": ""
+    },
+    {
+     "title": "Bpo Tele Calling",
+     "company": "[redacted]",
+     "location": "Indira Nagar, Lucknow",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 13000 - Rs. 15000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/bpo_tele_calling-indira_nagar-lucknow-11312784/",
+     "snippet": ""
+    },
+    {
+     "title": "Work From Home - Customer Support",
+     "company": "<PRIVATE_PERSON>",
+     "location": "Alamnagar, Lucknow (remote)",
+     "experience_text": "",
+     "salary_text": "Rs. 31600 - Rs. 38800",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/work_from_home__customer_support-alamnagar-lucknow-11312388/",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "220 Latest Telecalling Vacancies in Lucknow 2026",
+   "sourceURL": "https://www.workindia.in/telecalling-jobs-in-lucknow/",
+   "url": "https://www.workindia.in/telecalling-jobs-in-lucknow/",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d28f-77e1-717a-8f20-df2c32b7627f"
+  }
+ },
+ "checks": "14 postings, all Lucknow localities, posted 23-24/9/2026; category page mixes telecalling with delivery/salesman/CCE; companies plausible; personal-name employers redacted"
+}

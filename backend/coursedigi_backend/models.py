@@ -102,6 +102,8 @@ class Role(Base):
     accepted_subjects: Mapped[list[Any]] = mapped_column(JSON, default=list)
     # soft preference (migration 0003): boosts the role when the user's subject matches
     preferred_subjects: Mapped[Optional[list[Any]]] = mapped_column(JSON, nullable=True)
+    # soft preference (migration 0004): boosts the role when the user's ITI trade / diploma branch matches
+    preferred_trades: Mapped[Optional[list[Any]]] = mapped_column(JSON, nullable=True)
     # minimum training hours a roadmap should reach for this role (NULL = config default)
     min_training_hours: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
     requires_teaching_qual: Mapped[list[Any]] = mapped_column(JSON, default=list)

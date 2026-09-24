@@ -72,6 +72,7 @@ roles:
     device_min: phone
     interests: [field]
     required_skills: [electrical_wiring, solar_install]
+    preferred_trades: [electrician, wireman, electrical, not_a_trade]
   - id: field_sales
     field: sales
     title: {en: "Field sales executive", hi: "फ़ील्ड सेल्स एग्ज़ीक्यूटिव"}

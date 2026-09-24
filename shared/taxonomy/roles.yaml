@@ -1,5 +1,6 @@
 # CourseDigi fields and entry-level target roles — hand-maintained. Format: shared/CONTRACT.md §2.
 # min_qualification: other | class12 | iti | diploma | graduate | engineering | postgraduate
+# preferred_trades (optional): ITI trade / diploma branch ids (CONTRACT.md §2) that suit the role - a soft boost.
 # typical_salary_inr_month = conservative, indicative in-hand range for Tier-2/3 India (not a promise).
 
 version: 1
@@ -60,6 +61,7 @@ roles:
     min_qualification: "class12"
     accepted_subjects: []
     preferred_subjects: ["computer"]
+    preferred_trades: ["copa", "computer_it", "electronics"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "shared_computer"
@@ -77,6 +79,7 @@ roles:
     min_qualification: "class12"
     accepted_subjects: []
     preferred_subjects: ["computer"]
+    preferred_trades: ["copa", "electronics_mechanic", "computer_it", "electronics"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "shared_computer"
@@ -94,6 +97,7 @@ roles:
     min_qualification: "diploma"
     accepted_subjects: []
     preferred_subjects: ["computer"]
+    preferred_trades: ["copa", "computer_it", "electronics"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "shared_computer"
@@ -144,6 +148,7 @@ roles:
     summary: {en: "Almost every office, hospital and shop in the city needs people to type records into computers accurately.", hi: "शहर के लगभग हर ऑफ़िस, अस्पताल और दुकान को कंप्यूटर में सही-सही रिकॉर्ड चढ़ाने वाले लोग चाहिए।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_trades: ["copa", "computer_it"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "shared_computer"
@@ -160,6 +165,7 @@ roles:
     summary: {en: "Courts, offices, printers and contractors hire operators who type Hindi and English and prepare documents.", hi: "कचहरी, ऑफ़िस, प्रिंटिंग प्रेस और ठेकेदारों को हिंदी-अंग्रेज़ी टाइपिंग और डॉक्यूमेंट बनाने वाले ऑपरेटर चाहिए।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_trades: ["copa", "computer_it"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "shared_computer"
@@ -442,6 +448,7 @@ roles:
     min_qualification: "class12"
     accepted_subjects: []
     preferred_subjects: ["science"]
+    preferred_trades: ["pharmacy"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -687,6 +694,7 @@ roles:
     summary: {en: "Builders, contractors, factories and households always need safe, trained electricians.", hi: "बिल्डर, ठेकेदार, फ़ैक्टरी और घरों को हमेशा सुरक्षित काम करने वाले ट्रेन्ड इलेक्ट्रीशियन चाहिए।"}
     min_qualification: "iti"
     accepted_subjects: []
+    preferred_trades: ["electrician", "wireman", "electrical"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -703,6 +711,7 @@ roles:
     summary: {en: "Rooftop solar schemes and solar companies need trained installers and maintenance technicians.", hi: "रूफ़टॉप सोलर योजनाएँ और सोलर कंपनियाँ ट्रेन्ड इंस्टॉलर और मेंटेनेंस टेक्नीशियन रखती हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_trades: ["electrician", "wireman", "electronics_mechanic", "electrical", "electronics"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -719,6 +728,7 @@ roles:
     summary: {en: "Service centres and brands hire technicians to repair TVs, washing machines, RO and small appliances.", hi: "सर्विस सेंटर और कंपनियाँ TV, वॉशिंग मशीन, RO और छोटे उपकरण ठीक करने वाले टेक्नीशियन रखती हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_trades: ["electronics_mechanic", "electronics"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -735,6 +745,7 @@ roles:
     summary: {en: "AC dealers, service companies and malls need technicians for installation and repair, especially in summer.", hi: "AC डीलर, सर्विस कंपनियाँ और मॉल लगाने और ठीक करने वाले टेक्नीशियन रखते हैं, ख़ासकर गर्मी में।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_trades: ["refrigeration_ac"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -751,6 +762,7 @@ roles:
     summary: {en: "Factories hire ITI fitters for assembly and machine maintenance.", hi: "फ़ैक्टरियाँ असेंबली और मशीन मेंटेनेंस के लिए ITI फ़िटर रखती हैं।"}
     min_qualification: "iti"
     accepted_subjects: []
+    preferred_trades: ["fitter", "mechanical"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -767,6 +779,7 @@ roles:
     summary: {en: "Auto-part and engineering units hire trained CNC/VMC operators; programmers earn more.", hi: "ऑटो-पार्ट और इंजीनियरिंग यूनिट ट्रेन्ड CNC/VMC ऑपरेटर रखती हैं; प्रोग्रामर को ज़्यादा मिलता है।"}
     min_qualification: "iti"
     accepted_subjects: []
+    preferred_trades: ["machinist", "turner", "mechanical"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -783,6 +796,7 @@ roles:
     summary: {en: "Fabrication shops, construction and factories hire skilled welders (arc, MIG, TIG).", hi: "फ़ैब्रिकेशन वर्कशॉप, कंस्ट्रक्शन और फ़ैक्टरियाँ कुशल वेल्डर (आर्क, MIG, TIG) रखती हैं।"}
     min_qualification: "other"
     accepted_subjects: []
+    preferred_trades: ["welder"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -800,6 +814,7 @@ roles:
     min_qualification: "diploma"
     accepted_subjects: []
     preferred_subjects: ["science"]
+    preferred_trades: ["mechanical", "chemical", "textile"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "phone"
@@ -816,6 +831,7 @@ roles:
     summary: {en: "Factories in industrial areas hire operators for assembly lines, presses and moulding machines.", hi: "औद्योगिक क्षेत्र की फ़ैक्टरियाँ असेंबली लाइन, प्रेस और मोल्डिंग मशीन के लिए ऑपरेटर रखती हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_trades: ["fitter", "turner", "machinist", "mechanical", "chemical"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -832,6 +848,7 @@ roles:
     summary: {en: "Bike and scooter showrooms and garages hire technicians for servicing and repairs.", hi: "बाइक-स्कूटर शोरूम और गैराज सर्विस और मरम्मत के लिए टेक्नीशियन रखते हैं।"}
     min_qualification: "other"
     accepted_subjects: []
+    preferred_trades: ["mechanic_two_wheeler", "mechanic_motor_vehicle", "automobile"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -848,6 +865,7 @@ roles:
     summary: {en: "Car dealer workshops hire ITI technicians for periodic service and repairs.", hi: "कार डीलर वर्कशॉप सर्विस और मरम्मत के लिए ITI टेक्नीशियन रखती हैं।"}
     min_qualification: "iti"
     accepted_subjects: []
+    preferred_trades: ["mechanic_motor_vehicle", "mechanic_diesel", "automobile"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -864,6 +882,7 @@ roles:
     summary: {en: "E-rickshaw and electric scooter dealers need technicians who understand batteries, motors and chargers.", hi: "ई-रिक्शा और इलेक्ट्रिक स्कूटर डीलरों को बैटरी, मोटर और चार्जर समझने वाले टेक्नीशियन चाहिए।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_trades: ["mechanic_motor_vehicle", "mechanic_two_wheeler", "electrician", "automobile", "electrical"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -880,6 +899,7 @@ roles:
     summary: {en: "Builders, hotels and households need trained plumbers for pipelines and bathroom fittings.", hi: "बिल्डर, होटल और घरों को पाइपलाइन और बाथरूम फ़िटिंग के लिए ट्रेन्ड प्लंबर चाहिए।"}
     min_qualification: "other"
     accepted_subjects: []
+    preferred_trades: ["plumber", "civil"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -896,6 +916,7 @@ roles:
     summary: {en: "Big construction projects hire trained bar benders, masons and shuttering carpenters.", hi: "बड़े कंस्ट्रक्शन प्रोजेक्ट ट्रेन्ड सरिया बाँधने वाले, राजमिस्त्री और सेंटरिंग कारीगर रखते हैं।"}
     min_qualification: "other"
     accepted_subjects: []
+    preferred_trades: ["carpenter", "plumber", "civil"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -912,6 +933,7 @@ roles:
     summary: {en: "Builders and contractors hire civil diploma holders to supervise work, labour and material.", hi: "बिल्डर और ठेकेदार काम, मज़दूर और सामान की देखरेख के लिए सिविल डिप्लोमा वाले रखते हैं।"}
     min_qualification: "diploma"
     accepted_subjects: []
+    preferred_trades: ["civil", "draughtsman_civil"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "phone"
@@ -928,6 +950,7 @@ roles:
     summary: {en: "Architects, builders and engineering firms hire draughtsmen to prepare drawings in AutoCAD.", hi: "आर्किटेक्ट, बिल्डर और इंजीनियरिंग फ़र्म AutoCAD में नक्शे बनाने वाले ड्राफ़्ट्समैन रखते हैं।"}
     min_qualification: "iti"
     accepted_subjects: []
+    preferred_trades: ["draughtsman_civil", "draughtsman_mechanical", "civil", "mechanical"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "own_computer"
@@ -944,6 +967,7 @@ roles:
     summary: {en: "Mobile shops and brand service centres hire technicians; many later open their own shop.", hi: "मोबाइल दुकानें और कंपनी के सर्विस सेंटर टेक्नीशियन रखते हैं; कई बाद में अपनी दुकान खोलते हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_trades: ["electronics_mechanic", "electronics"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -960,6 +984,7 @@ roles:
     summary: {en: "Broadband companies and their contractors hire technicians to lay, splice and install fibre connections.", hi: "ब्रॉडबैंड कंपनियाँ और ठेकेदार फ़ाइबर बिछाने, जोड़ने और कनेक्शन लगाने वाले टेक्नीशियन रखते हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_trades: ["electronics_mechanic", "electronics"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -976,6 +1001,7 @@ roles:
     summary: {en: "Tower companies and telecom contractors hire ITI/diploma technicians for site maintenance.", hi: "टावर कंपनियाँ और टेलीकॉम ठेकेदार साइट मेंटेनेंस के लिए ITI/डिप्लोमा टेक्नीशियन रखते हैं।"}
     min_qualification: "iti"
     accepted_subjects: []
+    preferred_trades: ["electrician", "electronics_mechanic", "electrical", "electronics"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -992,6 +1018,7 @@ roles:
     summary: {en: "Salons and parlours hire trained beauticians; many women run a home parlour.", hi: "सैलून और पार्लर ट्रेन्ड ब्यूटीशियन रखते हैं; कई महिलाएँ घर पर पार्लर चलाती हैं।"}
     min_qualification: "other"
     accepted_subjects: []
+    preferred_trades: ["cosmetology"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -1008,6 +1035,7 @@ roles:
     summary: {en: "Unisex salons and barber chains hire trained hair stylists.", hi: "यूनिसेक्स सैलून और सैलून चेन ट्रेन्ड हेयर स्टाइलिस्ट रखते हैं।"}
     min_qualification: "other"
     accepted_subjects: []
+    preferred_trades: ["cosmetology"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -1024,6 +1052,7 @@ roles:
     summary: {en: "Boutiques and tailoring shops hire tailors; many work from home for local customers.", hi: "बुटीक और टेलरिंग शॉप टेलर रखते हैं; बहुत से लोग घर से ही ग्राहकों के कपड़े सिलते हैं।"}
     min_qualification: "other"
     accepted_subjects: []
+    preferred_trades: ["sewing_technology", "textile"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -1040,6 +1069,7 @@ roles:
     summary: {en: "Garment export units hire trained operators for industrial sewing machines.", hi: "गारमेंट एक्सपोर्ट यूनिट इंडस्ट्रियल सिलाई मशीन के लिए ट्रेन्ड ऑपरेटर रखती हैं।"}
     min_qualification: "other"
     accepted_subjects: []
+    preferred_trades: ["sewing_technology", "textile"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -1224,6 +1254,7 @@ roles:
     summary: {en: "Security system dealers hire technicians to install and maintain CCTV cameras in shops, homes and offices.", hi: "सिक्योरिटी सिस्टम डीलर दुकानों, घरों और ऑफ़िस में CCTV लगाने-ठीक करने वाले टेक्नीशियन रखते हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_trades: ["electronics_mechanic", "electronics"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -1256,6 +1287,7 @@ roles:
     summary: {en: "Small companies hire admin assistants for supplies, vendors, petty cash, records and letters.", hi: "छोटी कंपनियाँ सामान, वेंडर, पेटी कैश, रिकॉर्ड और चिट्ठियों के लिए एडमिन असिस्टेंट रखती हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_trades: ["copa"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "shared_computer"

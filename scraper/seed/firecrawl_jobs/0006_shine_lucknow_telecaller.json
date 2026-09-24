@@ -1,0 +1,454 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:40:51Z",
+ "city": "lucknow",
+ "role_hint": "telecaller",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/telecaller-jobs-in-lucknow",
+ "request": {
+  "url": "https://www.shine.com/job-search/telecaller-jobs-in-lucknow",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "39 Jobs Found",
+   "postings": [
+    {
+     "title": "Tele Marketing Executive",
+     "company": "BHARTI HR CLEANER WALA ZEEVIKA JOBS Hiring For Optistaff Solutions Private Limited",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "1.5 - 3.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "telemarketing",
+      "admission counselling",
+      "counselling",
+      "telecalling"
+     ],
+     "employment_type": "Walk-in",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/tele-marketing-executive/bharti-hr-cleaner-wala-zeevika-jobs-hiring-for-optistaff-solutions-private-limited/18916492?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Receptionist Cum Telecaller - Freshers (Female)",
+     "company": "Mahadeva Medicals Pvt Ltd",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "communication skills",
+      "customer interaction",
+      "data entry",
+      "record keeping"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/receptionist-cum-telecaller-freshers-female/mahadeva-medicals-pvt-ltd/19543204?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Xatisfy",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer service",
+      "Communication skills",
+      "Record keeping",
+      "Call handling"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/xatisfy/19445658?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "NEED TO - AXIS BANK KYC EXECUTIVE/ACCOUNT OPENING (CASA)",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "KYC",
+      "Account Opening",
+      "Back Office Work",
+      "Front Office Work"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/need-to-axis-bank-kyc-executiveaccount-opening-casa/confidential/<US_BANK_NUMBER>?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller Fresher",
+     "company": "Epicss Security Private Limited",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Outbound Calling",
+      "Inbound",
+      "Convincing Power",
+      "Motivating Skill"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/telecaller-fresher/epicss-security-private-limited/19302626?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Crown Body Spa Private Limited",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer service",
+      "Communication skills",
+      "Record keeping",
+      "Call handling"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/crown-body-spa-private-limited/19508682?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "International Telecaller (Lucknow)",
+     "company": "Nameless",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "English",
+      "Telecalling",
+      "International Accent"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/international-telecaller-lucknow/nameless/19345238?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Receptionist and telecaller",
+     "company": "Javitri Hospital & Test Tube Baby Centre",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "CRM",
+      "Patient care",
+      "Communication",
+      "Reporting"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/receptionist-and-telecaller/javitri-hospital-test-tube-baby-centre/19543210?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Care Service",
+     "company": "Direct Source",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Support",
+      "Telecalling",
+      "Communication Skills"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/customer-care-service/direct-source/19488173?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Sales Executive Solar PV (Residential & Commercial)",
+     "company": "JaiKisaanSolar",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "sales",
+      "customer interaction",
+      "lead generation",
+      "site visits"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/sales-executive-solar-pv-residential-commercial/jaikisaansolar/19495534?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller Lucknow (India)",
+     "company": "BFAMES",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Communication skills",
+      "Telecalling",
+      "Sales",
+      "Customer service"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/telecaller-lucknow-india/bfames/19302595?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Urgent Hiring Female Telecaller & Office Executive",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Basic computer knowledge",
+      "MS Excel",
+      "Good communication skills"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/urgent-hiring-female-telecaller-office-executive/confidential/19345013?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Tele Collection Executive",
+     "company": "<PRIVATE_PERSON> india IT private limited",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Telecalling",
+      "Sales",
+      "Hindi",
+      "English"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/tele-collection-executive/sarrathi-india-it-private-limited/19412680?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Vaifx infra - Pre-Sales Executive / Business Development Executive (Real Estate)",
+     "company": "Vaifx Infra PVT LTD",
+     "location": "Lucknow",
+     "experience_text": "1 to 3 Yrs",
+     "salary_text": "1.5 - 2.0 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "hindi",
+      "handling",
+      "calling",
+      "communication"
+     ],
+     "employment_type": "Actively Hiring",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/vaifx-infra-pre-sales-executive-business-development-executive-real-estate/vaifx-infra-pvt-ltd/19550082?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Recruitment Executive",
+     "company": "Ortis Infratech Llp",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "communication skills",
+      "Hindi",
+      "English",
+      "telecalling"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/recruitment-executive/ortis-infratech-llp/19380799?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Zeal Outsourcing",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Communication skills",
+      "Customer service",
+      "English",
+      "Telephone etiquette"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/zeal-outsourcing/19527632?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller in Solar Sales",
+     "company": "Raventra Solar Energy",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Hindi communication",
+      "sales skills"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/telecaller-in-solar-sales/raventra-solar-energy/19302611?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller Executive - Outbound & Cold Calling (Real Estate) (Lucknow)",
+     "company": "Oikoshreem Infratech Private",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Outbound calling",
+      "Cold calling",
+      "Telecalling",
+      "Sales"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/telecaller-executive-outbound-cold-calling-real-estate-lucknow/oikoshreem-infratech-private/19467241?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Hiring For Tellecaller (Only Females)",
+     "company": "Andromeda",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "telecalling",
+      "communication skills",
+      "data entry",
+      "target achievement"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hiring-for-tellecaller-only-females/andromeda/19527656?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "BPO Telecaller For Freshers - Lucknow",
+     "company": "Bright Career Group of Services",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Communication Skills",
+      "Basic Computer Knowledge",
+      "Listening Ability",
+      "ProblemSolving Skills"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/bpo-telecaller-for-freshers-lucknow/bright-career-group-of-services/19508393?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Telecaller Jobs in Lucknow - 39 Telecaller Job Vacancies in Lucknow - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/telecaller-jobs-in-lucknow",
+   "url": "https://www.shine.com/job-search/telecaller-jobs-in-lucknow",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d291-3295-70ab-9c0f-937e5dc5db46"
+  }
+ },
+ "checks": "20 postings all Lucknow, 0-4/1-5 yrs; matches page title '39 Telecaller openings'; companies plausible; 1 employer name redacted"
+}

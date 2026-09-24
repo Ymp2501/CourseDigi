@@ -184,7 +184,14 @@ and bump `version`. Each `id` must exist in the skill catalogue (`src/api/mock/f
 the mock; the back end's catalogue otherwise). With a real API the list comes from `GET /config/skills`.
 
 Onboarding questions themselves (order, show-if conditions, options) are in `src/config/questions.ts`;
-their text is under `q.<id>` in the locale files.
+their text is under `q.<id>` in the locale files. A question can take its options from earlier answers
+(`optionsFor`), word its title per case (`variant` → `q.<id>.title_<variant>` / `help_<variant>`) and give only
+some options a second line (`hints` → `q.<id>.desc.<option>`). Example: `trade` (ITI trade / diploma branch) is
+shown only for ITI and Diploma, right after the qualification, with the ITI or the diploma list; ids are in
+`shared/CONTRACT.md` §2. `sanitizeAnswers` drops it when the qualification changes to something else (or from
+ITI to Diploma, since the old value is no longer an option). In hybrid / real-API mode it is sent to the back end
+as part of `answers`, which uses it to rank roles (`preferred_trades` in roles.yaml); the mock engine gives roles
+with a matching `preferredTrades` a small boost.
 
 ## Mock demo tips
 

@@ -53,7 +53,7 @@ Keep `?charset=utf8mb4` in `DATABASE_URL`. (The mysql CLI shows `????` for Hindi
 .venv/bin/coursedigi-backend db downgrade base # drops everything
 ```
 
-Migrations live in `coursedigi_backend/migrations/versions/` (`0001` initial schema, `0002` `courses.mode`, `0003` `roles.preferred_subjects` + `roles.min_training_hours`). After changing `models.py`:
+Migrations live in `coursedigi_backend/migrations/versions/` (`0001` initial schema, `0002` `courses.mode`, `0003` `roles.preferred_subjects` + `roles.min_training_hours`, `0004` `roles.preferred_trades`). After changing `models.py`:
 `DATABASE_URL=… .venv/bin/alembic revision --autogenerate -m "…"` (from `backend/`), then review the file —
 keep `server_default=sa.func.now()` (not `text('now()')`) so it also runs on SQLite.
 
@@ -105,7 +105,9 @@ applications", "information technology", "bca", "mca", "bsc it", "engineering", 
 commerce ← "b.com", "accounting", "finance", "economics", "bba", "mba"; arts ← "ba", "humanities", "hindi",
 "english", "history", "sociology"; education ← "b.ed", "d.el.ed"); unknown values are dropped, and if that
 empties `accepted_subjects` the restriction is dropped with a loud warning. Optional `min_training_hours`
-(number) sets the readiness target for that role (RECOMMENDER.md §5). A course is
+(number) sets the readiness target for that role (RECOMMENDER.md §5). Optional `preferred_trades` (ITI trade /
+diploma branch ids from CONTRACT.md §2) gives a soft boost to users with that trade; unknown ids are dropped with a
+warning. A course is
 `is_complete` (recommendable) only with non-null `cost_inr`, `total_hours`, `languages`, `device` and at
 least one known skill — e.g. web-found courses with non-INR prices (`cost_inr: null`) are stored but never
 recommended.
@@ -173,10 +175,10 @@ COURSEDIGI_TEST_MYSQL_URL='mysql+pymysql://coursedigi:coursedigi@127.0.0.1:3306/
 | File | Covers |
 |---|---|
 | `test_loader.py` | counts, idempotency, curated/web/scraped precedence, bad-row skip, deactivation, prune, cycle guard, Alembic on SQLite |
-| `test_recommender.py` | eligibility (qualification, subject, teaching qual, English stretch/exclude, device), budget/language/device filters, free-first + whyPaid + freeAlternative, prerequisites + topological order, weeks math, determinism, overqualification |
+| `test_recommender.py` | eligibility (qualification, subject, teaching qual, English stretch/exclude, device), budget/language/device filters, free-first + whyPaid + freeAlternative, prerequisites + topological order, weeks math, determinism, overqualification, trade / branch (boost, reason, implied skills, ignored when stale) |
 | `test_demand.py` | demand text, relocation widening city → state → India, thin/no-data fallbacks, demanded skills in the gap |
-| `test_api.py` | every endpoint via TestClient; responses validated against the interfaces parsed from `web/src/api/types.ts` (`tests/ts_shapes.py`); errors, 501 stubs, CORS, cache reload |
-| `test_shared_data.py` | smoke over the real `shared/` files + 5 personas (skipped until those files exist) |
+| `test_api.py` | every endpoint via TestClient; responses validated against the interfaces parsed from `web/src/api/types.ts` (`tests/ts_shapes.py`); `AnswersIn` keys = TS `Answers` keys, unknown `trade` ignored, errors, 501 stubs, CORS, cache reload |
+| `test_shared_data.py` | smoke over the real `shared/` files + personas incl. ITI electrician / diploma mechanical trade checks (skipped until those files exist) |
 | `test_mysql.py` | opt-in, real MySQL 8 |
 
 Fixtures (`tests/fixtures/`) are a small self-contained taxonomy/courses/cities/demand set with deliberate bad

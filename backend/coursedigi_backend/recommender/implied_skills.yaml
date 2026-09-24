@@ -4,11 +4,13 @@
 #
 # Keep this CONSERVATIVE: an implied skill is never taught, so a wrong guess leaves a real gap.
 # Only add a skill that practically everyone with that answer has been taught and examined on.
-# The ITI trade is not asked, so no trade skills are implied - only what every ITI trade covers.
+# Trade skills are implied only from the ITI trade / diploma branch answer (`trade`), and only the core
+# of that trade's syllabus that every pass-out has practised and been examined on.
 #
 # Rule format:
 #   when:   answer -> list of values (any-of). Several keys = all must match.
-#           keys: qualification | subject | english | teaching | device
+#           keys: qualification | subject | trade | english | teaching | device
+#           (`trade` is only set for ITI / diploma, and only when it belongs to that qualification)
 #   skills: skill ids (ids missing from skills.yaml are ignored). Their prerequisites are implied too.
 version: 1
 rules:
@@ -61,3 +63,95 @@ rules:
     why: "CTET / STET examine child development and pedagogy."
     when: {teaching: [ctet, stet]}
     skills: [child_development]
+
+  # ---- ITI trades (NCVT/SCVT syllabus core)
+  - id: iti_electrician
+    why: "ITI Electrician / Wireman: house and industrial wiring and electrical safety are the core practicals."
+    when: {qualification: [iti], trade: [electrician, wireman]}
+    skills: [electrical_wiring, electrical_safety]
+
+  - id: iti_welder
+    why: "ITI Welder: gas and arc welding is the whole trade."
+    when: {qualification: [iti], trade: [welder]}
+    skills: [welding]
+
+  - id: iti_fitter
+    why: "ITI Fitter: bench fitting with measuring instruments (vernier, micrometer) is the core practical."
+    when: {qualification: [iti], trade: [fitter]}
+    skills: [fitting_benchwork, measuring_instruments]
+
+  - id: iti_turner_machinist
+    why: "ITI Turner / Machinist: lathe and milling machine work with measuring instruments."
+    when: {qualification: [iti], trade: [turner, machinist]}
+    skills: [machining, measuring_instruments]
+
+  - id: iti_mmv
+    why: "ITI Mechanic Motor Vehicle: servicing cars and light motor vehicles."
+    when: {qualification: [iti], trade: [mechanic_motor_vehicle]}
+    skills: [four_wheeler_service]
+
+  - id: iti_two_wheeler
+    why: "ITI Mechanic Two & Three Wheeler: servicing motorcycles and scooters."
+    when: {qualification: [iti], trade: [mechanic_two_wheeler]}
+    skills: [two_wheeler_service]
+
+  - id: iti_electronics
+    why: "ITI Electronics Mechanic: basic electronic components and circuits."
+    when: {qualification: [iti], trade: [electronics_mechanic]}
+    skills: [electronics_basics]
+
+  - id: iti_refrigeration_ac
+    why: "ITI Refrigeration & Air-conditioning Technician: fridge and AC installation and repair."
+    when: {qualification: [iti], trade: [refrigeration_ac]}
+    skills: [ac_refrigeration]
+
+  - id: iti_copa
+    why: "ITI COPA (Computer Operator & Programming Assistant): computer use, MS Word and Excel are examined."
+    when: {qualification: [iti], trade: [copa]}
+    skills: [computer_basics, ms_word, excel_basic]
+
+  - id: iti_plumber
+    why: "ITI Plumber: pipe fitting and plumbing is the whole trade."
+    when: {qualification: [iti], trade: [plumber]}
+    skills: [plumbing]
+
+  - id: iti_draughtsman
+    why: "ITI Draughtsman (Civil / Mechanical): engineering drawing is the whole trade."
+    when: {qualification: [iti], trade: [draughtsman_civil, draughtsman_mechanical]}
+    skills: [engineering_drawing]
+
+  - id: iti_sewing
+    why: "ITI Sewing Technology: tailoring on a sewing machine is the whole trade."
+    when: {qualification: [iti], trade: [sewing_technology]}
+    skills: [tailoring, sewing_machine_operation]
+
+  - id: iti_cosmetology
+    why: "ITI Cosmetology: basic beauty services (facial, threading, waxing)."
+    when: {qualification: [iti], trade: [cosmetology]}
+    skills: [beauty_basics]
+
+  # ---- diploma branches (polytechnic, 3 years)
+  - id: diploma_engineering_drawing
+    why: "Engineering Graphics / Drawing is a first-year subject in mechanical, civil and automobile diplomas."
+    when: {qualification: [diploma], trade: [mechanical, civil, automobile]}
+    skills: [engineering_drawing]
+
+  - id: diploma_electrical
+    why: "Diploma in electrical engineering: electrical safety is taught and examined in the workshop."
+    when: {qualification: [diploma], trade: [electrical]}
+    skills: [electrical_safety]
+
+  - id: diploma_electronics
+    why: "Diploma in electronics (ECE): electronic components and circuits."
+    when: {qualification: [diploma], trade: [electronics]}
+    skills: [electronics_basics]
+
+  - id: diploma_computer
+    why: "Diploma in computer / IT: computer use and the internet are everyday coursework."
+    when: {qualification: [diploma], trade: [computer_it]}
+    skills: [computer_basics, internet_email]
+
+  - id: diploma_pharmacy
+    why: "D.Pharm: dispensing medicines is the core of the course and the practical exam."
+    when: {qualification: [diploma], trade: [pharmacy]}
+    skills: [pharmacy_dispensing]

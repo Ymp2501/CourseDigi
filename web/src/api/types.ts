@@ -65,6 +65,17 @@ export interface SessionResult {
 
 export type Qualification = 'class12' | 'iti' | 'diploma' | 'graduate' | 'engineering' | 'postgraduate' | 'other';
 export type Subject = 'commerce' | 'arts' | 'science' | 'computer' | 'education' | 'other';
+/** ITI trades (asked when qualification = iti). Ids: shared/CONTRACT.md §2. */
+export type ItiTrade =
+  | 'electrician' | 'wireman' | 'fitter' | 'turner' | 'machinist' | 'welder'
+  | 'mechanic_motor_vehicle' | 'mechanic_diesel' | 'mechanic_two_wheeler' | 'electronics_mechanic'
+  | 'refrigeration_ac' | 'copa' | 'plumber' | 'carpenter' | 'draughtsman_civil' | 'draughtsman_mechanical'
+  | 'sewing_technology' | 'cosmetology' | 'other';
+/** Diploma branches (asked when qualification = diploma). */
+export type DiplomaBranch =
+  | 'mechanical' | 'civil' | 'electrical' | 'electronics' | 'computer_it' | 'automobile' | 'chemical'
+  | 'pharmacy' | 'textile' | 'other';
+export type Trade = ItiTrade | DiplomaBranch;
 export type TeachingQual = 'bed' | 'deled' | 'ctet' | 'stet' | 'none';
 export type EnglishLevel = 'low' | 'medium' | 'high';
 export type Device = 'phone' | 'shared_computer' | 'own_computer';
@@ -76,6 +87,8 @@ export type Interest = 'computers' | 'people' | 'numbers' | 'teaching' | 'field'
 export interface Answers {
   qualification?: Qualification;
   subject?: Subject;
+  /** ITI trade or diploma branch; only for qualification iti / diploma. */
+  trade?: Trade;
   teachingQuals?: TeachingQual[];
   skills?: string[];
   english?: EnglishLevel;

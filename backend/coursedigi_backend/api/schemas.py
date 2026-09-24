@@ -39,6 +39,9 @@ class AnswersIn(Camel):
 
     qualification: Optional[Qualification] = None
     subject: Optional[Subject] = None
+    # ITI trade / diploma branch (shared/CONTRACT.md §2). Free string on purpose: an unknown value
+    # (e.g. a trade added in a newer web build) is ignored by the recommender, not rejected.
+    trade: Optional[str] = None
     teaching_quals: Optional[list[TeachingQual]] = None
     skills: Optional[list[str]] = None
     english: Optional[EnglishLevel] = None

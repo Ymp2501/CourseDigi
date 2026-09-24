@@ -1,0 +1,219 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:45:03Z",
+ "city": "jaipur",
+ "role_hint": "accounts_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/accountant-jobs-in-jaipur?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/accountant-jobs-in-jaipur?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "1 - 20 of 279",
+   "postings": [
+    {
+     "title": "Accounts Officer",
+     "company": "DMart",
+     "location": "Jaipur, Kota, Baran",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Book Keeping",
+      "Tally",
+      "General Accounting",
+      "GST",
+      "Taxation",
+      "Hiring",
+      "Accounting"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-dmart-hiring-accounts-officer-baran-rajasthan-dmart-kota-baran-jaipur-0-to-5-years-240826029340",
+     "snippet": ""
+    },
+    {
+     "title": "Accounts Payable",
+     "company": "Genpact",
+     "location": "Jaipur, Jaisalmer, Jodhpur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "Commerce graduates are eligible",
+     "skills_listed": [
+      "Accounts Payable",
+      "GRN",
+      "Invoice Processing",
+      "P2P Cycle",
+      "Purchase Order",
+      "PO Creation"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-payable-genpact-jaipur-jaisalmer-jodhpur-0-to-2-years-310826004815",
+     "snippet": ""
+    },
+    {
+     "title": "Account Executive",
+     "company": "On Point Express",
+     "location": "Jaipur (Lal Kothi)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2-4.5 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Accounting",
+      "Tally",
+      "Profit and Loss Account",
+      "Excel",
+      "Ledger",
+      "Profit"
+     ],
+     "employment_type": "Walk-in",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-executive-on-point-express-jaipur-0-to-3-years-220926012307",
+     "snippet": ""
+    },
+    {
+     "title": "FEMALE ACCOUNTANT",
+     "company": "Bangur International",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "accounts receivable",
+      "tds",
+      "accounts payable",
+      "balance sheet",
+      "gst",
+      "general accounting",
+      "auditing"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-female-accountant-bangur-international-jaipur-0-to-2-years-270325503186",
+     "snippet": ""
+    },
+    {
+     "title": "Accountant",
+     "company": "Cyntexa",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "Bachelor's degree in Accounting, Finance, or equivalent",
+     "skills_listed": [
+      "Tally",
+      "Administration",
+      "TDS",
+      "Financial statements",
+      "Journal entries",
+      "Financial reporting",
+      "Financial analysis",
+      "Taxation"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-accountant-cyntexa-jaipur-0-to-2-years-060126501044",
+     "snippet": ""
+    },
+    {
+     "title": "Accountant",
+     "company": "Hira Service Station",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.8-3 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "TALLY DATA ENTRY",
+      "ROUTINE ACCOUNTANCY"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-accountant-hira-service-station-jaipur-0-to-5-years-210926912585",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Accountant Jobs In Jaipur - 279 Accountant Job Vacancies In Jaipur - Naukri.com",
+   "sourceURL": "https://www.naukri.com/accountant-jobs-in-jaipur?experience=0",
+   "url": "https://www.naukri.com/accountant-jobs-in-jaipur?experience=0",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d294-effe-7447-92aa-c14edf661656"
+  }
+ },
+ "checks": "6 postings extracted of '1-20 of 279' shown (extraction under-counts); all Jaipur; titles/companies plausible (DMart, Genpact, Cyntexa)"
+}

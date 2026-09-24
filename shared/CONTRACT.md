@@ -54,6 +54,7 @@ roles:
     min_qualification: class12   # class12 < iti = diploma < graduate = engineering < postgraduate ; 'other' = no minimum
     accepted_subjects: []        # optional hard filter, web Subject values: commerce|arts|science|computer|education|other
     preferred_subjects: []       # optional soft boost when the user's degree subject matches (same values)
+    preferred_trades: []         # optional soft boost when the user's ITI trade / diploma branch matches (ids below)
     min_training_hours: 40       # optional; shortest path the recommender treats as "job-ready"
     requires_teaching_qual: []   # optional; any-of list of bed|deled|ctet|stet
     english_min: medium          # low | medium | high
@@ -68,6 +69,17 @@ roles:
 ```
 Qualification order for eligibility: `other`/`class12` = 0, `iti` = 1, `diploma` = 1,
 `graduate` = 2, `engineering` = 2, `postgraduate` = 3.
+
+**Trade ids** (web `Answers.trade`, asked only when qualification is `iti` or `diploma`; used by
+`preferred_trades`, checked by `validate.py`):
+
+| Asked for | Ids |
+|---|---|
+| ITI trade | `electrician`, `wireman`, `fitter`, `turner`, `machinist`, `welder`, `mechanic_motor_vehicle`, `mechanic_diesel`, `mechanic_two_wheeler`, `electronics_mechanic`, `refrigeration_ac` (Refrigeration & AC technician), `copa` (Computer Operator & Programming Assistant), `plumber`, `carpenter`, `draughtsman_civil`, `draughtsman_mechanical`, `sewing_technology`, `cosmetology`, `other` |
+| Diploma branch | `mechanical`, `civil`, `electrical`, `electronics` (ECE), `computer_it`, `automobile`, `chemical`, `pharmacy` (D.Pharm), `textile`, `other` |
+
+`other` is a valid answer but must not appear in `preferred_trades`. A trade that does not belong to
+the user's qualification (e.g. `copa` with `diploma`) is ignored by the back end, never an error.
 
 ## 3. `curated/courses.yaml` (hand-verified) and `exports/courses.jsonl` (scraped)
 

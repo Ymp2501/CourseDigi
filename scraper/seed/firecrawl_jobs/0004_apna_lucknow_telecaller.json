@@ -1,0 +1,429 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:40:11Z",
+ "city": "lucknow",
+ "role_hint": "telecaller",
+ "query": null,
+ "page_url": "https://apna.co/jobs/title_telecaller-jobs-in-lucknow",
+ "request": {
+  "url": "https://apna.co/jobs/title_telecaller-jobs-in-lucknow",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "108 Verified Vacancies",
+   "postings": [
+    {
+     "title": "Telecaller",
+     "company": "Tiger Education Services",
+     "location": "LDA Colony, Lucknow",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹25,000",
+     "education_text": "",
+     "skills_listed": [
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecaller-355306014",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Livire Life Sciences Private Limited",
+     "location": "Transport Nagar, Lucknow",
+     "experience_text": "Min. 2 years",
+     "salary_text": "₹15,000 - ₹25,000",
+     "education_text": "",
+     "skills_listed": [
+      "Good (Intermediate / Advanced) English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecaller-434802174",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Raybell Elevators",
+     "location": "Vikas Nagar, Lucknow",
+     "experience_text": "Any experience",
+     "salary_text": "₹16,000 - ₹22,000",
+     "education_text": "",
+     "skills_listed": [
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecaller-89978177",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Shyam Jyoti Motors",
+     "location": "LDA Colony, Lucknow",
+     "experience_text": "Any experience",
+     "salary_text": "₹13,000 - ₹19,000",
+     "education_text": "",
+     "skills_listed": [
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecaller-96463825",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Vasco Maritime Career Institute Private Limited",
+     "location": "Gomti Nagar Vistar, Lucknow",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹15,000",
+     "education_text": "",
+     "skills_listed": [
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecaller-187395432",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Vp Capital Research Private Limited",
+     "location": "Rajaji Puram, Lucknow",
+     "experience_text": "Min. 2 years",
+     "salary_text": "₹10,000 - ₹15,000",
+     "education_text": "",
+     "skills_listed": [
+      "Good (Intermediate / Advanced) English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecaller-335188796",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Slabofy Infotech Private Limited",
+     "location": "Gomti Nagar, Lucknow",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹12,000",
+     "education_text": "",
+     "skills_listed": [
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecalling-executive-35844280",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Awadhpuri Infraheights",
+     "location": "Phase 2, Lucknow",
+     "experience_text": "Min. 1 year",
+     "salary_text": "₹8,000 - ₹10,000",
+     "education_text": "",
+     "skills_listed": [
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecaller-320595205",
+     "snippet": ""
+    },
+    {
+     "title": "Telecalling Executive",
+     "company": "Hari Shayam Wellness",
+     "location": "Rajaji Puram, Lucknow",
+     "experience_text": "Min. 1 year",
+     "salary_text": "₹12,000 - ₹30,000",
+     "education_text": "",
+     "skills_listed": [
+      "Basic English"
+     ],
+     "employment_type": "Part Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecalling-executive-148938137",
+     "snippet": ""
+    },
+    {
+     "title": "Telecalling Executive",
+     "company": "M/S Ci Machinery",
+     "location": "Transport Nagar, Lucknow",
+     "experience_text": "Min. 2 years",
+     "salary_text": "₹20,000 - ₹25,000",
+     "education_text": "",
+     "skills_listed": [
+      "Good (Intermediate / Advanced) English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecalling-executive-80102032",
+     "snippet": ""
+    },
+    {
+     "title": "Telecalling Executive",
+     "company": "Future Energy Solutions",
+     "location": "Hazratganj, Lucknow",
+     "experience_text": "Any experience",
+     "salary_text": "₹15,000 - ₹17,000",
+     "education_text": "",
+     "skills_listed": [
+      "Good (Intermediate / Advanced) English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecalling-executive-53638372",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller Cum Computer Operator",
+     "company": "M/s K.R. Pharma",
+     "location": "Alambagh, Lucknow",
+     "experience_text": "Min. 6 months",
+     "salary_text": "₹10,000 - ₹15,000",
+     "education_text": "",
+     "skills_listed": [
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecaller-cum-computer-operator-505564552",
+     "snippet": ""
+    },
+    {
+     "title": "Telecalling Executive",
+     "company": "M/s Narayana Business Solutions",
+     "location": "Chandralok, Lucknow",
+     "experience_text": "Any experience",
+     "salary_text": "₹9,000 - ₹15,000",
+     "education_text": "",
+     "skills_listed": [
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecalling-executive-145010824",
+     "snippet": ""
+    },
+    {
+     "title": "Telecalling Executive",
+     "company": "Govisatrip Private Limited",
+     "location": "Hazratganj, Lucknow",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹15,000",
+     "education_text": "",
+     "skills_listed": [
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecalling-executive-598304717",
+     "snippet": ""
+    },
+    {
+     "title": "Telecalling Executive",
+     "company": "Ibex Technology",
+     "location": "Gomti Nagar, Lucknow",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹13,000",
+     "education_text": "",
+     "skills_listed": [
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/telecalling-executive-790443572",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Swiggy",
+     "location": "Tagore Town, Prayagraj/Allahabad",
+     "experience_text": "Any experience",
+     "salary_text": "₹8,000 - ₹12,000",
+     "education_text": "",
+     "skills_listed": [
+      "Basic English"
+     ],
+     "employment_type": "Part Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/prayagraj-allahabad/telecaller-431472784",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Instamart",
+     "location": "Dhoomanganj, Prayagraj/Allahabad",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹12,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/prayagraj-allahabad/telecaller-662879643",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Blinkit Private Limited",
+     "location": "Dhoomanganj, Prayagraj/Allahabad",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹12,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/prayagraj-allahabad/telecaller-970527958",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Blinkit Private Limited",
+     "location": "Dhoomanganj, Prayagraj/Allahabad",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹12,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/prayagraj-allahabad/telecaller-532393697",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Blinkit Private Limited",
+     "location": "Dhoomanganj, Prayagraj/Allahabad",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹12,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/prayagraj-allahabad/telecaller-837896780",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Blinkit Private Limited",
+     "location": "Dhoomanganj, Prayagraj/Allahabad",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹12,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/prayagraj-allahabad/telecaller-979020223",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Blinkit Private Limited",
+     "location": "Dhoomanganj, Prayagraj/Allahabad",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹12,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/prayagraj-allahabad/telecaller-403991359",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Telecaller Jobs In Lucknow - 108+ Vacancies in September 2026  | apna.co",
+   "sourceURL": "https://apna.co/jobs/title_telecaller-jobs-in-lucknow",
+   "url": "https://apna.co/jobs/telecaller-jobs-in-lucknow",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d28f-db90-77f0-986b-e2c110107584"
+  }
+ },
+ "checks": "22 postings; 15 Lucknow + 7 Prayagraj (page pads with nearby-city jobs; importer must filter by location); companies plausible; no posted dates on page"
+}

@@ -20,10 +20,21 @@ ENGLISH_RANK = {"low": 0, "medium": 1, "high": 2}
 DEVICE_RANK = {"phone": 0, "shared_computer": 1, "own_computer": 2}
 # lower = better; unknown recognition is treated as "completion"
 RECOGNITION_RANK = {"government": 0, "industry": 1, "university": 2, "completion": 3}
+# web `Trade` values (shared/CONTRACT.md §2), asked only for ITI / diploma. "other" is a valid answer.
+ITI_TRADES = frozenset({
+    "electrician", "wireman", "fitter", "turner", "machinist", "welder", "mechanic_motor_vehicle", "mechanic_diesel",
+    "mechanic_two_wheeler", "electronics_mechanic", "refrigeration_ac", "copa", "plumber", "carpenter",
+    "draughtsman_civil", "draughtsman_mechanical", "sewing_technology", "cosmetology",
+})
+DIPLOMA_BRANCHES = frozenset({
+    "mechanical", "civil", "electrical", "electronics", "computer_it", "automobile", "chemical", "pharmacy", "textile",
+})
+TRADES_BY_QUALIFICATION = {"iti": ITI_TRADES | {"other"}, "diploma": DIPLOMA_BRANCHES | {"other"}}
+TRADES = ITI_TRADES | DIPLOMA_BRANCHES  # usable in roles.yaml preferred_trades
 
 
 IMPLIED_FILE = Path(__file__).resolve().parent / "implied_skills.yaml"
-RULE_KEYS = {"qualification", "subject", "english", "teaching", "device"}
+RULE_KEYS = {"qualification", "subject", "trade", "english", "teaching", "device"}
 
 
 @dataclass(frozen=True)
@@ -107,6 +118,9 @@ class RecConfig:
                             "electrical_electronics", "mechanical_manufacturing", "automotive"],
         }
     )
+    # Boost when the role suits the user's ITI trade / diploma branch (roles.yaml preferred_trades).
+    # Larger than w_subject: a trade is more specific than a degree subject.
+    w_trade: float = 0.25
     # ---- course choice: coverage per effort (see RECOMMENDER.md §5)
     min_effort_hours: float = 10  # courses shorter than this count as this long
     extra_skill_weight: float = 0.8  # demand-added skills vs required skills (1.0)

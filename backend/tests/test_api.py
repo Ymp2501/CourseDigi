@@ -202,3 +202,22 @@ def test_course_titles(client):
         {"id": "incomplete_curated", "title": {"hi": "घंटे पता नहीं", "en": "Hours unknown"}},  # not recommendable, still titled
     ]
     assert client.get("/courses").json() == []
+
+
+def test_answers_schema_matches_web_answers_type():
+    """Hybrid web mode posts the web `Answers` object as-is, so every key (incl. `trade`) must be accepted."""
+    from coursedigi_backend.api.schemas import AnswersIn
+
+    assert {f.alias or n for n, f in AnswersIn.model_fields.items()} == TS.keys("Answers")
+
+
+def test_roadmap_preview_trade(client):
+    a = base_answers(qualification="iti", english="low")
+    r = client.post("/roadmap/preview", json={"answers": {**a, "trade": "electrician"}})
+    assert r.status_code == 200
+    assert "ITI electrician" in r.json()["roles"][0]["reason"]["en"]
+    # unknown / mismatched trade values are ignored, not rejected
+    plain = client.post("/roadmap/preview", json={"answers": a}).json()
+    for bad in ("astronaut", "mechanical", ""):
+        r = client.post("/roadmap/preview", json={"answers": {**a, "trade": bad}})
+        assert r.status_code == 200 and r.json() == plain

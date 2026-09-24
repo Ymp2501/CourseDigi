@@ -58,6 +58,10 @@ four-pill band, header + full-screen menu) comes from Lumora. These are the plac
 - The degree-subject question is asked only for **Graduate** and **Postgraduate**. Engineering already
   implies the subject; Class 12 / ITI / Diploma have no degree subject. "Teaching qualifications" is asked
   only when that subject is Education.
+- The **trade / branch** question is asked only for **ITI** (list of ITI trades) and **Diploma** (list of
+  branches), straight after the qualification. It has "Something else", no free-text box: a typed trade could
+  not be matched to jobs anyway. Only a few options carry a second line (e.g. COPA spelled out); the rest are
+  short enough to read at a glance.
 - Minimum age 14, maximum 80 for the year of birth; under 18 = parent consent (year-only, see README).
 - Content in mock fixtures (role names, course titles, reasons) is bilingual `{hi, en}` data rather than
   locale-file strings, because in production it comes from the back end.

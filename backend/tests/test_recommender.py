@@ -358,7 +358,7 @@ def test_effort_prefers_short_relevant_course_over_long_lower_level(snap):
         cost_inr=0, total_hours=6, languages=("hi",), device="phone", skills=("cyber_safety",), recognition="completion", level=1,
     )
     s2 = replace(snap, courses={**{k: v for k, v in snap.courses.items() if "cyber_safety" not in v.skills}, long_low.id: long_low, short.id: short})
-    a = Answers.from_web(base_answers(qualification="iti", english="low", device="phone", skills=["electrical_wiring"]))
+    a = Answers.from_web(base_answers(qualification="iti", english="low", skills=["electrical_wiring"]))
     plan = plan_path(s2, ["cyber_safety"], {"electrical_wiring"}, a, CFG)
     assert [c.id for c in plan.courses] == ["zz_short_safety"]
     # without the effort model (old behaviour: recognition first) the long course would win
@@ -403,3 +403,91 @@ def test_readiness_topup(snap):
     assert step_ids(recommend(replace(s2, roles=roles), a, "qa_tester", cfg)) == ["testing_free_intro"]
     # nothing learned on the path (all required skills held) -> no top-up
     assert recommend(s2, {**a, "skills": ["testing_basics"]}, "qa_tester", cfg)["steps"] == []
+
+
+# ------------------------------------------------------------------ ITI trade / diploma branch
+
+
+def test_trade_kept_only_for_its_qualification():
+    assert Answers.from_web(base_answers(qualification="iti", trade="electrician")).trade == "electrician"
+    assert Answers.from_web(base_answers(qualification="diploma", trade="mechanical")).trade == "mechanical"
+    assert Answers.from_web(base_answers(qualification="iti", trade="other")).trade == "other"
+    # stale / wrong / unknown values are ignored, never an error
+    assert Answers.from_web(base_answers(qualification="graduate", trade="electrician")).trade is None
+    assert Answers.from_web(base_answers(qualification="diploma", trade="copa")).trade is None  # ITI-only trade
+    assert Answers.from_web(base_answers(qualification="iti", trade="astronaut")).trade is None
+    assert Answers.from_web(base_answers(qualification="iti", trade=["electrician"])).trade is None
+
+
+def test_trade_boost_reason_and_no_overqualification(snap):
+    base = base_answers(qualification="iti", english="low")
+    without = recommend(snap, base)
+    with_trade = recommend(snap, {**base, "trade": "electrician"})
+    solar = next(r for r in with_trade["roles"] if r["roleId"] == "solar_technician")
+    assert "It uses your ITI electrician training." in solar["reason"]["en"]
+    assert "ITI इलेक्ट्रीशियन की ट्रेनिंग" in solar["reason"]["hi"]
+    assert roles_of(with_trade)[0] == "solar_technician"
+    assert not any("ITI" in r["reason"]["en"] for r in without["roles"])
+    # only roles listing the trade get the reason
+    assert all("training." not in r["reason"]["en"] for r in with_trade["roles"] if r["roleId"] != "solar_technician")
+    # an ITI trade that no role lists / "other" changes nothing
+    assert roles_of(recommend(snap, {**base, "trade": "other"})) == roles_of(without)
+    # a diploma branch works the same way, with diploma wording
+    dip = recommend(snap, base_answers(qualification="diploma", english="low", trade="electrical"))
+    solar_d = next(r for r in dip["roles"] if r["roleId"] == "solar_technician")
+    assert "It uses your electrical diploma." in solar_d["reason"]["en"] and "इलेक्ट्रिकल डिप्लोमा" in solar_d["reason"]["hi"]
+
+
+def test_trade_score_terms(snap):
+    from coursedigi_backend.recommender.engine import area_for, evaluate_roles
+
+    def score(cfg, **over):
+        a = Answers.from_web(base_answers(qualification="iti", english="low", **over))
+        evals = evaluate_roles(snap, a, held_skills(snap, a, cfg), area_for(snap, a), cfg)
+        return {e.role.id: e for e in evals}
+
+    no_implied = RecConfig(implied_rules=())  # isolate the score terms from trade-implied skills
+    plain = score(no_implied)
+    matched = score(no_implied, trade="electrician")
+    assert matched["solar_technician"].trade == "electrician" and plain["solar_technician"].trade is None
+    # boost = w_trade; the role's min is iti, so no overqualification penalty either way
+    assert matched["solar_technician"].score == pytest.approx(plain["solar_technician"].score + no_implied.w_trade)
+    # overqualification penalty is lifted for a matching role above its minimum (diploma vs class12 role)
+    from dataclasses import replace
+
+    cfg0 = replace(no_implied, w_trade=0.0)
+    de_plain = score(cfg0)["data_entry"]
+    snap_roles = dict(snap.roles)
+    snap_roles["data_entry"] = replace(snap_roles["data_entry"], preferred_trades=("copa",))
+    s2 = replace(snap, roles=snap_roles)
+    a = Answers.from_web(base_answers(qualification="iti", english="low", trade="copa"))
+    de = {e.role.id: e for e in evaluate_roles(s2, a, held_skills(s2, a, cfg0), area_for(s2, a), cfg0)}["data_entry"]
+    assert de.trade == "copa"
+    assert de.score == pytest.approx(de_plain.score + cfg0.overqualification_penalty)
+    # configurable weight
+    assert CFG.w_trade == 0.25 and CFG.w_trade > CFG.w_subject
+
+
+def test_trade_implied_skills(snap):
+    from coursedigi_backend.recommender.engine import implied_skills
+
+    iti = implied_skills(snap, Answers.from_web(base_answers(qualification="iti", english="low", trade="electrician")), CFG)
+    assert "electrical_wiring" in iti  # (electrical_safety is not in the test taxonomy -> ignored)
+    copa = implied_skills(snap, Answers.from_web(base_answers(qualification="iti", english="low", trade="copa")), CFG)
+    assert {"computer_basics", "excel_basic"} <= copa
+    dip = implied_skills(snap, Answers.from_web(base_answers(qualification="diploma", english="low", trade="computer_it")), CFG)
+    assert {"computer_basics", "internet_email"} <= dip
+    # a stale trade (qualification changed) implies nothing
+    assert "electrical_wiring" not in implied_skills(snap, Answers.from_web(base_answers(qualification="graduate", english="low", trade="electrician")), CFG)
+    # rule files may use `trade` as a condition key
+    from coursedigi_backend.recommender.config import parse_implied_rules
+
+    cfg = RecConfig(implied_rules=parse_implied_rules({"rules": [{"id": "t", "when": {"trade": ["welder"]}, "skills": ["sales_talk"]}]}))
+    assert implied_skills(snap, Answers.from_web(base_answers(qualification="iti", trade="welder")), cfg) == {"sales_talk"}
+
+
+def test_default_rules_trade_values_are_known():
+    from coursedigi_backend.recommender.config import TRADES, load_implied_rules
+
+    used = {v for r in load_implied_rules() for k, vals in r.when if k == "trade" for v in vals}
+    assert used and used <= TRADES
