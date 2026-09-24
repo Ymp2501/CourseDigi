@@ -1,4 +1,4 @@
-// Tiny i18n: nested JSON -> flat keys, t('a.b', { name }) with {name} interpolation.
+// Tiny i18n: nested JSON -> flat dotted keys; t(key, vars) with {name} interpolation.
 // Hindi is bundled (default language). Other languages are lazy-loaded on first switch.
 // To add a language: add locales/xx.json (same keys), a loader below, and a label in LANG_LABELS.
 import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from 'react';
@@ -58,6 +58,8 @@ interface I18nValue {
   pick(b: Bilingual): string;
   /** Indian number formatting: 1,00,000 (Latin digits in both languages — more familiar for money). */
   num(n: number): string;
+  /** Short date in the current language, e.g. 24/9/2026. */
+  date(iso: string): string;
 }
 
 const I18nContext = createContext<I18nValue | null>(null);
@@ -80,6 +82,7 @@ export function I18nProvider({ initial, children }: { initial: Lang; children: R
       t: (key, vars) => translate(lang, key, vars),
       pick: (b) => b[lang] ?? b.hi,
       num: (n) => nf.format(n),
+      date: (iso) => new Date(iso).toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN'),
     };
   }, [lang, setLang]);
 

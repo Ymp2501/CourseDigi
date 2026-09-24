@@ -17,6 +17,8 @@ export function AnswerSummary({ answers, returnTo }: { answers: Answers; returnT
   const format = (q: Question): string => {
     const v = answers[q.id];
     if (v === undefined) return t('common.notAnswered');
+    const needsNames = q.kind === 'city' || (q.kind === 'skills' && Array.isArray(v) && v.length > 0);
+    if (needsNames && !extra.data && extra.status === 'loading') return t('common.loading');
     if (q.kind === 'city') {
       const c = extra.data?.[1];
       return c ? `${pick(c.name)}, ${pick(c.state)}` : String(v);

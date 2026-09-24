@@ -97,7 +97,7 @@ export function matchRoles(a: Answers): RoleMatch[] {
   const eng = ENGLISH_RANK[a.english];
   const city = findCity(a.cityId);
   const tier = String(city?.tier ?? 2);
-  const interests = new Set(a.interests ?? []);
+  const interests = new Set<string>(a.interests ?? []);
   const tq = a.teachingQuals ?? [];
 
   return ROLES.filter((r) => rank >= r.minQualification && eng >= ENGLISH_RANK[r.englishMin] - 1)
@@ -160,7 +160,9 @@ function planCourses(role: RoleDef, need: string[], have: Set<string>, a: Answer
       (lowEnglish && !c.languages.includes('hi') ? 50 : 0) -
       RECOGNITION_BONUS[c.recognition] +
       c.totalHours / 20 -
-      c.skills.filter((s) => need.includes(s) && !covered.has(s)).length * 8;
+      c.skills.filter((s) => need.includes(s) && !covered.has(s)).length * 8 +
+      // Avoid off-topic courses (e.g. a sales course just for "talking to customers" in an IT role).
+      c.skills.filter((s) => !role.requiredSkills.includes(s)).length * 3;
     choose(candidates.reduce((best, c) => (score(c) < score(best) ? c : best)));
   }
 

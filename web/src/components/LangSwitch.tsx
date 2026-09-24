@@ -20,7 +20,7 @@ export function LangSwitch() {
     }
   };
   return (
-    <button type="button" className="ctrl" onClick={onClick} aria-busy={busy || undefined} aria-label={t('header.switchLang')}>
+    <button type="button" lang={next} className="ctrl" onClick={onClick} aria-busy={busy || undefined} aria-label={t('header.switchLang')}>
       <Globe />
       <span lang={next}>{next === 'en' ? 'English' : 'हिन्दी'}</span>
     </button>

@@ -1,0 +1,433 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "continue": "Continue",
+    "dismiss": "Dismiss this message",
+    "edit": "Change",
+    "editThis": "Change: {what}",
+    "goBack": "Go back",
+    "goHome": "Home page",
+    "loading": "Loading…",
+    "newTab": "(opens in a new tab)",
+    "next": "Next",
+    "no": "No",
+    "none": "None",
+    "notAnswered": "Not answered",
+    "reload": "Reload the page",
+    "retry": "Try again",
+    "save": "Save",
+    "saving": "Saving…",
+    "skip": "Skip",
+    "skipToContent": "Skip to main content",
+    "startAgain": "Start again",
+    "wait": "Please wait…",
+    "yes": "Yes"
+  },
+  "header": {
+    "home": "CourseDigi home page",
+    "menu": "Menu",
+    "switchLang": "भाषा बदलकर हिन्दी करें",
+    "langFailed": "Couldn't change the language. Check your internet and try again."
+  },
+  "menu": {
+    "navLabel": "Main menu",
+    "home": "Home",
+    "getStarted": "Get started",
+    "login": "Log in",
+    "logout": "Log out",
+    "roadmap": "My roadmap",
+    "progress": "My progress",
+    "settings": "My account and data",
+    "privacy": "How we look after your data",
+    "loggedOut": "You have logged out."
+  },
+  "footer": {
+    "tagline": "Your personal course roadmap, based on the jobs in your city.",
+    "education": "Education help",
+    "note": "Most courses are free. We never sell your information."
+  },
+  "offline": {
+    "title": "You're offline.",
+    "body": "What you've filled in stays on this page. Try again when you have network."
+  },
+  "guest": {
+    "title": "Guest mode:",
+    "body": "your progress won't be saved until your parent approves.",
+    "link": "Check approval"
+  },
+  "demo": {
+    "label": "Demo:",
+    "otp": "This is a test version — no SMS or email is sent. Enter the code 123456.",
+    "consent": "In the real app, your parent gets a message on their phone. For testing, the button below plays the parent's part.",
+    "approve": "Demo: simulate parent approval"
+  },
+  "state": {
+    "loading": { "title": "Loading…", "body": "Just a few seconds. It can take a little longer on a slow network." },
+    "empty": { "title": "Nothing here yet", "body": "Use the button below to continue." },
+    "error": { "title": "Something went wrong", "body": "The problem is on our side. Please try again in a little while." },
+    "offline": { "title": "Couldn't connect to the internet", "body": "Check your mobile data or Wi-Fi and try again." },
+    "crash": { "title": "This page couldn't open", "body": "The network may have been slow. Try reloading the page." }
+  },
+  "errors": {
+    "offline": "No internet. Check your network and try again.",
+    "timeout": "The network is very slow and we got no reply. Please try again.",
+    "server": "Something went wrong on our side. Please try again in a little while.",
+    "unauthorized": "You've been logged out. Please log in again.",
+    "not_found": "We couldn't find this information.",
+    "invalid_otp": "That code isn't right.",
+    "otp_expired": "The code has expired. Please start again.",
+    "validation": "Some information doesn't look right. Please check it once more.",
+    "guest_mode": "This can only be saved after your parent approves."
+  },
+  "lang": { "hi": "Hindi", "en": "English" },
+  "landing": {
+    "eyebrow": "For people looking for work",
+    "title": "The right courses for the jobs your city is hiring for — mostly free.",
+    "lead": "Answer a few simple questions. We'll show which jobs you can realistically get, and which courses to take, in what order.",
+    "cta": "Get started",
+    "login": "Log in",
+    "myRoadmap": "See my roadmap",
+    "howTitle": "How it works",
+    "step": { "answer": "Answer questions", "roadmap": "Get your roadmap", "learn": "Learn", "job": "Get a job" },
+    "whyTitle": "Why CourseDigi",
+    "stat": {
+      "free": { "big": "₹0", "text": "Free courses first. A paid course only if it's really worth it and fits your budget." },
+      "lang": { "big": "2 languages", "text": "Hindi and English — switch any time." },
+      "phone": { "big": "5 minutes", "text": "Finish the questions on your phone. Works on low data too." }
+    }
+  },
+  "entry": {
+    "eyebrow": "First question",
+    "title": "Are you looking for a job in the next 12 months?",
+    "help": "Choose your answer so we can show you the right information.",
+    "yes": "Yes, I want a job",
+    "no": "No, I'm still studying",
+    "haveAccount": "Already have an account?"
+  },
+  "education": {
+    "title": "Help with studies is coming soon",
+    "lead": "Right now CourseDigi is for people looking for work. We'll add study guidance later. Until then, these government websites may help:",
+    "linksTitle": "Useful websites",
+    "link": {
+      "swayam": { "name": "SWAYAM", "desc": "Free online courses from college and university teachers." },
+      "ncs": { "name": "National Career Service (NCS)", "desc": "The government job portal — jobs and career advice." },
+      "sid": { "name": "Skill India Digital", "desc": "Skill courses and government certificates." },
+      "nsp": { "name": "National Scholarship Portal", "desc": "Apply for government scholarships." }
+    },
+    "changedMind": "If you're also looking for work, you can make your roadmap now.",
+    "startAnyway": "Make my job roadmap"
+  },
+  "auth": {
+    "step": "Step {n} of {total}",
+    "signup": { "title": "Create your account" },
+    "login": { "title": "Log in", "new": "New here?" },
+    "required": { "title": "Please log in first", "body": "Log in or create an account to see this page." },
+    "welcomeBack": "Welcome back!",
+    "noAccount": "We didn't find an account for this number/email. Let's create one.",
+    "contact": {
+      "lead": "We'll send you a code (OTP) to check that the number or email is really yours.",
+      "kindLegend": "How should we reach you?",
+      "phone": "Mobile number",
+      "email": "Email",
+      "phoneLabel": "Your mobile number",
+      "phoneHint": "10 digits, like 98765 43210",
+      "emailLabel": "Your email",
+      "emailHint": "Like name@gmail.com",
+      "badPhone": "Enter a valid 10-digit mobile number. It starts with 6, 7, 8 or 9.",
+      "badEmail": "Enter a valid email, like name@gmail.com",
+      "send": "Send code (OTP)"
+    },
+    "otp": {
+      "title": "Enter the code",
+      "lead": "We sent a 6-digit code to {contact}.",
+      "whatIs": "An OTP is a code that works only once. Don't share it with anyone.",
+      "label": "6-digit code (OTP)",
+      "hint": "Type the code from the SMS or email.",
+      "verify": "Check code",
+      "badFormat": "The code should have 6 digits.",
+      "wrong": "That code isn't right. Check it and try again.",
+      "wait": "You can ask for a new code in {s} seconds.",
+      "resend": "Send a new code",
+      "resent": "We sent a new code.",
+      "change": "Change number/email",
+      "noContact": "Please enter your number or email first",
+      "noContactBody": "The page may have reloaded. Please start again — it only takes a minute."
+    },
+    "birth": {
+      "title": "What year were you born?",
+      "lead": "We only need the year, not the full date. If you're under 18, we'll ask a parent to approve.",
+      "label": "Year of birth",
+      "hint": "4 digits, like 2004",
+      "badFormat": "Write the year in 4 digits, like 2004.",
+      "tooYoung": "CourseDigi is for people aged {age} and above.",
+      "tooOld": "Please check the year once more."
+    }
+  },
+  "privacy": {
+    "title": "Your information — in plain words",
+    "lead": "Please read what we keep and why, before creating your account.",
+    "what": { "title": "What we keep", "body": "Your mobile number or email, your year of birth, your answers (studies, skills, city and so on), and how far you've got in each course. We don't ask for your name, address or Aadhaar." },
+    "why": { "title": "Why we keep it", "body": "To suggest the right jobs and courses for you, to remember your progress, and to learn which courses really lead to jobs." },
+    "who": { "title": "Who sees it", "body": "Only you and the small CourseDigi team. We never sell or give your information to companies. For research we only use numbers that can't identify you." },
+    "delete": { "title": "How to delete it", "body": "On the \"My account and data\" page you can see everything we hold and delete your whole account for good with one button." },
+    "minor": { "title": "Under 18?", "body": "In the next step we'll ask for your parent's phone number. Until they approve, you can look around, but your progress won't be saved." },
+    "agree": "I agree — create my account"
+  },
+  "consent": {
+    "eyebrow": "Parent approval",
+    "ask": {
+      "title": "Enter your parent's phone number",
+      "lead": "You're under 18, so the law says we need approval from a parent or guardian. We'll send them a message.",
+      "skip": "Don't have the number right now? You can answer the questions and see your roadmap in guest mode."
+    },
+    "phoneLabel": "Parent's / guardian's mobile number",
+    "sameNumber": "This is your own number. Please enter your parent's or guardian's number.",
+    "send": "Send approval message",
+    "declined": "Your parent did not approve. You can talk to them and send it again, or enter another guardian's number.",
+    "waiting": {
+      "title": "Waiting for your parent's approval",
+      "body": "We sent a message to {phone}. Ask them to open it and approve.",
+      "auto": "This page keeps checking by itself. You can also press the button below to check now."
+    },
+    "checkNow": "Check now",
+    "stillWaiting": "Not approved yet.",
+    "changeNumber": "Change number",
+    "meanwhile": { "title": "What can I do meanwhile?", "body": "You can answer the questions and see your roadmap. Your answers will be saved as soon as approval comes." },
+    "continueGuest": "Continue in guest mode",
+    "approvedFlash": "Approved! Your progress will now be saved.",
+    "approved": { "title": "Approved!", "body": "Your parent has approved. Your progress will now be saved." },
+    "notNeeded": { "title": "No approval needed", "body": "You're 18 or older, so parent approval isn't needed." },
+    "status": {
+      "not_needed": "Not needed (18+)",
+      "required": "Needed — not sent yet",
+      "pending": "Waiting",
+      "approved": "Approved",
+      "declined": "Not approved"
+    }
+  },
+  "onboarding": {
+    "progress": "Question {n} of {total}",
+    "pickOne": "Please choose one answer.",
+    "pickAtLeastOne": "Choose at least one. If you have none, choose \"None of these\".",
+    "seeRoadmap": "Show my roadmap",
+    "saveReturn": "Save and go back",
+    "guestNote": "Guest mode: your answers are only on this phone for now. They'll be saved once approved.",
+    "unknown": "We couldn't find this question. Let's go to the next one.",
+    "notApplicable": "This question isn't for you",
+    "notApplicableBody": "Based on your earlier answers, this question isn't needed."
+  },
+  "q": {
+    "qualification": {
+      "title": "What is the highest level you have studied to?",
+      "help": "Choose the one you have completed.",
+      "short": "Studies",
+      "opt": { "class12": "Class 12 pass", "iti": "ITI", "diploma": "Diploma", "graduate": "Graduate (BA, BCom, BSc etc.)", "engineering": "Engineering (BTech/BE)", "postgraduate": "Postgraduate (MA, MCom, MSc etc.)", "other": "Other / below Class 12" }
+    },
+    "subject": {
+      "title": "What subject is your degree in?",
+      "help": "Choose the main subject.",
+      "short": "Degree subject",
+      "opt": { "commerce": "Commerce", "arts": "Arts", "science": "Science", "computer": "Computer-related (BCA etc.)", "education": "Education", "other": "Other" }
+    },
+    "teachingQuals": {
+      "title": "Which teaching qualifications do you already have?",
+      "help": "Choose all that you have.",
+      "short": "Teaching qualifications",
+      "opt": { "bed": "B.Ed", "deled": "D.El.Ed", "ctet": "CTET passed", "stet": "State TET passed", "none": "None of these" }
+    },
+    "skills": {
+      "title": "Which of these can you already do?",
+      "help": "Tick everything you know. If none, that's fine — just continue.",
+      "short": "Your skills"
+    },
+    "english": {
+      "title": "How comfortable are you with English?",
+      "help": "Be honest — this helps us pick courses in the right language.",
+      "short": "English",
+      "opt": { "low": "A little", "medium": "Okay", "high": "Good" },
+      "desc": {
+        "low": "I can read some, but speaking is hard.",
+        "medium": "I can have a simple conversation and write short messages.",
+        "high": "I can talk comfortably in English on the phone or in a meeting."
+      }
+    },
+    "device": {
+      "title": "What do you have for studying?",
+      "help": "This helps us pick courses you can actually do.",
+      "short": "Device",
+      "opt": { "phone": "Smartphone only", "shared_computer": "A computer sometimes (shared at home / cyber café)", "own_computer": "My own computer or laptop" }
+    },
+    "cityId": {
+      "title": "Which city do you live in?",
+      "help": "We'll base our advice on jobs in your city.",
+      "short": "City"
+    },
+    "relocation": {
+      "title": "How far would you move for a job?",
+      "help": "There's no right answer — choose what works for you.",
+      "short": "Willing to move",
+      "opt": { "city": "Only my city", "state": "Anywhere in my state", "india": "Anywhere in India" }
+    },
+    "hours": {
+      "title": "How many hours a week can you give to studying?",
+      "help": "Less time is fine too — courses will just take more weeks.",
+      "short": "Time per week",
+      "opt": { "lt5": "Under 5 hours", "5to10": "5 to 10 hours", "10to20": "10 to 20 hours", "20plus": "More than 20 hours" }
+    },
+    "budget": {
+      "title": "How much can you spend on courses in total over the next 6 months?",
+      "help": "₹0 is completely fine — most good courses are free.",
+      "short": "Budget (6 months)",
+      "opt": { "0": "₹0 — free courses only", "1000": "Up to ₹1,000", "5000": "Up to ₹5,000", "more": "More than ₹5,000" }
+    },
+    "interests": {
+      "title": "What kind of work do you like?",
+      "help": "Choose as many as you like. Not sure? Press \"Skip\".",
+      "short": "Work you like",
+      "opt": { "computers": "Working on computers", "people": "Talking to people", "numbers": "Accounts / numbers", "teaching": "Teaching", "field": "Moving around (field work)" }
+    }
+  },
+  "city": {
+    "label": "Type your city's name",
+    "hint": "Type in Hindi or English, like \"Jaipur\" or \"जयपुर\", then choose from the list.",
+    "listLabel": "Matching cities",
+    "searching": "Searching…",
+    "found": "{n} cities found. Use the arrow keys or tap to choose.",
+    "none": "No city found. Check the spelling or type the nearest big city.",
+    "chosen": "Chosen: {city}",
+    "selected": "Your city:",
+    "required": "Choose your city from the list."
+  },
+  "roadmap": {
+    "eyebrow": "Your roadmap",
+    "title": "Your path to a job",
+    "loading": "Preparing your roadmap…",
+    "updating": "Updating…",
+    "summary": "{n} courses for {role} — about {weeks} weeks at {hours} hours a week. Total cost: ₹{cost}.",
+    "summaryNoCourses": "You already have the skills needed for {role}.",
+    "rolesTitle": "Jobs you can aim for",
+    "rolesHelp": "Tap a job to see its path below.",
+    "moreRoles": "Show {n} more jobs",
+    "stretch": "Needs a bit more English",
+    "gapTitle": "{role}: your skills",
+    "have": "You already have",
+    "haveNone": "None yet — that's fine, everything can be learned.",
+    "need": "To learn",
+    "needNone": "You have everything! You can start applying now.",
+    "pathTitle": "Take the courses in this order",
+    "pathHelp": "Times are based on your {hours} hours a week. Do the top course first.",
+    "stepN": "Step {n}",
+    "courseFacts": "Course facts",
+    "free": "FREE",
+    "weeksOne": "{n} week",
+    "weeksMany": "{n} weeks",
+    "device": { "phone": "Works on a phone", "computer": "Needs a computer" },
+    "certificate": "Certificate",
+    "recognition": { "government": "Government recognised", "industry": "Known to employers", "university": "University", "completion": "Proof of completion" },
+    "costNote": "About the cost",
+    "after": "Do this after",
+    "whyPaid": "Why this paid course?",
+    "freeOption": "Free option:",
+    "open": "Open {provider} website",
+    "noCourses": { "title": "No courses needed", "body": "You have the skills this job needs. Start applying!" },
+    "noRoles": { "title": "No job matched yet", "body": "We couldn't match a job to your answers yet. Check your studies or English answer — or come back after finishing Class 12." },
+    "incomplete": { "title": "A few questions are left", "body": "Answer the remaining questions to see your roadmap." },
+    "editAnswers": "Change answers",
+    "trackTitle": "Started a course?",
+    "trackBody": "Note your progress on each course. It helps us learn which courses really work.",
+    "trackCta": "Start tracking progress",
+    "guestTrack": "After your parent approves, you'll also be able to save your progress.",
+    "answersTitle": "Your answers",
+    "answersHelp": "Change any answer — your roadmap updates by itself."
+  },
+  "progress": {
+    "eyebrow": "My progress",
+    "title": "Your courses",
+    "summary": "{done} of {total} courses finished.",
+    "statusLabel": "Status of this course",
+    "status": { "not_started": "Not started", "in_progress": "In progress", "finished": "Finished", "stopped": "Stopped" },
+    "stoppedBecause": "Stopped because: {reason}",
+    "whyStop": "Why did you stop this course?",
+    "whyStopRequired": "Please tell us why you stopped.",
+    "reason": { "too_hard": "Too hard", "no_time": "No time", "no_device": "No phone/computer", "lost_interest": "Lost interest", "got_job": "Got a job!" },
+    "checkin": {
+      "legend": "This week: how is this course going?",
+      "last": "Last update: {date}",
+      "finished": "Finished it",
+      "not_yet": "Not finished yet",
+      "stopped": "Stopped",
+      "save": "Save this week's update"
+    },
+    "checkinSaved": "This week's update is saved.",
+    "saved": "Saved.",
+    "cert": {
+      "label": "Certificate link (if you have one)",
+      "hint": "Paste the full address of the certificate page, like https://…",
+      "bad": "Enter a valid link starting with https://",
+      "save": "Save link",
+      "saved": "Certificate link saved.",
+      "have": "Certificate:"
+    },
+    "allDone": { "title": "Great work! All courses finished.", "body": "Now tell us — how is the job search going?" },
+    "outcomeCta": "Tell us about your job search",
+    "gotJobAlready": "Got an interview or a job? Please tell us.",
+    "empty": { "title": "No courses in your path", "body": "You already have the skills needed. Try choosing another job on your roadmap." },
+    "guest": { "title": "Progress is saved after approval", "body": "You're in guest mode. Once your parent approves, you can track your course progress." }
+  },
+  "outcome": {
+    "eyebrow": "Job search",
+    "title": "How is your job search going?",
+    "lead": "Your answer helps make the roadmap better for others too.",
+    "interview": "Did you get a job interview?",
+    "job": "Did you get a job?",
+    "role": "Which job?",
+    "choose": "Choose a job",
+    "other": "Another job",
+    "otherLabel": "Type the job name",
+    "roleRequired": "Please choose a job.",
+    "otherRequired": "Please type the job name.",
+    "salary": "Monthly salary in ₹ (optional)",
+    "salaryHint": "You can leave this empty. It helps us see which courses lead to good jobs.",
+    "salaryBad": "Write the salary in numbers only, like 12000 — or leave it empty.",
+    "submit": "Send",
+    "guest": "After your parent approves, you can tell us about your job search.",
+    "thanks": { "title": "Thank you!", "body": "Your answer is saved. Keep going — you're on the right path.", "job": "Congratulations! Your answer is saved." }
+  },
+  "settings": {
+    "eyebrow": "My account",
+    "title": "Your account and data",
+    "lead": "Everything we hold about you is on this page.",
+    "details": "Your details",
+    "yob": "Year of birth",
+    "consent": "Parent approval",
+    "created": "Account created",
+    "answers": "Your answers",
+    "guestAnswers": "Guest mode: these answers are only on this phone for now, not with us.",
+    "progress": "Course progress",
+    "noProgress": "No progress noted yet.",
+    "outcome": "Job search — interview: {interview}, job: {job}.",
+    "salary": "Salary: ₹{amount} a month.",
+    "reminders": {
+      "title": "Reminder messages",
+      "label": "Remind me to study",
+      "note": "Sending reminders will come later. For now we only save your choice.",
+      "on": "Reminders on.",
+      "off": "Reminders off."
+    },
+    "delete": {
+      "title": "Delete account",
+      "body": "This permanently deletes your account, all your answers and your progress. It cannot be undone.",
+      "start": "Delete my account",
+      "understand": "I understand that all my data will be deleted for good.",
+      "mustTick": "Tick the box above to continue.",
+      "confirm": "Delete for good",
+      "done": "Your account and all your data have been deleted."
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The link may be wrong or out of date."
+  }
+}

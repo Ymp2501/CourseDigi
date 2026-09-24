@@ -9,7 +9,7 @@ import * as api from '../../api';
 import { PageTitle } from '../../components/PageTitle';
 import { Pill, PillLink } from '../../components/PillButton';
 import { BackButton, Eyebrow } from '../../components/Bits';
-import { FieldError, TextField } from '../../components/Form';
+import { TextField } from '../../components/Form';
 import { StateView, errorMessageKey } from '../../components/StateView';
 
 export default function OtpStep() {

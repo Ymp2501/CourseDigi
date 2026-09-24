@@ -7,13 +7,16 @@ import type { Roadmap, RoadmapStep } from '../api';
 import { firstUnanswered } from '../config/questions';
 import { AuthGate } from '../components/AuthGate';
 import { PageTitle } from '../components/PageTitle';
-import { PillLink } from '../components/PillButton';
+import { Pill, PillLink } from '../components/PillButton';
 import { Chip, Eyebrow, Spinner } from '../components/Bits';
 import { ArrowUpRight, Check, CircleDot } from '../components/Icons';
 import { CourseMeta } from '../components/CourseMeta';
 import { AnswerSummary } from '../components/AnswerSummary';
 import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
 import { FieldError } from '../components/Form';
+
+/** Show the best few jobs first; the rest are one tap away (keeps the page short on phones). */
+const ROLES_SHOWN = 4;
 
 export default function RoadmapScreen() {
   return (
@@ -28,6 +31,7 @@ function RoadmapView() {
   const session = useSession();
   const { answers, isGuest } = session;
   const [roleId, setRoleId] = useState(session.selectedRoleId);
+  const [showAllRoles, setShowAllRoles] = useState(false);
   const missing = firstUnanswered(answers);
   const rm = useAsync<Roadmap | null>(
     () => (missing ? Promise.resolve(null) : api.getRoadmap({ roleId, guestAnswers: isGuest ? answers : undefined })),
@@ -86,7 +90,7 @@ function RoadmapView() {
           <fieldset className="choices">
             <legend className="field__hint">{t('roadmap.rolesHelp')}</legend>
             <div className="role-list">
-              {r.roles.map((role) => (
+              {r.roles.filter((role, i) => showAllRoles || i < ROLES_SHOWN || role.roleId === r.selectedRoleId).map((role) => (
                 <label key={role.roleId} className={`role-card ${role.roleId === r.selectedRoleId ? 'is-checked' : ''}`}>
                   <input type="radio" name="role" value={role.roleId} checked={role.roleId === r.selectedRoleId} onChange={() => choose(role.roleId)} />
                   <span className="role-card__body">
@@ -99,6 +103,11 @@ function RoadmapView() {
               ))}
             </div>
           </fieldset>
+          {!showAllRoles && r.roles.length > ROLES_SHOWN && (
+            <Pill variant="light" onClick={() => setShowAllRoles(true)}>
+              {t('roadmap.moreRoles', { n: r.roles.length - ROLES_SHOWN })}
+            </Pill>
+          )}
         </section>
 
         <div className="roadmap__main">

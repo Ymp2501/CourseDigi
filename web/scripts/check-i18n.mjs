@@ -1,0 +1,62 @@
+#!/usr/bin/env node
+// Checks the locale files stay in sync:
+//  1. every locale has exactly the same keys as hi.json (the default language)
+//  2. every string uses the same {placeholders} in every language
+//  3. every literal key in the code, t('some.key'), exists
+// Exits with code 1 on any problem, so it can run in CI.
+import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const localeDir = join(root, 'src/i18n/locales');
+
+const flatten = (obj, prefix = '', out = {}) => {
+  for (const [k, v] of Object.entries(obj)) {
+    const key = prefix ? `${prefix}.${k}` : k;
+    if (v && typeof v === 'object') flatten(v, key, out);
+    else out[key] = String(v);
+  }
+  return out;
+};
+const placeholders = (s) => [...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort().join(',');
+
+const locales = Object.fromEntries(
+  readdirSync(localeDir)
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => [f.replace('.json', ''), flatten(JSON.parse(readFileSync(join(localeDir, f), 'utf8')))]),
+);
+const base = locales.hi;
+const problems = [];
+
+for (const [lang, dict] of Object.entries(locales)) {
+  if (lang === 'hi') continue;
+  for (const k of Object.keys(base)) if (!(k in dict)) problems.push(`${lang}.json is missing "${k}"`);
+  for (const k of Object.keys(dict)) if (!(k in base)) problems.push(`${lang}.json has extra key "${k}" (not in hi.json)`);
+  for (const k of Object.keys(base))
+    if (k in dict && placeholders(base[k]) !== placeholders(dict[k]))
+      problems.push(`"${k}" placeholders differ: hi {${placeholders(base[k])}} vs ${lang} {${placeholders(dict[k])}}`);
+  for (const [k, v] of Object.entries(dict)) if (!v.trim()) problems.push(`${lang}.json "${k}" is empty`);
+}
+
+// Literal keys used in code: t('a.b'), t("a.b"), and the 'a.b' branches of t(x ? 'a.b' : 'c.d').
+const walk = (dir) =>
+  readdirSync(dir).flatMap((f) => {
+    const p = join(dir, f);
+    return statSync(p).isDirectory() ? walk(p) : /\.(tsx?|jsx?)$/.test(f) ? [p] : [];
+  });
+for (const file of walk(join(root, 'src'))) {
+  const src = readFileSync(file, 'utf8');
+  for (const call of src.matchAll(/\bt\(([^()]*?)(?:,\s*\{|\))/g)) {
+    for (const lit of call[1].matchAll(/['"]([a-zA-Z][\w]*(?:\.[\w]+)+)['"]/g)) {
+      if (!(lit[1] in base)) problems.push(`${file.replace(root + '/', '')}: key "${lit[1]}" not found in hi.json`);
+    }
+  }
+}
+
+if (problems.length) {
+  console.error(`i18n check FAILED (${problems.length} problem${problems.length > 1 ? 's' : ''}):`);
+  for (const p of problems) console.error('  - ' + p);
+  process.exit(1);
+}
+console.log(`i18n check passed: ${Object.keys(locales).join(', ')} — ${Object.keys(base).length} keys each, placeholders match, all code keys exist.`);

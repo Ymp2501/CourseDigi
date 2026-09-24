@@ -61,7 +61,7 @@ export default function App() {
         e.preventDefault();
         document.getElementById('main')?.focus();
       }}>
-        {t('common.skip')}
+        {t('common.skipToContent')}
       </a>
       <Header />
       <FlashBanner />
