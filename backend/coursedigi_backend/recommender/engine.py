@@ -356,6 +356,7 @@ class Plan:
     max_hours: float = 0  # training budget for the role (0 = none)
     trimmed: list[str] = field(default_factory=list)  # demand/nice-only skills left out to respect the budget
     schedule_blocked: list[str] = field(default_factory=list)  # gap skills only full-time centre courses teach
+    constrained: list[str] = field(default_factory=list)  # uncovered gap skills that DO have courses, none usable
     blocked_course: CourseDef | None = None  # shortest such course (for the note)
     over_budget_course: CourseDef | None = None  # longest course when the path is still over budget
 
@@ -700,6 +701,7 @@ def plan_path(
         courses=ordered, after=after, why_paid=why_paid, free_alt=free_alt, uncovered=left,
         uncovered_by_constraints=by_constraints, notes=notes, weekly_hours=weekly, topup=topup, target_hours=target,
         rates=rates, max_hours=max_hours, trimmed=trimmed, schedule_blocked=blocked,
+        constrained=[s for s in left if snap.courses_by_skill.get(s)],
         blocked_course=blocked_courses[0] if blocked_courses else None, over_budget_course=over,
     )
 
@@ -762,6 +764,12 @@ class RoleEval:
     score: float = 0.0
     demand: float = 0.0  # normalised demand component used in the score
     subject: str | None = None  # degree subject this role uses ("commerce", "engineering", ...)
+
+    @property
+    def blocked_required(self) -> list[str]:
+        """Required skills that courses exist for, but none the learner can take (device, language,
+        budget, or full-time centre course vs their weekly hours)."""
+        return [s for s in self.role.required_skills if s in self.plan.constrained]
     trade: str | None = None  # ITI trade / diploma branch this role uses ("electrician", "mechanical", ...)
 
 
@@ -826,21 +834,25 @@ def evaluate_roles(snap: Snapshot, a: Answers, held: set[str], area: Area, cfg: 
         req = [s for s in e.role.required_skills if s in snap.skills]
         skills = (sum(1 for s in req if s in held) / len(req)) if req else 1.0
         weeks = 1 - min(e.plan.total_weeks, cfg.weeks_horizon) / cfg.weeks_horizon
-        uncovered_req = sum(1 for s in e.plan.uncovered if s in req)
+        blocked = len(e.blocked_required)
+        uncovered_req = sum(1 for s in e.plan.uncovered if s in req) - blocked  # no course at all (data gap)
         e.score = round(
             cfg.w_demand * demand + cfg.w_interest * interest + cfg.w_skills * skills + cfg.w_weeks * weeks
             + (cfg.w_subject if e.subject else 0.0)
             + (cfg.w_trade if e.trade else 0.0)
             - (cfg.stretch_penalty if e.fit == "stretch" else 0.0) - cfg.uncovered_penalty * uncovered_req
+            - cfg.blocked_required_penalty * blocked
             # a role that uses the degree subject or the trade is not "overqualified" work
             - (0.0 if e.subject or e.trade else cfg.overqualification_penalty * max(0, QUAL_RANK[a.qualification or "other"] - QUAL_RANK.get(e.role.min_qualification, 0))),
             6,
         )
-    evals.sort(key=lambda e: (-e.score, e.role.sort_order, e.role.id))
+    # roles the learner can't train for (a required skill blocked by their constraints) go after all others
+    evals.sort(key=lambda e: (cfg.blocked_roles_last and bool(e.blocked_required), -e.score, e.role.sort_order, e.role.id))
     return evals
 
 
-def role_reason(snap: Snapshot, e: RoleEval, a: Answers, held: set[str]) -> Bi:
+def role_reason(snap: Snapshot, e: RoleEval, a: Answers, held: set[str], cfg: RecConfig | None = None) -> Bi:
+    cfg = cfg or RecConfig()
     req = [s for s in e.role.required_skills if s in snap.skills]
     parts: list[Bi | None] = [e.role.summary if (e.role.summary.en or e.role.summary.hi) else None]
     if req:
@@ -858,6 +870,15 @@ def role_reason(snap: Snapshot, e: RoleEval, a: Answers, held: set[str]) -> Bi:
             parts.append(T.teaching_qual_used(used))
     if e.fit == "stretch":
         parts.append(T.STRETCH_REASON)
+    blocked = e.blocked_required
+    if blocked:
+        sched = [s for s in blocked if s in e.plan.schedule_blocked]
+        if sched and e.plan.blocked_course is not None:
+            rate = centre_rate(e.plan.blocked_course, cfg) or cfg.centre_hours_per_week.get("in_person", 25)
+            parts.append(T.blocked_fulltime_reason(rate))
+        rest = [s for s in blocked if s not in sched]
+        if rest:
+            parts.append(T.blocked_constraints_reason(T.join_bi([snap.skills[s].name for s in rest])))
     return T.concat(*parts)
 
 
@@ -898,7 +919,12 @@ def recommend(snap: Snapshot, answers: Answers | Mapping[str, Any], role_id: str
     weekly = cfg.weekly_hours[a.hours]
     evals = evaluate_roles(snap, a, held, area, cfg)
 
-    shown = evals[: cfg.max_roles]
+    if cfg.blocked_roles_last:
+        # blocked roles sort last; keep a few visible (lower) instead of letting them fall off the list
+        ok = [e for e in evals if not e.blocked_required]
+        shown = ok[: cfg.max_roles] + [e for e in evals if e.blocked_required][: cfg.max_blocked_roles_shown]
+    else:
+        shown = evals[: cfg.max_roles]
     if role_id and role_id not in {e.role.id for e in shown}:
         extra = next((e for e in evals if e.role.id == role_id), None)
         if extra is not None:
@@ -907,7 +933,7 @@ def recommend(snap: Snapshot, answers: Answers | Mapping[str, Any], role_id: str
         {
             "roleId": e.role.id,
             "title": e.role.title.json(),
-            "reason": role_reason(snap, e, a, held).json(),
+            "reason": role_reason(snap, e, a, held, cfg).json(),
             "demand": demand_text(snap, area, e.info, cfg).json(),
             "fit": e.fit,
         }

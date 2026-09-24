@@ -137,6 +137,21 @@ def trade_used(qualification: str, trade: Bi) -> Bi:
     return Bi(f"It uses your {trade.en} diploma.", f"इसमें आपका {trade.hi} डिप्लोमा काम आएगा।")
 
 
+def blocked_fulltime_reason(hours_per_week: float) -> Bi:
+    h = int(round(hours_per_week))
+    return Bi(
+        f"Training for this is usually full-time at a centre - possible if you can give about {h} hours a week.",
+        f"इसकी ट्रेनिंग आम तौर पर सेंटर में फ़ुल-टाइम होती है - अगर आप हफ़्ते में लगभग {h} घंटे दे सकें तो संभव है।",
+    )
+
+
+def blocked_constraints_reason(skills: Bi) -> Bi:
+    return Bi(
+        f"We couldn't find training for {skills.en} that fits your phone/computer, language and budget yet.",
+        f"{skills.hi} की ट्रेनिंग आपके फ़ोन/कंप्यूटर, भाषा और बजट के हिसाब से अभी नहीं मिली।",
+    )
+
+
 STRETCH_REASON = Bi("It needs a little more English than you have now.", "इसके लिए अभी से थोड़ी ज़्यादा अंग्रेज़ी चाहिए।")
 
 

@@ -125,3 +125,61 @@ def test_persona_paths_respect_budget_or_explain(shared, name):
     hours = sum(s["course"]["totalHours"] for s in out["steps"])
     budget = max_training_hours(snap.roles[out["selectedRoleId"]], RecConfig())
     assert hours <= budget or any("longer than usual" in n["en"] for n in out["notes"])
+
+
+# ------------------------------------------------------------------ blocked required skills + implied Hindi
+
+
+CLASS12_PHONE = ["class12_girl_sitapur_phone", "class12_hindi_phone_lucknow"]
+
+
+def _blocked_reason(r):
+    return "full-time at a centre" in r["reason"]["en"] or "couldn't find training" in r["reason"]["en"]
+
+
+@pytest.mark.parametrize("name", CLASS12_PHONE)
+def test_class12_phone_top_role_is_trainable_at_few_hours(shared, name):
+    snap, _ = shared
+    out = recommend(snap, {**PERSONAS[name]["answers"], "hours": "5to10"})
+    assert not _blocked_reason(out["roles"][0]), out["roles"][0]
+    flags = [_blocked_reason(r) for r in out["roles"]]
+    assert flags == sorted(flags)  # blocked roles (if any) are listed last, not hidden
+    assert not any("full-time at a training centre" in n["en"] for n in out["notes"])  # top path is trainable
+
+
+@pytest.mark.parametrize("name", CLASS12_PHONE)
+def test_class12_phone_with_fulltime_hours_may_get_centre_role(shared, name):
+    snap, _ = shared
+    few = recommend(snap, {**PERSONAS[name]["answers"], "hours": "5to10"})
+    full = recommend(snap, {**PERSONAS[name]["answers"], "hours": "20plus"})
+    blocked_few = {r["roleId"] for r in few["roles"] if _blocked_reason(r)}
+    assert not any(_blocked_reason(r) for r in full["roles"] if r["roleId"] in blocked_few and "full-time" in
+                   next(x for x in few["roles"] if x["roleId"] == r["roleId"])["reason"]["en"])
+    # telecaller (tele-calling is only taught full-time at a centre) is blocked at 5-10 h, fine at 20+ h
+    tele_few = next((r for r in few["roles"] if r["roleId"] == "telecaller"), None)
+    tele_full = next((r for r in full["roles"] if r["roleId"] == "telecaller"), None)
+    if tele_few is not None:
+        assert "full-time at a centre" in tele_few["reason"]["en"]
+    assert tele_full is not None and not _blocked_reason(tele_full)
+
+
+def test_hindi_communication_implied_for_class12_low_medium_english(shared):
+    from coursedigi_backend.recommender.config import RecConfig
+    from coursedigi_backend.recommender.engine import Answers, implied_skills
+
+    snap, _ = shared
+    cfg = RecConfig()
+    base = PERSONAS["class12_hindi_phone_lucknow"]["answers"]
+    assert "hindi_communication" in implied_skills(snap, Answers.from_web(base), cfg)
+    assert "hindi_communication" in implied_skills(snap, Answers.from_web({**base, "english": "medium"}), cfg)
+    assert "hindi_communication" not in implied_skills(snap, Answers.from_web({**base, "english": "high"}), cfg)
+    assert "hindi_communication" not in implied_skills(snap, Answers.from_web({**base, "qualification": "other"}), cfg)
+
+
+@pytest.mark.parametrize("name", CLASS12_PHONE)
+def test_blocked_roles_stay_visible(shared, name):
+    snap, _ = shared
+    out = recommend(snap, {**PERSONAS[name]["answers"], "hours": "5to10"})
+    blocked = [r["roleId"] for r in out["roles"] if _blocked_reason(r)]
+    assert blocked and "telecaller" in blocked  # listed lower down, with the honest reason
+    assert len(out["roles"]) <= 8 + 3

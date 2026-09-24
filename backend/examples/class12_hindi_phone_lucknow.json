@@ -20,38 +20,6 @@
   "roadmap": {
     "roles": [
       {
-        "roleId": "telecaller",
-        "title": {
-          "hi": "टेलीकॉलर (सेल्स / सर्विस)",
-          "en": "Tele-caller (sales / service)"
-        },
-        "reason": {
-          "hi": "लोन, बीमा, कोचिंग और प्रॉपर्टी कंपनियाँ फ़ोन पर साफ़ हिंदी बोलने वाले टेलीकॉलर रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Loan, insurance, education and real-estate firms hire tele-callers who speak clear Hindi on the phone. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
-        },
-        "demand": {
-          "hi": "लखनऊ: पिछले 60 दिनों में 25 नौकरियाँ",
-          "en": "Lucknow: 25 job posts in the last 60 days"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "field_sales_executive",
-        "title": {
-          "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव",
-          "en": "Field sales executive"
-        },
-        "reason": {
-          "hi": "FMCG, टेलीकॉम और फ़िनटेक कंपनियाँ दुकानों/ग्राहकों के पास जाकर बिक्री बढ़ाने वाला फ़ील्ड स्टाफ़ रखती हैं। इसके लिए ज़रूरी 5 में से 1 हुनर आपके पास पहले से हैं। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "FMCG, telecom and fintech firms hire field staff to visit shops and customers and grow sales. You already have 1 of the 5 skills it needs. Matches your interest in working with people."
-        },
-        "demand": {
-          "hi": "लखनऊ: पिछले 60 दिनों में 19 नौकरियाँ",
-          "en": "Lucknow: 19 job posts in the last 60 days"
-        },
-        "fit": "good"
-      },
-      {
         "roleId": "tailor",
         "title": {
           "hi": "टेलर (बुटीक / ख़ुद का काम)",
@@ -84,34 +52,130 @@
         "fit": "good"
       },
       {
+        "roleId": "fnb_steward",
+        "title": {
+          "hi": "फ़ूड एंड बेवरेज स्टीवर्ड / वेटर",
+          "en": "Food & beverage steward / waiter"
+        },
+        "reason": {
+          "hi": "होटल, रेस्टोरेंट, कैफ़े और बैंक्वेट हॉल ट्रेन्ड सर्विस स्टाफ़ रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Hotels, restaurants, cafés and banquet halls hire trained service staff. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Lucknow: we haven't collected job posts for this role yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "social_media_executive",
+        "title": {
+          "hi": "सोशल मीडिया एग्ज़ीक्यूटिव",
+          "en": "Social media executive"
+        },
+        "reason": {
+          "hi": "लोकल बिज़नेस, कोचिंग और एजेंसियाँ इंस्टाग्राम, फ़ेसबुक और यूट्यूब पेज चलाने वाले लोग रखती हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है। इसके लिए अभी से थोड़ी ज़्यादा अंग्रेज़ी चाहिए।",
+          "en": "Local businesses, coaching centres and agencies hire people to run Instagram, Facebook and YouTube pages. You already have 1 of the 4 skills it needs. Matches your interest in working with people. It needs a little more English than you have now."
+        },
+        "demand": {
+          "hi": "लखनऊ: पिछले 60 दिनों में सिर्फ़ 1 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+          "en": "Lucknow: only 1 job post in the last 60 days - not enough data to be sure"
+        },
+        "fit": "stretch"
+      },
+      {
+        "roleId": "plumber",
+        "title": {
+          "hi": "प्लंबर",
+          "en": "Plumber"
+        },
+        "reason": {
+          "hi": "बिल्डर, होटल और घरों को पाइपलाइन और बाथरूम फ़िटिंग के लिए ट्रेन्ड प्लंबर चाहिए। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं।",
+          "en": "Builders, hotels and households need trained plumbers for pipelines and bathroom fittings. You already have 1 of the 3 skills it needs."
+        },
+        "demand": {
+          "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Lucknow: we haven't collected job posts for this role yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "commis_cook",
+        "title": {
+          "hi": "कमी शेफ़ / कुक / किचन असिस्टेंट",
+          "en": "Commis / cook / kitchen assistant"
+        },
+        "reason": {
+          "hi": "रेस्टोरेंट, क्लाउड किचन, हॉस्टल और कैटरर कुक और रसोई स्टाफ़ रखते हैं। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Restaurants, cloud kitchens, hostels and caterers hire cooks and kitchen staff. You will learn all 3 skills it needs on this path."
+        },
+        "demand": {
+          "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Lucknow: we haven't collected job posts for this role yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "welder",
+        "title": {
+          "hi": "वेल्डर / फ़ैब्रिकेटर",
+          "en": "Welder / fabricator"
+        },
+        "reason": {
+          "hi": "फ़ैब्रिकेशन वर्कशॉप, कंस्ट्रक्शन और फ़ैक्टरियाँ कुशल वेल्डर (आर्क, MIG, TIG) रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Fabrication shops, construction and factories hire skilled welders (arc, MIG, TIG). You will learn all 4 skills it needs on this path."
+        },
+        "demand": {
+          "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Lucknow: we haven't collected job posts for this role yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "solar_technician",
+        "title": {
+          "hi": "सोलर PV इंस्टॉलर / टेक्नीशियन",
+          "en": "Solar PV installer / technician"
+        },
+        "reason": {
+          "hi": "रूफ़टॉप सोलर योजनाएँ और सोलर कंपनियाँ ट्रेन्ड इंस्टॉलर और मेंटेनेंस टेक्नीशियन रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Rooftop solar schemes and solar companies need trained installers and maintenance technicians. You will learn all 4 skills it needs on this path."
+        },
+        "demand": {
+          "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Lucknow: we haven't collected job posts for this role yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "telecaller",
+        "title": {
+          "hi": "टेलीकॉलर (सेल्स / सर्विस)",
+          "en": "Tele-caller (sales / service)"
+        },
+        "reason": {
+          "hi": "लोन, बीमा, कोचिंग और प्रॉपर्टी कंपनियाँ फ़ोन पर साफ़ हिंदी बोलने वाले टेलीकॉलर रखती हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है। इसकी ट्रेनिंग आम तौर पर सेंटर में फ़ुल-टाइम होती है - अगर आप हफ़्ते में लगभग 25 घंटे दे सकें तो संभव है।",
+          "en": "Loan, insurance, education and real-estate firms hire tele-callers who speak clear Hindi on the phone. You already have 1 of the 4 skills it needs. Matches your interest in working with people. Training for this is usually full-time at a centre - possible if you can give about 25 hours a week."
+        },
+        "demand": {
+          "hi": "लखनऊ: पिछले 60 दिनों में 25 नौकरियाँ",
+          "en": "Lucknow: 25 job posts in the last 60 days"
+        },
+        "fit": "good"
+      },
+      {
         "roleId": "retail_sales_associate",
         "title": {
           "hi": "रिटेल सेल्स एसोसिएट (शोरूम/मॉल)",
           "en": "Retail sales associate"
         },
         "reason": {
-          "hi": "शोरूम, मॉल और ब्रांड स्टोर ग्राहकों को सामान चुनने और ख़रीदने में मदद करने वाला स्टाफ़ रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Showrooms, malls and brand stores hire staff to help customers choose and buy products. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
+          "hi": "शोरूम, मॉल और ब्रांड स्टोर ग्राहकों को सामान चुनने और ख़रीदने में मदद करने वाला स्टाफ़ रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है। इसकी ट्रेनिंग आम तौर पर सेंटर में फ़ुल-टाइम होती है - अगर आप हफ़्ते में लगभग 25 घंटे दे सकें तो संभव है।",
+          "en": "Showrooms, malls and brand stores hire staff to help customers choose and buy products. You will learn all 4 skills it needs on this path. Matches your interest in working with people. Training for this is usually full-time at a centre - possible if you can give about 25 hours a week."
         },
         "demand": {
           "hi": "लखनऊ: पिछले 60 दिनों में सिर्फ़ 2 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
           "en": "Lucknow: only 2 job posts in the last 60 days - not enough data to be sure"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "security_guard",
-        "title": {
-          "hi": "सिक्योरिटी गार्ड (PSARA ट्रेनिंग वाला)",
-          "en": "Security guard (PSARA-trained)"
-        },
-        "reason": {
-          "hi": "सिक्योरिटी एजेंसियाँ सोसाइटी, बैंक, मॉल और फ़ैक्टरियों में गार्ड भेजती हैं; PSARA ट्रेनिंग ज़रूरी है। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Security agencies supply guards to societies, banks, malls and factories; PSARA training is required. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
-        },
-        "demand": {
-          "hi": "लखनऊ: पिछले 60 दिनों में सिर्फ़ 8 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Lucknow: only 8 job posts in the last 60 days - not enough data to be sure"
         },
         "fit": "good"
       },
@@ -122,36 +186,34 @@
           "en": "Hair stylist / salon assistant"
         },
         "reason": {
-          "hi": "यूनिसेक्स सैलून और सैलून चेन ट्रेन्ड हेयर स्टाइलिस्ट रखते हैं। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Unisex salons and barber chains hire trained hair stylists. You will learn all 3 skills it needs on this path. Matches your interest in working with people."
+          "hi": "यूनिसेक्स सैलून और सैलून चेन ट्रेन्ड हेयर स्टाइलिस्ट रखते हैं। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है। इसकी ट्रेनिंग आम तौर पर सेंटर में फ़ुल-टाइम होती है - अगर आप हफ़्ते में लगभग 25 घंटे दे सकें तो संभव है।",
+          "en": "Unisex salons and barber chains hire trained hair stylists. You will learn all 3 skills it needs on this path. Matches your interest in working with people. Training for this is usually full-time at a centre - possible if you can give about 25 hours a week."
         },
         "demand": {
           "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
           "en": "Lucknow: we haven't collected job posts for this role yet"
         },
         "fit": "good"
-      },
-      {
-        "roleId": "loan_sales_officer",
-        "title": {
-          "hi": "लोन / माइक्रोफ़ाइनेंस फ़ील्ड ऑफ़िसर",
-          "en": "Loan / microfinance field officer"
-        },
-        "reason": {
-          "hi": "NBFC और माइक्रोफ़ाइनेंस कंपनियाँ लोन दिलाने और किस्त वसूलने वाले फ़ील्ड ऑफ़िसर रखती हैं। इसके लिए ज़रूरी 5 में से 1 हुनर आपके पास पहले से हैं। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "NBFCs and microfinance firms hire field officers to source loans and collect repayments. You already have 1 of the 5 skills it needs. Matches your interest in working with people."
-        },
-        "demand": {
-          "hi": "लखनऊ: पिछले 60 दिनों में सिर्फ़ 3 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Lucknow: only 3 job posts in the last 60 days - not enough data to be sure"
-        },
-        "fit": "good"
       }
     ],
-    "selectedRoleId": "telecaller",
+    "selectedRoleId": "tailor",
     "gap": {
       "have": [],
       "need": [
+        {
+          "id": "tailoring",
+          "name": {
+            "hi": "सिलाई (नाप, कटिंग, सिलना)",
+            "en": "Tailoring (measurement, cutting, stitching)"
+          }
+        },
+        {
+          "id": "pattern_making",
+          "name": {
+            "hi": "पैटर्न बनाना और कपड़ों का डिज़ाइन",
+            "en": "Pattern making and garment design"
+          }
+        },
         {
           "id": "workplace_communication",
           "name": {
@@ -160,43 +222,48 @@
           }
         },
         {
-          "id": "telecalling",
-          "name": {
-            "hi": "टेलीकॉलिंग (कॉल करना और सुनना)",
-            "en": "Tele-calling (inbound / outbound calls)"
-          }
-        },
-        {
-          "id": "hindi_communication",
-          "name": {
-            "hi": "साफ़ हिंदी बोलना और लिखना",
-            "en": "Clear spoken and written Hindi"
-          }
-        },
-        {
           "id": "customer_handling",
           "name": {
             "hi": "ग्राहकों से बात करना और मदद करना",
             "en": "Talking to and helping customers"
           }
-        },
-        {
-          "id": "telephone_etiquette",
-          "name": {
-            "hi": "फ़ोन पर बात करने का सलीका",
-            "en": "Phone manners (greeting, hold, transfer, follow-up)"
-          }
-        },
-        {
-          "id": "english_basic",
-          "name": {
-            "hi": "थोड़ी अंग्रेज़ी (आसान अंग्रेज़ी पढ़ना-समझना)",
-            "en": "Basic English (read and understand simple English)"
-          }
         }
       ]
     },
     "steps": [
+      {
+        "course": {
+          "id": "usha_silai_school",
+          "title": {
+            "hi": "उषा सिलाई स्कूल – सिलाई ट्रेनिंग (गाँव/मोहल्ले के स्कूल)",
+            "en": "Usha Silai School – tailoring training (community schools)"
+          },
+          "provider": "Usha International (CSR)",
+          "url": "https://ushasilaischool.com/",
+          "costInr": 0,
+          "totalHours": 60,
+          "languages": [
+            "hi"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
+            "en": "Certificate of completion"
+          },
+          "recognition": "industry",
+          "prerequisites": [],
+          "skills": [
+            "pattern_making",
+            "tailoring"
+          ],
+          "costNote": {
+            "hi": "टीचर की ट्रेनिंग मुफ़्त; मोहल्ले के उषा सिलाई स्कूल सीखने वालों से छोटी फ़ीस ले सकते हैं",
+            "en": "Teacher training is free; local Usha Silai Schools may charge a small fee to learners"
+          }
+        },
+        "weeks": 3,
+        "after": []
+      },
       {
         "course": {
           "id": "web_sidh_communication_skills_advanced_hi",
@@ -229,38 +296,6 @@
           }
         },
         "weeks": 1,
-        "after": []
-      },
-      {
-        "course": {
-          "id": "sidh_front_office_reception",
-          "title": {
-            "hi": "फ़्रंट ऑफ़िस / रिसेप्शनिस्ट शॉर्ट कोर्स",
-            "en": "Front office / receptionist short course"
-          },
-          "provider": "Skill India Digital Hub",
-          "url": "https://www.skillindiadigital.gov.in/courses#sidh_front_office_reception",
-          "costInr": 0,
-          "totalHours": 30,
-          "languages": [
-            "hi",
-            "en"
-          ],
-          "device": "phone",
-          "credential": {
-            "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
-            "en": "Certificate of completion"
-          },
-          "recognition": "government",
-          "prerequisites": [],
-          "skills": [
-            "customer_handling",
-            "grooming_etiquette",
-            "reception_skills",
-            "telephone_etiquette"
-          ]
-        },
-        "weeks": 5,
         "after": []
       },
       {
@@ -298,21 +333,17 @@
         "after": []
       }
     ],
-    "totalWeeks": 8,
+    "totalWeeks": 6,
     "totalCostInr": 0,
     "weeklyHours": 7,
     "notes": [
       {
-        "hi": "टेलीकॉलिंग (कॉल करना और सुनना) और साफ़ हिंदी बोलना और लिखना की ट्रेनिंग आम तौर पर ट्रेनिंग सेंटर में फ़ुल-टाइम होती है: लगभग 12 हफ़्ते तक हर हफ़्ते करीब 25 घंटे चाहिए। अगर आप इतना समय दे सकते हैं, तो हफ़्ते के घंटों वाला जवाब बदलकर देखें।",
-        "en": "Training for Tele-calling (inbound / outbound calls) and Clear spoken and written Hindi is usually full-time at a training centre: you'd need about 25 hours a week for about 12 weeks. If you can make that time, change your weekly hours answer to see it."
+        "hi": "लखनऊ में \"टेलर (बुटीक / ख़ुद का काम)\" के नौकरी विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं, इसलिए सूची में इसकी जगह स्थानीय नौकरियों की गिनती पर आधारित नहीं है।",
+        "en": "We haven't collected job posts for \"Tailor (boutique / self-employed)\" in Lucknow yet, so its place in the list doesn't use local job numbers."
       },
       {
-        "hi": "रास्ता छोटा रखने के लिए हमने थोड़ी अंग्रेज़ी (आसान अंग्रेज़ी पढ़ना-समझना) छोड़ दिया है (कुछ स्थानीय नौकरियों में माँगा गया, पर ज़रूरी नहीं)। इसे बाद में सीख सकते हैं।",
-        "en": "To keep the path short we left out Basic English (read and understand simple English) (asked for in some local job posts, but not essential). You can learn it later."
-      },
-      {
-        "hi": "इस नौकरी के लिए कंपनियाँ आम तौर पर लगभग 40 घंटे की ट्रेनिंग चाहती हैं, इसलिए गहराई से सीखने के लिए रिटेल सेल्स स्पेशलिस्ट कम कैशियर (हिंदी) भी जोड़ा है।",
-        "en": "Employers usually expect about 40 hours of training for this job, so we added Retail Sales Specialist cum Cashier (Hindi) to go deeper."
+        "hi": "उषा सिलाई स्कूल – सिलाई ट्रेनिंग (गाँव/मोहल्ले के स्कूल) की कक्षाएँ पास के ट्रेनिंग सेंटर में होती हैं, आम तौर पर फ़ुल-टाइम (हफ़्ते में लगभग 25 घंटे) - अपने ज़िले में उपलब्धता पता कर लें।",
+        "en": "Classes for Usha Silai School – tailoring training (community schools) are held at a nearby training centre, usually full-time (about 25 hours a week) - check availability in your district."
       },
       {
         "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",

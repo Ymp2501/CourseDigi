@@ -14,23 +14,25 @@
   "personas": {
     "class12_hindi_phone_lucknow": {
       "roles": [
-        "telecaller",
-        "field_sales_executive",
         "tailor",
         "home_tutor",
+        "fnb_steward",
+        "social_media_executive",
+        "plumber",
+        "commis_cook",
+        "welder",
+        "solar_technician",
+        "telecaller",
         "retail_sales_associate",
-        "security_guard",
-        "hair_stylist",
-        "loan_sales_officer"
+        "hair_stylist"
       ],
-      "selectedRoleId": "telecaller",
+      "selectedRoleId": "tailor",
       "steps": 3,
-      "totalWeeks": 8,
+      "totalWeeks": 6,
       "totalCostInr": 0,
       "notes": [
-        "Training for Tele-calling (inbound / outbound calls) and Clear spoken and written Hindi is usually full-time at a training centre: you'd need about 25 hours a week for about 12 weeks. If you can make that time, change your weekly hours answer to see it.",
-        "To keep the path short we left out Basic English (read and understand simple English) (asked for in some local job posts, but not essential). You can learn it later.",
-        "Employers usually expect about 40 hours of training for this job, so we added Retail Sales Specialist cum Cashier (Hindi) to go deeper.",
+        "We haven't collected job posts for \"Tailor (boutique / self-employed)\" in Lucknow yet, so its place in the list doesn't use local job numbers.",
+        "Classes for Usha Silai School – tailoring training (community schools) are held at a nearby training centre, usually full-time (about 25 hours a week) - check availability in your district.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]
@@ -44,7 +46,9 @@
         "field_sales_executive",
         "four_wheeler_technician",
         "commis_cook",
-        "construction_worker_skilled"
+        "construction_worker_skilled",
+        "tour_guide_facilitator",
+        "site_supervisor"
       ],
       "selectedRoleId": "electrician",
       "steps": 0,
@@ -81,10 +85,13 @@
         "home_tutor",
         "preschool_teacher",
         "field_sales_executive",
-        "telecaller",
         "electrician",
-        "delivery_executive",
-        "warehouse_associate"
+        "warehouse_associate",
+        "plumber",
+        "telecom_tower_technician",
+        "telecaller",
+        "security_guard",
+        "loan_sales_officer"
       ],
       "selectedRoleId": "primary_teacher",
       "steps": 2,
@@ -119,24 +126,26 @@
     },
     "class12_girl_sitapur_phone": {
       "roles": [
-        "telecaller",
-        "field_sales_executive",
         "tailor",
-        "security_guard",
         "home_tutor",
+        "fnb_steward",
+        "social_media_executive",
+        "plumber",
+        "commis_cook",
+        "welder",
+        "solar_technician",
+        "telecaller",
         "retail_sales_associate",
-        "hair_stylist",
-        "loan_sales_officer"
+        "hair_stylist"
       ],
-      "selectedRoleId": "telecaller",
+      "selectedRoleId": "tailor",
       "steps": 3,
-      "totalWeeks": 8,
+      "totalWeeks": 6,
       "totalCostInr": 0,
       "notes": [
+        "We haven't collected job posts for \"Tailor (boutique / self-employed)\" in Lucknow yet, so its place in the list doesn't use local job numbers.",
         "You are willing to move, so job numbers include Lucknow.",
-        "Training for Tele-calling (inbound / outbound calls) is usually full-time at a training centre: you'd need about 25 hours a week for about 12 weeks. If you can make that time, change your weekly hours answer to see it.",
-        "To keep the path short we left out Basic English (read and understand simple English) (asked for in some local job posts, but not essential). You can learn it later.",
-        "Employers usually expect about 40 hours of training for this job, so we added Retail Sales Specialist cum Cashier (Hindi) to go deeper.",
+        "Classes for Usha Silai School – tailoring training (community schools) are held at a nearby training centre, usually full-time (about 25 hours a week) - check availability in your district.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]
@@ -147,8 +156,8 @@
         "cnc_operator",
         "quality_inspector",
         "production_operator",
-        "field_sales_executive",
         "bpo_voice_domestic",
+        "field_sales_executive",
         "delivery_executive",
         "data_entry_operator"
       ],

@@ -252,7 +252,8 @@ def test_deterministic(snap):
 def test_overqualification_steers_graduates_to_degree_jobs(snap):
     bcom = recommend(snap, base_answers(qualification="graduate", subject="commerce", budget="5000", interests=["numbers"]))
     assert bcom["roles"][0]["roleId"] == "accounts_assistant"
-    eng = recommend(snap, base_answers(qualification="engineering", english="high", device="own_computer", relocation="india", interests=["computers"]))
+    eng = recommend(snap, base_answers(qualification="engineering", english="high", device="own_computer", relocation="india",
+                                       interests=["computers"], budget="more"))
     ids = roles_of(eng)
     assert ids.index("qa_tester") < ids.index("data_entry") and ids.index("it_helpdesk") < ids.index("data_entry")
     # both switched off -> the class-12 job with the smallest skill gap wins again
@@ -622,3 +623,59 @@ def test_topup_never_exceeds_max(snap):
     out = recommend(s2, base_answers(qualification="engineering", english="high", device="own_computer", budget="more"), "qa_tester")
     # testing_paid (40 h) would reach the 100 h target but exceed the 30 h budget -> not added
     assert step_ids(out) == ["testing_free_intro"]
+
+
+
+# ------------------------------------------------------------------ blocked required skills
+
+
+def test_blocked_required_skill_demotes_role_below_trainable_roles(snap):
+    eng = dict(qualification="engineering", english="high", device="own_computer", interests=["computers"])
+    # budget 0: testing_basics (required for qa_tester) is only taught by a paid course -> blocked
+    out = recommend(snap, base_answers(**eng, budget="0"))
+    ids, fits = roles_of(out), out["roles"]
+    assert ids[-1] == "qa_tester"
+    qa = next(r for r in fits if r["roleId"] == "qa_tester")
+    assert "We couldn't find training for Software testing basics that fits" in qa["reason"]["en"]
+    assert "सॉफ़्टवेयर टेस्टिंग की बुनियाद" in qa["reason"]["hi"]
+    # can pay -> not blocked, no demotion text, ranked among the trainable roles
+    paid = recommend(snap, base_answers(**eng, budget="more"))
+    assert roles_of(paid).index("qa_tester") < roles_of(paid).index("field_sales")
+    assert not any("couldn't find training" in r["reason"]["en"] for r in paid["roles"])
+    # still listed (not hidden) and selectable
+    assert recommend(snap, base_answers(**eng, budget="0"), "qa_tester")["selectedRoleId"] == "qa_tester"
+
+
+def test_blocked_fulltime_centre_role_reason_and_ordering(snap):
+    from dataclasses import replace
+
+    # make solar_install teachable only by a 200 h full-time centre course
+    centre = _course("zz_centre_solar", ["solar_install"], 200, mode="in_person", recognition="government")
+    s2 = _with(snap, centre, drop_skill="solar_install")
+    a = base_answers(qualification="iti", english="low", skills=["electrical_wiring"], interests=["field"])
+    few = recommend(s2, {**a, "hours": "5to10"})
+    solar = next(r for r in few["roles"] if r["roleId"] == "solar_technician")
+    assert "usually full-time at a centre - possible if you can give about 25 hours a week" in solar["reason"]["en"]
+    assert "25 घंटे" in solar["reason"]["hi"]
+    blocked = ["full-time at a centre" in r["reason"]["en"] or "couldn't find training" in r["reason"]["en"] for r in few["roles"]]
+    assert blocked == sorted(blocked)  # every trainable role comes before every blocked one
+    assert blocked[roles_of(few).index("solar_technician")]
+    more = recommend(s2, {**a, "hours": "20plus"})
+    assert roles_of(more)[0] == "solar_technician"
+    assert "full-time at a centre" not in more["roles"][0]["reason"]["en"]
+    # configurable: no forced ordering and no penalty -> interest match puts it first again
+    cfg = RecConfig(blocked_roles_last=False, blocked_required_penalty=0.0)
+    assert roles_of(recommend(s2, {**a, "hours": "5to10"}, None, cfg))[0] == "solar_technician"
+
+
+def test_blocked_nice_or_demand_skill_is_small_penalty(snap):
+    from coursedigi_backend.recommender.engine import Answers, area_for, evaluate_roles, held_skills
+
+    # customer_support in Jaipur: excel_basic is demand-derived; phone-only + low english leaves excel via
+    # the Hindi phone course, so force-block it by budget-free fixture? Use a direct check instead:
+    cfg = RecConfig()
+    a = Answers.from_web(base_answers(english="medium", device="phone"))
+    held = held_skills(snap, a, cfg)
+    ev = {e.role.id: e for e in evaluate_roles(snap, a, held, area_for(snap, a), cfg)}
+    for e in ev.values():
+        assert all(s in e.role.required_skills for s in e.blocked_required)

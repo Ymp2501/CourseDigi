@@ -49,6 +49,14 @@ rules:
     when: {english: [high]}
     skills: [spoken_english, english_writing]
 
+  - id: hindi_schooling
+    why: >-
+      Class 12 pass (or higher) whose English is low/medium studied in Hindi or a regional language, so
+      can speak and write everyday Hindi. CourseDigi targets Hindi-belt cities; in non-Hindi states
+      (e.g. Tamil Nadu, Kerala, West Bengal) this can be wrong - see RECOMMENDER.md limitations.
+    when: {qualification: [class12, iti, diploma, graduate, engineering, postgraduate], english: [low, medium]}
+    skills: [hindi_communication]
+
   - id: owns_smartphone
     why: "Everyone who uses the app on a phone can use a smartphone and mobile internet."
     when: {device: [phone, shared_computer, own_computer]}

@@ -52,6 +52,7 @@ values; several keys must all match; keys `qualification | subject | trade | eng
 | commerce_accounts | subject `commerce` | `accounting_basics` | financial accounting is core to B.Com |
 | english_basic | english medium/high | `english_basic` | self-rated |
 | english_good | english high | `spoken_english`, `english_writing` | self-rated |
+| hindi_schooling | qualification class12 or higher AND english low/medium | `hindi_communication` | studied in Hindi or a regional language; functional everyday Hindi (see limitation) |
 | owns_smartphone | any device answer | `smartphone_internet` | they are using the app |
 | trained_teacher | B.Ed / D.El.Ed | `teaching_kids`, `child_development` | teaching practice + child psychology |
 | tet_passed | CTET / STET | `child_development` | examined |
@@ -142,11 +143,25 @@ score = w_demand   × demand      demand = log(1+weighted) / log(1+max weighted 
       + w_skills   × held        share of the role's required skills already held
       + w_weeks    × speed       1 − min(path weeks, weeks_horizon) / weeks_horizon
       − stretch_penalty          if fit = stretch
-      − uncovered_penalty × (required skills no allowed course can teach)
+      − uncovered_penalty × (required skills NO course in the catalogue teaches: a data gap, same for everyone)
+      − blocked_required_penalty × (required skills that courses exist for, but none this learner can take)
       + w_subject                if the role uses the user's degree subject (below)
       + w_trade                  if the role lists the user's ITI trade / diploma branch in preferred_trades
       − overqualification_penalty × (user qualification rank − role minimum rank)   [not applied when the role uses the degree or the trade]
 ```
+
+**Roles the learner can't train for go last.** A required skill is *blocked* when the catalogue has courses for
+it but every one is ruled out by this learner's answers: device (phone-only), language (low English → Hindi
+needed), money budget, or a full-time centre course the learner can't attend at `lt5` / `5to10` hours a week.
+Each blocked required skill costs `blocked_required_penalty` (0.3), and with `blocked_roles_last` (default on)
+such roles are sorted after every role the learner can fully train for. They stay in the list, lower down, and
+are still selectable: up to `max_roles` trainable roles are shown, then up to `max_blocked_roles_shown` (3) of
+the best-scoring blocked ones. The reason says why: "Training for this is usually full-time at a centre - possible if you
+can give about 25 hours a week." ("…अगर आप हफ़्ते में लगभग 25 घंटे दे सकें तो संभव है।") or "We couldn't find
+training for Software testing basics that fits your phone/computer, language and budget yet." Blocked *nice* or
+demand-derived skills are not "required": they only lose the small coverage terms as before.
+Example: a Class 12 phone user with 5–10 h/week no longer gets telecaller as #1, because tele-calling is only
+taught by a 300 h full-time PMKVY course. With 20+ h/week the same learner can get it.
 
 **Subject affinity** (graduates / postgraduates / engineers only). A role "uses the degree" when:
 * the user's subject is in the role's `preferred_subjects` (soft, optional roles.yaml key) or
@@ -310,7 +325,10 @@ change.
 | `relocation_weight` | 0.5 | weight of postings outside the home city |
 | `w_demand`, `w_interest`, `w_skills`, `w_weeks` | 0.35, 0.25, 0.20, 0.20 | score weights |
 | `stretch_penalty` | 0.15 | English one level short |
-| `uncovered_penalty` | 0.05 | per required skill no allowed course teaches |
+| `uncovered_penalty` | 0.05 | per required skill no course in the catalogue teaches (data gap) |
+| `blocked_required_penalty` | 0.3 | per required skill blocked by the learner's device / language / budget / weekly hours |
+| `blocked_roles_last` | true | list roles with a blocked required skill after all fully trainable roles |
+| `max_blocked_roles_shown` | 3 | blocked roles still listed (after the trainable ones) |
 | `overqualification_penalty` | 0.10 | per qualification rank above the role minimum |
 | `weeks_horizon` | 52 | paths longer than this score 0 on speed |
 | `weekly_hours` | lt5 3, 5to10 7, 10to20 14, 20plus 20 | hours band → hours per week |
@@ -345,6 +363,13 @@ change.
 * **Demand quality depends on the scraper.** Role mapping is keyword-based; skill tagging is keyword-based;
   a few job boards and two cities to start. Thin data is labelled, not hidden, but rankings for cities with no
   data rely on answers alone.
+* **Implied Hindi is a Hindi-belt assumption.** A Class 12+ learner with low/medium English is assumed to
+  speak and write everyday Hindi (`hindi_schooling` rule). That holds for the launch cities (Jaipur,
+  Lucknow, Hindi-belt towns). In non-Hindi states (Tamil Nadu, Kerala, Karnataka, West Bengal, the North-East)
+  schooling is often in the regional language, and the rule can wrongly mark Hindi as known. Before expanding
+  there, make the rule depend on the city's state or add a "languages you speak" question.
+* **Blocked means "blocked by today's answers".** A role demoted for a full-time centre course comes back when
+  the learner changes their hours answer; the reason tells them so. Demotion applies to required skills only.
 * **Budgets and centre timetables are defaults, not facts.** Field-class budgets are judgement calls; most
   curated centre courses have no `schedule_hours_per_week` yet, so 25 h/week is assumed; the full-time
   exclusion uses the weekly-hours answer only (someone with 5–10 h who could take 3 months off is not asked).

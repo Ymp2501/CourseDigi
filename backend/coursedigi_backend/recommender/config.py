@@ -99,7 +99,13 @@ class RecConfig:
     w_skills: float = 0.20
     w_weeks: float = 0.20
     stretch_penalty: float = 0.15
-    uncovered_penalty: float = 0.05  # per required skill no allowed course can teach
+    uncovered_penalty: float = 0.05  # per required skill that NO course in the catalogue teaches (data gap)
+    # per required skill that courses exist for, but none the learner can take (device, language, budget,
+    # full-time centre course vs weekly hours) ...
+    blocked_required_penalty: float = 0.3
+    # ... and such roles are listed after every role the learner can fully train for
+    blocked_roles_last: bool = True
+    max_blocked_roles_shown: int = 3  # blocked roles listed after up to max_roles trainable ones
     # per qualification rank above the role's minimum (steers graduates away from class-12 jobs
     # when a job that uses their degree is also open to them)
     overqualification_penalty: float = 0.1
