@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coursedigi_backend"
+version = "0.1.0"
+description = "CourseDigi recommendation back end: MySQL data store, loaders and a rule-based roadmap recommender behind a FastAPI API."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "sqlalchemy>=2.0.30",
+    "pymysql>=1.1",
+    "cryptography>=42",       # PyMySQL needs it for MySQL 8 caching_sha2_password auth
+    "alembic>=1.13",
+    "pydantic>=2.5",
+    "pyyaml>=6.0",
+    "typer>=0.12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[project.scripts]
+coursedigi-backend = "coursedigi_backend.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["coursedigi_backend*"]
+
+[tool.setuptools.package-data]
+coursedigi_backend = ["migrations/*.py", "migrations/*.mako", "migrations/versions/*.py", "alembic.ini"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["mysql: needs a live MySQL (set COURSEDIGI_TEST_MYSQL_URL)"]

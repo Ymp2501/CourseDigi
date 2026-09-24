@@ -3,6 +3,11 @@
 
 db_path: data/coursedigi.duckdb
 export_dir: data/exports
+# CONTRACT.md exports (skill_demand.csv, role_demand.csv, courses.jsonl). Relative to the CWD.
+contract_export_dir: exports
+# shared/ inputs (read only). Relative to THIS file's directory.
+taxonomy_dir: ../shared/taxonomy
+reference_dir: ../shared/reference
 
 http:
   # Honest identification. PLEASE replace the contact address before running `collect`.
@@ -124,3 +129,164 @@ sources:
   apna:
     enabled: false
     max_pages: 2
+
+# =====================================================================================
+# COURSES  (`coursedigi-scraper courses collect|parse|stats|export`)
+# Targeted collection only: every query-based source runs one search per term below (or
+# its own `search_terms` / `max_terms`), never a whole catalogue.
+# =====================================================================================
+courses:
+  search_terms:
+    # IT support / computer basics
+    - "it support"
+    - "computer fundamentals"
+    - "hardware and networking"
+    # testing
+    - "software testing"
+    # Excel / data entry / office
+    - "excel"
+    - "data entry"
+    # customer service / retail / sales / communication / English
+    - "customer service"
+    - "retail sales"
+    - "communication skills"
+    - "spoken english"
+    # accounting / banking / insurance
+    - "tally gst"
+    - "accounting"
+    - "banking insurance"
+    # healthcare / teaching / hospitality / logistics
+    - "healthcare assistant"
+    - "teaching"
+    - "hospitality"
+    - "warehouse logistics"
+    # trades
+    - "electrician"
+    - "solar"
+    - "welding"
+    - "cnc fitter"
+    - "electric vehicle"
+    - "plumbing"
+    - "mobile repair"
+    - "beauty"
+    - "tailoring"
+    # digital / creative / web
+    - "digital marketing"
+    - "graphic design"
+    - "video editing"
+    - "web development"
+    # agriculture
+    - "agriculture"
+  # Provider/source name substring (case-insensitive) -> recognition. First match wins.
+  recognition_by_provider:
+    nptel: university          # IIT/IISc-issued certificates with NPTEL (government funded)
+    swayam: government
+    nielit: government
+    skill india: government
+    skill_india: government
+    microsoft: industry
+    google: industry
+    ibm: industry
+    tcs: industry
+    infosys: industry
+  default_recognition: completion
+  default_max_requests: 100     # per source per run (enabled sources)
+  # Opt-in sources: spacing FLOOR (a source may be slower, never faster) and request cap.
+  opt_in_min_delay_seconds: 10.0
+  opt_in_max_delay_seconds: 15.0
+  opt_in_max_requests: 50
+  export_only_tagged: true      # courses.jsonl: only courses with >= 1 tagged skill
+
+  sources:
+    # -------------------------------------------------------------- ENABLED (compliant) ----
+    microsoft_learn:
+      enabled: true
+      # Official public Catalog API. No free-text search: one request per filter per locale,
+      # always level=beginner. Filter slugs are UNVERIFIED - check them against the
+      # `products` / `roles` / `subjects` lists the API itself returns.
+      locales: [en-us, hi-in]
+      types: [modules, learningPaths]
+      level: beginner
+      filters:
+        - {product: excel}
+        - {product: word}
+        - {product: windows}
+        - {product: microsoft-365}
+        - {product: power-bi}
+        - {role: student}
+        - {role: business-user}
+    # The portals below are BEST-EFFORT listing-page adapters (JSON-LD -> embedded JSON ->
+    # CSS cards). Override `search_url` ({query} placeholder), `pages`, `selectors`
+    # (card/title/link/provider/duration/price/language/level) when the sites change.
+    swayam:
+      enabled: true
+      max_terms: 30
+    nptel:
+      enabled: true
+      max_terms: 30
+    skill_india_digital:
+      enabled: true
+      max_terms: 30
+    nielit:
+      enabled: true
+      # No site search: list centre course pages here (URL unverified).
+      pages: ["https://www.nielit.gov.in/content/short-term-courses"]
+    ibm_skillsbuild:
+      enabled: true
+      max_terms: 30
+    google_skillshop:
+      enabled: true
+      max_terms: 30
+      # Google Digital Garage pages can be added here:
+      # pages: ["https://learndigital.withgoogle.com/digitalgarage/courses"]
+    great_learning:
+      enabled: true
+      max_terms: 30
+    tcs_ion:
+      enabled: true
+      max_terms: 10
+      max_links_per_page: 3      # follow up to 3 course pages per search result page (JSON-LD)
+    infosys_springboard:
+      enabled: true              # mostly behind login; we never log in - expect little or nothing
+
+    # ------------------------------------------------ DISABLED (opt-in, ToS / legal risk) ----
+    # WARNING: these sites' Terms of Use restrict automated access. The adapters call ONLY
+    # official JSON APIs (never HTML), and edX/Udemy need YOUR OWN API credentials in env vars.
+    # Do NOT set `enabled: true` unless you have permission or have reviewed the current ToS
+    # and robots.txt and accept the responsibility. When enabled they always obey robots.txt,
+    # never retry, stop at the first 403/429/challenge, wait >= 10 s between requests and
+    # make at most `max_requests` (default 50) requests per run.
+    coursera:
+      enabled: false
+      max_requests: 50
+      max_pages: 1
+    edx:
+      enabled: false             # also needs EDX_CLIENT_ID / EDX_CLIENT_SECRET
+      max_requests: 50
+      # token_url: "https://api.edx.org/oauth2/v1/access_token"
+      # search_url: "https://discovery.edx.org/api/v1/courses/?q={query}&page_size=20"
+    udemy:
+      enabled: false             # also needs UDEMY_CLIENT_ID / UDEMY_CLIENT_SECRET (affiliate API)
+      max_requests: 50
+      languages: [en, hi]
+      price_filter: price-free
+
+# =====================================================================================
+# TAGGING  (`coursedigi-scraper tag`) - skills.yaml / roles.yaml from taxonomy_dir
+# =====================================================================================
+tagging:
+  title_confidence: 1.0
+  description_confidence: 0.6
+  description_bonus_per_extra_keyword: 0.1
+  description_confidence_max: 0.9
+  min_confidence: 0.5
+  # Fallback role when no roles.yaml job_keywords match: role family -> candidate role ids
+  # (first id present in roles.yaml wins). Update once shared/taxonomy/roles.yaml is final.
+  role_family_to_role:
+    it_support: [it_helpdesk, it_support]
+    qa_manual: [qa_manual_tester, qa_tester, software_tester]
+    data_entry: [data_entry_operator, data_entry]
+    customer_support: [customer_support_executive, customer_support, bpo_associate]
+
+demand:
+  window_days: null             # null = all canonical postings; e.g. 60 = last 60 days only

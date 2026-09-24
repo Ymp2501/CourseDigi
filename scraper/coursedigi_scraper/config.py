@@ -64,15 +64,75 @@ class SourceConfig(BaseModel):
         return (self.model_extra or {}).get(key, default)
 
 
+class CoursesConfig(BaseModel):
+    """`courses:` section - course catalogue collection (see courses/ and README)."""
+
+    #: Search terms typed into query-based course sources, one request per term per source.
+    search_terms: list[str] = Field(default_factory=list)
+    #: Case-insensitive substring of the provider name (or source name) -> recognition.
+    #: First match wins; anything unmatched gets `default_recognition`.
+    recognition_by_provider: dict[str, str] = Field(default_factory=dict)
+    default_recognition: str | None = "completion"
+    #: Default cap on requests per source per `courses collect` run (sources may set `max_requests`).
+    default_max_requests: int = 100
+    #: Opt-in (ToS-sensitive) sources: minimum spacing between requests and request cap.
+    #: The spacing is a FLOOR - a source config can make it slower, never faster.
+    opt_in_min_delay_seconds: float = 10.0
+    opt_in_max_delay_seconds: float = 15.0
+    opt_in_max_requests: int = 50
+    #: `export` writes only courses with at least one tagged skill (false = all courses).
+    export_only_tagged: bool = True
+    sources: dict[str, SourceConfig] = Field(default_factory=dict)
+
+
+class TaggingConfig(BaseModel):
+    """`tagging:` section - skill tagging of postings and courses (tagging.py)."""
+
+    title_confidence: float = 1.0          # skill keyword found in the title
+    description_confidence: float = 0.6    # ... only in the description (one keyword)
+    description_bonus_per_extra_keyword: float = 0.1
+    description_confidence_max: float = 0.9
+    min_confidence: float = 0.5            # skills below this are not exported
+    #: Fallback when no roles.yaml job_keywords match: existing role family -> role id, or a
+    #: list of candidate ids (the first one present in roles.yaml is used). Unknown ids are
+    #: ignored with a warning.
+    role_family_to_role: dict[str, str | list[str]] = Field(default_factory=dict)
+
+
+class DemandConfig(BaseModel):
+    """`demand:` section - skill_demand.csv / role_demand.csv."""
+
+    #: Only count postings whose date (posted_at, else first_seen_at) is within this many
+    #: days of the newest one. null = all canonical postings.
+    window_days: int | None = None
+
+
 class AppConfig(BaseModel):
     db_path: str = "data/coursedigi.duckdb"
     export_dir: str = "data/exports"
+    #: CONTRACT.md exports (skill_demand.csv, role_demand.csv, courses.jsonl) go here.
+    contract_export_dir: str = "exports"
+    #: shared/ locations, relative to the directory of the config file.
+    taxonomy_dir: str = "../shared/taxonomy"
+    reference_dir: str = "../shared/reference"
+    #: Set by load_config: directory of the config file (for resolving relative paths).
+    config_dir: str | None = None
     http: HttpConfig = Field(default_factory=HttpConfig)
     cities: list[CityConfig] = Field(default_factory=list)
     role_families: dict[str, RoleFamilyConfig] = Field(default_factory=dict)
     filters: FilterConfig = Field(default_factory=FilterConfig)
     dedupe: DedupeConfig = Field(default_factory=DedupeConfig)
     sources: dict[str, SourceConfig] = Field(default_factory=dict)
+    courses: CoursesConfig = Field(default_factory=CoursesConfig)
+    tagging: TaggingConfig = Field(default_factory=TaggingConfig)
+    demand: DemandConfig = Field(default_factory=DemandConfig)
+
+    def resolve_path(self, value: str | Path) -> Path:
+        """Relative paths are taken relative to the config file's directory (else the CWD)."""
+        p = Path(value)
+        if p.is_absolute() or self.config_dir is None:
+            return p
+        return Path(self.config_dir) / p
 
     def city(self, name: str) -> CityConfig | None:
         for c in self.cities:
@@ -87,4 +147,5 @@ def load_config(path: str | Path = "config.yaml") -> AppConfig:
         raise FileNotFoundError(f"Config file not found: {path}")
     with path.open(encoding="utf-8") as fh:
         data = yaml.safe_load(fh) or {}
+    data.setdefault("config_dir", str(path.resolve().parent))
     return AppConfig.model_validate(data)

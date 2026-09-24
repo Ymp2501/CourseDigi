@@ -1,0 +1,202 @@
+"""Exports defined in shared/CONTRACT.md: skill_demand.csv, role_demand.csv (§4), courses.jsonl (§3).
+
+Demand rules
+  * Only canonical postings (id == canonical_id, i.e. after dedupe) that have a role in
+    `posting_roles` (run `tag` first) and a city that maps to a `shared/reference/cities.json`
+    id. Remote postings without a city and unmapped cities are skipped (counted in the summary).
+  * City mapping: the posting's `city` (config city name) is compared, after case-folding and
+    whitespace normalisation, with each cities.json entry's id, English name, Hindi name and
+    aliases. First match wins.
+  * A posting "has" a skill when posting_skills.confidence >= tagging.min_confidence.
+  * Window: the posting date is posted_at, else first_seen_at. window_end = newest date,
+    window_start = oldest date - or window_end - demand.window_days (older postings dropped).
+    Both are the same on every row of one export.
+  * share = postings_with_skill / postings_total, rounded to 4 decimals. Rows with 0 postings
+    with the skill are not written.
+courses.jsonl
+  * One CONTRACT §3 record per course; `skills` = tagged skills with confidence >=
+    tagging.min_confidence (highest confidence first), `fields` from course_fields.
+  * `skills_confidence` = mean confidence of the exported skills (a single 0..1 number, as the
+    contract says); the per-skill values are in the extra key `skill_confidences`.
+  * `only_tagged=True` (default, config `courses.export_only_tagged`) writes only courses with
+    at least one skill; `False` writes all.
+"""
+from __future__ import annotations
+
+import csv
+import json
+import re
+import unicodedata
+from collections import defaultdict
+from dataclasses import dataclass, field
+from datetime import date, timedelta
+from pathlib import Path
+from typing import Any
+
+from .config import AppConfig
+from .db import Database
+from .logging_setup import get_logger
+
+log = get_logger(__name__)
+
+SKILL_DEMAND_HEADER = ["city_id", "role_id", "skill_id", "postings_with_skill", "postings_total", "share",
+                       "window_start", "window_end"]
+ROLE_DEMAND_HEADER = ["city_id", "role_id", "postings_total", "window_start", "window_end"]
+COURSE_KEYS = ["id", "title", "provider", "url", "cost_inr", "cost_note", "total_hours", "languages", "device",
+               "credential", "recognition", "prerequisites", "skills", "fields", "free_alternative_id", "why_paid",
+               "level", "source", "source_url", "verified", "verified_at", "notes", "description", "fetched_at",
+               "raw_hash", "skills_confidence", "skill_confidences"]
+
+
+def _norm(s: str) -> str:
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFC", s).casefold()).strip()
+
+
+class CityIndex:
+    """Name/alias -> city id from shared/reference/cities.json."""
+
+    def __init__(self, cities: list[dict]):
+        self.by_name: dict[str, str] = {}
+        for c in cities:
+            cid = c.get("id")
+            if not cid:
+                continue
+            names: list[str] = [cid]
+            for key in ("name", "aliases"):
+                v = c.get(key)
+                if isinstance(v, str):
+                    names.append(v)
+                elif isinstance(v, dict):
+                    for x in v.values():
+                        names.extend(x if isinstance(x, list) else [x])
+                elif isinstance(v, list):
+                    names.extend(v)
+            for n in names:
+                if isinstance(n, str) and n.strip():
+                    self.by_name.setdefault(_norm(n), cid)
+
+    @classmethod
+    def load(cls, path: str | Path) -> "CityIndex":
+        data = json.loads(Path(path).read_text(encoding="utf-8"))
+        return cls(data.get("cities", []) if isinstance(data, dict) else data)
+
+    def city_id(self, name: str | None) -> str | None:
+        return self.by_name.get(_norm(name)) if name else None
+
+
+@dataclass
+class DemandSummary:
+    postings_counted: int = 0
+    skipped_no_role: int = 0
+    skipped_no_city: int = 0
+    skipped_unmapped_city: dict[str, int] = field(default_factory=dict)
+    skipped_outside_window: int = 0
+    window_start: str | None = None
+    window_end: str | None = None
+    skill_rows: int = 0
+    role_rows: int = 0
+
+
+def export_demand(cfg: AppConfig, db: Database, out_dir: str | Path, cities: CityIndex) -> tuple[Path, Path, DemandSummary]:
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    s = DemandSummary()
+    rows = db.con.execute(
+        """
+        SELECT p.id, p.city, CAST(COALESCE(p.posted_at, p.first_seen_at, p.fetched_at) AS DATE) AS d, r.role_id
+        FROM postings p LEFT JOIN posting_roles r ON r.posting_id = p.id
+        WHERE p.id = p.canonical_id
+        ORDER BY p.id
+        """
+    ).fetchall()
+    kept: list[tuple[str, str, date, str]] = []
+    for pid, city, d, role in rows:
+        if role is None:
+            s.skipped_no_role += 1
+            continue
+        if not city:
+            s.skipped_no_city += 1
+            continue
+        cid = cities.city_id(city)
+        if cid is None:
+            s.skipped_unmapped_city[city] = s.skipped_unmapped_city.get(city, 0) + 1
+            continue
+        kept.append((pid, cid, d, role))
+    if kept:
+        end = max(k[2] for k in kept)
+        if cfg.demand.window_days is not None:
+            start = end - timedelta(days=cfg.demand.window_days)
+            before = len(kept)
+            kept = [k for k in kept if k[2] >= start]
+            s.skipped_outside_window = before - len(kept)
+        else:
+            start = min(k[2] for k in kept)
+        s.window_start, s.window_end = start.isoformat(), end.isoformat()
+    s.postings_counted = len(kept)
+
+    skills_by_posting: dict[str, set[str]] = defaultdict(set)
+    for pid, sid in db.con.execute("SELECT posting_id, skill_id FROM posting_skills WHERE confidence >= ?",
+                                   [cfg.tagging.min_confidence]).fetchall():
+        skills_by_posting[pid].add(sid)
+
+    totals: dict[tuple[str, str], int] = defaultdict(int)
+    with_skill: dict[tuple[str, str, str], int] = defaultdict(int)
+    for pid, cid, _, role in kept:
+        totals[(cid, role)] += 1
+        for sid in skills_by_posting.get(pid, ()):
+            with_skill[(cid, role, sid)] += 1
+
+    skill_path, role_path = out / "skill_demand.csv", out / "role_demand.csv"
+    with skill_path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(SKILL_DEMAND_HEADER)
+        for (cid, role, sid), n in sorted(with_skill.items()):
+            total = totals[(cid, role)]
+            w.writerow([cid, role, sid, n, total, f"{n / total:.4f}", s.window_start, s.window_end])
+            s.skill_rows += 1
+    with role_path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(ROLE_DEMAND_HEADER)
+        for (cid, role), total in sorted(totals.items()):
+            w.writerow([cid, role, total, s.window_start, s.window_end])
+            s.role_rows += 1
+    if s.skipped_unmapped_city:
+        log.warning("demand_unmapped_cities", extra={"cities": s.skipped_unmapped_city})
+    log.info("demand_exported", extra={k: v for k, v in s.__dict__.items()})
+    return skill_path, role_path, s
+
+
+def course_export_records(cfg: AppConfig, db: Database, only_tagged: bool = True) -> list[dict[str, Any]]:
+    min_conf = cfg.tagging.min_confidence
+    skills: dict[str, list[tuple[str, float]]] = defaultdict(list)
+    for cid, sid, conf in db.con.execute(
+            "SELECT course_id, skill_id, confidence FROM course_skills WHERE confidence >= ? "
+            "ORDER BY course_id, confidence DESC, skill_id", [min_conf]).fetchall():
+        skills[cid].append((sid, conf))
+    fields: dict[str, list[str]] = defaultdict(list)
+    for cid, fid in db.con.execute("SELECT course_id, field_id FROM course_fields").fetchall():
+        fields[cid].append(fid)
+    out = []
+    for course in db.iter_courses():
+        tagged = skills.get(course.id, [])
+        if only_tagged and not tagged:
+            continue
+        rec = course.model_dump(mode="json")
+        rec["skills"] = [sid for sid, _ in tagged]
+        rec["fields"] = fields.get(course.id, [])
+        rec["skills_confidence"] = round(sum(c for _, c in tagged) / len(tagged), 3) if tagged else None
+        rec["skill_confidences"] = {sid: c for sid, c in tagged}
+        out.append({k: rec.get(k) for k in COURSE_KEYS})
+    return out
+
+
+def export_courses_jsonl(cfg: AppConfig, db: Database, out_dir: str | Path, only_tagged: bool = True) -> tuple[Path, int]:
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    path = out / "courses.jsonl"
+    records = course_export_records(cfg, db, only_tagged)
+    with path.open("w", encoding="utf-8") as fh:
+        for r in records:
+            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+    log.info("courses_exported", extra={"path": str(path), "courses": len(records), "only_tagged": only_tagged})
+    return path, len(records)

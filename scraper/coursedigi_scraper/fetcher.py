@@ -154,23 +154,33 @@ class Fetcher:
         city: str | None = None,
         params: dict | None = None,
         headers: dict | None = None,
+        force_robots: bool = False,
+        max_retries: int | None = None,
+        retry_on_429: bool = True,
     ) -> RawResponse | None:
         """Fetch a URL. Returns the final response (any status) as a RawResponse.
 
         Returns None in dry-run mode. Raises RobotsDisallowed or FetchError.
+
+        Stricter settings used by opt-in (ToS-sensitive) sources:
+        `force_robots` checks robots.txt even when `http.respect_robots` is false,
+        `max_retries` overrides the configured retry count, and `retry_on_429=False`
+        returns a 429 immediately instead of backing off and trying again.
+        `headers` are sent but never stored or logged (they may carry credentials).
         """
         full_url = str(httpx.URL(url, params=params)) if params else url
         if self.dry_run:
             self.planned_urls.append(full_url)
             log.info("dry_run_would_fetch", extra={"source": source, "url": full_url})
             return None
-        if self.cfg.respect_robots and not self.robots.allowed(full_url):
+        if (self.cfg.respect_robots or force_robots) and not self.robots.allowed(full_url):
             raise RobotsDisallowed(full_url)
 
         host = urlsplit(full_url).netloc
         last_error: Exception | None = None
         resp: httpx.Response | None = None
-        for attempt in range(self.cfg.max_retries + 1):
+        retries = self.cfg.max_retries if max_retries is None else max_retries
+        for attempt in range(retries + 1):
             try:
                 with self.limiter.acquire(host):
                     self.request_count += 1
@@ -179,8 +189,8 @@ class Fetcher:
             except httpx.HTTPError as exc:
                 last_error, resp = exc, None
                 log.warning("fetch_error", extra={"source": source, "url": full_url, "attempt": attempt, "error": str(exc)})
-            retryable = resp is None or resp.status_code == 429 or resp.status_code >= 500
-            if not retryable or attempt == self.cfg.max_retries:
+            retryable = resp is None or (resp.status_code == 429 and retry_on_429) or resp.status_code >= 500
+            if not retryable or attempt == retries:
                 break
             wait = self._backoff(attempt, resp.headers.get("Retry-After") if resp is not None else None)
             log.info("backoff", extra={"source": source, "url": full_url, "attempt": attempt, "wait_s": round(wait, 1),
@@ -199,3 +209,26 @@ class Fetcher:
             query=query,
             city=city,
         )
+
+    def post_form(self, url: str, *, source: str, data: dict, force_robots: bool = True) -> httpx.Response | None:
+        """One polite form POST (used only for OAuth token exchange by opt-in API adapters).
+
+        No retries. Robots-checked, rate-limited like `get`. The response is returned to
+        the caller and NOT turned into a RawResponse: token responses must never be stored.
+        The form data (client secrets) is never logged.
+        """
+        if self.dry_run:
+            self.planned_urls.append(f"POST {url}")
+            log.info("dry_run_would_post", extra={"source": source, "url": url})
+            return None
+        if (self.cfg.respect_robots or force_robots) and not self.robots.allowed(url):
+            raise RobotsDisallowed(url)
+        host = urlsplit(url).netloc
+        try:
+            with self.limiter.acquire(host):
+                self.request_count += 1
+                resp = self.client.post(url, data=data)
+        except httpx.HTTPError as exc:
+            raise FetchError(f"POST {url}: {exc}") from exc
+        log.info("posted", extra={"source": source, "url": url, "status": resp.status_code})
+        return resp

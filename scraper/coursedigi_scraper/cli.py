@@ -8,6 +8,9 @@ from typing import Optional
 import typer
 
 from .config import AppConfig, load_config
+from .contract_exports import CityIndex, export_courses_jsonl, export_demand
+from .courses.pipeline import RAW_TABLE as COURSE_RAW_TABLE, collect_courses, parse_courses
+from .courses.registry import COURSE_REGISTRY
 from .db import Database
 from .dedupe import run_dedupe
 from .fetcher import Fetcher
@@ -16,8 +19,12 @@ from .models import RawResponse, utcnow
 from .pipeline import collect as run_collect, parse_all
 from .reporting import compute_stats, export as run_export
 from .sources import REGISTRY
+from .tagging import load_taxonomy, run_tagging
 
 app = typer.Typer(add_completion=False, help="CourseDigi job-posting collection pipeline.", no_args_is_help=True)
+courses_app = typer.Typer(add_completion=False, no_args_is_help=True,
+                          help="Course catalogue collection: sources | collect | parse | stats | export | import-raw.")
+app.add_typer(courses_app, name="courses")
 
 
 class State:
@@ -149,15 +156,61 @@ def stats(as_json: bool = typer.Option(False, "--json", help="Machine-readable o
 
 
 @app.command()
-def export(out_dir: Optional[Path] = typer.Option(None, "--out", help="Output directory (default export_dir).")):
-    """Write deduplicated postings to postings.csv and postings.parquet."""
+def export(
+    out_dir: Optional[Path] = typer.Option(None, "--out", help="Output directory for everything "
+                                           "(default: export_dir for postings, contract_export_dir for the rest)."),
+    contract: bool = typer.Option(True, "--contract/--no-contract",
+                                  help="Also write skill_demand.csv, role_demand.csv and courses.jsonl (CONTRACT.md)."),
+    courses_all: Optional[bool] = typer.Option(None, "--courses-all/--courses-tagged-only",
+                                               help="courses.jsonl: all courses, or only those with >= 1 skill "
+                                                    "(default: courses.export_only_tagged)."),
+):
+    """Write deduplicated postings (CSV + Parquet) and the CONTRACT.md exports."""
     cfg = _cfg()
     db = _db(cfg)
     try:
         csv_path, pq_path, n = run_export(db, out_dir or cfg.export_dir)
+        typer.echo(f"wrote {n} postings to {csv_path} and {pq_path}")
+        if contract:
+            _contract_exports(cfg, db, out_dir or Path(cfg.contract_export_dir), courses_all)
     finally:
         db.close()
-    typer.echo(f"wrote {n} postings to {csv_path} and {pq_path}")
+
+
+def _contract_exports(cfg: AppConfig, db: Database, out: Path, courses_all: Optional[bool]) -> None:
+    if db.count("posting_roles") == 0 and db.count("postings") > 0:
+        typer.echo("warning: posting_roles is empty - run `coursedigi-scraper tag` first", err=True)
+    cities_path = cfg.resolve_path(cfg.reference_dir) / "cities.json"
+    if cities_path.exists():
+        skill_path, role_path, d = export_demand(cfg, db, out, CityIndex.load(cities_path))
+        typer.echo(f"wrote {d.skill_rows} rows to {skill_path} and {d.role_rows} rows to {role_path} "
+                   f"({d.postings_counted} canonical postings, window {d.window_start}..{d.window_end}; skipped: "
+                   f"no role {d.skipped_no_role}, no city {d.skipped_no_city}, unmapped city "
+                   f"{sum(d.skipped_unmapped_city.values())}, outside window {d.skipped_outside_window})")
+    else:
+        typer.echo(f"warning: {cities_path} not found - skill_demand.csv / role_demand.csv not written", err=True)
+    only_tagged = cfg.courses.export_only_tagged if courses_all is None else not courses_all
+    path, n = export_courses_jsonl(cfg, db, out, only_tagged=only_tagged)
+    typer.echo(f"wrote {n} courses to {path} ({'only tagged' if only_tagged else 'all'})")
+
+
+@app.command()
+def tag(taxonomy_dir: Optional[Path] = typer.Option(None, "--taxonomy-dir", help="Override taxonomy_dir.")):
+    """Tag postings and courses with skill ids, assign roles to postings. Re-runnable (rebuilds tables)."""
+    cfg = _cfg()
+    try:
+        taxonomy = load_taxonomy(taxonomy_dir or cfg.resolve_path(cfg.taxonomy_dir))
+    except FileNotFoundError as exc:
+        typer.echo(f"error: {exc}", err=True)
+        raise typer.Exit(1)
+    db = _db(cfg)
+    try:
+        s = run_tagging(cfg, db, taxonomy)
+    finally:
+        db.close()
+    typer.echo(f"postings: {s.postings} ({s.postings_with_skills} with skills, {s.postings_with_role} with a role "
+               f"{s.role_methods}); courses: {s.courses} ({s.courses_with_skills} with skills); "
+               f"rows: posting_skills={s.posting_skill_rows} course_skills={s.course_skill_rows}")
 
 
 @app.command("import-raw")
@@ -180,6 +233,137 @@ def import_raw(
     db = _db(cfg)
     try:
         new = db.insert_raw(raw)
+    finally:
+        db.close()
+    typer.echo(f"{'stored' if new else 'already stored'}: {raw.id}")
+
+
+# ------------------------------------------------------------------ courses ----
+
+
+@courses_app.command("sources")
+def courses_sources():
+    """List course adapters, whether each is enabled, and opt-in / fragility notes."""
+    cfg = _cfg()
+    for name, cls in COURSE_REGISTRY.items():
+        sc = cfg.courses.sources.get(name)
+        flag = "ENABLED " if sc and sc.enabled else "disabled"
+        note = "  [opt-in: ToS-sensitive]" if cls.opt_in else ""
+        ready, why = cls(cfg, sc).ready()
+        extra = f"  ({why})" if not ready else ""
+        typer.echo(f"{flag}  {name:22s}{note}{extra}  - {cls.fragility}")
+
+
+@courses_app.command("collect")
+def courses_collect(
+    source: Optional[list[str]] = typer.Option(None, "--source", "-s", help="Only these course sources (repeatable)."),
+    limit: Optional[int] = typer.Option(None, "--limit", help="Max responses stored per source."),
+    dry_run: bool = typer.Option(False, "--dry-run", help="Print what would be fetched; no network, no writes."),
+):
+    """Fetch enabled course sources and store every raw response (no parsing)."""
+    cfg = _cfg()
+    unknown = [s for s in source or [] if s not in COURSE_REGISTRY]
+    if unknown:
+        raise typer.BadParameter(f"unknown course source(s): {unknown}; known: {sorted(COURSE_REGISTRY)}")
+    db = Database(":memory:") if dry_run else _db(cfg)
+    fetcher = Fetcher(cfg.http, dry_run=dry_run)
+    try:
+        results = collect_courses(cfg, db, fetcher, sources=source, limit=limit)
+    finally:
+        fetcher.close()
+        db.close()
+    for url in fetcher.planned_urls:
+        typer.echo(f"would fetch: {url}")
+    for r in results:
+        typer.echo(f"{r.source:22s} {r.status:18s} requests={r.requests:<4d} new={r.raw_new:<4d} "
+                   f"dup={r.raw_duplicate:<4d} {r.message or ''}")
+
+
+@courses_app.command("parse")
+def courses_parse(
+    source: Optional[str] = typer.Option(None, "--source", "-s", help="Only re-parse this source."),
+    rebuild: bool = typer.Option(False, "--rebuild", help="Delete existing courses (of --source) first."),
+):
+    """Build/refresh `courses` from stored course_raw_responses. Idempotent."""
+    cfg = _cfg()
+    db = _db(cfg)
+    try:
+        s = parse_courses(cfg, db, source=source, rebuild=rebuild)
+    finally:
+        db.close()
+    typer.echo(f"course raw responses: {s.raw_seen} (unparseable: {s.raw_failed}); courses parsed: "
+               f"{s.courses_parsed}; distinct: {s.courses_kept}")
+
+
+@courses_app.command("stats")
+def courses_stats():
+    """Courses per source and field coverage (cost, hours, languages, level)."""
+    cfg = _cfg()
+    db = _db(cfg)
+    try:
+        rows = db.con.execute(
+            """SELECT source, COUNT(*),
+                      SUM(CASE WHEN cost_inr IS NOT NULL THEN 1 ELSE 0 END),
+                      SUM(CASE WHEN total_hours IS NOT NULL THEN 1 ELSE 0 END),
+                      SUM(CASE WHEN languages IS NOT NULL THEN 1 ELSE 0 END),
+                      SUM(CASE WHEN level IS NOT NULL THEN 1 ELSE 0 END),
+                      (SELECT COUNT(DISTINCT cs.course_id) FROM course_skills cs JOIN courses c2 ON c2.id = cs.course_id
+                        WHERE c2.source = c.source)
+               FROM courses c GROUP BY source ORDER BY source""").fetchall()
+        runs = db.con.execute(
+            """SELECT source, status, requests, raw_new, message FROM course_source_runs
+               WHERE run_id = (SELECT run_id FROM course_source_runs ORDER BY finished_at DESC LIMIT 1)
+               ORDER BY source""").fetchall()
+        raw_n = db.count(COURSE_RAW_TABLE)
+    finally:
+        db.close()
+    typer.echo(f"course raw responses: {raw_n}")
+    typer.echo("source                  courses  cost  hours  langs  level  tagged")
+    for src, n, cost, hours, langs, level, tagged in rows:
+        typer.echo(f"{src:22s} {n:8d} {cost:5d} {hours:6d} {langs:6d} {level:6d} {tagged:7d}")
+    if runs:
+        typer.echo("\nlast courses collect run:")
+        for src, status, req, new, msg in runs:
+            typer.echo(f"  {src:22s} {status:18s} requests={req} new={new} {msg or ''}")
+
+
+@courses_app.command("export")
+def courses_export(
+    out_dir: Optional[Path] = typer.Option(None, "--out", help="Output directory (default contract_export_dir)."),
+    all_courses: Optional[bool] = typer.Option(None, "--all/--tagged-only",
+                                               help="All courses, or only those with >= 1 skill "
+                                                    "(default: courses.export_only_tagged)."),
+):
+    """Write courses.jsonl (CONTRACT.md §3). Run `tag` first so skills/fields are filled."""
+    cfg = _cfg()
+    db = _db(cfg)
+    try:
+        only_tagged = cfg.courses.export_only_tagged if all_courses is None else not all_courses
+        path, n = export_courses_jsonl(cfg, db, out_dir or Path(cfg.contract_export_dir), only_tagged=only_tagged)
+    finally:
+        db.close()
+    typer.echo(f"wrote {n} courses to {path} ({'only tagged' if only_tagged else 'all'})")
+
+
+@courses_app.command("import-raw")
+def courses_import_raw(
+    source: str = typer.Option(..., "--source", "-s"),
+    file: Path = typer.Option(..., "--file", "-f", exists=True, help="Saved response body (JSON/HTML)."),
+    url: str = typer.Option(..., "--url", help="URL the body came from."),
+    query: Optional[str] = typer.Option(None, "--query", help="Search term it answered."),
+    content_type: Optional[str] = typer.Option(None, "--content-type"),
+):
+    """Store a saved course response file as a raw response (offline work / manual downloads)."""
+    if source not in COURSE_REGISTRY:
+        raise typer.BadParameter(f"unknown course source {source!r}")
+    cfg = _cfg()
+    body = file.read_text(encoding="utf-8")
+    ctype = content_type or ("application/json" if file.suffix == ".json" else "text/html; charset=utf-8")
+    raw = RawResponse(source=source, url=url, status=200, content_type=ctype, body=body, query=query,
+                      fetched_at=utcnow(), run_id="import")
+    db = _db(cfg)
+    try:
+        new = db.insert_raw(raw, table=COURSE_RAW_TABLE)
     finally:
         db.close()
     typer.echo(f"{'stored' if new else 'already stored'}: {raw.id}")

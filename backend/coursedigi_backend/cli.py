@@ -1,0 +1,182 @@
+"""`coursedigi-backend` command line: migrations, data loads, API server, one-off roadmaps."""
+from __future__ import annotations
+
+import json
+import logging
+import sys
+from pathlib import Path
+from typing import Optional
+
+import typer
+
+from .config import DataPaths, database_url
+from .db import make_engine, make_sessionmaker, session_scope
+
+app = typer.Typer(help="CourseDigi back end: database, loaders, recommender API.", no_args_is_help=True)
+db_app = typer.Typer(help="Database migrations (Alembic).", no_args_is_help=True)
+load_app = typer.Typer(help="Load shared/ data and scraper exports into the database (idempotent).", no_args_is_help=True)
+app.add_typer(db_app, name="db")
+app.add_typer(load_app, name="load")
+
+_state: dict = {"url": None}
+
+
+@app.callback()
+def main(
+    database_url_opt: Optional[str] = typer.Option(None, "--database-url", envvar="DATABASE_URL", help="SQLAlchemy URL (default: DATABASE_URL or local MySQL)."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="Log every skipped row / warning."),
+) -> None:
+    _state["url"] = database_url_opt or database_url()
+    logging.basicConfig(level=logging.INFO if verbose else logging.ERROR, format="%(levelname)s %(name)s: %(message)s")
+
+
+def _factory():
+    return make_sessionmaker(make_engine(_state["url"]))
+
+
+def _print(reports) -> None:
+    for r in reports:
+        typer.echo(r.summary())
+        for w in r.warnings[:5]:
+            typer.echo(f"    - {w}")
+        if len(r.warnings) > 5:
+            typer.echo(f"    ... {len(r.warnings) - 5} more warnings (use -v to log all)")
+
+
+# ------------------------------------------------------------------ db
+
+
+@db_app.command("upgrade")
+def db_upgrade(revision: str = typer.Argument("head")) -> None:
+    """Apply migrations up to REVISION (default: head)."""
+    from .migrate import upgrade
+
+    upgrade(_state["url"], revision)
+    typer.echo(f"database upgraded to {revision}")
+
+
+@db_app.command("downgrade")
+def db_downgrade(revision: str = typer.Argument("base")) -> None:
+    """Revert migrations down to REVISION (default: base = empty database)."""
+    from .migrate import downgrade
+
+    downgrade(_state["url"], revision)
+    typer.echo(f"database downgraded to {revision}")
+
+
+@db_app.command("current")
+def db_current() -> None:
+    """Show the current migration revision."""
+    from .migrate import current
+
+    current(_state["url"])
+
+
+# ------------------------------------------------------------------ load
+
+SkillsOpt = typer.Option(None, "--skills", help="skills.yaml (default shared/taxonomy/skills.yaml)")
+RolesOpt = typer.Option(None, "--roles", help="roles.yaml (default shared/taxonomy/roles.yaml)")
+CitiesOpt = typer.Option(None, "--cities", help="cities.json (default shared/reference/cities.json)")
+CuratedOpt = typer.Option(None, "--curated", help="curated courses.yaml (default shared/curated/courses.yaml)")
+ExportsOpt = typer.Option(None, "--exports", help="scraper exports dir (default scraper/exports)")
+
+
+def _paths(skills=None, roles=None, cities=None, curated=None, exports=None) -> DataPaths:
+    d = DataPaths()
+    return DataPaths(
+        skills=skills or d.skills, roles=roles or d.roles, cities=cities or d.cities,
+        curated_courses=curated or d.curated_courses, exports_dir=exports or d.exports_dir,
+    )
+
+
+@load_app.command("taxonomy")
+def load_taxonomy_cmd(skills: Optional[Path] = SkillsOpt, roles: Optional[Path] = RolesOpt) -> None:
+    """Load skills.yaml then roles.yaml."""
+    from .loader import load_taxonomy
+
+    p = _paths(skills=skills, roles=roles)
+    with session_scope(_factory()) as s:
+        _print(load_taxonomy(s, p.skills, p.roles))
+
+
+@load_app.command("cities")
+def load_cities_cmd(cities: Optional[Path] = CitiesOpt) -> None:
+    """Load cities.json."""
+    from .loader import load_cities
+
+    with session_scope(_factory()) as s:
+        _print([load_cities(s, _paths(cities=cities).cities)])
+
+
+@load_app.command("courses")
+def load_courses_cmd(curated: Optional[Path] = CuratedOpt, exports: Optional[Path] = ExportsOpt) -> None:
+    """Load curated courses + scraped courses.jsonl (curated wins by id or normalised URL)."""
+    from .loader import load_courses
+
+    p = _paths(curated=curated, exports=exports)
+    with session_scope(_factory()) as s:
+        _print(load_courses(s, p.curated_courses, p.scraped_courses))
+
+
+@load_app.command("demand")
+def load_demand_cmd(exports: Optional[Path] = ExportsOpt, prune: bool = typer.Option(True, help="Delete demand rows missing from the export.")) -> None:
+    """Load skill_demand.csv + role_demand.csv."""
+    from .loader import load_demand
+
+    p = _paths(exports=exports)
+    with session_scope(_factory()) as s:
+        _print(load_demand(s, p.skill_demand, p.role_demand, prune=prune))
+
+
+@load_app.command("all")
+def load_all_cmd(
+    skills: Optional[Path] = SkillsOpt, roles: Optional[Path] = RolesOpt, cities: Optional[Path] = CitiesOpt,
+    curated: Optional[Path] = CuratedOpt, exports: Optional[Path] = ExportsOpt,
+    prune: bool = typer.Option(True, help="Delete demand rows missing from the export."),
+) -> None:
+    """taxonomy -> cities -> courses -> demand, in one transaction."""
+    from .loader import load_all
+
+    with session_scope(_factory()) as s:
+        _print(load_all(s, _paths(skills, roles, cities, curated, exports), prune_demand=prune))
+
+
+# ------------------------------------------------------------------ run
+
+
+@app.command("serve")
+def serve(host: str = "127.0.0.1", port: int = 8000, reload: bool = False) -> None:
+    """Run the API with uvicorn."""
+    import os
+
+    import uvicorn
+
+    os.environ["DATABASE_URL"] = _state["url"]
+    uvicorn.run("coursedigi_backend.main:app", host=host, port=port, reload=reload)
+
+
+@app.command("recommend")
+def recommend_cmd(
+    answers_file: Path = typer.Argument(..., help="JSON file with web `Answers` (or {answers, roleId})."),
+    role_id: Optional[str] = typer.Option(None, "--role"),
+) -> None:
+    """Print the Roadmap JSON for one set of answers (debugging / examples)."""
+    from .recommender import RecommendationError, load_snapshot, recommend
+    from .recommender.config import RecConfig
+
+    data = json.loads(answers_file.read_text(encoding="utf-8"))
+    answers = data.get("answers", data)
+    role_id = role_id or data.get("roleId")
+    with _factory()() as s:
+        snap = load_snapshot(s)
+    try:
+        out = recommend(snap, answers, role_id, RecConfig.from_env())
+    except RecommendationError as e:
+        typer.echo(f"validation error: {e}", err=True)
+        raise typer.Exit(2)
+    json.dump(out, sys.stdout, ensure_ascii=False, indent=2)
+    sys.stdout.write("\n")
+
+
+if __name__ == "__main__":
+    app()

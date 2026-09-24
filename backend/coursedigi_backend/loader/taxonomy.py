@@ -1,0 +1,235 @@
+"""Load shared/taxonomy/skills.yaml and roles.yaml (CONTRACT §1, §2)."""
+from __future__ import annotations
+
+from pathlib import Path
+from typing import Any
+
+import yaml
+from sqlalchemy import select, update
+from sqlalchemy.orm import Session
+
+from ..models import Field, Role, RoleKeyword, RoleSkill, Skill, SkillPrerequisite
+from .common import LoadReport, RowError, bilingual, check_id, file_sha256, record_load, replace_children, str_list, upsert
+
+CATEGORIES = {"foundation", "digital", "language", "domain", "soft", "trade"}
+QUALIFICATIONS = {"other", "class12", "iti", "diploma", "graduate", "engineering", "postgraduate"}
+SUBJECTS = {"commerce", "arts", "science", "computer", "education", "other"}
+TEACHING_QUALS = {"bed", "deled", "ctet", "stet"}
+ENGLISH = {"low", "medium", "high"}
+DEVICES = {"phone", "shared_computer", "own_computer"}
+INTERESTS = {"computers", "people", "numbers", "teaching", "field"}
+
+
+def _read_yaml(path: Path, report: LoadReport) -> dict[str, Any] | None:
+    if not path.exists():
+        report.missing = True
+        return None
+    report.sha256 = file_sha256(path)
+    try:
+        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError as e:
+        report.warn(f"cannot parse YAML: {e}")
+        return None
+    if not isinstance(data, dict):
+        report.warn("top level must be a mapping")
+        return None
+    report.details["version"] = data.get("version")
+    return data
+
+
+def load_skills(session: Session, path: Path) -> LoadReport:
+    report = LoadReport("skills", str(path))
+    data = _read_yaml(path, report)
+    if data is None:
+        return report
+    items = data.get("skills") or []
+    rows: list[dict[str, Any]] = []
+    prereqs: dict[str, list[str]] = {}
+    seen: set[str] = set()
+    for i, raw in enumerate(items):
+        report.rows_read += 1
+        where = f"skills[{i}]"
+        try:
+            if not isinstance(raw, dict):
+                raise RowError("not a mapping")
+            sid = check_id(raw.get("id"))
+            where = f"skill {sid}"
+            if sid in seen:
+                raise RowError("duplicate id")
+            name_en, name_hi = bilingual(raw.get("name"), "name")
+            label_en, label_hi = bilingual(raw.get("label"), "label", required=False)
+            hint_en, hint_hi = bilingual(raw.get("hint"), "hint", required=False)
+            category = str(raw.get("category") or "domain")
+            if category not in CATEGORIES:
+                report.warn(f"{where}: unknown category {category!r}")
+            level = int(raw.get("level") or 1)
+            if level not in (1, 2, 3):
+                raise RowError(f"level must be 1..3, got {level}")
+            kw = raw.get("keywords") or {}
+            if not isinstance(kw, dict):
+                raise RowError("keywords must be {en: [...], hi: [...]}")
+            keywords = {lang: str_list(kw.get(lang), f"keywords.{lang}") for lang in ("en", "hi")}
+            prereqs[sid] = [check_id(p, "prerequisite id") for p in str_list(raw.get("prerequisites"), "prerequisites")]
+        except (RowError, ValueError, TypeError) as e:
+            report.skip(where, str(e))
+            continue
+        seen.add(sid)
+        rows.append(
+            dict(
+                id=sid, name_en=name_en, name_hi=name_hi, label_en=label_en, label_hi=label_hi, hint_en=hint_en,
+                hint_hi=hint_hi, category=category, level=level, onboarding=bool(raw.get("onboarding", False)),
+                sort_order=i, keywords=keywords, active=True,
+            )
+        )
+    upsert(session, Skill, rows)
+    # Skills that disappeared from the file are deactivated, not deleted (FKs from demand/courses).
+    if seen:
+        session.execute(update(Skill).where(Skill.id.not_in(seen)).values(active=False))
+    report.rows_loaded = len(rows)
+
+    # Prerequisite edges: only to known skills, and never closing a cycle.
+    known = set(session.scalars(select(Skill.id).where(Skill.active.is_(True))))
+    graph: dict[str, list[str]] = {s: [] for s in seen}
+    edges: list[dict[str, str]] = []
+    for sid in sorted(prereqs):
+        for p in prereqs[sid]:
+            if p not in known:
+                report.warn(f"skill {sid}: unknown prerequisite {p!r} dropped")
+                continue
+            if p == sid or _reaches(graph, p, sid):
+                report.warn(f"skill {sid}: prerequisite {p!r} would form a cycle; dropped")
+                continue
+            graph.setdefault(sid, []).append(p)
+            edges.append({"skill_id": sid, "prerequisite_id": p})
+    replace_children(session, SkillPrerequisite, "skill_id", seen, edges)
+    report.details["prerequisite_edges"] = len(edges)
+    report.details["onboarding"] = sum(1 for r in rows if r["onboarding"])
+    record_load(session, report)
+    return report
+
+
+def _reaches(graph: dict[str, list[str]], start: str, target: str) -> bool:
+    stack, seen = [start], set()
+    while stack:
+        n = stack.pop()
+        if n == target:
+            return True
+        if n in seen:
+            continue
+        seen.add(n)
+        stack.extend(graph.get(n, []))
+    return False
+
+
+def load_roles(session: Session, path: Path) -> LoadReport:
+    report = LoadReport("roles", str(path))
+    data = _read_yaml(path, report)
+    if data is None:
+        return report
+
+    # ---- fields
+    field_rows: list[dict[str, Any]] = []
+    for i, raw in enumerate(data.get("fields") or []):
+        try:
+            fid = check_id((raw or {}).get("id"), "field id")
+            en, hi = bilingual(raw.get("name"), "field name")
+        except (RowError, AttributeError) as e:
+            report.skip(f"fields[{i}]", str(e))
+            continue
+        if any(r["id"] == fid for r in field_rows):
+            report.skip(f"field {fid}", "duplicate id")
+            continue
+        field_rows.append(dict(id=fid, name_en=en, name_hi=hi, sort_order=i, active=True))
+    upsert(session, Field, field_rows)
+    field_ids = {r["id"] for r in field_rows}
+    if field_ids:
+        session.execute(update(Field).where(Field.id.not_in(field_ids)).values(active=False))
+    report.details["fields"] = len(field_rows)
+
+    known_skills = set(session.scalars(select(Skill.id).where(Skill.active.is_(True))))
+    known_fields = set(session.scalars(select(Field.id)))
+    if not known_skills:
+        report.warn("no skills in the database yet - load skills.yaml first; role skills will be dropped")
+
+    role_rows: list[dict[str, Any]] = []
+    skill_rows: list[dict[str, Any]] = []
+    kw_rows: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for i, raw in enumerate(data.get("roles") or []):
+        report.rows_read += 1
+        where = f"roles[{i}]"
+        try:
+            if not isinstance(raw, dict):
+                raise RowError("not a mapping")
+            rid = check_id(raw.get("id"), "role id")
+            where = f"role {rid}"
+            if rid in seen:
+                raise RowError("duplicate id")
+            field_id = raw.get("field")
+            if field_id not in known_fields:
+                raise RowError(f"unknown field {field_id!r}")
+            t_en, t_hi = bilingual(raw.get("title"), "title")
+            s_en, s_hi = bilingual(raw.get("summary"), "summary", required=False)
+            minq = str(raw.get("min_qualification") or "other")
+            if minq not in QUALIFICATIONS:
+                raise RowError(f"unknown min_qualification {minq!r}")
+            eng = str(raw.get("english_min") or "low")
+            if eng not in ENGLISH:
+                raise RowError(f"unknown english_min {eng!r}")
+            dev = str(raw.get("device_min") or "phone")
+            if dev not in DEVICES:
+                raise RowError(f"unknown device_min {dev!r}")
+            subjects = _known(report, where, "accepted_subjects", str_list(raw.get("accepted_subjects"), "accepted_subjects"), SUBJECTS)
+            tq = _known(report, where, "requires_teaching_qual", str_list(raw.get("requires_teaching_qual"), "requires_teaching_qual"), TEACHING_QUALS)
+            interests = _known(report, where, "interests", str_list(raw.get("interests"), "interests"), INTERESTS)
+            required = _known(report, where, "required_skills", str_list(raw.get("required_skills"), "required_skills"), known_skills)
+            nice = [s for s in _known(report, where, "nice_skills", str_list(raw.get("nice_skills"), "nice_skills"), known_skills) if s not in required]
+            sal = raw.get("typical_salary_inr_month") or [None, None]
+            sal_min, sal_max = (int(sal[0]) if sal[0] else None, int(sal[1]) if len(sal) > 1 and sal[1] else None)
+            kw = raw.get("job_keywords") or {}
+            keywords = {lang: str_list(kw.get(lang), f"job_keywords.{lang}") for lang in ("en", "hi")} if isinstance(kw, dict) else {}
+        except (RowError, ValueError, TypeError) as e:
+            report.skip(where, str(e))
+            continue
+        if not required:
+            report.warn(f"{where}: no (known) required skills")
+        seen.add(rid)
+        role_rows.append(
+            dict(
+                id=rid, field_id=field_id, title_en=t_en, title_hi=t_hi, summary_en=s_en or "", summary_hi=s_hi or "",
+                min_qualification=minq, accepted_subjects=subjects, requires_teaching_qual=tq, english_min=eng,
+                device_min=dev, interests=interests, salary_min_inr=sal_min, salary_max_inr=sal_max, sort_order=i, active=True,
+            )
+        )
+        skill_rows += [dict(role_id=rid, skill_id=s, importance="required", sort_order=j) for j, s in enumerate(required)]
+        skill_rows += [dict(role_id=rid, skill_id=s, importance="nice", sort_order=100 + j) for j, s in enumerate(nice)]
+        dedup = {(lang, k.strip().lower()[:191]) for lang, ks in keywords.items() for k in ks if k.strip()}
+        kw_rows += [dict(role_id=rid, lang=lang, keyword=k) for lang, k in sorted(dedup)]
+
+    upsert(session, Role, role_rows)
+    if seen:
+        session.execute(update(Role).where(Role.id.not_in(seen)).values(active=False))
+    replace_children(session, RoleSkill, "role_id", seen, skill_rows)
+    replace_children(session, RoleKeyword, "role_id", seen, kw_rows)
+    report.rows_loaded = len(role_rows)
+    report.details["role_skills"] = len(skill_rows)
+    record_load(session, report)
+    return report
+
+
+def _known(report: LoadReport, where: str, what: str, values: list[str], allowed: set[str]) -> list[str]:
+    out: list[str] = []
+    for v in values:
+        if v in allowed:
+            if v not in out:
+                out.append(v)
+        else:
+            report.warn(f"{where}: unknown {what} value {v!r} dropped")
+    return out
+
+
+def load_taxonomy(session: Session, skills_path: Path, roles_path: Path) -> list[LoadReport]:
+    reports = [load_skills(session, skills_path)]
+    session.flush()
+    reports.append(load_roles(session, roles_path))
+    return reports

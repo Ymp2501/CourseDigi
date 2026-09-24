@@ -1,0 +1,188 @@
+"""All user-facing bilingual text the recommender generates. Simple spoken Hindi."""
+from __future__ import annotations
+
+from .snapshot import Bi
+
+INTEREST = {
+    "computers": Bi("computers", "कंप्यूटर"),
+    "people": Bi("working with people", "लोगों से मिलना-जुलना"),
+    "numbers": Bi("numbers and accounts", "हिसाब-किताब"),
+    "teaching": Bi("teaching", "पढ़ाना"),
+    "field": Bi("field work", "बाहर घूमकर काम"),
+}
+TEACHING_QUAL = {"bed": "B.Ed", "deled": "D.El.Ed", "ctet": "CTET", "stet": "STET"}
+RECOGNITION = {
+    "government": Bi("government-recognised", "सरकारी मान्यता वाला"),
+    "industry": Bi("industry-recognised", "इंडस्ट्री में माना जाने वाला"),
+    "university": Bi("university", "यूनिवर्सिटी का"),
+    "completion": Bi("completion", "कोर्स पूरा करने का"),
+}
+GENERIC_CREDENTIAL = Bi("See the course website for certificate details", "सर्टिफ़िकेट की जानकारी कोर्स की वेबसाइट पर देखें")
+
+
+def rupees(n: float) -> str:
+    """Indian digit grouping: 125000 -> 1,25,000."""
+    s = str(int(round(n)))
+    if len(s) <= 3:
+        return s
+    head, tail = s[:-3], s[-3:]
+    parts = []
+    while len(head) > 2:
+        parts.insert(0, head[-2:])
+        head = head[:-2]
+    if head:
+        parts.insert(0, head)
+    return ",".join(parts + [tail])
+
+
+def join_en(items: list[str]) -> str:
+    if len(items) <= 1:
+        return "".join(items)
+    return ", ".join(items[:-1]) + " and " + items[-1]
+
+
+def join_hi(items: list[str]) -> str:
+    if len(items) <= 1:
+        return "".join(items)
+    return ", ".join(items[:-1]) + " और " + items[-1]
+
+
+def join_bi(items: list[Bi]) -> Bi:
+    return Bi(join_en([i.en for i in items]), join_hi([i.hi for i in items]))
+
+
+def concat(*parts: Bi | None) -> Bi:
+    ps = [p for p in parts if p is not None and (p.en or p.hi)]
+    return Bi(" ".join(p.en for p in ps if p.en), " ".join(p.hi for p in ps if p.hi))
+
+
+# ---- reasons
+
+
+def have_skills(k: int, n: int) -> Bi:
+    if k == 0:
+        return Bi(f"You will learn all {n} skills it needs on this path.", f"इसके लिए ज़रूरी सभी {n} हुनर आप इस रास्ते में सीखेंगे।")
+    if k >= n:
+        return Bi(f"You already have all {n} skills it needs.", f"इसके लिए ज़रूरी सभी {n} हुनर आपके पास पहले से हैं।")
+    return Bi(f"You already have {k} of the {n} skills it needs.", f"इसके लिए ज़रूरी {n} में से {k} हुनर आपके पास पहले से हैं।")
+
+
+def interest_match(items: list[Bi]) -> Bi:
+    j = join_bi(items)
+    return Bi(f"Matches your interest in {j.en}.", f"यह {j.hi} में आपकी रुचि से मेल खाता है।")
+
+
+def teaching_qual_used(names: list[str]) -> Bi:
+    j = ", ".join(names)
+    return Bi(f"Your {j} counts for this job.", f"आपका {j} इस नौकरी के लिए काम आएगा।")
+
+
+STRETCH_REASON = Bi("It needs a little more English than you have now.", "इसके लिए अभी से थोड़ी ज़्यादा अंग्रेज़ी चाहिए।")
+
+
+# ---- demand
+
+
+def demand_count(place: Bi, n: int, days: int) -> Bi:
+    word_en = "job post" if n == 1 else "job posts"
+    return Bi(f"{place.en}: {n} {word_en} in the last {days} days", f"{place.hi}: पिछले {days} दिनों में {n} नौकरियाँ")
+
+
+def demand_wider(place: Bi, n: int, local: Bi, local_n: int, days: int) -> Bi:
+    return Bi(
+        f"{local.en}: {local_n}, {place.en}: {n} job posts in the last {days} days",
+        f"{local.hi}: {local_n}, {place.hi}: पिछले {days} दिनों में {n} नौकरियाँ",
+    )
+
+
+def demand_thin(place: Bi, n: int, days: int) -> Bi:
+    return Bi(
+        f"{place.en}: only {n} job posts in the last {days} days - not enough data to be sure",
+        f"{place.hi}: पिछले {days} दिनों में सिर्फ़ {n} नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+    )
+
+
+def demand_none_for_role(place: Bi, days: int) -> Bi:
+    return Bi(
+        f"{place.en}: no job posts found for this in the last {days} days",
+        f"{place.hi}: पिछले {days} दिनों में इसकी कोई नौकरी नहीं मिली",
+    )
+
+
+def demand_no_data(place: Bi) -> Bi:
+    return Bi(f"{place.en}: no job data collected yet", f"{place.hi}: अभी नौकरियों का डेटा नहीं है")
+
+
+ALL_INDIA = Bi("All India", "पूरे भारत")
+
+# ---- notes
+
+def note_no_local_data(place: Bi) -> Bi:
+    return Bi(
+        f"We don't have job-post data for {place.en} yet, so jobs are ranked on your answers only.",
+        f"{place.hi} के लिए अभी नौकरियों का डेटा नहीं है, इसलिए नौकरियाँ सिर्फ़ आपके जवाबों के आधार पर दिखाई गई हैं।",
+    )
+
+
+def note_widened(place: Bi) -> Bi:
+    return Bi(
+        f"You are willing to move, so job numbers include {place.en}.",
+        f"आप दूसरी जगह जाने को तैयार हैं, इसलिए नौकरियों की गिनती में {place.hi} भी शामिल है।",
+    )
+
+
+def note_uncovered(skills: Bi, reason_constraints: bool) -> Bi:
+    if reason_constraints:
+        return Bi(
+            f"We couldn't find a course for {skills.en} that fits your device, language and budget yet.",
+            f"{skills.hi} के लिए आपके फ़ोन/कंप्यूटर, भाषा और बजट के हिसाब से अभी कोई कोर्स नहीं मिला।",
+        )
+    return Bi(
+        f"We couldn't find a course for {skills.en} yet.",
+        f"{skills.hi} के लिए अभी कोई कोर्स नहीं मिला।",
+    )
+
+
+def note_prereq_skipped(course: Bi, prereq: Bi) -> Bi:
+    return Bi(
+        f"\"{course.en}\" expects you to know \"{prereq.en}\" first; that course doesn't fit your device, language or budget.",
+        f"\"{course.hi}\" से पहले \"{prereq.hi}\" आना चाहिए; वह कोर्स आपके फ़ोन/कंप्यूटर, भाषा या बजट में फ़िट नहीं है।",
+    )
+
+
+NOTE_ALL_FREE = Bi("Every course on your path is free.", "आपके रास्ते के सभी कोर्स मुफ़्त हैं।")
+NOTE_HINDI = Bi("Where possible, we picked courses taught in Hindi.", "जहाँ हो सका, हमने हिन्दी में पढ़ाए जाने वाले कोर्स चुने हैं।")
+NOTE_STRETCH = Bi(
+    "This job asks for a bit more English than you have now. Practise English alongside the courses.",
+    "इस नौकरी के लिए अभी से थोड़ी ज़्यादा अंग्रेज़ी चाहिए। कोर्स के साथ अंग्रेज़ी का अभ्यास भी करते रहें।",
+)
+NOTE_NO_ROLES = Bi(
+    "No job matched your answers yet. Try changing your answers (for example device or English), or check back later as we add more jobs.",
+    "अभी आपके जवाबों से कोई नौकरी मेल नहीं खाई। अपने जवाब बदलकर देखें (जैसे फ़ोन/कंप्यूटर या अंग्रेज़ी), या बाद में फिर देखें - हम और नौकरियाँ जोड़ रहे हैं।",
+)
+NOTE_NOTHING_TO_LEARN = Bi(
+    "You already have the skills employers ask for in this job. Start applying!",
+    "इस नौकरी के लिए ज़रूरी हुनर आपके पास पहले से हैं। आवेदन करना शुरू करें!",
+)
+
+
+def why_paid_recognition(cost: int, recognition: str | None, free_title: Bi) -> Bi:
+    r = RECOGNITION.get(recognition or "completion", RECOGNITION["completion"])
+    return Bi(
+        f"Costs ₹{rupees(cost)}, but its {r.en} certificate is trusted more by employers than the free option (\"{free_title.en}\").",
+        f"इसकी फ़ीस ₹{rupees(cost)} है, लेकिन इसका {r.hi} सर्टिफ़िकेट मुफ़्त विकल्प (\"{free_title.hi}\") से ज़्यादा भरोसेमंद माना जाता है।",
+    )
+
+
+def why_paid_no_free(cost: int, skills: Bi) -> Bi:
+    return Bi(
+        f"No free course for {skills.en} fits your device and language, so this ₹{rupees(cost)} course is the best option within your budget.",
+        f"{skills.hi} के लिए आपके फ़ोन/कंप्यूटर और भाषा के हिसाब से कोई मुफ़्त कोर्स नहीं मिला, इसलिए ₹{rupees(cost)} वाला यह कोर्स आपके बजट में सबसे अच्छा विकल्प है।",
+    )
+
+
+def why_paid_prerequisite(cost: int, course: Bi) -> Bi:
+    return Bi(
+        f"Costs ₹{rupees(cost)}; \"{course.en}\" requires it first.",
+        f"इसकी फ़ीस ₹{rupees(cost)} है; \"{course.hi}\" से पहले यह ज़रूरी है।",
+    )

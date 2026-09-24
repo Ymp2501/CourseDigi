@@ -1,0 +1,242 @@
+"""In-memory, read-only snapshot of everything the recommender needs.
+
+The engine is a set of pure functions over a `Snapshot`, so it can be unit-tested without
+a database (build a Snapshot by hand, or load one from SQLite). `SnapshotCache` reloads the
+snapshot from the DB only when `max(data_loads.id)` changes, i.e. after a loader run.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import threading
+from collections import defaultdict
+from dataclasses import dataclass, field
+from typing import Any
+
+from sqlalchemy import func, select
+from sqlalchemy.orm import Session, sessionmaker
+
+from .. import models as m
+
+
+@dataclass(frozen=True)
+class Bi:
+    en: str
+    hi: str
+
+    def json(self) -> dict[str, str]:
+        return {"hi": self.hi, "en": self.en}
+
+    @staticmethod
+    def of(en: str | None, hi: str | None, fallback: str = "") -> "Bi":
+        en = en or hi or fallback
+        return Bi(en=en, hi=hi or en)
+
+
+@dataclass(frozen=True)
+class SkillDef:
+    id: str
+    name: Bi
+    category: str
+    level: int
+    prerequisites: tuple[str, ...] = ()
+    onboarding: bool = False
+    sort_order: int = 0
+    label: Bi | None = None
+    hint: Bi | None = None
+
+
+@dataclass(frozen=True)
+class RoleDef:
+    id: str
+    field: str
+    title: Bi
+    summary: Bi
+    min_qualification: str = "other"
+    accepted_subjects: tuple[str, ...] = ()
+    requires_teaching_qual: tuple[str, ...] = ()
+    english_min: str = "low"
+    device_min: str = "phone"
+    interests: tuple[str, ...] = ()
+    required_skills: tuple[str, ...] = ()
+    nice_skills: tuple[str, ...] = ()
+    sort_order: int = 0
+
+
+@dataclass(frozen=True)
+class CourseDef:
+    id: str
+    title: Bi
+    provider: str
+    url: str
+    cost_inr: int
+    total_hours: float
+    languages: tuple[str, ...]
+    device: str  # phone | computer
+    skills: tuple[str, ...]
+    credential: Bi | None = None
+    recognition: str | None = None
+    cost_note: Bi | None = None
+    prerequisites: tuple[str, ...] = ()
+    fields: tuple[str, ...] = ()
+    free_alternative_id: str | None = None
+    why_paid: Bi | None = None
+    level: int = 1
+
+
+@dataclass(frozen=True)
+class CityDef:
+    id: str
+    name: Bi
+    state: Bi
+    aliases: tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
+class RoleDemandRow:
+    postings_total: int
+    window_start: dt.date
+    window_end: dt.date
+
+
+@dataclass(frozen=True)
+class SkillDemandRow:
+    postings_with_skill: int
+    postings_total: int
+    window_start: dt.date
+    window_end: dt.date
+
+
+@dataclass
+class Snapshot:
+    skills: dict[str, SkillDef]
+    roles: dict[str, RoleDef]
+    courses: dict[str, CourseDef]  # only active + complete (recommendable) courses
+    cities: dict[str, CityDef]
+    # (city_id, role_id) -> RoleDemandRow
+    role_demand: dict[tuple[str, str], RoleDemandRow] = field(default_factory=dict)
+    # (city_id, role_id) -> {skill_id: SkillDemandRow}
+    skill_demand: dict[tuple[str, str], dict[str, SkillDemandRow]] = field(default_factory=dict)
+    skills_version: int = 1
+    data_version: int = 0  # max(data_loads.id) this snapshot was built from
+
+    def __post_init__(self) -> None:
+        self.courses_by_skill: dict[str, list[CourseDef]] = defaultdict(list)
+        for c in sorted(self.courses.values(), key=lambda c: c.id):
+            for s in c.skills:
+                self.courses_by_skill[s].append(c)
+        self.cities_by_state: dict[str, list[str]] = defaultdict(list)
+        for c in sorted(self.cities.values(), key=lambda c: c.id):
+            self.cities_by_state[c.state.en].append(c.id)
+
+
+def load_snapshot(session: Session) -> Snapshot:
+    data_version = session.scalar(select(func.max(m.DataLoad.id))) or 0
+    prereq: dict[str, list[str]] = defaultdict(list)
+    for sp in session.scalars(select(m.SkillPrerequisite).order_by(m.SkillPrerequisite.skill_id, m.SkillPrerequisite.prerequisite_id)):
+        prereq[sp.skill_id].append(sp.prerequisite_id)
+
+    skills: dict[str, SkillDef] = {}
+    for s in session.scalars(select(m.Skill).where(m.Skill.active.is_(True)).order_by(m.Skill.sort_order, m.Skill.id)):
+        skills[s.id] = SkillDef(
+            id=s.id,
+            name=Bi.of(s.name_en, s.name_hi, s.id),
+            category=s.category,
+            level=s.level,
+            prerequisites=tuple(p for p in prereq.get(s.id, [])),
+            onboarding=s.onboarding,
+            sort_order=s.sort_order,
+            label=Bi.of(s.label_en, s.label_hi) if (s.label_en or s.label_hi) else None,
+            hint=Bi.of(s.hint_en, s.hint_hi) if (s.hint_en or s.hint_hi) else None,
+        )
+
+    rs: dict[str, dict[str, list[str]]] = defaultdict(lambda: {"required": [], "nice": []})
+    for r in session.scalars(select(m.RoleSkill).order_by(m.RoleSkill.role_id, m.RoleSkill.sort_order, m.RoleSkill.skill_id)):
+        if r.skill_id in skills:
+            rs[r.role_id][r.importance].append(r.skill_id)
+    roles: dict[str, RoleDef] = {}
+    for r in session.scalars(select(m.Role).where(m.Role.active.is_(True)).order_by(m.Role.sort_order, m.Role.id)):
+        roles[r.id] = RoleDef(
+            id=r.id, field=r.field_id, title=Bi.of(r.title_en, r.title_hi, r.id), summary=Bi.of(r.summary_en, r.summary_hi),
+            min_qualification=r.min_qualification, accepted_subjects=tuple(r.accepted_subjects or ()),
+            requires_teaching_qual=tuple(r.requires_teaching_qual or ()), english_min=r.english_min, device_min=r.device_min,
+            interests=tuple(r.interests or ()), required_skills=tuple(rs[r.id]["required"]),
+            nice_skills=tuple(rs[r.id]["nice"]), sort_order=r.sort_order,
+        )
+
+    links: dict[str, dict[str, list[str]]] = defaultdict(lambda: {"skills": [], "prereq": [], "fields": []})
+    for cs in session.scalars(select(m.CourseSkill).order_by(m.CourseSkill.course_id, m.CourseSkill.skill_id)):
+        links[cs.course_id]["skills"].append(cs.skill_id)
+    for cp in session.scalars(select(m.CoursePrerequisite).order_by(m.CoursePrerequisite.course_id, m.CoursePrerequisite.prerequisite_id)):
+        links[cp.course_id]["prereq"].append(cp.prerequisite_id)
+    for cf in session.scalars(select(m.CourseField).order_by(m.CourseField.course_id, m.CourseField.field_id)):
+        links[cf.course_id]["fields"].append(cf.field_id)
+    courses: dict[str, CourseDef] = {}
+    for c in session.scalars(
+        select(m.Course).where(m.Course.active.is_(True), m.Course.is_complete.is_(True)).order_by(m.Course.id)
+    ):
+        cskills = tuple(s for s in links[c.id]["skills"] if s in skills)
+        if not cskills or c.cost_inr is None or c.total_hours is None or not c.languages or not c.device:
+            continue
+        courses[c.id] = CourseDef(
+            id=c.id, title=Bi.of(c.title_en, c.title_hi, c.id), provider=c.provider, url=c.url, cost_inr=int(c.cost_inr),
+            total_hours=float(c.total_hours), languages=tuple(c.languages), device=c.device, skills=cskills,
+            credential=Bi.of(c.credential_en, c.credential_hi) if (c.credential_en or c.credential_hi) else None,
+            recognition=c.recognition,
+            cost_note=Bi.of(c.cost_note_en, c.cost_note_hi) if (c.cost_note_en or c.cost_note_hi) else None,
+            prerequisites=tuple(links[c.id]["prereq"]), fields=tuple(links[c.id]["fields"]),
+            free_alternative_id=c.free_alternative_id,
+            why_paid=Bi.of(c.why_paid_en, c.why_paid_hi) if (c.why_paid_en or c.why_paid_hi) else None,
+            level=c.level,
+        )
+
+    cities = {
+        c.id: CityDef(id=c.id, name=Bi.of(c.name_en, c.name_hi, c.id), state=Bi.of(c.state_en, c.state_hi), aliases=tuple(c.aliases or ()))
+        for c in session.scalars(select(m.City).order_by(m.City.id))
+    }
+    role_demand = {
+        (r.city_id, r.role_id): RoleDemandRow(r.postings_total, r.window_start, r.window_end)
+        for r in session.scalars(select(m.RoleDemand))
+    }
+    skill_demand: dict[tuple[str, str], dict[str, SkillDemandRow]] = defaultdict(dict)
+    for r in session.scalars(select(m.SkillDemand)):
+        skill_demand[(r.city_id, r.role_id)][r.skill_id] = SkillDemandRow(r.postings_with_skill, r.postings_total, r.window_start, r.window_end)
+
+    last_skills = session.scalars(
+        select(m.DataLoad).where(m.DataLoad.kind == "skills").order_by(m.DataLoad.id.desc()).limit(1)
+    ).first()
+    version = 1
+    if last_skills and last_skills.details and isinstance(last_skills.details.get("version"), int):
+        version = last_skills.details["version"]
+    return Snapshot(
+        skills=skills, roles=roles, courses=courses, cities=cities, role_demand=role_demand,
+        skill_demand=dict(skill_demand), skills_version=version, data_version=data_version,
+    )
+
+
+class SnapshotCache:
+    """Thread-safe snapshot holder; reloads when a new data_loads row appears."""
+
+    def __init__(self, factory: sessionmaker[Session]):
+        self._factory = factory
+        self._snap: Snapshot | None = None
+        self._lock = threading.Lock()
+
+    def get(self) -> Snapshot:
+        with self._factory() as s:
+            version = s.scalar(select(func.max(m.DataLoad.id))) or 0
+            if self._snap is not None and self._snap.data_version == version:
+                return self._snap
+            with self._lock:
+                if self._snap is None or self._snap.data_version != version:
+                    self._snap = load_snapshot(s)
+            return self._snap
+
+    def invalidate(self) -> None:
+        self._snap = None
+
+
+def snapshot_stats(s: Snapshot) -> dict[str, Any]:
+    return {
+        "skills": len(s.skills), "roles": len(s.roles), "courses": len(s.courses), "cities": len(s.cities),
+        "roleDemandRows": len(s.role_demand), "dataVersion": s.data_version,
+    }
