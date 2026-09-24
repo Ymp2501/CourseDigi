@@ -1,0 +1,126 @@
+{
+  "_comment": "ILLUSTRATIVE entry-level roles for the mock engine. minQualification uses ranks: other=0, class12=1, iti=1, diploma=2, graduate=3, engineering=3, postgraduate=4. englishMin: low|medium|high. demandByTier: city tier 1/2/3 -> high|medium|low. {city} in text is replaced with the user's city name.",
+  "roles": [
+    {
+      "id": "it_support",
+      "title": { "hi": "IT सपोर्ट / हेल्पडेस्क एग्ज़ीक्यूटिव", "en": "IT support / helpdesk executive" },
+      "minQualification": 1, "englishMin": "medium", "interests": ["computers", "people"],
+      "requiredSkills": ["computer_basics", "internet_email", "hardware_basics", "networking_basics", "it_troubleshooting", "customer_handling", "cyber_safety"],
+      "recommendedPaid": "google-it-support",
+      "deviceForWork": { "hi": "ऑफ़िस में कंप्यूटर मिलता है", "en": "Office provides a computer" },
+      "reason": { "hi": "कंपनियों और ऑफ़िस को कंप्यूटर और इंटरनेट की दिक्कतें ठीक करने वाले लोग चाहिए — इसके लिए डिग्री ज़रूरी नहीं, स्किल ज़रूरी है।", "en": "Offices need people who fix computer and internet problems — skills matter more than a degree here." },
+      "demandByTier": { "1": "high", "2": "high", "3": "medium" },
+      "demandNote": {
+        "jaipur": { "hi": "जयपुर में IT पार्क (महिंद्रा वर्ल्ड सिटी, सीतापुरा) और ऑफ़िसों में हेल्पडेस्क की अच्छी माँग है।", "en": "Good helpdesk demand in Jaipur's IT parks (Mahindra World City, Sitapura) and offices." },
+        "lucknow": { "hi": "लखनऊ में अस्पताल, कॉलेज और सरकारी ठेकेदारों को IT सपोर्ट चाहिए।", "en": "Hospitals, colleges and government contractors in Lucknow hire IT support staff." },
+        "default": { "hi": "{city} और आसपास के ऑफ़िसों में ऐसी नौकरियाँ मिलती हैं।", "en": "Offices in and around {city} hire for this role." }
+      }
+    },
+    {
+      "id": "qa_tester",
+      "title": { "hi": "मैनुअल QA टेस्टर (सॉफ़्टवेयर जाँचना)", "en": "Manual QA tester" },
+      "minQualification": 2, "englishMin": "medium", "interests": ["computers"],
+      "requiredSkills": ["computer_basics", "ms_office", "excel_basic", "testing_basics", "sql_basics", "english_writing"],
+      "deviceForWork": { "hi": "ऑफ़िस में कंप्यूटर मिलता है; घर से काम के लिए अपना लैपटॉप चाहिए", "en": "Office provides a computer; remote work needs your own laptop" },
+      "reason": { "hi": "ऐप और वेबसाइट में गलतियाँ ढूँढना — बिना कोडिंग के IT में आने का एक आसान रास्ता।", "en": "Finding mistakes in apps and websites — an entry into IT that doesn't need coding." },
+      "demandByTier": { "1": "high", "2": "medium", "3": "low" },
+      "demandNote": {
+        "jaipur": { "hi": "जयपुर की सॉफ़्टवेयर कंपनियों में फ़्रेशर टेस्टर की भर्ती होती रहती है।", "en": "Jaipur software companies regularly hire fresher testers." },
+        "lucknow": { "hi": "लखनऊ में कम कंपनियाँ हैं, पर नोएडा और घर से काम (रिमोट) के मौके मिलते हैं।", "en": "Fewer companies in Lucknow, but openings in Noida and remote roles." },
+        "default": { "hi": "{city} में कुछ मौके हैं; बड़े शहरों और रिमोट में ज़्यादा।", "en": "Some openings in {city}; more in big cities and remote roles." }
+      }
+    },
+    {
+      "id": "data_entry",
+      "title": { "hi": "डेटा एंट्री ऑपरेटर", "en": "Data entry operator" },
+      "minQualification": 1, "englishMin": "low", "interests": ["computers", "numbers"],
+      "requiredSkills": ["computer_basics", "typing_english", "typing_hindi", "ms_office", "excel_basic"],
+      "recommendedPaid": "nielit-ccc",
+      "deviceForWork": { "hi": "ऑफ़िस में कंप्यूटर मिलता है", "en": "Office provides a computer" },
+      "reason": { "hi": "12वीं के बाद सबसे आम ऑफ़िस नौकरी — तेज़ और सही टाइपिंग सबसे ज़रूरी है।", "en": "The most common office job after Class 12 — fast, accurate typing matters most." },
+      "demandByTier": { "1": "high", "2": "high", "3": "high" },
+      "demandNote": {
+        "jaipur": { "hi": "जयपुर में दफ़्तरों, अस्पतालों और ई-मित्र केंद्रों में लगातार माँग है।", "en": "Steady demand in Jaipur offices, hospitals and e-Mitra centres." },
+        "lucknow": { "hi": "लखनऊ में सरकारी ठेके वाले प्रोजेक्ट और प्राइवेट ऑफ़िस दोनों में माँग है।", "en": "Demand in Lucknow from government-contract projects and private offices." },
+        "default": { "hi": "{city} के लगभग हर तरह के ऑफ़िस में ज़रूरत होती है।", "en": "Needed in almost every kind of office in {city}." }
+      }
+    },
+    {
+      "id": "customer_support",
+      "title": { "hi": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव (कॉल / चैट)", "en": "Customer support executive (voice / chat)" },
+      "minQualification": 1, "englishMin": "low", "interests": ["people"],
+      "requiredSkills": ["customer_handling", "computer_basics", "typing_english", "spoken_english"],
+      "deviceForWork": { "hi": "ऑफ़िस में कंप्यूटर और हेडसेट मिलता है", "en": "Office provides computer and headset" },
+      "reason": { "hi": "हिन्दी में ग्राहकों से फ़ोन या चैट पर बात करने वाली नौकरियाँ बहुत हैं — बात करने का तरीका सबसे ज़रूरी है।", "en": "Many jobs need people to help customers by phone or chat in Hindi — how you talk matters most." },
+      "reasonVariants": {
+        "english": { "hi": "आपकी अंग्रेज़ी अच्छी है, तो अंग्रेज़ी प्रोसेस (ज़्यादा सैलरी) में भी जा सकते हैं।", "en": "Your English is good, so you can also aim for English processes, which usually pay more." }
+      },
+      "demandByTier": { "1": "high", "2": "high", "3": "medium" },
+      "demandNote": {
+        "jaipur": { "hi": "जयपुर में हिन्दी और अंग्रेज़ी दोनों तरह के कॉल सेंटर हैं।", "en": "Jaipur has both Hindi and English call centres." },
+        "lucknow": { "hi": "लखनऊ में हिन्दी वॉइस प्रोसेस की भर्ती अक्सर होती है।", "en": "Lucknow often hires for Hindi voice processes." },
+        "default": { "hi": "{city} में और घर से काम (वर्क फ़्रॉम होम) वाली नौकरियों में भी मौके हैं।", "en": "Openings in {city} and in work-from-home roles." }
+      }
+    },
+    {
+      "id": "back_office",
+      "title": { "hi": "बैक ऑफ़िस / MIS एग्ज़ीक्यूटिव", "en": "Back office / MIS executive" },
+      "minQualification": 3, "englishMin": "medium", "interests": ["numbers", "computers"],
+      "requiredSkills": ["computer_basics", "ms_office", "excel_basic", "excel_advanced", "english_writing", "accounting_basics", "tally_gst"],
+      "recommendedPaid": "tally-edu",
+      "deviceForWork": { "hi": "ऑफ़िस में कंप्यूटर मिलता है", "en": "Office provides a computer" },
+      "reason": { "hi": "ग्रेजुएट के लिए अच्छी शुरुआत — Excel रिपोर्ट और हिसाब-किताब का काम, आगे बढ़ने के मौके।", "en": "A good start for graduates — Excel reports and accounts work, with room to grow." },
+      "demandByTier": { "1": "high", "2": "medium", "3": "medium" },
+      "demandNote": {
+        "jaipur": { "hi": "जयपुर में ट्रेडिंग, ज्वेलरी एक्सपोर्ट और CA फ़र्म में MIS और अकाउंट्स की माँग है।", "en": "Jaipur's trading, jewellery-export and CA firms hire MIS and accounts staff." },
+        "lucknow": { "hi": "लखनऊ में बैंक के बैक ऑफ़िस और डिस्ट्रीब्यूटर के यहाँ मौके हैं।", "en": "Openings in Lucknow with bank back offices and distributors." },
+        "default": { "hi": "{city} के बिज़नेस और CA ऑफ़िस में ऐसी नौकरियाँ मिलती हैं।", "en": "Businesses and CA offices in {city} hire for this." }
+      }
+    },
+    {
+      "id": "bpo_associate",
+      "title": { "hi": "BPO प्रोसेस एसोसिएट", "en": "BPO process associate" },
+      "minQualification": 1, "englishMin": "medium", "interests": ["people", "computers"],
+      "requiredSkills": ["computer_basics", "typing_english", "spoken_english", "english_writing", "customer_handling"],
+      "deviceForWork": { "hi": "ऑफ़िस में कंप्यूटर मिलता है; शिफ़्ट में काम", "en": "Office provides a computer; shift work" },
+      "reason": { "hi": "बड़ी कंपनियों के लिए ईमेल, चैट या कॉल का काम — ट्रेनिंग कंपनी देती है, फ़्रेशर भी रखे जाते हैं।", "en": "Email, chat or call work for big companies — they train you and hire freshers." },
+      "demandByTier": { "1": "high", "2": "medium", "3": "low" },
+      "demandNote": {
+        "jaipur": { "hi": "जयपुर में कई बड़ी BPO कंपनियों के ऑफ़िस हैं।", "en": "Several large BPOs have offices in Jaipur." },
+        "lucknow": { "hi": "लखनऊ में कुछ BPO हैं; नोएडा में ज़्यादा मौके।", "en": "A few BPOs in Lucknow; many more in Noida." },
+        "default": { "hi": "{city} में कुछ मौके हैं; बड़े शहरों में ज़्यादा।", "en": "Some openings in {city}; more in bigger cities." }
+      }
+    },
+    {
+      "id": "teacher_tutor",
+      "title": { "hi": "प्राइमरी स्कूल टीचर / ट्यूटर", "en": "Primary school teacher / tutor" },
+      "minQualification": 1, "englishMin": "low", "interests": ["teaching", "people"],
+      "requiredSkills": ["teaching_kids", "child_development", "internet_email"],
+      "deviceForWork": { "hi": "ऑनलाइन ट्यूशन के लिए स्मार्टफ़ोन काफ़ी है", "en": "A smartphone is enough for online tutoring" },
+      "reason": { "hi": "ट्यूशन से तुरंत शुरू कर सकते हैं। स्कूल में टीचर बनने के लिए D.El.Ed/B.Ed और TET चाहिए।", "en": "You can start with tuition right away. School teaching needs D.El.Ed/B.Ed and a TET." },
+      "reasonVariants": {
+        "trained": { "hi": "आपके पास टीचिंग की डिग्री है, तो आप प्राइवेट स्कूलों में सीधे आवेदन कर सकते हैं।", "en": "You already have a teaching qualification, so you can apply to private schools directly." }
+      },
+      "demandByTier": { "1": "high", "2": "high", "3": "high" },
+      "demandNote": {
+        "jaipur": { "hi": "जयपुर में प्राइवेट स्कूल और कोचिंग में लगातार माँग है।", "en": "Private schools and coaching centres in Jaipur hire steadily." },
+        "lucknow": { "hi": "लखनऊ में प्राइवेट स्कूल और घर-घर ट्यूशन की अच्छी माँग है।", "en": "Good demand in Lucknow for private schools and home tuition." },
+        "default": { "hi": "{city} में स्कूल और ट्यूशन दोनों के मौके हैं।", "en": "Both school and tuition openings in {city}." }
+      }
+    },
+    {
+      "id": "field_sales",
+      "title": { "hi": "सेल्स / फ़ील्ड एग्ज़ीक्यूटिव", "en": "Sales / field executive" },
+      "minQualification": 1, "englishMin": "low", "interests": ["field", "people"],
+      "requiredSkills": ["sales_talk", "customer_handling", "digital_payments"],
+      "deviceForWork": { "hi": "अपना स्मार्टफ़ोन चाहिए; अक्सर दोपहिया वाहन भी", "en": "Needs your own smartphone; often a two-wheeler too" },
+      "reason": { "hi": "लोगों से मिलना पसंद है तो यह तुरंत मिलने वाली नौकरी है — सैलरी के साथ इंसेंटिव भी।", "en": "If you like meeting people, these jobs are quick to get — salary plus incentives." },
+      "demandByTier": { "1": "high", "2": "high", "3": "high" },
+      "demandNote": {
+        "jaipur": { "hi": "जयपुर में बैंक, बीमा और FMCG कंपनियाँ फ़ील्ड स्टाफ़ रखती हैं।", "en": "Banks, insurance and FMCG companies in Jaipur hire field staff." },
+        "lucknow": { "hi": "लखनऊ में फ़ाइनेंस, टेलीकॉम और FMCG सेल्स की भर्ती होती रहती है।", "en": "Finance, telecom and FMCG sales roles open regularly in Lucknow." },
+        "default": { "hi": "{city} में लगभग हर समय सेल्स की भर्ती चलती है।", "en": "Sales hiring is almost always on in {city}." }
+      }
+    }
+  ]
+}

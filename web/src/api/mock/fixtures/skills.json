@@ -1,0 +1,27 @@
+{
+  "_comment": "Full skill catalogue used by the mock engine. The onboarding checklist is a subset, defined in src/config/skills.config.json.",
+  "skills": [
+    { "id": "computer_basics", "name": { "hi": "कंप्यूटर चलाना (माउस, कीबोर्ड, फ़ाइलें)", "en": "Using a computer (mouse, keyboard, files)" } },
+    { "id": "typing_english", "name": { "hi": "अंग्रेज़ी टाइपिंग", "en": "English typing" } },
+    { "id": "typing_hindi", "name": { "hi": "हिन्दी टाइपिंग", "en": "Hindi typing" } },
+    { "id": "ms_office", "name": { "hi": "MS Word और Office", "en": "MS Word and Office" } },
+    { "id": "excel_basic", "name": { "hi": "Excel की शुरुआती जानकारी", "en": "Basic Excel" } },
+    { "id": "excel_advanced", "name": { "hi": "Excel में रिपोर्ट बनाना (MIS)", "en": "Excel reports (MIS)" } },
+    { "id": "internet_email", "name": { "hi": "इंटरनेट और ईमेल", "en": "Internet and email" } },
+    { "id": "spoken_english", "name": { "hi": "अंग्रेज़ी में बात करना", "en": "Speaking English" } },
+    { "id": "english_writing", "name": { "hi": "अंग्रेज़ी में लिखना (ईमेल, मैसेज)", "en": "Writing English (emails, messages)" } },
+    { "id": "customer_handling", "name": { "hi": "ग्राहकों से बात करना", "en": "Talking to customers" } },
+    { "id": "accounting_basics", "name": { "hi": "हिसाब-किताब की बुनियादी बातें", "en": "Accounting basics" } },
+    { "id": "tally_gst", "name": { "hi": "Tally और GST", "en": "Tally and GST" } },
+    { "id": "teaching_kids", "name": { "hi": "बच्चों को पढ़ाना", "en": "Teaching children" } },
+    { "id": "child_development", "name": { "hi": "बाल विकास और पढ़ाने के तरीके", "en": "Child development and teaching methods" } },
+    { "id": "sales_talk", "name": { "hi": "सामान बेचना / सेल्स की बातचीत", "en": "Selling / sales conversations" } },
+    { "id": "digital_payments", "name": { "hi": "UPI और डिजिटल पेमेंट", "en": "UPI and digital payments" } },
+    { "id": "hardware_basics", "name": { "hi": "कंप्यूटर के पुर्ज़े और रिपेयर", "en": "Computer parts and repair" } },
+    { "id": "networking_basics", "name": { "hi": "नेटवर्क और Wi-Fi की बुनियादी बातें", "en": "Network and Wi-Fi basics" } },
+    { "id": "it_troubleshooting", "name": { "hi": "कंप्यूटर की दिक्कतें ठीक करना", "en": "Fixing computer problems" } },
+    { "id": "testing_basics", "name": { "hi": "सॉफ़्टवेयर टेस्टिंग", "en": "Software testing" } },
+    { "id": "sql_basics", "name": { "hi": "SQL (डेटाबेस से जानकारी निकालना)", "en": "SQL (getting data from a database)" } },
+    { "id": "cyber_safety", "name": { "hi": "साइबर सुरक्षा (ऑनलाइन धोखे से बचाव)", "en": "Cyber safety (avoiding online fraud)" } }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "_comment": "Onboarding skills checklist. Edit freely: add/remove/reorder items and bump version. Each id must exist in the skill catalogue (src/api/mock/fixtures/skills.json for the mock; the real back end's catalogue otherwise). Served to the UI through api.getSkillsConfig().",
+  "version": 1,
+  "skills": [
+    { "id": "computer_basics", "label": { "hi": "कंप्यूटर चलाना आता है", "en": "I can use a computer" }, "hint": { "hi": "माउस, कीबोर्ड, फ़ाइल खोलना-सेव करना", "en": "Mouse, keyboard, opening and saving files" } },
+    { "id": "typing_english", "label": { "hi": "अंग्रेज़ी टाइपिंग", "en": "English typing" } },
+    { "id": "typing_hindi", "label": { "hi": "हिन्दी टाइपिंग", "en": "Hindi typing" } },
+    { "id": "ms_office", "label": { "hi": "MS Word / Office", "en": "MS Word / Office" } },
+    { "id": "excel_basic", "label": { "hi": "Excel (शुरुआती)", "en": "Excel (basic)" }, "hint": { "hi": "टेबल बनाना, जोड़ निकालना", "en": "Making tables, adding up numbers" } },
+    { "id": "internet_email", "label": { "hi": "इंटरनेट और ईमेल", "en": "Internet and email" } },
+    { "id": "spoken_english", "label": { "hi": "अंग्रेज़ी में बात कर लेते हैं", "en": "I can speak some English" } },
+    { "id": "customer_handling", "label": { "hi": "ग्राहकों से बात करने का अनुभव", "en": "Experience talking to customers" }, "hint": { "hi": "दुकान, कॉल सेंटर या फ़ील्ड में", "en": "In a shop, call centre or in the field" } },
+    { "id": "accounting_basics", "label": { "hi": "हिसाब-किताब (अकाउंटिंग)", "en": "Accounting" } },
+    { "id": "tally_gst", "label": { "hi": "Tally / GST", "en": "Tally / GST" } },
+    { "id": "teaching_kids", "label": { "hi": "बच्चों को पढ़ाया है (ट्यूशन भी)", "en": "I have taught children (tuition counts)" } },
+    { "id": "sales_talk", "label": { "hi": "सामान बेचने का अनुभव", "en": "Experience selling things" } },
+    { "id": "hardware_basics", "label": { "hi": "कंप्यूटर रिपेयर / पुर्ज़े", "en": "Computer repair / parts" } },
+    { "id": "testing_basics", "label": { "hi": "सॉफ़्टवेयर टेस्टिंग", "en": "Software testing" } },
+    { "id": "sql_basics", "label": { "hi": "SQL / डेटाबेस", "en": "SQL / databases" } }
+  ]
+}

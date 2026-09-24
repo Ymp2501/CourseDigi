@@ -1,0 +1,208 @@
+import { useState } from 'react';
+import { useI18n } from '../i18n';
+import { useSession } from '../store/session';
+import { useAsync } from '../lib/useAsync';
+import * as api from '../api';
+import type { Roadmap, RoadmapStep } from '../api';
+import { firstUnanswered } from '../config/questions';
+import { AuthGate } from '../components/AuthGate';
+import { PageTitle } from '../components/PageTitle';
+import { PillLink } from '../components/PillButton';
+import { Chip, Eyebrow, Spinner } from '../components/Bits';
+import { ArrowUpRight, Check, CircleDot } from '../components/Icons';
+import { CourseMeta } from '../components/CourseMeta';
+import { AnswerSummary } from '../components/AnswerSummary';
+import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
+import { FieldError } from '../components/Form';
+
+export default function RoadmapScreen() {
+  return (
+    <AuthGate>
+      <RoadmapView />
+    </AuthGate>
+  );
+}
+
+function RoadmapView() {
+  const { t, pick, num } = useI18n();
+  const session = useSession();
+  const { answers, isGuest } = session;
+  const [roleId, setRoleId] = useState(session.selectedRoleId);
+  const missing = firstUnanswered(answers);
+  const rm = useAsync<Roadmap | null>(
+    () => (missing ? Promise.resolve(null) : api.getRoadmap({ roleId, guestAnswers: isGuest ? answers : undefined })),
+    [roleId, isGuest, JSON.stringify(answers)],
+  );
+
+  if (missing)
+    return (
+      <div className="shell narrow page">
+        <StateView kind="empty" title={t('roadmap.incomplete.title')} body={t('roadmap.incomplete.body')} showHome={false} actions={<PillLink to={`/onboarding/${missing.id}`} arrow>{t('common.continue')}</PillLink>} />
+      </div>
+    );
+  if (!rm.data) {
+    if (rm.status === 'error') return <div className="shell narrow page"><ErrorState error={rm.error} onRetry={rm.retry} /></div>;
+    return <div className="shell narrow page"><StateView kind="loading" title={t('roadmap.loading')} /></div>;
+  }
+
+  const r = rm.data;
+  if (!r.roles.length)
+    return (
+      <div className="shell narrow page">
+        <StateView
+          kind="empty"
+          title={t('roadmap.noRoles.title')}
+          body={t('roadmap.noRoles.body')}
+          actions={<PillLink to="/onboarding/qualification?return=roadmap" arrow>{t('roadmap.editAnswers')}</PillLink>}
+        />
+      </div>
+    );
+
+  const selected = r.roles.find((x) => x.roleId === r.selectedRoleId)!;
+  const choose = (id: string) => {
+    setRoleId(id);
+    session.selectRole(id).catch(() => undefined); // remembering the choice is nice-to-have
+  };
+
+  return (
+    <div className="shell page">
+      <header className="page-head">
+        <Eyebrow>{t('roadmap.eyebrow')}</Eyebrow>
+        <PageTitle>{t('roadmap.title')}</PageTitle>
+        <p className="lead">
+          {r.steps.length
+            ? t('roadmap.summary', { role: pick(selected.title), n: r.steps.length, weeks: r.totalWeeks, hours: r.weeklyHours, cost: num(r.totalCostInr) })
+            : t('roadmap.summaryNoCourses', { role: pick(selected.title) })}
+        </p>
+        <p role="status" className="muted">
+          {rm.status === 'loading' && <><Spinner /> {t('roadmap.updating')}</>}
+        </p>
+        {rm.status === 'error' && <div role="alert"><FieldError>{t(errorMessageKey(rm.error))}</FieldError></div>}
+      </header>
+
+      <div className="roadmap">
+        <section aria-labelledby="roles-title" className="roadmap__roles">
+          <h2 id="roles-title">{t('roadmap.rolesTitle')}</h2>
+          <fieldset className="choices">
+            <legend className="field__hint">{t('roadmap.rolesHelp')}</legend>
+            <div className="role-list">
+              {r.roles.map((role) => (
+                <label key={role.roleId} className={`role-card ${role.roleId === r.selectedRoleId ? 'is-checked' : ''}`}>
+                  <input type="radio" name="role" value={role.roleId} checked={role.roleId === r.selectedRoleId} onChange={() => choose(role.roleId)} />
+                  <span className="role-card__body">
+                    <span className="role-card__title">{pick(role.title)}</span>
+                    <span className="role-card__reason">{pick(role.reason)}</span>
+                    <span className="role-card__demand">{pick(role.demand)}</span>
+                    {role.fit === 'stretch' && <Chip tone="warn">{t('roadmap.stretch')}</Chip>}
+                  </span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        </section>
+
+        <div className="roadmap__main">
+          <section aria-labelledby="gap-title" className="card card--soft">
+            <h2 id="gap-title">{t('roadmap.gapTitle', { role: pick(selected.title) })}</h2>
+            <div className="gap">
+              <div>
+                <h3 className="h4">{t('roadmap.have')}</h3>
+                {r.gap.have.length ? (
+                  <ul className="ticks">
+                    {r.gap.have.map((s) => (
+                      <li key={s.id}><Check className="tick tick--yes" /> {pick(s.name)}</li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p className="muted">{t('roadmap.haveNone')}</p>
+                )}
+              </div>
+              <div>
+                <h3 className="h4">{t('roadmap.need')}</h3>
+                {r.gap.need.length ? (
+                  <ul className="ticks">
+                    {r.gap.need.map((s) => (
+                      <li key={s.id}><CircleDot className="tick tick--todo" /> {pick(s.name)}</li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p>{t('roadmap.needNone')}</p>
+                )}
+              </div>
+            </div>
+          </section>
+
+          {r.notes.length > 0 && (
+            <ul className="notes">
+              {r.notes.map((n, i) => <li key={i}>{pick(n)}</li>)}
+            </ul>
+          )}
+
+          <section aria-labelledby="path-title">
+            <h2 id="path-title">{t('roadmap.pathTitle')}</h2>
+            {r.steps.length ? (
+              <>
+                <p className="muted">{t('roadmap.pathHelp', { hours: r.weeklyHours })}</p>
+                <ol className="path">
+                  {r.steps.map((s, i) => <StepCard key={s.course.id} step={s} n={i + 1} />)}
+                </ol>
+              </>
+            ) : (
+              <StateView kind="empty" page={false} showHome={false} title={t('roadmap.noCourses.title')} body={t('roadmap.noCourses.body')} />
+            )}
+          </section>
+
+          <section className="card card--soft stack">
+            {isGuest ? (
+              <p>{t('roadmap.guestTrack')}</p>
+            ) : (
+              <>
+                <h2 className="h3">{t('roadmap.trackTitle')}</h2>
+                <p>{t('roadmap.trackBody')}</p>
+                <PillLink to="/progress" arrow>{t('roadmap.trackCta')}</PillLink>
+              </>
+            )}
+          </section>
+
+          <section aria-labelledby="answers-title">
+            <h2 id="answers-title">{t('roadmap.answersTitle')}</h2>
+            <p className="muted">{t('roadmap.answersHelp')}</p>
+            <AnswerSummary answers={answers} returnTo="roadmap" />
+          </section>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function StepCard({ step, n }: { step: RoadmapStep; n: number }) {
+  const { t, pick } = useI18n();
+  const c = step.course;
+  return (
+    <li className="step">
+      <span className="step__num" aria-hidden="true">{n}</span>
+      <article className="step__card">
+        <p className="visually-hidden">{t('roadmap.stepN', { n })}</p>
+        <h3 className="step__title">{pick(c.title)}</h3>
+        <p className="step__provider">{c.provider}</p>
+        <CourseMeta course={c} weeks={step.weeks} />
+        <dl className="facts">
+          <div><dt>{t('roadmap.certificate')}</dt><dd>{pick(c.credential)} <span className="muted">({t(`roadmap.recognition.${c.recognition}`)})</span></dd></div>
+          {c.costNote && <div><dt>{t('roadmap.costNote')}</dt><dd>{pick(c.costNote)}</dd></div>}
+          {step.after.length > 0 && <div><dt>{t('roadmap.after')}</dt><dd>{step.after.map(pick).join(', ')}</dd></div>}
+        </dl>
+        {c.costInr > 0 && c.whyPaid && (
+          <div className="why-paid">
+            <p className="why-paid__title">{t('roadmap.whyPaid')}</p>
+            <p>{pick(c.whyPaid)}</p>
+            {step.freeAlternative && <p><strong>{t('roadmap.freeOption')}</strong> {pick(step.freeAlternative.title)}</p>}
+          </div>
+        )}
+        <a className="text-link" href={c.url} target="_blank" rel="noopener noreferrer">
+          {t('roadmap.open', { provider: c.provider })} <ArrowUpRight />
+          <span className="visually-hidden">{t('common.newTab')}</span>
+        </a>
+      </article>
+    </li>
+  );
+}
