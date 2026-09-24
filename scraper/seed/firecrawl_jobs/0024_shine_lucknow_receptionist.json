@@ -1,0 +1,385 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:56:41Z",
+ "city": "lucknow",
+ "role_hint": "front_desk_receptionist",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/receptionist-jobs-in-lucknow",
+ "request": {
+  "url": "https://www.shine.com/job-search/receptionist-jobs-in-lucknow",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "16 Jobs Found",
+   "postings": [
+    {
+     "title": "Guest Relations Executive",
+     "company": "BHARTI HR CLEANER WALA ZEEVIKA JOBS Hiring For Aamrapaali Group",
+     "location": "Lucknow",
+     "experience_text": "1 to 4 Yrs",
+     "salary_text": "50,000 - 1.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "communication",
+      "customer relationship",
+      "guest relations",
+      "guest service"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/guest-relations-executive/bharti-hr-cleaner-wala-zeevika-jobs-hiring-for-aamrapaali-group/19381276?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Receptionist Cum Telecaller - Freshers (Female)",
+     "company": "Mahadeva Medicals Pvt Ltd",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "communication skills",
+      "customer interaction",
+      "data entry",
+      "record keeping"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/receptionist-cum-telecaller-freshers-female/mahadeva-medicals-pvt-ltd/19543204?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Receptionist/administrator- Female (Lucknow)",
+     "company": "Innovationz Indian",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Microsoft Office",
+      "Office equipment",
+      "Written communication",
+      "Verbal communication"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/receptionistadministrator-female-lucknow/innovationz-indian/19307969?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Walking Interview for Receptionists Administrator (Lucknow)",
+     "company": "Helpzone Services",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer service",
+      "Verbal communication",
+      "Written communication",
+      "Microsoft Office Suite"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/walking-interview-for-receptionists-administrator-lucknow/helpzone-services/19307976?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Front Desk Receptionist Female (Lucknow)",
+     "company": "Royal Ocean India Infratech",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Office Equipment",
+      "Communication Skills",
+      "Time Management",
+      "Customer Service"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/front-desk-receptionist-female-lucknow/royal-ocean-india-infratech/19300917?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Receptionist and telecaller",
+     "company": "Javitri Hospital & Test Tube Baby Centre",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "CRM",
+      "Patient care",
+      "Communication",
+      "Reporting"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/receptionist-and-telecaller/javitri-hospital-test-tube-baby-centre/19543210?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Receptionist / Front Office Executi...",
+     "company": "Incons Electronics",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer service",
+      "Communication skills",
+      "Time management",
+      "Organizational skills"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/receptionist-front-office-executi/incons-electronics/19446774?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Front Desk Receptionist/Billing Clerk (Lucknow)",
+     "company": "Amrit Rasoi Restaurant & Cafe",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Service",
+      "Billing",
+      "Cash Handling",
+      "Management"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/front-desk-receptionistbilling-clerk-lucknow/amrit-rasoi-restaurant-cafe/19300914?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Receptionist and Administration Assistant (Lucknow)",
+     "company": "Maplife Group",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Basic computer knowledge",
+      "Good communication skills",
+      "Polite",
+      "Professional attitude"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/receptionist-and-administration-assistant-lucknow/maplife-group/19307981?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Service Representative",
+     "company": "SHA Multiwings Pvt Ltd",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Presentation skills",
+      "MS Office",
+      "Good communication",
+      "Email handling"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/customer-service-representative/sha-multiwings-pvt-ltd/19508452?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Admin Officer (Lucknow)",
+     "company": "MicroSave",
+     "location": "Lucknow",
+     "experience_text": "20 to 24 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Strong Communication Skills",
+      "Computer Proficiency",
+      "Excellent Customer Service Abilities",
+      "Proficient in Computer Usage"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/admin-officer-lucknow/microsave/<US_BANK_NUMBER>?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Receptionist/Sales Executive",
+     "company": "Vanivihar Developers & Construction Private Limit",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Written Communication",
+      "Verbal Communication",
+      "Microsoft Office Suite",
+      "Multitasking"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/receptionistsales-executive/vanivihar-developers-construction-private-limit/19363961?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Receptionist (Female Only)",
+     "company": "People Empowerment Consulting",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "communication",
+      "organization"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/receptionist-female-only/people-empowerment-consulting/19508703?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Front Desk Staff",
+     "company": "Longlife Micro Coordination",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Service",
+      "Communication",
+      "Phone Etiquette",
+      "Receptionist Duties"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/front-desk-staff/longlife-micro-coordination/19492832?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Office Receptionist & Admin Executive",
+     "company": "Travel Luxis Co Ltd",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Interpersonal skills",
+      "MS Office",
+      "Email",
+      "Good communication"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/office-receptionist-admin-executive/travel-luxis-co-ltd/19472241?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Relationship Executive and Recptionist (Lucknow)",
+     "company": "Quaere e-Technologies",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "communication",
+      "interpersonal skills",
+      "customer service",
+      "front desk"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/customer-relationship-executive-and-recptionist-lucknow/quaere-e-technologies/19306297?position_in_results=16",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Receptionist Jobs in Lucknow - 16 Receptionist Job Vacancies in Lucknow - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/receptionist-jobs-in-lucknow",
+   "url": "https://www.shine.com/job-search/receptionist-jobs-in-lucknow",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d29f-9b20-752a-8b20-595ca15633b1"
+  }
+ },
+ "checks": "16 postings = all 16 on page; all Lucknow; plausible; 1 admin officer with '20 to 24 Yrs' (page data)"
+}

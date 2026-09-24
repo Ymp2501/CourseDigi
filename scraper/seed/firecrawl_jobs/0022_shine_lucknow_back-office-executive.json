@@ -1,0 +1,455 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:56:41Z",
+ "city": "lucknow",
+ "role_hint": "back_office_executive",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/back-office-executive-jobs-in-lucknow",
+ "request": {
+  "url": "https://www.shine.com/job-search/back-office-executive-jobs-in-lucknow",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "31 Jobs Found",
+   "postings": [
+    {
+     "title": "Operation Manager",
+     "company": "AS PLACEMENT SERVICES",
+     "location": "Lucknow, Davanagere, Guwahati, Chennai, Nellore, Rajahmundry, Pune, Bhagalpur, Eluru, Andhra Pradesh",
+     "experience_text": "6 to 11 Yrs",
+     "salary_text": "8 - 18 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "operations team handling",
+      "problem",
+      "team management",
+      "problem solving"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/operation-manager/as-placement-services/19388202?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Hiring For Data Entry/Back office Excutive",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Back Office",
+      "Customer Care"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hiring-for-data-entryback-office-excutive/confidential/19346981?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Requirement for Data Entry/Back Office Executive",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Back Office",
+      "Customer Care",
+      "Computer Operator"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/requirement-for-data-entryback-office-executive/confidential/19329061?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Warehouse  Lko",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Back office",
+      "Data Entry",
+      "Customer care",
+      "Computer Operator"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/warehouse-lko/confidential/19292857?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "NEED TO - AXIS BANK   KYC EXECUTIVE/ACCOUNT OPENING (CASA)",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "KYC",
+      "Account Opening",
+      "Back Office Work",
+      "Front Office Work"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/need-to-axis-bank-kyc-executiveaccount-opening-casa/confidential/<US_BANK_NUMBER>?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Hiring For Data Entry And Back Office",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Back Office",
+      "Customer Care",
+      "Computer Operator"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hiring-for-data-entry-and-back-office/confidential/19346954?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Technical Writers, Content Writers, and E-learning Developers",
+     "company": "Ascezen Consulting",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Technical Writing",
+      "Content Writing",
+      "English Language",
+      "Instructional Design"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/technical-writers-content-writers-and-e-learning-developers/ascezen-consulting/19331835?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Back Office Executive | Leading Digital Marketing Co. | Kanpur (Lucknow)",
+     "company": "Hindco Recruitment Consultants",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "basic computer knowledge",
+      "MS Office",
+      "MS Word",
+      "Excel"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/back-office-executive-leading-digital-marketing-co-kanpur-lucknow/hindco-recruitment-consultants/19296939?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Sales Executive (Australian Process) (Lucknow)",
+     "company": "NSEG",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "sales",
+      "communication",
+      "customer service",
+      "consultative selling"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/sales-executive-australian-process-lucknow/nseg/19516340?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Accounts Audit / Account Assistant",
+     "company": "L.l.j.k.pharmaceuticals Private Limited",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Balance Sheet",
+      "Book Keeping",
+      "Cash Flow",
+      "GST"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/accounts-audit-account-assistant/lljkpharmaceuticals-private-limited/<US_BANK_NUMBER>?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Urgent Requirement For Back Office Staff",
+     "company": "Tss",
+     "location": "Lucknow",
+     "experience_text": "0 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer care",
+      "Customer relationship",
+      "Back office",
+      "Computer operator"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/urgent-requirement-for-back-office-staff/tss/19343618?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Asset Manager(back office) (Lucknow)",
+     "company": "Tankup Petro Ventures",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "MIS reports",
+      "data analysis",
+      "reporting",
+      "vendor management"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/asset-managerback-office-lucknow/tankup-petro-ventures/19296962?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Back Office Employee",
+     "company": "Teclusive",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "packing",
+      "time management",
+      "dispatching",
+      "shipment handling"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/back-office-employee/teclusive/19343526?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Data Entry Specialist",
+     "company": "Kepler International",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "typing speed",
+      "data entry",
+      "Microsoft Excel",
+      "Google Sheets"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/data-entry-specialist/kepler-international/19292921?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Assistant Manager - Operations",
+     "company": "AS PLACEMENT SERVICES",
+     "location": "Lucknow",
+     "experience_text": "5 to 10 Yrs",
+     "salary_text": "6 - 14 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "operations management",
+      "problem solving",
+      "communication skills",
+      "back office operations"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/assistant-manager-operations/as-placement-services/19388186?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Accounts Manager",
+     "company": "Star Cleaner",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "financial transactions",
+      "compliance",
+      "accounting",
+      "GAAP"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/accounts-manager/star-cleaner/<US_BANK_NUMBER>?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "Hiring For Back Office Assistant",
+     "company": "Name Fame Enterprises",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Hindi typing",
+      "English typing"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hiring-for-back-office-assistant/name-fame-enterprises/19523226?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Walk-In Interview For Back Office Administrator - Lucknow - Female Only",
+     "company": "Websofy Software Private Limited",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Document Management",
+      "Inventory Management",
+      "Time Management"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/walk-in-interview-for-back-office-administrator-lucknow-female-only/websofy-software-private-limited/19523234?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Female - Looking For Back Office Executive Fresher",
+     "company": "Mehrab Logistic And Aviation Ltd.",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Communication",
+      "Inventory Management",
+      "Reporting"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/female-looking-for-back-office-executive-fresher/mehrab-logistic-and-aviation-ltd/19520468?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "Urgent Required Female Candidate For Data Entry /Back Office Executive",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Back Office",
+      "Computer Operator"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/urgent-required-female-candidate-for-data-entry-back-office-executive/confidential/19304919?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Back Office Executive Jobs in Lucknow - 31 Back Office Executive Job Vacancies in Lucknow - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/back-office-executive-jobs-in-lucknow",
+   "url": "https://www.shine.com/job-search/back-office-executive-jobs-in-lucknow",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d29e-b3db-77fa-9799-c150abe102a3"
+  }
+ },
+ "checks": "20 postings of 31, all include Lucknow; overlaps with 0014 (same Confidential data-entry ads); 2 senior ops-manager ads (5-11 yrs); admin '20-24 yrs' elsewhere is page data"
+}

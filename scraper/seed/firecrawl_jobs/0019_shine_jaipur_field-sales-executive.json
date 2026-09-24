@@ -1,0 +1,453 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:52:57Z",
+ "city": "jaipur",
+ "role_hint": "field_sales_executive",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/field-sales-executive-jobs-in-jaipur",
+ "request": {
+  "url": "https://www.shine.com/job-search/field-sales-executive-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "329 Jobs Found",
+   "postings": [
+    {
+     "title": "Field Executive",
+     "company": "Bayleaf HR Solutions Pvt. Ltd.",
+     "location": "Jaipur",
+     "experience_text": "0 to 1 Yr",
+     "salary_text": "< 50,000 - 1.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "cold calling",
+      "sales",
+      "outside sales"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/field-executive/bayleaf-hr-solutions-pvt-ltd/19443933?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Insurance field Sales",
+     "company": "JOB CONNECT",
+     "location": "Jaipur, Chandigarh, Indore",
+     "experience_text": "1 to 3 Yrs",
+     "salary_text": "2.0 - 3.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "sales process",
+      "insurance",
+      "field sales",
+      "insurance sales"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/insurance-field-sales/job-connect/19506934?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "HireMore India",
+     "location": "Jaipur, Delhi, Bangalore, Pune, Mumbai City",
+     "experience_text": "1 to 6 Yrs",
+     "salary_text": "2.0 - 5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "lead generation",
+      "new business",
+      "direct sales",
+      "software sales"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/field-sales-executive/hiremore-india/19487528?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Walk-in || Field Sales Executive",
+     "company": "Dainik Bhaskar Group",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Sales",
+      "Client Acquisition",
+      "Relationship Management",
+      "Marketing"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/walk-in-field-sales-executive/dainik-bhaskar-group/19342213?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "B2B Field Sales Executive",
+     "company": "UpRevol Technologies",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "B2B sales",
+      "client relationship management",
+      "negotiation",
+      "sales target achievement"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/b2b-field-sales-executive/uprevol-technologies/19320671?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Urgent Hiring Field Sales Executive",
+     "company": "Mehar Advisory",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "field sales",
+      "finance",
+      "banking",
+      "communication"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/urgent-hiring-field-sales-executive/mehar-advisory/19436154?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Support Field Sales Coordinator",
+     "company": "Dhan Corporate And Insurance Services Llp",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "customer support",
+      "field sales",
+      "life insurance",
+      "escalation"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/customer-support-field-sales-coordinator/dhan-corporate-and-insurance-services-llp/19342175?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Client Acquisition Manager | Individual role | Field Sales | B2B Sales",
+     "company": "PagarBook",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "B2B Sales",
+      "Field Sales",
+      "Business Development",
+      "Lead generation"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/client-acquisition-manager-individual-role-field-sales-b2b-sales/pagarbook/19402111?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "The Spark Consulting",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Lead Generation"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/field-sales-executive/the-spark-consulting/19323715?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Business Development Manager- Field Sales (Jaipur)",
+     "company": "apna",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Negotiation",
+      "Lead generation",
+      "Hustler",
+      "Street Smart"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/business-development-manager-field-sales-jaipur/apna/19356719?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "PRAVI CONSULTANCY SERVICES PRIVATE LIMITED Hiring For Paytm Services Private Limited",
+     "location": "Jaipur, Sonipat, Kurukshetra, Faridabad, Kolkata, Pune, Gautam Buddha Nagar, Mumbai City, Kanpur, Mathura",
+     "experience_text": "0 Yrs",
+     "salary_text": "1.5 - 3.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "convenience",
+      "target achievement",
+      "new leads"
+     ],
+     "employment_type": "",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.shine.com/jobs/field-sales-executive/pravi-consultancy-services-private-limited-hiring-for-paytm-services-private-limited/19561550?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Field Sales & Operations",
+     "company": "VeloTalent",
+     "location": "Jaipur, Jodhpur, Chennai, Nagpur, Bangalore, Pune, Hyderabad",
+     "experience_text": "1 to 3 Yrs",
+     "salary_text": "50,000 - 3.0 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "sales",
+      "field work",
+      "field sales"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/field-sales-operations/velotalent/19506668?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Senior Field Sales Excutive (Jaipur)",
+     "company": "Paytm Payment Gateway",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "field sales",
+      "payments",
+      "fintech",
+      "merchant acquisition"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/senior-field-sales-excutive-jaipur/paytm-payment-gateway/19466975?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Field Sales Promoter",
+     "company": "Wonderpay Technologies Private Limited",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Communication Skills",
+      "Customer Handling",
+      "Product Demonstration",
+      "Teamwork"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/field-sales-promoter/wonderpay-technologies-private-limited/19348960?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "Sachin Auto Finance",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Sales",
+      "Customer Relationship Management",
+      "Communication",
+      "Market Research"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/field-sales-executive/sachin-auto-finance/19566222?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Field Sales Executive I Jaipur | Fresher I Any Graduate",
+     "company": "Rentokil Initial",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Interpersonal Skills",
+      "Networking Skills",
+      "Communication",
+      "Negotiation"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/field-sales-executive-i-jaipur-fresher-i-any-graduate/rentokil-initial/19525003?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "Field Sales Executive - Jaipur",
+     "company": "Lioness Tile",
+     "location": "Jaipur",
+     "experience_text": "4 to 8 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "field sales",
+      "consultative selling",
+      "communication",
+      "relationshipdriven selling"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/field-sales-executive-jaipur/lioness-tile/19495383?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Walk-In For Field Sales Executive (2-5 Years)",
+     "company": "DrClothes Solutions Pvt Ltd",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "communication",
+      "interpersonal skills",
+      "time management",
+      "adaptability"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/walk-in-for-field-sales-executive-2-5-years/drclothes-solutions-pvt-ltd/19519571?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Urgent Hiring for Key Account Manager Field Sales Executive",
+     "company": "cars24 financial services",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Sales",
+      "Communication Skills",
+      "Negotiation",
+      "Relationship Management"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/urgent-hiring-for-key-account-manager-field-sales-executive/cars24-financial-services/19509844?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "Hiring Fresher - Field Sales Executive - Jaipur",
+     "company": "M Point Services",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Strong Communication Skills",
+      "Adaptability",
+      "SelfMotivated",
+      "Team Player"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hiring-fresher-field-sales-executive-jaipur/m-point-services/19519592?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Field Sales Executive Jobs in Jaipur - 329 Field Sales Executive Job Vacancies in Jaipur - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/field-sales-executive-jobs-in-jaipur",
+   "url": "https://www.shine.com/job-search/field-sales-executive-jobs-in-jaipur",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d29b-6b78-73dc-bdf1-45caa4b30e73"
+  }
+ },
+ "checks": "20 postings of 329, all include Jaipur; plausible (Paytm, Rentokil, Dainik Bhaskar); several need 1-6 yrs"
+}

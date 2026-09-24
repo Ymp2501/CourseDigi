@@ -1,0 +1,454 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:52:57Z",
+ "city": "jaipur",
+ "role_hint": "data_entry_operator",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/data-entry-operator-jobs-in-jaipur",
+ "request": {
+  "url": "https://www.shine.com/job-search/data-entry-operator-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "134 Jobs Found",
+   "postings": [
+    {
+     "title": "Data Entry Executive (online Part-Time) at Jaipur",
+     "company": "Grow upwork work from home",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Typing",
+      "Computer Skills"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/data-entry-executive-online-part-time-at-jaipur/grow-upwork-work-from-home/19512232?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Part Time Computer , Back Office Executive, Typist, Typing, Online Data Entry",
+     "company": "Ruppan India Nidhi",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Typing",
+      "Data Entry Operator",
+      "Computer Operator",
+      "Back Office Executive"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/part-time-computer-back-office-executive-typist-typing-online-data-entry/ruppan-india-nidhi/19314584?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Work from Home | Data Entry & Customer Support",
+     "company": "Confidential",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Basic communication skills",
+      "Basic phonecomputer knowledge"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/work-from-home-data-entry-customer-support/confidential/19342117?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Data Typist - Jaipur",
+     "company": "Reliable Law Associates",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Document Preparation",
+      "Collaboration",
+      "Microsoft Word"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/data-typist-jaipur/reliable-law-associates/19544512?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Accountant / Tally Operator",
+     "company": "Godawari Creations",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Tally",
+      "Accounting",
+      "Bank Reconciliation",
+      "Stock Management"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/accountant-tally-operator/godawari-creations/<US_BANK_NUMBER>?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Receptionist Customer Service Executive Reception Jaipur On Site Employee",
+     "company": "Unipath Specialty Laboratory",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data entry",
+      "Receptionist duties",
+      "Customer care"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/receptionist-customer-service-executive-reception-jaipur-on-site-employee/unipath-specialty-laboratory/19292316?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Service Associate Logistic incharge (Jaipur)",
+     "company": "Reliance Retail",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Logistics Coordination",
+      "Inventory Management",
+      "SAP",
+      "MS Excel"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/customer-service-associate-logistic-incharge-jaipur/reliance-retail/19292326?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Data & Systems Engineer",
+     "company": "Morni",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "data management",
+      "coding",
+      "automation",
+      "reporting"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/data-systems-engineer/morni/19326675?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Accounts and Data Assistant",
+     "company": "IntelliFin Private Limited",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data entry",
+      "Accounting",
+      "Data integrity",
+      "Documentation"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/accounts-and-data-assistant/intellifin-private-limited/<US_BANK_NUMBER>?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Data Entry Operator/Computer Operator",
+     "company": "RV Group",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Advanced Excel",
+      "Pivot Tables",
+      "VLOOKUP",
+      "Reports"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/data-entry-operatorcomputer-operator/rv-group/19517914?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Reception management",
+     "company": "Abizob india pvt ltd",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Service",
+      "Appointment Scheduling",
+      "Administrative Support",
+      "Excel"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/reception-management/abizob-india-pvt-ltd/19347587?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Assistant",
+     "company": "theswordmanscloset",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "customer service",
+      "inventory management",
+      "data entry",
+      "retail operations"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/assistant/theswordmanscloset/19450242?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Fresher and experienced both candidates apply now",
+     "company": "Confidential",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data entry",
+      "Account Opening",
+      "Tellecaller",
+      "Cashier"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/fresher-and-experienced-both-candidates-apply-now/confidential/19358357?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Data Entry Officer",
+     "company": "Navrasa Fine Jewel Pvt. Ltd.",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data entry",
+      "Inventory management",
+      "MS Excel",
+      "Data verification"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/data-entry-officer/navrasa-fine-jewel-pvt-ltd/19517881?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Excel Data Entry & Operations Executive (Jaipur)",
+     "company": "Stellair Media",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Microsoft Excel",
+      "Data Entry",
+      "Spreadsheets",
+      "Data Management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/excel-data-entry-operations-executive-jaipur/stellair-media/19438921?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Data & Systems Engineer (Jaipur)",
+     "company": "Morni",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "data engineering",
+      "systems engineering",
+      "automation",
+      "data analysis"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/data-systems-engineer-jaipur/morni/19326661?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "Data Engineer",
+     "company": "BEMCON ENGINEERING PRIVATE LIMITED",
+     "location": "Jaipur, Agra, Romania, Durgapur, Australia, Odisha, Luxembourg, Kuwait, Vellore, Ghana, Malaysia, Navi Mumbai, Ghazipur, Tanzania, Lucknow, Mirzapur, Italy, Uttarakhand",
+     "experience_text": "16 to >25 Yrs",
+     "salary_text": "75 - 1 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "data analysis",
+      "data entry",
+      "data warehousing",
+      "database"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/data-engineer/bemcon-engineering-private-limited/19320491?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Back-end Executive",
+     "company": "Aletheia Consulting Services Private Limited",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "data entry",
+      "documentation",
+      "filing",
+      "MS Excel"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/back-end-executive/aletheia-consulting-services-private-limited/19454884?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Hiring candidate for customer support executive",
+     "company": "Confidential",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Support",
+      "Data Entry",
+      "Back Office"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hiring-candidate-for-customer-support-executive/confidential/19489858?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "Administrative Support Associate",
+     "company": "JMD Technologies Inc.",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "data entry",
+      "documentation",
+      "MS Office",
+      "communication skills"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/administrative-support-associate/jmd-technologies-inc/19401606?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Data Entry Operator Jobs in Jaipur - 134 Data Entry Operator Job Vacancies in Jaipur - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/data-entry-operator-jobs-in-jaipur",
+   "url": "https://www.shine.com/job-search/data-entry-operator-jobs-in-jaipur",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d29a-5c3a-73cb-bd12-2904f0354269"
+  }
+ },
+ "checks": "20 postings of 134, all Jaipur; plausible; same BEMCON spam listing (16-25 yrs) and a few WFH/part-time data-entry ads of doubtful legitimacy"
+}

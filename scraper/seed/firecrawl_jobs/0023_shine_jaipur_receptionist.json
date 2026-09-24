@@ -1,0 +1,309 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:56:41Z",
+ "city": "jaipur",
+ "role_hint": "front_desk_receptionist",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/receptionist-jobs-in-jaipur",
+ "request": {
+  "url": "https://www.shine.com/job-search/receptionist-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "12 Jobs Found",
+   "postings": [
+    {
+     "title": "Assistant Manager - Front Office",
+     "company": "A2Zee HR SOLUTIONS",
+     "location": "Jaipur",
+     "experience_text": "1 to 3 Yrs",
+     "salary_text": "3.5 - 4.0 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "communication skills",
+      "administration work",
+      "multitasking"
+     ],
+     "employment_type": "",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.shine.com/jobs/assistant-manager-front-office/a2zee-hr-solutions/19561785?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Front Desk Executive",
+     "company": "A2Zee HR SOLUTIONS",
+     "location": "Jaipur",
+     "experience_text": "1 to 2 Yrs",
+     "salary_text": "2.5 - 3.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "fluency in english",
+      "documentation",
+      "receptionist activities",
+      "front desk"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/front-desk-executive/a2zee-hr-solutions/19561462?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Receptionist Customer Service Executive Reception Jaipur On Site Employee",
+     "company": "Unipath Specialty Laboratory",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data entry",
+      "Receptionist duties",
+      "Customer care"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/receptionist-customer-service-executive-reception-jaipur-on-site-employee/unipath-specialty-laboratory/19292316?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Front Office Receptionist",
+     "company": "Dhapi India",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "communication",
+      "interpersonal skills",
+      "MS Office",
+      "organizational skills"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/front-office-receptionist/dhapi-india/19401604?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Administrative Front Desk Professional",
+     "company": "Anamaya",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "customer service",
+      "communication",
+      "phone etiquette",
+      "data entry"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/administrative-front-desk-professional/anamaya/19471003?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "HR executive /Front office Executive (Jaipur)",
+     "company": "R.V SOLUTION",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Interview scheduling",
+      "Communication skills",
+      "MS Office",
+      "Office administration"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hr-executive-front-office-executive-jaipur/rv-solution/19343427?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Executive To Ceo & Office Manager (Jaipur)",
+     "company": "The Kulish School",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "telecalling",
+      "administrative support",
+      "MS Office",
+      "customer service"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/executive-to-ceo-office-manager-jaipur/the-kulish-school/19492833?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Front Desk Receptionist - Hotel",
+     "company": "the innkeeping co. hotels",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "communication",
+      "guest service",
+      "front office systems"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/front-desk-receptionist-hotel/the-innkeeping-co-hotels/19526498?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Receptionist",
+     "company": "Tulsi Amrit Acedmey Sr. Secondary School Kanore",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "interpersonal skills",
+      "record keeping",
+      "organizational skills"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.shine.com/jobs/receptionist/tulsi-amrit-acedmey-sr-secondary-school-kanore/19583072?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Receptionist Front Office Manager",
+     "company": "Eco Feel Resort",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Handling",
+      "Computer Knowledge"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/receptionist-front-office-manager/eco-feel-resort/19526493?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Corporate Receptionist",
+     "company": "Ace Web Experts",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Receptionist Duties",
+      "Communication",
+      "Customer Service",
+      "Phone Etiquette"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/corporate-receptionist/ace-web-experts/19355517?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Ananta Spa & Resort Jaipur Hiring | Multiple Hospitality Openings",
+     "company": "Hospitality Job",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Front Office",
+      "Housekeeping",
+      "Security",
+      "Hospitality"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/ananta-spa-resort-jaipur-hiring-multiple-hospitality-openings/hospitality-job/19564939?position_in_results=12",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Receptionist Jobs in Jaipur - 12 Receptionist Job Vacancies in Jaipur - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/receptionist-jobs-in-jaipur",
+   "url": "https://www.shine.com/job-search/receptionist-jobs-in-jaipur",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d29f-3f89-751a-840a-4e94292d1d45"
+  }
+ },
+ "checks": "12 postings = all 12 on page; all Jaipur; plausible (hotels, school, lab)"
+}

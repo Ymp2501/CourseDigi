@@ -1,0 +1,268 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:47:43Z",
+ "city": "lucknow",
+ "role_hint": "security_guard",
+ "query": null,
+ "page_url": "https://apna.co/jobs/security_guard-jobs-in-lucknow",
+ "request": {
+  "url": "https://apna.co/jobs/security_guard-jobs-in-lucknow",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "13 Verified Vacancies",
+   "postings": [
+    {
+     "title": "Security Guard",
+     "company": "R.S. International School",
+     "location": "Sushant Golf City, Lucknow",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹15,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/security-guard-<US_SSN>",
+     "snippet": ""
+    },
+    {
+     "title": "Security Guard Supervisor",
+     "company": "Pari Trading Co.",
+     "location": "Chillawan, Lucknow",
+     "experience_text": "Any experience",
+     "salary_text": "₹29,500 - ₹32,500",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/security-guard-supervisor-<US_SSN>",
+     "snippet": ""
+    },
+    {
+     "title": "Associate - Loss Prevention",
+     "company": "Marriott Hotels India",
+     "location": "Lucknow",
+     "experience_text": "Any experience",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1394083233",
+     "snippet": ""
+    },
+    {
+     "title": "Security Guard Supervisor",
+     "company": "Pari Trading Co.",
+     "location": "Prayagraj/Allahabad",
+     "experience_text": "Any experience",
+     "salary_text": "₹29,500 - ₹32,500",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/prayagraj-allahabad/security-guard-supervisor-<US_SSN>",
+     "snippet": ""
+    },
+    {
+     "title": "Security Guard",
+     "company": "4S Group Security",
+     "location": "Sector 132, Noida",
+     "experience_text": "Any experience",
+     "salary_text": "₹18,000 - ₹20,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/noida/security-guard-<US_SSN>",
+     "snippet": ""
+    },
+    {
+     "title": "Security Guard",
+     "company": "4S Group Security",
+     "location": "Saboli, New Delhi",
+     "experience_text": "Min. 6 months",
+     "salary_text": "₹16,000 - ₹19,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/new-delhi/security-guard-<US_SSN>",
+     "snippet": ""
+    },
+    {
+     "title": "Security Guard",
+     "company": "Trucop Security and Manpower Services Private Limited",
+     "location": "Sector 2, Noida",
+     "experience_text": "Min. 1 year",
+     "salary_text": "₹17,000 - ₹18,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/noida/security-guard-99303445",
+     "snippet": ""
+    },
+    {
+     "title": "Security Guard",
+     "company": "8 Directions Security Services Pvt Ltd",
+     "location": "Morta Village, Ghaziabad",
+     "experience_text": "Min. 2 years",
+     "salary_text": "₹17,000 - ₹18,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/ghaziabad/security-guard-23628394",
+     "snippet": ""
+    },
+    {
+     "title": "Security Guard",
+     "company": "B.S. Man Power Supply",
+     "location": "Mathura",
+     "experience_text": "Any experience",
+     "salary_text": "₹12,000 - ₹15,100",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/mathura/security-guard-<US_SSN>",
+     "snippet": ""
+    },
+    {
+     "title": "Security Supervisor",
+     "company": "Pari Trading Co.",
+     "location": "Varanasi",
+     "experience_text": "Any experience",
+     "salary_text": "₹29,500 - ₹32,500",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/varanasi/security-supervisor-<US_SSN>",
+     "snippet": ""
+    },
+    {
+     "title": "Security Supervisor",
+     "company": "Pari Trading Co.",
+     "location": "Gorakhpur",
+     "experience_text": "Any experience",
+     "salary_text": "₹29,500 - ₹32,500",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/gorakhpur/security-supervisor-<US_SSN>",
+     "snippet": ""
+    },
+    {
+     "title": "Loss Prevention Associate",
+     "company": "Marriott Hotels India",
+     "location": "Ghaziabad",
+     "experience_text": "Any experience",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1786596646",
+     "snippet": ""
+    },
+    {
+     "title": "Loss Prevention Associate",
+     "company": "Marriott Hotels India",
+     "location": "Ghaziabad",
+     "experience_text": "Any experience",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1040551496",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Security Guard Jobs In Lucknow - Latest Vacancies in September 2026  | apna.co",
+   "sourceURL": "https://apna.co/jobs/security_guard-jobs-in-lucknow",
+   "url": "https://apna.co/jobs/security-guard-jobs-in-lucknow",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d297-3feb-745a-b2be-4ed40d41dfc5"
+  }
+ },
+ "checks": "13 postings but only 3 in Lucknow; rest padded from Noida/Delhi/Ghaziabad/Prayagraj/Varanasi etc. -> importer must filter by location; job-id digits were mis-redacted as <US_SSN> by redactPII"
+}

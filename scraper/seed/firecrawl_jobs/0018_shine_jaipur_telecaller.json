@@ -1,0 +1,447 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:52:57Z",
+ "city": "jaipur",
+ "role_hint": "telecaller",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/telecaller-jobs-in-jaipur",
+ "request": {
+  "url": "https://www.shine.com/job-search/telecaller-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "45 Jobs Found",
+   "postings": [
+    {
+     "title": "Customer Support Sales Executive",
+     "company": "Supersync",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "data verification",
+      "record keeping",
+      "report generation",
+      "confidentiality"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/customer-support-sales-executive/supersync/19508844?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Support Assistant Manager",
+     "company": "Infinity Jewellers In",
+     "location": "Jaipur",
+     "experience_text": "1 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Domestic Calling",
+      "International Calling",
+      "Computer Knowledge",
+      "NonvoiceChat Process"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/customer-support-assistant-manager/infinity-jewellers-in/19342103?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Hindi Telecaller",
+     "company": "Vaid Aushadhi Ayurveda",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Hindi",
+      "Telecalling",
+      "Customer Support",
+      "Healthcare"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hindi-telecaller/vaid-aushadhi-ayurveda/19375862?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller Immediate Start Jaipur",
+     "company": "Nameless",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Persuasion",
+      "Presentation",
+      "Positive Communication Skills",
+      "Problemsolving skills"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/telecaller-immediate-start-jaipur/nameless/19383742?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Vivo Immediate Opening for Fresher|s Voice Non| Voice| WP|Buddy",
+     "company": "Confidential",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Calling",
+      "customer service",
+      "voice",
+      "support"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/vivo-immediate-opening-for-freshers-voice-non-voice-wpbuddy/confidential/19430520?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "TELECALLER VEHICLE ONBOARDING (Jaipur)",
+     "company": "ReeRoute",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "communication skills",
+      "interpersonal skills",
+      "logistics",
+      "MS Excel"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/telecaller-vehicle-onboarding-jaipur/reeroute/19412625?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Lava Freshers in Day | Night Shift Mnc|s Bpo Call",
+     "company": "Confidential",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Domestic BPO",
+      "voice process",
+      "international call center",
+      "International Calling"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/lava-freshers-in-day-night-shift-mncs-bpo-call-riya/confidential/19349025?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Female Telecaller Solar Sales & Trading",
+     "company": "Potaliya Enterprises Private Limited",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Outbound calling",
+      "Lead generation",
+      "Product knowledge",
+      "Sales conversion"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/female-telecaller-solar-sales-trading/potaliya-enterprises-private-limited/19462021?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "MNC Customer Support | English Hindi Voice Process",
+     "company": "Confidential",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Non Voice Process",
+      "customer service",
+      "Domestic",
+      "international"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/mnc-customer-support-english-hindi-voice-process/confidential/19459041?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Service Officer",
+     "company": "Hearing Healthcare Clinic",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Telecalling",
+      "Customer Service",
+      "Inbound Calls",
+      "Lead Generation"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/customer-service-officer/hearing-healthcare-clinic/19515734?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "BPO Telecaller",
+     "company": "Chirayu Hospital",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Computer Knowledge"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/bpo-telecaller/chirayu-hospital/19376820?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller (Part Time)",
+     "company": "Study Befikar",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "English Proficiency"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/telecaller-part-time/study-befikar/19498696?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Tele Caller- Tele Sales (India)",
+     "company": "SK Finance",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Interpersonal Skills",
+      "Sales",
+      "Customer Service",
+      "Database Management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/tele-caller-tele-sales-india/sk-finance/19357029?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "Skywaltz Balloon Safari",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "customer support",
+      "customer satisfaction",
+      "issue resolution",
+      "communication"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/customer-support-executive/skywaltz-balloon-safari/19495047?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Support Corporate Tie Ups",
+     "company": "Loanex",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Computer Knowledge"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/customer-support-corporate-tie-ups/loanex/19508622?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Tele Caller",
+     "company": "NEW VISION INDIA",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Communication Skills",
+      "Customer Service",
+      "Lead Generation",
+      "CRM Management"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/tele-caller/new-vision-india/19563537?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "URGENT HIRING TELECALLER / FINANCIAL ADVISOR | GENERATION NEXT BP",
+     "company": "Confidential",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Telecalling",
+      "Financial advisory"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.shine.com/jobs/urgent-hiring-telecaller-financial-advisor-generation-next-bp/confidential/19574831?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller - Business Development - Fresher",
+     "company": "Akshat Engineers Private Limited",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Effective Communication",
+      "English Proficiency Spoken",
+      "Hindi Proficiency Spoken"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/telecaller-business-development-fresher/akshat-engineers-private-limited/19563539?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller Outbound",
+     "company": "MARC FINSERV",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Outbound Calling",
+      "Customer Service",
+      "Sales",
+      "Communication Skills"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.shine.com/jobs/telecaller-outbound/marc-finserv/19575261?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "Telecaller",
+     "company": "Hamliva",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer service",
+      "Communication skills",
+      "Telephone etiquette",
+      "Problemsolving"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/hamliva/19563528?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Telecaller Jobs in Jaipur - 45 Telecaller Job Vacancies in Jaipur - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/telecaller-jobs-in-jaipur",
+   "url": "https://www.shine.com/job-search/telecaller-jobs-in-jaipur",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d29b-05f7-77a8-ae9d-da14c037c618"
+  }
+ },
+ "checks": "20 postings of 45, all Jaipur; plausible (SK Finance, Chirayu Hospital etc.)"
+}

@@ -1,0 +1,454 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:56:41Z",
+ "city": "jaipur",
+ "role_hint": "back_office_executive",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/back-office-executive-jobs-in-jaipur",
+ "request": {
+  "url": "https://www.shine.com/job-search/back-office-executive-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "88 Jobs Found",
+   "postings": [
+    {
+     "title": "Flexible Part - Time Work - Back Office Executive Data Records Maintain",
+     "company": "Viaante Business Solutions",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "administrative support",
+      "computer knowledge",
+      "attention to detail"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/flexible-part-time-work-back-office-executive-data-records-maintain/viaante-business-solutions/19554188?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Part Time Computer , Back Office Executive, Typist, Typing, Online Data Entry",
+     "company": "Ruppan India Nidhi",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Typing",
+      "Data Entry Operator",
+      "Computer Operator",
+      "Back Office Executive"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/part-time-computer-back-office-executive-typist-typing-online-data-entry/ruppan-india-nidhi/19314584?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "BPO |india| Back Office Voice|non Voice Process JaipurSAVE",
+     "company": "Confidential",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "BPO",
+      "Back Office",
+      "Non Voice",
+      "International Call Center"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/bpo-india-back-office-voicenon-voice-process-jaipursave/confidential/<US_BANK_NUMBER>?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Back Office Associate (Jaipur)",
+     "company": "TP",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "customer service",
+      "email support",
+      "problemsolving",
+      "rotational shifts"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/back-office-associate-jaipur/tp/19495068?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Back Office Sales Assistant",
+     "company": "Jaideo Automation India Private Limited",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Lead Generation",
+      "Computer",
+      "Tally",
+      "Sales Marketing"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/back-office-sales-assistant/jaideo-automation-india-private-limited/19343573?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Back Office / Tele Assistant / Sales Support",
+     "company": "Compusys e Solutions",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "data entry",
+      "documentation",
+      "administrative support",
+      "sales support"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/back-office-tele-assistant-sales-support/compusys-e-solutions/19454892?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Crm,backoffice",
+     "company": "Kedia Group",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Analytical Skills",
+      "Project Management",
+      "Customer Relationship Management CRM",
+      "Sales skills"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/crmbackoffice/kedia-group/19512224?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Accounts Back Office Executive",
+     "company": "Oswal Chemical Industries",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "MS Excel",
+      "Tallyaccounting software",
+      "numerical skills",
+      "attention to detail"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/accounts-back-office-executive/oswal-chemical-industries/<US_BANK_NUMBER>?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Back Office Executive",
+     "company": "JMD Technologies Inc.",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "data entry",
+      "documentation",
+      "MS Office",
+      "communication"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/back-office-executive/jmd-technologies-inc/19406531?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Female Back Office Personal Assistant Instagram & Office Work event",
+     "company": "Confidential",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "office coordination",
+      "communication",
+      "socialmedia work"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/female-back-office-personal-assistant-instagram-office-work-event/confidential/19554190?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Accountant and back office",
+     "company": "Confidential",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "billing",
+      "transportation management",
+      "banking",
+      "tds"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/accountant-and-back-office/confidential/<US_BANK_NUMBER>?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Urgent Needed Back Office Staff in Jaipur",
+     "company": "AroJobs",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "MS Excel",
+      "Hindi",
+      "English"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/urgent-needed-back-office-staff-in-jaipur/arojobs/19374381?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Back Office Assistant",
+     "company": "Parakeet technologies",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Report Preparation",
+      "Documentation",
+      "Excel"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/back-office-assistant/parakeet-technologies/19489850?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Back Office Executive",
+     "company": "Mahadev Enterprises",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "MS Excel",
+      "Computer Knowledge"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/back-office-executive/mahadev-enterprises/19348198?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Back office fresher",
+     "company": "Global Fincorp",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Computer Knowledge",
+      "Mail Etiquette",
+      "Processing of Loans Files"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/back-office-fresher/global-fincorp/19526382?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Back Office",
+     "company": "NEW VISION INDIA",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Report Preparation",
+      "Documentation",
+      "Excel"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/back-office/new-vision-india/19410648?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "BPO |india| Back Office Voice|non Voice Process",
+     "company": "Confidential",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "BPO",
+      "Back Office",
+      "Voice Process",
+      "Non Voice Process"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/bpo-india-back-office-voicenon-voice-process/confidential/19341942?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Back Office Executive",
+     "company": "Krafterz Print & Media Solution Pvt Ltd",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Report Preparation",
+      "Documentation",
+      "Workflow Management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/back-office-executive/krafterz-print-media-solution-pvt-ltd/19392268?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Counsellor And Back Office Executiv...",
+     "company": "Llifetime Fitness Health Club Pvt.Ltd.",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Counselling",
+      "Communication",
+      "Confidentiality",
+      "Documentation"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/counsellor-and-back-office-executiv/llifetime-fitness-health-club-pvtltd/19444221?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "Back office Executive/ Inventory/Jewellery",
+     "company": "RP Granules",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "MS Excel",
+      "Documentation",
+      "Communication",
+      "Coordination"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/back-office-executive-inventoryjewellery/rp-granules/19467964?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Back Office Executive Jobs in Jaipur - 88 Back Office Executive Job Vacancies in Jaipur - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/back-office-executive-jobs-in-jaipur",
+   "url": "https://www.shine.com/job-search/back-office-executive-jobs-in-jaipur",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d29e-505b-77fa-969c-5993c390ea19"
+  }
+ },
+ "checks": "20 postings of 88, all Jaipur; plausible (TP, Kedia Group); some part-time/online ads of doubtful legitimacy"
+}

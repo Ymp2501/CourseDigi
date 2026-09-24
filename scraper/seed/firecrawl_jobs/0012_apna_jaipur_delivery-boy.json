@@ -1,0 +1,99 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:47:43Z",
+ "city": "jaipur",
+ "role_hint": "delivery_executive",
+ "query": null,
+ "page_url": "https://apna.co/jobs/delivery_boy-jobs-in-jaipur",
+ "request": {
+  "url": "https://apna.co/jobs/delivery_boy-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": false,
+   "total_results_text": "",
+   "postings": []
+  },
+  "metadata": {
+   "title": "Search Jobs Online | Hire Candidates | Post a Job  | apna.co",
+   "sourceURL": "https://apna.co/jobs/delivery_boy-jobs-in-jaipur",
+   "url": "https://apna.co/jobs/delivery_boy-jobs-in-jaipur",
+   "statusCode": 404,
+   "error": "Not Found",
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d297-1ba5-72ca-bc54-1d64051f9136"
+  }
+ },
+ "checks": "HTTP 404 (bad slug guess), 0 postings; not a block"
+}

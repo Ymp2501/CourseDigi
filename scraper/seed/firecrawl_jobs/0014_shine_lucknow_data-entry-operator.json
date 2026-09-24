@@ -1,0 +1,457 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:47:43Z",
+ "city": "lucknow",
+ "role_hint": "data_entry_operator",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/data-entry-operator-jobs-in-lucknow",
+ "request": {
+  "url": "https://www.shine.com/job-search/data-entry-operator-jobs-in-lucknow",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "59 Jobs Found",
+   "postings": [
+    {
+     "title": "Tele Marketing Executive",
+     "company": "BHARTI HR CLEANER WALA ZEEVIKA JOBS Hiring For Optistaff Solutions Private Limited",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "1.5 - 3.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "telemarketing",
+      "admission counselling",
+      "counselling",
+      "telecalling"
+     ],
+     "employment_type": "Actively Hiring",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/tele-marketing-executive/bharti-hr-cleaner-wala-zeevika-jobs-hiring-for-optistaff-solutions-private-limited/18916492?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Hiring For Data Entry/Back office Excutive",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Back Office",
+      "Customer Care"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hiring-for-data-entryback-office-excutive/confidential/19346981?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Requirement for Data Entry/Back Office Executive",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Back Office",
+      "Customer Care",
+      "Computer Operator"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/requirement-for-data-entryback-office-executive/confidential/19329061?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Receptionist Cum Telecaller - Freshers (Female)",
+     "company": "Mahadeva Medicals Pvt Ltd",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "communication skills",
+      "customer interaction",
+      "data entry",
+      "record keeping"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/receptionist-cum-telecaller-freshers-female/mahadeva-medicals-pvt-ltd/19543204?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Warehouse Lko",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Back office",
+      "Data Entry",
+      "Customer care",
+      "Computer Operator"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/warehouse-lko/confidential/19292857?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Hiring For Data Entry And Back Office",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Back Office",
+      "Customer Care",
+      "Computer Operator"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hiring-for-data-entry-and-back-office/confidential/19346954?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Tenant Improvement Administrator (Lucknow)",
+     "company": "Ardem",
+     "location": "Lucknow",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Construction Administration",
+      "Contract Management",
+      "Vendor Coordination",
+      "Invoice Processing"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/tenant-improvement-administrator-lucknow/ardem/19307956?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Data Entry Clerk",
+     "company": "amazone india",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Computer Literacy",
+      "Administrative Assistance",
+      "Communication skills",
+      "Customer Service skills"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/data-entry-clerk/amazone-india/19529759?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Data Entry Executive Work From Home Lucknow",
+     "company": "Busibud Solutions Private",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "data entry",
+      "web browsing",
+      "data collection",
+      "computer knowledge"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/data-entry-executive-work-from-home-lucknow/busibud-solutions-private/19446349?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Front Office Coordinator",
+     "company": "Divine Heart & Multispeciality Hospital",
+     "location": "Lucknow",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer service",
+      "Interpersonal skills",
+      "Leadership",
+      "Team coordination"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/front-office-coordinator/divine-heart-multispeciality-hospital/19380770?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Data Entry Specialist",
+     "company": "Kepler International",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "typing speed",
+      "data entry",
+      "Microsoft Excel",
+      "Google Sheets"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/data-entry-specialist/kepler-international/19292921?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Tally Accountant",
+     "company": "DELHI SILVER JEWELLERY CHOWK",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Tally",
+      "Accounting",
+      "Invoicing",
+      "Balance Sheet"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/tally-accountant/delhi-silver-jewellery-chowk/<US_BANK_NUMBER>?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Support Executive (Spanish)",
+     "company": "CEDCOSS Technologies",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Client Relationship Management",
+      "Fluent Spanish communication skills",
+      "Sales Prospecting Expertise",
+      "Sales Pipeline Understanding"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/customer-support-executive-spanish/cedcoss-technologies/19453223?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Data Engineer",
+     "company": "BEMCON ENGINEERING PRIVATE LIMITED",
+     "location": "Lucknow, Agra, Ghazipur, Mirzapur, Romania, Jaipur, Durgapur, Australia, Odisha, Luxembourg, Kuwait, Vellore, Ghana, Malaysia, Navi Mumbai, Tanzania, Italy, Uttarakhand",
+     "experience_text": "16 to >25 Yrs",
+     "salary_text": "75 - 1 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "data analysis",
+      "data entry",
+      "data warehousing",
+      "database"
+     ],
+     "employment_type": "Actively Hiring",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/data-engineer/bemcon-engineering-private-limited/19320491?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Hiring Fresher / Data Entry Operator / 10th Pass",
+     "company": "Workhub Staffing Services",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Verification",
+      "File Management",
+      "Reporting",
+      "Communication Skills"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hiring-fresher-data-entry-operator-10th-pass/workhub-staffing-services/19517756?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Data Entry Executive (Lucknow)",
+     "company": "Wellsun Medicity",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Tally",
+      "MS Office",
+      "MS Excel",
+      "MS Word"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/data-entry-executive-lucknow/wellsun-medicity/19476432?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "Import Export Executive (Lucknow)",
+     "company": "citiyano de solutions",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Compliance Support",
+      "Communication",
+      "Data Entry",
+      "Research"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/import-export-executive-lucknow/citiyano-de-solutions/19302822?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Accounts Receivable Manager (Lucknow)",
+     "company": "Magma Holding",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Collections",
+      "Order Processing",
+      "Invoicing",
+      "Aging Reports"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/accounts-receivable-manager-lucknow/magma-holding/<US_BANK_NUMBER>?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Hiring For Tellecaller (Only Females)",
+     "company": "Andromeda",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "telecalling",
+      "communication skills",
+      "data entry",
+      "target achievement"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hiring-for-tellecaller-only-females/andromeda/19527656?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "Urgent Required Female Candidate For Data Entry /Back Office Executive",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Back Office",
+      "Computer Operator"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/urgent-required-female-candidate-for-data-entry-back-office-executive/confidential/19304919?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Data Entry Operator Jobs in Lucknow - 59 Data Entry Operator Job Vacancies in Lucknow - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/data-entry-operator-jobs-in-lucknow",
+   "url": "https://www.shine.com/job-search/data-entry-operator-jobs-in-lucknow",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d297-92f0-73ab-b607-d670f652d90e"
+  }
+ },
+ "checks": "20 postings, all Lucknow; page says 59; one obvious spam listing (BEMCON 'Data Engineer' 16-25 yrs, 18 global locations) - importer should drop exp>2 anyway"
+}

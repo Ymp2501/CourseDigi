@@ -1,0 +1,242 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:47:44Z",
+ "city": "jaipur",
+ "role_hint": "delivery_executive",
+ "query": null,
+ "page_url": "https://www.workindia.in/delivery-jobs-in-jaipur/",
+ "request": {
+  "url": "https://www.workindia.in/delivery-jobs-in-jaipur/",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "10 job postings found.",
+   "postings": [
+    {
+     "title": "Zepto Joining",
+     "company": "Zepto",
+     "location": "Govindpura, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 50000 - Rs. 55000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/zepto_joining-govindpura-jaipur-11318915/",
+     "snippet": "Delivery job at Zepto, no English required."
+    },
+    {
+     "title": "Zepto Joining",
+     "company": "Zepto",
+     "location": "C-Scheme, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 50000 - Rs. 55000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/zepto_joining-cscheme-jaipur-11318777/",
+     "snippet": "Delivery job at Zepto, no English required."
+    },
+    {
+     "title": "Delivery Boy",
+     "company": "Zepto",
+     "location": "Diggi Road, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 50000 - Rs. 75000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/delivery_boy-diggi_road-jaipur-11318432/",
+     "snippet": "Delivery job at Zepto, no English required."
+    },
+    {
+     "title": "Zepto Delivery Boy Joining",
+     "company": "Zepto",
+     "location": "Mahaveer Nagar, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 50000 - Rs. 58000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/zepto_delivery_boy_joining-mahaveer_nagar-jaipur-11318295/",
+     "snippet": "Delivery job at Zepto, no English required."
+    },
+    {
+     "title": "Zepto Delivery Boy Joining",
+     "company": "Zepto",
+     "location": "Tonk Phatak, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 50000 - Rs. 58000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/zepto_delivery_boy_joining-tonk_phatak-jaipur-11318177/",
+     "snippet": "Delivery job at Zepto, no English required."
+    },
+    {
+     "title": "Work From Home - Courier Delivery",
+     "company": "Swiggy",
+     "location": "Bhan Nagar, Jaipur (remote)",
+     "experience_text": "<PRIVATE_PERSON>",
+     "salary_text": "Rs. 22000 - Rs. 55000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Telecalling",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/work_from_home__courier_delivery-bhan_nagar-jaipur-11318156/",
+     "snippet": "Courier delivery job work from home at Swiggy, no English required."
+    },
+    {
+     "title": "Zepto Delivery Boy Joining",
+     "company": "Zepto",
+     "location": "Lalarpura, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 50000 - Rs. 58000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/zepto_delivery_boy_joining-lalarpura-jaipur-11318015/",
+     "snippet": "Delivery job at Zepto, no English required."
+    },
+    {
+     "title": "Zepto Delivery Boy Joining",
+     "company": "Zepto",
+     "location": "C-Scheme, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 50000 - Rs. 58000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/zepto_delivery_boy_joining-cscheme-jaipur-11317965/",
+     "snippet": "Delivery job at Zepto, no English required."
+    },
+    {
+     "title": "Zepto Delivery Boy Joining",
+     "company": "ZEPTO",
+     "location": "Anand Nagar, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 50000 - Rs. 58000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/zepto_delivery_boy_joining-anand_nagar-jaipur-11317714/",
+     "snippet": "Delivery job at Zepto, no English required."
+    },
+    {
+     "title": "Zepto Delivery Boy Joining",
+     "company": "Zepto",
+     "location": "Govindpura, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 50000 - Rs. 58000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/zepto_delivery_boy_joining-govindpura-jaipur-11317665/",
+     "snippet": "Delivery job at Zepto, no English required."
+    },
+    {
+     "title": "Food Delivery",
+     "company": "STARGALAXY MANPOWER PRIVATE LIMITED",
+     "location": "Adarsh Nagar, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 30000 - Rs. 48000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/food_delivery-adarsh_nagar-jaipur-11317482/",
+     "snippet": "Food delivery job, no English required."
+    }
+   ]
+  },
+  "metadata": {
+   "title": "184 Latest Delivery Vacancies in Jaipur 2026",
+   "sourceURL": "https://www.workindia.in/delivery-jobs-in-jaipur/",
+   "url": "https://www.workindia.in/delivery-jobs-in-jaipur/",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d298-1397-7532-945c-1efdc438a201"
+  }
+ },
+ "checks": "11 postings all Jaipur localities posted 24/9/2026; SUSPICIOUS: 'snippet' strings look LLM-generated (not page text) and salaries Rs 50-58k/month are gig-earning claims shown on page; one experience field mis-redacted"
+}

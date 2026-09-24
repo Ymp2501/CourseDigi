@@ -1,0 +1,458 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T08:52:57Z",
+ "city": "lucknow",
+ "role_hint": "field_sales_executive",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/field-sales-executive-jobs-in-lucknow",
+ "request": {
+  "url": "https://www.shine.com/job-search/field-sales-executive-jobs-in-lucknow",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "193 Jobs Found",
+   "postings": [
+    {
+     "title": "Area Sales Manager",
+     "company": "WILLPOWER CONSULTANTS PRIVATE LIMITED",
+     "location": "Lucknow, Kanpur, Allahabad, Agra, Bareilly, Ghaziabad, Gorakhpur, Aligarh, Faizabad, Mathura",
+     "experience_text": "3 to 8 Yrs",
+     "salary_text": "1.5 - 4.0 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "insurance sales",
+      "fmcg sales",
+      "insurance agency management",
+      "finance"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/area-sales-manager/willpower-consultants-private-limited/19435644?position_in_results=1",
+     "snippet": "Actively Hiring"
+    },
+    {
+     "title": "Sales Executive",
+     "company": "Sharda Consultancy Services",
+     "location": "Lucknow, Noida, Delhi, Meerut, Bangalore, Faridabad, Hyderabad, Ahmedabad, Gurugram",
+     "experience_text": "2 to 7 Yrs",
+     "salary_text": "2.0 - 5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "revenue",
+      "customer",
+      "collaboration",
+      "management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/sales-executive/sharda-consultancy-services/19320471?position_in_results=2",
+     "snippet": "Actively Hiring"
+    },
+    {
+     "title": "Field Sale Officer 35K Monthly",
+     "company": "ATS Infovision Hiring For BFSI",
+     "location": "Lucknow, Varanasi, Noida, Delhi, Patiala, Ludhiana, Chandigarh, Faridabad, Jalandhar, Gurugram",
+     "experience_text": "1 to 6 Yrs",
+     "salary_text": "2.0 - 4.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "agency development",
+      "life insurance",
+      "insurance",
+      "direct sales"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/field-sale-officer-35k-monthly/ats-infovision-hiring-for-bfsi/19477897?position_in_results=3",
+     "snippet": "Actively Hiring"
+    },
+    {
+     "title": "Area Sales Manager",
+     "company": "WILLPOWER CONSULTANTS PRIVATE LIMITED",
+     "location": "Lucknow, Kanpur, Allahabad, Agra, Bareilly, Ghaziabad, Gorakhpur, Aligarh, Faizabad, Mathura",
+     "experience_text": "3 to 8 Yrs",
+     "salary_text": "1.5 - 4.0 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "fmcg sales",
+      "finance",
+      "insurance sales",
+      "agency sales"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/area-sales-manager/willpower-consultants-private-limited/19449910?position_in_results=4",
+     "snippet": "Actively Hiring"
+    },
+    {
+     "title": "Territory Sales Manager",
+     "company": "WILLPOWER CONSULTANTS PRIVATE LIMITED",
+     "location": "Lucknow, Kanpur, Allahabad, Agra, Bareilly, Ghaziabad, Gorakhpur, Aligarh, Faizabad, Mathura",
+     "experience_text": "3 to 8 Yrs",
+     "salary_text": "1.5 - 4.0 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "insurance agency management",
+      "loans",
+      "banking sales",
+      "agency sales"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/territory-sales-manager/willpower-consultants-private-limited/19449912?position_in_results=5",
+     "snippet": "Actively Hiring"
+    },
+    {
+     "title": "Deputy Area Manager Sales (IMF Channel | Life Insurance) Sourcing sales",
+     "company": "Niyukti Management Consultants Hiring For Niyukti Management Consultants",
+     "location": "Lucknow, Kanpur, Varanasi, Noida, Delhi, Ghaziabad, Rajahmundry, Faridabad, Gurugram",
+     "experience_text": "5 to 10 Yrs",
+     "salary_text": "3.0 - 6 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "life insurance",
+      "sr.sales manager",
+      "assistant branch manager",
+      "sales executive"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/deputy-area-manager-sales-imf-channel-life-insurance-sourcing-sales/niyukti-management-consultants-hiring-for-niyukti-management-consultants/19329092?position_in_results=6",
+     "snippet": "Actively Hiring"
+    },
+    {
+     "title": "Sales Development Manager",
+     "company": "Radicalmove Consulting Private Limited",
+     "location": "Lucknow, Kanpur, Noida, Delhi, Meerut, Ghaziabad, Mathura, Faridabad, Dhanbad, Gurugram",
+     "experience_text": "2 to 7 Yrs",
+     "salary_text": "1.0 - 4.0 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "life insurance",
+      "direct sales",
+      "sales",
+      "sales marketing"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/sales-development-manager/radicalmove-consulting-private-limited/19490198?position_in_results=7",
+     "snippet": "Actively Hiring"
+    },
+    {
+     "title": "Area Sales Manager",
+     "company": "WILLPOWER CONSULTANTS PRIVATE LIMITED",
+     "location": "Lucknow, Kanpur, Allahabad, Agra, Bareilly, Ghaziabad, Gorakhpur, Aligarh, Faizabad, Mathura",
+     "experience_text": "3 to 8 Yrs",
+     "salary_text": "1.5 - 4.0 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "loan sales",
+      "finance",
+      "agency sales",
+      "banking sales"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/area-sales-manager/willpower-consultants-private-limited/19435642?position_in_results=8",
+     "snippet": "Actively Hiring"
+    },
+    {
+     "title": "Territory Sales Manager",
+     "company": "WILLPOWER CONSULTANTS PRIVATE LIMITED",
+     "location": "Lucknow, Kanpur, Allahabad, Agra, Bareilly, Ghaziabad, Gorakhpur, Aligarh, Faizabad, Mathura",
+     "experience_text": "3 to 8 Yrs",
+     "salary_text": "1.5 - 4.0 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "loans",
+      "finance",
+      "banking sales",
+      "insurance sales"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/territory-sales-manager/willpower-consultants-private-limited/19449914?position_in_results=9",
+     "snippet": "Actively Hiring"
+    },
+    {
+     "title": "Home Loan Sales (Lucknow)",
+     "company": "Alpran HR Services",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Sales",
+      "Banking",
+      "Field Sales"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/home-loan-sales-lucknow/alpran-hr-services/19298562?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Business Development Executive (BDE) IT Sales (Lucknow)",
+     "company": "Acecoderz Infosolutions",
+     "location": "Lucknow",
+     "experience_text": "0 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Lead Generation",
+      "Client Acquisition",
+      "Communication Skills",
+      "Sales"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/business-development-executive-bde-it-sales-lucknow/acecoderz-infosolutions/19342655?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Sales Executive (Australian Process) (Lucknow)",
+     "company": "NSEG",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "sales",
+      "communication",
+      "customer service",
+      "consultative selling"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/sales-executive-australian-process-lucknow/nseg/19516340?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Sr Sales Executive Lucknow",
+     "company": "Kashi capital",
+     "location": "Lucknow",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "cold calling",
+      "sales",
+      "sales strategies",
+      "communication"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/sr-sales-executive-lucknow/kashi-capital/19416911?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Business Development Executive- Field Sales - Lucknow (India)",
+     "company": "apna",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Negotiation",
+      "Lead generation",
+      "Cold calling",
+      "Hustler"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/business-development-executive-field-sales-lucknow-india/apna/19388691?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Employee Field Sales - Assistant Manager",
+     "company": "KSB",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Sales",
+      "Business Development",
+      "Market Research",
+      "Relationship Management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/employee-field-sales-assistant-manager/ksb/19388862?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Sales Executive Solar PV (Residential & Commercial)",
+     "company": "JaiKisaanSolar",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "sales",
+      "customer interaction",
+      "lead generation",
+      "site visits"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/sales-executive-solar-pv-residential-commercial/jaikisaansolar/19495534?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "Business Development Executive (BDE) IT Sales",
+     "company": "Acecoderz Infosolutions Pvt Ltd",
+     "location": "Lucknow",
+     "experience_text": "0 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Lead Generation",
+      "Client Acquisition",
+      "Strong Communication Skills",
+      "Sales"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/business-development-executive-bde-it-sales/acecoderz-infosolutions-pvt-ltd/19416884?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Sales Support Executive (Lucknow)",
+     "company": "FURIOUS NUTRITIONS",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Good communication skills",
+      "Basic Excel computer knowledge",
+      "Organized",
+      "detailoriented"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/sales-support-executive-lucknow/furious-nutritions/19296980?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Field Sales Executive Plywood (Lucknow)",
+     "company": "R.K.SANITARY & HARDWARE",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Relationship Management",
+      "Market Survey",
+      "Target Achievement",
+      "Territory Management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/field-sales-executive-plywood-lucknow/rksanitary-hardware/19394666?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "Field Sales Engineer",
+     "company": "A.V. Engineers Pvt. Ltd",
+     "location": "Lucknow",
+     "experience_text": "24 to >25 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Sales Engineering",
+      "Electrical Engineering",
+      "Sales",
+      "Account Management"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/field-sales-engineer/av-engineers-pvt-ltd/19538867?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Field Sales Executive Jobs in Lucknow - 193 Field Sales Executive Job Vacancies in Lucknow - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/field-sales-executive-jobs-in-lucknow",
+   "url": "https://www.shine.com/job-search/field-sales-executive-jobs-in-lucknow",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d29c-137e-727a-b5c8-7e985d008fe8"
+  }
+ },
+ "checks": "20 postings of 193, all include Lucknow; first 9 are 'Actively Hiring' multi-city insurance-agency manager ads with 2-10 yrs (not entry-level); one exp '24 to >25 Yrs' looks like page data error"
+}
