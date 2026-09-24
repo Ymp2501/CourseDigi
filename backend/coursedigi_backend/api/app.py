@@ -40,8 +40,8 @@ def create_app(
 
     if session_factory is None:
         session_factory = make_sessionmaker(make_engine())
-    cache = SnapshotCache(session_factory)
     cfg = rec_config or RecConfig.from_env()
+    cache = SnapshotCache(session_factory, cfg)
 
     app = FastAPI(
         title="CourseDigi recommendation API",

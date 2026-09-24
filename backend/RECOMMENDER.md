@@ -350,6 +350,7 @@ change.
 | `paid_upgrade_max_effort_ratio` | 3.0 | a better-recognised paid course may be at most this much more effort |
 | `min_training_hours` | 40 h (other: 20 h) | readiness target by role min_qualification |
 | `max_topup_courses` / `topup_max_hours` | 2 / 120 | readiness top-up limits |
+| `taster_max_hours` / `taster_uncredited_categories` | 2.0 / trade, domain, digital | a course shorter than 2 h is a "taster": it is not credited with teaching job skills in these categories (a 20-minute video must not make anyone "job-ready" as a solar installer). It still counts for soft / foundation / language skills. Applied when the snapshot is built, so a taster that only taught job skills is not recommended at all. |
 | `field_training_class` / `default_training_class` | see §5 3a / skilled | field → entry / skilled / trade |
 | `max_training_hours_by_class` | entry 100, skilled 200, trade 450 | training budget when roles.yaml has no `max_training_hours` |
 | `long_course_share` / `long_course_factor` / `max_swap_courses` | 0.5 / 3.0 / 2 | long-course penalty and swaps |

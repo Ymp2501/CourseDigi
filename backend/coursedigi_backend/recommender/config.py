@@ -182,6 +182,11 @@ class RecConfig:
     fulltime_exclude_hours: float = 60  # longer full-time centre courses ...
     fulltime_blocked_bands: tuple[str, ...] = ("lt5", "5to10")  # ... are excluded for learners with these hours
     topup_max_hours: float = 120  # a single top-up course longer than this is not added
+    # A course shorter than this is a "taster": it is not credited with teaching job skills in these
+    # categories (a 20-minute video does not make anyone job-ready as a solar installer). It still
+    # counts for soft/foundation/language skills, where short courses are genuinely useful.
+    taster_max_hours: float = 2.0
+    taster_uncredited_categories: tuple[str, ...] = ("trade", "domain", "digital")
     # Subjects an engineering degree counts as, for roles with accepted_subjects.
     engineering_subjects: tuple[str, ...] = ("science", "computer")
     # Subjects an engineering degree counts as for the subject-affinity BOOST (narrower on purpose).

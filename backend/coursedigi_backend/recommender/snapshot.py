@@ -16,6 +16,7 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session, sessionmaker
 
 from .. import models as m
+from .config import RecConfig
 
 
 @dataclass(frozen=True)
@@ -144,7 +145,8 @@ class Snapshot:
             self.cities_by_state[c.state.en].append(c.id)
 
 
-def load_snapshot(session: Session) -> Snapshot:
+def load_snapshot(session: Session, cfg: "RecConfig | None" = None) -> Snapshot:
+    cfg = cfg or RecConfig()
     data_version = session.scalar(select(func.max(m.DataLoad.id))) or 0
     prereq: dict[str, list[str]] = defaultdict(list)
     for sp in session.scalars(select(m.SkillPrerequisite).order_by(m.SkillPrerequisite.skill_id, m.SkillPrerequisite.prerequisite_id)):
@@ -193,6 +195,8 @@ def load_snapshot(session: Session) -> Snapshot:
         select(m.Course).where(m.Course.active.is_(True), m.Course.is_complete.is_(True)).order_by(m.Course.id)
     ):
         cskills = tuple(s for s in links[c.id]["skills"] if s in skills)
+        if c.total_hours is not None and float(c.total_hours) < cfg.taster_max_hours:
+            cskills = tuple(s for s in cskills if skills[s].category not in cfg.taster_uncredited_categories)
         if not cskills or c.cost_inr is None or c.total_hours is None or not c.languages or not c.device:
             continue
         courses[c.id] = CourseDef(
@@ -237,8 +241,9 @@ def load_snapshot(session: Session) -> Snapshot:
 class SnapshotCache:
     """Thread-safe snapshot holder; reloads when a new data_loads row appears."""
 
-    def __init__(self, factory: sessionmaker[Session]):
+    def __init__(self, factory: sessionmaker[Session], cfg: RecConfig | None = None):
         self._factory = factory
+        self._cfg = cfg
         self._snap: Snapshot | None = None
         self._lock = threading.Lock()
 
@@ -249,7 +254,7 @@ class SnapshotCache:
                 return self._snap
             with self._lock:
                 if self._snap is None or self._snap.data_version != version:
-                    self._snap = load_snapshot(s)
+                    self._snap = load_snapshot(s, self._cfg)
             return self._snap
 
     def invalidate(self) -> None:
