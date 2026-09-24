@@ -1,0 +1,457 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:00:42Z",
+ "city": "lucknow",
+ "role_hint": "graphic_designer",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/graphic-designer-jobs-in-lucknow",
+ "request": {
+  "url": "https://www.shine.com/job-search/graphic-designer-jobs-in-lucknow",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "27 Jobs Found",
+   "postings": [
+    {
+     "title": "Designer UI / UX",
+     "company": "HashTag Labs",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Photoshop",
+      "CorelDraw",
+      "HTML5",
+      "CSS"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/designer-ui-ux/hashtag-labs/19319031?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Graphic Designer for Signage (Lucknow)",
+     "company": "Startlegal placement services",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Graphic Design",
+      "Signage Design"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/graphic-designer-for-signage-lucknow/startlegal-placement-services/19308841?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Motion Graphic Designer",
+     "company": "Kautilya Research and Consulting",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Motion Graphics",
+      "Animation",
+      "Visual Effects",
+      "Storyboarding"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/motion-graphic-designer/kautilya-research-and-consulting/19393836?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Video Content Editor Graphic Designer",
+     "company": "Communicadence India",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Video Editing",
+      "Graphic Design",
+      "Adobe Premiere Pro",
+      "Adobe Photoshop"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/video-content-editor-graphic-designer/communicadence-india/19456815?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Graphic & Ui/ux Designer (Lucknow)",
+     "company": "ThinkTech",
+     "location": "Lucknow",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Graphic Design",
+      "User Research",
+      "Wireframing",
+      "Prototyping"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/graphic-uiux-designer-lucknow/thinktech/19308122?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Visual designer - 2D animation & Motion graphics",
+     "company": "Srijan Digital Arts",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "2D animation",
+      "Motion graphics",
+      "Visual design",
+      "Adobe After Effects"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/visual-designer-2d-animation-motion-graphics/srijan-digital-arts/19546470?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Visual Designer- Urgent Hiring (Indira Nagar)",
+     "company": "Gencosys",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Visual design",
+      "Graphic design",
+      "Branding",
+      "Web design"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/visual-designer-urgent-hiring-indira-nagar/gencosys/19332137?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Graphic Designer Lucknow (India)",
+     "company": "Omega Standards",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "CorelDraw",
+      "Photoshop",
+      "After Effects",
+      "AI"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/graphic-designer-lucknow-india/omega-standards/19308825?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Graphic & Web Designer (Lucknow)",
+     "company": "CodingInvent Infosolutions",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Photoshop",
+      "HTML",
+      "CSS",
+      "Javascript"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/graphic-web-designer-lucknow/codinginvent-infosolutions/19308845?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "2d Graphic Designer (Lucknow)",
+     "company": "HBN EVENTS",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Creative Design",
+      "Graphics",
+      "Video Editing",
+      "Branding"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/2d-graphic-designer-lucknow/hbn-events/19308844?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Graphic Web Designer Lucknow (India)",
+     "company": "Mastroke",
+     "location": "Lucknow",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Graphic Design",
+      "Visual Arts",
+      "Adobe Creative Suite",
+      "Illustrator"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/graphic-web-designer-lucknow-india/mastroke/19308826?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Creative Designer | AI & Technology | Creative & Brand",
+     "company": "Jobrapido",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Branding",
+      "Social Media",
+      "UI Design",
+      "Presentations"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/creative-designer-ai-technology-creative-brand/jobrapido/19371841?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Web Multimedia Designer (Lucknow)",
+     "company": "AUBURN DIGITAL SOLUTIONS",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Web Design",
+      "Graphic Design",
+      "Multimedia",
+      "Video Production"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/web-multimedia-designer-lucknow/auburn-digital-solutions/19319521?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Graphic Designer(CDR) and Video Editor",
+     "company": "GC cloud Info system Pvt Ltd",
+     "location": "Lucknow",
+     "experience_text": "3 to 7 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "CorelDRAW",
+      "CDR",
+      "Graphic Designing",
+      "Video Editing"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/graphic-designercdr-and-video-editor/gc-cloud-info-system-pvt-ltd/19438134?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Creative Designer | AI & Technology | Creative & Brand (Lucknow)",
+     "company": "Magentic AI",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Branding",
+      "Social Media",
+      "UI Design",
+      "Motion Graphics"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/creative-designer-ai-technology-creative-brand-lucknow/magentic-ai/19371846?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Creative Designer (Lucknow)",
+     "company": "VNR Digital Media House",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Adobe Creative Suite",
+      "Photoshop",
+      "Illustrator",
+      "After Effects"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/creative-designer-lucknow/vnr-digital-media-house/19308852?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "Freelancer Graphic Designer (Lucknow)",
+     "company": "Solarspot innovation private",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Strategy Development",
+      "Content Creation",
+      "SEO",
+      "SEM"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/freelancer-graphic-designer-lucknow/solarspot-innovation-private/19308850?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Hiring Freshers || Graphic Designer (Lucknow)",
+     "company": "BFAMES",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Adobe Creative Suite",
+      "Photoshop",
+      "Illustrator",
+      "InDesign"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hiring-freshers-graphic-designer-lucknow/bfames/19332187?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Motion Designer/ Animator (Lucknow)",
+     "company": "The Goood Stuff",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Motion Graphics",
+      "Animation",
+      "Video Editing",
+      "Typography"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/motion-designer-animator-lucknow/the-goood-stuff/19307527?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "Web Designer/ Social Media Executive (Lucknow)",
+     "company": "SUNdigo SOLAR SOLUTIONS",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Graphic Design",
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "HTML"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/web-designer-social-media-executive-lucknow/sundigo-solar-solutions/19301838?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "27+ Graphic Designer Jobs in Lucknow",
+   "sourceURL": "https://www.shine.com/job-search/graphic-designer-jobs-in-lucknow",
+   "url": "https://www.shine.com/job-search/graphic-designer-jobs-in-lucknow",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2a3-2ab2-722f-ae0c-65fb8f42b8bd"
+  }
+ },
+ "checks": "20 postings of 27, all Lucknow; plausible small agencies; mostly 0-4 yrs"
+}

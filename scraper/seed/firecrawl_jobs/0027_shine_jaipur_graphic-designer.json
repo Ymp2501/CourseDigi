@@ -1,0 +1,440 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:00:42Z",
+ "city": "jaipur",
+ "role_hint": "graphic_designer",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/graphic-designer-jobs-in-jaipur",
+ "request": {
+  "url": "https://www.shine.com/job-search/graphic-designer-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "37 Jobs Found",
+   "postings": [
+    {
+     "title": "Creative Designer | AI & Technology | Creative & Brand (Jaipur)",
+     "company": "Magentic AI",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Branding",
+      "Social Media",
+      "UI Design",
+      "Presentations"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/creative-designer-ai-technology-creative-brand-jaipur/magentic-ai/19372760?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Graphic User Interface Designer (Jaipur)",
+     "company": "Appentus Technology",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Graphic Design",
+      "User Interface Design",
+      "Web Design",
+      "Mobile Applications"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/graphic-user-interface-designer-jaipur/appentus-technology/19372756?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Graphics Designer (Jaipur)",
+     "company": "www.biz4group.com",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Graphic Design",
+      "Adobe Creative Suite",
+      "Typography",
+      "Color Theory"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/graphics-designer-jaipur/wwwbiz4groupcom/19319495?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Ritwika Art & Craft",
+     "location": "Jaipur",
+     "experience_text": "3 to 7 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Adobe Photoshop",
+      "Illustrator",
+      "HTML",
+      "CSS"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/graphic-designer/ritwika-art-craft/19481350?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Corel Draw Graphic Designer Jaipur (India)",
+     "company": "HIGHFLY MEDIA",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "CorelDRAW",
+      "Graphic Design",
+      "Print Media",
+      "Poster Design"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/corel-draw-graphic-designer-jaipur-india/highfly-media/19372747?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "UI/UX Creative Designer (Web Designer + Graphic Designer) (Jaipur)",
+     "company": "JPLoft",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "user research",
+      "wireframing",
+      "prototyping",
+      "web design"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/uiux-creative-designer-web-designer-graphic-designer-jaipur/jploft/19319047?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Graphic & Video Designer (AI-Powered Creative)",
+     "company": "Inkling Marketing Pvt Ltd",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Adobe Premiere Pro",
+      "Adobe After Effects"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/graphic-video-designer-ai-powered-creative/inkling-marketing-pvt-ltd/19403632?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "User Experience Designer",
+     "company": "Easiio, Inc",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "graphic design software",
+      "communication skills",
+      "user research methods",
+      "usability principles"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/user-experience-designer/easiio-inc/19387677?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Senior Graphic Designer Cum Video Editor",
+     "company": "S Factor",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Graphic Design",
+      "Adobe Creative Suite",
+      "Photoshop",
+      "Illustrator"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/senior-graphic-designer-cum-video-editor/s-factor/19319403?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Urgent Need of Graphic Designer (Jaipur)",
+     "company": "world gems jewelry",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Adobe Photoshop",
+      "Graphic Design",
+      "Social Media",
+      "Marketing Materials"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/urgent-need-of-graphic-designer-jaipur/world-gems-jewelry/19319501?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Graphic Document Designer (Catalogs, Product Sheets & Brochures)",
+     "company": "Jobrapido",
+     "location": "Jaipur",
+     "experience_text": "20 to 24 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Adobe Creative Cloud",
+      "Adobe InDesign",
+      "Adobe Photoshop",
+      "Adobe Illustrator"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/graphic-document-designer-catalogs-product-sheets-brochures/jobrapido/19319450?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Senior Brand & Motion Designer (Vijaipura)",
+     "company": "Gemba Concepts",
+     "location": "Jaipur",
+     "experience_text": "5 to 9 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Adobe Creative Suite",
+      "branding",
+      "visual storytelling",
+      "marketing communication"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/senior-brand-motion-designer-vijaipura/gemba-concepts/19485845?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Video Editing Intern",
+     "company": "WePitch",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "video production",
+      "video editing",
+      "color correction",
+      "motion graphics"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/video-editing-intern/wepitch/19344461?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Graphic & Motion Designer (Jaipur)",
+     "company": "Ratan Textiles",
+     "location": "Jaipur",
+     "experience_text": "3 to 7 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Adobe Suite",
+      "Motion graphics",
+      "Video editing",
+      "Graphic design"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/graphic-motion-designer-jaipur/ratan-textiles/19318673?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Full-time Video Editor for a Marketing Agency",
+     "company": "CHANDRA GROUP",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Video Editing",
+      "Adobe Premiere Pro",
+      "Adobe After Effects",
+      "DaVinci Resolve"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/full-time-video-editor-for-a-marketing-agency/chandra-group/19357821?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "Brand Marketing Manager (Jaipur)",
+     "company": "Kalash Group",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Graphic Design",
+      "Brand Development",
+      "Digital Marketing",
+      "Content Creation"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/brand-marketing-manager-jaipur/kalash-group/19541183?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Lead Graphic Designer (AI)",
+     "company": "Angara Ecommerce Pvt. Ltd.",
+     "location": "Jaipur",
+     "experience_text": "5 to 9 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "AI design tools",
+      "AIpowered design",
+      "English communication"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/lead-graphic-designer-ai/angara-ecommerce-pvt-ltd/19319498?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Graphic Designer And Video Editor Jaipur (India)",
+     "company": "Juniors Group of Companies",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Graphic Design",
+      "Photo Editing",
+      "Video Editing",
+      "Creativity"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/graphic-designer-and-video-editor-jaipur-india/juniors-group-of-companies/19372725?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "Graphic Designer- Immediate Joiner",
+     "company": "MoniSa Enterprises Pvt. Ltd.",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Graphic Designing",
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Video Editing"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/graphic-designer-immediate-joiner/monisa-enterprises-pvt-ltd/19483229?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Graphic Designer Jobs in Jaipur - 37 Graphic Designer Job Vacancies in Jaipur - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/graphic-designer-jobs-in-jaipur",
+   "url": "https://www.shine.com/job-search/graphic-designer-jobs-in-jaipur",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2a2-a780-770a-9742-dc2fab881535"
+  }
+ },
+ "checks": "19 postings (position 14 skipped by extractor) of 37; all Jaipur; plausible; mixes video editor/UI roles"
+}

@@ -1,0 +1,458 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:00:42Z",
+ "city": "jaipur",
+ "role_hint": "hr_recruiter",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/hr-recruiter-jobs-in-jaipur",
+ "request": {
+  "url": "https://www.shine.com/job-search/hr-recruiter-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "446 Jobs Found",
+   "postings": [
+    {
+     "title": "Hr Generalist",
+     "company": "NEXUS PRO SERVICES",
+     "location": "Jaipur",
+     "experience_text": "2 to 4 Yrs",
+     "salary_text": "3.0 - 4.0 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "payroll management",
+      "hr administration",
+      "onboarding",
+      "compliance"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/hr-generalist/nexus-pro-services/19573781?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Hr Manager",
+     "company": "Jobs Territory",
+     "location": "Jaipur",
+     "experience_text": "2 to 5 Yrs",
+     "salary_text": "5 - 10 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "payroll",
+      "employee engagement",
+      "hr administration",
+      "talent acquisition"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/hr-manager/jobs-territory/19561323?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Hr Manager",
+     "company": "A2Zee HR SOLUTIONS",
+     "location": "Jaipur",
+     "experience_text": "3 to 8 Yrs",
+     "salary_text": "4.0 - 6 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "compliance",
+      "hr audit",
+      "hrms",
+      "manpower"
+     ],
+     "employment_type": "",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.shine.com/jobs/hr-manager/a2zee-hr-solutions/19561673?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Hr Manager",
+     "company": "RAJPUT PROTECTION SERVICE PRIVATE LIMITED",
+     "location": "Jaipur, Delhi, Papua New Guinea, Zambia, Chandigarh, Bangalore, Kuwait, Hyderabad, Iran, Mozambique, Iraq, Chennai, Kenya, Zimbabwe, Coimbatore, Gurugram, Philippines, Raipur, Kolkata, Oman",
+     "experience_text": "3 to 8 Yrs",
+     "salary_text": "6 - 14 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "hr coordination",
+      "hr assistance",
+      "hr management",
+      "hr analytics"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/hr-manager/rajput-protection-service-private-limited/19550055?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Hr Recruiter /Back Office/ Talant A...",
+     "company": "Star Hire Services",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Recruitment",
+      "Back Office",
+      "Talent Acquisition",
+      "Communication Skills"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hr-recruiter-back-office-talant-a/star-hire-services/19491808?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "HR & Talent Acquisition Intern",
+     "company": "Cynbit Technologies",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "interpersonal skills",
+      "communication skills",
+      "human resources",
+      "organizational skills"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/hr-talent-acquisition-intern/cynbit-technologies/19563231?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Hr Admin Executive",
+     "company": "Build and trim fitness",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Payroll",
+      "Policy implementation",
+      "Workplace relations",
+      "HR processes management"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hr-admin-executive/build-and-trim-fitness/19495130?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Direct Walk in - HR Recruiter - Chennai (Jaipur)",
+     "company": "Segula Technologies",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Recruitment",
+      "Talent Sourcing",
+      "Interviewing",
+      "Negotiation"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/direct-walk-in-hr-recruiter-chennai-jaipur/segula-technologies/19432405?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "HR Executive - HR Business Partner",
+     "company": "Bhagwan Mahaveer Cancer Hospital & Research Centre",
+     "location": "Jaipur",
+     "experience_text": "3 to 7 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Performance Management",
+      "Talent Acquisition",
+      "Employee Engagement",
+      "communication"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hr-executive-hr-business-partner/bhagwan-mahaveer-cancer-hospital-research-centre/19514199?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "HR(Human Resource) in Big Interior Company at VKI, Jaipur",
+     "company": "Highrise Management",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Recruitment",
+      "Interviewing",
+      "HR Work"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hrhuman-resource-in-big-interior-company-at-vki-jaipur/highrise-management/19505109?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Executive - HR Operations",
+     "company": "Balwaan Krishi",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "HR Operations",
+      "HRMS",
+      "Payroll Processing",
+      "Statutory Compliance"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/executive-hr-operations/balwaan-krishi/19421845?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "HR Executive | Fresher to 2 Years",
+     "company": "Cyntexa",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Recruitment",
+      "HR administration",
+      "People management",
+      "Communication"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hr-executive-fresher-to-2-years/cyntexa/19514204?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Hr Head",
+     "company": "By<PRIVATE_PERSON>",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "HR processes",
+      "Payroll management",
+      "Employee relations",
+      "Policy implementation"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hr-head/byahut-scientico/19505251?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "HR & Admin Executive",
+     "company": "Intecons Software Lab",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Social Media Marketing",
+      "Digital Marketing",
+      "Recruitment",
+      "Employee Engagement"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hr-admin-executive/intecons-software-lab/19525007?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Hiring HR Manager For Jaipur",
+     "company": "Connexions Management Consultants",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Payroll Management",
+      "Employee Retention",
+      "Statutory Compliances",
+      "MIS Reporting"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hiring-hr-manager-for-jaipur/connexions-management-consultants/19543022?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "HR Admin",
+     "company": "Confidential",
+     "location": "Jaipur",
+     "experience_text": "5 to 9 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "HR",
+      "People Management",
+      "Coaching",
+      "Analytical Skills"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hr-admin/confidential/19483839?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "Senior Executive - HR",
+     "company": "VR Power Equipments Pvt.Ltd",
+     "location": "Jaipur",
+     "experience_text": "3 to 7 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "PF",
+      "EndtoEnd Recruitment",
+      "HR Operations Employee Lifecycle Management",
+      "Payroll Attendance Coordination"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/senior-executive-hr/vr-power-equipments-pvtltd/19527382?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "HR Generalist",
+     "company": "T S Project Eagle",
+     "location": "Jaipur",
+     "experience_text": "3 to 7 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "HR management",
+      "consulting",
+      "HRIS",
+      "MS Office"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hr-generalist/t-s-project-eagle/19483954?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "HR Manager / Human Resource Manager in Jaipur - Female",
+     "company": "Trade Star Exports",
+     "location": "Jaipur",
+     "experience_text": "3 to 7 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Recruiting",
+      "Hiring",
+      "Employee relations",
+      "Performance management"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hr-manager-human-resource-manager-in-jaipur-female/trade-star-exports/19514147?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "HR Manager - Fully Remote",
+     "company": "codewithsense",
+     "location": "Jaipur",
+     "experience_text": "5 to 9 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "HR operations",
+      "recruiting",
+      "performance management",
+      "team building"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hr-manager-fully-remote/codewithsense/19404034?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Hr Recruiter Jobs in Jaipur - 446 Hr Recruiter Job Vacancies in Jaipur - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/hr-recruiter-jobs-in-jaipur",
+   "url": "https://www.shine.com/job-search/hr-recruiter-jobs-in-jaipur",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2a1-b7e6-70fc-9e59-03302ccba9a1"
+  }
+ },
+ "checks": "20 postings of 446, all include Jaipur; mostly HR generalist/manager 2-9 yrs -> few true entry-level (5); one spam multi-country listing; a company name partly redacted by redactPII"
+}

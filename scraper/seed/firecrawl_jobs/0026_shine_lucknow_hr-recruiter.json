@@ -1,0 +1,456 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:00:42Z",
+ "city": "lucknow",
+ "role_hint": "hr_recruiter",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/hr-recruiter-jobs-in-lucknow",
+ "request": {
+  "url": "https://www.shine.com/job-search/hr-recruiter-jobs-in-lucknow",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "229 Jobs Found",
+   "postings": [
+    {
+     "title": "General Manager - HR & Administration",
+     "company": "JHC Recruitment Agency",
+     "location": "Lucknow, Kanpur, Delhi, Bhubaneswar, Nashik, Kolkata, Pune, Navi Mumbai",
+     "experience_text": "18 to >25 Yrs",
+     "salary_text": "30 - 42 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "hr operations",
+      "administration",
+      "manpower planning",
+      "industrial relations"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/general-manager-hr-administration/jhc-recruitment-agency/19541301?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Hr Recruiter",
+     "company": "BHARTI HR CLEANER WALA ZEEVIKA JOBS Hiring For Naukri Hunter",
+     "location": "Lucknow",
+     "experience_text": "0 to 2 Yrs",
+     "salary_text": "1.5 - 2.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "permanent placement",
+      "staffing services",
+      "executive staffing",
+      "placement"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.shine.com/jobs/hr-recruiter/bharti-hr-cleaner-wala-zeevika-jobs-hiring-for-naukri-hunter/19507899?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Hr Executive",
+     "company": "BHARTI HR CLEANER WALA ZEEVIKA JOBS Hiring For Aamrapaali Group",
+     "location": "Lucknow",
+     "experience_text": "2 to 5 Yrs",
+     "salary_text": "< 50,000 - 2.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "payroll",
+      "hr generalist activities",
+      "hrm",
+      "hr administration"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hr-executive/bharti-hr-cleaner-wala-zeevika-jobs-hiring-for-aamrapaali-group/19394190?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Senior Executive / Assistant Manager Plant HR",
+     "company": "HAPPY SQUARE OUTSOURCING SERVICES LIMITED",
+     "location": "Lucknow",
+     "experience_text": "4 to 7 Yrs",
+     "salary_text": "3.5 - 4.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "hr",
+      "plant",
+      "manager",
+      "executive"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/senior-executive-assistant-manager-plant-hr/happy-square-outsourcing-services-limited/19541351?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Admin HR (Lucknow)",
+     "company": "HR MANAGER",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Office Administration",
+      "Records Management",
+      "Recruitment",
+      "Onboarding"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/admin-hr-lucknow/hr-manager/19307962?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Business HR or HRBP - Lucknow",
+     "company": "Kogta Financial",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "people management",
+      "talent management",
+      "workforce planning",
+      "succession planning"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/business-hr-or-hrbp-lucknow/kogta-financial/19514081?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Direct Walk in - HR Recruiter - Chennai (Lucknow)",
+     "company": "Segula Technologies",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Recruitment",
+      "Talent Sourcing",
+      "Interviewing",
+      "Negotiation"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/direct-walk-in-hr-recruiter-chennai-lucknow/segula-technologies/19432399?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Sr. Recruiter and HR - Plant Hiring",
+     "company": "Prowiz Group of Companies",
+     "location": "Lucknow",
+     "experience_text": "5 to 9 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "employer branding",
+      "regulatory compliance",
+      "fullcycle recruitment",
+      "hiring budgets"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/sr-recruiter-and-hr-plant-hiring/prowiz-group-of-companies/19528574?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "HR Executive | HR Recruiter",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Communication Skills"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hr-executive-hr-recruiter/confidential/19344687?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "HR/Admin HR Analyst",
+     "company": "Rsm Enterprises",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "interviewing",
+      "screening resumes",
+      "conducting interviews",
+      "verbal communication"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hradmin-hr-analyst/rsm-enterprises/19527298?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "HR Co-ordinator",
+     "company": "Saminfratech",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "interviewing",
+      "background checks",
+      "sourcing",
+      "screening resumes"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hr-co-ordinator/saminfratech/19539161?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Freshers For HR Coordinator - Lucknow",
+     "company": "Saminfratech (P) LTD",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "recruitment",
+      "onboarding",
+      "attendance management",
+      "employee engagement"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/freshers-for-hr-coordinator-lucknow/saminfratech-p-ltd/19524290?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "HR Executive - Talent Acquisition / Recruiter",
+     "company": "Nexhaa Xcellence",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Talent Acquisition",
+      "Recruitment",
+      "Screening",
+      "Interview Coordination"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hr-executive-talent-acquisition-recruiter/nexhaa-xcellence/19432372?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "HR Executive Recruitment (Lucknow)",
+     "company": "Naitik Agri Industries",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "recruitment",
+      "interview scheduling",
+      "HR operations",
+      "communication skills"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/hr-executive-recruitment-lucknow/naitik-agri-industries/19302390?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "HR Recruiter (Female) | Talent Acquisition Executive | Lucknow",
+     "company": "Pragyatitsolutions",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Interview Coordination",
+      "Communication Skills",
+      "Employee Onboarding",
+      "HR Operations"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hr-recruiter-female-talent-acquisition-executive-lucknow/pragyatitsolutions/19468689?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Regional HR Business Partner",
+     "company": "Talent Leads HR Solutions Pvt Ltd",
+     "location": "Lucknow",
+     "experience_text": "6 to 11 Yrs",
+     "salary_text": "4.5 - 10 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "hrbp",
+      "hr",
+      "bulk hiring",
+      "regional"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/regional-hr-business-partner/talent-leads-hr-solutions-pvt-ltd/19524080?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "HR Operations Executive",
+     "company": "Nexhaa Xcellence",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "HR Operations",
+      "Onboarding",
+      "Database Management",
+      "Grievance Handling"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hr-operations-executive/nexhaa-xcellence/19412518?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Hr Recruiter Lucknow (India)",
+     "company": "Prime Trade",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Recruitment",
+      "Sourcing",
+      "Screening",
+      "Interviewing"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hr-recruiter-lucknow-india/prime-trade/19328912?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Manager - HR & Admin (Lucknow)",
+     "company": "Ritcom Systems and Services Private",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Recruitment",
+      "Employee Engagement",
+      "Performance Management",
+      "Statutory Compliance"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/manager-hr-admin-lucknow/ritcom-systems-and-services-private/19498009?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "HR Manager(female)",
+     "company": "ashayein.com",
+     "location": "Lucknow",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Communication skills",
+      "Reporting",
+      "Recruitment",
+      "Staffing"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hr-managerfemale/ashayeincom/19539164?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Hr Recruiter Jobs in Lucknow - 229 Hr Recruiter Job Vacancies in Lucknow - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/hr-recruiter-jobs-in-lucknow",
+   "url": "https://www.shine.com/job-search/hr-recruiter-jobs-in-lucknow",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2a2-430b-77fb-af80-b9f82cd3aaf2"
+  }
+ },
+ "checks": "20 postings of 229, all include Lucknow; mix of fresher HR recruiter/coordinator and senior HR (GM 18+ yrs) - importer must filter by experience"
+}
