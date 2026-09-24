@@ -26,7 +26,9 @@ def make_engine(url: str | None = None, echo: bool = False) -> Engine:
             cur.close()
 
         return engine
-    return create_engine(url, echo=echo, pool_pre_ping=True, pool_recycle=3600)
+    from .config import mysql_connect_args
+
+    return create_engine(url, echo=echo, pool_pre_ping=True, pool_recycle=280, connect_args=mysql_connect_args())
 
 
 def make_sessionmaker(engine: Engine) -> sessionmaker[Session]:

@@ -122,4 +122,26 @@ def create_app(
 
     app.include_router(stub_router)
     app.include_router(admin_router)
+    _mount_admin_ui(app)
     return app
+
+
+def _mount_admin_ui(app: FastAPI) -> None:
+    """Serve the built admin app (admin/dist) at /admin/ when ADMIN_STATIC_DIR points to it.
+    Same origin as /admin/api, so the SameSite=Strict session cookie works without CORS.
+    Registered after the /admin/api router, which therefore still wins for API paths."""
+    import os
+    from pathlib import Path
+
+    from fastapi.responses import RedirectResponse
+    from fastapi.staticfiles import StaticFiles
+
+    static_dir = os.environ.get("ADMIN_STATIC_DIR", "").strip()
+    if not static_dir or not (Path(static_dir) / "index.html").is_file():
+        return
+
+    @app.get("/admin", include_in_schema=False)
+    def _admin_slash() -> RedirectResponse:
+        return RedirectResponse("/admin/")
+
+    app.mount("/admin", StaticFiles(directory=static_dir, html=True), name="admin-ui")

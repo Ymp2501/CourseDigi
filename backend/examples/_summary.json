@@ -17,10 +17,11 @@
         "tailor",
         "home_tutor",
         "fnb_steward",
+        "social_media_executive",
+        "solar_technician",
         "plumber",
         "welder",
         "housekeeping_attendant",
-        "commis_cook",
         "telecaller",
         "retail_sales_associate",
         "hair_stylist"
@@ -46,7 +47,6 @@
         "housekeeping_attendant",
         "warehouse_associate",
         "tour_guide_facilitator",
-        "social_media_executive",
         "site_supervisor"
       ],
       "selectedRoleId": "electrician",
@@ -69,10 +69,11 @@
         "hr_recruiter"
       ],
       "selectedRoleId": "back_office_executive",
-      "steps": 5,
-      "totalWeeks": 6,
+      "steps": 6,
+      "totalWeeks": 8,
       "totalCostInr": 0,
       "notes": [
+        "Employers usually expect about 40 hours of training for this job, so we added Career Edge – Young Professional to go deeper.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]
@@ -89,7 +90,7 @@
         "telecom_tower_technician",
         "telecaller",
         "security_guard",
-        "loan_sales_officer"
+        "construction_worker_skilled"
       ],
       "selectedRoleId": "primary_teacher",
       "steps": 2,
@@ -104,8 +105,8 @@
     "engineering_grad_anywhere": {
       "roles": [
         "hardware_technician",
-        "back_office_executive",
         "it_helpdesk",
+        "back_office_executive",
         "junior_software_developer",
         "junior_data_analyst",
         "manual_tester",
@@ -127,10 +128,11 @@
         "tailor",
         "home_tutor",
         "fnb_steward",
+        "social_media_executive",
+        "solar_technician",
         "plumber",
         "welder",
         "housekeeping_attendant",
-        "commis_cook",
         "telecaller",
         "retail_sales_associate",
         "hair_stylist"

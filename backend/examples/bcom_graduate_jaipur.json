@@ -232,40 +232,6 @@
     "steps": [
       {
         "course": {
-          "id": "spoken_libreoffice_writer",
-          "title": {
-            "hi": "LibreOffice Writer (Word जैसे डॉक्यूमेंट) — हिंदी में उपलब्ध",
-            "en": "LibreOffice Writer (Word-like documents) — Hindi available"
-          },
-          "provider": "Spoken Tutorial, IIT Bombay",
-          "url": "https://spoken-tutorial.org/#spoken_libreoffice_writer",
-          "costInr": 0,
-          "totalHours": 8,
-          "languages": [
-            "hi",
-            "en"
-          ],
-          "device": "computer",
-          "credential": {
-            "hi": "ऑनलाइन टेस्ट के बाद IIT बॉम्बे स्पोकन ट्यूटोरियल सर्टिफ़िकेट",
-            "en": "IIT Bombay Spoken Tutorial certificate after online test"
-          },
-          "recognition": "university",
-          "prerequisites": [],
-          "skills": [
-            "computer_basics",
-            "ms_word"
-          ],
-          "costNote": {
-            "hi": "वीडियो मुफ़्त; ऑनलाइन सर्टिफ़िकेट टेस्ट की छोटी फ़ीस हो सकती है",
-            "en": "Free videos; online certificate test may have a small fee"
-          }
-        },
-        "weeks": 1,
-        "after": []
-      },
-      {
-        "course": {
           "id": "infosys_springboard",
           "title": {
             "hi": "इन्फ़ोसिस स्प्रिंगबोर्ड — बिज़नेस कम्युनिकेशन और डिजिटल कोर्स",
@@ -393,12 +359,82 @@
         },
         "weeks": 1,
         "after": []
+      },
+      {
+        "course": {
+          "id": "web_mslearn_intro_office_home_business_2024",
+          "title": {
+            "hi": "ऑफ़िस होम एंड बिज़नेस 2024 का परिचय",
+            "en": "Introduction to Office Home & Business 2024"
+          },
+          "provider": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/training/modules/introduction-to-office-home-and-business-2024/",
+          "costInr": 0,
+          "totalHours": 0.3,
+          "languages": [
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "माइक्रोसॉफ्ट लर्न प्रोफ़ाइल पर ट्रॉफी/बैज (औपचारिक सर्टिफिकेट नहीं)",
+            "en": "Microsoft Learn trophy/badge on your profile (no formal certificate)"
+          },
+          "recognition": "industry",
+          "prerequisites": [],
+          "skills": [
+            "excel_basic",
+            "ms_powerpoint",
+            "ms_word"
+          ],
+          "costNote": {
+            "hi": "माइक्रोसॉफ्ट लर्न पर मुफ़्त (प्रगति सेव करने के लिए मुफ़्त माइक्रोसॉफ्ट अकाउंट)",
+            "en": "Free on Microsoft Learn (free Microsoft account needed to track progress)"
+          }
+        },
+        "weeks": 1,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "tcs_ion_career_edge",
+          "title": {
+            "hi": "करियर एज – यंग प्रोफ़ेशनल",
+            "en": "Career Edge – Young Professional"
+          },
+          "provider": "TCS iON",
+          "url": "https://www.tcsion.com/courses/career-edge-young-professional/",
+          "costInr": 0,
+          "totalHours": 20,
+          "languages": [
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "कंपनी का सर्टिफ़िकेट / डिजिटल बैज",
+            "en": "Company certificate / digital badge"
+          },
+          "recognition": "industry",
+          "prerequisites": [],
+          "skills": [
+            "email_etiquette",
+            "grooming_etiquette",
+            "interview_skills",
+            "time_management",
+            "workplace_communication"
+          ]
+        },
+        "weeks": 2,
+        "after": []
       }
     ],
-    "totalWeeks": 6,
+    "totalWeeks": 8,
     "totalCostInr": 0,
     "weeklyHours": 14,
     "notes": [
+      {
+        "hi": "इस नौकरी के लिए कंपनियाँ आम तौर पर लगभग 40 घंटे की ट्रेनिंग चाहती हैं, इसलिए गहराई से सीखने के लिए करियर एज – यंग प्रोफ़ेशनल भी जोड़ा है।",
+        "en": "Employers usually expect about 40 hours of training for this job, so we added Career Edge – Young Professional to go deeper."
+      },
       {
         "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",
         "en": "Every course on your path is free."

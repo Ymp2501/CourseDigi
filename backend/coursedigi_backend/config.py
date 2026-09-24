@@ -59,7 +59,40 @@ def curated_files(path: Path) -> list[Path]:
 
 
 def database_url() -> str:
-    return os.environ.get("DATABASE_URL", DEFAULT_DATABASE_URL)
+    return normalise_database_url(os.environ.get("DATABASE_URL", DEFAULT_DATABASE_URL))
+
+
+def normalise_database_url(url: str) -> str:
+    """Accept the plain `mysql://user:pass@host:port/db?ssl-mode=REQUIRED` URI that hosted MySQL
+    providers (e.g. Aiven) show, and turn it into a SQLAlchemy/PyMySQL URL with utf8mb4.
+    TLS is configured separately (see mysql_connect_args)."""
+    from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+
+    if url.startswith("mysql://"):
+        url = "mysql+pymysql://" + url[len("mysql://"):]
+    if not url.startswith("mysql+pymysql://"):
+        return url
+    parts = urlsplit(url)
+    query = [(k, v) for k, v in parse_qsl(parts.query) if k.lower() not in ("ssl-mode", "sslmode", "ssl_mode")]
+    if not any(k == "charset" for k, _ in query):
+        query.append(("charset", "utf8mb4"))
+    return urlunsplit(parts._replace(query=urlencode(query)))
+
+
+def mysql_connect_args() -> dict:
+    """TLS for hosted MySQL. DATABASE_SSL_CA_PEM = the provider's CA certificate text (paste it into
+    the host's secret env var), or DATABASE_SSL_CA = a path to it. The server certificate is verified."""
+    pem = os.environ.get("DATABASE_SSL_CA_PEM", "").strip()
+    path = os.environ.get("DATABASE_SSL_CA", "").strip()
+    if pem:
+        import tempfile
+
+        fd, path = tempfile.mkstemp(prefix="db-ca-", suffix=".pem")
+        with os.fdopen(fd, "w") as f:
+            f.write(pem.replace("\\n", "\n") + "\n")
+    if path:
+        return {"ssl": {"ca": path, "check_hostname": True}}
+    return {}
 
 
 def cors_origins() -> list[str]:

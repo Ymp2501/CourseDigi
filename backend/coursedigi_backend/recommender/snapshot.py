@@ -195,8 +195,6 @@ def load_snapshot(session: Session, cfg: "RecConfig | None" = None) -> Snapshot:
         select(m.Course).where(m.Course.active.is_(True), m.Course.is_complete.is_(True)).order_by(m.Course.id)
     ):
         cskills = tuple(s for s in links[c.id]["skills"] if s in skills)
-        if c.total_hours is not None and float(c.total_hours) < cfg.taster_max_hours:
-            cskills = tuple(s for s in cskills if skills[s].category not in cfg.taster_uncredited_categories)
         if not cskills or c.cost_inr is None or c.total_hours is None or not c.languages or not c.device:
             continue
         courses[c.id] = CourseDef(

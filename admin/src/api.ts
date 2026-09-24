@@ -4,7 +4,9 @@ import type {
   AuditRow, CourseDetail, CoursePage, DebugResult, DemandResponse, Me, Meta, Overview, UsersSummary, City, Answers,
 } from './types';
 
-export const API_BASE = (import.meta.env.VITE_ADMIN_API_BASE_URL || 'http://localhost:8000').replace(/\/+$/, '');
+// Dev: the API runs separately on :8000. Production build served by the back end at /admin/: same origin ('').
+const configured = import.meta.env.VITE_ADMIN_API_BASE_URL as string | undefined;
+export const API_BASE = (configured ?? (import.meta.env.PROD ? '' : 'http://localhost:8000')).replace(/\/+$/, '');
 const PREFIX = '/admin/api';
 
 export class ApiError extends Error {

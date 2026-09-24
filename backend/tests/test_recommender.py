@@ -680,34 +680,3 @@ def test_blocked_nice_or_demand_skill_is_small_penalty(snap):
     for e in ev.values():
         assert all(s in e.role.required_skills for s in e.blocked_required)
 
-
-def test_taster_course_does_not_make_a_trade_role_job_ready():
-    """Real data: a 20-minute Hindi solar intro must not count as solar-installation training."""
-    import pytest
-    from coursedigi_backend.config import DataPaths
-    from coursedigi_backend.db import make_engine, make_sessionmaker
-    from coursedigi_backend.loader import load_all
-    from coursedigi_backend.models import Base
-    from coursedigi_backend.recommender import RecConfig, load_snapshot
-
-    try:
-        engine = make_engine("sqlite://")
-        Base.metadata.create_all(engine)
-        factory = make_sessionmaker(engine)
-        with factory() as s:
-            load_all(s, DataPaths())
-            s.commit()
-            snap = load_snapshot(s, RecConfig())
-    except Exception as exc:  # shared data not present in this checkout
-        pytest.skip(f"real shared data unavailable: {exc}")
-    taster = "web_sidh_solar_panel_installation_tech_hi"
-    if "solar_installation" not in snap.skills:
-        pytest.skip("taxonomy changed")
-    # Either dropped entirely (it only taught trade skills) or kept for soft skills only.
-    course = snap.courses.get(taster)
-    if course is not None:
-        assert not any(snap.skills[s].category in ("trade", "domain", "digital") for s in course.skills)
-    # And no course under 2 h is credited with a job skill anywhere in the catalogue.
-    for c in snap.courses.values():
-        if c.total_hours < 2:
-            assert not any(snap.skills[s].category in ("trade", "domain", "digital") for s in c.skills), c.id

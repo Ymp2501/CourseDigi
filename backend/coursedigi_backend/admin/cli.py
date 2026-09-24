@@ -82,6 +82,29 @@ def create_user(username: str = UserOpt, password_env: Optional[str] = EnvOpt) -
     typer.echo(f"admin user {username!r} created")
 
 
+@admin_app.command("bootstrap")
+def bootstrap() -> None:
+    """Create the first admin from ADMIN_BOOTSTRAP_USERNAME / ADMIN_BOOTSTRAP_PASSWORD if that user
+    does not exist yet. For hosts without a shell (e.g. Render free): set both as secret env vars,
+    deploy once, then delete ADMIN_BOOTSTRAP_PASSWORD. Never changes an existing user's password."""
+    username = os.environ.get("ADMIN_BOOTSTRAP_USERNAME", "").strip()
+    if not username or not os.environ.get("ADMIN_BOOTSTRAP_PASSWORD"):
+        typer.echo("admin bootstrap: ADMIN_BOOTSTRAP_USERNAME/PASSWORD not set - skipped")
+        return
+    with _session() as s:
+        if _find(s, username) is not None:
+            typer.echo(f"admin bootstrap: {username!r} already exists - nothing to do "
+                       "(you can now remove ADMIN_BOOTSTRAP_PASSWORD from the environment)")
+            return
+    pw = _read_password(username, "ADMIN_BOOTSTRAP_PASSWORD")
+    with _session() as s:
+        s.add(m.AdminUser(username=username, password_hash=hash_password(pw), created_at=_now(), failed_attempts=0))
+        s.flush()
+        s.add(m.AdminAudit(admin_id=None, action="user.create", entity="admin_user", entity_id=username, at=_now(), after={"via": "bootstrap"}))
+        s.commit()
+    typer.echo(f"admin bootstrap: created {username!r}. Remove ADMIN_BOOTSTRAP_PASSWORD from the environment now.")
+
+
 @admin_app.command("set-password")
 def set_password(username: str = UserOpt, password_env: Optional[str] = EnvOpt) -> None:
     """Change an admin's password, clear any lockout and sign out all their sessions."""

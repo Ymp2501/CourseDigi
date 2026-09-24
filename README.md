@@ -41,7 +41,11 @@ Data flow: `scraper` (DuckDB) → `exports/*.csv|jsonl` + `shared/*.yaml` → `b
 Out of scope for v1: real authentication, the recommendation engine, SMS/WhatsApp
 reminders, analytics, deployment, skill extraction.
 
-## Deploying the learner site (Vercel)
+## Deploying
+
+Full free-tier setup (Vercel + Render + Aiven MySQL), step by step: **[DEPLOY.md](DEPLOY.md)**.
+
+### Learner site on Vercel
 
 `vercel.json` at the repo root builds `web/` (`npm ci && npm run build` in `web/`, output `web/dist`),
 so the Vercel project needs **no** Root Directory or framework settings. The deployed site runs on the

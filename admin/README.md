@@ -40,7 +40,7 @@ Open **http://localhost:5174** (not 127.0.0.1) while the API is on **localhost**
 
 | Variable | Where | Default | Meaning |
 |---|---|---|---|
-| `VITE_ADMIN_API_BASE_URL` | admin build/dev | `http://localhost:8000` | API origin (no path) |
+| `VITE_ADMIN_API_BASE_URL` | admin build/dev | dev: `http://localhost:8000`; production build: same origin (`''`) | API origin (no path). In production the back end serves this app at `/admin/` (see DEPLOY.md), so leave it unset. |
 | `ADMIN_ALLOWED_ORIGINS` | back end | `http://localhost:5174,http://127.0.0.1:5174` | comma-separated origins allowed to call `/admin/api` with credentials |
 | `ADMIN_COOKIE_SECURE` | back end | `true` | `Secure` flag on the session cookie. **Keep `true` whenever the API is served over HTTPS** (production). Set `false` only for local plain-http development; with `true` over plain http most browsers (other than for `localhost`) refuse to store the cookie and sign-in appears to "not stick". |
 

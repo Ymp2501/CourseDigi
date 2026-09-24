@@ -41,22 +41,6 @@
         "fit": "good"
       },
       {
-        "roleId": "back_office_executive",
-        "title": {
-          "hi": "बैक ऑफ़िस एग्ज़ीक्यूटिव",
-          "en": "Back office executive"
-        },
-        "reason": {
-          "hi": "कंपनियों को रिकॉर्ड रखने, डॉक्यूमेंट बनाने और ईमेल से तालमेल रखने वाला बैक-ऑफ़िस स्टाफ़ चाहिए। इसके लिए ज़रूरी 5 में से 2 हुनर आपके पास पहले से हैं। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
-          "en": "Companies need back-office staff to maintain records, prepare documents and coordinate by email. You already have 2 of the 5 skills it needs. Matches your interest in computers."
-        },
-        "demand": {
-          "hi": "जयपुर: 26, लखनऊ: 15 - पिछले 90 दिनों में नौकरियाँ",
-          "en": "Jaipur: 26, Lucknow: 15 job posts in the last 90 days"
-        },
-        "fit": "good"
-      },
-      {
         "roleId": "it_helpdesk",
         "title": {
           "hi": "आईटी सपोर्ट / हेल्पडेस्क एग्ज़ीक्यूटिव",
@@ -69,6 +53,22 @@
         "demand": {
           "hi": "जयपुर: 9, लखनऊ: 1 - पिछले 90 दिनों में नौकरियाँ",
           "en": "Jaipur: 9, Lucknow: 1 job posts in the last 90 days"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "back_office_executive",
+        "title": {
+          "hi": "बैक ऑफ़िस एग्ज़ीक्यूटिव",
+          "en": "Back office executive"
+        },
+        "reason": {
+          "hi": "कंपनियों को रिकॉर्ड रखने, डॉक्यूमेंट बनाने और ईमेल से तालमेल रखने वाला बैक-ऑफ़िस स्टाफ़ चाहिए। इसके लिए ज़रूरी 5 में से 2 हुनर आपके पास पहले से हैं। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
+          "en": "Companies need back-office staff to maintain records, prepare documents and coordinate by email. You already have 2 of the 5 skills it needs. Matches your interest in computers."
+        },
+        "demand": {
+          "hi": "जयपुर: 26, लखनऊ: 15 - पिछले 90 दिनों में नौकरियाँ",
+          "en": "Jaipur: 26, Lucknow: 15 job posts in the last 90 days"
         },
         "fit": "good"
       },
@@ -224,29 +224,33 @@
       },
       {
         "course": {
-          "id": "cisco_computer_hardware_basics",
+          "id": "web_sidh_field_tech_computing_peripherals",
           "title": {
-            "hi": "कंप्यूटर हार्डवेयर की बुनियादी बातें",
-            "en": "Computer Hardware Basics"
+            "hi": "फील्ड टेक्नीशियन - कंप्यूटिंग और पेरिफेरल्स",
+            "en": "Field Technician - Computing & Peripherals"
           },
-          "provider": "Cisco Networking Academy",
-          "url": "https://www.netacad.com/courses/computer-hardware-basics",
+          "provider": "Skill India Digital Hub (Electronics Sector Skills Council of India)",
+          "url": "https://www.skillindiadigital.gov.in/courses/detail/abe6834b-9779-473a-ac24-ee83f8111550",
           "costInr": 0,
-          "totalHours": 6,
+          "totalHours": 1.9,
           "languages": [
             "en"
           ],
-          "device": "computer",
+          "device": "phone",
           "credential": {
-            "hi": "कंपनी का सर्टिफ़िकेट / डिजिटल बैज",
-            "en": "Company certificate / digital badge"
+            "hi": "भागीदारी प्रमाणपत्र (स्किल इंडिया डिजिटल हब)",
+            "en": "Certificate of Participation (Skill India Digital Hub)"
           },
-          "recognition": "industry",
+          "recognition": "government",
           "prerequisites": [],
           "skills": [
             "hardware_basics",
             "it_troubleshooting"
-          ]
+          ],
+          "costNote": {
+            "hi": "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)",
+            "en": "Free on Skill India Digital Hub (free registration)"
+          }
         },
         "weeks": 1,
         "after": []
