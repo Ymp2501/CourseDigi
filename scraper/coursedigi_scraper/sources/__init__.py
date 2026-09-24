@@ -13,6 +13,7 @@ from .indeed import IndeedAdapter
 from .lever import LeverAdapter
 from .naukri import NaukriAdapter
 from .ncs import NcsAdapter
+from .parallel_jobs import ParallelJobsAdapter
 from .schema_org import SchemaOrgAdapter
 from .shine import ShineAdapter
 
@@ -24,6 +25,8 @@ REGISTRY: dict[str, type[SourceAdapter]] = {
         NaukriAdapter, IndeedAdapter, ShineAdapter, ApnaAdapter,
         # Opt-in only (paid API + job boards' ToS):
         FirecrawlJobsAdapter,
+        # Import-only (Parallel web-search seed files; job boards' ToS):
+        ParallelJobsAdapter,
     )
 }
 

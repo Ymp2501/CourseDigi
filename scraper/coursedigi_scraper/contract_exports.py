@@ -15,10 +15,11 @@ Demand rules
     with the skill are not written.
 role_coverage.csv  (which roles were actually LOOKED FOR in each city; CONTRACT §4)
   * One row per (city with any data) x (every role in roles.yaml).
-  * sampled = 1 when (a) a successfully imported Firecrawl/web-search seed file for that city has
-    role_hint = the role (a seed "succeeded" when its call returned no error / HTTP < 400 and at
-    least one posting (scrape) or result (search); failed, blocked, blank and never-executed calls do
-    NOT count), OR (b) >= 1 canonical posting in that city (inside the window) was assigned the role.
+  * sampled = 1 when (a) a successfully imported Firecrawl/web-search seed file (source firecrawl_jobs or
+    parallel_jobs) for that city has role_hint = the role (a seed "succeeded" when its call returned no
+    error / HTTP < 400 and at least one posting (scrape) or result (search); a Parallel search with an
+    `extracted` block succeeds when it returned a results list, even with 0 postings for the role;
+    failed, blocked, blank and never-executed calls do NOT count), OR (b) >= 1 canonical posting in that city (inside the window) was assigned the role.
     Other sources (NCS, Naukri, Shine... adapters) have no per-role query record, so only (b) applies.
   * postings_found = that city+role's postings_total in role_demand.csv (0 when none).
   * A city "has data" when it has >= 1 counted posting or >= 1 successful seed file.
@@ -55,6 +56,7 @@ SKILL_DEMAND_HEADER = ["city_id", "role_id", "skill_id", "postings_with_skill", 
 ROLE_DEMAND_HEADER = ["city_id", "role_id", "postings_total", "window_start", "window_end"]
 ROLE_COVERAGE_HEADER = ["city_id", "role_id", "sampled", "postings_found", "window_start", "window_end"]
 SEED_SOURCE = "firecrawl_jobs"
+SEED_SOURCES = ("firecrawl_jobs", "parallel_jobs")
 COURSE_KEYS = ["id", "title", "provider", "url", "cost_inr", "cost_note", "total_hours", "languages", "device",
                "credential", "recognition", "prerequisites", "skills", "fields", "free_alternative_id", "why_paid",
                "level", "source", "source_url", "verified", "verified_at", "notes", "description", "fetched_at",
@@ -195,6 +197,10 @@ def seed_succeeded(envelope: dict) -> bool:
     status = meta.get("statusCode")
     if meta.get("error") or (isinstance(status, int) and status >= 400):
         return False
+    if envelope.get("tool") == "parallel_web_search" and isinstance(envelope.get("extracted"), dict):
+        # A reviewed Parallel search (collector wrote `extracted`): the call succeeded when it returned a
+        # results list, even an empty one or one with 0 usable postings for the role ("searched, found none").
+        return isinstance(resp.get("results"), list)
     if envelope.get("tool") == "firecrawl_scrape":
         j = resp.get("json") if isinstance(resp.get("json"), dict) else {}
         return bool(j.get("postings"))
@@ -207,7 +213,7 @@ def seed_succeeded(envelope: dict) -> bool:
 def seeded_roles(db: Database, cities: CityIndex) -> set[tuple[str, str]]:
     """(city_id, role_id) pairs with at least one successful seed file (condition (a))."""
     out: set[tuple[str, str]] = set()
-    for body, city in db.con.execute("SELECT body, city FROM raw_responses WHERE source = ?", [SEED_SOURCE]).fetchall():
+    for body, city in db.con.execute("SELECT body, city FROM raw_responses WHERE source IN (?, ?)", list(SEED_SOURCES)).fetchall():
         try:
             env = json.loads(body)
         except (TypeError, ValueError):
@@ -221,7 +227,7 @@ def seeded_roles(db: Database, cities: CityIndex) -> set[tuple[str, str]]:
 
 def seed_cities(db: Database, cities: CityIndex) -> set[str]:
     out: set[str] = set()
-    for body, city in db.con.execute("SELECT body, city FROM raw_responses WHERE source = ?", [SEED_SOURCE]).fetchall():
+    for body, city in db.con.execute("SELECT body, city FROM raw_responses WHERE source IN (?, ?)", list(SEED_SOURCES)).fetchall():
         try:
             env = json.loads(body)
         except (TypeError, ValueError):

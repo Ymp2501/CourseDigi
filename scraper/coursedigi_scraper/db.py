@@ -146,6 +146,19 @@ CREATE TABLE IF NOT EXISTS posting_skills (posting_id VARCHAR, skill_id VARCHAR,
 CREATE TABLE IF NOT EXISTS posting_roles (posting_id VARCHAR, role_id VARCHAR, score DOUBLE, method VARCHAR);
 CREATE TABLE IF NOT EXISTS course_skills (course_id VARCHAR, skill_id VARCHAR, confidence DOUBLE);
 CREATE TABLE IF NOT EXISTS course_fields (course_id VARCHAR, field_id VARCHAR);
+
+-- Job-portal "N live X jobs in <city>" counts copied from web-search excerpts (seed files, parallel_jobs).
+-- A future demand signal only: NOT used by role_demand/skill_demand.
+CREATE TABLE IF NOT EXISTS portal_counts (
+    raw_id      VARCHAR,      -- raw_responses.id of the seed file it came from
+    city        VARCHAR,      -- city as written in the seed ("lucknow")
+    role_id     VARCHAR,
+    domain      VARCHAR,
+    url         VARCHAR,
+    count       INTEGER,
+    text        VARCHAR,
+    fetched_at  TIMESTAMP
+);
 """
 
 
@@ -159,6 +172,15 @@ class Database:
         self.con.execute(SCHEMA)
         # Migrations for databases created by older versions.
         self.con.execute("ALTER TABLE postings ADD COLUMN IF NOT EXISTS skills_listed VARCHAR")
+
+    def replace_portal_counts(self, raw_id: str, rows: list[dict]) -> int:
+        """Replace the portal_counts rows of one seed raw (idempotent re-import)."""
+        self.con.execute("DELETE FROM portal_counts WHERE raw_id = ?", [raw_id])
+        for r in rows:
+            self.con.execute("INSERT INTO portal_counts VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+                             [raw_id, r.get("city"), r.get("role_id"), r.get("domain"), r.get("url"), r.get("count"),
+                              r.get("text"), r.get("fetched_at")])
+        return len(rows)
 
     def close(self) -> None:
         self.con.close()
