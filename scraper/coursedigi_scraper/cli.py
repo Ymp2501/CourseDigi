@@ -8,7 +8,7 @@ from typing import Optional
 import typer
 
 from .config import AppConfig, load_config
-from .contract_exports import CityIndex, export_courses_jsonl, export_demand
+from .contract_exports import CityIndex, export_courses_jsonl, export_demand, export_role_coverage
 from .courses.pipeline import RAW_TABLE as COURSE_RAW_TABLE, collect_courses, parse_courses
 from .courses.registry import COURSE_REGISTRY
 from .db import Database
@@ -188,6 +188,15 @@ def _contract_exports(cfg: AppConfig, db: Database, out: Path, courses_all: Opti
                    f"({d.postings_counted} canonical postings, window {d.window_start}..{d.window_end}; skipped: "
                    f"no role {d.skipped_no_role}, no city {d.skipped_no_city}, unmapped city "
                    f"{sum(d.skipped_unmapped_city.values())}, outside window {d.skipped_outside_window})")
+        try:
+            from .tagging import load_taxonomy
+
+            role_ids = [r.id for r in load_taxonomy(cfg.resolve_path(cfg.taxonomy_dir)).roles]
+        except FileNotFoundError as exc:
+            typer.echo(f"warning: {exc} - role_coverage.csv lists only roles seen in the data", err=True)
+            role_ids = sorted({r for _, r in d.role_totals})
+        cov_path, n_cov = export_role_coverage(db, out, CityIndex.load(cities_path), role_ids, d)
+        typer.echo(f"wrote {n_cov} rows to {cov_path}")
     else:
         typer.echo(f"warning: {cities_path} not found - skill_demand.csv / role_demand.csv not written", err=True)
     only_tagged = cfg.courses.export_only_tagged if courses_all is None else not courses_all

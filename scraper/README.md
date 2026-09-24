@@ -15,7 +15,7 @@ courses:  fetch ──► course_raw_responses ──► courses parse ──►
                                                                          ├─► tag ──► export
 shared/taxonomy/skills.yaml + roles.yaml ───────────────────────────────┘     │
                                                                                ├─ data/exports/postings.csv|.parquet
-shared/reference/cities.json ─────────────────────────────────────────────────►├─ exports/skill_demand.csv, role_demand.csv
+shared/reference/cities.json ─────────────────────────────────────────────────►├─ exports/skill_demand.csv, role_demand.csv, role_coverage.csv
                                                                                └─ exports/courses.jsonl
 ```
 
@@ -49,7 +49,7 @@ Logs are JSON lines on stderr. Command results are printed to stdout.
 | `coursedigi-scraper parse` | Rebuilds `postings` from `raw_responses`, then runs dedupe. Safe to re-run. |
 | `coursedigi-scraper dedupe` | Recomputes `canonical_id` (the near-duplicate links). |
 | `coursedigi-scraper stats` | Counts by source, city, role family and language, field coverage, duplicate rate, and the status of each source in the last run. |
-| `coursedigi-scraper export` | Writes canonical postings to `data/exports/postings.csv` and `.parquet`, **and** the CONTRACT.md files `exports/skill_demand.csv`, `exports/role_demand.csv`, `exports/courses.jsonl` (`--no-contract` to skip them). |
+| `coursedigi-scraper export` | Writes canonical postings to `data/exports/postings.csv` and `.parquet`, **and** the CONTRACT.md files `exports/skill_demand.csv`, `exports/role_demand.csv`, `exports/role_coverage.csv`, `exports/courses.jsonl` (`--no-contract` to skip them). |
 | `coursedigi-scraper import-raw` | Stores a saved response file as a raw response, for offline work. |
 | `coursedigi-scraper import-firecrawl-seed [DIR]` | Stores Firecrawl / web-search job seed files (default `seed/firecrawl_jobs/`) as raw responses of source `firecrawl_jobs`. Idempotent. See "Firecrawl job collection". |
 | `coursedigi-scraper tag` | Tags postings and courses with skill ids and assigns a role to each posting. Rebuilds the tag tables, so it is safe to re-run. |
@@ -338,6 +338,13 @@ relative to the config file) and rebuilds four tables:
   counted in the command output. Rows with zero postings having the skill are omitted.
   `window_start`/`window_end` are the oldest/newest posting date (`posted_at`, else `first_seen_at`).
   `demand.window_days` restricts the export to the last N days.
+* `exports/role_coverage.csv` has one row per (city with any data) × (every role in `taxonomy_dir/roles.yaml`):
+  `sampled` = 1 if a successfully imported Firecrawl/web-search seed file for that city has `role_hint` = the
+  role (a seed succeeded when it has no error, HTTP < 400, and ≥ 1 extracted posting (scrape) or result
+  (search)), or if ≥ 1 counted canonical posting in that city got the role. `postings_found` = the role_demand
+  count (0 if none). Non-seed adapters don't record which role a query was for, so for them only the second
+  rule applies. The back end uses this file to say "we haven't collected job posts for this role yet"
+  instead of "no job posts found".
 * `exports/courses.jsonl` has one CONTRACT §3 record per course. By default only courses with ≥ 1 skill are written
   (`courses.export_only_tagged`, or `--courses-all`). `skills_confidence` is the mean
   confidence of the exported skills, and the per-skill values are in the extra key `skill_confidences`.
@@ -588,7 +595,7 @@ coursedigi_scraper/
                   embedded JSON / CSS cards), microsoft_learn, india_portals, industry_portals,
                   coursera / edx / udemy (opt-in), firecrawl (paid API), registry, pipeline
   tagging.py      skill tagger + role assignment
-  contract_exports.py  skill_demand.csv / role_demand.csv / courses.jsonl
+  contract_exports.py  skill_demand.csv / role_demand.csv / role_coverage.csv / courses.jsonl
 seed/firecrawl_jobs/  seed files for import-firecrawl-seed (filled by a separate collector)
 tests/            pytest suite and fixtures (fixtures/courses, fixtures/taxonomy, fixtures/reference, fixtures/firecrawl_jobs)
 ```

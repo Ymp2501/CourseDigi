@@ -120,12 +120,12 @@ def load_courses_cmd(curated: Optional[Path] = CuratedOpt, exports: Optional[Pat
 
 @load_app.command("demand")
 def load_demand_cmd(exports: Optional[Path] = ExportsOpt, prune: bool = typer.Option(True, help="Delete demand rows missing from the export.")) -> None:
-    """Load skill_demand.csv + role_demand.csv."""
+    """Load skill_demand.csv + role_demand.csv + role_coverage.csv (each optional)."""
     from .loader import load_demand
 
     p = _paths(exports=exports)
     with session_scope(_factory()) as s:
-        _print(load_demand(s, p.skill_demand, p.role_demand, prune=prune))
+        _print(load_demand(s, p.skill_demand, p.role_demand, prune=prune, coverage_path=p.role_coverage))
 
 
 @load_app.command("all")

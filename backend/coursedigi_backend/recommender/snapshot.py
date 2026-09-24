@@ -124,6 +124,9 @@ class Snapshot:
     role_demand: dict[tuple[str, str], RoleDemandRow] = field(default_factory=dict)
     # (city_id, role_id) -> {skill_id: SkillDemandRow}
     skill_demand: dict[tuple[str, str], dict[str, SkillDemandRow]] = field(default_factory=dict)
+    # (city_id, role_id) -> sampled? (exports/role_coverage.csv). Cities absent here have no coverage
+    # info: every role there counts as searched when the city has demand rows (pre-coverage behaviour).
+    role_coverage: dict[tuple[str, str], bool] = field(default_factory=dict)
     skills_version: int = 1
     data_version: int = 0  # max(data_loads.id) this snapshot was built from
 
@@ -132,6 +135,8 @@ class Snapshot:
         for c in sorted(self.courses.values(), key=lambda c: c.id):
             for s in c.skills:
                 self.courses_by_skill[s].append(c)
+        self.coverage_cities: set[str] = {c for c, _ in self.role_coverage}
+        self.demand_cities: set[str] = {c for c, _ in self.role_demand} | {c for c, _ in self.skill_demand}
         self.cities_by_state: dict[str, list[str]] = defaultdict(list)
         for c in sorted(self.cities.values(), key=lambda c: c.id):
             self.cities_by_state[c.state.en].append(c.id)
@@ -221,6 +226,7 @@ def load_snapshot(session: Session) -> Snapshot:
     return Snapshot(
         skills=skills, roles=roles, courses=courses, cities=cities, role_demand=role_demand,
         skill_demand=dict(skill_demand), skills_version=version, data_version=data_version,
+        role_coverage={(r.city_id, r.role_id): bool(r.sampled) for r in session.scalars(select(m.RoleCoverage))},
     )
 
 
@@ -249,5 +255,5 @@ class SnapshotCache:
 def snapshot_stats(s: Snapshot) -> dict[str, Any]:
     return {
         "skills": len(s.skills), "roles": len(s.roles), "courses": len(s.courses), "cities": len(s.cities),
-        "roleDemandRows": len(s.role_demand), "dataVersion": s.data_version,
+        "roleDemandRows": len(s.role_demand), "roleCoverageRows": len(s.role_coverage), "dataVersion": s.data_version,
     }

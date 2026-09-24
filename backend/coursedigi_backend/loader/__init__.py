@@ -19,7 +19,7 @@ def load_all(session: Session, paths: DataPaths, prune_demand: bool = True) -> l
     session.flush()
     reports += load_courses(session, paths.curated, paths.scraped_courses)
     session.flush()
-    reports += load_demand(session, paths.skill_demand, paths.role_demand, prune=prune_demand)
+    reports += load_demand(session, paths.skill_demand, paths.role_demand, prune=prune_demand, coverage_path=paths.role_coverage)
     return reports
 
 

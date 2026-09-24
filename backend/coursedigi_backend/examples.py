@@ -58,10 +58,10 @@ PERSONAS: dict[str, dict[str, Any]] = {
         },
     },
     "class12_girl_sitapur_phone": {
-        "about": "Class 12 pass young woman in Sitapur (small UP town), phone only, no money, Hindi, likes working with people, won't move",
+        "about": "Class 12 pass young woman in Sitapur (small UP town, ~90 km from Lucknow), phone only, no money, Hindi, likes working with people, open to jobs elsewhere in UP",
         "answers": {
             "qualification": "class12", "skills": ["smartphone_internet", "hindi_communication", "tailoring"], "english": "low",
-            "device": "phone", "cityId": "sitapur", "relocation": "city", "hours": "5to10", "budget": "0",
+            "device": "phone", "cityId": "sitapur", "relocation": "state", "hours": "5to10", "budget": "0",
             "interests": ["people"],
         },
     },

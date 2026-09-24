@@ -130,6 +130,21 @@ Computed from deduplicated canonical postings: role = best `job_keywords` match,
 skills = tagger over title + description. `city_id` uses `shared/reference/cities.json` ids.
 Also exported: `exports/role_demand.csv` = `city_id,role_id,postings_total,window_start,window_end`.
 
+`exports/role_coverage.csv` says which roles were actually **looked for** in each city, so that
+"not searched" is never read as "no jobs":
+
+```
+city_id,role_id,sampled,postings_found,window_start,window_end
+jaipur,back_office_executive,1,21,2026-07-26,2026-09-24
+jaipur,tailor,0,0,2026-07-26,2026-09-24
+```
+One row for every role in roles.yaml × every city that has any data. `sampled` is 1 when (a) a
+successful seed search/scrape for that city had `role_hint` = the role (failed, blocked, blank or never-run
+calls don't count), or (b) at least one canonical posting in that city was assigned the role. Sources without a
+per-role query record (the non-seed adapters) only use (b). `postings_found` = that city+role's
+`postings_total` in role_demand.csv, or 0. `sampled=1, postings_found=0` means "searched, found none";
+`sampled=0` means "not searched yet". Consumers must tolerate the file being absent (older exports).
+
 ## 5. Backend HTTP API
 
 Paths and JSON shapes are exactly those in `web/src/api/http-api.ts` and

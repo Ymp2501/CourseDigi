@@ -4,31 +4,32 @@
     "skills           read=160 loaded=160 skipped=0 warnings=0, prerequisite_edges=143, onboarding=37  <- /home/user/CourseDigi/shared/taxonomy/skills.yaml",
     "roles            read=75 loaded=75 skipped=0 warnings=0, fields=24, role_skills=504  <- /home/user/CourseDigi/shared/taxonomy/roles.yaml",
     "cities           read=246 loaded=246 skipped=0 warnings=0  <- /home/user/CourseDigi/shared/reference/cities.json",
-    "courses_curated  read=222 loaded=222 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=212  <- /home/user/CourseDigi/shared/curated/courses.yaml",
-    "courses_curated  read=199 loaded=199 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=111  <- /home/user/CourseDigi/shared/curated/courses_web.yaml",
-    "courses_scraped  /home/user/CourseDigi/scraper/exports/courses.jsonl: not found (skipped)",
-    "skill_demand     /home/user/CourseDigi/scraper/exports/skill_demand.csv: not found (skipped)",
-    "role_demand      /home/user/CourseDigi/scraper/exports/role_demand.csv: not found (skipped)"
+    "courses_curated  read=222 loaded=222 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=214  <- /home/user/CourseDigi/shared/curated/courses.yaml",
+    "courses_curated  read=199 loaded=199 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=162  <- /home/user/CourseDigi/shared/curated/courses_web.yaml",
+    "courses_scraped  read=0 loaded=0 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=0  <- /home/user/CourseDigi/scraper/exports/courses.jsonl",
+    "skill_demand     read=316 loaded=316 skipped=0 warnings=0, pruned=0  <- /home/user/CourseDigi/scraper/exports/skill_demand.csv",
+    "role_demand      read=64 loaded=64 skipped=0 warnings=0, pruned=0  <- /home/user/CourseDigi/scraper/exports/role_demand.csv",
+    "role_coverage    read=150 loaded=150 skipped=0 warnings=0, pruned=0, sampled=69  <- /home/user/CourseDigi/scraper/exports/role_coverage.csv"
   ],
   "personas": {
     "class12_hindi_phone_lucknow": {
       "roles": [
+        "field_sales_executive",
+        "telecaller",
+        "security_guard",
         "tailor",
         "home_tutor",
         "insurance_advisor",
-        "security_guard",
         "retail_sales_associate",
-        "preschool_teacher",
-        "mobile_repair_technician",
-        "bank_bc_agent"
+        "loan_sales_officer"
       ],
-      "selectedRoleId": "tailor",
-      "steps": 3,
-      "totalWeeks": 12,
+      "selectedRoleId": "field_sales_executive",
+      "steps": 2,
+      "totalWeeks": 36,
       "totalCostInr": 0,
       "notes": [
-        "We don't have job-post data for Lucknow yet, so jobs are ranked on your answers only.",
-        "Classes for Usha Silai School – tailoring training (community schools) are held at a nearby training centre - check availability in your district.",
+        "We couldn't find a course for Riding a two-wheeler (with driving licence) that fits your device, language and budget yet.",
+        "Classes for Field sales executive / distributor salesman (Skill India job-role course) are held at a nearby training centre - check availability in your district.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]
@@ -39,103 +40,101 @@
         "solar_technician",
         "telecom_tower_technician",
         "ev_technician",
-        "plumber",
-        "fitter",
+        "field_sales_executive",
         "four_wheeler_technician",
-        "warehouse_associate"
+        "housekeeping_attendant",
+        "commis_cook"
       ],
       "selectedRoleId": "electrician",
       "steps": 0,
       "totalWeeks": 0,
       "totalCostInr": 0,
       "notes": [
-        "We don't have job-post data for Rajasthan yet, so jobs are ranked on your answers only.",
+        "You are willing to move, so job numbers include Rajasthan.",
         "You already have the skills employers ask for in this job. Start applying!"
       ]
     },
     "bcom_graduate_jaipur": {
       "roles": [
-        "accounts_assistant",
         "back_office_executive",
+        "accounts_assistant",
         "digital_marketing_executive",
         "loan_sales_officer",
-        "mis_executive",
         "bank_bc_agent",
-        "hr_recruiter",
-        "insurance_advisor"
+        "mis_executive",
+        "data_entry_operator",
+        "hr_recruiter"
       ],
-      "selectedRoleId": "accounts_assistant",
-      "steps": 3,
-      "totalWeeks": 10,
+      "selectedRoleId": "back_office_executive",
+      "steps": 6,
+      "totalWeeks": 14,
       "totalCostInr": 0,
       "notes": [
-        "We don't have job-post data for Jaipur yet, so jobs are ranked on your answers only.",
-        "Employers usually expect about 40 hours of training for this job, so we added Certificate Course in Computer Basics and Accounting to go deeper.",
+        "Employers usually expect about 40 hours of training for this job, so we added COPA trade e-books, videos and mock tests (free) to go deeper.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]
     },
     "bed_graduate_lucknow": {
       "roles": [
-        "primary_teacher",
         "home_tutor",
         "preschool_teacher",
+        "primary_teacher",
+        "field_sales_executive",
+        "delivery_executive",
         "electrician",
-        "plumber",
-        "telecom_tower_technician",
-        "general_duty_assistant",
-        "four_wheeler_technician"
+        "telecaller",
+        "security_guard"
       ],
-      "selectedRoleId": "primary_teacher",
-      "steps": 2,
-      "totalWeeks": 7,
+      "selectedRoleId": "home_tutor",
+      "steps": 1,
+      "totalWeeks": 9,
       "totalCostInr": 0,
       "notes": [
-        "We don't have job-post data for Lucknow yet, so jobs are ranked on your answers only.",
-        "Employers usually expect about 40 hours of training for this job, so we added NISHTHA – Foundational Literacy and Numeracy (FLN) to go deeper.",
+        "We haven't collected job posts for \"Home tutor / coaching assistant\" in Lucknow yet, so its place in the list doesn't use local job numbers.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]
     },
     "engineering_grad_anywhere": {
       "roles": [
-        "manual_tester",
-        "hardware_technician",
         "it_helpdesk",
-        "junior_web_developer",
+        "back_office_executive",
+        "hardware_technician",
+        "junior_software_developer",
         "junior_data_analyst",
-        "network_support",
-        "automation_tester",
-        "junior_software_developer"
+        "hr_recruiter",
+        "medical_records_assistant",
+        "data_entry_operator"
       ],
-      "selectedRoleId": "manual_tester",
-      "steps": 2,
-      "totalWeeks": 3,
+      "selectedRoleId": "it_helpdesk",
+      "steps": 4,
+      "totalWeeks": 6,
       "totalCostInr": 0,
       "notes": [
-        "We don't have job-post data for all of India yet, so jobs are ranked on your answers only.",
-        "Employers usually expect about 40 hours of training for this job, so we added Software Testing (IIIT Bangalore) to go deeper.",
+        "You are willing to move, so job numbers include all of India.",
+        "Employers usually expect about 40 hours of training for this job, so we added IT Support learning plan to go deeper.",
         "Every course on your path is free."
       ]
     },
     "class12_girl_sitapur_phone": {
       "roles": [
-        "tailor",
+        "telecaller",
         "security_guard",
+        "field_sales_executive",
+        "tailor",
         "home_tutor",
         "insurance_advisor",
         "retail_sales_associate",
-        "preschool_teacher",
-        "telecaller",
-        "mobile_repair_technician"
+        "loan_sales_officer"
       ],
-      "selectedRoleId": "tailor",
+      "selectedRoleId": "telecaller",
       "steps": 3,
-      "totalWeeks": 12,
+      "totalWeeks": 53,
       "totalCostInr": 0,
       "notes": [
-        "We don't have job-post data for Sitapur yet, so jobs are ranked on your answers only.",
-        "Classes for Usha Silai School – tailoring training (community schools) are held at a nearby training centre - check availability in your district.",
+        "You are willing to move, so job numbers include Uttar Pradesh.",
+        "Classes for Customer care executive – domestic voice (CRM) (Skill India job-role course) are held at a nearby training centre - check availability in your district.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]
@@ -146,17 +145,18 @@
         "cnc_operator",
         "quality_inspector",
         "production_operator",
-        "electrician",
-        "network_support",
-        "telecom_tower_technician",
-        "plumber"
+        "field_sales_executive",
+        "bpo_voice_domestic",
+        "delivery_executive",
+        "data_entry_operator"
       ],
       "selectedRoleId": "fitter",
       "steps": 2,
       "totalWeeks": 12,
       "totalCostInr": 0,
       "notes": [
-        "We don't have job-post data for Uttar Pradesh yet, so jobs are ranked on your answers only.",
+        "We haven't collected job posts for \"Fitter (production / maintenance)\" in Uttar Pradesh yet, so its place in the list doesn't use local job numbers.",
+        "You are willing to move, so job numbers include Uttar Pradesh.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]

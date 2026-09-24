@@ -41,6 +41,10 @@ class DataPaths:
     def role_demand(self) -> Path:
         return self.exports_dir / "role_demand.csv"
 
+    @property
+    def role_coverage(self) -> Path:
+        return self.exports_dir / "role_coverage.csv"
+
 
 PRIMARY_CURATED = "courses.yaml"
 

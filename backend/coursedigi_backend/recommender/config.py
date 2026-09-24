@@ -86,6 +86,11 @@ class RecConfig:
     demand_share_threshold: float = 0.25
     # ... and only if the area has at least this many postings for the role (else: "not enough data").
     min_postings_for_signal: int = 10
+    # Roles never searched in the area (role_coverage sampled=0) get this demand component:
+    # "median" = median normalised demand of the sampled eligible roles, or a number 0..1.
+    unsampled_demand: str | float = "median"
+    unsampled_median_min_roles: int = 3  # fewer sampled eligible roles than this -> fallback
+    unsampled_demand_fallback: float = 0.5
     # Postings outside the user's own city count this much when ranking (moving is costly).
     relocation_weight: float = 0.5
     # Score weights (see RECOMMENDER.md "Scoring").

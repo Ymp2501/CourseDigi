@@ -24,22 +24,6 @@
   "roadmap": {
     "roles": [
       {
-        "roleId": "primary_teacher",
-        "title": {
-          "hi": "प्राइमरी स्कूल टीचर (प्राइवेट स्कूल)",
-          "en": "Primary school teacher (private schools)"
-        },
-        "reason": {
-          "hi": "प्राइवेट स्कूल प्राइमरी टीचर रखते हैं; ज़्यादातर में D.El.Ed/B.Ed और अक्सर CTET/STET चाहिए। इसके लिए ज़रूरी 4 में से 3 हुनर आपके पास पहले से हैं। इसमें आपकी शिक्षा (एजुकेशन) की पढ़ाई काम आएगी। यह पढ़ाना में आपकी रुचि से मेल खाता है। आपका B.Ed इस नौकरी के लिए काम आएगा।",
-          "en": "Private schools hire primary teachers; most require D.El.Ed/B.Ed and often CTET/STET. You already have 3 of the 4 skills it needs. It uses your education degree. Matches your interest in teaching. Your B.Ed counts for this job."
-        },
-        "demand": {
-          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
-          "en": "Lucknow: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
         "roleId": "home_tutor",
         "title": {
           "hi": "होम ट्यूटर / कोचिंग असिस्टेंट",
@@ -50,8 +34,8 @@
           "en": "Parents and coaching centres pay tutors to teach school subjects and clear doubts. You already have 2 of the 3 skills it needs. It uses your education degree. Matches your interest in teaching."
         },
         "demand": {
-          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
-          "en": "Lucknow: no job data collected yet"
+          "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Lucknow: we haven't collected job posts for this role yet"
         },
         "fit": "good"
       },
@@ -66,8 +50,56 @@
           "en": "Play schools, crèches and NGO/ECCE centres hire caring staff trained in early-childhood education. You already have 2 of the 4 skills it needs. It uses your education degree. Matches your interest in teaching."
         },
         "demand": {
-          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
-          "en": "Lucknow: no job data collected yet"
+          "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Lucknow: we haven't collected job posts for this role yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "primary_teacher",
+        "title": {
+          "hi": "प्राइमरी स्कूल टीचर (प्राइवेट स्कूल)",
+          "en": "Primary school teacher (private schools)"
+        },
+        "reason": {
+          "hi": "प्राइवेट स्कूल प्राइमरी टीचर रखते हैं; ज़्यादातर में D.El.Ed/B.Ed और अक्सर CTET/STET चाहिए। इसके लिए ज़रूरी 4 में से 3 हुनर आपके पास पहले से हैं। इसमें आपकी शिक्षा (एजुकेशन) की पढ़ाई काम आएगी। यह पढ़ाना में आपकी रुचि से मेल खाता है। आपका B.Ed इस नौकरी के लिए काम आएगा।",
+          "en": "Private schools hire primary teachers; most require D.El.Ed/B.Ed and often CTET/STET. You already have 3 of the 4 skills it needs. It uses your education degree. Matches your interest in teaching. Your B.Ed counts for this job."
+        },
+        "demand": {
+          "hi": "लखनऊ: पिछले 60 दिनों में इसकी कोई नौकरी नहीं मिली",
+          "en": "Lucknow: no job posts found for this in the last 60 days"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "field_sales_executive",
+        "title": {
+          "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव",
+          "en": "Field sales executive"
+        },
+        "reason": {
+          "hi": "FMCG, टेलीकॉम और फ़िनटेक कंपनियाँ दुकानों/ग्राहकों के पास जाकर बिक्री बढ़ाने वाला फ़ील्ड स्टाफ़ रखती हैं। इसके लिए ज़रूरी 5 में से 1 हुनर आपके पास पहले से हैं।",
+          "en": "FMCG, telecom and fintech firms hire field staff to visit shops and customers and grow sales. You already have 1 of the 5 skills it needs."
+        },
+        "demand": {
+          "hi": "लखनऊ: पिछले 60 दिनों में 19 नौकरियाँ",
+          "en": "Lucknow: 19 job posts in the last 60 days"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "delivery_executive",
+        "title": {
+          "hi": "डिलीवरी एग्ज़ीक्यूटिव (पार्सल / खाना)",
+          "en": "Delivery executive (parcel / food)"
+        },
+        "reason": {
+          "hi": "ई-कॉमर्स, कूरियर और फ़ूड ऐप बाइक और लाइसेंस वाले राइडर रखते हैं। इसके लिए ज़रूरी 5 में से 1 हुनर आपके पास पहले से हैं।",
+          "en": "E-commerce, courier and food apps hire riders with a two-wheeler and licence. You already have 1 of the 5 skills it needs."
+        },
+        "demand": {
+          "hi": "लखनऊ: पिछले 60 दिनों में 11 नौकरियाँ",
+          "en": "Lucknow: 11 job posts in the last 60 days"
         },
         "fit": "good"
       },
@@ -82,77 +114,45 @@
           "en": "Builders, contractors, factories and households always need safe, trained electricians. You already have 1 of the 4 skills it needs."
         },
         "demand": {
-          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
-          "en": "Lucknow: no job data collected yet"
+          "hi": "लखनऊ: पिछले 60 दिनों में सिर्फ़ 1 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+          "en": "Lucknow: only 1 job posts in the last 60 days - not enough data to be sure"
         },
         "fit": "good"
       },
       {
-        "roleId": "plumber",
+        "roleId": "telecaller",
         "title": {
-          "hi": "प्लंबर",
-          "en": "Plumber"
+          "hi": "टेलीकॉलर (सेल्स / सर्विस)",
+          "en": "Tele-caller (sales / service)"
         },
         "reason": {
-          "hi": "बिल्डर, होटल और घरों को पाइपलाइन और बाथरूम फ़िटिंग के लिए ट्रेन्ड प्लंबर चाहिए। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं।",
-          "en": "Builders, hotels and households need trained plumbers for pipelines and bathroom fittings. You already have 1 of the 3 skills it needs."
+          "hi": "लोन, बीमा, कोचिंग और प्रॉपर्टी कंपनियाँ फ़ोन पर साफ़ हिंदी बोलने वाले टेलीकॉलर रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Loan, insurance, education and real-estate firms hire tele-callers who speak clear Hindi on the phone. You will learn all 4 skills it needs on this path."
         },
         "demand": {
-          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
-          "en": "Lucknow: no job data collected yet"
+          "hi": "लखनऊ: पिछले 60 दिनों में 25 नौकरियाँ",
+          "en": "Lucknow: 25 job posts in the last 60 days"
         },
         "fit": "good"
       },
       {
-        "roleId": "telecom_tower_technician",
+        "roleId": "security_guard",
         "title": {
-          "hi": "टेलीकॉम टावर / फ़ील्ड टेक्नीशियन",
-          "en": "Telecom tower / field technician"
+          "hi": "सिक्योरिटी गार्ड (PSARA ट्रेनिंग वाला)",
+          "en": "Security guard (PSARA-trained)"
         },
         "reason": {
-          "hi": "टावर कंपनियाँ और टेलीकॉम ठेकेदार साइट मेंटेनेंस के लिए ITI/डिप्लोमा टेक्नीशियन रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
-          "en": "Tower companies and telecom contractors hire ITI/diploma technicians for site maintenance. You will learn all 4 skills it needs on this path."
+          "hi": "सिक्योरिटी एजेंसियाँ सोसाइटी, बैंक, मॉल और फ़ैक्टरियों में गार्ड भेजती हैं; PSARA ट्रेनिंग ज़रूरी है। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Security agencies supply guards to societies, banks, malls and factories; PSARA training is required. You will learn all 4 skills it needs on this path."
         },
         "demand": {
-          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
-          "en": "Lucknow: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "general_duty_assistant",
-        "title": {
-          "hi": "जनरल ड्यूटी असिस्टेंट (अस्पताल)",
-          "en": "General duty assistant (hospital)"
-        },
-        "reason": {
-          "hi": "अस्पताल और नर्सिंग होम मरीज़ों की देखभाल में नर्सों की मदद के लिए ट्रेन्ड GDA रखते हैं (बिना इलाज वाले काम)। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं।",
-          "en": "Hospitals and nursing homes hire trained GDAs to help nurses with patient care (non-clinical). You already have 1 of the 4 skills it needs."
-        },
-        "demand": {
-          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
-          "en": "Lucknow: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "four_wheeler_technician",
-        "title": {
-          "hi": "कार (फ़ोर-व्हीलर) सर्विस टेक्नीशियन",
-          "en": "Car (four-wheeler) service technician"
-        },
-        "reason": {
-          "hi": "कार डीलर वर्कशॉप सर्विस और मरम्मत के लिए ITI टेक्नीशियन रखती हैं। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
-          "en": "Car dealer workshops hire ITI technicians for periodic service and repairs. You will learn all 3 skills it needs on this path."
-        },
-        "demand": {
-          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
-          "en": "Lucknow: no job data collected yet"
+          "hi": "लखनऊ: पिछले 60 दिनों में सिर्फ़ 8 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+          "en": "Lucknow: only 8 job posts in the last 60 days - not enough data to be sure"
         },
         "fit": "good"
       }
     ],
-    "selectedRoleId": "primary_teacher",
+    "selectedRoleId": "home_tutor",
     "gap": {
       "have": [
         {
@@ -160,13 +160,6 @@
           "name": {
             "hi": "बच्चों को पढ़ाना",
             "en": "Teaching children"
-          }
-        },
-        {
-          "id": "child_development",
-          "name": {
-            "hi": "बाल विकास और मनोविज्ञान",
-            "en": "Child development and psychology"
           }
         },
         {
@@ -179,10 +172,10 @@
       ],
       "need": [
         {
-          "id": "lesson_planning",
+          "id": "subject_tutoring",
           "name": {
-            "hi": "पाठ योजना और कक्षा संभालना",
-            "en": "Lesson planning and classroom management"
+            "hi": "स्कूल के विषयों की ट्यूशन पढ़ाना",
+            "en": "Tutoring school subjects (tuition)"
           }
         }
       ]
@@ -190,80 +183,42 @@
     "steps": [
       {
         "course": {
-          "id": "coursera_foundations_teaching",
+          "id": "khan_academy_for_tutors",
           "title": {
-            "hi": "पढ़ाने की बुनियाद: परिचय",
-            "en": "Foundations of Teaching for Learning: Introduction"
+            "hi": "ट्यूटर के लिए स्कूल गणित और विज्ञान (हिंदी)",
+            "en": "School maths & science content for tutors (Hindi)"
           },
-          "provider": "Commonwealth Education Trust (via Coursera)",
-          "url": "https://www.coursera.org/#coursera_foundations_teaching",
+          "provider": "Khan Academy",
+          "url": "https://hi.khanacademy.org/",
           "costInr": 0,
-          "totalHours": 10,
-          "languages": [
-            "en"
-          ],
-          "device": "phone",
-          "credential": {
-            "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
-            "en": "Certificate of completion"
-          },
-          "recognition": "completion",
-          "prerequisites": [],
-          "skills": [
-            "lesson_planning",
-            "teaching_kids"
-          ],
-          "costNote": {
-            "hi": "Coursera पर ऑडिट मुफ़्त; सर्टिफ़िकेट पेड है (फ़ाइनेंशियल एड मिल सकती है)",
-            "en": "Free to audit on Coursera; certificate is paid (financial aid available)"
-          }
-        },
-        "weeks": 2,
-        "after": []
-      },
-      {
-        "course": {
-          "id": "diksha_nishtha_fln",
-          "title": {
-            "hi": "निष्ठा – बुनियादी साक्षरता और संख्या ज्ञान (FLN)",
-            "en": "NISHTHA – Foundational Literacy and Numeracy (FLN)"
-          },
-          "provider": "NCERT / DIKSHA",
-          "url": "https://diksha.gov.in/#diksha_nishtha_fln",
-          "costInr": 0,
-          "totalHours": 30,
+          "totalHours": 60,
           "languages": [
             "hi",
             "en"
           ],
           "device": "phone",
           "credential": {
-            "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
-            "en": "Certificate of completion"
+            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
+            "en": "No certificate (learning only)"
           },
-          "recognition": "government",
+          "recognition": "completion",
           "prerequisites": [],
           "skills": [
             "basic_maths",
-            "lesson_planning",
-            "teaching_kids"
+            "subject_tutoring"
           ]
         },
-        "weeks": 5,
+        "weeks": 9,
         "after": []
       }
     ],
-    "totalWeeks": 7,
+    "totalWeeks": 9,
     "totalCostInr": 0,
     "weeklyHours": 7,
     "notes": [
       {
-        "hi": "लखनऊ के लिए अभी नौकरियों का डेटा नहीं है, इसलिए नौकरियाँ सिर्फ़ आपके जवाबों के आधार पर दिखाई गई हैं।",
-        "en": "We don't have job-post data for Lucknow yet, so jobs are ranked on your answers only."
-      },
-      {
-        "hi": "इस नौकरी के लिए कंपनियाँ आम तौर पर लगभग 40 घंटे की ट्रेनिंग चाहती हैं, इसलिए गहराई से सीखने के लिए निष्ठा – बुनियादी साक्षरता और संख्या ज्ञान (FLN) भी जोड़ा है।",
-        "en": "Employers usually expect about 40 hours of training for this job, so we added NISHTHA – Foundational Literacy and Numeracy (FLN) to go deeper."
+        "hi": "लखनऊ में \"होम ट्यूटर / कोचिंग असिस्टेंट\" के नौकरी विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं, इसलिए सूची में इसकी जगह स्थानीय नौकरियों की गिनती पर आधारित नहीं है।",
+        "en": "We haven't collected job posts for \"Home tutor / coaching assistant\" in Lucknow yet, so its place in the list doesn't use local job numbers."
       },
       {
         "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",

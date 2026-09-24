@@ -12,7 +12,7 @@ from coursedigi_backend.migrate import upgrade
 from conftest import FIX, fixture_paths
 
 TABLES = [
-    m.Field, m.Skill, m.SkillPrerequisite, m.Role, m.RoleSkill, m.RoleKeyword, m.Course, m.CourseSkill,
+    m.RoleCoverage, m.Field, m.Skill, m.SkillPrerequisite, m.Role, m.RoleSkill, m.RoleKeyword, m.Course, m.CourseSkill,
     m.CoursePrerequisite, m.CourseField, m.City, m.SkillDemand, m.RoleDemand,
 ]
 
@@ -41,6 +41,8 @@ def test_load_counts_and_bad_rows_skipped(loaded):
     assert r["courses_scraped"].details["overridden_by_higher_precedence"] == 3
     assert (r["skill_demand"].rows_loaded, r["skill_demand"].rows_skipped) == (7, 2)
     assert (r["role_demand"].rows_loaded, r["role_demand"].rows_skipped) == (10, 1)
+    assert (r["role_coverage"].rows_loaded, r["role_coverage"].rows_skipped) == (24, 3)
+    assert r["role_coverage"].details["sampled"] == 12
 
 
 def test_load_is_idempotent(loaded):
@@ -54,8 +56,8 @@ def test_load_is_idempotent(loaded):
     with factory() as s:
         assert counts(s) == before
         assert {c.id: (c.title_en, c.is_complete, c.active, c.source) for c in s.scalars(select(m.Course))} == snapshot_rows
-        # one audit row per file per run: 8 files x 2 runs
-        assert s.scalar(select(func.count()).select_from(m.DataLoad)) == 16
+        # one audit row per file per run: 9 files x 2 runs
+        assert s.scalar(select(func.count()).select_from(m.DataLoad)) == 18
         load = s.scalars(select(m.DataLoad).where(m.DataLoad.kind == "skills")).first()
         assert len(load.sha256) == 64 and load.rows_loaded == 19
 
@@ -286,3 +288,31 @@ def test_role_preferred_trades(factory):
     assert snap.roles["solar_technician"].preferred_trades == ("electrician", "wireman", "electrical")
     assert snap.roles["data_entry"].preferred_trades == ()
     assert any("not_a_trade" in w for w in rep.warnings)  # unknown trade id dropped with a warning
+
+
+def test_role_coverage_loader(factory, tmp_path):
+    (tmp_path / "role_coverage.csv").write_text(
+        "city_id,role_id,sampled,postings_found,window_start,window_end\n"
+        "jaipur,tailor_x,1,0,,\n"                              # unknown role
+        "jaipur,data_entry,0,5,2026-07-26,2026-09-24\n"         # postings but sampled=0 -> sampled + warning
+        "jaipur,field_sales,true,0,,\n"                         # true/false accepted, empty window ok
+        "jaipur,qa_tester,0,0,2026-07-26,2026-09-24\n",
+        encoding="utf-8",
+    )
+    with factory() as s:
+        load_taxonomy(s, FIX / "skills.yaml", FIX / "roles.yaml")
+        from coursedigi_backend.loader import load_cities
+        from coursedigi_backend.loader.demand import load_role_coverage
+
+        load_cities(s, FIX / "cities.json")
+        rep = load_role_coverage(s, tmp_path / "role_coverage.csv")
+        s.commit()
+        rows = {(r.city_id, r.role_id): (r.sampled, r.postings_found, r.window_start) for r in s.scalars(select(m.RoleCoverage))}
+    assert rows[("jaipur", "data_entry")][:2] == (True, 5)
+    assert rows[("jaipur", "field_sales")] == (True, 0, None)
+    assert rows[("jaipur", "qa_tester")][:2] == (False, 0)
+    assert rep.rows_skipped == 1 and any("treated as sampled" in w for w in rep.warnings)
+    with factory() as s:  # absent file: reported, nothing deleted
+        rep2 = load_role_coverage(s, tmp_path / "nope.csv")
+        s.commit()
+        assert rep2.missing and s.scalar(select(func.count()).select_from(m.RoleCoverage)) == 3

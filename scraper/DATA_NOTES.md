@@ -273,7 +273,14 @@ still appear in free text if a card shows them. The seed files on disk are store
   the board's ranking, not the market. In the 2026-09-24 snapshot, 25 of 79 counted postings are Lucknow telecaller
   ads, because that is what was scraped, not because telecalling dominates Lucknow.
 * **The keyword × city choice decides the role mix.** `role_demand.csv` from this source tells you what was looked
-  for as much as what exists. Compare roles only within the same collection plan.
+  for as much as what exists. Compare roles only within the same collection plan. `role_coverage.csv` records
+  which roles were searched in each city. In the 2026-09-24 export Jaipur has 38 of 75 roles sampled and Lucknow
+  31 of 75, because Firecrawl credits ran out: most trade, healthcare and agriculture roles were never searched
+  (0064–0066 were never executed; 0005, 0012, 0033, 0039, 0040, 0043, 0055 and 0056 failed or came back blank,
+  and don't count). A role that is missing from `role_demand.csv` but has `sampled=0` is **unknown**, not zero.
+  A few roles were searched and still got 0 postings (Jaipur `manual_tester`; Lucknow `primary_teacher`,
+  `phlebotomist`, `ac_technician`, `beauty_therapist`), usually because the listing page's cards matched other
+  roles' keywords or were outside the city.
 * **Online boards under-represent informal and trade jobs** (electricians, helpers, tailors, shop staff hired
   via WhatsApp, word of mouth, local agents). They over-represent BPO/telecalling, sales and office work.
 * **Weak search hits** (search results accepted as single job ads) have only a title, maybe a company and a

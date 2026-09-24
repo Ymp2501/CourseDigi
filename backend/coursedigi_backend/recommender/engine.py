@@ -9,6 +9,7 @@ from __future__ import annotations
 import datetime as dt
 import heapq
 import math
+import statistics
 from dataclasses import dataclass, field
 from typing import Any, Iterable, Mapping
 
@@ -22,6 +23,9 @@ TEACHING = {"bed", "deled", "ctet", "stet", "none"}
 RELOCATION = {"city", "state", "india"}
 INTERESTS = {"computers", "people", "numbers", "teaching", "field"}
 MODE_RANK = {"online": 0, "blended": 1, "in_person": 2}
+# With data for at most this many cities in the user's area, demand texts name the cities and give a
+# per-city breakdown ("Jaipur: 9, Lucknow: 1") instead of the area ("all of India: 10").
+MAX_NAMED_CITIES = 3
 
 
 class RecommendationError(ValueError):
@@ -174,6 +178,14 @@ class Area:
     widened: bool
     has_data: bool
     days: int
+    data_cities: frozenset[str] = frozenset()  # cities in the area with any demand or coverage rows
+    data_order: tuple[str, ...] = ()  # data cities, home first then A-Z
+    data_label: Bi | None = None  # where the numbers really come from (e.g. "Lucknow", not "Uttar Pradesh")
+    other_label: Bi | None = None  # data cities other than home, for the "numbers include ..." note
+
+    @property
+    def place(self) -> Bi:
+        return self.data_label or (self.label if self.widened else self.home.name)
 
 
 def area_for(snap: Snapshot, a: Answers) -> Area:
@@ -198,9 +210,20 @@ def area_for(snap: Snapshot, a: Answers) -> Area:
             for row in rows.values():
                 starts.append(row.window_start)
                 ends.append(row.window_end)
-    has_data = bool(starts)
-    days = max(1, (max(ends) - min(starts)).days) if has_data else 60
-    return Area(home=home, city_ids=ids, label=label, widened=len(ids) > 1, has_data=has_data, days=days)
+    data_cities = frozenset(c for c in ids if c in snap.demand_cities or c in snap.coverage_cities)
+    has_data = bool(data_cities)
+    days = max(1, (max(ends) - min(starts)).days) if starts else 60
+    order = tuple(sorted(data_cities, key=lambda c: (c != home.id, snap.cities[c].name.en, c)))
+    others = [c for c in order if c != home.id]
+
+    def names(cs: list[str], fallback: Bi) -> Bi:
+        return T.join_bi([snap.cities[c].name for c in cs]) if 0 < len(cs) <= MAX_NAMED_CITIES else fallback
+
+    return Area(
+        home=home, city_ids=ids, label=label, widened=len(ids) > 1, has_data=has_data, days=days, data_cities=data_cities,
+        data_order=order, data_label=names(list(order), label if len(ids) > 1 else home.name) if has_data else None,
+        other_label=names(others, label) if others else None,
+    )
 
 
 @dataclass
@@ -209,6 +232,19 @@ class RoleDemandInfo:
     total: int  # all cities in the area
     weighted: float
     skill_share: dict[str, float] = field(default_factory=dict)
+    sampled: bool = True  # looked for in at least one city of the area (role_coverage)
+    home_sampled: bool = True
+    by_city: tuple[tuple[str, int], ...] = ()  # (city_id, postings) for data cities where the role was searched
+
+
+def city_sampled(snap: Snapshot, city: str, role: str) -> bool:
+    """Was `role` looked for in `city`? Postings found always count. Cities with coverage rows use
+    them; cities with demand rows but no coverage info count every role as searched (old exports)."""
+    if _city_role_total(snap, city, role) > 0:
+        return True
+    if city in snap.coverage_cities:
+        return snap.role_coverage.get((city, role), False)
+    return city in snap.demand_cities
 
 
 def _city_role_total(snap: Snapshot, city: str, role: str) -> int:
@@ -232,19 +268,34 @@ def role_demand(snap: Snapshot, area: Area, role_id: str, cfg: RecConfig) -> Rol
         for s, r in rows.items():
             with_skill[s] = with_skill.get(s, 0) + r.postings_with_skill
     share = {s: n / denom for s, n in with_skill.items()} if denom else {}
-    return RoleDemandInfo(local=local, total=total, weighted=local + cfg.relocation_weight * (total - local), skill_share=share)
+    return RoleDemandInfo(
+        local=local, total=total, weighted=local + cfg.relocation_weight * (total - local), skill_share=share,
+        sampled=any(city_sampled(snap, c, role_id) for c in area.data_cities),
+        home_sampled=city_sampled(snap, area.home.id, role_id),
+        by_city=tuple((c, _city_role_total(snap, c, role_id)) for c in area.data_order if city_sampled(snap, c, role_id)),
+    )
 
 
-def demand_text(area: Area, info: RoleDemandInfo, cfg: RecConfig) -> Bi:
-    place = area.label if area.widened else area.home.name
+def demand_text(snap: Snapshot, area: Area, info: RoleDemandInfo, cfg: RecConfig) -> Bi:
     if not area.has_data:
         return T.demand_no_data(area.home.name)
+    if not info.sampled:  # never searched here: unknown, NOT zero
+        return T.demand_not_collected(area.place)
+    named = len(area.data_order) <= MAX_NAMED_CITIES
+    # name only the cities where this role was actually searched
+    where = T.join_bi([snap.cities[c].name for c, _ in info.by_city]) if named and info.by_city else area.place
     if info.total == 0:
-        return T.demand_none_for_role(place, area.days)
+        return T.demand_none_for_role(where, area.days)
     if info.total < cfg.min_postings_for_signal:
-        return T.demand_thin(place, info.total, area.days)
+        return T.demand_thin(where, info.total, area.days)
+    if named:
+        if len(info.by_city) == 1:
+            return T.demand_count(where, info.total, area.days)
+        return T.demand_breakdown([(snap.cities[c].name, n) for c, n in info.by_city], area.days)
     if area.widened and info.total > info.local:
-        return T.demand_wider(area.label, info.total, area.home.name, info.local, area.days)
+        if info.home_sampled:
+            return T.demand_wider(area.place, info.total, area.home.name, info.local, area.days)
+        return T.demand_count(area.place, info.total, area.days)  # home city unknown: don't print "0"
     return T.demand_count(area.home.name, info.local, area.days)
 
 
@@ -586,6 +637,7 @@ class RoleEval:
     need: list[str]
     plan: Plan
     score: float = 0.0
+    demand: float = 0.0  # normalised demand component used in the score
     subject: str | None = None  # degree subject this role uses ("commerce", "engineering", ...)
     trade: str | None = None  # ITI trade / diploma branch this role uses ("electrician", "mechanical", ...)
 
@@ -621,6 +673,15 @@ def subject_match(role: RoleDef, a: Answers, cfg: RecConfig) -> str | None:
     return None
 
 
+def unsampled_demand(sampled_norms: list[float], cfg: RecConfig) -> float:
+    """Demand component for roles never searched in the area: neutral, not zero (RECOMMENDER.md §3)."""
+    if isinstance(cfg.unsampled_demand, (int, float)):
+        return float(cfg.unsampled_demand)
+    if len(sampled_norms) < cfg.unsampled_median_min_roles:
+        return cfg.unsampled_demand_fallback
+    return float(statistics.median(sampled_norms))
+
+
 def evaluate_roles(snap: Snapshot, a: Answers, held: set[str], area: Area, cfg: RecConfig) -> list[RoleEval]:
     evals: list[RoleEval] = []
     for role in snap.roles.values():
@@ -631,9 +692,13 @@ def evaluate_roles(snap: Snapshot, a: Answers, held: set[str], area: Area, cfg: 
         have, need = skill_gap(snap, role, info, held, cfg)
         evals.append(RoleEval(role, fit, info, have, need, plan_path(snap, need, held, a, cfg, role),
                               subject=subject_match(role, a, cfg), trade=trade_match(role, a)))
-    max_w = max((e.info.weighted for e in evals), default=0.0)
+    sampled = [e for e in evals if e.info.sampled]
+    max_w = max((e.info.weighted for e in sampled), default=0.0)
+    norm = {e.role.id: (math.log1p(e.info.weighted) / math.log1p(max_w) if max_w > 0 else 0.0) for e in sampled}
+    neutral = unsampled_demand([norm[e.role.id] for e in sampled], cfg)
     for e in evals:
-        demand = 0.5 if not area.has_data else (math.log1p(e.info.weighted) / math.log1p(max_w) if max_w > 0 else 0.0)
+        e.demand = 0.5 if not area.has_data else norm.get(e.role.id, neutral)
+        demand = e.demand
         interest = 0.5 if not a.interests else (1.0 if set(a.interests) & set(e.role.interests) else 0.0)
         req = [s for s in e.role.required_skills if s in snap.skills]
         skills = (sum(1 for s in req if s in held) / len(req)) if req else 1.0
@@ -720,7 +785,7 @@ def recommend(snap: Snapshot, answers: Answers | Mapping[str, Any], role_id: str
             "roleId": e.role.id,
             "title": e.role.title.json(),
             "reason": role_reason(snap, e, a, held).json(),
-            "demand": demand_text(area, e.info, cfg).json(),
+            "demand": demand_text(snap, area, e.info, cfg).json(),
             "fit": e.fit,
         }
         for e in shown
@@ -749,10 +814,12 @@ def recommend(snap: Snapshot, answers: Answers | Mapping[str, Any], role_id: str
             step["freeAlternative"] = {"id": alt.id, "title": alt.title.json()}
         steps.append(step)
 
+    if area.has_data and not sel.info.sampled:
+        notes.append(T.note_role_not_collected(sel.role.title, area.place))
     if sel.fit == "stretch":
         notes.append(T.NOTE_STRETCH)
-    if area.widened and area.has_data:
-        notes.append(T.note_widened(area.label))
+    if area.other_label is not None:  # numbers really include other cities
+        notes.append(T.note_widened(area.other_label))
     if plan.uncovered:
         notes.append(T.note_uncovered(T.join_bi([snap.skills[s].name for s in plan.uncovered]), plan.uncovered_by_constraints))
     notes.extend(plan.notes)

@@ -13,6 +13,17 @@ Demand rules
     Both are the same on every row of one export.
   * share = postings_with_skill / postings_total, rounded to 4 decimals. Rows with 0 postings
     with the skill are not written.
+role_coverage.csv  (which roles were actually LOOKED FOR in each city; CONTRACT §4)
+  * One row per (city with any data) x (every role in roles.yaml).
+  * sampled = 1 when (a) a successfully imported Firecrawl/web-search seed file for that city has
+    role_hint = the role (a seed "succeeded" when its call returned no error / HTTP < 400 and at
+    least one posting (scrape) or result (search); failed, blocked, blank and never-executed calls do
+    NOT count), OR (b) >= 1 canonical posting in that city (inside the window) was assigned the role.
+    Other sources (NCS, Naukri, Shine... adapters) have no per-role query record, so only (b) applies.
+  * postings_found = that city+role's postings_total in role_demand.csv (0 when none).
+  * A city "has data" when it has >= 1 counted posting or >= 1 successful seed file.
+  * window_start/window_end = the demand window (empty when no posting was counted).
+  So sampled=1, postings_found=0 means "searched, found nothing"; sampled=0 means "never searched".
 courses.jsonl
   * One CONTRACT §3 record per course; `skills` = tagged skills with confidence >=
     tagging.min_confidence (highest confidence first), `fields` from course_fields.
@@ -42,6 +53,8 @@ log = get_logger(__name__)
 SKILL_DEMAND_HEADER = ["city_id", "role_id", "skill_id", "postings_with_skill", "postings_total", "share",
                        "window_start", "window_end"]
 ROLE_DEMAND_HEADER = ["city_id", "role_id", "postings_total", "window_start", "window_end"]
+ROLE_COVERAGE_HEADER = ["city_id", "role_id", "sampled", "postings_found", "window_start", "window_end"]
+SEED_SOURCE = "firecrawl_jobs"
 COURSE_KEYS = ["id", "title", "provider", "url", "cost_inr", "cost_note", "total_hours", "languages", "device",
                "credential", "recognition", "prerequisites", "skills", "fields", "free_alternative_id", "why_paid",
                "level", "source", "source_url", "verified", "verified_at", "notes", "description", "fetched_at",
@@ -95,6 +108,7 @@ class DemandSummary:
     window_end: str | None = None
     skill_rows: int = 0
     role_rows: int = 0
+    role_totals: dict[tuple[str, str], int] = field(default_factory=dict)  # (city_id, role_id) -> postings
 
 
 def export_demand(cfg: AppConfig, db: Database, out_dir: str | Path, cities: CityIndex) -> tuple[Path, Path, DemandSummary]:
@@ -146,6 +160,7 @@ def export_demand(cfg: AppConfig, db: Database, out_dir: str | Path, cities: Cit
         for sid in skills_by_posting.get(pid, ()):
             with_skill[(cid, role, sid)] += 1
 
+    s.role_totals = dict(totals)
     skill_path, role_path = out / "skill_demand.csv", out / "role_demand.csv"
     with skill_path.open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
@@ -162,8 +177,86 @@ def export_demand(cfg: AppConfig, db: Database, out_dir: str | Path, cities: Cit
             s.role_rows += 1
     if s.skipped_unmapped_city:
         log.warning("demand_unmapped_cities", extra={"cities": s.skipped_unmapped_city})
-    log.info("demand_exported", extra={k: v for k, v in s.__dict__.items()})
+    log.info("demand_exported", extra={k: v for k, v in s.__dict__.items() if k != "role_totals"})
     return skill_path, role_path, s
+
+
+def seed_succeeded(envelope: dict) -> bool:
+    """True when a seed tool call really looked at job listings (see module docstring)."""
+    resp = envelope.get("response")
+    if isinstance(resp, str):
+        try:
+            resp = json.loads(resp)
+        except ValueError:
+            return False
+    if not isinstance(resp, dict) or resp.get("error"):
+        return False
+    meta = resp.get("metadata") if isinstance(resp.get("metadata"), dict) else {}
+    status = meta.get("statusCode")
+    if meta.get("error") or (isinstance(status, int) and status >= 400):
+        return False
+    if envelope.get("tool") == "firecrawl_scrape":
+        j = resp.get("json") if isinstance(resp.get("json"), dict) else {}
+        return bool(j.get("postings"))
+    results = resp.get("results") or resp.get("web") or resp.get("data")
+    if isinstance(results, dict):  # firecrawl_search: {"web": [...]} under data
+        results = results.get("web") or results.get("results")
+    return bool(results)
+
+
+def seeded_roles(db: Database, cities: CityIndex) -> set[tuple[str, str]]:
+    """(city_id, role_id) pairs with at least one successful seed file (condition (a))."""
+    out: set[tuple[str, str]] = set()
+    for body, city in db.con.execute("SELECT body, city FROM raw_responses WHERE source = ?", [SEED_SOURCE]).fetchall():
+        try:
+            env = json.loads(body)
+        except (TypeError, ValueError):
+            continue
+        role = env.get("role_hint")
+        cid = cities.city_id(env.get("city")) or cities.city_id(city)
+        if isinstance(role, str) and role and cid and seed_succeeded(env):
+            out.add((cid, role))
+    return out
+
+
+def seed_cities(db: Database, cities: CityIndex) -> set[str]:
+    out: set[str] = set()
+    for body, city in db.con.execute("SELECT body, city FROM raw_responses WHERE source = ?", [SEED_SOURCE]).fetchall():
+        try:
+            env = json.loads(body)
+        except (TypeError, ValueError):
+            continue
+        cid = cities.city_id(env.get("city")) or cities.city_id(city)
+        if cid and seed_succeeded(env):
+            out.add(cid)
+    return out
+
+
+def export_role_coverage(db: Database, out_dir: str | Path, cities: CityIndex, role_ids: list[str],
+                         demand: DemandSummary) -> tuple[Path, int]:
+    """Write role_coverage.csv. `demand` is the summary returned by export_demand (same run)."""
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    seeded = seeded_roles(db, cities)
+    data_cities = sorted({c for c, _ in demand.role_totals} | seed_cities(db, cities))
+    roles = list(dict.fromkeys(role_ids))
+    extra = sorted({r for _, r in demand.role_totals if r not in roles} | {r for _, r in seeded if r not in roles})
+    if extra:
+        log.warning("role_coverage_unknown_roles", extra={"roles": extra})
+    path = out / "role_coverage.csv"
+    n = 0
+    with path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(ROLE_COVERAGE_HEADER)
+        for cid in data_cities:
+            for role in roles:
+                found = demand.role_totals.get((cid, role), 0)
+                sampled = (cid, role) in seeded or found > 0
+                w.writerow([cid, role, int(sampled), found, demand.window_start or "", demand.window_end or ""])
+                n += 1
+    log.info("role_coverage_exported", extra={"path": str(path), "rows": n, "cities": data_cities,
+                                              "sampled": sum(1 for _ in seeded)})
+    return path, n
 
 
 def course_export_records(cfg: AppConfig, db: Database, only_tagged: bool = True) -> list[dict[str, Any]]:

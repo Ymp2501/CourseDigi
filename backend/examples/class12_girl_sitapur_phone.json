@@ -1,6 +1,6 @@
 {
   "persona": "class12_girl_sitapur_phone",
-  "about": "Class 12 pass young woman in Sitapur (small UP town), phone only, no money, Hindi, likes working with people, won't move",
+  "about": "Class 12 pass young woman in Sitapur (small UP town, ~90 km from Lucknow), phone only, no money, Hindi, likes working with people, open to jobs elsewhere in UP",
   "dataSource": "shared",
   "request": {
     "answers": {
@@ -13,7 +13,7 @@
       "english": "low",
       "device": "phone",
       "cityId": "sitapur",
-      "relocation": "city",
+      "relocation": "state",
       "hours": "5to10",
       "budget": "0",
       "interests": [
@@ -24,18 +24,18 @@
   "roadmap": {
     "roles": [
       {
-        "roleId": "tailor",
+        "roleId": "telecaller",
         "title": {
-          "hi": "टेलर (बुटीक / ख़ुद का काम)",
-          "en": "Tailor (boutique / self-employed)"
+          "hi": "टेलीकॉलर (सेल्स / सर्विस)",
+          "en": "Tele-caller (sales / service)"
         },
         "reason": {
-          "hi": "बुटीक और टेलरिंग शॉप टेलर रखते हैं; बहुत से लोग घर से ही ग्राहकों के कपड़े सिलते हैं। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Boutiques and tailoring shops hire tailors; many work from home for local customers. You already have 1 of the 3 skills it needs. Matches your interest in working with people."
+          "hi": "लोन, बीमा, कोचिंग और प्रॉपर्टी कंपनियाँ फ़ोन पर साफ़ हिंदी बोलने वाले टेलीकॉलर रखती हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Loan, insurance, education and real-estate firms hire tele-callers who speak clear Hindi on the phone. You already have 1 of the 4 skills it needs. Matches your interest in working with people."
         },
         "demand": {
-          "hi": "सीतापुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Sitapur: no job data collected yet"
+          "hi": "उत्तर प्रदेश: पिछले 60 दिनों में 25 नौकरियाँ",
+          "en": "Uttar Pradesh: 25 job posts in the last 60 days"
         },
         "fit": "good"
       },
@@ -50,8 +50,40 @@
           "en": "Security agencies supply guards to societies, banks, malls and factories; PSARA training is required. You already have 1 of the 4 skills it needs. Matches your interest in working with people."
         },
         "demand": {
-          "hi": "सीतापुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Sitapur: no job data collected yet"
+          "hi": "उत्तर प्रदेश: पिछले 60 दिनों में सिर्फ़ 8 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+          "en": "Uttar Pradesh: only 8 job posts in the last 60 days - not enough data to be sure"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "field_sales_executive",
+        "title": {
+          "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव",
+          "en": "Field sales executive"
+        },
+        "reason": {
+          "hi": "FMCG, टेलीकॉम और फ़िनटेक कंपनियाँ दुकानों/ग्राहकों के पास जाकर बिक्री बढ़ाने वाला फ़ील्ड स्टाफ़ रखती हैं। इसके लिए ज़रूरी 5 में से 1 हुनर आपके पास पहले से हैं। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "FMCG, telecom and fintech firms hire field staff to visit shops and customers and grow sales. You already have 1 of the 5 skills it needs. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "उत्तर प्रदेश: पिछले 60 दिनों में 19 नौकरियाँ",
+          "en": "Uttar Pradesh: 19 job posts in the last 60 days"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "tailor",
+        "title": {
+          "hi": "टेलर (बुटीक / ख़ुद का काम)",
+          "en": "Tailor (boutique / self-employed)"
+        },
+        "reason": {
+          "hi": "बुटीक और टेलरिंग शॉप टेलर रखते हैं; बहुत से लोग घर से ही ग्राहकों के कपड़े सिलते हैं। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Boutiques and tailoring shops hire tailors; many work from home for local customers. You already have 1 of the 3 skills it needs. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "उत्तर प्रदेश: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Uttar Pradesh: we haven't collected job posts for this role yet"
         },
         "fit": "good"
       },
@@ -66,8 +98,8 @@
           "en": "Parents and coaching centres pay tutors to teach school subjects and clear doubts. You will learn all 3 skills it needs on this path. Matches your interest in working with people."
         },
         "demand": {
-          "hi": "सीतापुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Sitapur: no job data collected yet"
+          "hi": "उत्तर प्रदेश: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Uttar Pradesh: we haven't collected job posts for this role yet"
         },
         "fit": "good"
       },
@@ -82,8 +114,8 @@
           "en": "Insurance companies and brokers hire licensed advisors to explain and sell life, health and motor insurance. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
         },
         "demand": {
-          "hi": "सीतापुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Sitapur: no job data collected yet"
+          "hi": "उत्तर प्रदेश: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Uttar Pradesh: we haven't collected job posts for this role yet"
         },
         "fit": "good"
       },
@@ -98,79 +130,40 @@
           "en": "Showrooms, malls and brand stores hire staff to help customers choose and buy products. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
         },
         "demand": {
-          "hi": "सीतापुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Sitapur: no job data collected yet"
+          "hi": "उत्तर प्रदेश: पिछले 60 दिनों में सिर्फ़ 2 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+          "en": "Uttar Pradesh: only 2 job posts in the last 60 days - not enough data to be sure"
         },
         "fit": "good"
       },
       {
-        "roleId": "preschool_teacher",
+        "roleId": "loan_sales_officer",
         "title": {
-          "hi": "प्री-स्कूल / नर्सरी टीचर, ECCE कार्यकर्ता",
-          "en": "Pre-school / nursery teacher, ECCE worker"
+          "hi": "लोन / माइक्रोफ़ाइनेंस फ़ील्ड ऑफ़िसर",
+          "en": "Loan / microfinance field officer"
         },
         "reason": {
-          "hi": "प्ले स्कूल, क्रेच और NGO/ECCE सेंटर छोटे बच्चों की शिक्षा में ट्रेन्ड स्टाफ़ रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Play schools, crèches and NGO/ECCE centres hire caring staff trained in early-childhood education. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
+          "hi": "NBFC और माइक्रोफ़ाइनेंस कंपनियाँ लोन दिलाने और किस्त वसूलने वाले फ़ील्ड ऑफ़िसर रखती हैं। इसके लिए ज़रूरी 5 में से 1 हुनर आपके पास पहले से हैं। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "NBFCs and microfinance firms hire field officers to source loans and collect repayments. You already have 1 of the 5 skills it needs. Matches your interest in working with people."
         },
         "demand": {
-          "hi": "सीतापुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Sitapur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "telecaller",
-        "title": {
-          "hi": "टेलीकॉलर (सेल्स / सर्विस)",
-          "en": "Tele-caller (sales / service)"
-        },
-        "reason": {
-          "hi": "लोन, बीमा, कोचिंग और प्रॉपर्टी कंपनियाँ फ़ोन पर साफ़ हिंदी बोलने वाले टेलीकॉलर रखती हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Loan, insurance, education and real-estate firms hire tele-callers who speak clear Hindi on the phone. You already have 1 of the 4 skills it needs. Matches your interest in working with people."
-        },
-        "demand": {
-          "hi": "सीतापुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Sitapur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "mobile_repair_technician",
-        "title": {
-          "hi": "मोबाइल फ़ोन रिपेयर टेक्नीशियन",
-          "en": "Mobile phone repair technician"
-        },
-        "reason": {
-          "hi": "मोबाइल दुकानें और कंपनी के सर्विस सेंटर टेक्नीशियन रखते हैं; कई बाद में अपनी दुकान खोलते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Mobile shops and brand service centres hire technicians; many later open their own shop. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
-        },
-        "demand": {
-          "hi": "सीतापुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Sitapur: no job data collected yet"
+          "hi": "उत्तर प्रदेश: पिछले 60 दिनों में सिर्फ़ 3 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+          "en": "Uttar Pradesh: only 3 job posts in the last 60 days - not enough data to be sure"
         },
         "fit": "good"
       }
     ],
-    "selectedRoleId": "tailor",
+    "selectedRoleId": "telecaller",
     "gap": {
       "have": [
         {
-          "id": "tailoring",
+          "id": "hindi_communication",
           "name": {
-            "hi": "सिलाई (नाप, कटिंग, सिलना)",
-            "en": "Tailoring (measurement, cutting, stitching)"
+            "hi": "साफ़ हिंदी बोलना और लिखना",
+            "en": "Clear spoken and written Hindi"
           }
         }
       ],
       "need": [
-        {
-          "id": "pattern_making",
-          "name": {
-            "hi": "पैटर्न बनाना और कपड़ों का डिज़ाइन",
-            "en": "Pattern making and garment design"
-          }
-        },
         {
           "id": "workplace_communication",
           "name": {
@@ -179,10 +172,31 @@
           }
         },
         {
+          "id": "telecalling",
+          "name": {
+            "hi": "टेलीकॉलिंग (कॉल करना और सुनना)",
+            "en": "Tele-calling (inbound / outbound calls)"
+          }
+        },
+        {
           "id": "customer_handling",
           "name": {
             "hi": "ग्राहकों से बात करना और मदद करना",
             "en": "Talking to and helping customers"
+          }
+        },
+        {
+          "id": "telephone_etiquette",
+          "name": {
+            "hi": "फ़ोन पर बात करने का सलीका",
+            "en": "Phone manners (greeting, hold, transfer, follow-up)"
+          }
+        },
+        {
+          "id": "english_basic",
+          "name": {
+            "hi": "थोड़ी अंग्रेज़ी (आसान अंग्रेज़ी पढ़ना-समझना)",
+            "en": "Basic English (read and understand simple English)"
           }
         }
       ]
@@ -190,35 +204,70 @@
     "steps": [
       {
         "course": {
-          "id": "usha_silai_school",
+          "id": "duolingo_english_for_hindi",
           "title": {
-            "hi": "उषा सिलाई स्कूल – सिलाई ट्रेनिंग (गाँव/मोहल्ले के स्कूल)",
-            "en": "Usha Silai School – tailoring training (community schools)"
+            "hi": "हिंदी बोलने वालों के लिए अंग्रेज़ी (ऐप)",
+            "en": "English for Hindi speakers (app)"
           },
-          "provider": "Usha International (CSR)",
-          "url": "https://ushasilaischool.com/",
+          "provider": "Duolingo",
+          "url": "https://www.duolingo.com/courses/hi",
           "costInr": 0,
           "totalHours": 60,
           "languages": [
-            "hi"
+            "hi",
+            "en"
           ],
           "device": "phone",
           "credential": {
-            "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
-            "en": "Certificate of completion"
+            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
+            "en": "No certificate (learning only)"
           },
-          "recognition": "industry",
+          "recognition": "completion",
           "prerequisites": [],
           "skills": [
-            "pattern_making",
-            "tailoring"
-          ],
-          "costNote": {
-            "hi": "टीचर की ट्रेनिंग मुफ़्त; मोहल्ले के उषा सिलाई स्कूल सीखने वालों से छोटी फ़ीस ले सकते हैं",
-            "en": "Teacher training is free; local Usha Silai Schools may charge a small fee to learners"
-          }
+            "english_basic",
+            "spoken_english"
+          ]
         },
         "weeks": 9,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "pmkvy_crm_domestic_voice",
+          "title": {
+            "hi": "कस्टमर केयर एग्ज़ीक्यूटिव – डोमेस्टिक वॉइस (CRM) (स्किल इंडिया जॉब-रोल कोर्स)",
+            "en": "Customer care executive – domestic voice (CRM) (Skill India job-role course)"
+          },
+          "provider": "Skill India / NSDC (PMKVY training centres)",
+          "url": "https://www.skillindiadigital.gov.in/courses#pmkvy_crm_domestic_voice",
+          "costInr": 0,
+          "totalHours": 300,
+          "languages": [
+            "hi",
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट",
+            "en": "Skill India (Sector Skill Council) NSQF certificate after assessment"
+          },
+          "recognition": "government",
+          "prerequisites": [],
+          "skills": [
+            "computer_basics",
+            "crm_basics",
+            "customer_handling",
+            "hindi_communication",
+            "telecalling",
+            "telephone_etiquette"
+          ],
+          "costNote": {
+            "hi": "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं",
+            "en": "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist"
+          }
+        },
+        "weeks": 43,
         "after": []
       },
       {
@@ -254,53 +303,19 @@
         },
         "weeks": 1,
         "after": []
-      },
-      {
-        "course": {
-          "id": "web_sidh_retail_sales_specialist_cashier_hi",
-          "title": {
-            "hi": "रिटेल सेल्स स्पेशलिस्ट कम कैशियर (हिंदी)",
-            "en": "Retail Sales Specialist cum Cashier (Hindi)"
-          },
-          "provider": "Skill India Digital Hub (RASCI-GIZ)",
-          "url": "https://www.skillindiadigital.gov.in/courses/detail/1f5bf8db-924f-43cb-bb80-9f652d812627",
-          "costInr": 0,
-          "totalHours": 8.8,
-          "languages": [
-            "hi"
-          ],
-          "device": "phone",
-          "credential": {
-            "hi": "भागीदारी प्रमाणपत्र (स्किल इंडिया डिजिटल हब)",
-            "en": "Certificate of Participation (Skill India Digital Hub)"
-          },
-          "recognition": "government",
-          "prerequisites": [],
-          "skills": [
-            "customer_handling",
-            "pos_billing",
-            "retail_store_ops"
-          ],
-          "costNote": {
-            "hi": "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)",
-            "en": "Free on Skill India Digital Hub (free registration)"
-          }
-        },
-        "weeks": 2,
-        "after": []
       }
     ],
-    "totalWeeks": 12,
+    "totalWeeks": 53,
     "totalCostInr": 0,
     "weeklyHours": 7,
     "notes": [
       {
-        "hi": "सीतापुर के लिए अभी नौकरियों का डेटा नहीं है, इसलिए नौकरियाँ सिर्फ़ आपके जवाबों के आधार पर दिखाई गई हैं।",
-        "en": "We don't have job-post data for Sitapur yet, so jobs are ranked on your answers only."
+        "hi": "आप दूसरी जगह जाने को तैयार हैं, इसलिए नौकरियों की गिनती में उत्तर प्रदेश भी शामिल है।",
+        "en": "You are willing to move, so job numbers include Uttar Pradesh."
       },
       {
-        "hi": "उषा सिलाई स्कूल – सिलाई ट्रेनिंग (गाँव/मोहल्ले के स्कूल) की कक्षाएँ पास के ट्रेनिंग सेंटर में होती हैं - अपने ज़िले में उपलब्धता पता कर लें।",
-        "en": "Classes for Usha Silai School – tailoring training (community schools) are held at a nearby training centre - check availability in your district."
+        "hi": "कस्टमर केयर एग्ज़ीक्यूटिव – डोमेस्टिक वॉइस (CRM) (स्किल इंडिया जॉब-रोल कोर्स) की कक्षाएँ पास के ट्रेनिंग सेंटर में होती हैं - अपने ज़िले में उपलब्धता पता कर लें।",
+        "en": "Classes for Customer care executive – domestic voice (CRM) (Skill India job-role course) are held at a nearby training centre - check availability in your district."
       },
       {
         "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",

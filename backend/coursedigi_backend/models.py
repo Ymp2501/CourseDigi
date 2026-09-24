@@ -257,6 +257,21 @@ class RoleDemand(Base):
     window_end: Mapped[dt.date] = mapped_column(Date)
 
 
+class RoleCoverage(Base):
+    """Which roles the scraper actually looked for in each city (exports/role_coverage.csv).
+    sampled = False means "never searched": its absence from role_demand is unknown, not zero."""
+
+    __tablename__ = "role_coverage"
+    __table_args__ = _args(Index("ix_role_coverage_role", "role_id"))
+
+    city_id: Mapped[str] = mapped_column(ID, ForeignKey("cities.id", ondelete="CASCADE"), primary_key=True)
+    role_id: Mapped[str] = mapped_column(ID, ForeignKey("roles.id", ondelete="CASCADE"), primary_key=True)
+    sampled: Mapped[bool] = mapped_column(Boolean)
+    postings_found: Mapped[int] = mapped_column(Integer, default=0)
+    window_start: Mapped[Optional[dt.date]] = mapped_column(Date, nullable=True)
+    window_end: Mapped[Optional[dt.date]] = mapped_column(Date, nullable=True)
+
+
 class DataLoad(Base):
     """Audit row for every file a loader reads. The recommender cache keys on max(id)."""
 

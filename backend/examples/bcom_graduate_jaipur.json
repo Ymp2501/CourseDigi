@@ -24,22 +24,6 @@
   "roadmap": {
     "roles": [
       {
-        "roleId": "accounts_assistant",
-        "title": {
-          "hi": "अकाउंट्स असिस्टेंट (टैली और GST)",
-          "en": "Accounts assistant (Tally & GST)"
-        },
-        "reason": {
-          "hi": "CA फ़र्म, व्यापारी और छोटी फ़ैक्टरियाँ टैली और GST जानने वाले अकाउंटेंट रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
-          "en": "CA firms, traders and small factories hire accountants who know Tally and GST. You already have 1 of the 4 skills it needs. It uses your commerce degree. Matches your interest in numbers and accounts."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
         "roleId": "back_office_executive",
         "title": {
           "hi": "बैक ऑफ़िस एग्ज़ीक्यूटिव",
@@ -50,8 +34,24 @@
           "en": "Companies need back-office staff to maintain records, prepare documents and coordinate by email. You already have 1 of the 5 skills it needs. It uses your commerce degree. Matches your interest in numbers and accounts."
         },
         "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
+          "hi": "जयपुर: पिछले 60 दिनों में 21 नौकरियाँ",
+          "en": "Jaipur: 21 job posts in the last 60 days"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "accounts_assistant",
+        "title": {
+          "hi": "अकाउंट्स असिस्टेंट (टैली और GST)",
+          "en": "Accounts assistant (Tally & GST)"
+        },
+        "reason": {
+          "hi": "CA फ़र्म, व्यापारी और छोटी फ़ैक्टरियाँ टैली और GST जानने वाले अकाउंटेंट रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "CA firms, traders and small factories hire accountants who know Tally and GST. You already have 1 of the 4 skills it needs. It uses your commerce degree. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: पिछले 60 दिनों में सिर्फ़ 6 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+          "en": "Jaipur: only 6 job posts in the last 60 days - not enough data to be sure"
         },
         "fit": "good"
       },
@@ -66,8 +66,8 @@
           "en": "Agencies and businesses hire graduates to run SEO, Google/Meta ads and track results. You will learn all 4 skills it needs on this path. It uses your commerce degree. Matches your interest in numbers and accounts."
         },
         "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
+          "hi": "जयपुर: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Jaipur: we haven't collected job posts for this role yet"
         },
         "fit": "good"
       },
@@ -82,24 +82,8 @@
           "en": "NBFCs and microfinance firms hire field officers to source loans and collect repayments. You already have 1 of the 5 skills it needs. It uses your commerce degree. Matches your interest in numbers and accounts."
         },
         "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "mis_executive",
-        "title": {
-          "hi": "MIS एग्ज़ीक्यूटिव",
-          "en": "MIS executive"
-        },
-        "reason": {
-          "hi": "कंपनियों को मैनेजरों के लिए रोज़ की एक्सेल रिपोर्ट और डैशबोर्ड बनाने वाले लोग चाहिए। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
-          "en": "Companies need staff who can build daily Excel reports and dashboards for managers. You will learn all 4 skills it needs on this path. It uses your commerce degree. Matches your interest in numbers and accounts."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
+          "hi": "जयपुर: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Jaipur: we haven't collected job posts for this role yet"
         },
         "fit": "good"
       },
@@ -114,8 +98,40 @@
           "en": "Banks and CSC centres need business correspondents to open accounts, do KYC and cash transactions in their area. You will learn all 4 skills it needs on this path. It uses your commerce degree. Matches your interest in numbers and accounts."
         },
         "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
+          "hi": "जयपुर: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Jaipur: we haven't collected job posts for this role yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "mis_executive",
+        "title": {
+          "hi": "MIS एग्ज़ीक्यूटिव",
+          "en": "MIS executive"
+        },
+        "reason": {
+          "hi": "कंपनियों को मैनेजरों के लिए रोज़ की एक्सेल रिपोर्ट और डैशबोर्ड बनाने वाले लोग चाहिए। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Companies need staff who can build daily Excel reports and dashboards for managers. You will learn all 4 skills it needs on this path. It uses your commerce degree. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: पिछले 60 दिनों में सिर्फ़ 3 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+          "en": "Jaipur: only 3 job posts in the last 60 days - not enough data to be sure"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "data_entry_operator",
+        "title": {
+          "hi": "डाटा एंट्री ऑपरेटर",
+          "en": "Data entry operator"
+        },
+        "reason": {
+          "hi": "शहर के लगभग हर ऑफ़िस, अस्पताल और दुकान को कंप्यूटर में सही-सही रिकॉर्ड चढ़ाने वाले लोग चाहिए। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Almost every office, hospital and shop in the city needs people to type records into computers accurately. You already have 1 of the 4 skills it needs. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: पिछले 60 दिनों में 16 नौकरियाँ",
+          "en": "Jaipur: 16 job posts in the last 60 days"
         },
         "fit": "good"
       },
@@ -130,66 +146,85 @@
           "en": "Placement agencies and companies hire graduates to source, screen and schedule job candidates. You will learn all 4 skills it needs on this path. It uses your commerce degree."
         },
         "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "insurance_advisor",
-        "title": {
-          "hi": "बीमा सलाहकार (इंश्योरेंस सेल्स)",
-          "en": "Insurance sales advisor"
-        },
-        "reason": {
-          "hi": "बीमा कंपनियाँ लाइसेंस वाले सलाहकार रखती हैं जो जीवन, हेल्थ और गाड़ी का बीमा समझाकर बेचें। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी।",
-          "en": "Insurance companies and brokers hire licensed advisors to explain and sell life, health and motor insurance. You will learn all 4 skills it needs on this path. It uses your commerce degree."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
+          "hi": "जयपुर: पिछले 60 दिनों में सिर्फ़ 4 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+          "en": "Jaipur: only 4 job posts in the last 60 days - not enough data to be sure"
         },
         "fit": "good"
       }
     ],
-    "selectedRoleId": "accounts_assistant",
+    "selectedRoleId": "back_office_executive",
     "gap": {
       "have": [
-        {
-          "id": "accounting_basics",
-          "name": {
-            "hi": "हिसाब-किताब (अकाउंटिंग) की बुनियादी बातें",
-            "en": "Accounting and bookkeeping basics"
-          }
-        },
         {
           "id": "computer_basics",
           "name": {
             "hi": "कंप्यूटर चलाना (माउस, कीबोर्ड, फ़ाइलें)",
             "en": "Using a computer (mouse, keyboard, files)"
           }
+        },
+        {
+          "id": "internet_email",
+          "name": {
+            "hi": "इंटरनेट और ईमेल",
+            "en": "Internet and email"
+          }
+        },
+        {
+          "id": "english_basic",
+          "name": {
+            "hi": "थोड़ी अंग्रेज़ी (आसान अंग्रेज़ी पढ़ना-समझना)",
+            "en": "Basic English (read and understand simple English)"
+          }
         }
       ],
       "need": [
-        {
-          "id": "tally_prime",
-          "name": {
-            "hi": "टैली प्राइम (वाउचर, लेजर, रिपोर्ट)",
-            "en": "Tally Prime (vouchers, ledgers, reports)"
-          }
-        },
-        {
-          "id": "gst_basics",
-          "name": {
-            "hi": "GST की बुनियादी बातें (बिल, रिटर्न, ई-वे बिल)",
-            "en": "GST basics (invoices, returns, e-way bill)"
-          }
-        },
         {
           "id": "excel_basic",
           "name": {
             "hi": "बेसिक एक्सेल / स्प्रेडशीट",
             "en": "Basic Excel / spreadsheets"
+          }
+        },
+        {
+          "id": "ms_word",
+          "name": {
+            "hi": "MS Word (पत्र, डॉक्यूमेंट बनाना)",
+            "en": "MS Word (letters, documents)"
+          }
+        },
+        {
+          "id": "records_management",
+          "name": {
+            "hi": "फ़ाइलिंग और रिकॉर्ड रखना",
+            "en": "Filing and record keeping (paper and digital)"
+          }
+        },
+        {
+          "id": "english_writing",
+          "name": {
+            "hi": "अंग्रेज़ी में लिखना (ईमेल, मैसेज, रिपोर्ट)",
+            "en": "Writing English (emails, messages, reports)"
+          }
+        },
+        {
+          "id": "email_etiquette",
+          "name": {
+            "hi": "ऑफ़िस वाले ईमेल सही तरीके से लिखना",
+            "en": "Writing proper work emails"
+          }
+        },
+        {
+          "id": "typing_english",
+          "name": {
+            "hi": "अंग्रेज़ी टाइपिंग",
+            "en": "English typing"
+          }
+        },
+        {
+          "id": "data_entry",
+          "name": {
+            "hi": "तेज़ और सही डाटा एंट्री",
+            "en": "Fast and accurate data entry"
           }
         }
       ]
@@ -197,66 +232,94 @@
     "steps": [
       {
         "course": {
-          "id": "web_sidh_computer_basics_accounting",
+          "id": "bharatskills_copa_content",
           "title": {
-            "hi": "कंप्यूटर बेसिक्स और अकाउंटिंग सर्टिफिकेट कोर्स",
-            "en": "Certificate Course in Computer Basics and Accounting"
+            "hi": "COPA ट्रेड की ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)",
+            "en": "COPA trade e-books, videos and mock tests (free)"
           },
-          "provider": "Skill India Digital Hub (Reliance Foundation Skilling Academy)",
-          "url": "https://www.skillindiadigital.gov.in/courses/detail/45623c0c-f741-4099-926c-8be044dcd16c",
+          "provider": "Bharat Skills (DGT)",
+          "url": "https://bharatskills.gov.in/#bharatskills_copa_content",
           "costInr": 0,
-          "totalHours": 90,
+          "totalHours": 100,
           "languages": [
+            "hi",
             "en"
           ],
-          "device": "computer",
+          "device": "phone",
           "credential": {
-            "hi": "कोर्स पूरा करने का प्रमाणपत्र (स्किल इंडिया डिजिटल हब)",
-            "en": "Certificate of Completion (Skill India Digital Hub)"
+            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
+            "en": "No certificate (learning only)"
           },
           "recognition": "government",
           "prerequisites": [],
           "skills": [
-            "accounting_basics",
             "computer_basics",
             "excel_basic",
+            "internet_email",
             "ms_word"
-          ],
-          "costNote": {
-            "hi": "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)",
-            "en": "Free on Skill India Digital Hub (free registration)"
-          }
+          ]
         },
-        "weeks": 7,
+        "weeks": 8,
         "after": []
       },
       {
         "course": {
-          "id": "gl_excel_beginners",
+          "id": "infosys_springboard",
           "title": {
-            "hi": "शुरुआती लोगों के लिए एक्सेल",
-            "en": "Excel for Beginners"
+            "hi": "इन्फ़ोसिस स्प्रिंगबोर्ड — बिज़नेस कम्युनिकेशन और डिजिटल कोर्स",
+            "en": "Infosys Springboard — business communication & digital courses"
           },
-          "provider": "Great Learning Academy",
-          "url": "https://www.mygreatlearning.com/academy/learn-for-free/courses/excel-for-beginners",
+          "provider": "Infosys Springboard",
+          "url": "https://www.infosys.com/about/springboard.html",
           "costInr": 0,
-          "totalHours": 6.8,
+          "totalHours": 20,
+          "languages": [
+            "hi",
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "कंपनी का सर्टिफ़िकेट / डिजिटल बैज",
+            "en": "Company certificate / digital badge"
+          },
+          "recognition": "industry",
+          "prerequisites": [],
+          "skills": [
+            "email_etiquette",
+            "english_writing",
+            "workplace_communication"
+          ]
+        },
+        "weeks": 2,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "web_alison_basics_touch_typing",
+          "title": {
+            "hi": "टच टाइपिंग की बुनियादी बातें",
+            "en": "Basics of Touch Typing"
+          },
+          "provider": "Alison (publisher: Apex Learning)",
+          "url": "https://alison.com/course/basics-of-touch-typing",
+          "costInr": 0,
+          "totalHours": 2.2,
           "languages": [
             "en"
           ],
           "device": "computer",
           "credential": {
-            "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
-            "en": "Certificate of completion"
+            "hi": "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स; डाउनलोड पेड)",
+            "en": "Alison certificate (CPD-accredited course; paid download)"
           },
           "recognition": "completion",
           "prerequisites": [],
           "skills": [
-            "excel_basic"
+            "typing_english"
           ],
           "costNote": {
-            "hi": "कोर्स मुफ़्त; सर्टिफ़िकेट के लिए फ़ीस लगती है",
-            "en": "Course content free; the certificate needs a fee"
+            "hi": "एलिसन पर सीखना मुफ़्त (विज्ञापन के साथ); सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)",
+            "en": "Free to learn on Alison (ad-supported); certificate/diploma download is paid (price varies)"
           }
         },
         "weeks": 1,
@@ -264,50 +327,113 @@
       },
       {
         "course": {
-          "id": "learnvern_tally_prime_hindi",
+          "id": "web_alison_intro_office_admin_management",
           "title": {
-            "hi": "टैली प्राइम कोर्स हिंदी में (GST के साथ)",
-            "en": "Tally Prime course in Hindi (with GST)"
+            "hi": "ऑफ़िस और प्रशासनिक प्रबंधन का परिचय",
+            "en": "Introduction to Office and Administrative Management"
           },
-          "provider": "LearnVern",
-          "url": "https://www.learnvern.com/course/tally-prime-tutorial",
+          "provider": "Alison (publisher: One Education)",
+          "url": "https://alison.com/course/introduction-to-office-and-administrative-management",
           "costInr": 0,
-          "totalHours": 20,
+          "totalHours": 2.2,
           "languages": [
-            "hi"
+            "en"
           ],
-          "device": "computer",
+          "device": "phone",
           "credential": {
-            "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
-            "en": "Certificate of completion"
+            "hi": "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स; डाउनलोड पेड)",
+            "en": "Alison certificate (CPD-accredited course; paid download)"
           },
           "recognition": "completion",
           "prerequisites": [],
           "skills": [
-            "accounting_basics",
-            "gst_basics",
-            "tally_prime"
+            "office_admin",
+            "records_management"
           ],
           "costNote": {
-            "hi": "कोर्स मुफ़्त; NSDC/स्किल इंडिया सर्टिफ़िकेट लगभग ₹1,249 (वैकल्पिक)",
-            "en": "Free course; optional NSDC/Skill India certificate about ₹1,249"
+            "hi": "एलिसन पर सीखना मुफ़्त (विज्ञापन के साथ); सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)",
+            "en": "Free to learn on Alison (ad-supported); certificate/diploma download is paid (price varies)"
           }
         },
-        "weeks": 2,
+        "weeks": 1,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "web_coursera_ibm_excel_basics_data_analysis",
+          "title": {
+            "hi": "डेटा एनालिसिस के लिए एक्सेल बेसिक्स (IBM)",
+            "en": "Excel Basics for Data Analysis (IBM)"
+          },
+          "provider": "Coursera (IBM)",
+          "url": "https://www.coursera.org/learn/excel-basics-data-analysis-ibm",
+          "costInr": 0,
+          "totalHours": 10,
+          "languages": [
+            "en"
+          ],
+          "device": "computer",
+          "credential": {
+            "hi": "IBM का Coursera सर्टिफिकेट (पेड)",
+            "en": "Shareable Coursera certificate from IBM (paid)"
+          },
+          "recognition": "industry",
+          "prerequisites": [],
+          "skills": [
+            "data_analysis",
+            "data_entry",
+            "excel_basic"
+          ],
+          "costNote": {
+            "hi": "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड",
+            "en": "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid"
+          }
+        },
+        "weeks": 1,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "web_mslearn_intro_office_home_business_2024",
+          "title": {
+            "hi": "ऑफ़िस होम एंड बिज़नेस 2024 का परिचय",
+            "en": "Introduction to Office Home & Business 2024"
+          },
+          "provider": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/training/modules/introduction-to-office-home-and-business-2024/",
+          "costInr": 0,
+          "totalHours": 0.3,
+          "languages": [
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "माइक्रोसॉफ्ट लर्न प्रोफ़ाइल पर ट्रॉफी/बैज (औपचारिक सर्टिफिकेट नहीं)",
+            "en": "Microsoft Learn trophy/badge on your profile (no formal certificate)"
+          },
+          "recognition": "industry",
+          "prerequisites": [],
+          "skills": [
+            "excel_basic",
+            "ms_powerpoint",
+            "ms_word"
+          ],
+          "costNote": {
+            "hi": "माइक्रोसॉफ्ट लर्न पर मुफ़्त (प्रगति सेव करने के लिए मुफ़्त माइक्रोसॉफ्ट अकाउंट)",
+            "en": "Free on Microsoft Learn (free Microsoft account needed to track progress)"
+          }
+        },
+        "weeks": 1,
         "after": []
       }
     ],
-    "totalWeeks": 10,
+    "totalWeeks": 14,
     "totalCostInr": 0,
     "weeklyHours": 14,
     "notes": [
       {
-        "hi": "जयपुर के लिए अभी नौकरियों का डेटा नहीं है, इसलिए नौकरियाँ सिर्फ़ आपके जवाबों के आधार पर दिखाई गई हैं।",
-        "en": "We don't have job-post data for Jaipur yet, so jobs are ranked on your answers only."
-      },
-      {
-        "hi": "इस नौकरी के लिए कंपनियाँ आम तौर पर लगभग 40 घंटे की ट्रेनिंग चाहती हैं, इसलिए गहराई से सीखने के लिए कंप्यूटर बेसिक्स और अकाउंटिंग सर्टिफिकेट कोर्स भी जोड़ा है।",
-        "en": "Employers usually expect about 40 hours of training for this job, so we added Certificate Course in Computer Basics and Accounting to go deeper."
+        "hi": "इस नौकरी के लिए कंपनियाँ आम तौर पर लगभग 40 घंटे की ट्रेनिंग चाहती हैं, इसलिए गहराई से सीखने के लिए COPA ट्रेड की ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त) भी जोड़ा है।",
+        "en": "Employers usually expect about 40 hours of training for this job, so we added COPA trade e-books, videos and mock tests (free) to go deeper."
       },
       {
         "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",

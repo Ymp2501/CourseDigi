@@ -10,7 +10,9 @@ import yaml
 from typer.testing import CliRunner
 
 from coursedigi_scraper.cli import app
-from coursedigi_scraper.contract_exports import (COURSE_KEYS, CityIndex, course_export_records, export_demand)
+from coursedigi_scraper.contract_exports import (COURSE_KEYS, CityIndex, course_export_records, export_demand,
+                                                 export_role_coverage, seed_succeeded)
+from coursedigi_scraper.firecrawl_seed import seed_to_raw
 from coursedigi_scraper.courses.pipeline import RAW_TABLE, parse_courses
 from coursedigi_scraper.db import Database
 from coursedigi_scraper.models import JobPosting
@@ -221,6 +223,12 @@ def test_end_to_end_offline_smoke(tcfg, tmp_path):
         assert re.match(r"^\d{4}-\d{2}-\d{2}$", r["window_start"]) and r["window_start"] <= r["window_end"]
     for r in role_rows:
         assert r["city_id"] in city_ids and r["role_id"] in role_ids
+    cov = read_csv(exports / "role_coverage.csv")
+    assert "role_coverage.csv" in out
+    assert {r["role_id"] for r in cov} == set(role_ids)
+    cov_by = {(r["city_id"], r["role_id"]): r for r in cov}
+    for (cid, rid), total in totals.items():  # every role with postings is sampled, with the same count
+        assert cov_by[(cid, rid)]["sampled"] == "1" and int(cov_by[(cid, rid)]["postings_found"]) == total
 
     lines = (exports / "courses.jsonl").read_text(encoding="utf-8").splitlines()
     records = [json.loads(line) for line in lines]
@@ -245,3 +253,61 @@ def test_tag_without_taxonomy_fails_cleanly(tcfg, tmp_path):
     cfg_path.write_text(yaml.safe_dump(data), encoding="utf-8")
     res = CliRunner().invoke(app, ["--config", str(cfg_path), "tag"])
     assert res.exit_code == 1 and "taxonomy not found" in res.output
+
+
+
+def seed(city, role, tool="firecrawl_scrape", postings=1, status=200, error=None, n=0):
+    if tool == "firecrawl_scrape":
+        resp = {"json": {"postings": [{"title": "x"}] * postings}, "metadata": {"statusCode": status}}
+    else:
+        resp = {"results": [{"url": "https://x"}] * postings}
+    if error:
+        resp = {"error": error}
+    return {"format": "coursedigi.firecrawl_jobs.v1", "tool": tool, "fetched_at": "2026-09-24T08:00:00Z", "city": city,
+            "role_hint": role, "query": f"q{n}", "page_url": f"https://jobs.example/{city}/{role}/{n}", "response": resp}
+
+
+def test_seed_succeeded_rules():
+    assert seed_succeeded(seed("jaipur", "it_helpdesk"))
+    assert not seed_succeeded(seed("jaipur", "it_helpdesk", postings=0))  # blank page / nothing extracted
+    assert not seed_succeeded(seed("jaipur", "it_helpdesk", status=404))
+    assert not seed_succeeded(seed("jaipur", "it_helpdesk", error="Tool 'firecrawl_scrape' execution failed"))
+    assert not seed_succeeded(seed("jaipur", "it_helpdesk", error={"code": -32000, "message": "rate limit"}))
+    assert seed_succeeded(seed("jaipur", None, tool="parallel_web_search"))
+    assert not seed_succeeded(seed("jaipur", None, tool="parallel_web_search", postings=0))
+    fc_search = seed("jaipur", None, tool="firecrawl_search")
+    fc_search["response"] = {"web": [{"url": "https://x"}], "creditsUsed": 2}
+    assert seed_succeeded(fc_search)
+
+
+def test_role_coverage(tcfg, demand_db, tmp_path):
+    cities = CityIndex.load(REFERENCE_DIR / "cities.json")
+    for i, env in enumerate([
+        seed("jaipur", "it_helpdesk", n=1),                       # searched, nothing tagged it_helpdesk -> sampled, 0
+        seed("jaipur", "qa_tester", error="execution failed", n=2),  # failed call -> NOT sampled
+        seed("lucknow", "accounts_assistant", postings=0, n=3),   # blank page -> NOT sampled
+        seed("Lucknow", "qa_tester", n=4),                        # config city name also maps
+    ]):
+        demand_db.insert_raw(seed_to_raw(tcfg, env, f"s{i}.json"))
+    _, _, d = export_demand(tcfg, demand_db, tmp_path, cities)
+    role_ids = [r.id for r in load_taxonomy(TAXONOMY_DIR).roles]
+    path, n = export_role_coverage(demand_db, tmp_path, cities, role_ids, d)
+    rows = read_csv(path)
+    assert list(rows[0]) == ["city_id", "role_id", "sampled", "postings_found", "window_start", "window_end"]
+    assert n == len(rows) == 2 * len(role_ids)  # jaipur + lucknow x every role
+    got = {(r["city_id"], r["role_id"]): (r["sampled"], r["postings_found"]) for r in rows}
+    assert got[("jaipur", "data_entry_operator")] == ("1", "2")        # (b) postings assigned
+    assert got[("lucknow", "customer_support_executive")] == ("1", "1")
+    assert got[("jaipur", "it_helpdesk")] == ("1", "0")                # (a) seed, found nothing
+    assert got[("jaipur", "qa_tester")] == ("0", "0")                  # failed seed
+    assert got[("lucknow", "accounts_assistant")] == ("0", "0")        # blank page
+    assert got[("lucknow", "qa_tester")] == ("1", "0")
+    assert got[("jaipur", "accounts_assistant")] == ("0", "0")         # never searched
+    assert {(r["window_start"], r["window_end"]) for r in rows} == {("2026-08-01", "2026-09-24")}
+
+
+def test_role_coverage_no_data(tcfg, db, tmp_path):
+    cities = CityIndex.load(REFERENCE_DIR / "cities.json")
+    _, _, d = export_demand(tcfg, db, tmp_path, cities)
+    path, n = export_role_coverage(db, tmp_path, cities, ["it_helpdesk"], d)
+    assert n == 0 and read_csv(path) == []

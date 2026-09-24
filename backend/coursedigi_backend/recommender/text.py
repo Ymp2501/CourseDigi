@@ -155,9 +155,17 @@ def demand_wider(place: Bi, n: int, local: Bi, local_n: int, days: int) -> Bi:
     )
 
 
-def demand_thin(place: Bi, n: int, days: int) -> Bi:
+def demand_breakdown(parts: list[tuple[Bi, int]], days: int) -> Bi:
     return Bi(
-        f"{place.en}: only {n} job posts in the last {days} days - not enough data to be sure",
+        ", ".join(f"{p.en}: {n}" for p, n in parts) + f" job posts in the last {days} days",
+        ", ".join(f"{p.hi}: {n}" for p, n in parts) + f" - पिछले {days} दिनों में नौकरियाँ",
+    )
+
+
+def demand_thin(place: Bi, n: int, days: int) -> Bi:
+    word = "job post" if n == 1 else "job posts"
+    return Bi(
+        f"{place.en}: only {n} {word} in the last {days} days - not enough data to be sure",
         f"{place.hi}: पिछले {days} दिनों में सिर्फ़ {n} नौकरियाँ - पक्का कहने के लिए डेटा कम है",
     )
 
@@ -166,6 +174,20 @@ def demand_none_for_role(place: Bi, days: int) -> Bi:
     return Bi(
         f"{place.en}: no job posts found for this in the last {days} days",
         f"{place.hi}: पिछले {days} दिनों में इसकी कोई नौकरी नहीं मिली",
+    )
+
+
+def demand_not_collected(place: Bi) -> Bi:
+    return Bi(
+        f"{place.en}: we haven't collected job posts for this role yet",
+        f"{place.hi}: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+    )
+
+
+def note_role_not_collected(role: Bi, place: Bi) -> Bi:
+    return Bi(
+        f"We haven't collected job posts for \"{role.en}\" in {place.en} yet, so its place in the list doesn't use local job numbers.",
+        f"{place.hi} में \"{role.hi}\" के नौकरी विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं, इसलिए सूची में इसकी जगह स्थानीय नौकरियों की गिनती पर आधारित नहीं है।",
     )
 
 
