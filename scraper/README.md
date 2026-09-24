@@ -3,13 +3,20 @@
 Collects **entry-level job postings** (0–2 years) for **Jaipur and Lucknow** in four role
 families (IT support, manual QA, data entry, customer support) and stores them as a clean
 DuckDB dataset. Later CourseDigi stages will read this dataset to learn what employers ask for.
-This package only collects, cleans and deduplicates postings. Skill extraction,
-recommendations and the web UI live elsewhere.
+It also collects a **targeted course catalogue** (free/low-cost entry-level courses from
+Microsoft Learn, SWAYAM, NPTEL, Skill India Digital Hub, NIELIT, IBM SkillsBuild, Google
+Skillshop, Great Learning, TCS iON, Infosys Springboard; Coursera/edX/Udemy opt-in only),
+**tags postings and courses with skill ids** from `shared/taxonomy/`, and writes the
+exports defined in [`shared/CONTRACT.md`](../shared/CONTRACT.md). Recommendations and the web UI live elsewhere.
 
 ```
-fetch ──► raw_responses ──► parse ──► postings ──► dedupe ──► export (CSV + Parquet)
-         (every response,            (normalised,   (canonical_id
-          stored before parsing)      filtered)      links copies)
+jobs:     fetch ──► raw_responses ──► parse ──► postings ──► dedupe ─┐
+courses:  fetch ──► course_raw_responses ──► courses parse ──► courses ─┤
+                                                                         ├─► tag ──► export
+shared/taxonomy/skills.yaml + roles.yaml ───────────────────────────────┘     │
+                                                                               ├─ data/exports/postings.csv|.parquet
+shared/reference/cities.json ─────────────────────────────────────────────────►├─ exports/skill_demand.csv, role_demand.csv
+                                                                               └─ exports/courses.jsonl
 ```
 
 See [DATA_NOTES.md](DATA_NOTES.md) for which sources are used, which are disabled and why,
@@ -42,8 +49,24 @@ Logs are JSON lines on stderr. Command results are printed to stdout.
 | `coursedigi-scraper parse` | Rebuilds `postings` from `raw_responses`, then runs dedupe. Safe to re-run. |
 | `coursedigi-scraper dedupe` | Recomputes `canonical_id` (the near-duplicate links). |
 | `coursedigi-scraper stats` | Counts by source, city, role family and language, field coverage, duplicate rate, and the status of each source in the last run. |
-| `coursedigi-scraper export` | Writes canonical postings to `data/exports/postings.csv` and `.parquet`. |
+| `coursedigi-scraper export` | Writes canonical postings to `data/exports/postings.csv` and `.parquet`, **and** the CONTRACT.md files `exports/skill_demand.csv`, `exports/role_demand.csv`, `exports/courses.jsonl` (`--no-contract` to skip them). |
 | `coursedigi-scraper import-raw` | Stores a saved response file as a raw response, for offline work. |
+| `coursedigi-scraper tag` | Tags postings and courses with skill ids and assigns a role to each posting. Rebuilds the tag tables, so it is safe to re-run. |
+| `coursedigi-scraper courses sources` | Lists course adapters, enabled/opt-in status, missing credentials, and how fragile each one is. |
+| `coursedigi-scraper courses collect` | Fetches enabled course sources into `course_raw_responses` (`--source`, `--limit`, `--dry-run`). |
+| `coursedigi-scraper courses parse` | Rebuilds `courses` from `course_raw_responses` (`--source`, `--rebuild`). Idempotent. |
+| `coursedigi-scraper courses stats` | Courses per source, with cost/hours/language/level coverage and tagged counts, plus the last run's status. |
+| `coursedigi-scraper courses export` | Writes `exports/courses.jsonl` only (`--all` / `--tagged-only`, `--out`). |
+| `coursedigi-scraper courses import-raw` | Stores a saved course response file, for offline work. |
+
+Typical full run:
+
+```bash
+coursedigi-scraper collect && coursedigi-scraper parse          # jobs
+coursedigi-scraper courses collect && coursedigi-scraper courses parse
+coursedigi-scraper tag                                           # needs shared/taxonomy/*.yaml
+coursedigi-scraper export                                        # needs shared/reference/cities.json for demand
+```
 
 ### collect
 
@@ -86,6 +109,94 @@ coursedigi-scraper import-raw -s greenhouse -f tests/fixtures/greenhouse_board.j
 coursedigi-scraper parse && coursedigi-scraper stats
 ```
 
+## Courses
+
+`courses collect` runs every enabled source in `courses.sources`. Collection is **targeted**:
+query-based sources run one search per entry in `courses.search_terms` (the major entry-level
+fields: IT support, testing, Excel/data entry, customer service, retail, Tally/GST, banking,
+healthcare, teaching, hospitality, logistics, electrician/solar, welding/CNC, EV, plumbing,
+mobile repair, beauty, tailoring, digital marketing, design/video, web development,
+agriculture, spoken English, computer basics, communication). Microsoft Learn has no text
+search, so it uses its own `filters` (product/role) with `level=beginner`. Fixed pages
+(`pages:`) are used where a site has no search (NIELIT, Infosys Springboard, TCS iON Career Edge).
+
+The same polite `Fetcher` is used as for jobs (honest UA, robots.txt, per-host spacing with
+jitter, backoff, blocked-source handling). Each source is capped at `max_requests` per run
+(default `courses.default_max_requests` = 100). A source stops on the first 401/403/407/429,
+captcha, or Cloudflare/Incapsula/PerimeterX/DataDome challenge page.
+
+**Opt-in sources** (Coursera, edX, Udemy; `enabled: false` by default, ToS warning in each
+module docstring, `config.yaml` and DATA_NOTES.md) only call official JSON APIs, never HTML,
+and get stricter rules automatically:
+
+* robots.txt must allow the path, even when `http.respect_robots` is false;
+* no retries at all (a 429 is final), and the source stops on the first 401/403/429,
+  challenge page, 5xx, or HTML where JSON was expected;
+* at least `courses.opt_in_min_delay_seconds` (10 s) between requests to the host; a source
+  config can make this slower, never faster;
+* at most `max_requests` requests per run (default `courses.opt_in_max_requests` = 50);
+* edX and Udemy need your own API credentials (`EDX_CLIENT_ID`/`EDX_CLIENT_SECRET`,
+  `UDEMY_CLIENT_ID`/`UDEMY_CLIENT_SECRET`). Without them the adapter makes **zero** requests
+  (status `skipped`). Credentials go only into request headers/form data. They are never
+  stored in `course_raw_responses` or logged.
+
+### Normalisation rules (`coursedigi_scraper/courses/normalise.py`)
+
+* **Cost → `cost_inr`**: "Free"/"मुफ़्त"/price 0/`isFree` → 0 with note "Free"; a free audit
+  track → 0 with note "Free to audit; a certificate may cost extra". A single INR amount
+  (`₹1,499`, `Rs. 590/-`, `INR 2,50,000`, `{449, "INR"}`) → that integer. INR "+ GST" → null
+  (the total is not stated), with the listed text in `cost_note`. Any foreign currency → null, with
+  "Listed price USD 49 (not converted to INR)". Ranges, bare numbers without a currency, and
+  unknown values → null. For platforms whose own policy is that every course is free to learn
+  (Microsoft Learn, SWAYAM, NPTEL, IBM SkillsBuild, Google Skillshop, Infosys Springboard), a
+  missing price becomes 0 with a note. SWAYAM/NPTEL get "Free to learn; the certificate exam may have a fee".
+* **Duration → `total_hours`**: explicit minutes (API field) / 60; "20 hours", "1h 30m",
+  "45 minutes", "30 घंटे", ISO `PT4H30M`. "N weeks" × "X hours/week" only when **both are single
+  explicit numbers** ("4 weeks, 3 hours/week" → 12). Ranges ("2–3 hrs/week", "2-3 hours"),
+  calendar-only durations ("12 weeks", "3 months", ISO days) and per-week hours without a week count → null.
+* **Languages**: only from metadata (`locale`, `inLanguage`, `primaryLanguages`, language
+  fields/columns). `en*`/English → `en`, `hi*`/Hindi/हिंदी → `hi`. Metadata present but neither → `[]`,
+  and no metadata → null. Never guessed from the title's script.
+* **Level**: Beginner/Introductory/Basic/Foundation → 1, Intermediate → 2, Advanced → 3. Mixed → the lowest.
+  Anything else → null.
+* **Recognition**: `courses.recognition_by_provider` (a case-insensitive substring of the
+  provider, then of the source name). Unmatched → `courses.default_recognition` (`completion`).
+* **Device** is null unless the source states it (none currently do; see DATA_NOTES).
+* **Title**: `{en, hi}` both set to the source title (no translation). **Ids**: `<source>_<source id>`,
+  snake_case ASCII. A URL used as an id is reduced to its path. Non-ASCII ids are hashed.
+
+## Skill tagging and demand exports
+
+`tag` loads `skills.yaml` and `roles.yaml` from `taxonomy_dir` (default `../shared/taxonomy`,
+relative to the config file) and rebuilds four tables:
+
+* **Skills** (postings and courses): each skill's `keywords.en` + `keywords.hi` are matched
+  case-insensitively as phrases on Unicode word boundaries. The boundaries are written by hand, because
+  regex `\b` breaks inside Devanagari words. So "excel" ≠ "excellent" and "एक्सेल" ≠ "एक्सेलेंट".
+  Text is NFC-normalised, and nukta, chandrabindu/anusvara, hyphen and whitespace differences are ignored.
+  Confidence is 1.0 for a match in the title. A match only in the description scores 0.6, plus 0.1 for each
+  extra distinct keyword, up to a cap of 0.9. Only skills with at least `tagging.min_confidence` (0.5) are
+  exported.
+* **Role** (postings): the role with the most `job_keywords` matches in the **title** wins. Ties
+  go to the longest keyword, then to the most description matches, then to roles.yaml order. With no title
+  match, the same ranking is done on the **description**. With no match there either, the fallback is
+  `tagging.role_family_to_role[role_family_guess]` (candidate ids, the first that exists wins). Otherwise the
+  posting gets no role. `posting_roles.method` records which rule was used.
+* **Course fields**: the fields of every role whose `required_skills` + `nice_skills` include one of
+  the course's skills.
+
+`export` then writes (CONTRACT.md §3–4):
+
+* `exports/skill_demand.csv` and `exports/role_demand.csv` use **canonical** postings only (after
+  dedupe) that have a role and a city mapped to a `shared/reference/cities.json` id. The city is
+  matched by id, English/Hindi name or alias. Remote postings with no city and unmapped cities are skipped and
+  counted in the command output. Rows with zero postings having the skill are omitted.
+  `window_start`/`window_end` are the oldest/newest posting date (`posted_at`, else `first_seen_at`).
+  `demand.window_days` restricts the export to the last N days.
+* `exports/courses.jsonl` has one CONTRACT §3 record per course. By default only courses with ≥ 1 skill are written
+  (`courses.export_only_tagged`, or `--courses-all`). `skills_confidence` is the mean
+  confidence of the exported skills, and the per-skill values are in the extra key `skill_confidences`.
+
 ## Data model
 
 **`raw_responses`**: one row per HTTP response, stored before any parsing:
@@ -117,6 +228,21 @@ Extra fields beyond the original spec: `source_job_id`, `first_seen_at`, `locati
 (`ok`, `blocked`, `failed`, `robots_disallowed`, `disabled` or `dry_run`) and the request and new/duplicate counts.
 
 The export adds `duplicate_count` and `seen_on_sources` columns.
+
+**`course_raw_responses`**: same columns as `raw_responses` (`query` = search term / filter
+label). It is a **separate table** rather than `raw_responses` plus a `kind` column, so the job `parse`
+never sees course bodies, source names cannot collide, and existing databases need no migration.
+
+**`courses`**: one row per course per source. The columns are `CourseRecord` in
+`coursedigi_scraper/courses/models.py`. Bilingual/list fields (`title`, `cost_note`,
+`languages`, `credential`, `prerequisites`, `why_paid`) are stored as JSON text. Extra
+provenance columns: `source_course_id`, `raw_id`, `first_seen_at`, `search_term`, `price_raw`,
+`duration_raw`, `language_raw`, `level_raw`. **`course_source_runs`** has the same shape as
+`source_runs` (extra statuses: `skipped` = missing credentials, `capped` = opt-in request cap reached).
+
+**Tag tables** (rebuilt by `tag`): `posting_skills(posting_id, skill_id, confidence)`,
+`posting_roles(posting_id, role_id, score, method)`, `course_skills(course_id, skill_id, confidence)`,
+`course_fields(course_id, field_id)`.
 
 ### Parsing rules (`coursedigi_scraper/parsing.py`)
 
@@ -158,6 +284,17 @@ The export adds `duplicate_count` and `seen_on_sources` columns.
 | `filters.*` | `max_experience_years`, `require_target_city`, `include_remote`, `require_role_family`, `exclude_title_keywords` |
 | `dedupe.similarity_threshold`, `dedupe.shingle_size` | Near-duplicate settings |
 | `sources.<name>.enabled` | On/off switch. Other keys are specific to each source (see below) |
+
+| `contract_export_dir` | Where `export` writes the CONTRACT.md files (default `exports`) |
+| `taxonomy_dir`, `reference_dir` | `shared/taxonomy` and `shared/reference`, relative to the config file (read only) |
+| `courses.search_terms` | Search terms for query-based course sources |
+| `courses.recognition_by_provider`, `default_recognition` | Provider/source substring → recognition |
+| `courses.default_max_requests` | Per-source request cap per run for enabled sources (100) |
+| `courses.opt_in_min_delay_seconds`, `opt_in_max_delay_seconds`, `opt_in_max_requests` | Opt-in floor spacing (10–15 s) and default cap (50) |
+| `courses.export_only_tagged` | `courses.jsonl` contains only courses with ≥ 1 skill (default true) |
+| `courses.sources.<name>` | `enabled`, `max_requests`, `search_terms`, `max_terms`; listing sources: `search_url` (`{query}`), `pages`, `selectors`, `follow_links_matching`, `max_links_per_page`; `microsoft_learn`: `locales`, `types`, `level`, `filters`; `coursera`: `max_pages`, `page_size`; `edx`: `token_url`, `search_url`; `udemy`: `languages`, `price_filter` |
+| `tagging.*` | Confidence weights, `min_confidence`, `role_family_to_role` |
+| `demand.window_days` | Only count postings from the last N days (null = all) |
 
 Per-source keys: `greenhouse.boards` / `ashby.boards` / `lever.companies` take a list of `{token, company}`.
 `ncs` takes `search_url` (with `{query}`, `{city}` and optional `{page}`), `max_pages` and an optional `selectors` map.
@@ -223,6 +360,27 @@ returns 404, which is logged and skipped.
    `tests/test_sources.py` that parses it and checks the important fields.
 5. Run `pytest`, then `coursedigi-scraper collect --source mysource --limit 1` followed by `parse` and `stats`.
 
+## Adding a course source
+
+1. **Listing/search pages** (the usual case): subclass `ListingCourseAdapter` in
+   `coursedigi_scraper/courses/` and set `name`, `default_provider`, `hosts`,
+   `default_search_url` (with `{query}`) and/or `default_pages`. Also set a `card_spec` (CSS selectors) and/or
+   an `embedded_spec` (keys in `__NEXT_DATA__`-style JSON). schema.org `Course` JSON-LD is always
+   tried first, so a site with good JSON-LD needs no selectors. Override `enrich()` to fix
+   ids/providers. Set `free_platform_note` only if the platform's own policy is that every course is free.
+2. **JSON APIs**: subclass `CourseAdapter` and implement `plan()` (a list of `CourseRequest`: url,
+   params, headers, query), `parse(raw)` (return `self.build_many(raw, items, extract)` where
+   `extract` maps one item to `CourseFields`). Optionally add `follow(raw, req)` for pagination and
+   `ready()` for credentials. `make_record` does all normalisation (cost, hours, languages,
+   level, recognition, ids).
+3. If the site's ToS restrict automated access, set `opt_in = True` (and `expects_json = True`
+   for APIs), keep `enabled: false`, and put the warning in the module docstring, config.yaml and
+   DATA_NOTES.md. The pipeline then applies the opt-in safety rules by itself.
+4. Register it in `coursedigi_scraper/courses/registry.py`, add `courses.sources.<name>` to
+   `config.yaml`, add a fixture under `tests/fixtures/courses/` and a test in
+   `tests/test_course_sources.py`.
+5. Check it with `courses collect --source <name> --dry-run`, then `--limit 1`, then `courses parse` and `courses stats`.
+
 ## Tests
 
 ```bash
@@ -233,6 +391,16 @@ The tests make no network calls. Fetcher, robots and rate-limit tests use `httpx
 and a fake clock. Every source parser is tested against the fixtures in `tests/fixtures/`,
 which include Devanagari postings. The pipeline tests run collect → parse (twice, to check
 idempotency) → dedupe → stats → export against a temporary DuckDB file.
+
+Course and tagging tests (`test_course_*.py`, `test_tagging.py`, `test_contract_exports.py`)
+parse every course adapter's fixture in `tests/fixtures/courses/` and cover the normalisation rules.
+They check the opt-in safety behaviour with `httpx.MockTransport`: disabled by default, no requests without
+credentials, robots refusal, stop on 403/429/Cloudflare, no retries, request cap, ≥ 10 s
+spacing, and secrets never stored. They also test the tagger (Devanagari boundaries, false-positive guard), role
+assignment and the demand numbers, and run an offline end-to-end CLI run (import fixtures →
+parse → courses parse → tag → export) that checks every export against CONTRACT.md. They use their **own** small
+taxonomy and cities in `tests/fixtures/taxonomy/` and `tests/fixtures/reference/`, never the
+real `shared/` files.
 
 ## Layout
 
@@ -249,5 +417,10 @@ coursedigi_scraper/
   db.py           DuckDB schema and queries
   logging_setup.py JSON logging
   sources/        one module per source + base interface + registry
-tests/            pytest suite and fixtures
+  courses/        course sources: models, base interface, normalise, extract (JSON-LD /
+                  embedded JSON / CSS cards), microsoft_learn, india_portals, industry_portals,
+                  coursera / edx / udemy (opt-in), registry, pipeline
+  tagging.py      skill tagger + role assignment
+  contract_exports.py  skill_demand.csv / role_demand.csv / courses.jsonl
+tests/            pytest suite and fixtures (fixtures/courses, fixtures/taxonomy, fixtures/reference)
 ```

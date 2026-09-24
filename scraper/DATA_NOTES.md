@@ -102,3 +102,93 @@ cached per host). No live data has been collected yet, and all parsers were chec
 against the hand-made fixtures in `tests/fixtures/`. The first real run should be small
 (`--limit`) and followed by `stats`, to confirm the example tokens, the NCS selectors and field
 coverage.
+
+---
+
+# Courses, skill tags and demand exports
+
+Added 2026-09-24. **Nothing in this section was verified against live responses.** The
+sandbox's outbound proxy refuses CONNECT (HTTP 403) to every course host we would use
+(learn.microsoft.com, swayam.gov.in, nptel.ac.in, skillindiadigital.gov.in, coursera, edX,
+udemy, ...). No live course request was made while building this. Every adapter was
+written from what we know of each API or page and tested only against the **hand-made** fixtures in
+`tests/fixtures/courses/`. Treat URLs, CSS selectors and JSON keys as starting points.
+Before relying on a source, run `courses collect --source X --limit 1`, then `courses parse`
+and `courses stats`.
+
+## Course sources enabled by default
+
+| source | how | fragility |
+|---|---|---|
+| **Microsoft Learn** | Official public Catalog API `learn.microsoft.com/api/learn/catalog/`, no key. `level=beginner` plus product/role `filters`, locales `en-us` and `hi-in` | Most reliable (documented API). The filter slugs (`excel`, `microsoft-365`, `student` ...) are unverified. Check them against the `products`/`roles` lists the API returns. All content is free (cost 0) |
+| **SWAYAM** | Explorer search page (`?searchText=`) → JSON-LD, or CSS cards | Angular app. The HTML may be a JS shell, and then `parse` finds 0 courses. Learning is free and the proctored exam costs extra, so cost 0 with an "exam may have a fee" note |
+| **NPTEL** | Courses search page → cards | Same risk as SWAYAM. Same cost note. Recognition = `university` (IIT/IISc certificates) |
+| **Skill India Digital Hub** | Search page → `__NEXT_DATA__` JSON | Next.js. Keys are guessed, and some courses need a login. There is no platform-wide free rule, so cost comes only from the data |
+| **NIELIT** | Configured course-list pages (HTML tables) | No site search. Page URLs and column order differ per centre, so configure `pages`/`selectors`. Fees are often "₹ X + GST", which gives cost null (the total is not stated) |
+| **IBM SkillsBuild** | Search page → JSON-LD `Course` / cards | JS-rendered. The programme is free for learners (cost 0 when no price is given) |
+| **Google Skillshop** | Exceed LMS catalogue search → cards | Selectors guessed. Free. Digital Garage pages can be added under `pages` |
+| **Great Learning Academy** | Search page → `__NEXT_DATA__` | Keys guessed. The site also sells expensive programmes: only `isFree: true` → 0, and paid INR prices are kept as given |
+| **TCS iON** | WordPress-style search + course pages (JSON-LD). Career Edge page by default | Follows ≤ 3 course links per search page. Search is limited to 10 terms |
+| **Infosys Springboard** | Home page only | Angular app with the catalogue behind a **login**. We never log in, so expect 0 courses. The fixture test asserts exactly that |
+
+All of these use the same polite fetcher as the jobs pipeline: honest UA, robots.txt, 3–5 s per host
+(6–9 s for the government portals), backoff, and they stop on the first block/challenge. There are at most 100 requests per source
+per run, and query-based sources send one request per search term (31 terms in `config.yaml`).
+
+## Course sources disabled on purpose (opt-in)
+
+| source | what the adapter does | why it is off |
+|---|---|---|
+| **Coursera** | Calls only the JSON API `api.coursera.org/api/courses.v1?q=search`. Never HTML | Coursera's Terms of Use restrict automated access, and this legacy endpoint is no longer documented for third parties. Enable it only with permission (e.g. affiliate/partner programme) or after reviewing the ToS and robots.txt yourself |
+| **edX** | Calls only the Discovery API with **your** OAuth client credentials (`EDX_CLIENT_ID`/`EDX_CLIENT_SECRET`). Never edx.org HTML | edX's ToS prohibit scraping, and the API is for partners. Without credentials the adapter makes zero requests |
+| **Udemy** | Calls only Affiliate API 2.0 with **your** credentials (`UDEMY_CLIENT_ID`/`UDEMY_CLIENT_SECRET`). Never udemy.com HTML | udemy.com is Cloudflare-protected and its ToS prohibit scraping. The Affiliate API may have been retired. robots.txt may disallow `/api-2.0/`, and the adapter then refuses to run even with credentials. Without credentials it makes zero requests |
+
+Safety rules applied to every opt-in source (in code, not just in config): it stays disabled unless
+`enabled: true`. robots.txt must allow the exact path, even if `http.respect_robots` is off, and an
+unreadable robots.txt counts as a disallow. It makes **no retries**. The whole source stops on the first 401/403/407/429,
+5xx, captcha, or Cloudflare/Incapsula/PerimeterX/DataDome challenge, or when HTML arrives where JSON was expected.
+There are ≥ 10 s (10–15 s with jitter) between requests, and config can only make that slower. At most 50 requests per run (`max_requests`). Credentials
+are sent in headers or form data only, and are never stored in `course_raw_responses` or logs.
+These rules follow the owner's instruction: *"don't do anything that will get my IP blocked
+or lead to legal action."* Leave these sources off unless you have permission.
+
+## Course field caveats
+
+* **Cost** is never guessed. A foreign currency gives null (no FX conversion). "+ GST" gives null, with the listed text in
+  `cost_note`. The "free platform" rule (cost 0 when no price is shown) is used only for platforms whose own
+  policy is that all courses are free to learn: Microsoft Learn, SWAYAM, NPTEL, IBM SkillsBuild,
+  Google Skillshop, Infosys Springboard. Coursera cost is always null because the API has no prices (audit
+  availability is not in the data).
+* **Hours** are only computed from explicit figures. Ranges ("2–3 hrs/week") give null rather than a midpoint.
+  "12 weeks" alone gives null, and so do NPTEL/SWAYAM week-based durations. Expect low hours coverage for those portals.
+* **Languages** come only from metadata. A Hindi-script title does not by itself make a course `hi`.
+  Coursera uses `primaryLanguages`, and subtitles go in `notes` only. NIELIT tables usually have no language column, so null.
+* **Device** is always null. No source states phone vs computer. Microsoft Learn modules run in a
+  browser, but many units need a desktop, so this is left to human curation (`shared/curated`).
+* **Title**: `hi` = `en` = the source title. Nothing is translated.
+* **Credential** is set only when the source names one: MS Learn badge/trophy, or JSON-LD
+  `educationalCredentialAwarded`.
+* **Recognition** comes from a provider table in config. It says who issues or backs the certificate, not
+  whether employers value it. Courses from a named partner on Coursera/edX (e.g. "IBM (Coursera)") take the partner's category.
+* Listing pages can also contain unrelated courses (NIELIT centre lists, Microsoft Learn filters).
+  They are stored, but `courses.jsonl` by default contains only courses that got at least one skill tag.
+* Challenge detection is conservative: a small page mentioning "captcha" or "access denied" stops the
+  source for that run (a false stop is preferred over hammering a site).
+
+## Skill tagging caveats
+
+* Keyword matching only. It has no understanding of negation ("no Excel needed" still tags Excel) or of
+  sense ("we **excel** at service" tags Excel. "excellent" does not). Quality depends on the
+  keyword lists in `shared/taxonomy/skills.yaml`, which should stay specific.
+* Devanagari: the word boundaries are Unicode-aware. Nukta and chandrabindu variants are
+  folded, but other spelling variants (हिंदी/हिन्दी, डाटा/डेटा) must be listed as separate keywords.
+  Romanised Hindi only matches if listed.
+* Roles: a title match is strong. The description-only fallback (used when no title matches) is weak, because
+  a description can mention another role's keywords. `posting_roles.method` records which rule
+  was used, so weak matches can be filtered downstream.
+* Demand counts depend on the jobs dataset's own limits (see above): mostly Jaipur/Lucknow,
+  four role families filtered at parse time, and a small N. Remote postings with no city are not in
+  `skill_demand.csv`. `share` over a handful of postings is noisy, so check `postings_total`.
+* The tests use their own small taxonomy (`tests/fixtures/taxonomy/`). The real
+  `shared/taxonomy/*.yaml` was still being written when this was built, so `tag` has not been run
+  against it. The role ids in `tagging.role_family_to_role` are candidates that must be checked against the final roles.yaml.
