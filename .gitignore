@@ -8,3 +8,7 @@ scraper/data/
 *.duckdb
 *.duckdb.wal
 .DS_Store
+
+# admin web app (admin/)
+admin/node_modules/
+admin/dist/

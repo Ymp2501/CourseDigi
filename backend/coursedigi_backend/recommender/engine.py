@@ -359,6 +359,7 @@ class Plan:
     constrained: list[str] = field(default_factory=list)  # uncovered gap skills that DO have courses, none usable
     blocked_course: CourseDef | None = None  # shortest such course (for the note)
     over_budget_course: CourseDef | None = None  # longest course when the path is still over budget
+    trace: list[str] = field(default_factory=list)  # course-selection decisions (admin debug only; empty otherwise)
 
     def rate(self, c: CourseDef) -> float:
         return self.rates.get(c.id, self.weekly_hours)
@@ -426,7 +427,8 @@ def min_training_hours(role: RoleDef, cfg: RecConfig) -> float:
 
 
 def plan_path(
-    snap: Snapshot, gap: list[str], held: set[str], a: Answers, cfg: RecConfig, role: RoleDef | None = None
+    snap: Snapshot, gap: list[str], held: set[str], a: Answers, cfg: RecConfig, role: RoleDef | None = None,
+    trace: bool = False,
 ) -> Plan:
     weekly = cfg.weekly_hours.get(a.hours, 7)
     budget_left = cfg.budget_cap_inr.get(a.budget, 0)
@@ -443,6 +445,15 @@ def plan_path(
     chosen: list[CourseDef] = []
     chosen_ids: set[str] = set()
     why_kind: dict[str, tuple[str, Any]] = {}
+    log: list[str] = []
+
+    def note(msg: str) -> None:  # admin debug trace; a no-op for learners
+        if trace:
+            log.append(msg)
+
+    if trace:
+        note(f"gap skills: {', '.join(gap) or '-'}; pool: {len(pool)} usable courses; budget Rs{budget_left}; "
+             f"{weekly} h/week; training budget {max_hours or 'none'} h")
     free_alt: dict[str, CourseDef] = {}
     uncovered = set(gap)
 
@@ -533,11 +544,15 @@ def plan_path(
             pick, rival = min(upgrades, key=lambda pr: key(pr[0]))
             why_kind[pick.id] = ("recognition", rival)
             free_alt[pick.id] = rival
+            note(f"pick {pick.id} (paid Rs{pick.cost_inr}, better recognition than free {rival.id})")
         elif free:
             pick = min(free, key=key)
+            if trace:
+                note(f"pick {pick.id} (free; covers {', '.join(sorted(new(pick)))}; value/effort {value(pick) / effort(pick):.3f})")
         else:  # only paid courses teach what is left
             pick = min(paid, key=key)
             why_kind[pick.id] = ("no_free", sorted(new(pick), key=gap.index))
+            note(f"pick {pick.id} (paid Rs{pick.cost_inr}: no free course teaches {', '.join(sorted(new(pick)))})")
         chosen.append(pick)
         chosen_ids.add(pick.id)
         uncovered -= set(pick.skills)
@@ -547,6 +562,7 @@ def plan_path(
     for c in list(reversed(chosen)):
         others = set().union(*(set(o.skills) for o in chosen if o.id != c.id)) if len(chosen) > 1 else set()
         if (set(c.skills) & gap_set) - uncovered <= others:
+            note(f"drop {c.id} (redundant: later picks teach the same skills)")
             chosen.remove(c)
             chosen_ids.discard(c.id)
             budget_left += c.cost_inr
@@ -569,6 +585,7 @@ def plan_path(
             # only demand-derived / nice skills: leave them out when the path is over budget, or when
             # this one course alone would take more than long_course_share of the budget
             if u and not u & core:
+                note(f"trim {c.id} ({c.total_hours:g} h; only teaches demand/nice skills {', '.join(sorted(u))}) to respect the {max_hours:g} h budget")
                 chosen.remove(c)
                 chosen_ids.discard(c.id)
                 budget_left += c.cost_inr
@@ -581,6 +598,7 @@ def plan_path(
             alt = shorter_cover(unique_skills(c), c, budget_left + c.cost_inr)
             if alt is None:
                 continue
+            note(f"swap {c.id} ({c.total_hours:g} h) for shorter {', '.join(d.id for d in alt[0])} ({alt[1]:g} h)")
             chosen.remove(c)
             chosen_ids.discard(c.id)
             budget_left += c.cost_inr
@@ -621,8 +639,10 @@ def plan_path(
                     why_kind[p.id] = ("prerequisite", c)
                 hard.add((p.id, c.id))
                 queue.append(p)
+                note(f"add prerequisite {p.id} before {c.id}")
             else:
                 notes.append(T.note_prereq_skipped(c.title, p.title))
+                note(f"prerequisite {p.id} of {c.id} skipped (not usable or over budget)")
 
     # 5d. minimum readiness: deepen the role's required skills learned on this path
     topup: list[CourseDef] = []
@@ -652,6 +672,7 @@ def plan_path(
             )
 
         pick = min(cands, key=tkey)
+        note(f"top-up {pick.id} ({pick.total_hours:g} h): path had {total:g} h < readiness target {target:g} h")
         chosen.append(pick)
         chosen_ids.add(pick.id)
         topup.append(pick)
@@ -697,12 +718,17 @@ def plan_path(
     total_hours = sum(c.total_hours for c in ordered)
     over = max(ordered, key=lambda c: (c.total_hours, c.id)) if max_hours and total_hours > max_hours and ordered else None
     rates = {c.id: r for c in ordered if (r := centre_rate(c, cfg)) is not None}
+    if trace:
+        if left:
+            note(f"uncovered gap skills: {', '.join(left)}")
+        if over is not None:
+            note(f"path is {total_hours:g} h, over the {max_hours:g} h budget (longest: {over.id})")
     return Plan(
         courses=ordered, after=after, why_paid=why_paid, free_alt=free_alt, uncovered=left,
         uncovered_by_constraints=by_constraints, notes=notes, weekly_hours=weekly, topup=topup, target_hours=target,
         rates=rates, max_hours=max_hours, trimmed=trimmed, schedule_blocked=blocked,
         constrained=[s for s in left if snap.courses_by_skill.get(s)],
-        blocked_course=blocked_courses[0] if blocked_courses else None, over_budget_course=over,
+        blocked_course=blocked_courses[0] if blocked_courses else None, over_budget_course=over, trace=log,
     )
 
 
@@ -813,15 +839,21 @@ def unsampled_demand(sampled_norms: list[float], cfg: RecConfig) -> float:
     return float(statistics.median(sampled_norms))
 
 
-def evaluate_roles(snap: Snapshot, a: Answers, held: set[str], area: Area, cfg: RecConfig) -> list[RoleEval]:
+def evaluate_roles(
+    snap: Snapshot, a: Answers, held: set[str], area: Area, cfg: RecConfig, debug: dict[str, Any] | None = None
+) -> list[RoleEval]:
+    """`debug` (admin only): when a dict is passed, excluded roles and per-role score components are
+    recorded into it. The learner-facing result is identical either way."""
     evals: list[RoleEval] = []
     for role in snap.roles.values():
-        fit, _why = eligibility(snap, role, a, held, cfg)
+        fit, why = eligibility(snap, role, a, held, cfg)
         if fit is None:
+            if debug is not None:
+                debug.setdefault("excluded", []).append({"role_id": role.id, "reason": why})
             continue
         info = role_demand(snap, area, role.id, cfg)
         have, need = skill_gap(snap, role, info, held, cfg)
-        evals.append(RoleEval(role, fit, info, have, need, plan_path(snap, need, held, a, cfg, role),
+        evals.append(RoleEval(role, fit, info, have, need, plan_path(snap, need, held, a, cfg, role, trace=debug is not None),
                               subject=subject_match(role, a, cfg), trade=trade_match(role, a)))
     sampled = [e for e in evals if e.info.sampled]
     max_w = max((e.info.weighted for e in sampled), default=0.0)
@@ -836,6 +868,17 @@ def evaluate_roles(snap: Snapshot, a: Answers, held: set[str], area: Area, cfg: 
         weeks = 1 - min(e.plan.total_weeks, cfg.weeks_horizon) / cfg.weeks_horizon
         blocked = len(e.blocked_required)
         uncovered_req = sum(1 for s in e.plan.uncovered if s in req) - blocked  # no course at all (data gap)
+        overq = 0.0 if e.subject or e.trade else cfg.overqualification_penalty * max(0, QUAL_RANK[a.qualification or "other"] - QUAL_RANK.get(e.role.min_qualification, 0))
+        if debug is not None:
+            debug.setdefault("components", {})[e.role.id] = {
+                "demand": (demand, cfg.w_demand), "interest": (interest, cfg.w_interest), "skills": (skills, cfg.w_skills),
+                "speed": (weeks, cfg.w_weeks), "subject": (1.0 if e.subject else 0.0, cfg.w_subject),
+                "trade": (1.0 if e.trade else 0.0, cfg.w_trade),
+                "stretch": (1.0 if e.fit == "stretch" else 0.0, -cfg.stretch_penalty),
+                "uncovered": (float(uncovered_req), -cfg.uncovered_penalty),
+                "blocked": (float(blocked), -cfg.blocked_required_penalty),
+                "overqualification": (overq, -1.0),
+            }
         e.score = round(
             cfg.w_demand * demand + cfg.w_interest * interest + cfg.w_skills * skills + cfg.w_weeks * weeks
             + (cfg.w_subject if e.subject else 0.0)
@@ -843,7 +886,7 @@ def evaluate_roles(snap: Snapshot, a: Answers, held: set[str], area: Area, cfg: 
             - (cfg.stretch_penalty if e.fit == "stretch" else 0.0) - cfg.uncovered_penalty * uncovered_req
             - cfg.blocked_required_penalty * blocked
             # a role that uses the degree subject or the trade is not "overqualified" work
-            - (0.0 if e.subject or e.trade else cfg.overqualification_penalty * max(0, QUAL_RANK[a.qualification or "other"] - QUAL_RANK.get(e.role.min_qualification, 0))),
+            - overq,
             6,
         )
     # roles the learner can't train for (a required skill blocked by their constraints) go after all others
@@ -910,14 +953,19 @@ def course_json(c: CourseDef, why_paid: Bi | None = None, free_alt_id: str | Non
     return out
 
 
-def recommend(snap: Snapshot, answers: Answers | Mapping[str, Any], role_id: str | None = None, config: RecConfig | None = None) -> dict[str, Any]:
+def recommend(
+    snap: Snapshot, answers: Answers | Mapping[str, Any], role_id: str | None = None, config: RecConfig | None = None,
+    debug: dict[str, Any] | None = None,
+) -> dict[str, Any]:
+    """Roadmap JSON. `debug` (admin recommender tester only): pass a dict to receive the internals
+    (answers, held skills, area, every evaluated role, excluded roles); the returned Roadmap is unchanged."""
     cfg = config or RecConfig()
     a = answers if isinstance(answers, Answers) else Answers.from_web(answers)
     validate(snap, a, cfg)
     held = held_skills(snap, a, cfg)
     area = area_for(snap, a)
     weekly = cfg.weekly_hours[a.hours]
-    evals = evaluate_roles(snap, a, held, area, cfg)
+    evals = evaluate_roles(snap, a, held, area, cfg, debug)
 
     if cfg.blocked_roles_last:
         # blocked roles sort last; keep a few visible (lower) instead of letting them fall off the list
@@ -929,6 +977,8 @@ def recommend(snap: Snapshot, answers: Answers | Mapping[str, Any], role_id: str
         extra = next((e for e in evals if e.role.id == role_id), None)
         if extra is not None:
             shown = shown + [extra]
+    if debug is not None:
+        debug.update(answers=a, held=held, area=area, evals=evals, shown=[e.role.id for e in shown], weekly_hours=weekly)
     roles_json = [
         {
             "roleId": e.role.id,

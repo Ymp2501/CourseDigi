@@ -9,6 +9,8 @@ may reference them).
 
 `is_complete` (= recommendable) is computed here: non-null cost_inr, total_hours,
 languages, device and at least one known skill.
+
+Admin edits stored in `course_overrides` are re-applied at the end of every load (loader/overrides.py).
 """
 from __future__ import annotations
 
@@ -23,6 +25,7 @@ from sqlalchemy.orm import Session
 
 from ..config import curated_files
 from ..models import Course, CourseField, CoursePrerequisite, CourseSkill, Field, Skill
+from .overrides import apply_course_overrides
 from .common import (
     LoadReport,
     RowError,
@@ -302,6 +305,12 @@ def load_courses(session: Session, curated: Path | Sequence[Path], scraped_path:
         rep.rows_loaded = len(group)
         rep.details["complete"] = sum(1 for pc in group if pc.row["is_complete"])
         record_load(session, rep)
+
+    # admin edits (course_overrides) win over every file: re-apply them after the load
+    session.flush()
+    ov_rep = apply_course_overrides(session)
+    if ov_rep is not None:
+        reports.append(ov_rep)
     return reports
 
 

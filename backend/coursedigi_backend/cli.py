@@ -1,4 +1,4 @@
-"""`coursedigi-backend` command line: migrations, data loads, API server, one-off roadmaps."""
+"""`coursedigi-backend` command line: migrations, data loads, API server, one-off roadmaps, admin accounts."""
 from __future__ import annotations
 
 import json
@@ -18,6 +18,10 @@ load_app = typer.Typer(help="Load shared/ data and scraper exports into the data
 app.add_typer(db_app, name="db")
 app.add_typer(load_app, name="load")
 
+from .admin.cli import admin_app, bind as _bind_admin  # noqa: E402
+
+app.add_typer(admin_app, name="admin")
+
 _state: dict = {"url": None}
 
 
@@ -32,6 +36,9 @@ def main(
 
 def _factory():
     return make_sessionmaker(make_engine(_state["url"]))
+
+
+_bind_admin(_factory)
 
 
 def _print(reports) -> None:

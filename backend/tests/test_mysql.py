@@ -47,3 +47,43 @@ def test_mysql_migrate_load_twice_recommend():
     finally:
         engine.dispose()
         downgrade(URL, "base")
+
+
+def test_mysql_admin_login_edit_and_reload():
+    """0007 admin tables on MySQL: login, PATCH (JSON override + audit), override re-applied by a reload."""
+    from pathlib import Path
+
+    from fastapi.testclient import TestClient
+
+    from coursedigi_backend.admin.security import hash_password
+    from coursedigi_backend.api import create_app
+    from coursedigi_backend.config import AdminSettings
+    from coursedigi_backend.loader import load_courses
+
+    from conftest import FIX
+
+    downgrade(URL, "base")
+    upgrade(URL)
+    engine = make_engine(URL)
+    factory = make_sessionmaker(engine)
+    try:
+        with factory() as s:
+            load_all(s, fixture_paths())
+            s.add(m.AdminUser(username="testadmin", password_hash=hash_password("correct-horse-battery-9"), failed_attempts=0))
+            s.commit()
+        c = TestClient(create_app(session_factory=factory, admin_settings=AdminSettings(cookie_secure=False, portal_counts=Path("/nonexistent"))))
+        h = {"X-CourseDigi-Admin": "1"}
+        assert c.post("/admin/api/login", json={"username": "TESTADMIN", "password": "correct-horse-battery-9"}, headers=h).status_code == 200
+        r = c.patch("/admin/api/courses/pmgdisha", json={"total_hours": 22, "notes": "हिन्दी नोट"}, headers=h)
+        assert r.status_code == 200, r.text
+        with factory() as s:
+            load_courses(s, FIX / "curated", FIX / "courses.jsonl")
+            s.commit()
+            course = s.get(m.Course, "pmgdisha")
+            assert course.total_hours == 22 and course.notes == "हिन्दी नोट"
+        assert c.get("/admin/api/audit").json()[0]["after"]["notes"] == "हिन्दी नोट"
+        assert c.get("/admin/api/overview").status_code == 200
+        assert c.post("/admin/api/logout", headers=h).status_code == 200
+    finally:
+        engine.dispose()
+        downgrade(URL, "base")

@@ -1,17 +1,16 @@
-"""FastAPI app: the recommender part of the web contract (CONTRACT §5) + /health + 501 stubs."""
+"""FastAPI app: the recommender part of the web contract (CONTRACT §5) + /health + 501 stubs + /admin/api."""
 from __future__ import annotations
 
 import logging
 from typing import Any
 
 from fastapi import FastAPI, Query, Request
-from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import select, text
 from sqlalchemy.orm import Session, sessionmaker
 
 from .. import __version__
 from .. import models as m
-from ..config import cors_origins
+from ..config import AdminSettings, cors_origins
 from ..db import make_engine, make_sessionmaker
 from ..recommender import RecConfig, Snapshot, SnapshotCache, recommend, search_cities
 from ..recommender.engine import Answers
@@ -33,7 +32,12 @@ def create_app(
     session_factory: sessionmaker[Session] | None = None,
     rec_config: RecConfig | None = None,
     origins: list[str] | None = None,
+    admin_settings: AdminSettings | None = None,
 ) -> FastAPI:
+    # imported here: admin.api imports api.schemas, so a module-level import would be circular
+    from ..admin.api import AdminGuardMiddleware, AdminState, SplitCORSMiddleware
+    from ..admin.api import router as admin_router
+
     if session_factory is None:
         session_factory = make_sessionmaker(make_engine())
     cache = SnapshotCache(session_factory)
@@ -46,12 +50,16 @@ def create_app(
     )
     app.state.cache = cache
     app.state.session_factory = session_factory
+    app.state.rec_config = cfg
+    admin = admin_settings or AdminSettings()
+    app.state.admin = AdminState(admin)
+    # innermost first: the admin guard (CSRF header + security headers) runs inside CORS, so CORS
+    # headers are added to its 403s too. Learner routes keep their own CORS rules (no credentials).
+    app.add_middleware(AdminGuardMiddleware)
     app.add_middleware(
-        CORSMiddleware,
-        allow_origins=origins if origins is not None else cors_origins(),
-        allow_methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
-        allow_headers=["Content-Type", "Authorization", "Accept"],
-        max_age=600,
+        SplitCORSMiddleware,
+        learner_origins=origins if origins is not None else cors_origins(),
+        admin_origins=list(admin.allowed_origins),
     )
     install_error_handlers(app)
 
@@ -113,4 +121,5 @@ def create_app(
         return recommend(snap(request), answers, body.role_id, cfg)
 
     app.include_router(stub_router)
+    app.include_router(admin_router)
     return app

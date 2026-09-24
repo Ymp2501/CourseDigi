@@ -9,6 +9,7 @@ toward realistic entry-level jobs, based on what employers in their city ask for
 | [`scraper/`](scraper/) | Python pipeline (httpx, pydantic, DuckDB): job postings + course catalogues (incl. opt-in Firecrawl), skill tagging, demand exports | [README](scraper/README.md) · [DATA_NOTES](scraper/DATA_NOTES.md) |
 | [`shared/`](shared/) | Data contract, skill taxonomy (160 skills), 75 roles in 24 fields, 421 curated courses, 246 cities, `validate.py` | [CONTRACT](shared/CONTRACT.md) · [README](shared/README.md) |
 | [`backend/`](backend/) | FastAPI + MySQL (SQLAlchemy/Alembic) app database, loaders, rule-based recommender | [README](backend/README.md) · [RECOMMENDER](backend/RECOMMENDER.md) |
+| [`admin/`](admin/) | Password-protected admin web app (React + Vite + TS) on the back end's `/admin/api`: dashboard, course fixes (overrides survive reloads, YAML export), recommender tester, demand coverage, audit log | [README](admin/README.md) |
 
 ## Quick start
 
@@ -28,6 +29,11 @@ scraper/.venv/bin/python shared/validate.py
 cd backend && python3 -m venv .venv && .venv/bin/pip install -e '.[dev]'
 .venv/bin/coursedigi-backend db upgrade && .venv/bin/coursedigi-backend load all
 .venv/bin/coursedigi-backend serve        # then run web with VITE_RECS_API_BASE_URL=http://localhost:8000
+
+# Admin app (see admin/README.md): create an account once, then
+cd backend && .venv/bin/coursedigi-backend admin create-user --username <name>   # prompts for the password
+ADMIN_COOKIE_SECURE=false .venv/bin/coursedigi-backend serve                      # local http only
+cd admin && npm install && npm run dev                                           # http://localhost:5174
 ```
 
 Data flow: `scraper` (DuckDB) → `exports/*.csv|jsonl` + `shared/*.yaml` → `backend load` → MySQL → recommender API → `web`.

@@ -53,7 +53,7 @@ Keep `?charset=utf8mb4` in `DATABASE_URL`. (The mysql CLI shows `????` for Hindi
 .venv/bin/coursedigi-backend db downgrade base # drops everything
 ```
 
-Migrations live in `coursedigi_backend/migrations/versions/` (`0001` initial schema, `0002` `courses.mode`, `0003` `roles.preferred_subjects` + `roles.min_training_hours`, `0004` `roles.preferred_trades`, `0005` `role_coverage` table, `0006` `roles.max_training_hours` + `courses.schedule_hours_per_week`). After changing `models.py`:
+Migrations live in `coursedigi_backend/migrations/versions/` (`0001` initial schema, `0002` `courses.mode`, `0003` `roles.preferred_subjects` + `roles.min_training_hours`, `0004` `roles.preferred_trades`, `0005` `role_coverage` table, `0006` `roles.max_training_hours` + `courses.schedule_hours_per_week`, `0007` admin area: `admin_users`, `admin_sessions`, `admin_audit`, `course_overrides`). After changing `models.py`:
 `DATABASE_URL=… .venv/bin/alembic revision --autogenerate -m "…"` (from `backend/`), then review the file —
 keep `server_default=sa.func.now()` (not `text('now()')`) so it also runs on SQLite.
 
@@ -68,6 +68,7 @@ keep `server_default=sa.func.now()` (not `text('now()')`) so it also runs on SQL
 | `skill_demand`, `role_demand` | scraper exports (one row per city+role(+skill), latest window) |
 | `role_coverage` | which roles were searched in each city (`sampled`, `postings_found`; migration `0005`). Absent file = every role in a city with data counts as searched |
 | `data_loads` | audit of every file loaded: kind, path, sha256, rows read/loaded/skipped, warnings |
+| `admin_users`, `admin_sessions`, `admin_audit`, `course_overrides` | admin area (migration `0007`): scrypt password hashes, sha256 of session tokens, audit trail, admin course edits re-applied by every `load courses` |
 | `users`, `user_answers`, `course_progress`, `outcomes` | **placeholders** matching the web types; nothing reads or writes them in v1 (auth is out of scope) |
 
 Rows that disappear from an input file are **deactivated** (`active = false`), never deleted, because other
@@ -152,6 +153,8 @@ One-off roadmap from the command line: `coursedigi-backend recommend answers.jso
 | `COURSEDIGI_EXPORTS_DIR` | `scraper/exports` | loaders |
 | `COURSEDIGI_IMPLIED_SKILLS` | `coursedigi_backend/recommender/implied_skills.yaml` | rules for skills implied by answers |
 | `COURSEDIGI_RECS_CONFIG` | – | JSON overrides for recommender knobs ([RECOMMENDER.md](RECOMMENDER.md#configuration)) |
+| `ADMIN_ALLOWED_ORIGINS` | `http://localhost:5174,http://127.0.0.1:5174` | origins allowed to call `/admin/api` with credentials |
+| `ADMIN_COOKIE_SECURE` | `true` | `Secure` flag on the admin session cookie; set `false` only for local http |
 | `COURSEDIGI_TEST_MYSQL_URL` | – | opt-in MySQL test (wipes that database) |
 
 See `.env.example`.
@@ -181,11 +184,50 @@ COURSEDIGI_TEST_MYSQL_URL='mysql+pymysql://coursedigi:coursedigi@127.0.0.1:3306/
 | `test_recommender.py` | eligibility (qualification, subject, teaching qual, English stretch/exclude, device), budget/language/device filters, free-first + whyPaid + freeAlternative, prerequisites + topological order, weeks math, determinism, overqualification, trade / branch (boost, reason, implied skills, ignored when stale) |
 | `test_demand.py` | demand text, relocation widening city → state → India, thin/no-data fallbacks, demanded skills in the gap |
 | `test_api.py` | every endpoint via TestClient; responses validated against the interfaces parsed from `web/src/api/types.ts` (`tests/ts_shapes.py`); `AnswersIn` keys = TS `Answers` keys, unknown `trade` ignored, errors, 501 stubs, CORS, cache reload |
+| `test_admin.py` | admin area: scrypt hashing, CLI (`--password-env`, prompts), login / generic errors / lockout / per-IP limit, session idle + absolute expiry, logout revokes, CSRF header, admin vs learner CORS, security headers, every endpoint 401 without a session, PATCH validation + audit + overrides surviving `load courses`, YAML export validated by `shared/validate.py`, recommender debug (learner output unchanged) |
 | `test_shared_data.py` | smoke over the real `shared/` files + personas incl. ITI electrician / diploma mechanical trade checks (skipped until those files exist) |
-| `test_mysql.py` | opt-in, real MySQL 8 |
+| `test_mysql.py` | opt-in, real MySQL 8 (incl. admin login, edit and reload) |
 
 Fixtures (`tests/fixtures/`) are a small self-contained taxonomy/courses/cities/demand set with deliberate bad
 rows; unit tests never read `shared/`.
+
+## Admin area
+
+A password-protected admin API under `/admin/api` backs the separate admin web app in [`../admin/`](../admin/README.md)
+(dashboard, course editing, recommender tester, demand coverage, audit log). Code: `coursedigi_backend/admin/`.
+
+```bash
+.venv/bin/coursedigi-backend db upgrade                                  # creates the 0007 admin tables
+.venv/bin/coursedigi-backend admin create-user --username AdminVardaan   # prompts twice for the password (min 12 chars)
+.venv/bin/coursedigi-backend admin list-users
+.venv/bin/coursedigi-backend admin set-password --username AdminVardaan  # also clears lockout + signs out everywhere
+.venv/bin/coursedigi-backend admin revoke-sessions --username AdminVardaan
+.venv/bin/coursedigi-backend admin unlock --username AdminVardaan
+ADMIN_COOKIE_SECURE=false .venv/bin/coursedigi-backend serve             # local http only; keep the default (true) behind HTTPS
+```
+
+Passwords are never accepted as a command-line flag; `--password-env VAR` (read from an environment variable)
+exists for automation. Endpoints (all but login need the `cd_admin` session cookie; every non-GET request needs
+the header `X-CourseDigi-Admin: 1`):
+
+| Endpoint | |
+|---|---|
+| `POST /admin/api/login` · `POST /logout` · `GET /me` | session cookie (HttpOnly, SameSite=Strict, Path=/admin/api, 8 h idle / 24 h absolute), lockout after 5 failures, 10 attempts / 15 min per IP |
+| `GET /admin/api/meta` · `GET /cities?q=` | enums, skills, fields, roles, answer options; city search for the tester |
+| `GET /admin/api/overview` | course / taxonomy / demand / data-load / user-table counts + "needs attention" lists |
+| `GET /admin/api/courses?q=&provider=&field=&status=&mode=&page=&page_size=` | search + filters (`status`: incomplete, unverified, paid, free, hindi, inactive, overridden) |
+| `GET /admin/api/courses/{id}` · `PATCH` · `DELETE …/override` | full record + override + audit; validated edit (422 with field errors); stop re-applying an override |
+| `GET /admin/api/overrides/export` | YAML of every edited course's final record (CONTRACT §3) for pasting into `shared/curated/` |
+| `POST /admin/api/recommend/debug {answers, roleId?}` | the normal Roadmap + per-role score components, excluded roles with reasons, implied skills, plan trace |
+| `GET /admin/api/demand` | per city: role coverage, postings, top-5 skills, job-portal counts (`scraper/exports/portal_counts.csv` if present) |
+| `GET /admin/api/users/summary` · `GET /admin/api/audit?limit=` | placeholder aggregates (`placeholder: true`); audit trail |
+
+**Overrides:** an admin edit updates the live `courses` row, is stored in `course_overrides`, audited, and
+re-applied at the end of every `load courses` / `load all` (a `course_overrides` line in the load report;
+overrides for course ids that no longer exist are kept and reported). The recommender snapshot refreshes at once.
+To make edits permanent, use the YAML export and paste the records into the curated file they came from.
+The recommender tester uses an optional `debug` collector in `recommend()`; learner output is identical
+with or without it. Security model and caveats: [admin/README.md](../admin/README.md#security-model).
 
 ## Examples
 

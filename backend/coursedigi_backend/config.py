@@ -65,3 +65,32 @@ def database_url() -> str:
 def cors_origins() -> list[str]:
     raw = os.environ.get("CORS_ORIGINS", "http://localhost:5173,http://localhost:4173,http://127.0.0.1:5173,http://127.0.0.1:4173")
     return [o.strip() for o in raw.split(",") if o.strip()]
+
+
+# ------------------------------------------------------------------ admin area (see admin/README.md)
+
+
+def _flag(env: str, default: bool) -> bool:
+    v = os.environ.get(env)
+    if v is None or not v.strip():
+        return default
+    return v.strip().lower() not in ("0", "false", "no", "off")
+
+
+@dataclass(frozen=True)
+class AdminSettings:
+    """Admin API security knobs. Defaults are the safe choice; see admin/README.md."""
+
+    # Secure cookie flag. Keep true behind HTTPS; set ADMIN_COOKIE_SECURE=false only for local http.
+    cookie_secure: bool = field(default_factory=lambda: _flag("ADMIN_COOKIE_SECURE", True))
+    allowed_origins: tuple[str, ...] = field(default_factory=lambda: tuple(
+        o.strip() for o in os.environ.get("ADMIN_ALLOWED_ORIGINS", "http://localhost:5174,http://127.0.0.1:5174").split(",") if o.strip()
+    ))
+    idle_seconds: int = 8 * 3600
+    absolute_seconds: int = 24 * 3600
+    max_failed_attempts: int = 5
+    lockout_seconds: int = 15 * 60
+    ip_max_attempts: int = 10
+    ip_window_seconds: int = 15 * 60
+    # optional scraper/exports/portal_counts.csv shown on the Demand screen
+    portal_counts: Path = field(default_factory=lambda: DataPaths().exports_dir / "portal_counts.csv")

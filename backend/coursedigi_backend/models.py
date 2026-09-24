@@ -346,3 +346,65 @@ class OutcomeRow(Base):
     other_role: Mapped[Optional[str]] = mapped_column(NAME, nullable=True)
     monthly_salary_inr: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
     submitted_at: Mapped[dt.datetime] = mapped_column(DateTime, server_default=func.now())
+
+
+# ---------------------------------------------------------------- admin area (migration 0007)
+# Password-protected admin UI (admin/) + /admin/api. Passwords are scrypt hashes; sessions store
+# only sha256(token). See coursedigi_backend/admin/ and admin/README.md.
+
+
+class AdminUser(Base):
+    __tablename__ = "admin_users"
+    __table_args__ = _args(UniqueConstraint("username", name="uq_admin_users_username"))
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    username: Mapped[str] = mapped_column(String(191))
+    password_hash: Mapped[str] = mapped_column(String(255))  # scrypt$n$r$p$salt_b64$hash_b64
+    created_at: Mapped[dt.datetime] = mapped_column(DateTime, server_default=func.now())
+    last_login_at: Mapped[Optional[dt.datetime]] = mapped_column(DateTime, nullable=True)
+    failed_attempts: Mapped[int] = mapped_column(Integer, default=0)
+    locked_until: Mapped[Optional[dt.datetime]] = mapped_column(DateTime, nullable=True)
+
+
+class AdminSession(Base):
+    __tablename__ = "admin_sessions"
+    __table_args__ = _args(
+        UniqueConstraint("token_hash", name="uq_admin_sessions_token_hash"),
+        Index("ix_admin_sessions_admin", "admin_id"),
+    )
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    token_hash: Mapped[str] = mapped_column(String(64))  # sha256 hex of the cookie token; the token itself is never stored
+    admin_id: Mapped[int] = mapped_column(Integer, ForeignKey("admin_users.id", ondelete="CASCADE"))
+    created_at: Mapped[dt.datetime] = mapped_column(DateTime, server_default=func.now())
+    expires_at: Mapped[dt.datetime] = mapped_column(DateTime)  # absolute limit (24h)
+    last_seen_at: Mapped[dt.datetime] = mapped_column(DateTime)  # idle limit (8h) counts from here
+    ip: Mapped[Optional[str]] = mapped_column(String(64), nullable=True)
+    user_agent: Mapped[Optional[str]] = mapped_column(String(255), nullable=True)
+
+
+class AdminAudit(Base):
+    __tablename__ = "admin_audit"
+    __table_args__ = _args(Index("ix_admin_audit_entity", "entity", "entity_id"), Index("ix_admin_audit_at", "at"))
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    admin_id: Mapped[Optional[int]] = mapped_column(Integer, ForeignKey("admin_users.id", ondelete="SET NULL"), nullable=True)
+    action: Mapped[str] = mapped_column(String(64))  # login | logout | course.update | course.override_removed | user.* ...
+    entity: Mapped[Optional[str]] = mapped_column(String(64), nullable=True)
+    entity_id: Mapped[Optional[str]] = mapped_column(String(191), nullable=True)
+    before: Mapped[Optional[dict[str, Any]]] = mapped_column(JSON, nullable=True)
+    after: Mapped[Optional[dict[str, Any]]] = mapped_column(JSON, nullable=True)
+    at: Mapped[dt.datetime] = mapped_column(DateTime, server_default=func.now())
+
+
+class CourseOverride(Base):
+    """Admin edits to a course, re-applied by `load courses` after the files are loaded.
+    No FK to courses on purpose: an override survives its course disappearing from the files."""
+
+    __tablename__ = "course_overrides"
+    __table_args__ = _args()
+
+    course_id: Mapped[str] = mapped_column(COURSE_ID, primary_key=True)
+    fields: Mapped[dict[str, Any]] = mapped_column(JSON)  # {field: value} in PATCH form (snake_case)
+    updated_by: Mapped[Optional[str]] = mapped_column(String(191), nullable=True)
+    updated_at: Mapped[dt.datetime] = mapped_column(DateTime, server_default=func.now(), onupdate=func.now())
