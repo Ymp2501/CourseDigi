@@ -3,18 +3,18 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-from typing import Optional
+from typing import List, Optional
 
 import typer
 
 from .config import AppConfig, load_config
-from .contract_exports import CityIndex, export_courses_jsonl, export_demand, export_role_coverage
+from .contract_exports import CityIndex, export_courses_jsonl, export_demand, export_portal_counts, export_role_coverage
 from .courses.pipeline import RAW_TABLE as COURSE_RAW_TABLE, collect_courses, parse_courses
 from .courses.registry import COURSE_REGISTRY
 from .db import Database
 from .dedupe import run_dedupe
 from .fetcher import Fetcher
-from .firecrawl_seed import import_seed_dir
+from .firecrawl_seed import DEFAULT_SEED_DIRS, import_seed_dirs
 from .logging_setup import setup_logging
 from .models import RawResponse, utcnow
 from .pipeline import collect as run_collect, parse_all
@@ -197,6 +197,8 @@ def _contract_exports(cfg: AppConfig, db: Database, out: Path, courses_all: Opti
             role_ids = sorted({r for _, r in d.role_totals})
         cov_path, n_cov = export_role_coverage(db, out, CityIndex.load(cities_path), role_ids, d)
         typer.echo(f"wrote {n_cov} rows to {cov_path}")
+        pc_path, n_pc = export_portal_counts(db, out, CityIndex.load(cities_path))
+        typer.echo(f"wrote {n_pc} rows to {pc_path} (portal counts; not used in demand)")
     else:
         typer.echo(f"warning: {cities_path} not found - skill_demand.csv / role_demand.csv not written", err=True)
     only_tagged = cfg.courses.export_only_tagged if courses_all is None else not courses_all
@@ -250,24 +252,34 @@ def import_raw(
 
 @app.command("import-firecrawl-seed")
 def import_firecrawl_seed(
-    directory: Optional[Path] = typer.Argument(None, help="Seed directory (default: seed/firecrawl_jobs/ next to the config)."),
+    directories: Optional[List[str]] = typer.Argument(
+        None, help="Seed directories or glob patterns (default: seed/firecrawl_jobs/ AND seed/parallel_jobs/ "
+                   "next to the config; a default dir that does not exist is skipped)."),
 ):
     """Store Firecrawl / web-search job seed files (coursedigi.firecrawl_jobs.v1) as raw responses.
 
-    Idempotent. Then run: parse -> tag -> export.
+    Parallel web-search files with an `extracted` block become source `parallel_jobs` (real postings);
+    their portal counts go to the `portal_counts` table. Idempotent. Then run: parse -> tag -> export.
     """
     cfg = _cfg()
-    d = directory or cfg.resolve_path("seed/firecrawl_jobs")
+    if directories:
+        dirs = [str(d) for d in directories]
+    else:
+        dirs = [str(cfg.resolve_path(d)) for d in DEFAULT_SEED_DIRS if cfg.resolve_path(d).is_dir()]
+        if not dirs:
+            typer.echo(f"error: none of the default seed directories exist: {', '.join(DEFAULT_SEED_DIRS)}", err=True)
+            raise typer.Exit(1)
     db = _db(cfg)
     try:
-        s = import_seed_dir(cfg, db, d)
+        s = import_seed_dirs(cfg, db, dirs)
     except FileNotFoundError as exc:
         typer.echo(f"error: {exc}", err=True)
         raise typer.Exit(1)
     finally:
         db.close()
-    typer.echo(f"seed files: {s.files_seen}; stored new: {s.stored_new}; already stored: {s.already_stored}; "
-               f"by tool: {s.by_tool}; malformed: {len(s.malformed)}")
+    typer.echo(f"seed dirs: {len(s.dirs)}; seed files: {s.files_seen}; stored new: {s.stored_new}; "
+               f"already stored: {s.already_stored}; by tool: {s.by_tool}; by source: {s.by_source}; "
+               f"portal counts: {s.portal_counts}; malformed: {len(s.malformed)}")
     for name, err in s.malformed:
         typer.echo(f"  skipped {name}: {err}")
     typer.echo("next: coursedigi-scraper parse && coursedigi-scraper tag && coursedigi-scraper export")

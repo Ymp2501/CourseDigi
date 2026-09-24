@@ -1,0 +1,7 @@
+{"format": "coursedigi.firecrawl_jobs.v1", "tool": "parallel_web_search",
+ "fetched_at": "2026-09-23T10:06:00Z", "city": "lucknow", "role_hint": "accounts_assistant",
+ "query": "accountant jobs Lucknow", "page_url": null,
+ "request": {"objective": "hand-made test fixture", "search_queries": ["accountant jobs Lucknow"]},
+ "response": {"error": {"code": -32000, "message": "You've hit the free-tier rate limit"}, "results": []},
+ "extracted": {"postings": [], "portal_counts": []},
+ "checks": "rate limited"}

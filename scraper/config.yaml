@@ -178,6 +178,14 @@ sources:
       - ncs.gov.in
       # - {domain: example.in, url_pattern: "/jobs-in-"}   # url_pattern = which result URLs are LISTING pages
 
+  # Parallel web-search seed files with an `extracted` block (seed/parallel_jobs/). IMPORT-ONLY: this adapter never
+  # fetches anything (`collect` does nothing for it); `import-firecrawl-seed` stores the files, `parse` reads them.
+  # The excerpts come from job-board listing pages whose ToS restrict automated collection - see DATA_NOTES.md.
+  parallel_jobs:
+    enabled: false
+    require_role_family: false    # keep postings of ANY roles.yaml role
+    page_city_for_unmatched_location: false
+
 # =====================================================================================
 # COURSES  (`coursedigi-scraper courses collect|parse|stats|export`)
 # Targeted collection only: every query-based source runs one search per term below (or

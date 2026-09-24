@@ -1,0 +1,8 @@
+{"format": "coursedigi.firecrawl_jobs.v1", "tool": "parallel_web_search",
+ "fetched_at": "2026-09-23T10:05:00Z", "city": "jaipur", "role_hint": "qa_tester",
+ "query": "manual tester jobs Jaipur fresher", "page_url": null,
+ "request": {"objective": "hand-made test fixture", "search_queries": ["manual tester jobs Jaipur fresher"]},
+ "response": {"search_id": "search_test_2", "results": [
+   {"url": "https://www.naukri.com/software-testing-jobs-in-bengaluru", "title": "Software Testing Jobs in Bengaluru", "excerpts": ["Bengaluru only"]}]},
+ "extracted": {"postings": [], "portal_counts": []},
+ "checks": "searched, 0 Jaipur postings"}

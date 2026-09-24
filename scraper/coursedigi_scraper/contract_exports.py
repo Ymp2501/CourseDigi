@@ -54,6 +54,7 @@ log = get_logger(__name__)
 SKILL_DEMAND_HEADER = ["city_id", "role_id", "skill_id", "postings_with_skill", "postings_total", "share",
                        "window_start", "window_end"]
 ROLE_DEMAND_HEADER = ["city_id", "role_id", "postings_total", "window_start", "window_end"]
+PORTAL_COUNTS_HEADER = ["city_id", "role_id", "domain", "count", "text", "fetched_at"]
 ROLE_COVERAGE_HEADER = ["city_id", "role_id", "sampled", "postings_found", "window_start", "window_end"]
 SEED_SOURCE = "firecrawl_jobs"
 SEED_SOURCES = ("firecrawl_jobs", "parallel_jobs")
@@ -262,6 +263,38 @@ def export_role_coverage(db: Database, out_dir: str | Path, cities: CityIndex, r
                 n += 1
     log.info("role_coverage_exported", extra={"path": str(path), "rows": n, "cities": data_cities,
                                               "sampled": sum(1 for _ in seeded)})
+    return path, n
+
+
+def export_portal_counts(db: Database, out_dir: str | Path, cities: CityIndex) -> tuple[Path, int]:
+    """Write portal_counts.csv: job-portal "N live X jobs in <city>" counts copied from Parallel search excerpts.
+
+    One row per stored count (city mapped to a cities.json id; unmapped cities are skipped). These are the
+    portals' own numbers for their own (differently defined, overlapping, often padded) listing pages. They
+    are kept as a FUTURE demand signal only and are NOT used in role_demand.csv / skill_demand.csv.
+    """
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    path = out / "portal_counts.csv"
+    rows = db.con.execute("SELECT city, role_id, domain, count, text, fetched_at FROM portal_counts "
+                          "ORDER BY city, role_id, domain, count DESC, text").fetchall()
+    n = 0
+    seen: set[tuple] = set()
+    with path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(PORTAL_COUNTS_HEADER)
+        for city, role, domain, count, text, fetched in rows:
+            cid = cities.city_id(city) if city else None
+            if not cid:
+                continue
+            key = (cid, role, domain, count, text)
+            if key in seen:  # the same count copied from two searches
+                continue
+            seen.add(key)
+            w.writerow([cid, role or "", domain or "", count, text or "",
+                        fetched.strftime("%Y-%m-%dT%H:%M:%SZ") if fetched else ""])
+            n += 1
+    log.info("portal_counts_exported", extra={"path": str(path), "rows": n})
     return path, n
 
 
