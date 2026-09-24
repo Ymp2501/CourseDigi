@@ -40,3 +40,11 @@ Data flow: `scraper` (DuckDB) → `exports/*.csv|jsonl` + `shared/*.yaml` → `b
 
 Out of scope for v1: real authentication, the recommendation engine, SMS/WhatsApp
 reminders, analytics, deployment, skill extraction.
+
+## Deploying the learner site (Vercel)
+
+`vercel.json` at the repo root builds `web/` (`npm ci && npm run build` in `web/`, output `web/dist`),
+so the Vercel project needs **no** Root Directory or framework settings. The deployed site runs on the
+built-in mock data. To use the real recommender, deploy `backend/` somewhere that runs Python + MySQL
+(not Vercel) and set `VITE_RECS_API_BASE_URL` in the Vercel project's Environment Variables, then redeploy.
+The admin app (`admin/`) is intentionally not deployed with it.

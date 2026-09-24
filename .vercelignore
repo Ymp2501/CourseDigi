@@ -1,0 +1,7 @@
+# Only web/ is deployed; keep uploads small.
+admin/
+backend/
+scraper/
+shared/
+**/node_modules/
+**/.venv/
