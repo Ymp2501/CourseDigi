@@ -3,16 +3,12 @@
 import { useEffect, useRef } from 'react';
 import { useI18n } from '../i18n';
 import { useSession } from '../store/session';
-import { useFlash } from '../store/flash';
-import { navigate } from '../lib/router';
-import * as api from '../api';
 import { ArrowUpRight, X } from './Icons';
 import { LangSwitch } from './LangSwitch';
 
 export function Menu({ onClose }: { onClose(): void }) {
   const { t } = useI18n();
   const session = useSession();
-  const { notify } = useFlash();
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -44,18 +40,13 @@ export function Menu({ onClose }: { onClose(): void }) {
     };
   }, [onClose]);
 
-  const logout = async () => {
-    await api.logout().catch(() => api.setToken(null)); // log out locally even if offline
-    session.endSession();
-    notify(t('menu.loggedOut'));
-    onClose();
-    navigate('/');
-  };
-
-  const authed = session.status === 'authed';
-  const links: Array<[string, string]> = authed
-    ? [['/roadmap', 'menu.roadmap'], ['/progress', 'menu.progress'], ['/settings', 'menu.settings'], ['/privacy', 'menu.privacy']]
-    : [['/', 'menu.home'], ['/start', 'menu.getStarted'], ['/login', 'menu.login'], ['/privacy', 'menu.privacy']];
+  // No sign-in, so no log out. Adults: their pages. Guests: roadmap + start over. Nobody: get started.
+  const links: Array<[string, string]> =
+    session.status === 'adult'
+      ? [['/roadmap', 'menu.roadmap'], ['/progress', 'menu.progress'], ['/settings', 'menu.settings'], ['/privacy', 'menu.privacy']]
+      : session.status === 'guest'
+        ? [['/roadmap', 'menu.roadmap'], ['/start-over', 'startOver.cta'], ['/privacy', 'menu.privacy']]
+        : [['/', 'menu.home'], ['/start', 'menu.getStarted'], ['/privacy', 'menu.privacy']];
 
   return (
     <div id="site-menu" className="menu" role="dialog" aria-modal="true" aria-labelledby="menu-title" ref={ref}>
@@ -81,14 +72,6 @@ export function Menu({ onClose }: { onClose(): void }) {
               </a>
             </li>
           ))}
-          {authed && (
-            <li>
-              <button type="button" className="row-link" onClick={logout}>
-                <span>{t('menu.logout')}</span>
-                <ArrowUpRight />
-              </button>
-            </li>
-          )}
         </ul>
       </nav>
     </div>

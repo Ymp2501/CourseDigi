@@ -9,7 +9,7 @@ import { useAsync } from '../lib/useAsync';
 import * as api from '../api';
 import type { Answers } from '../api';
 import { QUESTIONS, firstUnanswered, questionOptions, sanitizeAnswers, visibleQuestions, type Question } from '../config/questions';
-import { AuthGate } from '../components/AuthGate';
+import { ProfileGate } from '../components/ProfileGate';
 import { PageTitle } from '../components/PageTitle';
 import { Pill } from '../components/PillButton';
 import { BackButton } from '../components/Bits';
@@ -21,9 +21,9 @@ type Value = string | string[] | undefined;
 
 export default function Onboarding({ params }: { params: Record<string, string> }) {
   return (
-    <AuthGate>
+    <ProfileGate>
       <QuestionScreen qid={params.qid} />
-    </AuthGate>
+    </ProfileGate>
   );
 }
 

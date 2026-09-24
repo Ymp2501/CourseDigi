@@ -4,18 +4,22 @@ A small React + TypeScript app (Vite) that builds a personalised course roadmap 
 Hindi first, English second. Built for low-end Android phones on patchy mobile data.
 
 - No router, i18n, UI or animation libraries: only `react` and `react-dom` at runtime.
-- Runs fully in the browser on **mock data** until a real back end exists (see "Replacing the mocks").
+- **No sign-in.** No OTP, phone number, email or password. "Create my account" saves the learner's data
+  **on this phone, in this browser only** (localStorage). There is no server copy and no way to recover it
+  on another device; the app says so plainly. Under-18s use **guest mode**: nothing is saved beyond the tab.
+- Recommendations come from an in-browser mock engine by default, or from the recommendation back end
+  (`backend/`) in hybrid mode (see "Hybrid mode"). Either way, the learner's data stays on the device.
 
 ## Setup and running
 
 ```bash
 cd web
 npm install
-npm run dev          # http://localhost:5173 (mock API)
+npm run dev          # http://localhost:5173 (mock recommendations, no server needed)
 npm run build        # type-check (tsc) + production build into dist/
 npm run preview      # serve dist/ at http://localhost:4173
 npm run typecheck    # tsc only
-npm run check:i18n   # hi.json and en.json must have identical keys and placeholders
+npm run check:i18n   # same keys + placeholders in hi/en, every code key exists, no unused keys
 ```
 
 `dist/` is plain static files (relative `base: './'`, hash routes like `#/roadmap`), so it works from any
@@ -31,21 +35,21 @@ web/
     main.tsx                 bootstraps i18n, session, flash providers
     App.tsx                  route table (every screen but Landing is lazy-loaded), shell, banners
     api/
-      index.ts               THE API module: typed functions all screens call
-      types.ts               all request/response types + ApiError
-      http.ts, http-api.ts   real fetch client (timeout, JSON errors) + endpoint mapping
-      token.ts               session token (sessionStorage)
-      mock/                  in-browser mock: fake db, latency, debug flags, stand-in engine, fixtures/
-    consent/                 parent-consent module: ConsentProvider interface + mock + http providers
+      index.ts               THE API module: typed functions all screens call (local data + recommendations)
+      local-store.ts         the learner's data on this device: versioned localStorage / sessionStorage
+      types.ts               all data types + ApiError
+      http.ts                fetch client for the recommendation back end (timeout, JSON errors, no auth)
+      hybrid-api.ts          recommendations from backend/ (VITE_RECS_API_BASE_URL)
+      mock/                  in-browser stand-in recommendation engine: latency, debug flags, fixtures/
     config/
       questions.ts           onboarding questions as data (order, conditions, options)
       skills.config.json     onboarding skills checklist (served via api.getSkillsConfig)
     i18n/                    tiny i18n provider + locales/hi.json, en.json
-    store/                   session (who is logged in, answers, sign-up flow) + flash messages
+    store/                   session (the profile on this device as React state) + flash messages
     lib/                     hash router, useAsync, useOnline, validation, storage helpers, age
-    components/              Header, Menu, Footer, StateView, ErrorBoundary, Form, CityPicker, …
-    screens/                 Landing, Entry, EducationLater, auth/*, Consent, Onboarding, Roadmap,
-                             Progress, Outcome, Settings, NotFound
+    components/              Header, Menu, Footer, StateView, ProfileGate, ErrorBoundary, Form, CityPicker, …
+    screens/                 Landing, Entry, EducationLater, start/* (BirthYear, Privacy, GuestNotice,
+                             StartOver), Onboarding, Roadmap, Progress, Outcome, Settings, NotFound
     styles/global.css        the whole design system (tokens on :root)
 ```
 
@@ -53,19 +57,23 @@ web/
 
 | Route | Screen |
 |---|---|
-| `#/` | Landing |
-| `#/start` | "Looking for a job in the next 12 months?" |
-| `#/education` | Education guidance "coming later" + useful links (no account) |
-| `#/signup`, `#/login` | Phone or email |
-| `#/verify` | OTP (resend countdown) |
-| `#/birth-year` | Year of birth |
-| `#/privacy` | Plain-language privacy notice + one "I agree" (read-only when opened from the menu) |
-| `#/consent` | Parent consent (only for under-18s) |
+| `#/` | Landing. No profile: "Get started". Profile on this device (or guest in this tab): "Continue to my roadmap" + "Start over" |
+| `#/start` | "Looking for a job in the next 12 months?" (No → education screen) |
+| `#/education` | Education guidance "coming later" + useful links (no profile) |
+| `#/birth-year` | Year of birth (step 1 of 2). 18+ → `#/privacy`, under 18 → `#/guest` |
+| `#/privacy` | Plain-language notice + one "I agree — create my account" (read-only when opened from the menu/footer) |
+| `#/guest` | Under 18: "we won't save anything" + "Continue as guest" |
+| `#/start-over` | Confirmation: erases everything on this device, then back to `#/start` |
 | `#/onboarding/:question` | One question per screen; `?return=roadmap|settings` edits one answer |
 | `#/roadmap` | Target roles, skill gap, ordered course path, answer summary |
-| `#/progress` | Per-course status, weekly check-in, stop reasons, certificate link |
-| `#/outcome` | Interview / job / role / optional salary |
-| `#/settings` | All stored data, edit answers, reminders, log out, delete account |
+| `#/progress` | Per-course status, weekly check-in, stop reasons, certificate link (adults; guests see an explainer) |
+| `#/outcome` | Interview / job / role / optional salary (adults; guests see an explainer) |
+| `#/settings` | "Your data on this phone": every stored value, edit answers, download JSON, delete (adults) |
+
+Screens that need a profile are wrapped in `ProfileGate`: with no profile you get "Let's start first" +
+"Get started"; `adultOnly` screens show guests a plain explainer with a link back to the roadmap.
+The menu shows Roadmap / Progress / My data for adults, Roadmap / Start over for guests, and Home /
+Get started otherwise. There is no log out (there is nothing to log out of).
 
 ## Language strings
 
@@ -74,8 +82,10 @@ All UI text lives in `src/i18n/locales/hi.json` and `en.json` (nested objects, d
 **Add a string**
 1. Add the key to **both** files, e.g. `"roadmap": { "hello": "नमस्ते {name}" }` / `"Hello {name}"`.
 2. Use it: `const { t } = useI18n(); t('roadmap.hello', { name })`.
-3. Run `npm run check:i18n` — it fails if keys or `{placeholders}` differ between languages, or if a
-   literal key used in code is missing.
+3. Run `npm run check:i18n` — it fails if keys or `{placeholders}` differ between languages, if a
+   literal key used in code is missing, or if a key is never used. A key counts as used when it appears
+   as a string literal anywhere in `src/`, or starts with the static prefix of a template literal
+   (`` t(`q.${id}.opt.${o}`) `` covers every `q.*` key), so dynamic keys never cause false alarms.
 
 Missing keys fall back to the other language, then to the key itself (with a console warning in dev).
 Content that comes from data (role names, course titles, reasons) is **not** in the locale files: it
@@ -88,56 +98,57 @@ arrives from the API as `{ hi, en }` objects and is shown with `pick(value)`.
    fall back), and turn `LangSwitch` into a small list.
 
 Hindi is bundled (it is the default); other languages are separate chunks loaded on first switch.
-The choice is remembered in `localStorage["cd.lang"]` — the only thing the app stores there.
+The choice is remembered in `localStorage["cd.lang"]` (for everyone, profile or not).
 
-## Replacing the mocks with the real API
+## Where the learner's data lives (device-only accounts)
 
-Set the base URL at build time:
+All reads and writes of the learner's own data go through `src/api/local-store.ts` (re-exported by
+`src/api/index.ts`; screens never touch storage directly).
 
-```bash
-VITE_API_BASE_URL=https://api.coursedigi.example/v1 npm run build
+| Who | Where | Lifetime |
+|---|---|---|
+| Adult (18+) who pressed "I agree — create my account" | `localStorage["cd.profile.v1"]` | until Settings → Delete, "Start over", or the browser's data is cleared |
+| Guest (under 18) | `sessionStorage["cd.guest.v1"]` (memory if sessionStorage is blocked) | until the tab is closed (memory: until reload) |
+| Everyone | `localStorage["cd.lang"]` (language choice) | kept even after Delete (not personal) |
+| Mock only | `sessionStorage["cd.mockError"]` (debug flag) | the tab |
+
+The stored document is `{ profile, progress }` (types `Profile`, `ProgressData` in `types.ts`):
+
+```jsonc
+{
+  "profile": {
+    "schemaVersion": 1, "isGuest": false, "yearOfBirth": 2001, "createdAt": "2026-09-24T10:00:00.000Z",
+    "answers": { "qualification": "graduate", "subject": "commerce", "cityId": "jaipur", ... },
+    "selectedRoleId": "accounts_assistant"
+  },
+  "progress": {
+    "courses": [{ "courseId": "tally_basics", "status": "in_progress", "lastCheckinAt": "..." }],
+    "outcome": { "gotInterview": true, "gotJob": false, "submittedAt": "..." }
+  }
+}
 ```
 
-With it set, `src/api/index.ts` loads `http-api.ts` instead of `mock/`. Nothing else changes.
-Request/response shapes are in `src/api/types.ts`. Auth is `Authorization: Bearer <sessionToken>`.
-Errors must be JSON `{ "code": ApiErrorCode, "message"?: string }` (codes in `types.ts`, e.g.
-`invalid_otp`, `guest_mode`); otherwise the HTTP status is mapped (401 → unauthorized, 404, 400/422 →
-validation, else server). Requests time out after 15 s.
+No name, phone number, email or other contact detail exists anywhere in the app. Guests never have
+`progress` stored; the progress/outcome functions refuse to save for them.
 
-| Function | Method & path | Body → Response |
-|---|---|---|
-| requestOtp | `POST /auth/otp` | `{contact}` → `OtpRequestResult` |
-| verifyOtp | `POST /auth/otp/verify` | `{contact, code}` → `VerifyOtpResult` |
-| createAccount | `POST /accounts` | `CreateAccountInput` → `SessionResult` |
-| logout | `POST /auth/logout` | — → 204 |
-| getProfile | `GET /me` | → `Profile` |
-| saveAnswers | `PUT /me/answers` | `{answers}` → `Profile` (403 `guest_mode` while consent pending) |
-| setReminders | `PUT /me/reminders` | `{on}` → `Profile` |
-| selectRole | `PUT /me/selected-role` | `{roleId}` → 204 |
-| getAccountData | `GET /me/export` | → `AccountData` |
-| deleteAccount | `DELETE /me` | → 204 |
-| getSkillsConfig | `GET /config/skills` | → `SkillsConfig` |
-| searchCities | `GET /cities?q=` | → `City[]` (match Hindi, English and old names) |
-| getCity | `GET /cities/:id` | → `City` |
-| listRoles | `GET /roles` | → `RoleSummary[]` |
-| getRoadmap | `GET /roadmap?roleId=` | → `Roadmap` (uses stored answers) |
-| getRoadmap (guest) | `POST /roadmap/preview` | `{answers, roleId?}` → `Roadmap` (answers not stored) |
-| getProgress | `GET /progress` | → `ProgressData` |
-| updateCourseStatus | `PUT /progress/courses/:id` | `{status, stopReason?}` → `ProgressData` |
-| submitWeeklyCheckin | `POST /progress/courses/:id/checkins` | `{answer, stopReason?}` → `ProgressData` |
-| submitCertificate | `PUT /progress/courses/:id/certificate` | `{url}` → `ProgressData` |
-| submitOutcome | `POST /outcome` | `Outcome` → `Outcome` |
-| consent: requestConsent | `POST /consent` | `{parentPhone}` → `{status}` |
-| consent: getStatus | `GET /consent` | → `{status}` |
-| consent: cancel | `DELETE /consent` | → 204 |
+- **Schema changes:** bump `SCHEMA_VERSION` in `local-store.ts` and add a step to `MIGRATIONS`
+  (`{ [fromVersion]: doc => upgradedDoc }`). Unreadable documents, or ones from a newer app version,
+  are ignored (treated as "no profile"); they are overwritten only if the learner creates a new one.
+- **Storage blocked or full:** every access is in try/catch. If the browser refuses to save when the
+  learner agrees to the notice, the privacy screen shows "Your browser isn't letting us save" with
+  "Try again" and "Continue as guest". A failed later save shows the `errors.storage` message inline.
+  If localStorage can't even be read at start-up, the landing page says saving is blocked.
+- **Download my data** (Settings) saves the stored document as `coursedigi-my-data-YYYY-MM-DD.json`
+  (built in the browser, works offline). There is no import yet.
+- **Delete** (Settings, with a confirmation tick box) and **Start over** remove `cd.profile.v1` and
+  `cd.guest.v1`. Keys left by the old sign-in version (`cd.session`, `cd.draft`, `cd.mockdb` in
+  sessionStorage) are removed on start-up.
+- Two tabs open at once each keep their own copy in memory; the last save wins.
 
-The recommendation logic in `src/api/mock/engine.ts` is only a stand-in so the UI can be built; the
-real engine belongs on the back end.
+## Hybrid mode: real recommendations from `backend/`
 
-## Hybrid mode: real recommendations, mocked accounts
-
-The recommendation back end in `../backend/` implements only the reference-data and roadmap
-endpoints. To use it while login, consent, progress and settings stay on the in-browser mock:
+With no configuration, recommendations come from the stand-in engine in `src/api/mock/engine.ts`
+(fixture data, fake 300–700 ms latency, nothing sent anywhere). To use the real recommendation back end:
 
 ```bash
 # terminal 1 (see backend/README.md for MySQL + data loading)
@@ -146,36 +157,34 @@ cd backend && .venv/bin/coursedigi-backend serve          # http://127.0.0.1:800
 cd web && VITE_RECS_API_BASE_URL=http://127.0.0.1:8000 npm run dev
 ```
 
-(or put `VITE_RECS_API_BASE_URL=...` in `web/.env.local`; see `.env.example`). `VITE_API_BASE_URL`, when
-set, wins and turns hybrid mode off.
+(or put `VITE_RECS_API_BASE_URL=...` in `web/.env.local`; see `.env.example`). `src/api/hybrid-api.ts` then calls:
 
-In hybrid mode (`src/api/hybrid-api.ts`) `getSkillsConfig`, `searchCities`, `getCity`, `listRoles` and
-`getRoadmap` call the back end; `getRoadmap` sends the profile's answers (or the guest draft in guest mode)
-plus the role id to `POST /roadmap/preview`. Everything else is the mock, so the demo OTP `123456` still
-works. Skill, city and role ids all come from the back end: answers saved earlier with old mock ids are
-handled gracefully (unknown skill ids are ignored; an unknown city gives the normal "check your answers"
-error, and the city question shows empty so it can be picked again). The back end must allow the web
-origin in `CORS_ORIGINS` (default: `localhost`/`127.0.0.1` on ports 5173 and 4173).
+| Function | Method & path | Sent → Response |
+|---|---|---|
+| getSkillsConfig | `GET /config/skills` | → `SkillsConfig` |
+| searchCities | `GET /cities?q=` | → `City[]` (match Hindi, English and old names) |
+| getCity | `GET /cities/:id` | → `City` (404 → `null`) |
+| listRoles | `GET /roles` | → `RoleSummary[]` |
+| getRoadmap | `POST /roadmap/preview` | `{answers, roleId?}` → `Roadmap` |
+| getCourseTitles | `GET /courses?ids=a,b` | → `[{id, title}]` (Settings only; on failure the ids are shown) |
 
-`getAccountData` (Settings → "your data") is the mock's, with course titles looked up on the back end via
-`GET /courses?ids=a,b` (a small back-end addition, not part of the full-API contract); if that call fails
-the ids are shown.
+**What is sent:** only `answers` (passed through `sanitizeAnswers`, so only the onboarding question
+fields) and the chosen role id. Never the year of birth, progress, outcome, a device id or any contact
+detail. Requests have no `Authorization` header and use `credentials: 'omit'` (no cookies). Errors must be
+JSON `{ "code": ApiErrorCode, "message"?: string }`, otherwise the HTTP status is mapped (404 → not_found,
+400/422 → validation, else server). Requests time out after 15 s. The back end must allow the web origin
+in `CORS_ORIGINS` (default: `localhost`/`127.0.0.1` on ports 5173 and 4173).
 
-## Parent consent: swapping the verification method
+Skill, city and role ids all come from the back end: answers saved earlier with old mock ids are handled
+gracefully (unknown skill ids are ignored; an unknown city gives the normal "check your answers" error,
+and the city question shows empty so it can be picked again).
 
-Everything consent-related goes through `ConsentProvider` (`src/consent/types.ts`):
-`requestConsent(parentPhone)`, `getStatus()`, `cancel()` and an optional demo-only `simulateApproval()`.
-The consent screen only calls these and polls `getStatus()` every 15 s (paused offline / in a hidden tab).
+The privacy notice adapts: in mock mode it says nothing is sent; in hybrid mode it says only the answers
+are sent, to work out recommendations.
 
-To use a different method (OTP to the parent, a signed SMS link, DigiLocker, in-person at a centre…):
-1. Write a new provider in `src/consent/` implementing `ConsentProvider`.
-2. Return it from `getConsentProvider()` in `src/consent/index.ts`.
-3. If the method needs extra input (e.g. the parent's OTP typed on the student's phone), add that step
-   to `src/screens/Consent.tsx`; the rest of the app only looks at `profile.consentStatus`.
-
-Until approval the student is in **guest mode**: answers stay in `sessionStorage["cd.draft"]` (never sent
-to the server), the roadmap is computed with `POST /roadmap/preview`, and progress/outcome saving is off.
-On approval the draft is saved to the account and deleted from the device.
+The old full-REST mode (`VITE_API_BASE_URL`, `http-api.ts`, bearer tokens, `/auth/*`, `/me/*`,
+`/progress/*`, `/consent`) was removed with sign-in: with device-only accounts there is nothing for such
+a server to hold. See DEVIATIONS.md.
 
 ## Editing the skills checklist
 
@@ -195,21 +204,16 @@ with a matching `preferredTrades` a small boost.
 
 ## Mock demo tips
 
-- **OTP is always `123456`** (a "Demo" box on the OTP screen says so). Any other code shows the error.
-- **Parent approval:** on `#/consent` press "Demo: simulate parent approval".
-- **Force errors:** add `?mockError=1` *before* the hash, e.g. `http://localhost:4173/?mockError=1#/roadmap`.
-  Also `?mockError=offline`, `?mockError=timeout`. `?mockError=0` turns it off. Remembered for the tab.
-- Real offline mode works too (DevTools → Network → Offline): banner + offline states.
+- **Force errors** (mock recommendations only): add `?mockError=1` *before* the hash, e.g.
+  `http://localhost:4173/?mockError=1#/roadmap`. Also `?mockError=offline`, `?mockError=timeout`.
+  `?mockError=0` turns it off. Remembered for the tab. Saving your own data is local and unaffected.
+- Real offline mode works too (DevTools → Network → Offline): banner + offline states. Progress can
+  still be saved offline (it is local), but the roadmap needs the recommendation engine.
 - "No jobs matched" empty state: choose qualification "Other / below Class 12".
-- The mock database is `sessionStorage["cd.mockdb"]`: it survives reloads but is wiped when the tab
-  closes, so "log in" only finds accounts created in the same tab.
+- Guest mode: enter a year of birth that makes you under 18 (e.g. the current year − 16).
+- Storage blocked: open the app in a browser profile that blocks site data; the privacy screen offers
+  "Continue as guest".
 - Fixture courses/providers are **illustrative**: real platforms, approximate titles/hours/fees.
-
-## Privacy rules in the code
-
-- `localStorage`: only `cd.lang` (language choice).
-- `sessionStorage`: `cd.session` (token), `cd.draft` (guest-mode answers), `cd.mockdb` / `cd.mockError`
-  (mock only). Sign-up details (contact, year of birth) are kept in memory only.
 
 ## Accessibility and performance notes
 
@@ -222,8 +226,12 @@ with a matching `preferredTrades` a small boost.
 
 ## Known limitations
 
-- Age uses year of birth only: someone who turns 18 later this year is treated as 18 (no consent).
+- Age uses year of birth only: someone who turns 18 later this year is treated as 18 (can save data).
+- Device-only accounts: data is lost if the browser's data is cleared or the phone changes, anyone
+  using the same browser can see it, and there is no way to move it to another device (the JSON
+  download is a copy for the learner, not an import). See DEVIATIONS.md.
+- Guests (under 18) lose their answers when the tab closes; nothing (not even progress) is saved.
 - Progress is tied to course ids; if answers change and a course leaves the path, its old progress is
   still kept (and shown in Settings) but not on the Progress screen.
-- Reminders are only a stored preference; sending them is out of scope.
+- No reminders: with no contact details there is nothing to send them to (the setting was removed).
 - No service worker / offline caching yet; the offline banner and states explain what happened.

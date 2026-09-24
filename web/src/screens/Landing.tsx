@@ -8,7 +8,7 @@ import { ArrowRight } from '../components/Icons';
 // Not lazy-loaded: this is the first thing most people see, so it ships in the main chunk.
 export default function Landing() {
   const { t } = useI18n();
-  const { status } = useSession();
+  const { status, storageBlocked } = useSession();
   const steps = ['answer', 'roadmap', 'learn', 'job'] as const;
   return (
     <>
@@ -18,15 +18,16 @@ export default function Landing() {
           <PageTitle className="hero__title">{t('landing.title')}</PageTitle>
           <p className="lead">{t('landing.lead')}</p>
           <div className="actions">
-            {status === 'authed' ? (
-              <PillLink to="/roadmap" arrow>{t('landing.myRoadmap')}</PillLink>
+            {status === 'none' ? (
+              <PillLink to="/start" arrow>{t('landing.cta')}</PillLink>
             ) : (
               <>
-                <PillLink to="/start" arrow>{t('landing.cta')}</PillLink>
-                <PillLink to="/login" variant="light">{t('landing.login')}</PillLink>
+                <PillLink to="/roadmap" arrow>{t('landing.continue')}</PillLink>
+                <PillLink to="/start-over" variant="light">{t('startOver.cta')}</PillLink>
               </>
             )}
           </div>
+          {status === 'none' && storageBlocked && <p className="muted">{t('landing.storageBlocked')}</p>}
         </div>
       </section>
 

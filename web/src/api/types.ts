@@ -1,5 +1,5 @@
 // Shared types for everything that crosses the API boundary.
-// The real back end must return exactly these shapes (see README "Replacing the mocks").
+// The recommendation back end (hybrid mode) returns exactly these shapes (see README "Hybrid mode").
 
 export type Lang = 'hi' | 'en';
 
@@ -9,56 +9,23 @@ export interface Bilingual {
   en: string;
 }
 
-// ---------- Account ----------
-
-export type ContactKind = 'phone' | 'email';
-export interface Contact {
-  kind: ContactKind;
-  value: string;
-}
+// ---------- Profile (kept on this device only — there are no server accounts) ----------
 
 /**
- * not_needed = adult; required = minor, no request sent yet; pending = request sent;
- * approved / declined = parent answered. Anything other than not_needed/approved = guest mode.
+ * The learner's profile. Adults: saved in this browser's localStorage (see api/local-store.ts).
+ * Under-18 guests: kept for the current tab only (sessionStorage / memory), never saved.
+ * No name, phone number, email or any other contact detail is collected.
  */
-export type ConsentStatus = 'not_needed' | 'required' | 'pending' | 'approved' | 'declined';
-
 export interface Profile {
-  contact: Contact;
+  /** Version of the stored data shape; bumped when it changes (local-store.ts migrates old data). */
+  schemaVersion: number;
+  /** true = under 18: nothing is saved beyond this tab. */
+  isGuest: boolean;
   yearOfBirth: number;
-  consentStatus: ConsentStatus;
-  /** Masked parent phone, e.g. "••••••3210", when a consent request exists. */
-  parentPhoneMasked?: string;
   answers: Answers;
-  /** True once every visible onboarding question has an answer. */
-  answersComplete: boolean;
   selectedRoleId?: string;
-  remindersOn: boolean;
+  /** ISO date-time the profile was created on this device. */
   createdAt: string;
-}
-
-export interface OtpRequestResult {
-  /** Seconds the user must wait before asking for another code. */
-  resendAfter: number;
-}
-
-export interface VerifyOtpResult {
-  /** Short-lived proof that this contact was verified; used by createAccount. */
-  verificationToken: string;
-  /** If the contact already has an account, the user is logged straight in. */
-  existingAccount: boolean;
-  sessionToken?: string;
-}
-
-export interface CreateAccountInput {
-  verificationToken: string;
-  yearOfBirth: number;
-  privacyAccepted: true;
-}
-
-export interface SessionResult {
-  sessionToken: string;
-  profile: Profile;
 }
 
 // ---------- Onboarding answers ----------
@@ -207,11 +174,10 @@ export interface ProgressData {
   outcome?: Outcome;
 }
 
-export interface AccountData {
+/** Everything saved on this device for an adult (the "Download my data" file holds this). */
+export interface LocalData {
   profile: Profile;
   progress: ProgressData;
-  /** Titles for every courseId in progress, so the data view can show names. */
-  courseTitles: Record<string, Bilingual>;
 }
 
 // ---------- Errors ----------
@@ -220,12 +186,10 @@ export type ApiErrorCode =
   | 'offline'
   | 'timeout'
   | 'server'
-  | 'unauthorized'
   | 'not_found'
-  | 'invalid_otp'
-  | 'otp_expired'
   | 'validation'
-  | 'guest_mode';
+  /** The browser refused to save (storage blocked, private mode, or full). */
+  | 'storage';
 
 export class ApiError extends Error {
   constructor(public code: ApiErrorCode, message?: string) {

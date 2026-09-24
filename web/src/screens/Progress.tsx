@@ -7,7 +7,7 @@ import { isHttpUrl } from '../lib/validate';
 import * as api from '../api';
 import type { CheckinAnswer, CourseProgress, CourseStatus, ProgressData, RoadmapStep, StopReason } from '../api';
 import { firstUnanswered } from '../config/questions';
-import { AuthGate } from '../components/AuthGate';
+import { ProfileGate } from '../components/ProfileGate';
 import { PageTitle } from '../components/PageTitle';
 import { Pill, PillLink } from '../components/PillButton';
 import { Chip, Eyebrow } from '../components/Bits';
@@ -21,9 +21,9 @@ const CHECKIN: CheckinAnswer[] = ['finished', 'not_yet', 'stopped'];
 
 export default function ProgressScreen() {
   return (
-    <AuthGate>
+    <ProfileGate adultOnly>
       <ProgressView />
-    </AuthGate>
+    </ProfileGate>
   );
 }
 
@@ -31,19 +31,10 @@ function ProgressView() {
   const { t } = useI18n();
   const session = useSession();
   const missing = firstUnanswered(session.answers);
-  const blocked = session.isGuest || !!missing;
   const data = useAsync(
-    () => (blocked ? Promise.resolve(null) : Promise.all([api.getRoadmap({}), api.getProgress()])),
-    [blocked],
+    () => (missing ? Promise.resolve(null) : Promise.all([api.getRoadmap(session.answers, session.selectedRoleId), api.getProgress()])),
+    [!!missing],
   );
-
-  if (session.isGuest)
-    return (
-      <div className="shell narrow page">
-        <StateView kind="empty" title={t('progress.guest.title')} body={t('progress.guest.body')} showHome={false}
-          actions={<><PillLink to="/consent" arrow>{t('guest.link')}</PillLink><PillLink to="/roadmap" variant="light">{t('menu.roadmap')}</PillLink></>} />
-      </div>
-    );
   if (missing)
     return (
       <div className="shell narrow page">

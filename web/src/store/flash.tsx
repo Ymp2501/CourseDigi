@@ -1,4 +1,4 @@
-// One visible status message ("Account deleted", "Logged out"…) that survives exactly one
+// One visible status message ("Your data was deleted"…) that survives exactly one
 // navigation, so it can be set right before navigate(). Announced via role="status".
 import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from 'react';
 

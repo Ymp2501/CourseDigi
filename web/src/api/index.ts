@@ -1,86 +1,71 @@
-// THE single entry point for talking to the back end. Screens import only from here.
+// THE single entry point for data. Screens and components import only from here.
 //
-// Three modes, chosen at build time (implementation loaded lazily, so the landing page doesn't download it):
-//  - VITE_API_BASE_URL set: everything goes to the real REST API (./http-api.ts, endpoints in README).
-//  - only VITE_RECS_API_BASE_URL set: HYBRID (./hybrid-api.ts). Reference data + roadmaps come from the
-//    recommendation back end (backend/), auth / progress / settings stay on the in-browser mock.
-//  - neither: the in-browser mock (./mock).
-import type {
-  AccountData, Answers, CheckinAnswer, City, Contact, CourseStatus, CreateAccountInput, Outcome,
-  OtpRequestResult, Profile, ProgressData, Roadmap, RoleSummary, SessionResult, SkillsConfig,
-  StopReason, VerifyOtpResult,
-} from './types';
+// Two responsibilities, two modules behind this one:
+//  1. The learner's own data (profile, answers, chosen job, progress, outcome) lives ON THIS DEVICE:
+//     ./local-store.ts (localStorage for adults, the tab's sessionStorage for under-18 guests).
+//     There are no accounts, no sign-in and no server copy.
+//  2. Recommendations and reference data (skills checklist, cities, roles, roadmaps), chosen at build time
+//     and loaded lazily so the landing page doesn't download them:
+//      - VITE_RECS_API_BASE_URL set: HYBRID (./hybrid-api.ts) — the recommendation back end (backend/).
+//        Only the answers (no name, phone, email or any id of the person) are sent, to POST /roadmap/preview.
+//      - not set: the in-browser mock engine (./mock), nothing leaves the phone.
+import * as store from './local-store';
+import type { Answers, Bilingual, CheckinAnswer, City, CourseStatus, Outcome, ProgressData, Roadmap, RoleSummary, SkillsConfig, StopReason } from './types';
 
-export interface ApiImpl {
-  // Auth & account
-  requestOtp(contact: Contact): Promise<OtpRequestResult>;
-  verifyOtp(contact: Contact, code: string): Promise<VerifyOtpResult>;
-  createAccount(input: CreateAccountInput): Promise<SessionResult>;
-  logout(): Promise<void>;
-  getProfile(): Promise<Profile>;
-  saveAnswers(answers: Answers): Promise<Profile>;
-  setReminders(on: boolean): Promise<Profile>;
-  getAccountData(): Promise<AccountData>;
-  deleteAccount(): Promise<void>;
-  // Reference data
+export interface RecsImpl {
   getSkillsConfig(): Promise<SkillsConfig>;
   searchCities(query: string): Promise<City[]>;
   getCity(id: string): Promise<City | null>;
   listRoles(): Promise<RoleSummary[]>;
-  // Roadmap. guestAnswers is used in guest mode, when answers are not stored on the server.
-  getRoadmap(opts: { roleId?: string; guestAnswers?: Answers }): Promise<Roadmap>;
-  selectRole(roleId: string): Promise<void>;
-  // Progress & outcome
-  getProgress(): Promise<ProgressData>;
-  updateCourseStatus(courseId: string, status: CourseStatus, stopReason?: StopReason): Promise<ProgressData>;
-  submitWeeklyCheckin(courseId: string, answer: CheckinAnswer, stopReason?: StopReason): Promise<ProgressData>;
-  submitCertificate(courseId: string, url: string): Promise<ProgressData>;
-  submitOutcome(outcome: Outcome): Promise<Outcome>;
+  /** Roadmap for these answers. Throws ApiError('validation') if the answers are incomplete. */
+  getRoadmap(answers: Answers, roleId?: string): Promise<Roadmap>;
+  /** Course names for the "your data" page. Unknown ids are left out. */
+  getCourseTitles(ids: string[]): Promise<Record<string, Bilingual>>;
 }
 
-/** True while auth/accounts are mocked (mock and hybrid modes): demo OTP, simulated consent, debug flags. */
-export const isMockApi = !import.meta.env.VITE_API_BASE_URL;
-export const apiMode: 'mock' | 'hybrid' | 'http' = !isMockApi ? 'http' : import.meta.env.VITE_RECS_API_BASE_URL ? 'hybrid' : 'mock';
+export const apiMode: 'mock' | 'hybrid' = import.meta.env.VITE_RECS_API_BASE_URL ? 'hybrid' : 'mock';
+/** True when recommendations are worked out in the browser (nothing is sent anywhere). */
+export const isMockApi = apiMode === 'mock';
 
-let implPromise: Promise<ApiImpl> | undefined;
-function impl(): Promise<ApiImpl> {
-  implPromise ??=
-    apiMode === 'http'
-      ? import('./http-api').then((m) => m.httpApi)
-      : apiMode === 'hybrid'
-        ? import('./hybrid-api').then((m) => m.hybridApi)
-        : import('./mock').then((m) => m.mockApi);
-  return implPromise;
+let recsPromise: Promise<RecsImpl> | undefined;
+function recs(): Promise<RecsImpl> {
+  recsPromise ??= apiMode === 'hybrid' ? import('./hybrid-api').then((m) => m.hybridRecs) : import('./mock').then((m) => m.mockRecs);
+  return recsPromise;
 }
 
-// Typed forwarding wrapper: api.foo(...) === (await impl()).foo(...)
-function call<K extends keyof ApiImpl>(name: K): ApiImpl[K] {
+// Typed forwarding wrapper: api.foo(...) === (await recs()).foo(...)
+function call<K extends keyof RecsImpl>(name: K): RecsImpl[K] {
   return (async (...args: unknown[]) => {
-    const i = await impl();
+    const i = await recs();
     return (i[name] as (...a: unknown[]) => unknown)(...args);
-  }) as ApiImpl[K];
+  }) as RecsImpl[K];
 }
 
-export const requestOtp = call('requestOtp');
-export const verifyOtp = call('verifyOtp');
-export const createAccount = call('createAccount');
-export const logout = call('logout');
-export const getProfile = call('getProfile');
-export const saveAnswers = call('saveAnswers');
-export const setReminders = call('setReminders');
-export const getAccountData = call('getAccountData');
-export const deleteAccount = call('deleteAccount');
+// ---------- recommendations + reference data ----------
 export const getSkillsConfig = call('getSkillsConfig');
 export const searchCities = call('searchCities');
 export const getCity = call('getCity');
 export const listRoles = call('listRoles');
 export const getRoadmap = call('getRoadmap');
-export const selectRole = call('selectRole');
-export const getProgress = call('getProgress');
-export const updateCourseStatus = call('updateCourseStatus');
-export const submitWeeklyCheckin = call('submitWeeklyCheckin');
-export const submitCertificate = call('submitCertificate');
-export const submitOutcome = call('submitOutcome');
+export const getCourseTitles = call('getCourseTitles');
 
-export { getToken, setToken } from './token';
+// ---------- the learner's data, on this device ----------
+// Synchronous: used by the session store on start-up (no loading flash on the landing page).
+export { loadActive, canSaveLocally, createProfile, startGuest, getMyData, eraseAll, PROFILE_KEY } from './local-store';
+export type { Active } from './local-store';
+
+// Promise-returning, so screens handle a failed save (e.g. storage full) like any other error.
+const promised =
+  <A extends unknown[], R>(fn: (...a: A) => R) =>
+  (...a: A): Promise<R> =>
+    new Promise((resolve) => resolve(fn(...a)));
+
+export const saveAnswers = promised(store.saveAnswers);
+export const selectRole = promised(store.selectRole);
+export const getProgress: () => Promise<ProgressData> = promised(store.getProgress);
+export const updateCourseStatus: (courseId: string, status: CourseStatus, stopReason?: StopReason) => Promise<ProgressData> = promised(store.updateCourseStatus);
+export const submitWeeklyCheckin: (courseId: string, answer: CheckinAnswer, stopReason?: StopReason) => Promise<ProgressData> = promised(store.submitWeeklyCheckin);
+export const submitCertificate: (courseId: string, url: string) => Promise<ProgressData> = promised(store.submitCertificate);
+export const submitOutcome: (outcome: Outcome) => Promise<Outcome> = promised(store.submitOutcome);
+
 export * from './types';

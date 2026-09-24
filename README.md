@@ -15,7 +15,7 @@ toward realistic entry-level jobs, based on what employers in their city ask for
 
 ```bash
 # Front end
-cd web && npm install && npm run dev        # demo OTP is 123456
+cd web && npm install && npm run dev        # no sign-in: data stays on the device
 
 # Scraper
 cd scraper && python3 -m venv .venv && .venv/bin/pip install -e '.[dev]'

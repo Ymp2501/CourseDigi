@@ -22,7 +22,6 @@
     "skip": "Skip",
     "skipToContent": "Skip to main content",
     "startAgain": "Start again",
-    "wait": "Please wait…",
     "yes": "Yes"
   },
   "header": {
@@ -35,18 +34,15 @@
     "navLabel": "Main menu",
     "home": "Home",
     "getStarted": "Get started",
-    "login": "Log in",
-    "logout": "Log out",
     "roadmap": "My roadmap",
     "progress": "My progress",
-    "settings": "My account and data",
-    "privacy": "How we look after your data",
-    "loggedOut": "You have logged out."
+    "settings": "My data",
+    "privacy": "How we look after your data"
   },
   "footer": {
     "tagline": "Your personal course roadmap, based on the jobs in your city.",
     "education": "Education help",
-    "note": "Most courses are free. We never sell your information."
+    "note": "Most courses are free. No sign-in: your answers stay on your phone."
   },
   "offline": {
     "title": "You're offline.",
@@ -54,14 +50,7 @@
   },
   "guest": {
     "title": "Guest mode:",
-    "body": "your progress won't be saved until your parent approves.",
-    "link": "Check approval"
-  },
-  "demo": {
-    "label": "Demo:",
-    "otp": "This is a test version — no SMS or email is sent. Enter the code 123456.",
-    "consent": "In the real app, your parent gets a message on their phone. For testing, the button below plays the parent's part.",
-    "approve": "Demo: simulate parent approval"
+    "body": "nothing is saved. It disappears when you close this tab."
   },
   "state": {
     "loading": { "title": "Loading…", "body": "Just a few seconds. It can take a little longer on a slow network." },
@@ -74,12 +63,9 @@
     "offline": "No internet. Check your network and try again.",
     "timeout": "The network is very slow and we got no reply. Please try again.",
     "server": "Something went wrong on our side. Please try again in a little while.",
-    "unauthorized": "You've been logged out. Please log in again.",
     "not_found": "We couldn't find this information.",
-    "invalid_otp": "That code isn't right.",
-    "otp_expired": "The code has expired. Please start again.",
     "validation": "Some information doesn't look right. Please check it once more.",
-    "guest_mode": "This can only be saved after your parent approves."
+    "storage": "Your browser isn't letting us save on this phone (private mode, blocked site data, or storage full)."
   },
   "lang": { "hi": "Hindi", "en": "English" },
   "landing": {
@@ -87,8 +73,6 @@
     "title": "The right courses for the jobs your city is hiring for — mostly free.",
     "lead": "Answer a few simple questions. We'll show which jobs you can realistically get, and which courses to take, in what order.",
     "cta": "Get started",
-    "login": "Log in",
-    "myRoadmap": "See my roadmap",
     "howTitle": "How it works",
     "step": { "answer": "Answer questions", "roadmap": "Get your roadmap", "learn": "Learn", "job": "Get a job" },
     "whyTitle": "Why CourseDigi",
@@ -96,15 +80,16 @@
       "free": { "big": "₹0", "text": "Free courses first. A paid course only if it's really worth it and fits your budget." },
       "lang": { "big": "2 languages", "text": "Hindi and English — switch any time." },
       "phone": { "big": "5 minutes", "text": "Finish the questions on your phone. Works on low data too." }
-    }
+    },
+    "continue": "Continue to my roadmap",
+    "storageBlocked": "Your browser is blocking saving on this phone. You can still see a roadmap, but nothing will be saved."
   },
   "entry": {
     "eyebrow": "First question",
     "title": "Are you looking for a job in the next 12 months?",
     "help": "Choose your answer so we can show you the right information.",
     "yes": "Yes, I want a job",
-    "no": "No, I'm still studying",
-    "haveAccount": "Already have an account?"
+    "no": "No, I'm still studying"
   },
   "education": {
     "title": "Help with studies is coming soon",
@@ -119,101 +104,13 @@
     "changedMind": "If you're also looking for work, you can make your roadmap now.",
     "startAnyway": "Make my job roadmap"
   },
-  "auth": {
-    "step": "Step {n} of {total}",
-    "signup": { "title": "Create your account" },
-    "login": { "title": "Log in", "new": "New here?" },
-    "required": { "title": "Please log in first", "body": "Log in or create an account to see this page." },
-    "welcomeBack": "Welcome back!",
-    "noAccount": "We didn't find an account for this number/email. Let's create one.",
-    "contact": {
-      "lead": "We'll send you a code (OTP) to check that the number or email is really yours.",
-      "kindLegend": "How should we reach you?",
-      "phone": "Mobile number",
-      "email": "Email",
-      "phoneLabel": "Your mobile number",
-      "phoneHint": "10 digits, like 98765 43210",
-      "emailLabel": "Your email",
-      "emailHint": "Like name@gmail.com",
-      "badPhone": "Enter a valid 10-digit mobile number. It starts with 6, 7, 8 or 9.",
-      "badEmail": "Enter a valid email, like name@gmail.com",
-      "send": "Send code (OTP)"
-    },
-    "otp": {
-      "title": "Enter the code",
-      "lead": "We sent a 6-digit code to {contact}.",
-      "whatIs": "An OTP is a code that works only once. Don't share it with anyone.",
-      "label": "6-digit code (OTP)",
-      "hint": "Type the code from the SMS or email.",
-      "verify": "Check code",
-      "badFormat": "The code should have 6 digits.",
-      "wrong": "That code isn't right. Check it and try again.",
-      "wait": "You can ask for a new code in {s} seconds.",
-      "resend": "Send a new code",
-      "resent": "We sent a new code.",
-      "change": "Change number/email",
-      "noContact": "Please enter your number or email first",
-      "noContactBody": "The page may have reloaded. Please start again — it only takes a minute."
-    },
-    "birth": {
-      "title": "What year were you born?",
-      "lead": "We only need the year, not the full date. If you're under 18, we'll ask a parent to approve.",
-      "label": "Year of birth",
-      "hint": "4 digits, like 2004",
-      "badFormat": "Write the year in 4 digits, like 2004.",
-      "tooYoung": "CourseDigi is for people aged {age} and above.",
-      "tooOld": "Please check the year once more."
-    }
-  },
-  "privacy": {
-    "title": "Your information — in plain words",
-    "lead": "Please read what we keep and why, before creating your account.",
-    "what": { "title": "What we keep", "body": "Your mobile number or email, your year of birth, your answers (studies, skills, city and so on), and how far you've got in each course. We don't ask for your name, address or Aadhaar." },
-    "why": { "title": "Why we keep it", "body": "To suggest the right jobs and courses for you, to remember your progress, and to learn which courses really lead to jobs." },
-    "who": { "title": "Who sees it", "body": "Only you and the small CourseDigi team. We never sell or give your information to companies. For research we only use numbers that can't identify you." },
-    "delete": { "title": "How to delete it", "body": "On the \"My account and data\" page you can see everything we hold and delete your whole account for good with one button." },
-    "minor": { "title": "Under 18?", "body": "In the next step we'll ask for your parent's phone number. Until they approve, you can look around, but your progress won't be saved." },
-    "agree": "I agree — create my account"
-  },
-  "consent": {
-    "eyebrow": "Parent approval",
-    "ask": {
-      "title": "Enter your parent's phone number",
-      "lead": "You're under 18, so the law says we need approval from a parent or guardian. We'll send them a message.",
-      "skip": "Don't have the number right now? You can answer the questions and see your roadmap in guest mode."
-    },
-    "phoneLabel": "Parent's / guardian's mobile number",
-    "sameNumber": "This is your own number. Please enter your parent's or guardian's number.",
-    "send": "Send approval message",
-    "declined": "Your parent did not approve. You can talk to them and send it again, or enter another guardian's number.",
-    "waiting": {
-      "title": "Waiting for your parent's approval",
-      "body": "We sent a message to {phone}. Ask them to open it and approve.",
-      "auto": "This page keeps checking by itself. You can also press the button below to check now."
-    },
-    "checkNow": "Check now",
-    "stillWaiting": "Not approved yet.",
-    "changeNumber": "Change number",
-    "meanwhile": { "title": "What can I do meanwhile?", "body": "You can answer the questions and see your roadmap. Your answers will be saved as soon as approval comes." },
-    "continueGuest": "Continue in guest mode",
-    "approvedFlash": "Approved! Your progress will now be saved.",
-    "approved": { "title": "Approved!", "body": "Your parent has approved. Your progress will now be saved." },
-    "notNeeded": { "title": "No approval needed", "body": "You're 18 or older, so parent approval isn't needed." },
-    "status": {
-      "not_needed": "Not needed (18+)",
-      "required": "Needed — not sent yet",
-      "pending": "Waiting",
-      "approved": "Approved",
-      "declined": "Not approved"
-    }
-  },
   "onboarding": {
     "progress": "Question {n} of {total}",
     "pickOne": "Please choose one answer.",
     "pickAtLeastOne": "Choose at least one. If you have none, choose \"None of these\".",
     "seeRoadmap": "Show my roadmap",
     "saveReturn": "Save and go back",
-    "guestNote": "Guest mode: your answers are only on this phone for now. They'll be saved once approved.",
+    "guestNote": "Guest mode: your answers aren't saved. They disappear when you close this tab.",
     "unknown": "We couldn't find this question. Let's go to the next one.",
     "notApplicable": "This question isn't for you",
     "notApplicableBody": "Based on your earlier answers, this question isn't needed."
@@ -386,9 +283,9 @@
     "incomplete": { "title": "A few questions are left", "body": "Answer the remaining questions to see your roadmap." },
     "editAnswers": "Change answers",
     "trackTitle": "Started a course?",
-    "trackBody": "Note your progress on each course. It helps us learn which courses really work.",
+    "trackBody": "Note your progress on each course. It is saved only on this phone.",
     "trackCta": "Start tracking progress",
-    "guestTrack": "After your parent approves, you'll also be able to save your progress.",
+    "guestTrack": "In guest mode progress isn't saved. You can still open and do every course.",
     "answersTitle": "Your answers",
     "answersHelp": "Change any answer — your roadmap updates by itself."
   },
@@ -423,13 +320,12 @@
     "allDone": { "title": "Great work! All courses finished.", "body": "Now tell us — how is the job search going?" },
     "outcomeCta": "Tell us about your job search",
     "gotJobAlready": "Got an interview or a job? Please tell us.",
-    "empty": { "title": "No courses in your path", "body": "You already have the skills needed. Try choosing another job on your roadmap." },
-    "guest": { "title": "Progress is saved after approval", "body": "You're in guest mode. Once your parent approves, you can track your course progress." }
+    "empty": { "title": "No courses in your path", "body": "You already have the skills needed. Try choosing another job on your roadmap." }
   },
   "outcome": {
     "eyebrow": "Job search",
     "title": "How is your job search going?",
-    "lead": "Your answer helps make the roadmap better for others too.",
+    "lead": "For your own record — it is saved only on this phone.",
     "interview": "Did you get a job interview?",
     "job": "Did you get a job?",
     "role": "Which job?",
@@ -439,45 +335,119 @@
     "roleRequired": "Please choose a job.",
     "otherRequired": "Please type the job name.",
     "salary": "Monthly salary in ₹ (optional)",
-    "salaryHint": "You can leave this empty. It helps us see which courses lead to good jobs.",
+    "salaryHint": "You can leave this empty. It is only kept on this phone.",
     "salaryBad": "Write the salary in numbers only, like 12000 — or leave it empty.",
     "submit": "Send",
-    "guest": "After your parent approves, you can tell us about your job search.",
-    "thanks": { "title": "Thank you!", "body": "Your answer is saved. Keep going — you're on the right path.", "job": "Congratulations! Your answer is saved." }
-  },
-  "settings": {
-    "eyebrow": "My account",
-    "title": "Your account and data",
-    "lead": "Everything we hold about you is on this page.",
-    "details": "Your details",
-    "yob": "Year of birth",
-    "consent": "Parent approval",
-    "created": "Account created",
-    "answers": "Your answers",
-    "guestAnswers": "Guest mode: these answers are only on this phone for now, not with us.",
-    "progress": "Course progress",
-    "noProgress": "No progress noted yet.",
-    "outcome": "Job search — interview: {interview}, job: {job}.",
-    "salary": "Salary: ₹{amount} a month.",
-    "reminders": {
-      "title": "Reminder messages",
-      "label": "Remind me to study",
-      "note": "Sending reminders will come later. For now we only save your choice.",
-      "on": "Reminders on.",
-      "off": "Reminders off."
-    },
-    "delete": {
-      "title": "Delete account",
-      "body": "This permanently deletes your account, all your answers and your progress. It cannot be undone.",
-      "start": "Delete my account",
-      "understand": "I understand that all my data will be deleted for good.",
-      "mustTick": "Tick the box above to continue.",
-      "confirm": "Delete for good",
-      "done": "Your account and all your data have been deleted."
-    }
+    "thanks": { "title": "Thank you!", "body": "Your answer is saved on this phone. Keep going — you're on the right path.", "job": "Congratulations! Your answer is saved on this phone." }
   },
   "notFound": {
     "title": "Page not found",
     "body": "The link may be wrong or out of date."
+  },
+  "gate": {
+    "title": "Let's start first",
+    "body": "Answer a few questions to see this page. It takes about 5 minutes.",
+    "guest": {
+      "title": "Nothing is saved in guest mode",
+      "body": "In guest mode we don't save anything on this phone — not your progress and not your job search. You can still follow your roadmap and open every course."
+    }
+  },
+  "start": {
+    "step": "Step {n} of {total}",
+    "year": {
+      "title": "What year were you born?",
+      "lead": "We only need the year, not the full date. If you're under 18, you can still see a roadmap, but nothing will be saved.",
+      "label": "Year of birth",
+      "hint": "4 digits, like 2004",
+      "badFormat": "Write the year in 4 digits, like 2004.",
+      "tooYoung": "CourseDigi is for people aged {age} and above.",
+      "tooOld": "Please check the year once more."
+    },
+    "exists": {
+      "title": "Your data is already saved on this phone",
+      "body": "You can continue where you left off. To start again from the beginning, first erase the saved data."
+    },
+    "missing": {
+      "title": "Please enter your year of birth first",
+      "body": "The page may have reloaded. Please start again — it only takes a minute."
+    }
+  },
+  "guestNotice": {
+    "title": "You can still see a roadmap",
+    "body": "Because you're under 18, we won't save anything — it disappears when you close this tab.",
+    "more": "Answer the questions and see which jobs and courses suit you. Nothing is sent with your name, and there's no account.",
+    "continue": "Continue as guest"
+  },
+  "storage": {
+    "title": "Your browser isn't letting us save",
+    "body": "This can happen in private (incognito) mode, when saving is blocked for websites, or when the phone's storage is full. You can continue as a guest: you'll see your roadmap, but nothing is saved and it disappears when you close this tab."
+  },
+  "startOver": {
+    "cta": "Start over",
+    "title": "Start over?",
+    "body": "This erases the data saved on this phone: your answers, chosen job, course progress and job-search answers. There's no copy anywhere else, so it can't be undone.",
+    "bodyGuest": "This clears the answers you've given in this tab.",
+    "confirm": "Yes, erase and start over",
+    "done": "Erased. You can start again.",
+    "nothing": {
+      "title": "Nothing to erase",
+      "body": "Nothing is saved on this phone."
+    }
+  },
+  "privacy": {
+    "title": "Your information — in plain words",
+    "lead": "Please read this before creating your account. There's no sign-in: your account is saved only on this phone.",
+    "leadReadOnly": "How CourseDigi looks after your information.",
+    "what": { "title": "What is saved", "body": "Your year of birth, your answers (studies, skills, city and so on), the job you choose, how far you've got in each course, and your job-search answers. We never ask for your name, phone number, email, address or Aadhaar." },
+    "where": {
+      "title": "Where it is saved",
+      "body": "Only on this phone, in this browser. We (CourseDigi) do not keep a copy."
+    },
+    "internetOn": {
+      "title": "What is sent over the internet",
+      "body": "Only your answers — never a name, phone number or email — are sent to our server to work out your course recommendations."
+    },
+    "internetOff": {
+      "title": "What is sent over the internet",
+      "body": "Nothing. Right now your recommendations are worked out on this phone."
+    },
+    "who": { "title": "Who can see it", "body": "Anyone who uses this phone and this browser. If you share a phone, it's better to use your own." },
+    "delete": { "title": "How to delete it", "body": "Open \"My data\" from the menu and press Delete. Clearing the browser's data also deletes it." },
+    "lost": {
+      "title": "When it is lost",
+      "body": "If the browser's data is cleared, or you change phones, your data is gone. It can't be brought back on another phone, because there is no copy anywhere else."
+    },
+    "agree": "I agree — create my account"
+  },
+  "settings": {
+    "eyebrow": "My data",
+    "title": "Your data on this phone",
+    "lead": "Everything CourseDigi saved about you is on this page. It's only on this phone, in this browser — we don't have a copy.",
+    "details": "Your details",
+    "yob": "Year of birth",
+    "created": "Saved on this phone since",
+    "role": "Chosen job",
+    "noRole": "Not chosen yet",
+    "answers": "Your answers",
+    "progress": "Course progress",
+    "noProgress": "No progress noted yet.",
+    "outcomeTitle": "Job search",
+    "noOutcome": "Nothing noted yet.",
+    "outcomeDate": "Noted on",
+    "download": {
+      "title": "Download my data",
+      "body": "Saves a file (JSON) with everything on this page, so you can keep a copy.",
+      "cta": "Download my data",
+      "done": "The file has been downloaded. Look in your Downloads folder."
+    },
+    "delete": {
+      "title": "Delete my data",
+      "body": "This permanently deletes your year of birth, answers, chosen job, progress and job-search answers from this phone. There's no copy anywhere else, so it can't be undone.",
+      "start": "Delete my data",
+      "understand": "I understand that all my data on this phone will be deleted for good.",
+      "mustTick": "Tick the box above to continue.",
+      "confirm": "Delete for good",
+      "done": "All your data has been deleted from this phone."
+    }
   }
 }

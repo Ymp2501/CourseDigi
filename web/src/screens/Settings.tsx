@@ -1,84 +1,97 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { useI18n } from '../i18n';
 import { useSession } from '../store/session';
 import { useFlash } from '../store/flash';
 import { useAsync } from '../lib/useAsync';
 import { navigate } from '../lib/router';
 import * as api from '../api';
-import { AuthGate } from '../components/AuthGate';
+import type { Bilingual, LocalData } from '../api';
+import { ProfileGate } from '../components/ProfileGate';
 import { PageTitle } from '../components/PageTitle';
 import { Pill, PillLink } from '../components/PillButton';
 import { Eyebrow } from '../components/Bits';
 import { FieldError } from '../components/Form';
 import { AnswerSummary } from '../components/AnswerSummary';
-import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
+import { ErrorState, errorMessageKey } from '../components/StateView';
 
 export default function SettingsScreen() {
   return (
-    <AuthGate>
+    <ProfileGate adultOnly>
       <SettingsView />
-    </AuthGate>
+    </ProfileGate>
   );
+}
+
+/** Saves the JSON as a file. Works offline; no server involved. */
+function downloadJson(data: LocalData) {
+  const file = { app: 'CourseDigi', exportedAt: new Date().toISOString(), storageKey: api.PROFILE_KEY, ...data };
+  const url = URL.createObjectURL(new Blob([JSON.stringify(file, null, 2)], { type: 'application/json' }));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `coursedigi-my-data-${new Date().toISOString().slice(0, 10)}.json`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
 function SettingsView() {
   const { t, pick, num, date } = useI18n();
   const session = useSession();
   const { notify } = useFlash();
-  const data = useAsync(() => api.getAccountData(), []);
-  const [reminderBusy, setReminderBusy] = useState(false);
-  // Optimistic: the switch moves at once; we put it back if saving fails.
-  const [remindersOn, setRemindersOn] = useState<boolean | null>(null);
-  const [reminderMsg, setReminderMsg] = useState('');
   const [confirming, setConfirming] = useState(false);
   const [understood, setUnderstood] = useState(false);
   const [deleteErr, setDeleteErr] = useState<string>();
-  const [deleting, setDeleting] = useState(false);
+  const [downloadMsg, setDownloadMsg] = useState('');
 
-  if (data.status === 'error' && !data.data) return <div className="shell narrow page"><ErrorState error={data.error} onRetry={data.retry} /></div>;
-  if (!data.data) return <div className="shell narrow page"><StateView kind="loading" /></div>;
-  const { profile, progress, courseTitles } = data.data;
-
-  const toggleReminders = async (on: boolean) => {
-    setRemindersOn(on);
-    setReminderBusy(true);
-    setReminderMsg('');
+  // Everything is on the device, so this is instant; it re-reads when the profile changes.
+  const local = useMemo((): { data?: LocalData; error?: unknown } => {
     try {
-      const p = await api.setReminders(on);
-      session.setProfile(p);
-      data.setData({ ...data.data!, profile: p });
-      setReminderMsg(t(on ? 'settings.reminders.on' : 'settings.reminders.off'));
+      return { data: api.getMyData() };
+    } catch (error) {
+      return { error };
+    }
+  }, [session.profile]);
+
+  const ids = local.data?.progress.courses.map((c) => c.courseId) ?? [];
+  // Names for the chosen job and courses. Nice-to-have: if this fails (offline), ids are shown.
+  const names = useAsync(() => Promise.all([api.listRoles(), api.getCourseTitles(ids)]), [ids.join(',')]);
+
+  if (!local.data) return <div className="shell narrow page"><ErrorState error={local.error} /></div>;
+  const { profile, progress } = local.data;
+  const loadingNames = names.status === 'loading' && !names.data;
+  const roleName = (id?: string): string => {
+    if (!id) return t('settings.noRole');
+    const r = names.data?.[0].find((x) => x.id === id);
+    return r ? pick(r.title) : loadingNames ? t('common.loading') : id;
+  };
+  const courseName = (id: string): string => {
+    const title: Bilingual | undefined = names.data?.[1][id];
+    return title ? pick(title) : id;
+  };
+
+  const download = () => {
+    try {
+      downloadJson(api.getMyData());
+      setDownloadMsg(t('settings.download.done'));
     } catch (e) {
-      setRemindersOn(!on);
-      setReminderMsg(t(errorMessageKey(e)));
-    } finally {
-      setReminderBusy(false);
+      setDownloadMsg(t(errorMessageKey(e)));
     }
   };
 
-  const doDelete = async () => {
+  const doDelete = () => {
     if (!understood) return setDeleteErr(t('settings.delete.mustTick'));
-    setDeleting(true);
-    setDeleteErr(undefined);
     try {
-      await api.deleteAccount();
-      session.endSession();
+      session.eraseAll();
       notify(t('settings.delete.done'));
       navigate('/', { replace: true });
     } catch (e) {
       setDeleteErr(t(errorMessageKey(e)));
-      setDeleting(false);
     }
   };
 
-  const logout = async () => {
-    await api.logout().catch(() => api.setToken(null));
-    session.endSession();
-    notify(t('menu.loggedOut'));
-    navigate('/');
-  };
-
   const outcome = progress.outcome;
+  const yn = (b: boolean) => t(b ? 'common.yes' : 'common.no');
 
   return (
     <section className="shell narrow page">
@@ -89,17 +102,15 @@ function SettingsView() {
       <section className="card card--soft" aria-labelledby="s-details">
         <h2 id="s-details" className="h3">{t('settings.details')}</h2>
         <dl className="summary">
-          <div className="summary__row"><dt>{t(profile.contact.kind === 'phone' ? 'auth.contact.phone' : 'auth.contact.email')}</dt><dd className="break">{profile.contact.value}</dd></div>
           <div className="summary__row"><dt>{t('settings.yob')}</dt><dd>{profile.yearOfBirth}</dd></div>
-          <div className="summary__row"><dt>{t('settings.consent')}</dt><dd>{t(`consent.status.${profile.consentStatus}`)}{profile.parentPhoneMasked ? ` (${profile.parentPhoneMasked})` : ''}</dd></div>
           <div className="summary__row"><dt>{t('settings.created')}</dt><dd>{date(profile.createdAt)}</dd></div>
+          <div className="summary__row"><dt>{t('settings.role')}</dt><dd>{roleName(profile.selectedRoleId)}</dd></div>
         </dl>
       </section>
 
       <section aria-labelledby="s-answers">
         <h2 id="s-answers">{t('settings.answers')}</h2>
-        {session.isGuest && <p className="muted">{t('settings.guestAnswers')}</p>}
-        <AnswerSummary answers={session.answers} returnTo="settings" />
+        <AnswerSummary answers={profile.answers} returnTo="settings" />
       </section>
 
       <section aria-labelledby="s-progress">
@@ -108,7 +119,7 @@ function SettingsView() {
           <dl className="summary">
             {progress.courses.map((c) => (
               <div key={c.courseId} className="summary__row">
-                <dt>{pick(courseTitles[c.courseId] ?? { hi: c.courseId, en: c.courseId })}</dt>
+                <dt>{courseName(c.courseId)}</dt>
                 <dd>
                   {t(`progress.status.${c.status}`)}
                   {c.stopReason && ` — ${t(`progress.reason.${c.stopReason}`)}`}
@@ -120,32 +131,32 @@ function SettingsView() {
         ) : (
           <p className="muted">{t('settings.noProgress')}</p>
         )}
-        {outcome && (
-          <p>
-            {t('settings.outcome', {
-              interview: t(outcome.gotInterview ? 'common.yes' : 'common.no'),
-              job: t(outcome.gotJob ? 'common.yes' : 'common.no'),
-            })}
-            {outcome.monthlySalaryInr ? ` ${t('settings.salary', { amount: num(outcome.monthlySalaryInr) })}` : ''}
-          </p>
+      </section>
+
+      <section aria-labelledby="s-outcome">
+        <h2 id="s-outcome">{t('settings.outcomeTitle')}</h2>
+        {outcome ? (
+          <dl className="summary">
+            <div className="summary__row"><dt>{t('outcome.interview')}</dt><dd>{yn(outcome.gotInterview)}</dd></div>
+            <div className="summary__row"><dt>{t('outcome.job')}</dt><dd>{yn(outcome.gotJob)}</dd></div>
+            {(outcome.roleId || outcome.otherRole) && (
+              <div className="summary__row"><dt>{t('outcome.role')}</dt><dd className="break">{outcome.otherRole ?? roleName(outcome.roleId)}</dd></div>
+            )}
+            {outcome.monthlySalaryInr !== undefined && (
+              <div className="summary__row"><dt>{t('outcome.salary')}</dt><dd>₹{num(outcome.monthlySalaryInr)}</dd></div>
+            )}
+            {outcome.submittedAt && <div className="summary__row"><dt>{t('settings.outcomeDate')}</dt><dd>{date(outcome.submittedAt)}</dd></div>}
+          </dl>
+        ) : (
+          <p className="muted">{t('settings.noOutcome')}</p>
         )}
       </section>
 
-      <section className="card card--soft stack" aria-labelledby="s-reminders">
-        <h2 id="s-reminders" className="h3">{t('settings.reminders.title')}</h2>
-        <label className="choice switch">
-          <input type="checkbox" role="switch" checked={remindersOn ?? profile.remindersOn} aria-busy={reminderBusy || undefined} onChange={(e) => toggleReminders(e.target.checked)} />
-          <span className="choice__text">
-            <span className="choice__label">{t('settings.reminders.label')}</span>
-            <span className="choice__desc">{t('settings.reminders.note')}</span>
-          </span>
-        </label>
-        <p role="status" className="muted">{reminderMsg}</p>
-      </section>
-
-      <section className="stack" aria-labelledby="s-logout">
-        <h2 id="s-logout" className="h3">{t('menu.logout')}</h2>
-        <Pill variant="outline" onClick={logout}>{t('menu.logout')}</Pill>
+      <section className="card card--soft stack" aria-labelledby="s-download">
+        <h2 id="s-download" className="h3">{t('settings.download.title')}</h2>
+        <p>{t('settings.download.body')}</p>
+        <Pill variant="outline" onClick={download}>{t('settings.download.cta')}</Pill>
+        <p role="status" className="muted">{downloadMsg}</p>
       </section>
 
       <section className="card card--danger stack" aria-labelledby="s-delete">
@@ -161,9 +172,7 @@ function SettingsView() {
             </label>
             {deleteErr && <div role="alert"><FieldError id="delete-err">{deleteErr}</FieldError></div>}
             <div className="actions">
-              <Pill variant="danger" onClick={doDelete} disabled={deleting} aria-busy={deleting || undefined}>
-                {deleting ? t('common.wait') : t('settings.delete.confirm')}
-              </Pill>
+              <Pill variant="danger" onClick={doDelete}>{t('settings.delete.confirm')}</Pill>
               <Pill variant="light" onClick={() => { setConfirming(false); setUnderstood(false); }}>{t('common.cancel')}</Pill>
             </div>
           </>

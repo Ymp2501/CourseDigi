@@ -1,6 +1,6 @@
-// Safe wrappers: storage can throw in private mode or when disabled.
-// Rule: localStorage ONLY holds the language choice. Everything else is sessionStorage
-// (cleared when the tab closes) and never includes data the user did not just type in this tab.
+// Safe wrappers for small preferences (language choice, mock debug flag): storage can throw in
+// private mode or when disabled, and these must never break the app.
+// The learner's own data does NOT go through here: see api/local-store.ts.
 export function readStore(kind: 'local' | 'session', key: string): string | null {
   try {
     return (kind === 'local' ? localStorage : sessionStorage).getItem(key);

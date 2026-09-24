@@ -3,7 +3,7 @@ import { PageTitle } from '../components/PageTitle';
 import { PillLink } from '../components/PillButton';
 import { Eyebrow } from '../components/Bits';
 
-/** First question: job-seeker or not. "No" needs no account. */
+/** First question: job-seeker or not. "No" needs no profile. */
 export default function Entry() {
   const { t } = useI18n();
   return (
@@ -12,12 +12,9 @@ export default function Entry() {
       <PageTitle>{t('entry.title')}</PageTitle>
       <p className="lead">{t('entry.help')}</p>
       <div className="stack">
-        <PillLink to="/signup" arrow block>{t('entry.yes')}</PillLink>
+        <PillLink to="/birth-year" arrow block>{t('entry.yes')}</PillLink>
         <PillLink to="/education" variant="light" block>{t('entry.no')}</PillLink>
       </div>
-      <p className="muted">
-        {t('entry.haveAccount')} <a href="#/login">{t('menu.login')}</a>
-      </p>
     </section>
   );
 }

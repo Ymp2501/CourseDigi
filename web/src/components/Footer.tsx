@@ -10,7 +10,6 @@ export function Footer() {
         <p className="footer__tagline">{t('footer.tagline')}</p>
         <ul className="footer__links">
           <li><Link to="/start">{t('menu.getStarted')}</Link></li>
-          <li><Link to="/login">{t('menu.login')}</Link></li>
           <li><Link to="/privacy">{t('menu.privacy')}</Link></li>
           <li><Link to="/education">{t('footer.education')}</Link></li>
         </ul>

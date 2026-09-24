@@ -10,7 +10,7 @@ const LINKS = [
   ['nsp', 'https://scholarships.gov.in/'],
 ] as const;
 
-/** For people not job-hunting in the next 12 months. No account needed. */
+/** For people not job-hunting in the next 12 months. No profile needed. */
 export default function EducationLater() {
   const { t } = useI18n();
   return (
@@ -33,7 +33,7 @@ export default function EducationLater() {
         ))}
       </ul>
       <p>{t('education.changedMind')}</p>
-      <PillLink to="/signup" variant="light" arrow>{t('education.startAnyway')}</PillLink>
+      <PillLink to="/birth-year" variant="light" arrow>{t('education.startAnyway')}</PillLink>
     </section>
   );
 }

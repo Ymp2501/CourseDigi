@@ -1,177 +1,91 @@
-// Who is logged in, their profile, their answers, and the in-progress sign-up flow.
-//
-// Storage rules (privacy):
-//  - session token: sessionStorage "cd.session" (see api/token.ts)
-//  - guest-mode draft (answers of a minor waiting for parent approval): sessionStorage "cd.draft".
-//    It is NOT sent to the server until the parent approves, then it is saved and removed.
-//  - sign-up flow (contact, verification token, year of birth): memory only.
-import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+// The learner's profile as React state: a mirror of what api/local-store.ts keeps on this device.
+// No sign-in: status is 'adult' (profile saved in this browser), 'guest' (under 18, this tab only)
+// or 'none'. The year of birth typed during "Get started" is kept in memory until the learner
+// agrees to the privacy notice (adult) or continues as a guest.
+import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from 'react';
 import * as api from '../api';
-import type { Answers, Contact, Profile } from '../api';
-import { readStore, writeStore } from '../lib/storage';
+import type { Answers, Profile } from '../api';
 
-export interface SignupFlow {
-  mode: 'signup' | 'login';
-  contact?: Contact;
-  resendAfter?: number;
-  verificationToken?: string;
-  yearOfBirth?: number;
-}
-
-interface GuestDraft {
-  answers: Answers;
-  roleId?: string;
-}
-
-type Status = 'loading' | 'anon' | 'authed' | 'error';
+type Status = 'none' | 'adult' | 'guest';
 
 interface SessionValue {
   status: Status;
-  error?: unknown;
   profile: Profile | null;
   isGuest: boolean;
-  /** Answers to show/use: server answers, or the local draft in guest mode. */
   answers: Answers;
   selectedRoleId?: string;
-  flow: SignupFlow;
-  setFlow(f: SignupFlow): void;
-  startSession(token: string): Promise<Profile>;
-  endSession(): void;
-  refreshProfile(): Promise<Profile | null>;
-  setProfile(p: Profile): void;
+  /** true when the browser refused to read saved data at start-up (storage blocked). */
+  storageBlocked: boolean;
+  /** Year of birth typed on the year screen, not saved anywhere until the next step. */
+  pendingYear?: number;
+  setPendingYear(y: number | undefined): void;
+  /** Adult: save a new profile on this device. Throws ApiError('storage') if the browser won't. */
+  createAccount(yearOfBirth: number): void;
+  /** Under 18 (or storage blocked): a profile for this tab only. */
+  startGuest(yearOfBirth: number): void;
   saveAnswers(a: Answers): Promise<void>;
   selectRole(roleId: string): Promise<void>;
-  retryLoad(): void;
+  /** Deletes everything on this device and goes back to "no profile". */
+  eraseAll(): void;
 }
-
-const DRAFT_KEY = 'cd.draft';
-const readDraft = (): GuestDraft | null => {
-  try {
-    return JSON.parse(readStore('session', DRAFT_KEY) ?? 'null') as GuestDraft | null;
-  } catch {
-    return null;
-  }
-};
-const writeDraft = (d: GuestDraft | null) => writeStore('session', DRAFT_KEY, d ? JSON.stringify(d) : null);
-
-export const isGuestStatus = (p: Profile | null) =>
-  !!p && p.consentStatus !== 'not_needed' && p.consentStatus !== 'approved';
 
 const SessionContext = createContext<SessionValue | null>(null);
 
+function initial(): { status: Status; profile: Profile | null; storageBlocked: boolean } {
+  const a = api.loadActive();
+  if (a.kind === 'none') return { status: 'none', profile: null, storageBlocked: a.storageBlocked };
+  return { status: a.kind, profile: a.data.profile, storageBlocked: false };
+}
+
 export function SessionProvider({ children }: { children: ReactNode }) {
-  const [status, setStatus] = useState<Status>(api.getToken() ? 'loading' : 'anon');
-  const [error, setError] = useState<unknown>();
-  const [profile, setProfileState] = useState<Profile | null>(null);
-  const [draft, setDraft] = useState<GuestDraft | null>(readDraft);
-  const [flow, setFlow] = useState<SignupFlow>({ mode: 'signup' });
-  const [loadAttempt, setLoadAttempt] = useState(0);
+  const [state, setState] = useState(initial);
+  const [pendingYear, setPendingYear] = useState<number>();
 
-  const setProfile = useCallback((p: Profile) => {
-    setProfileState(p);
-    setStatus('authed');
+  const createAccount = useCallback((yearOfBirth: number) => {
+    const profile = api.createProfile(yearOfBirth);
+    setPendingYear(undefined);
+    setState({ status: 'adult', profile, storageBlocked: false });
   }, []);
 
-  /** After a parent approves, move the on-device draft to the server. */
-  const promoteDraft = useCallback(async (p: Profile): Promise<Profile> => {
-    const d = readDraft();
-    if (isGuestStatus(p) || !d) return p;
-    let saved = p;
-    if (Object.keys(d.answers).length) saved = await api.saveAnswers(d.answers);
-    if (d.roleId) await api.selectRole(d.roleId);
-    writeDraft(null);
-    setDraft(null);
-    return saved;
+  const startGuest = useCallback((yearOfBirth: number) => {
+    const profile = api.startGuest(yearOfBirth);
+    setPendingYear(undefined);
+    setState((s) => ({ ...s, status: 'guest', profile }));
   }, []);
 
-  const refreshProfile = useCallback(async () => {
-    if (!api.getToken()) return null;
-    const p = await promoteDraft(await api.getProfile());
-    setProfile(p);
-    return p;
-  }, [promoteDraft, setProfile]);
-
-  // Restore a session after a page reload.
-  useEffect(() => {
-    if (!api.getToken()) return;
-    setStatus('loading');
-    refreshProfile().catch((e: unknown) => {
-      if (e instanceof api.ApiError && e.code === 'unauthorized') {
-        api.setToken(null);
-        setStatus('anon');
-      } else {
-        setError(e);
-        setStatus('error');
-      }
-    });
-  }, [loadAttempt, refreshProfile]);
-
-  const startSession = useCallback(
-    async (token: string) => {
-      api.setToken(token);
-      const p = await refreshProfile();
-      return p!;
-    },
-    [refreshProfile],
-  );
-
-  const endSession = useCallback(() => {
-    api.setToken(null);
-    writeDraft(null);
-    setDraft(null);
-    setProfileState(null);
-    setFlow({ mode: 'signup' });
-    setStatus('anon');
+  const saveAnswers = useCallback(async (a: Answers) => {
+    const profile = await api.saveAnswers(a);
+    setState((s) => ({ ...s, profile }));
   }, []);
 
-  const isGuest = isGuestStatus(profile);
+  const selectRole = useCallback(async (roleId: string) => {
+    const profile = await api.selectRole(roleId);
+    setState((s) => ({ ...s, profile }));
+  }, []);
 
-  const saveAnswers = useCallback(
-    async (a: Answers) => {
-      if (isGuest) {
-        const d = { ...(readDraft() ?? {}), answers: a };
-        writeDraft(d);
-        setDraft(d);
-      } else {
-        setProfile(await api.saveAnswers(a));
-      }
-    },
-    [isGuest, setProfile],
-  );
-
-  const selectRole = useCallback(
-    async (roleId: string) => {
-      if (isGuest) {
-        const d = { answers: readDraft()?.answers ?? {}, roleId };
-        writeDraft(d);
-        setDraft(d);
-      } else {
-        await api.selectRole(roleId);
-        setProfileState((p) => (p ? { ...p, selectedRoleId: roleId } : p));
-      }
-    },
-    [isGuest],
-  );
+  const eraseAll = useCallback(() => {
+    api.eraseAll();
+    setPendingYear(undefined);
+    setState((s) => ({ status: 'none', profile: null, storageBlocked: s.storageBlocked }));
+  }, []);
 
   const value = useMemo<SessionValue>(
     () => ({
-      status,
-      error,
-      profile,
-      isGuest,
-      answers: (isGuest ? draft?.answers : profile?.answers) ?? {},
-      selectedRoleId: isGuest ? draft?.roleId : profile?.selectedRoleId,
-      flow,
-      setFlow,
-      startSession,
-      endSession,
-      refreshProfile,
-      setProfile,
+      status: state.status,
+      profile: state.profile,
+      isGuest: state.status === 'guest',
+      answers: state.profile?.answers ?? {},
+      selectedRoleId: state.profile?.selectedRoleId,
+      storageBlocked: state.storageBlocked,
+      pendingYear,
+      setPendingYear,
+      createAccount,
+      startGuest,
       saveAnswers,
       selectRole,
-      retryLoad: () => setLoadAttempt((n) => n + 1),
+      eraseAll,
     }),
-    [status, error, profile, isGuest, draft, flow, startSession, endSession, refreshProfile, setProfile, saveAnswers, selectRole],
+    [state, pendingYear, createAccount, startGuest, saveAnswers, selectRole, eraseAll],
   );
 
   return <SessionContext.Provider value={value}>{children}</SessionContext.Provider>;

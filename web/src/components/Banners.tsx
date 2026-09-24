@@ -2,7 +2,6 @@ import { useI18n } from '../i18n';
 import { useOnline } from '../lib/useOnline';
 import { useSession } from '../store/session';
 import { useFlash } from '../store/flash';
-import { Link } from '../lib/router';
 import { X } from './Icons';
 
 /** App-wide offline notice (online/offline events). */
@@ -20,7 +19,7 @@ export function OfflineBanner() {
   );
 }
 
-/** Persistent guest-mode note for students waiting for a parent's approval. */
+/** Persistent note for under-18 guests: nothing is saved. */
 export function GuestBanner() {
   const { t } = useI18n();
   const { isGuest } = useSession();
@@ -28,13 +27,13 @@ export function GuestBanner() {
   return (
     <div className="shell">
       <p className="banner banner--guest">
-        <strong>{t('guest.title')}</strong> {t('guest.body')} <Link to="/consent">{t('guest.link')}</Link>
+        <strong>{t('guest.title')}</strong> {t('guest.body')}
       </p>
     </div>
   );
 }
 
-/** One-off status message ("Logged out" etc). The live region is always present so it's announced. */
+/** One-off status message ("Your data was deleted" etc). The live region is always present so it's announced. */
 export function FlashBanner() {
   const { t } = useI18n();
   const { flash, clear } = useFlash();

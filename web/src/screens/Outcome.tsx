@@ -1,10 +1,9 @@
 import { useState, type FormEvent } from 'react';
 import { useI18n } from '../i18n';
-import { useSession } from '../store/session';
 import { useLocation } from '../lib/router';
 import { useAsync } from '../lib/useAsync';
 import * as api from '../api';
-import { AuthGate } from '../components/AuthGate';
+import { ProfileGate } from '../components/ProfileGate';
 import { PageTitle } from '../components/PageTitle';
 import { Pill, PillLink } from '../components/PillButton';
 import { Eyebrow } from '../components/Bits';
@@ -13,9 +12,9 @@ import { StateView, errorMessageKey } from '../components/StateView';
 
 export default function OutcomeScreen() {
   return (
-    <AuthGate>
+    <ProfileGate adultOnly>
       <OutcomeView />
-    </AuthGate>
+    </ProfileGate>
   );
 }
 
@@ -23,7 +22,6 @@ type YesNo = 'yes' | 'no';
 
 function OutcomeView() {
   const { t, pick } = useI18n();
-  const session = useSession();
   const { query } = useLocation();
   const roles = useAsync(() => api.listRoles(), []);
   const [interview, setInterview] = useState<YesNo | undefined>(query.get('from') === 'job' ? 'yes' : undefined);
@@ -35,13 +33,6 @@ function OutcomeView() {
   const [apiError, setApiError] = useState<string>();
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState(false);
-
-  if (session.isGuest)
-    return (
-      <div className="shell narrow page">
-        <StateView kind="empty" title={t('progress.guest.title')} body={t('outcome.guest')} showHome={false} actions={<PillLink to="/consent" arrow>{t('guest.link')}</PillLink>} />
-      </div>
-    );
 
   if (done)
     return (

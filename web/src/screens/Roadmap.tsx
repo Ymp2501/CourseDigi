@@ -5,7 +5,7 @@ import { useAsync } from '../lib/useAsync';
 import * as api from '../api';
 import type { Roadmap, RoadmapStep } from '../api';
 import { firstUnanswered } from '../config/questions';
-import { AuthGate } from '../components/AuthGate';
+import { ProfileGate } from '../components/ProfileGate';
 import { PageTitle } from '../components/PageTitle';
 import { Pill, PillLink } from '../components/PillButton';
 import { Chip, Eyebrow, Spinner } from '../components/Bits';
@@ -20,9 +20,9 @@ const ROLES_SHOWN = 4;
 
 export default function RoadmapScreen() {
   return (
-    <AuthGate>
+    <ProfileGate>
       <RoadmapView />
-    </AuthGate>
+    </ProfileGate>
   );
 }
 
@@ -34,8 +34,8 @@ function RoadmapView() {
   const [showAllRoles, setShowAllRoles] = useState(false);
   const missing = firstUnanswered(answers);
   const rm = useAsync<Roadmap | null>(
-    () => (missing ? Promise.resolve(null) : api.getRoadmap({ roleId, guestAnswers: isGuest ? answers : undefined })),
-    [roleId, isGuest, JSON.stringify(answers)],
+    () => (missing ? Promise.resolve(null) : api.getRoadmap(answers, roleId)),
+    [roleId, JSON.stringify(answers)],
   );
 
   if (missing)
@@ -163,7 +163,10 @@ function RoadmapView() {
 
           <section className="card card--soft stack">
             {isGuest ? (
-              <p>{t('roadmap.guestTrack')}</p>
+              <>
+                <p>{t('roadmap.guestTrack')}</p>
+                <PillLink to="/start-over" variant="light">{t('startOver.cta')}</PillLink>
+              </>
             ) : (
               <>
                 <h2 className="h3">{t('roadmap.trackTitle')}</h2>
