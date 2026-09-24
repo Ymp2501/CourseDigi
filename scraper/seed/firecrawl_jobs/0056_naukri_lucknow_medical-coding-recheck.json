@@ -1,0 +1,35 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:22:50Z",
+ "city": "lucknow",
+ "role_hint": "medical_records_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/medical-coding-jobs-in-lucknow?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/medical-coding-jobs-in-lucknow?experience=0",
+  "formats": [
+   "markdown"
+  ],
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "markdown": "![](<Base64-Image-Removed>)![](https://static.naukimg.com/s/0/0/i/transparentImg.png)",
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/medical-coding-jobs-in-lucknow?experience=0",
+   "url": "https://www.naukri.com/medical-coding-jobs-in-lucknow?experience=0",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "hit",
+   "creditsUsed": 5,
+   "scrapeId": "01a0d2b8-ba57-742e-9d12-494dcdba3c16"
+  }
+ },
+ "checks": "Markdown re-check of 0055: page body is an empty shell (only a transparent image); JS did not render. No challenge/captcha text visible; treated as render failure; 0 postings"
+}

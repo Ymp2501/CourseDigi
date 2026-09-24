@@ -1,0 +1,453 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:14:18Z",
+ "city": "jaipur",
+ "role_hint": "mis_executive",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/mis-executive-jobs-in-jaipur",
+ "request": {
+  "url": "https://www.shine.com/job-search/mis-executive-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "340 Jobs Found",
+   "postings": [
+    {
+     "title": "Executive Assistant",
+     "company": "NEXUS PRO SERVICES",
+     "location": "Jaipur",
+     "experience_text": "2 to 5 Yrs",
+     "salary_text": "3.0 - 3.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "records",
+      "multiple",
+      "project documentation",
+      "crm"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/executive-assistant/nexus-pro-services/19443614?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Hr Generalist",
+     "company": "NEXUS PRO SERVICES",
+     "location": "Jaipur",
+     "experience_text": "2 to 4 Yrs",
+     "salary_text": "3.0 - 4.0 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "payroll management",
+      "hr administration",
+      "onboarding",
+      "compliance"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/hr-generalist/nexus-pro-services/19573781?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Talent Acquisition Executive",
+     "company": "A2Zee HR SOLUTIONS",
+     "location": "Jaipur",
+     "experience_text": "3 to 6 Yrs",
+     "salary_text": "3.5 - 4.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "recruitment management",
+      "sourcing",
+      "onboarding",
+      "team management"
+     ],
+     "employment_type": "",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.shine.com/jobs/talent-acquisition-executive/a2zee-hr-solutions/19561467?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Senior Executive | Banking & Cash Management",
+     "company": "Asclepius Wellness",
+     "location": "Jaipur",
+     "experience_text": "3 to 7 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Banking Operations",
+      "Cash Management",
+      "Payments",
+      "Account Management"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/senior-executive-banking-cash-management/asclepius-wellness/<US_BANK_NUMBER>?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Executive - Helpdesk",
+     "company": "Cushman & Wakefield",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Vendor Management",
+      "Customer Service",
+      "Coordination",
+      "MIS Reporting"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/executive-helpdesk/cushman-wakefield/19347569?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "MIS Executive/ Back office/ Fresher",
+     "company": "RP Granules",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "MS Excel",
+      "MS Word"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/mis-executive-back-office-fresher/rp-granules/19554177?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "HR Executive - HR Business Partner",
+     "company": "Bhagwan Mahaveer Cancer Hospital & Research Centre",
+     "location": "Jaipur",
+     "experience_text": "3 to 7 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Performance Management",
+      "Talent Acquisition",
+      "Employee Engagement",
+      "communication"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hr-executive-hr-business-partner/bhagwan-mahaveer-cancer-hospital-research-centre/19514199?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Project Management (PMO)/ Operations - Consulting Background (Jaipur)",
+     "company": "Spectral Consultants",
+     "location": "Jaipur",
+     "experience_text": "5 to 10 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "PMO",
+      "Project Management",
+      "Service Delivery",
+      "MIS Reporting"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/project-management-pmo-operations-consulting-background-jaipur/spectral-consultants/19470969?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Sr Executive Operations Jaipur",
+     "company": "Jaipur Rugs",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Operations",
+      "ERP",
+      "CRM",
+      "Inventory Management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/sr-executive-operations-jaipur/jaipur-rugs/19450243?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Mis Specialist",
+     "company": "SHUBHSHREE BIOFUELS ENERGY LIMITED",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Tally",
+      "Book Keeping"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/mis-specialist/shubhshree-biofuels-energy-limited/19355471?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Inventory & Operations Executive",
+     "company": "Zari Silk India Pvt. Ltd",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Excel",
+      "MIS reporting",
+      "IT support",
+      "Inventory management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/inventory-operations-executive/zari-silk-india-pvt-ltd/19462578?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Managing Partner - Wealth Solutions & Global Indian Clients",
+     "company": "Standard Chartered India",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Relationship Management",
+      "Sales",
+      "Service",
+      "Risk Management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/managing-partner-wealth-solutions-global-indian-clients/standard-chartered-india/19416196?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Inventory and Supply Chain Manager",
+     "company": "A2Zee HR SOLUTIONS",
+     "location": "Jaipur",
+     "experience_text": "3 to 5 Yrs",
+     "salary_text": "4.5 - 5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "mis",
+      "chain",
+      "stock",
+      "supply"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.shine.com/jobs/inventory-and-supply-chain-manager/a2zee-hr-solutions/19574002?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "MIS Executive (Female)",
+     "company": "Jyoti Placements Service",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "MIS",
+      "data management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/mis-executive-female/jyoti-placements-service/19550177?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Health Management Information System Expert (Jaipur)",
+     "company": "Bahwan Cybertek",
+     "location": "Jaipur",
+     "experience_text": "6 to 10 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Software Testing",
+      "Database Management",
+      "SQL",
+      "Digital Health"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/health-management-information-system-expert-jaipur/bahwan-cybertek/19490735?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "CRM Operations Executive (Jaipur)",
+     "company": "Reliant Housing Group",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "documentation",
+      "coordination",
+      "MIS reports",
+      "MS Excel"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/crm-operations-executive-jaipur/reliant-housing-group/19309844?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "Manager/Sr Manager-Customer Relationship Management",
+     "company": "Namdev Finvest",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Relationship Management",
+      "Complaint Handling",
+      "Customer Retention",
+      "Data Analysis"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/managersr-manager-customer-relationship-management/namdev-finvest/19391843?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Senior Executive - HR",
+     "company": "VR Power Equipments Pvt.Ltd",
+     "location": "Jaipur",
+     "experience_text": "3 to 7 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "PF",
+      "EndtoEnd Recruitment",
+      "HR Operations Employee Lifecycle Management",
+      "Payroll Attendance Coordination"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/senior-executive-hr/vr-power-equipments-pvtltd/19527382?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "MIS & Operations Executive",
+     "company": "Zari Silk India Pvt. Ltd",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Excel",
+      "Google Sheets",
+      "ERP",
+      "Inventory management"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/mis-operations-executive/zari-silk-india-pvt-ltd/19515908?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "EA cum MIS Executive",
+     "company": "SolutionBox",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "MIS reporting",
+      "Data analysis",
+      "Advanced Excel",
+      "Google Sheets"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/ea-cum-mis-executive/solutionbox/19374360?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Mis Executive Jobs in Jaipur - 340 Mis Executive Job Vacancies in Jaipur - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/mis-executive-jobs-in-jaipur",
+   "url": "https://www.shine.com/job-search/mis-executive-jobs-in-jaipur",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2ae-16a9-73d4-9b7d-74423d4c1949"
+  }
+ },
+ "checks": "20 postings of 340, all Jaipur; only ~6 are MIS/ops entry roles, rest HR/mgmt 2-10 yrs (Shine keyword match is loose)"
+}

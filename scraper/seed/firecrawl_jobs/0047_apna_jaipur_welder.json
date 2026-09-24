@@ -1,0 +1,151 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:15:57Z",
+ "city": "jaipur",
+ "role_hint": "welder",
+ "query": null,
+ "page_url": "https://apna.co/jobs/welder-jobs-in-jaipur",
+ "request": {
+  "url": "https://apna.co/jobs/welder-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "4 Verified Vacancies",
+   "postings": [
+    {
+     "title": "Welder",
+     "company": "Chirag Refrigeration",
+     "location": "Sitapur, Jaipur",
+     "experience_text": "Any experience",
+     "salary_text": "₹12,000 - ₹15,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "Night Shift",
+     "job_url": "https://apna.co/job/jaipur/welder-290294690",
+     "snippet": "Work from Office, No English Required"
+    },
+    {
+     "title": "Welder / Fitter",
+     "company": "DNA Machines Solution",
+     "location": "Bhakrota, Jaipur",
+     "experience_text": "Any experience",
+     "salary_text": "₹12,500 - ₹15,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/welder-fitter-240137087",
+     "snippet": "Work from Office, No English Required"
+    },
+    {
+     "title": "TIG Welder",
+     "company": "Euronics Industries Private Limited",
+     "location": "Sector 18, Gurgaon/Gurugram",
+     "experience_text": "Min. 2 years",
+     "salary_text": "₹25,000 - ₹27,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/gurgaon-gurugram/tig-welder-413316976",
+     "snippet": "Work from Office, No English Required"
+    },
+    {
+     "title": "Welder",
+     "company": "Shree Rajaram Agro Industries Private Limited",
+     "location": "Karni industrial Area, Bikaner",
+     "experience_text": "Min. 1 year",
+     "salary_text": "₹15,000 - ₹40,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/bikaner/welder-925700203",
+     "snippet": "Field Job, No English Required"
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Welder Jobs In Jaipur - Latest Vacancies in September 2026  | apna.co",
+   "sourceURL": "https://apna.co/jobs/welder-jobs-in-jaipur",
+   "url": "https://apna.co/jobs/welder-jobs-in-jaipur",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2b2-5dc7-739f-8110-d07542ee4132"
+  }
+ },
+ "checks": "4 postings (page says 4); 2 Jaipur, 1 Gurugram, 1 Bikaner; plausible; scarcity signal"
+}

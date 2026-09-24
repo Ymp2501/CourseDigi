@@ -1,0 +1,378 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:22:50Z",
+ "city": "jaipur",
+ "role_hint": "network_support",
+ "query": null,
+ "page_url": "https://www.naukri.com/network-engineer-jobs-in-jaipur?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/network-engineer-jobs-in-jaipur?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "13 Network Engineer Jobs In Jaipur",
+   "postings": [
+    {
+     "title": "Technical Support - Fresher",
+     "company": "Alive Inc",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "education_text": "BCA / MCA / BE / BTech or related IT field Grad...",
+     "skills_listed": [
+      "C",
+      "Voice support",
+      "Web hosting",
+      "Troubleshooting",
+      "Technical support",
+      "Technical",
+      "Web technologies",
+      "Hosting"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-technical-support-fresher-live-mnc-jaipur-0-to-1-years-190326505506",
+     "snippet": ""
+    },
+    {
+     "title": "Associate ServiceNow Developer",
+     "company": "Appbay Technologies",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "Bachelors degree in Computer Science, Information Technology, Engineering...",
+     "skills_listed": [
+      "Automation",
+      "Application support",
+      "Web development",
+      "Debugging",
+      "Javascript",
+      "Workflow",
+      "HTML",
+      "Troubleshooting"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-associate-servicenow-developer-appbay-technologies-jaipur-0-to-2-years-120826503305",
+     "snippet": ""
+    },
+    {
+     "title": "Support Engineer",
+     "company": "I&R Projects And Consultants",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Support Engineer",
+      "Engineering Support"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-support-engineer-inrpnc-jaipur-0-to-3-years-040625503497",
+     "snippet": ""
+    },
+    {
+     "title": "End User Engineer",
+     "company": "Team Computers",
+     "location": "Jaipur",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "",
+     "education_text": "style=\"background: #fff;\"",
+     "skills_listed": [
+      "Windows OS",
+      "Networking",
+      "Software support",
+      "Service desk",
+      "Hardware",
+      "Management",
+      "MS Office"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-end-user-engineer-team-computers-pvt-ltd-jaipur-0-to-6-years-200826500743",
+     "snippet": ""
+    },
+    {
+     "title": "Experience: Fresher",
+     "company": "Ezytm Technologies",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "Experience: Fresher . Timings : 10:00AM to 7:00PM . Salary: Salary as per industry stan...",
+     "skills_listed": [
+      "Management accounting",
+      "TDS",
+      "Usage",
+      "Claims",
+      "Financial reporting",
+      "Tally ERP",
+      "Time management",
+      "Analytical"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-experience-fresher-ezytm-technologies-jaipur-0-to-2-years-270825502186",
+     "snippet": ""
+    },
+    {
+     "title": "HR Executive",
+     "company": "Rudr Consultancy Services",
+     "location": "Jaipur, Udaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "hiring",
+      "hrsd",
+      "talent acquisition",
+      "technical support",
+      "recruitment",
+      "joining formalities",
+      "shortlisting",
+      "screening"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-executive-rudr-consultancy-services-udaipur-jaipur-0-to-2-years-160926939588",
+     "snippet": ""
+    },
+    {
+     "title": "Network Administrator",
+     "company": "Nosegay Public School",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "hvac",
+      "hvac systems",
+      "operations",
+      "compliance",
+      "hotel operations",
+      "safety protocols",
+      "maintenance",
+      "Networking"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-network-administrator-nosegay-public-school-kota-jaipur-bikaner-jodhpur-0-to-5-years-180826503184",
+     "snippet": ""
+    },
+    {
+     "title": "IT Administrator",
+     "company": "Cyntexa",
+     "location": "Jaipur",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "education_text": "Bachelor s degree / Diploma in Information Technology, Computer Science, Information Se...",
+     "skills_listed": [
+      "Network administration",
+      "Linux",
+      "Active directory",
+      "DNS",
+      "Network security",
+      "Windows",
+      "Troubleshooting",
+      "Technical support"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-it-administrator-cyntexa-jaipur-0-to-4-years-060126501042",
+     "snippet": ""
+    },
+    {
+     "title": "Network Engineer",
+     "company": "Nipun Net Solutions",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Network infrastructure",
+      "network configuration",
+      "Crimping",
+      "Remote connectivity",
+      "Cabling",
+      "switches",
+      "firewalls",
+      "routers"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-network-engineer-nipun-net-solutions-pvt-ltd-jaipur-0-to-1-years-140926906084",
+     "snippet": ""
+    },
+    {
+     "title": "Linux Server Administrator",
+     "company": "Mtoag",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Health insurance",
+      "operational support",
+      "Information security",
+      "Cloud",
+      "Linux Server Administrator",
+      "Customer service",
+      "Management",
+      "AWS"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-linux-server-administrator-mtoag-technologies-jaipur-0-to-2-years-100426503526",
+     "snippet": ""
+    },
+    {
+     "title": "Mobile App Developer (Flutter)",
+     "company": "Ezytm Technologies",
+     "location": "Jaipur",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "education_text": "Required education: Any graduate or pursuing graduationImplement animations and interac...",
+     "skills_listed": [
+      "github",
+      "Version control",
+      "GIT",
+      "Mobile development",
+      "Debugging",
+      "Architectural design",
+      "Application development",
+      "IOS"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-mobile-app-developer-flutter-ezytm-technologies-jaipur-0-to-4-years-150925502759",
+     "snippet": ""
+    },
+    {
+     "title": "Relationship Manager Royale",
+     "company": "AU Small Finance Bank",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "education_text": "Degree : Bachelor of Management Studies - BMS Required Skills : Crm Systems, Microsoft ...",
+     "skills_listed": [
+      "crm systems",
+      "marketing strategy",
+      "administration",
+      "business relationship management",
+      "human resources",
+      "customer relationship management",
+      "microsoft office",
+      "marketing"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-manager-royale-au-financiers-india-limited-jaipur-0-to-5-years-070926507021",
+     "snippet": ""
+    },
+    {
+     "title": "Linux Server Administrator",
+     "company": "Web Spiders",
+     "location": "Jaipur",
+     "experience_text": "0-8 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Linux Server",
+      "Redhat Linux",
+      "Web Hosting",
+      "cPanel",
+      "Apache Web Server",
+      "PLESK",
+      "WHM",
+      "Linux"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-linux-server-administrator-web-spiders-jaipur-0-to-8-years-110926014661",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Network Engineer Jobs In Jaipur - 13 Network Engineer Job Vacancies In Jaipur - Naukri.com",
+   "sourceURL": "https://www.naukri.com/network-engineer-jobs-in-jaipur?experience=0",
+   "url": "https://www.naukri.com/network-engineer-jobs-in-jaipur?experience=0",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2b6-f270-772c-acde-cfb7ff3414e5"
+  }
+ },
+ "checks": "13 postings (page says 13), all Jaipur; ~6 genuine IT/network support; Nosegay Public School templated listing w/ mismatched HVAC/hotel skills again (noise); one education field contains an HTML fragment (page data)"
+}

@@ -1,0 +1,255 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:10:00Z",
+ "city": "jaipur",
+ "role_hint": "commis_cook",
+ "query": null,
+ "page_url": "https://apna.co/jobs/cook-jobs-in-jaipur",
+ "request": {
+  "url": "https://apna.co/jobs/cook-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "39 Verified Vacancies",
+   "postings": [
+    {
+     "title": "Cook III (Continental)",
+     "company": "Marriott Hotels India",
+     "location": "Jaipur",
+     "experience_text": "Min. 1 year",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1291482118",
+     "snippet": ""
+    },
+    {
+     "title": "Cook II (Chinese)",
+     "company": "Marriott Hotels India",
+     "location": "Jaipur",
+     "experience_text": "Min. 1 year",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1861300719",
+     "snippet": ""
+    },
+    {
+     "title": "Cook",
+     "company": "Marriott Hotels India",
+     "location": "Jaipur",
+     "experience_text": "Any experience",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1632821414",
+     "snippet": ""
+    },
+    {
+     "title": "Indian Cook",
+     "company": "Abhavin Hospitals Private Limited",
+     "location": "Shyam Nagar, Jaipur",
+     "experience_text": "Any experience",
+     "salary_text": "₹20,000 - ₹40,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/indian-cook-399345305",
+     "snippet": ""
+    },
+    {
+     "title": "Indian Cook",
+     "company": "Seven Hiring",
+     "location": "Raja Park, Jaipur",
+     "experience_text": "Min. 1 year",
+     "salary_text": "₹30,000 - ₹35,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/indian-cook-922629257",
+     "snippet": ""
+    },
+    {
+     "title": "Indian Cook",
+     "company": "Next Level Hospitality",
+     "location": "Jaipur",
+     "experience_text": "Any experience",
+     "salary_text": "₹20,000 - ₹25,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/indian-cook-965129455",
+     "snippet": ""
+    },
+    {
+     "title": "Cook / Chef",
+     "company": "Diggi Hotels Private Limited",
+     "location": "Ashok Nagar, Jaipur",
+     "experience_text": "Min. 6 months",
+     "salary_text": "₹20,000 - ₹25,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/cook-chef-688774277",
+     "snippet": ""
+    },
+    {
+     "title": "Kitchen Support Expert",
+     "company": "Marriott Hotels India",
+     "location": "Jaipur",
+     "experience_text": "Min. 5 years",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1972119505",
+     "snippet": ""
+    },
+    {
+     "title": "Cook / Chef",
+     "company": "The Bamboo Cafe Food and Beverages",
+     "location": "Brijlalpura, Jaipur",
+     "experience_text": "Any experience",
+     "salary_text": "₹15,000 - ₹25,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/cook-chef-658989885",
+     "snippet": ""
+    },
+    {
+     "title": "Indian Cook",
+     "company": "Misrii",
+     "location": "Tonk Phatak, Jaipur",
+     "experience_text": "Min. 3 years",
+     "salary_text": "₹18,000 - ₹22,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/indian-cook-991768303",
+     "snippet": ""
+    },
+    {
+     "title": "North Indian cook",
+     "company": "Rainforest Softwares",
+     "location": "Gopalbari, Jaipur",
+     "experience_text": "Any experience",
+     "salary_text": "₹16,000 - ₹18,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/north-indian-cook-808012280",
+     "snippet": ""
+    },
+    {
+     "title": "Assistant Cook",
+     "company": "Dealers Care",
+     "location": "Bani Park, Jaipur",
+     "experience_text": "Any experience",
+     "salary_text": "₹8,000 - ₹10,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/assistant-cook-490637999",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Cook Jobs In Jaipur - 39+ Vacancies in September 2026  | apna.co",
+   "sourceURL": "https://apna.co/jobs/cook-jobs-in-jaipur",
+   "url": "https://apna.co/jobs/cook-jobs-in-jaipur",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2ab-b248-7166-9a78-14e6aa7650c8"
+  }
+ },
+ "checks": "12 postings, all Jaipur (page says 39); plausible (Marriott, Diggi Hotels, local cafes)"
+}

@@ -1,0 +1,259 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:26:25Z",
+ "city": "lucknow",
+ "role_hint": "primary_teacher",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/teacher-jobs-in-lucknow",
+ "request": {
+  "url": "https://www.shine.com/job-search/teacher-jobs-in-lucknow",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "9 Jobs Found",
+   "postings": [
+    {
+     "title": "Legal Associate",
+     "company": "Clat Iq",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "test preparation",
+      "special education",
+      "leadership skills",
+      "subjectfocused tutoring"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/legal-associate/clat-iq/19548097?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "HR Executive GCRG International School",
+     "company": "GCRG International School",
+     "location": "Lucknow",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "HR management",
+      "coordination",
+      "record keeping",
+      "compliance"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hr-executive-gcrg-international-school/gcrg-international-school/19514454?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Business Development Executive in Indore, Lucknow, Delhi",
+     "company": "PlanetSpark",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "sales",
+      "communication skills",
+      "relationship building"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/business-development-executive-in-indore-lucknow-delhi/planetspark/19348640?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "English Teacher",
+     "company": "MATTRIXX INDIA",
+     "location": "Lucknow, Delhi, Chennai, Thiruvananthapuram, Bangalore, Mumbai City, Pune, Hyderabad, Gandhinagar, Indore",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "50,000 - 2.0 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "english literature",
+      "pronunciation",
+      "phonics",
+      "phonemic awareness"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/english-teacher/mattrixx-india/19449942?position_in_results=4",
+     "snippet": "Actively Hiring"
+    },
+    {
+     "title": "Counsellor cum Instructor (Lucknow)",
+     "company": "JV financial and investment consultant",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Admission Counselling",
+      "Interview Preparation",
+      "Educational Counselling",
+      "Personality Development Training"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/counsellor-cum-instructor-lucknow/jv-financial-and-investment-consultant/19406388?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Healthcare Professional Partnership Opportunity",
+     "company": "Beyond Whey",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "clinical nutrition",
+      "wellness",
+      "performance",
+      "recovery"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/healthcare-professional-partnership-opportunity/beyond-whey/19471861?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "PGT Psychology and counsellor",
+     "company": "Superhouse Education Foundation",
+     "location": "Lucknow",
+     "experience_text": "3 to 7 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Psychology",
+      "Counselling",
+      "Teaching",
+      "Lesson planning"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/pgt-psychology-and-counsellor/superhouse-education-foundation/19547645?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Seeking Expert Cha Cha Dance Teacher for Kids in Industrial Area Lucknow",
+     "company": "UrbanPro.com",
+     "location": "Lucknow",
+     "experience_text": "10 to 14 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Cha Cha Dance",
+      "teaching dance to children",
+      "rhythmic dance forms"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.shine.com/jobs/seeking-expert-cha-cha-dance-teacher-for-kids-in-industrial-area-lucknow/urbanprocom/19583328?position_in_results=8",
+     "snippet": "Be An Early Applicant"
+    },
+    {
+     "title": "HR Executive Jai Kisan Modern Academy",
+     "company": "Jai Kisan Modern Academy",
+     "location": "Lucknow",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "HR management",
+      "Operations management",
+      "Vendor coordination",
+      "Record keeping"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/hr-executive-jai-kisan-modern-academy/jai-kisan-modern-academy/19543013?position_in_results=9",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "9+ Teacher Jobs in Lucknow | Latest Teaching Vacancies - Shine",
+   "sourceURL": "https://www.shine.com/job-search/teacher-jobs-in-lucknow",
+   "url": "https://www.shine.com/job-search/teacher-jobs-in-lucknow",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2ba-ff35-754a-9600-8627f8a93150"
+  }
+ },
+ "checks": "9 postings = all 9 on page; all include Lucknow; only 2-3 actual teaching roles -> school teacher hiring barely on Shine in Lucknow (schools hire offline)"
+}

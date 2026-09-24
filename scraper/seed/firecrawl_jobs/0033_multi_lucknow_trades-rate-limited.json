@@ -1,0 +1,28 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "parallel_web_search",
+ "fetched_at": "2026-09-24T09:07:08Z",
+ "city": "lucknow",
+ "role_hint": "electrician",
+ "query": "electrician jobs Lucknow fresher | AC technician jobs Lucknow | ITI fitter welder jobs Lucknow | bike mechanic jobs Lucknow",
+ "page_url": null,
+ "request": {
+  "objective": "Current (September 2026) fresher / entry-level job postings in Lucknow for electrician, AC technician, plumber, welder, fitter, CNC operator and two-wheeler mechanic, with employer, salary, experience and required skills",
+  "search_queries": [
+   "electrician jobs Lucknow fresher",
+   "AC technician jobs Lucknow",
+   "ITI fitter welder jobs Lucknow",
+   "bike mechanic jobs Lucknow"
+  ],
+  "model_name": "claude-opus-5-5",
+  "session_id": "cd7f3a9e1b2c4d5e6f708192a3b4c5d6e7f8"
+ },
+ "response": {
+  "error": {
+   "code": -32000,
+   "message": "You've hit the free-tier rate limit for Parallel Search MCP. To continue with higher limits, add your own API key."
+  },
+  "results": []
+ },
+ "checks": "Parallel Search free-tier rate limit hit (-32000); backed off, no further Parallel calls"
+}

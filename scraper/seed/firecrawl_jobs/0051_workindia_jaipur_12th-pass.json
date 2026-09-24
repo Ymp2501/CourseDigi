@@ -1,0 +1,399 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:19:50Z",
+ "city": "jaipur",
+ "role_hint": null,
+ "query": null,
+ "page_url": "https://www.workindia.in/12th-pass-jobs-in-jaipur/",
+ "request": {
+  "url": "https://www.workindia.in/12th-pass-jobs-in-jaipur/",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "12th Pass Jobs in Jaipur",
+   "postings": [
+    {
+     "title": "Field Sales Representative",
+     "company": "S R Enterprises",
+     "location": "Vaishali Nagar, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 15000 - Rs. 35000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/field_sales_representative-vaishali_nagar-jaipur-11319103/",
+     "snippet": "Field Sales Representative role for freshers."
+    },
+    {
+     "title": "Client Relationship Manager",
+     "company": "Hindustan Petroleum Corporation Limited",
+     "location": "New Sanganer Road, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 13000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/client_relationship_manager-new_sanganer_road-jaipur-11319020/",
+     "snippet": "Managing client relationships."
+    },
+    {
+     "title": "Chef",
+     "company": "Mavens Cafe",
+     "location": "Nirman Nagar, Jaipur",
+     "experience_text": "2+ Years of Experience",
+     "salary_text": "Rs. 25000 - Rs. 30000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/chef-nirman_nagar-jaipur-11318910/",
+     "snippet": "Chef position available for experienced candidates."
+    },
+    {
+     "title": "Salesman",
+     "company": "Vardeep_couture",
+     "location": "Jawahar Nagar, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 5000 - Rs. 7000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/salesman-jawahar_nagar-jaipur-11318841/",
+     "snippet": "Salesman roles open for freshers."
+    },
+    {
+     "title": "South Indian Cook",
+     "company": "curry & coconut",
+     "location": "Mansarovar, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 15000 - Rs. 20000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/south_indian_cook-mansarovar-jaipur-11318724/",
+     "snippet": "South Indian Cook required with experience."
+    },
+    {
+     "title": "Jcb",
+     "company": "Workstar Manpower Private Limited",
+     "location": "Kalwara, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 13500",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/jcb-kalwara-jaipur-11318593/",
+     "snippet": "JCB operator role for freshers."
+    },
+    {
+     "title": "Housekeeper",
+     "company": "Hotel chomu",
+     "location": "Chomu, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 10000 - Rs. 12000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/housekeeper-chomu-jaipur-11317992/",
+     "snippet": "Housekeeper wanted for hotel."
+    },
+    {
+     "title": "Store Helper",
+     "company": "Vrindavan Das & Company",
+     "location": "Pink City, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 8000 - Rs. 12000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/store_helper-pink_city-jaipur-11317903/",
+     "snippet": "Store Helper position available."
+    },
+    {
+     "title": "Tattoo Artist",
+     "company": "Tattoospace",
+     "location": "Jhotwara, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 10000 - Rs. 15000",
+     "education_text": "Tenth Pass / Female Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/tattoo_artist-jhotwara-jaipur-11317690/",
+     "snippet": "Tattoo artist role open for female candidates."
+    },
+    {
+     "title": "Shop Helper",
+     "company": "LUCKY STATIONERY & PRINTS",
+     "location": "Achrol, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 10000 - Rs. 11000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/shop_helper-achrol-jaipur-11317134/",
+     "snippet": "Shop Helper needed with experience."
+    },
+    {
+     "title": "Cafe Staff",
+     "company": "NOTHING BEFORE COFFEE PRIVATE LIMITED",
+     "location": "Karolan Ka Barh, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 11000 - Rs. 14000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/cafe_staff-karolan_ka_barh-jaipur-11316615/",
+     "snippet": "Cafe Staff required for freshers."
+    },
+    {
+     "title": "Truck Mechanic",
+     "company": "VEERPRABHU AUTO PRIVATE LIMITED",
+     "location": "Adarsh Nagar, Jaipur",
+     "experience_text": "2+ Years of Experience",
+     "salary_text": "Rs. 15000 - Rs. 22000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/truck_mechanic-adarsh_nagar-jaipur-11316539/",
+     "snippet": "Mechanic role open for experienced candidates."
+    },
+    {
+     "title": "Carpenter",
+     "company": "SwanElle Home Decor",
+     "location": "Adarsh Nagar, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 10000 - Rs. 15000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/carpenter-adarsh_nagar-jaipur-11316219/",
+     "snippet": "Carpenter with experience needed."
+    },
+    {
+     "title": "Store Helper",
+     "company": "",
+     "location": "Shastri Nagar, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 10000 - Rs. 12000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/store_helper-shastri_nagar-jaipur-11316068/",
+     "snippet": "Store Helper role open."
+    },
+    {
+     "title": "Florist",
+     "company": "Crochet flower",
+     "location": "Mansarovar, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 8000 - Rs. 10000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/florist-mansarovar-jaipur-11315970/",
+     "snippet": "Florist position available for freshers."
+    },
+    {
+     "title": "Electrician Helper",
+     "company": "Abhinandan Electronics",
+     "location": "Jhotwara Road, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 7000 - Rs. 11000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/electrician_helper-jhotwara_road-jaipur-11315938/",
+     "snippet": "Electrician Helper role needed."
+    },
+    {
+     "title": "Shop Helper",
+     "company": "Saini Honda Care",
+     "location": "New Sanganer Road, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 6000 - Rs. 12000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/shop_helper-new_sanganer_road-jaipur-11315934/",
+     "snippet": "Shop Helper position available."
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "Dream Consultancy",
+     "location": "Jagatpura, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 18000 - Rs. 25000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/field_sales_executive-jagatpura-jaipur-11315748/",
+     "snippet": "Field Sales Executive opening for freshers."
+    },
+    {
+     "title": "Chef",
+     "company": "Bansa Kitchen",
+     "location": "Lal Kothi, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 8000 - Rs. 15000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/chef-lal_kothi-jaipur-11315739/",
+     "snippet": "Chef role for experienced candidates."
+    },
+    {
+     "title": "Housekeeper",
+     "company": "Laxmi Palace Heritage Boutique Hotel",
+     "location": "Delhi-Jaipur expressway, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 5000 - Rs. 12000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/housekeeper-delhijaipur_expressway-jaipur-11315728/",
+     "snippet": "Housekeeper position available."
+    }
+   ]
+  },
+  "metadata": {
+   "title": "12th Pass Jobs in Jaipur, Apply Online",
+   "sourceURL": "https://www.workindia.in/12th-pass-jobs-in-jaipur/",
+   "url": "https://www.workindia.in/12th-pass-jobs-in-jaipur/",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2b4-34e5-77bf-99d4-6fb0a23042bc"
+  }
+ },
+ "checks": "20 postings, mixed roles (sales, cook/chef, housekeeping, carpenter, mechanic, helpers), all Jaipur, posted 24/9/2026; SUSPICIOUS: snippets look LLM-paraphrased (ignore snippet); overlaps with 0052"
+}

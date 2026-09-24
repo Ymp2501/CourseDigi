@@ -1,0 +1,138 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:15:57Z",
+ "city": "lucknow",
+ "role_hint": "beauty_therapist",
+ "query": null,
+ "page_url": "https://apna.co/jobs/beautician-jobs-in-lucknow",
+ "request": {
+  "url": "https://apna.co/jobs/beautician-jobs-in-lucknow",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "3 Verified Vacancies",
+   "postings": [
+    {
+     "title": "Beautician",
+     "company": "<PRIVATE_PERSON> Beauty Salon",
+     "location": "Amausi, Lucknow",
+     "experience_text": "Min. 3 years",
+     "salary_text": "₹4,000 - ₹8,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/lucknow/beautician-686254723",
+     "snippet": ""
+    },
+    {
+     "title": "Beautician",
+     "company": "Yes Madam At Home Salon",
+     "location": "Vaishali, Ghaziabad",
+     "experience_text": "Min. 1 year",
+     "salary_text": "₹40,000 - ₹50,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/ghaziabad/beautician-11184594",
+     "snippet": ""
+    },
+    {
+     "title": "Beautician",
+     "company": "Yes Madam At Home Salon",
+     "location": "Sector 126, Noida",
+     "experience_text": "Min. 1 year",
+     "salary_text": "₹40,000 - ₹50,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/noida/beautician-671794208",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Beautician Jobs In Lucknow - Latest Vacancies in September 2026  | apna.co",
+   "sourceURL": "https://apna.co/jobs/beautician-jobs-in-lucknow",
+   "url": "https://apna.co/jobs/beautician-jobs-in-lucknow",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2b2-9137-7529-ab91-79110ab214e2"
+  }
+ },
+ "checks": "3 postings (page says 3); only 1 Lucknow (salon name partly redacted by redactPII), 2 Ghaziabad/Noida -> scarcity signal"
+}

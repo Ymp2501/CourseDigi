@@ -5,4 +5,7 @@ __pycache__/
 *.duckdb.wal
 .pytest_cache/
 *.egg-info/
-exports/
+exports/*
+!exports/role_demand.csv
+!exports/skill_demand.csv
+!exports/role_coverage.csv

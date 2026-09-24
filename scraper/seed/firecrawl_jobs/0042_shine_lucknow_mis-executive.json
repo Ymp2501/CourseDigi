@@ -1,0 +1,457 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:14:18Z",
+ "city": "lucknow",
+ "role_hint": "mis_executive",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/mis-executive-jobs-in-lucknow",
+ "request": {
+  "url": "https://www.shine.com/job-search/mis-executive-jobs-in-lucknow",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "159 Jobs Found",
+   "postings": [
+    {
+     "title": "Manager - Accounts & Finance",
+     "company": "JHC Recruitment Agency",
+     "location": "Lucknow, Varanasi, Delhi, Gorakhpur, Ranchi, Bhubaneswar, Patna, Kolkata",
+     "experience_text": "12 to 20 Yrs",
+     "salary_text": "12 - 18 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "finance",
+      "accounts finalisation",
+      "gst",
+      "tds"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/manager-accounts-finance/jhc-recruitment-agency/<US_BANK_NUMBER>?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Hr Executive",
+     "company": "BHARTI HR CLEANER WALA ZEEVIKA JOBS Hiring For Aamrapaali Group",
+     "location": "Lucknow",
+     "experience_text": "2 to 5 Yrs",
+     "salary_text": "< 50,000 - 2.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "payroll",
+      "hr generalist activities",
+      "hrm",
+      "hr administration"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hr-executive/bharti-hr-cleaner-wala-zeevika-jobs-hiring-for-aamrapaali-group/19394190?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Guest Relations Executive",
+     "company": "BHARTI HR CLEANER WALA ZEEVIKA JOBS Hiring For Aamrapaali Group",
+     "location": "Lucknow",
+     "experience_text": "1 to 4 Yrs",
+     "salary_text": "50,000 - 1.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "communication",
+      "customer relationship",
+      "guest relations",
+      "guest service"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/guest-relations-executive/bharti-hr-cleaner-wala-zeevika-jobs-hiring-for-aamrapaali-group/19381276?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Senior Executive / Assistant Manager Plant HR",
+     "company": "HAPPY SQUARE OUTSOURCING SERVICES LIMITED",
+     "location": "Lucknow",
+     "experience_text": "4 to 7 Yrs",
+     "salary_text": "3.5 - 4.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "hr",
+      "plant",
+      "manager",
+      "executive"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/senior-executive-assistant-manager-plant-hr/happy-square-outsourcing-services-limited/19541351?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Mis Analyst",
+     "company": "FW FUTURESWINGS PRODUCTS & SERVICES (OPC) PRIVATE LIMITED",
+     "location": "Lucknow, Varanasi, Allahabad, Faizabad, Kochi, Bangalore, Amritsar, Hyderabad, Indore, Vadodara",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "9 - 20 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "visualization",
+      "excel",
+      "trend",
+      "data"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/mis-analyst/fw-futureswings-products-services-opc-private-limited/19471225?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Fi Recovery & Collection Executive Lucknow (India)",
+     "company": "Jigyasa E- Rickshaw Sales",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "communication skills",
+      "negotiation skills",
+      "finance",
+      "collection"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/fi-recovery-collection-executive-lucknow-india/jigyasa-e-rickshaw-sales/19343477?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Operations Hiring Executive (Lucknow)",
+     "company": "Dhl",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Recruitment",
+      "Sourcing",
+      "Vendor Management",
+      "Selection"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/operations-hiring-executive-lucknow/dhl/19479445?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "IT Executive",
+     "company": "Divine Heart & Multispeciality Hospital",
+     "location": "Lucknow",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Windows Server",
+      "Windows OS",
+      "Networking",
+      "System Administration"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/it-executive/divine-heart-multispeciality-hospital/19524281?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Relation Executive (Lucknow)",
+     "company": "T & L Gases",
+     "location": "Lucknow",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Service",
+      "Relationship Management",
+      "Customer Complaint Resolution",
+      "Record Keeping"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/customer-relation-executive-lucknow/t-l-gases/19292425?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Senior Manager, MIS (Lucknow)",
+     "company": "Mashreq",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Finance transformation",
+      "Technology",
+      "Data analysis",
+      "Project management"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/senior-manager-mis-lucknow/mashreq/19300542?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Asset Manager(back office) (Lucknow)",
+     "company": "Tankup Petro Ventures",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "MIS reports",
+      "data analysis",
+      "reporting",
+      "vendor management"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/asset-managerback-office-lucknow/tankup-petro-ventures/19296962?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Senior Executive Human Resources",
+     "company": "People Tech Group Inc",
+     "location": "Lucknow",
+     "experience_text": "4 to 8 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "HR operations",
+      "employee relations",
+      "performance management",
+      "workforce planning"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/senior-executive-human-resources/people-tech-group-inc/19514453?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "FP&A (Financial Planning & Analysis) Intern",
+     "company": "Faircent",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Variance Analysis",
+      "SAP",
+      "Advanced Excel",
+      "Financial Modeling"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/fpa-financial-planning-analysis-intern/faircent/19525142?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "B2C Sales Executive",
+     "company": "Jigyasa E- Rickshaw Sales",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "sales",
+      "customer service",
+      "operations",
+      "finance"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/b2c-sales-executive/jigyasa-e-rickshaw-sales/19394674?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Learning & Development Executive - lucknow",
+     "company": "Talent Leads HR Solutions Pvt Ltd",
+     "location": "Lucknow",
+     "experience_text": "3 to 6 Yrs",
+     "salary_text": "2.0 - 4.0 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "development",
+      "coordination",
+      "learning",
+      "content"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/learning-development-executive-lucknow/talent-leads-hr-solutions-pvt-ltd/19549775?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Executive MIS",
+     "company": "Talent Leads HR Solutions Pvt Ltd",
+     "location": "Lucknow",
+     "experience_text": "4 to 9 Yrs",
+     "salary_text": "3.5 - 8 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "mis",
+      "mis preparation",
+      "mis reporting"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.shine.com/jobs/executive-mis/talent-leads-hr-solutions-pvt-ltd/19586053?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "MIS coordinator",
+     "company": "Talent Leads HR Solutions Pvt Ltd",
+     "location": "Lucknow",
+     "experience_text": "2 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "mis",
+      "coordinator",
+      "executive"
+     ],
+     "employment_type": "",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.shine.com/jobs/mis-coordinator/talent-leads-hr-solutions-pvt-ltd/19573910?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "HR Operations Executive",
+     "company": "Nexhaa Xcellence",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "HR Operations",
+      "Onboarding",
+      "Database Management",
+      "Grievance Handling"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/hr-operations-executive/nexhaa-xcellence/19412518?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Medical Centre Operations Supervisor",
+     "company": "Stemz Healthcare",
+     "location": "Lucknow",
+     "experience_text": "5 to 9 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "team management",
+      "manpower planning",
+      "service quality",
+      "compliance"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/medical-centre-operations-supervisor/stemz-healthcare/19376581?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "Mis Specialist",
+     "company": "Startek (Aegis Customer Support Services Pvt. Ltd.)",
+     "location": "Lucknow",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "MIS Preparation",
+      "MS Office",
+      "Excel",
+      "Pivot Tables"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/mis-specialist/startek-aegis-customer-support-services-pvt-ltd/19512254?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Mis Executive Jobs in Lucknow - 159 Mis Executive Job Vacancies in Lucknow - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/mis-executive-jobs-in-lucknow",
+   "url": "https://www.shine.com/job-search/mis-executive-jobs-in-lucknow",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2ae-8c68-773a-bde8-932308c40c15"
+  }
+ },
+ "checks": "20 postings of 159, all include Lucknow; few entry-level MIS (most 2-20 yrs); FW Futureswings 9-20 LPA MIS analyst looks spammy"
+}

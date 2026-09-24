@@ -1,0 +1,430 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:07:08Z",
+ "city": "lucknow",
+ "role_hint": "digital_marketing_executive",
+ "query": null,
+ "page_url": "https://www.naukri.com/digital-marketing-jobs-in-lucknow?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/digital-marketing-jobs-in-lucknow?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "1 - 20 of 556",
+   "postings": [
+    {
+     "title": "internship digital marketing",
+     "company": "Biosoftech Solution",
+     "location": "Lucknow(Matiyari)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "12,000-84,000 PA",
+     "education_text": "",
+     "skills_listed": [
+      "Content Creation",
+      "Hindi",
+      "SEO",
+      "English",
+      "Digital",
+      "Marketing"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-internship-digital-marketing-biosoftech-solution-pvt-ltd-lucknow-0-to-1-years-170926914436",
+     "snippet": "Optimize website performance through SEO techniques."
+    },
+    {
+     "title": "SEO & Digital Marketing Intern",
+     "company": "Winggo Soft Technologies",
+     "location": "Lucknow",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "6,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Internship",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-seo-digital-marketing-intern-winggo-soft-technologies-lucknow-0-to-1-years-260826501975",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing ( Intern )",
+     "company": "Squareit Solutions",
+     "location": "Lucknow",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Internship",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-intern-squareit-solutions-lucknow-0-to-1-years-230626502117",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing Professional",
+     "company": "Truelymarry.com",
+     "location": "Lucknow, Srinagar, Visakhapatnam, Jaipur, Chhatrapati Sambhajinagar, Kolkata, Mumbai, Nagpur, Ghaziabad, Nashik, Kanpur, Pune, Meerut, Faridabad, Ahmedabad, Bengaluru, Patna, Hyderabad, Chennai, Ludhiana, Varanasi, Bhopal, Indore, Thane, New Delhi, Agra, Rajkot, Vadodara",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Social media marketing",
+      "PPC",
+      "SMO",
+      "Search engine marketing",
+      "Online marketing",
+      "Internet marketing",
+      "Google AdWords"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-professional-truely-marry-srinagar-visakhapatnam-jaipur-chhatrapati-sambhajinagar-kolkata-mumbai-nagpur-ghaziabad-nashik-kanpur-pune-lucknow-meerut-faridabad-ahmedabad-bengaluru-patna-hyderabad-0-to-1-years-060723501559",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing Intern/Trainee",
+     "company": "ASG Innovations",
+     "location": "Lucknow",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "analytics",
+      "digital marketing",
+      "marketing",
+      "link building",
+      "google analytics",
+      "seo",
+      "content strategy"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-intern-trainee-asg-innovations-lucknow-0-to-3-years-100926504014",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "our client",
+     "location": "Lucknow",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.75-2.5",
+     "education_text": "",
+     "skills_listed": [
+      "Google Webmaster Tools",
+      "Online Marketing",
+      "SEO",
+      "Social Media Optimization",
+      "Search Engine Optimization",
+      "SEO Analysis",
+      "On-Page Optimization"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-n-solutions-lucknow-lucknow-0-to-3-years-140926020285",
+     "snippet": "Candidate will look after social media activity and lead generation with SMO."
+    },
+    {
+     "title": "Digital Marketing Executive intern",
+     "company": "Diploma Developers Technologies",
+     "location": "Lucknow",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Internship",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-intern-diploma-developers-technologies-lucknow-0-to-3-years-150724501326",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing Intern",
+     "company": "Yayskool",
+     "location": "Lucknow",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Internship",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-intern-yayskool-lucknow-0-to-4-years-281022500983",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing Intern",
+     "company": "Bazaronweb",
+     "location": "Lucknow",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Internship",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-intern-bazaronweb-lucknow-0-to-4-years-250825501119",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "Netzent Technologies",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "PPC",
+      "Marketing analytics",
+      "Email marketing",
+      "Social media",
+      "content marketing",
+      "SEO",
+      "Digital Marketing Executive",
+      "Analytics"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-netzent-technologies-lucknow-0-to-2-years-200325506510",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "Gharbanwao",
+     "location": "Lucknow",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Digital Marketing Executive",
+      "Search engine optimization",
+      "Social media optimization"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-gharbanwao-lucknow-0-to-3-years-091224500586",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "Dhyeya IAS",
+     "location": "Lucknow",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Google Analytics",
+      "On-page optimization",
+      "SMO",
+      "Social media",
+      "PHP",
+      "HTML",
+      "IAS",
+      "SEO"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-dhyeya-ias-lucknow-0-to-1-years-190526501881",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "Clickretina.com",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "PPC",
+      "Online marketing",
+      "Social media",
+      "SEO",
+      "Digital Marketing Executive"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-clickretina-com-lucknow-0-to-2-years-220925504199",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "V Touch Solutions",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "digital marketing",
+      "marketing",
+      "project management"
+     ],
+     "employment_type": "",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-v-touch-solutions-lucknow-0-to-2-years-210926500529",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "TECHBYTES SOLUTIONS",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "50,000-3 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Video Editing",
+      "Digital Advertising",
+      "Digital Marketing"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-techbytes-solutions-lucknow-0-to-5-years-100926013666",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "RAJ Prints",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "digital marketing",
+      "marketing strategies",
+      "content editing"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-raj-printads-lucknow-0-to-2-years-300626503339",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "Innovitt Global",
+     "location": "Lucknow",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Display advertising",
+      "Interpersonal skills",
+      "Online marketing"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-innovitt-global-lucknow-0-to-3-years-250925507437",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "RAJ Prints",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "digital marketing",
+      "market trends",
+      "analytics tools"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-raj-printads-lucknow-0-to-2-years-010926506672",
+     "snippet": ""
+    },
+    {
+     "title": "Digital Marketing & Tech Executive",
+     "company": "Waasle Laundry",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "digital marketing",
+      "marketing",
+      "website traffic",
+      "advertising"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-tech-executive-waasle-laundry-pvt-ltd-lucknow-0-to-5-years-170826500884",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Digital Marketing Jobs In Lucknow - 556 Digital Marketing Job Vacancies In Lucknow - Naukri.com",
+   "sourceURL": "https://www.naukri.com/digital-marketing-jobs-in-lucknow?experience=0",
+   "url": "https://www.naukri.com/digital-marketing-jobs-in-lucknow?experience=0",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2a9-a1f1-7134-82be-1baa68fb5402"
+  }
+ },
+ "checks": "19 postings of 556; all include Lucknow; many internships; plausible small agencies"
+}

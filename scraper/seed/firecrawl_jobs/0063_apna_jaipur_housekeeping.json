@@ -1,0 +1,441 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:27:39Z",
+ "city": "jaipur",
+ "role_hint": "housekeeping_attendant",
+ "query": null,
+ "page_url": "https://apna.co/jobs/housekeeping-jobs-in-jaipur",
+ "request": {
+  "url": "https://apna.co/jobs/housekeeping-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "24 Verified Vacancies",
+   "postings": [
+    {
+     "title": "Housekeeping Staff",
+     "company": "M/s ALT Homes",
+     "location": "Jaipur",
+     "experience_text": "Min. 3 years",
+     "salary_text": "₹12,000 - ₹15,000",
+     "education_text": "",
+     "skills_listed": [
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/housekeeping-staff-113659919",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Staff",
+     "company": "Hotel Shikha",
+     "location": "Ashok Nagar, Jaipur",
+     "experience_text": "Min. 1 year",
+     "salary_text": "₹12,000 - ₹15,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/housekeeping-staff-209464099",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Staff",
+     "company": "Pink City Hospitality",
+     "location": "Gopalbari, Jaipur",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹12,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/housekeeping-staff-549205436",
+     "snippet": ""
+    },
+    {
+     "title": "Assistant Manager Hygiene",
+     "company": "Marriott Hotels India",
+     "location": "Jaipur",
+     "experience_text": "Min. 2 years",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1990988622",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Associate",
+     "company": "Marriott Hotels India",
+     "location": "Jaipur",
+     "experience_text": "Min. 2 years",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1197849875",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Executive ( Public Area)",
+     "company": "Marriott Hotels India",
+     "location": "Jaipur",
+     "experience_text": "Min. 1 year",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1407565922",
+     "snippet": ""
+    },
+    {
+     "title": "Assistant Manager-Housekeeping",
+     "company": "Marriott Hotels India",
+     "location": "Jaipur",
+     "experience_text": "Min. 1 year",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1828103125",
+     "snippet": ""
+    },
+    {
+     "title": "AsstMgr-Housekeeping",
+     "company": "Marriott Hotels India",
+     "location": "Pushkar",
+     "experience_text": "Any experience",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1925512405",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Staff",
+     "company": "VK Enterprise",
+     "location": "Sodala, Jaipur",
+     "experience_text": "Any experience",
+     "salary_text": "₹20,000 - ₹40,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/housekeeping-staff-300081615",
+     "snippet": ""
+    },
+    {
+     "title": "Cleaner",
+     "company": "Bhairu Bhojnalya",
+     "location": "Gangapoi Chaukari, Jaipur",
+     "experience_text": "Any experience",
+     "salary_text": "₹8,000 - ₹13,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/cleaner-580080870",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping",
+     "company": "M K Earthmovers",
+     "location": "Greater Kailash, Delhi-NCR",
+     "experience_text": "Min. 3 years",
+     "salary_text": "₹15,000 - ₹20,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/delhi-ncr/housekeeping-730526293",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Staff",
+     "company": "Urban Company",
+     "location": "Gurgaon/Gurugram",
+     "experience_text": "Any experience",
+     "salary_text": "₹25,000 - ₹45,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Part Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/gurgaon-gurugram/housekeeping-staff-654600253",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Boy",
+     "company": "HVR Management Services Private Limited",
+     "location": "Naraina, Delhi-NCR",
+     "experience_text": "Any experience",
+     "salary_text": "₹15,000 - ₹17,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/delhi-ncr/housekeeping-boy-32365147",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Staff",
+     "company": "Kaizen Foods Private Limited",
+     "location": "Greater Kailash, Delhi-NCR",
+     "experience_text": "Min. 2 years",
+     "salary_text": "₹12,000 - ₹16,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/delhi-ncr/housekeeping-staff-594951800",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Staff",
+     "company": "Hotel Silver Key",
+     "location": "Sector 30, Gurgaon/Gurugram",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹12,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/gurgaon-gurugram/housekeeping-staff-614292232",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Boy",
+     "company": "Anand Book India",
+     "location": "Sahibabad, Delhi-NCR",
+     "experience_text": "Any experience",
+     "salary_text": "₹9,000 - ₹11,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/delhi-ncr/housekeeping-boy-777023286",
+     "snippet": ""
+    },
+    {
+     "title": "Senior Housekeeping Executive",
+     "company": "Lasalle Property Consultants India Pvt Ltd",
+     "location": "Gurgaon/Gurugram",
+     "experience_text": "Min. 5 years",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1364907420",
+     "snippet": ""
+    },
+    {
+     "title": "Hygiene Executive",
+     "company": "Marriott Hotels India",
+     "location": "Gurgaon/Gurugram",
+     "experience_text": "Min. 2 years",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1011344173",
+     "snippet": ""
+    },
+    {
+     "title": "AsstMgr-Housekeeping",
+     "company": "Marriott Hotels India",
+     "location": "Gurgaon/Gurugram",
+     "experience_text": "Any experience",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1627862876",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Staff",
+     "company": "Shrii Palace",
+     "location": "Udaipurwati, Jhunjhunun",
+     "experience_text": "Any experience",
+     "salary_text": "₹13,000 - ₹25,000",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/udaipurwati/housekeeping-staff-289941458",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Staff",
+     "company": "Cook House",
+     "location": "Balotra",
+     "experience_text": "Min. 6 months",
+     "salary_text": "₹15,000 - ₹20,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/balotra/housekeeping-staff-354468327",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Boy",
+     "company": "Avenue Hotels And Developers",
+     "location": "Bhinasar, Bikaner",
+     "experience_text": "Any experience",
+     "salary_text": "₹13,000 - ₹15,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/bikaner/housekeeping-boy-96363488",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Staff",
+     "company": "Valley Nest Cottages",
+     "location": "Mount Abu",
+     "experience_text": "Any experience",
+     "salary_text": "₹10,000 - ₹14,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/mount-abu/housekeeping-staff-630200033",
+     "snippet": ""
+    },
+    {
+     "title": "Housekeeping Boy",
+     "company": "",
+     "location": "Jaipur",
+     "experience_text": "Min. 1 year",
+     "salary_text": "₹12,000 - ₹14,000",
+     "education_text": "",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/housekeeping-boy-993895690",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Housekeeping Jobs In Jaipur - 24+ Vacancies in September 2026  | apna.co",
+   "sourceURL": "https://apna.co/jobs/housekeeping-jobs-in-jaipur",
+   "url": "https://apna.co/jobs/housekeeping-jobs-in-jaipur",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2bc-f882-773d-9b89-77924b376622"
+  }
+ },
+ "checks": "24 postings; 11 Jaipur, 1 Pushkar, rest padded (Delhi-NCR, Gurugram, Bikaner, Mount Abu, Balotra...) -> filter by location; plausible (Marriott, local hotels)"
+}

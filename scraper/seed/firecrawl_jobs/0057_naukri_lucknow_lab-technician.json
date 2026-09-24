@@ -1,0 +1,121 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:22:50Z",
+ "city": "lucknow",
+ "role_hint": "phlebotomist",
+ "query": null,
+ "page_url": "https://www.naukri.com/lab-technician-jobs-in-lucknow?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/lab-technician-jobs-in-lucknow?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "1 - 1 of 1",
+   "postings": [
+    {
+     "title": "Lab Technician",
+     "company": "Arun Soil Lab",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-6 Lakhs",
+     "education_text": "B.Sc",
+     "skills_listed": [
+      "quality control",
+      "civil engineering",
+      "bitumen",
+      "laboratory equipment",
+      "material analysis",
+      "technician",
+      "communication and interpersonal skills",
+      "lab technician"
+     ],
+     "employment_type": "",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-lab-technician-arun-soil-lab-private-limited-lucknow-0-to-5-years-210926500508",
+     "snippet": "Conduct soil testing and material analysis, including bricks, cement, aggregate, bit..."
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Lab Technician Jobs In Lucknow - 1 Lab Technician Job Vacancies In Lucknow - Naukri.com",
+   "sourceURL": "https://www.naukri.com/lab-technician-jobs-in-lucknow?experience=0",
+   "url": "https://www.naukri.com/lab-technician-jobs-in-lucknow?experience=0",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2b7-f268-72fd-bbd0-7fc5abecc049"
+  }
+ },
+ "checks": "1 posting (page says 1 of 1; soil-testing lab, not medical) -> near-zero online demand for lab/phlebotomy freshers in Lucknow on Naukri"
+}

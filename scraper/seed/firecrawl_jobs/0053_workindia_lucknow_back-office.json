@@ -1,0 +1,249 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:19:50Z",
+ "city": "lucknow",
+ "role_hint": "back_office_executive",
+ "query": null,
+ "page_url": "https://www.workindia.in/back-office-jobs-in-lucknow/",
+ "request": {
+  "url": "https://www.workindia.in/back-office-jobs-in-lucknow/",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "11 Job Postings Found",
+   "postings": [
+    {
+     "title": "Warehouse Manager",
+     "company": "P R MARKETING",
+     "location": "Transport Nagar, Lucknow",
+     "experience_text": "2+ Years of Experience",
+     "salary_text": "Rs. 25000 - Rs. 35000",
+     "education_text": "Graduate / Male Only",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/warehouse_manager-transport_nagar-lucknow-11313101/",
+     "snippet": "Manage warehouse operations and oversee inventory."
+    },
+    {
+     "title": "Back Office Employee",
+     "company": "[redacted]",
+     "location": "Indira Nagar, Lucknow",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 13000 - Rs. 15000",
+     "education_text": "12th Pass",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/back_office_employee-indira_nagar-lucknow-11312783/",
+     "snippet": "Assist in daily office tasks and documentation."
+    },
+    {
+     "title": "Delivery Partner",
+     "company": "Fastest Hiring Solutions",
+     "location": "Aminabad, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 35000 - Rs. 50000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/delivery_partner-aminabad-lucknow-11311811/",
+     "snippet": "Deliver items efficiently and handle customer interactions."
+    },
+    {
+     "title": "Admin Executive",
+     "company": "AR Solutions",
+     "location": "<PRIVATE_PERSON>, Lucknow",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 13000 - Rs. 18000",
+     "education_text": "12th Pass / Female Only",
+     "skills_listed": [
+      "Speak Good English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/admin_executive-vibhuti_khand-lucknow-11308184/",
+     "snippet": "Coordinate office activities and manage schedules."
+    },
+    {
+     "title": "Warehouse Supervisor",
+     "company": "Goel Ceramic",
+     "location": "Anora Kala, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 11500 - Rs. 13000",
+     "education_text": "12th Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/warehouse_supervisor-anora_kala-lucknow-11306843/",
+     "snippet": "Supervise warehouse staff and ensure inventory accuracy."
+    },
+    {
+     "title": "Data Entry Operator",
+     "company": "Unique Secure Services Private Limited",
+     "location": "Aminabad, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 7500 - Rs. 8000",
+     "education_text": "12th Pass",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/data_entry_operator-aminabad-lucknow-11306788/",
+     "snippet": "Input data and maintain accurate records."
+    },
+    {
+     "title": "Delivery Partner",
+     "company": "Asterisk Enterprises",
+     "location": "Aliganj, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 35000 - Rs. 55000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/delivery_partner-aliganj-lucknow-11306543/",
+     "snippet": "Deliver items efficiently and handle customer interactions."
+    },
+    {
+     "title": "Back Office Coordinator",
+     "company": "Lucknow Paper Distributors",
+     "location": "<PRIVATE_PERSON>, Lucknow",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 25000 - Rs. 30000",
+     "education_text": "Graduate / Female Only",
+     "skills_listed": [
+      "Speak Good English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/back_office_coordinator-lalbagh-lucknow-10957934/",
+     "snippet": "Coordinate office activities and manage schedules."
+    },
+    {
+     "title": "Inventory Manager",
+     "company": "Technomed Devices India Private Limited",
+     "location": "Gomti Nagar, Lucknow",
+     "experience_text": "2+ Years of Experience",
+     "salary_text": "Rs. 25000 - Rs. 45000",
+     "education_text": "12th Pass / Male Only",
+     "skills_listed": [
+      "Speak Good English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/inventory_manager-gomti_nagar-lucknow-10892273/",
+     "snippet": "Manage inventory and oversee stock levels."
+    },
+    {
+     "title": "Picker / Packer",
+     "company": "Emrold Management Services Pvt. Ltd",
+     "location": "Jankipurm Vistar, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 12000 - Rs. 15000",
+     "education_text": "< 10th Pass",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/picker__packer-jankipurm_vistar-lucknow-11295864/",
+     "snippet": "Pick and pack items for shipment."
+    }
+   ]
+  },
+  "metadata": {
+   "title": "68 Latest Back Office Vacancies in Lucknow 2026",
+   "sourceURL": "https://www.workindia.in/back-office-jobs-in-lucknow/",
+   "url": "https://www.workindia.in/back-office-jobs-in-lucknow/",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2b5-33f9-761f-b209-452ea93fd788"
+  }
+ },
+ "checks": "10 postings (title says 68); all Lucknow; mix of warehouse/inventory/data entry/admin; 2 locality fields mis-redacted as <PRIVATE_PERSON>; snippets look LLM-paraphrased (ignore)"
+}

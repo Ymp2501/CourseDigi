@@ -1,0 +1,229 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:03:49Z",
+ "city": "jaipur",
+ "role_hint": "security_guard",
+ "query": null,
+ "page_url": "https://www.workindia.in/security-guard-jobs-in-jaipur/",
+ "request": {
+  "url": "https://www.workindia.in/security-guard-jobs-in-jaipur/",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "11 job postings found",
+   "postings": [
+    {
+     "title": "Security Guard",
+     "company": "MVG PUBLIC SR. SEC. SCHOOL",
+     "location": "Pratap Nagar, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 8000 - Rs. 12000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-pratap_nagar-jaipur-11315527/",
+     "snippet": "No English Required"
+    },
+    {
+     "title": "Security Guard",
+     "company": "As Security & Manpower Service",
+     "location": "Bhankrota, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 14000 - Rs. 16000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-bhankrota-jaipur-10738911/",
+     "snippet": "No English Required"
+    },
+    {
+     "title": "Security Guard",
+     "company": "As Security & Manpower Service",
+     "location": "Sitapura, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 13000 - Rs. 16000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-sitapura-jaipur-10757233/",
+     "snippet": "No English Required"
+    },
+    {
+     "title": "Security Guard",
+     "company": "As Security & Manpower Service",
+     "location": "C-Scheme, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 12000 - Rs. 16000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-cscheme-jaipur-9897144/",
+     "snippet": "No English Required"
+    },
+    {
+     "title": "Security Guard",
+     "company": "Xenium Security Pvt Ltd",
+     "location": "Gopalpura By Pass, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 15000 - Rs. 17500",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-gopalpura_by_pass-jaipur-8024820/",
+     "snippet": "Speak Thoda English"
+    },
+    {
+     "title": "Security Guard",
+     "company": "Ajaymeru Publication",
+     "location": "Bais Godam, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 13000 - Rs. 15000",
+     "education_text": "12th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 22/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-bais_godam-jaipur-9262735/",
+     "snippet": "No English Required"
+    },
+    {
+     "title": "Security Guard",
+     "company": "Fouji Security Agency",
+     "location": "Patrakar Colony, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 13000 - Rs. 14500",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 22/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-patrakar_colony-jaipur-11292414/",
+     "snippet": "No English Required"
+    },
+    {
+     "title": "Security Guard",
+     "company": "Suyog Security Services Pvt Ltd",
+     "location": "Vishwakarma Industrial Area, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 15000 - Rs. 16500",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 21/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-vishwakarma_industrial_area-jaipur-10057855/",
+     "snippet": "Speak Thoda English"
+    },
+    {
+     "title": "Security Guard",
+     "company": "Grc Security Services",
+     "location": "Jhotwara, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 12000 - Rs. 13000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 15/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-jhotwara-jaipur-11212219/",
+     "snippet": "No English Required"
+    },
+    {
+     "title": "Security Guard",
+     "company": "Grc Security Services",
+     "location": "Sirsi Road, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 14000 - Rs. 15000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 14/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-sirsi_road-jaipur-11198209/",
+     "snippet": "No English Required"
+    }
+   ]
+  },
+  "metadata": {
+   "title": "38 Latest Security Guard Vacancies in Jaipur 2026",
+   "sourceURL": "https://www.workindia.in/security-guard-jobs-in-jaipur/",
+   "url": "https://www.workindia.in/security-guard-jobs-in-jaipur/",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2a5-64de-730f-9630-cc1b9faca83b"
+  }
+ },
+ "checks": "10 postings (page title says 38 total); all Jaipur localities, posted 14-24/9/2026; salaries Rs 8-17.5k plausible; 'snippet' holds the English-level tag"
+}

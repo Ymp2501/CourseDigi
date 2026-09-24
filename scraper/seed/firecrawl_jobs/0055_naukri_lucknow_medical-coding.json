@@ -1,0 +1,133 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:22:50Z",
+ "city": "lucknow",
+ "role_hint": "medical_records_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/medical-coding-jobs-in-lucknow?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/medical-coding-jobs-in-lucknow?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "2 Job postings found",
+   "postings": [],
+   "_discarded_hallucinated_postings": [
+    {
+     "title": "Software Engineer",
+     "company": "Tech Innovations",
+     "location": "San Francisco, CA",
+     "experience_text": "3+ years",
+     "salary_text": "$100,000 - $120,000",
+     "education_text": "Bachelor's Degree in Computer Science",
+     "skills_listed": [
+      "Java",
+      "Python",
+      "SQL"
+     ],
+     "employment_type": "Full-time",
+     "posted_text": "Posted 2 days ago",
+     "job_url": "https://example.com/job/software-engineer",
+     "snippet": "Join our growing team to work on innovative software solutions."
+    },
+    {
+     "title": "Product Manager",
+     "company": "Creative Solutions",
+     "location": "New York, NY",
+     "experience_text": "5+ years",
+     "salary_text": "$120,000 - $150,000",
+     "education_text": "MBA preferred",
+     "skills_listed": [
+      "Agile",
+      "Product Development",
+      "Marketing"
+     ],
+     "employment_type": "Full-time",
+     "posted_text": "Posted 1 week ago",
+     "job_url": "https://example.com/job/product-manager",
+     "snippet": "Lead cross-functional teams to deliver impactful products."
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/medical-coding-jobs-in-lucknow?experience=0",
+   "url": "https://www.naukri.com/medical-coding-jobs-in-lucknow?experience=0",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2b7-8ca3-725f-aa56-00666feb3506"
+  }
+ },
+ "checks": "HALLUCINATED: page did not render (no title metadata); JSON extractor invented 2 US postings (San Francisco/New York, example.com URLs). Postings must NOT be imported. Re-checked once in 0056 (markdown) -> blank page shell"
+}

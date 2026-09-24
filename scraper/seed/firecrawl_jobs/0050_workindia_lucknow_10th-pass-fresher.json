@@ -1,0 +1,243 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:19:50Z",
+ "city": "lucknow",
+ "role_hint": null,
+ "query": null,
+ "page_url": "https://www.workindia.in/10th-pass-fresher-jobs-in-lucknow/",
+ "request": {
+  "url": "https://www.workindia.in/10th-pass-fresher-jobs-in-lucknow/",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "",
+   "postings": [
+    {
+     "title": "Field Executive",
+     "company": "Diagno Laboratories Pvt Ltd",
+     "location": "Indira Nagar, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 10000 - Rs. 16000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/field_executive-indira_nagar-lucknow-11319733/",
+     "snippet": "Field Sales"
+    },
+    {
+     "title": "Field Sales Officer",
+     "company": "WINNERS MAN POWER",
+     "location": "Alambagh, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 16850 - Rs. 38906",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/field_sales_officer-alambagh-lucknow-11319435/",
+     "snippet": "Field Sales"
+    },
+    {
+     "title": "Store Assistant",
+     "company": "REGALL STATIONERY AND GIFT STORE",
+     "location": "Vrindavan Yojana, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 7000 - Rs. 9500",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/store_assistant-vrindavan_yojana-lucknow-11319237/",
+     "snippet": "Retail"
+    },
+    {
+     "title": "Administrative Manager",
+     "company": "Sk Group Institute Of Professional Education",
+     "location": "Ashiyana, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 15000",
+     "education_text": "Tenth Pass / Female Only",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/administrative_manager-ashiyana-lucknow-11318860/",
+     "snippet": "Back Office"
+    },
+    {
+     "title": "Sales Advisor",
+     "company": "[redacted] (M/S [redacted] ENTERPRISES)",
+     "location": "Lalbagh, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 13000 - Rs. 20000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/sales_advisor-lalbagh-lucknow-11317904/",
+     "snippet": "Field Sales"
+    },
+    {
+     "title": "Bpo Telecaller",
+     "company": "",
+     "location": "Husainganj, Lucknow",
+     "experience_text": "",
+     "salary_text": "Rs. 10000 - Rs. 16000",
+     "education_text": "Tenth Pass / Female Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/bpo_telecaller-husainganj-lucknow-6127203/",
+     "snippet": "Telecalling"
+    },
+    {
+     "title": "Iti Electrician",
+     "company": "PRAMOD TELECOM PRIVATE LTD (M/S PRAMOD TELECOM PRIVATE LIMITED)",
+     "location": "Aishbagh Road, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 10000 - Rs. 15000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/iti_electrician-aishbagh_road-lucknow-11317200/",
+     "snippet": "Technician"
+    },
+    {
+     "title": "Work From Home - Work From Home",
+     "company": "Ss Digtial World",
+     "location": "Fazullaganj, Lucknow (remote)",
+     "experience_text": "",
+     "salary_text": "Rs. 15000 - Rs. 20000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/work_from_home__work_from_home-fazullaganj-lucknow-11315014/",
+     "snippet": "Telecalling"
+    },
+    {
+     "title": "Office Boy",
+     "company": "GN DECOR",
+     "location": "Chinhat, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 8000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/office_boy-chinhat-lucknow-11314387/",
+     "snippet": "Office Boy/ Peon"
+    },
+    {
+     "title": "Security Guard",
+     "company": "Aman Utility Service",
+     "location": "Chinhat, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 10000 - Rs. 12000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 9/24/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-chinhat-lucknow-11313688/",
+     "snippet": "Security Guard"
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Fresher 10th Pass Jobs in Lucknow, Find Job Vacancyin Lucknow @Workindia Site",
+   "sourceURL": "https://www.workindia.in/10th-pass-fresher-jobs-in-lucknow/",
+   "url": "https://www.workindia.in/10th-pass-fresher-jobs-in-lucknow/",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2b3-b64d-778c-9d1a-9b45b98b3a38"
+  }
+ },
+ "checks": "10 postings, mixed roles (field sales, retail, office boy, electrician, telecaller, guard), all Lucknow, posted 24/9/2026; 'snippet' = WorkIndia category tag; one proprietor personal name redacted manually"
+}

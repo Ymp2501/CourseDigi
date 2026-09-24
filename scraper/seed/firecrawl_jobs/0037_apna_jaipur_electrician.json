@@ -1,0 +1,336 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:10:00Z",
+ "city": "jaipur",
+ "role_hint": "electrician",
+ "query": null,
+ "page_url": "https://apna.co/jobs/electrician-jobs-in-jaipur",
+ "request": {
+  "url": "https://apna.co/jobs/electrician-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "14 Verified Vacancies",
+   "postings": [
+    {
+     "title": "Electrician",
+     "company": "Current Infraprojects Pvt Ltd",
+     "location": "Jaipur",
+     "experience_text": "Min. 2 years",
+     "salary_text": "₹15,000 - ₹20,000",
+     "education_text": "",
+     "skills_listed": [
+      "Field Job",
+      "Full Time",
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/electrician-272705040",
+     "snippet": ""
+    },
+    {
+     "title": "TECHNICIAN",
+     "company": "Larsen & Toubro Ltd",
+     "location": "Jaipur",
+     "experience_text": "Min. 2 years",
+     "salary_text": "Not disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Work from Office",
+      "Full Time"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/1436206836",
+     "snippet": ""
+    },
+    {
+     "title": "Electrician",
+     "company": "Johns Automation Systems",
+     "location": "Sitapur, Jaipur",
+     "experience_text": "Any experience",
+     "salary_text": "₹20,000 - ₹30,000",
+     "education_text": "",
+     "skills_listed": [
+      "Field Job",
+      "Full Time",
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/electrician-190821980",
+     "snippet": ""
+    },
+    {
+     "title": "Electrician",
+     "company": "Millborn Switchgears Private Limited",
+     "location": "Bais Godam, Jaipur",
+     "experience_text": "Any experience",
+     "salary_text": "₹14,000 - ₹25,000",
+     "education_text": "",
+     "skills_listed": [
+      "Work from Office",
+      "Full Time",
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/electrician-420882024",
+     "snippet": ""
+    },
+    {
+     "title": "Electrician",
+     "company": "Ryaan Electric Motors",
+     "location": "Vishwakarma Industrial Area, Jaipur",
+     "experience_text": "Any experience",
+     "salary_text": "₹15,000 - ₹20,000",
+     "education_text": "",
+     "skills_listed": [
+      "Work from Office",
+      "Full Time",
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/electrician-607533948",
+     "snippet": ""
+    },
+    {
+     "title": "Electrician",
+     "company": "Rem Tex Export",
+     "location": "Sodala, Jaipur",
+     "experience_text": "Min. 1 year",
+     "salary_text": "₹15,000 - ₹18,000",
+     "education_text": "",
+     "skills_listed": [
+      "Work from Office",
+      "Full Time",
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/electrician-484806388",
+     "snippet": ""
+    },
+    {
+     "title": "Electrical Supervisor",
+     "company": "YA EV Technology Private Limited",
+     "location": "Khatipura, Jaipur",
+     "experience_text": "Min. 6 months",
+     "salary_text": "₹10,000 - ₹30,000",
+     "education_text": "",
+     "skills_listed": [
+      "Work from Office",
+      "Full Time",
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/electrical-supervisor-843217697",
+     "snippet": ""
+    },
+    {
+     "title": "Electrical Supervisor",
+     "company": "K3 Construction Company",
+     "location": "Mansarovar, Jaipur",
+     "experience_text": "Min. 2 years",
+     "salary_text": "₹15,000 - ₹25,000",
+     "education_text": "",
+     "skills_listed": [
+      "Field Job",
+      "Full Time",
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/jaipur/electrical-supervisor-597128773",
+     "snippet": ""
+    },
+    {
+     "title": "Electrician",
+     "company": "Entasis Technology",
+     "location": "Okhla Industrial Area, Delhi-NCR",
+     "experience_text": "Min. 3 years",
+     "salary_text": "₹18,000 - ₹25,000",
+     "education_text": "",
+     "skills_listed": [
+      "Field Job",
+      "Full Time",
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/delhi-ncr/electrician-605544750",
+     "snippet": ""
+    },
+    {
+     "title": "Electrician",
+     "company": "Golden Glove Interiors",
+     "location": "Sector 104, Gurgaon/Gurugram",
+     "experience_text": "Min. 2 years",
+     "salary_text": "₹18,000 - ₹25,000",
+     "education_text": "",
+     "skills_listed": [
+      "Work from Office",
+      "Full Time",
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/gurgaon-gurugram/electrician-169457218",
+     "snippet": ""
+    },
+    {
+     "title": "Electrician",
+     "company": "Mcraygor Mechanicals Infrastructure",
+     "location": "Power Colony Gurgaon, Delhi-NCR",
+     "experience_text": "Min. 5 years",
+     "salary_text": "₹21,000 - ₹23,000",
+     "education_text": "",
+     "skills_listed": [
+      "Work from Office",
+      "Full Time",
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/delhi-ncr/electrician-601993",
+     "snippet": ""
+    },
+    {
+     "title": "Electrical Technician",
+     "company": "E Group India",
+     "location": "Rajendra Place, Delhi-NCR",
+     "experience_text": "Any experience",
+     "salary_text": "₹13,000 - ₹25,000",
+     "education_text": "",
+     "skills_listed": [
+      "Field Job",
+      "Full Time",
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/delhi-ncr/electrical-technician-751372599",
+     "snippet": ""
+    },
+    {
+     "title": "Electrician",
+     "company": "GI Staffing Services",
+     "location": "Alwar",
+     "experience_text": "Freshers only",
+     "salary_text": "₹12,000 - ₹15,000",
+     "education_text": "",
+     "skills_listed": [
+      "Work from Office",
+      "Full Time",
+      "No English Required"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/alwar/electrician-122389964",
+     "snippet": ""
+    },
+    {
+     "title": "Electrical Technician",
+     "company": "Grext Technologies India Private Limited",
+     "location": "Udaipur",
+     "experience_text": "Any experience",
+     "salary_text": "₹18,000 - ₹20,000",
+     "education_text": "",
+     "skills_listed": [
+      "Field Job",
+      "Full Time",
+      "Basic English"
+     ],
+     "employment_type": "Full Time",
+     "posted_text": "",
+     "job_url": "https://apna.co/job/udaipur/electrical-technician-865615581",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Electrician Jobs In Jaipur - Latest Vacancies in September 2026  | apna.co",
+   "sourceURL": "https://apna.co/jobs/electrician-jobs-in-jaipur",
+   "url": "https://apna.co/jobs/electrician-jobs-in-jaipur",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2ab-510a-70a4-8b8d-09ecafc9f942"
+  }
+ },
+ "checks": "14 postings; 8 Jaipur, 6 padded from Delhi-NCR/Gurugram/Alwar/Udaipur (filter by location); companies plausible (L&T, Millborn)"
+}

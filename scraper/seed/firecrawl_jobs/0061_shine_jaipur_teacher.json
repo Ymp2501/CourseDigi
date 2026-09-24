@@ -1,0 +1,365 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:26:25Z",
+ "city": "jaipur",
+ "role_hint": "primary_teacher",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/teacher-jobs-in-jaipur",
+ "request": {
+  "url": "https://www.shine.com/job-search/teacher-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "15 Jobs Found",
+   "postings": [
+    {
+     "title": "Search Engine Optimization (SEO) - Executive (Jaipur)",
+     "company": "Techqunba Solutions",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "SEO",
+      "keyword research",
+      "Google Analytics",
+      "HTML"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/search-engine-optimization-seo-executive-jaipur/techqunba-solutions/19547613?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "High School Subject Teacher Jaipur (India)",
+     "company": "HERITAGE GLOBAL SCHOOL",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Teaching",
+      "Lesson Planning",
+      "Assessment",
+      "Classroom Management"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/high-school-subject-teacher-jaipur-india/heritage-global-school/19571393?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "English Teacher",
+     "company": "Staff Solution Services",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Communication skills",
+      "English subject knowledge",
+      "Teaching in English"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/english-teacher/staff-solution-services/19355537?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Economics & Business Studies Teacher | Online Tutor",
+     "company": "Jobrapido",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Economics",
+      "Business Studies",
+      "Teaching",
+      "Online Teaching"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/economics-business-studies-teacher-online-tutor/jobrapido/19571981?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "TGT SST",
+     "company": "CAMBRIDGE COURT GROUP OF SCHOOLS",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Curriculum Development",
+      "Classroom Instruction",
+      "Resource Utilization",
+      "Communication"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/tgt-sst/cambridge-court-group-of-schools/19550175?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Computer Teacher Requirement",
+     "company": "Rawat Educational Group",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Computer Science",
+      "CBSE",
+      "MS Office",
+      "Programming"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/computer-teacher-requirement/rawat-educational-group/19445385?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Pre-Primary Teacher",
+     "company": "Eurokids International Private Limited",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "early childhood education",
+      "classroom management",
+      "parent communication",
+      "art"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/pre-primary-teacher/eurokids-international-private-limited/19375144?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Assistant Head Teacher-Curriculum Leader",
+     "company": "The Kulish School",
+     "location": "Jaipur",
+     "experience_text": "5 to 9 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "data analysis",
+      "Cambridge International curriculum",
+      "curriculum planning",
+      "teaching staff development"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/assistant-head-teacher-curriculum-leader/the-kulish-school/19495086?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "RemoteMath & English Tutor / Teacher (US & Canada Curriculum) (Jaipur)",
+     "company": "Wizdomi",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Online Teaching",
+      "Early Childhood Education",
+      "Mathematics",
+      "Classroom Management"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/remotemath-english-tutor-teacher-us-canada-curriculum-jaipur/wizdomi/19571088?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Urgently Need Online English Teacher in Jaipur",
+     "company": "MySmartPros",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "English",
+      "Maths",
+      "CBSE curriculum",
+      "exam preparation"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/urgently-need-online-english-teacher-in-jaipur/mysmartpros/19571401?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Maths Teacher Jaipur",
+     "company": "HomeLearn",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Maths teaching"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/maths-teacher-jaipur/homelearn/19571373?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Influencer Marketing Manager",
+     "company": "ToppersNotes",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "EdTech",
+      "relationship management",
+      "market research",
+      "communication"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/influencer-marketing-manager/toppersnotes/19431145?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Seeking Experienced Bollywood Dance Instructor in Gopal Pura Jaipur",
+     "company": "UrbanPro.com",
+     "location": "Jaipur",
+     "experience_text": "16 to 20 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Teaching",
+      "Instructing",
+      "Bollywood Dance",
+      "Passionate"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/seeking-experienced-bollywood-dance-instructor-in-gopal-pura-jaipur/urbanprocom/19571089?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Class 10 CBSE Tuition for All Subjects in Barkat Nagar, Jaipur",
+     "company": "UrbanPro.com",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Physics",
+      "English",
+      "Biology",
+      "Chemistry"
+     ],
+     "employment_type": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/class-10-cbse-tuition-for-all-subjects-in-barkat-nagar-jaipur/urbanprocom/19571115?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Training & SOP Intern (Jaipur)",
+     "company": "Schoolhome Educare Private",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "People skills",
+      "Excellent written English",
+      "Fluent use of AI tools",
+      "Comfort creating videos"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/training-sop-intern-jaipur/schoolhome-educare-private/19527829?position_in_results=15",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Teacher Jobs in Jaipur - 15 Teacher Job Vacancies in Jaipur - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/teacher-jobs-in-jaipur",
+   "url": "https://www.shine.com/job-search/teacher-jobs-in-jaipur",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2ba-a1e6-731a-8fb5-bf40f402d4b4"
+  }
+ },
+ "checks": "15 postings = all 15 on page; all Jaipur; school/online-tutor/pre-primary mix; UrbanPro items are tuition requests (not employer jobs)"
+}

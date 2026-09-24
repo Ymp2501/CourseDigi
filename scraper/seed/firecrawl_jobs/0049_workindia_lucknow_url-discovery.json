@@ -1,0 +1,83 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_search",
+ "fetched_at": "2026-09-24T09:16:20Z",
+ "city": "lucknow",
+ "role_hint": null,
+ "query": "site:workindia.in jobs-in-lucknow",
+ "page_url": null,
+ "request": {
+  "query": "site:workindia.in jobs-in-lucknow",
+  "sources": [
+   "web"
+  ],
+  "limit": 30
+ },
+ "response": {
+  "web": [
+   {
+    "url": "https://www.workindia.in/jobs-in-lucknow/",
+    "title": "Jobs in Lucknow Near You – 1775+ Active Openings - WorkIndia",
+    "description": "Top Fresher Job Roles Available in Lucknow · Customer Care Executive – ₹12,000 to ₹18,000/month · Telecaller / BPO Agent – ₹10,000 to ₹18,500/month ...",
+    "position": 1
+   },
+   {
+    "url": "https://www.workindia.in/work-from-home-jobs-in-lucknow/",
+    "title": "Work From Home/Remote Job Openings in Lucknow - WorkIndia",
+    "description": "Popular Work From Home Job Categories in Lucknow · Telecalling and BPO (voice/non-voice process). · Back office and data entry. · Content writing and editing.",
+    "position": 2
+   },
+   {
+    "url": "https://www.workindia.in/back-office-jobs-in-lucknow/",
+    "title": "77 Latest Back Office Vacancies in Lucknow 2026 - Jobs - WorkIndia",
+    "description": "Back Office Job Openings in Lucknow · Picker / Packer · Dispatch Executive · Office Executive · Housekeeping Supervisor. Rs. 12000 - Rs. 15000. Aishbagh Road, ...",
+    "position": 3
+   },
+   {
+    "url": "https://www.workindia.in/graduate-jobs-in-lucknow/",
+    "title": "Graduate Jobs in Lucknow, Apply Online - WorkIndia",
+    "description": "Graduate Jobs in Lucknow · Civil Engineer · Area Sales Executive · Accountant · Sales Executive. Rs. 10000 - Rs. 25000. Krishna Nagar, Lucknow. Business ...",
+    "position": 4
+   },
+   {
+    "url": "https://www.workindia.in/jobs/",
+    "title": "10000+ Job Vacancies & Openings in India - WorkIndia",
+    "description": "(city index links only)",
+    "position": 5
+   },
+   {
+    "url": "https://www.workindia.in/post-vacancy-in-lucknow/",
+    "title": "Job posting site Lucknow, Hire Staff online @ Workindia.IN",
+    "description": "Post your job vacancy in Lucknow Now and get the calls directly from candidates. 1317404 registered candidates across industries like Telecalling, ...",
+    "position": 6
+   },
+   {
+    "url": "https://www.workindia.in/hr-fresher-jobs-in-lucknow/",
+    "title": "Top 12 Hr Fresher Jobs In Lucknow - WorkIndia",
+    "description": "22 Sep, 2026 - Looking for ⭐ Hr jobs? Apply for latest Fresher jobs in Lucknow✔️ Free Registration✔️ Instant access to Employer ✔️Free Phone numbers.",
+    "position": 7
+   },
+   {
+    "url": "https://www.workindia.in/private-jobs-in-gomti-nagar-lucknow/",
+    "title": "Private Job Vacancies in in Gomti Nagar Lucknow, Apply Online",
+    "description": "Private Jobs in Gomti Nagar Lucknow · Collection Telecaller · M.D,M.E.D(Medicine) · Telecaller · Pastry Cook. Rs. 5000 - Rs. 7000. Gomti Nagar, Lucknow. Cook. 1 ...",
+    "position": 8
+   },
+   {
+    "url": "https://www.workindia.in/10th-pass-fresher-jobs-in-lucknow/",
+    "title": "Fresher 10th Pass Jobs in Lucknow - WorkIndia",
+    "description": "Fresher 10th Pass Jobs in Lucknow · Salesman · Salesman · Sales Manager · Weight Machine Technician. Rs. 8000 - Rs. 10000. Indira Nagar, Lucknow. Technician.",
+    "position": 9
+   },
+   {
+    "url": "https://www.workindia.in/",
+    "title": "WorkIndia: Home",
+    "description": "4L+ Employers currently hiring via WorkIndia",
+    "position": 10
+   }
+  ],
+  "id": "01a0d2b3-5157-733b-9ff8-38349946b39d",
+  "creditsUsed": 2
+ },
+ "checks": "URL-slug discovery for workindia Lucknow pages; 10 results; some descriptions carry inline posting titles/salaries"
+}

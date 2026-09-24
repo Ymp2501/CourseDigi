@@ -1,0 +1,318 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:07:08Z",
+ "city": "jaipur",
+ "role_hint": "junior_software_developer",
+ "query": null,
+ "page_url": "https://www.naukri.com/fresher-software-developer-jobs-in-jaipur?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/fresher-software-developer-jobs-in-jaipur?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "10 Fresher Software Developer Jobs In Jaipur",
+   "postings": [
+    {
+     "title": "Software Developer",
+     "company": "Impressive Star Softwares",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "University Degree in any Discipline(B.Tech/MCA/Bachelor's degree in Science/Maths/B.C...)",
+     "skills_listed": [
+      "Manager Technology",
+      "Programming",
+      "Business management",
+      "Unit testing",
+      "Software testing",
+      "Development",
+      "Program"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-software-developer-impressive-star-softwares-private-limited-jaipur-0-to-3-years-150125502056",
+     "snippet": ""
+    },
+    {
+     "title": "Saas Software Developer",
+     "company": "BVM Web Solutions",
+     "location": "Jaipur",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "PDF",
+      "Web technologies",
+      "SAAS",
+      "Web development",
+      "PHP",
+      "HR",
+      "IOS",
+      "Software solutions"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-saas-software-developer-bvm-web-solutions-private-limited-jaipur-0-to-4-years-121224502582",
+     "snippet": ""
+    },
+    {
+     "title": "Software Developer",
+     "company": "Zumosun",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "C++",
+      "Hibernate",
+      "Software design",
+      "GIT",
+      "Coding",
+      "PHP",
+      "Unit testing",
+      "Data communication"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-software-developer-zumosun-soft-invention-jaipur-0-to-3-years-060723500826",
+     "snippet": ""
+    },
+    {
+     "title": "WeWeb Developer",
+     "company": "Appic Softwares",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "emerging technologies",
+      "software products",
+      "python",
+      "software development",
+      "react",
+      "programming languages",
+      "code quality",
+      "sql"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-weweb-developer-appic-softwares-jaipur-0-to-2-years-270726506095",
+     "snippet": ""
+    },
+    {
+     "title": "Hire Developers",
+     "company": "Appic Softwares",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "database management",
+      "emerging technologies",
+      "software products",
+      "python",
+      "debug",
+      "java",
+      "software development",
+      "software solutions"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hire-developers-appic-softwares-jaipur-0-to-2-years-270726506086",
+     "snippet": ""
+    },
+    {
+     "title": "Hire Developer",
+     "company": "Appic Softwares",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "software products",
+      "python",
+      "software development",
+      "version control",
+      "agile development",
+      "programming languages",
+      "code quality",
+      "sql"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hire-developer-appic-softwares-jaipur-0-to-2-years-270726506085",
+     "snippet": ""
+    },
+    {
+     "title": "Developers",
+     "company": "Appic Softwares",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "database management",
+      "python",
+      "vetting",
+      "git",
+      "java",
+      "software development",
+      "version control",
+      "agile"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-developers-appic-softwares-jaipur-0-to-3-years-270726506081",
+     "snippet": ""
+    },
+    {
+     "title": "BuildShip Developer",
+     "company": "Appic Softwares",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "emerging technologies",
+      "python",
+      "software development",
+      "software systems",
+      "version control",
+      "agile development",
+      "programming languages",
+      "code quality"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-buildship-developer-appic-softwares-jaipur-0-to-2-years-270726506079",
+     "snippet": ""
+    },
+    {
+     "title": "Hire Strapi Developer",
+     "company": "Appic Softwares",
+     "location": "Jaipur",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "python",
+      "software development",
+      "cms",
+      "programming languages",
+      "code quality",
+      "database management",
+      "java",
+      "php"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hire-strapi-developer-appic-softwares-jaipur-0-to-4-years-050826502539",
+     "snippet": ""
+    },
+    {
+     "title": "Software Engineer",
+     "company": "Nosegay Public School",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "rest",
+      "software development",
+      "c",
+      "sqlite",
+      "mvp",
+      "android",
+      "kotlin",
+      "android studio"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-software-engineer-nosegay-public-school-kota-jaipur-bikaner-jodhpur-0-to-5-years-180826503193",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Fresher Software Developer Jobs In Jaipur - 10 Fresher Software Developer Job Vacancies In Jaipur - Naukri.com",
+   "sourceURL": "https://www.naukri.com/fresher-software-developer-jobs-in-jaipur?experience=0",
+   "url": "https://www.naukri.com/fresher-software-developer-jobs-in-jaipur?experience=0",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2a9-39f8-701a-82d8-90248352659c"
+  }
+ },
+ "checks": "10 postings (page says 10); all Jaipur; 6 near-duplicate Appic Softwares SEO-style listings; plausible otherwise"
+}

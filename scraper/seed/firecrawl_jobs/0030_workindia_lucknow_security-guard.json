@@ -1,0 +1,219 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:03:49Z",
+ "city": "lucknow",
+ "role_hint": "security_guard",
+ "query": null,
+ "page_url": "https://www.workindia.in/security-guard-jobs-in-lucknow/",
+ "request": {
+  "url": "https://www.workindia.in/security-guard-jobs-in-lucknow/",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "Security Guard Job Openings in Lucknow",
+   "postings": [
+    {
+     "title": "Security Guard",
+     "company": "Aman Utility Service",
+     "location": "Chinhat, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 10000 - Rs. 12000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-chinhat-lucknow-11313688/",
+     "snippet": ""
+    },
+    {
+     "title": "Watchman",
+     "company": "Shreeja Enterprises",
+     "location": "Vrindavan Yojana, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 10000 - Rs. 11000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/watchman-vrindavan_yojana-lucknow-11312382/",
+     "snippet": ""
+    },
+    {
+     "title": "Security Guard",
+     "company": "Bss 4",
+     "location": "Hardoi By Pass Road, Lucknow",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 10000 - Rs. 20000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 22/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-hardoi_by_pass_road-lucknow-10889947/",
+     "snippet": ""
+    },
+    {
+     "title": "Security Guard",
+     "company": "Tripathi General Store",
+     "location": "South city, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 10000",
+     "education_text": "Tenth Pass",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 22/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-south_city-lucknow-11292585/",
+     "snippet": ""
+    },
+    {
+     "title": "Cctv Operator",
+     "company": "Vipin Infotech cctv camera shop Lucknow",
+     "location": "Ashiyana, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 10000 - Rs. 15000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 21/9/2026",
+     "job_url": "https://www.workindia.in/jobs/cctv_operator-ashiyana-lucknow-11280935/",
+     "snippet": ""
+    },
+    {
+     "title": "Security Guard",
+     "company": "Tiger Security Solutions Private Limited",
+     "location": "Transport Nagar, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 12000 - Rs. 16000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 21/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-transport_nagar-lucknow-11113672/",
+     "snippet": ""
+    },
+    {
+     "title": "Security Guard",
+     "company": "Nabin services solutions Pvt Ltd",
+     "location": "Ashiyana, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 12000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [
+      "No English Required"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 19/9/2026",
+     "job_url": "https://www.workindia.in/jobs/security_guard-ashiyana-lucknow-11267314/",
+     "snippet": ""
+    },
+    {
+     "title": "Bouncer",
+     "company": "Imagine",
+     "location": "Aliganj, Lucknow",
+     "experience_text": "2+ Years of Experience",
+     "salary_text": "Rs. 14000 - Rs. 16000",
+     "education_text": "12th Pass / Male Only",
+     "skills_listed": [
+      "Speak Thoda English"
+     ],
+     "employment_type": "",
+     "posted_text": "Posted on: 18/9/2026",
+     "job_url": "https://www.workindia.in/jobs/bouncer-aliganj-lucknow-11252560/",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "24 Latest Security Guard Vacancies in Lucknow 2026",
+   "sourceURL": "https://www.workindia.in/security-guard-jobs-in-lucknow/",
+   "url": "https://www.workindia.in/security-guard-jobs-in-lucknow/",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2a5-bba1-7257-a38e-3c6c92aa7b4c"
+  }
+ },
+ "checks": "8 postings (title says 24); all Lucknow localities posted 18-24/9/2026; includes watchman, CCTV operator, bouncer"
+}

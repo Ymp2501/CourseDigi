@@ -1,0 +1,455 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:14:18Z",
+ "city": "lucknow",
+ "role_hint": "bpo_voice_domestic",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/customer-care-executive-jobs-in-lucknow",
+ "request": {
+  "url": "https://www.shine.com/job-search/customer-care-executive-jobs-in-lucknow",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "263 Jobs Found",
+   "postings": [
+    {
+     "title": "Team lead - Customer Service",
+     "company": "Global Services",
+     "location": "Lucknow",
+     "experience_text": "3 to 8 Yrs",
+     "salary_text": "2.0 - 3.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "team leading",
+      "customer service",
+      "voice process",
+      "communication skills"
+     ],
+     "employment_type": "",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.shine.com/jobs/team-lead-customer-service/global-services/19561773?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Support Executive - Swiggy",
+     "company": "ZenHr Connect",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Service",
+      "Online Support",
+      "Problem Solving",
+      "Product Knowledge"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/customer-support-executive-swiggy/zenhr-connect/19488162?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Walk in drive- customer service Executive",
+     "company": "Niftel Communications",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "verbal communication",
+      "written communication",
+      "problem solving",
+      "customer service"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/walk-in-drive-customer-service-executive/niftel-communications/19355216?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Requirement for Data Entry/Back Office Executive",
+     "company": "Confidential",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Data Entry",
+      "Back Office",
+      "Customer Care",
+      "Computer Operator"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/requirement-for-data-entryback-office-executive/confidential/19329061?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Care Executive Voice ( 86640164 )",
+     "company": "Reliance Jio",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Service",
+      "Communication Skills",
+      "Problem Solving",
+      "Product Knowledge"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/customer-care-executive-voice-86640164/reliance-jio/19386571?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Care Executive Non Voice ( 86597264 )",
+     "company": "Reliance Jio",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Service",
+      "Communication Skills",
+      "Problem Solving",
+      "Product Knowledge"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/customer-care-executive-non-voice-86597264/reliance-jio/19340303?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Support Executive (Remote)",
+     "company": "Clickretina.com",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Email support",
+      "Solving Queries",
+      "Customer support",
+      "communication skills"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/customer-support-executive-remote/clickretinacom/19508578?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Support Executive & Premium Process",
+     "company": "Startek",
+     "location": "Lucknow",
+     "experience_text": "0 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Support",
+      "Customer Onboarding"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/customer-support-executive-premium-process/startek/19516354?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Relation Executive (Lucknow)",
+     "company": "T & L Gases",
+     "location": "Lucknow",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Service",
+      "Relationship Management",
+      "Customer Complaint Resolution",
+      "Record Keeping"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/customer-relation-executive-lucknow/t-l-gases/19292425?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Part Time Customer Support Executive Work From Home Lucknow",
+     "company": "Busibud Solutions Private",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "email support",
+      "coordination",
+      "written English",
+      "live chat"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/part-time-customer-support-executive-work-from-home-lucknow/busibud-solutions-private/19429039?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Interview For Customer Support Executive || 12th Pass - Freshers",
+     "company": "Naukari Consultancy",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Fluency in English",
+      "Hindi",
+      "Record keeping",
+      "Good typing speed"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/interview-for-customer-support-executive-12th-pass-freshers/naukari-consultancy/19508587?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Urgent Requirement For Customer Support Executive",
+     "company": "Woodrock",
+     "location": "Lucknow",
+     "experience_text": "0 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Support",
+      "Chat Process",
+      "BPO",
+      "Rotational Shift"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/urgent-requirement-for-customer-support-executive/woodrock/19292279?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Care Executive Enterprise ( 86630419 )",
+     "company": "Reliance Jio",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Ownership",
+      "Customer education",
+      "Product knowledge",
+      "System knowledge"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/customer-care-executive-enterprise-86630419/reliance-jio/19365445?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Care Service",
+     "company": "Direct Source",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Support",
+      "Telecalling",
+      "Communication Skills"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/customer-care-service/direct-source/19488173?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Walk-in || Customer Support Executive",
+     "company": "Startek (Aegis Customer Support Services Pvt. Ltd.)",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Basic computer knowledge",
+      "Good communication skills",
+      "Problem solving skills"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/walk-in-customer-support-executive/startek-aegis-customer-support-services-pvt-ltd/19388649?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Walk-in | Hiring Customer Relationship Executive - Cloudnine hospitals (Lucknow)",
+     "company": "The Kids Clinic",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Management",
+      "Sales",
+      "Team Management",
+      "Data Management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/walk-in-hiring-customer-relationship-executive-cloudnine-hospitals-lucknow/the-kids-clinic/19435856?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Support Executive - Fresher",
+     "company": "TP",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "customer support",
+      "voice support",
+      "communication skills",
+      "chat support"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/customer-support-executive-fresher/tp/19550342?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Customer Support Executive (Spanish)",
+     "company": "CEDCOSS Technologies",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Client Relationship Management",
+      "Fluent Spanish communication skills",
+      "Sales Prospecting Expertise",
+      "Sales Pipeline Understanding"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/customer-support-executive-spanish/cedcoss-technologies/19453223?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Cse (Customer Support Executive) (Lucknow)",
+     "company": "Hirementum",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Service",
+      "Customer Satisfaction",
+      "Training",
+      "Hindi"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/cse-customer-support-executive-lucknow/hirementum/19305355?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "Regional Customer Experience Executive (Lucknow)",
+     "company": "Titan Company",
+     "location": "Lucknow",
+     "experience_text": "5 to 9 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "customer service",
+      "customer experience",
+      "communication",
+      "interpersonal skills"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/regional-customer-experience-executive-lucknow/titan-company/19321289?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Customer Care Executive Jobs in Lucknow - 263 Customer Care Executive Job Vacancies in Lucknow - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/customer-care-executive-jobs-in-lucknow",
+   "url": "https://www.shine.com/job-search/customer-care-executive-jobs-in-lucknow",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2b0-02dd-73fa-98cb-64bc1b5e3f2b"
+  }
+ },
+ "checks": "20 postings of 263, all Lucknow; plausible (Reliance Jio, Startek, TP, Titan); job-code digits in Jio titles are requisition ids, not phones"
+}

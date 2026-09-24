@@ -1,0 +1,459 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:26:25Z",
+ "city": "lucknow",
+ "role_hint": "retail_sales_associate",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/retail-sales-jobs-in-lucknow",
+ "request": {
+  "url": "https://www.shine.com/job-search/retail-sales-jobs-in-lucknow",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "72 Jobs Found",
+   "postings": [
+    {
+     "title": "Godrej Capital Sales Manager Mortgage Loans Lap Dsa Sourcing Lucknow (India)",
+     "company": "Hirva Hr Solutions",
+     "location": "Lucknow",
+     "experience_text": "3 to 7 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "sales",
+      "relationship management",
+      "DSA sourcing",
+      "loan portfolio management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/godrej-capital-sales-manager-mortgage-loans-lap-dsa-sourcing-lucknow-india/hirva-hr-solutions/19425330?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "Regional Sales Manager -Prime- Lucknow (Uttar Pradesh)",
+     "company": "Aditya Birla Group",
+     "location": "Lucknow",
+     "experience_text": "8 to 12 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "sales strategy",
+      "business growth",
+      "customer acquisition",
+      "team management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/regional-sales-manager-prime-lucknow-uttar-pradesh/aditya-birla-group/19388845?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Relationship Manager - Retail Sales - Housing - DM - HL - Sales - Lucknow",
+     "company": "Tata Capital",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "cross selling",
+      "networking",
+      "team management",
+      "compliance"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/relationship-manager-retail-sales-housing-dm-hl-sales-lucknow/tata-capital/19434177?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "District Sales Mgr | Home Credit - CD Loan (Lucknow)",
+     "company": "Hirva Hr Solutions",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "sales",
+      "business development",
+      "customer acquisition",
+      "relationship management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/district-sales-mgr-home-credit-cd-loan-lucknow/hirva-hr-solutions/19312157?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "District Sales Mgr | Home Credit (Lucknow)",
+     "company": "Hirva Hr Solutions",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "sales",
+      "business development",
+      "customer acquisition",
+      "relationship management"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/district-sales-mgr-home-credit-lucknow/hirva-hr-solutions/19298531?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Relationship Manager Emerging Corporate Sales Lucknow",
+     "company": "Tata Capital Finance",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "sales",
+      "customer relationship management",
+      "business development",
+      "financial services"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/relationship-manager-emerging-corporate-sales-lucknow/tata-capital-finance/19388847?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Part-Time Shop Sales Officer in Lucknow - Retail/Counter Sales",
+     "company": "Occupee",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "communication",
+      "interpersonal skills",
+      "retail sales",
+      "customer handling"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/part-time-shop-sales-officer-in-lucknow-retailcounter-sales/occupee/19385886?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Zonal Sales Manager - Consumer Foods",
+     "company": "Topgear Consultants",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "business development",
+      "sales management",
+      "relationship management",
+      "strategic thinking"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/zonal-sales-manager-consumer-foods/topgear-consultants/19500671?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Area Manager - Retail Sales - Mix Channel - Housing - DM - Near Prime - Sales",
+     "company": "Tata Capital",
+     "location": "Lucknow",
+     "experience_text": "5 to 9 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Cross Selling",
+      "Direct Sales",
+      "Business Development",
+      "Sales Planning"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/area-manager-retail-sales-mix-channel-housing-dm-near-prime-sales/tata-capital/19326838?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Territory Sales Manager-Lucknow",
+     "company": "Financial Services",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Sales Growth",
+      "Client Acquisition",
+      "Relationship Management",
+      "Market Analysis"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/territory-sales-manager-lucknow/financial-services/19398983?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Urgent Hiring For Store Manager || Lucknow || (Uttar Pradesh)",
+     "company": "TATA 1 MG",
+     "location": "Lucknow",
+     "experience_text": "3 to 7 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Inventory Management",
+      "Sales",
+      "Team Management",
+      "Customer Service"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/urgent-hiring-for-store-manager-lucknow-uttar-pradesh/tata-1-mg/19321323?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Sales Executive / Sr. Sales Executive Consumer Lighting-Lucknow",
+     "company": "Sunshine Workforce Solutions",
+     "location": "Lucknow",
+     "experience_text": "3 to 7 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Retail Sales",
+      "Sales Management",
+      "Marketing Strategy",
+      "Sales Promotion"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/sales-executive-sr-sales-executive-consumer-lighting-lucknow/sunshine-workforce-solutions/19471289?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Business Development Executive (IT Sales)",
+     "company": "Epigroww Global",
+     "location": "Lucknow",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "cold calling",
+      "networking",
+      "prospecting",
+      "client relationship management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/business-development-executive-it-sales/epigroww-global/19472220?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Branch Manager - Retail sales - Lucknow",
+     "company": "Financial Services",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Sales",
+      "Retail sales",
+      "Market share",
+      "Channel management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/branch-manager-retail-sales-lucknow/financial-services/19446918?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Zonal Investment Counsellor - Retail Sales - Lucknow (Uttar Pradesh)",
+     "company": "Aditya Birla Group",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Fund Management",
+      "Financial goals",
+      "Mutual Funds",
+      "PMS"
+     ],
+     "employment_type": "",
+     "posted_text": "4 weeks ago",
+     "job_url": "https://www.shine.com/jobs/zonal-investment-counsellor-retail-sales-lucknow-uttar-pradesh/aditya-birla-group/19499642?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Retail Executive",
+     "company": "Goyal Steel Furniture",
+     "location": "Lucknow",
+     "experience_text": "1 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Handling",
+      "Product Demo",
+      "Store Inventory Handling",
+      "Excellent Communication Skills"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/retail-executive/goyal-steel-furniture/19508591?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "Retail Cashier",
+     "company": "",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Service",
+      "Cash Handling",
+      "Inventory Management",
+      "Sales Reporting"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/retail-cashier/reet-chikan/19292810?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Team Leader - Vehicle Loans",
+     "company": "Igssl",
+     "location": "Lucknow",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Sales",
+      "Team Leadership",
+      "Retail Assets",
+      "Vehicle Loans"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/team-leader-vehicle-loans/igssl/19324331?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "EKOSH FINANCIAL SERVICES PRIVATE LIMITED",
+     "location": "Lucknow, Dehradun, Dombivali, Indore, Dewas, Mumbai City",
+     "experience_text": "0 to 3 Yrs",
+     "salary_text": "3.0 - 4.5 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "b2b sales",
+      "field sales",
+      "sales",
+      "fashion"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.shine.com/jobs/field-sales-executive/ekosh-financial-services-private-limited/19573919?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "District Relationship Manager",
+     "company": "EKOSH FINANCIAL SERVICES PRIVATE LIMITED",
+     "location": "Lucknow, Dehradun, Dombivali, Indore, Dewas, Mumbai City",
+     "experience_text": "2 to 7 Yrs",
+     "salary_text": "4.0 - 8 Lakh/Yr",
+     "education_text": "",
+     "skills_listed": [
+      "b2b sales",
+      "apparel sales",
+      "field sales",
+      "clothing"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.shine.com/jobs/district-relationship-manager/ekosh-financial-services-private-limited/19574075?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "72 Retail Sales Jobs in Lucknow - Retail Sales Job Vacancies in Lucknow - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/retail-sales-jobs-in-lucknow",
+   "url": "https://www.shine.com/job-search/retail-sales-jobs-in-lucknow",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2ba-280b-72ab-a378-eb1bd11dee22"
+  }
+ },
+ "checks": "20 postings of 72, all include Lucknow; mostly BFSI 'retail sales'/manager roles, only ~3 store-level (shop sales officer, retail executive, cashier) -> store retail barely on Shine in Lucknow"
+}

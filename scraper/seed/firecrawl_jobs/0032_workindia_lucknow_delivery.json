@@ -1,0 +1,229 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:03:49Z",
+ "city": "lucknow",
+ "role_hint": "delivery_executive",
+ "query": null,
+ "page_url": "https://www.workindia.in/delivery-jobs-in-lucknow/",
+ "request": {
+  "url": "https://www.workindia.in/delivery-jobs-in-lucknow/",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "10 job postings found",
+   "postings": [
+    {
+     "title": "Extra Income Ka Mauka Part-Time Del...",
+     "company": "MANNEKERG SOLUTIONS PRIVATE LIMITED",
+     "location": "Gomti Nagar, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 35000 - Rs. 59000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/extra_income_ka_mauka_parttime_del-gomti_nagar-lucknow-11313169/",
+     "snippet": "New job opportunity in delivery."
+    },
+    {
+     "title": "Delivery Executive",
+     "company": "MANNEKERG SOLUTIONS PRIVATE LIMITED",
+     "location": "Arjunganj, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 35000 - Rs. 59000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/delivery_executive-arjunganj-lucknow-11312889/",
+     "snippet": "New job opportunity in delivery."
+    },
+    {
+     "title": "Urgent Requirement-Delivery Partner",
+     "company": "MANNEKERG SOLUTIONS PRIVATE LIMITED",
+     "location": "Arjunganj, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 35000 - Rs. 59000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/urgent_requirementdelivery_partner-arjunganj-lucknow-11312548/",
+     "snippet": "New job opportunity in delivery."
+    },
+    {
+     "title": "Swiggy Delivery Food Boy Biker Hiri...",
+     "company": "Smart om solution",
+     "location": "Hazratganj, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 40000 - Rs. 60000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/swiggy_delivery_food_boy_biker_hiri-hazratganj-lucknow-11312451/",
+     "snippet": "New job opportunity in delivery."
+    },
+    {
+     "title": "Extra Income Ka Mauka Part-Time Del...",
+     "company": "MANNEKERG SOLUTIONS PRIVATE LIMITED",
+     "location": "Gomti Nagar, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 35000 - Rs. 59000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/extra_income_ka_mauka_parttime_del-gomti_nagar-lucknow-11312314/",
+     "snippet": "New job opportunity in delivery."
+    },
+    {
+     "title": "Delivery Boy",
+     "company": "Focus Staffing Services",
+     "location": "Alambagh, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 45000 - Rs. 65000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/delivery_boy-alambagh-lucknow-11312286/",
+     "snippet": "New job opportunity in delivery."
+    },
+    {
+     "title": "Part-Time-Delivery Executive",
+     "company": "MANNEKERG SOLUTIONS PRIVATE LIMITED",
+     "location": "Aminabad, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 35000 - Rs. 59000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/parttimedelivery_executive-aminabad-lucknow-11312103/",
+     "snippet": "New job opportunity in delivery."
+    },
+    {
+     "title": "Delivery Boy Urgent Hiring",
+     "company": "MANNEKERG SOLUTIONS PRIVATE LIMITED",
+     "location": "Arjunganj, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 35000 - Rs. 59000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/delivery_boy_urgent_hiring-arjunganj-lucknow-11311707/",
+     "snippet": "New job opportunity in delivery."
+    },
+    {
+     "title": "Delivery Boy",
+     "company": "flipkart",
+     "location": "Chinhat, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 50000 - Rs. 75000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/delivery_boy-chinhat-lucknow-11310812/",
+     "snippet": "New job opportunity in delivery."
+    },
+    {
+     "title": "Van Delivery Boy",
+     "company": "YASHIKA GROWTH PRIVATE LIMITED",
+     "location": "Chinhat, Lucknow",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 0 - Rs. 15000",
+     "education_text": "Tenth Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "Delivery",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/van_delivery_boy-chinhat-lucknow-11309281/",
+     "snippet": "New job opportunity in delivery."
+    }
+   ]
+  },
+  "metadata": {
+   "title": "187 Latest Delivery Vacancies in Lucknow 2026",
+   "sourceURL": "https://www.workindia.in/delivery-jobs-in-lucknow/",
+   "url": "https://www.workindia.in/delivery-jobs-in-lucknow/",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2a6-9bff-729d-beed-23c32a7c3b4c"
+  }
+ },
+ "checks": "10 postings (title says 187); all Lucknow localities posted 23-24/9/2026; gig-earning salary claims (35-75k) as shown on page; snippets appear LLM-generated (ignore)"
+}

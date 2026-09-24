@@ -1,0 +1,373 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:07:08Z",
+ "city": "jaipur",
+ "role_hint": "manual_tester",
+ "query": null,
+ "page_url": "https://www.naukri.com/manual-testing-jobs-in-jaipur?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/manual-testing-jobs-in-jaipur?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "83 Manual Testing Jobs In Jaipur",
+   "postings": [
+    {
+     "title": "QA Engineer",
+     "company": "Walking Tree",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "QA",
+      "Bug Life Cycle",
+      "QA Testing",
+      "API Testing",
+      "Automation Testing",
+      "QA Automation",
+      "Selenium",
+      "Manual Testing"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-qa-engineer-walkingtree-technologies-pvt-ltd-jaipur-0-to-1-years-230926941015",
+     "snippet": "Hiring: QA Engineer (Manual Testing) FresherWere excited to invite applications from en..."
+    },
+    {
+     "title": "Quality Assurance Engineer",
+     "company": "Cyntexa",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "Bachelor s degree in Computer Science, Software Engineering, or a related field",
+     "skills_listed": [
+      "C++",
+      "Manual testing",
+      "Testing tools",
+      "Debugging",
+      "Test cases",
+      "Information technology",
+      "Software quality assurance"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-quality-assurance-engineer-cyntexa-jaipur-0-to-2-years-060126501046",
+     "snippet": ""
+    },
+    {
+     "title": "Trainee Software Engineer",
+     "company": "Appyzie",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "IT services",
+      "C++",
+      "C",
+      "Scalability",
+      "IT consulting",
+      "Programming",
+      "Manager Technology",
+      "DBMS"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-trainee-software-engineer-appyzie-jaipur-0-to-2-years-091224505296",
+     "snippet": ". Work across multiple tools and programming languages as requiredRequired Technical an..."
+    },
+    {
+     "title": "Software Engineering Intern",
+     "company": "Edubild",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "Unpaid",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Internship",
+     "posted_text": "Starts in 1-3 months",
+     "job_url": "https://www.naukri.com/job-listings-software-engineering-intern-edubild-jaipur-0-to-3-years-100926500752",
+     "snippet": ""
+    },
+    {
+     "title": "Software Engineer, developer / Programmer, 2026 graduate Can apply",
+     "company": "Creative Hands HR",
+     "location": "Jaipur, Udaipur, Jodhpur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-5 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "testing",
+      "Software",
+      "Software Programming",
+      "python",
+      "java",
+      "Software Engineering",
+      "linux",
+      "Mobile Testing"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-software-engineer-developer-programmer-2026-graduate-can-apply-creative-hands-hr-udaipur-jaipur-jodhpur-0-to-5-years-310826004272",
+     "snippet": "The requirement is not yet active from Client side. job description . 2026 graduate can..."
+    },
+    {
+     "title": "Software Engineer",
+     "company": "Nosegay Public School",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "rest",
+      "software development",
+      "c",
+      "sqlite",
+      "mvp",
+      "android",
+      "kotlin",
+      "android studio"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-software-engineer-nosegay-public-school-kota-jaipur-bikaner-jodhpur-0-to-5-years-180826503193",
+     "snippet": "Ensure high standards of cleanliness and hygiene in hotel rooms and public areas...."
+    },
+    {
+     "title": "Trainee Engineer - Electrical - Fresher",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Electrical Maintenance",
+      "Panel Testing",
+      "ITI Electrical",
+      "B.Tech.",
+      "Electrical Erection",
+      "B.E.",
+      "Panel Designing",
+      "Panel Wiring"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-trainee-engineer-electrical-fresher-hindco-recruitment-consultants-jaipur-0-to-1-years-230926932538",
+     "snippet": "Maintaining, implementing, or improving electrical instruments, facilities, components...."
+    },
+    {
+     "title": "Trainee Software Engineer",
+     "company": "Helios Web",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "education_text": "MCA or BE / BTech in Computer Science, Computer Applications",
+     "skills_listed": [
+      "Computer science",
+      "CSS",
+      "XML",
+      "Javascript",
+      "Database",
+      "HTML",
+      "Information technology",
+      "Software Engineer Trainee"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-trainee-software-engineer-helios-web-services-jaipur-0-to-1-years-230320502141",
+     "snippet": "Experience - 0 - 1 yrs . . Requirement . ."
+    },
+    {
+     "title": "Trainee Engineer - Mechanical - Leading Manufacturing MNC",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Mechanical Maintenance Engineer",
+      "SAP",
+      "Breakdown Maintenance",
+      "Plant Maintenance",
+      "Static Equipment",
+      "Mechanical Maintenance",
+      "Maintenance Engineering",
+      "Corrective Maintenance"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-trainee-engineer-mechanical-leading-manufacturing-mnc-hindco-recruitment-consultants-jaipur-0-to-1-years-230926933204",
+     "snippet": "Attend breakdown and delay analysis to take corrective action for failures/Breakdowns. ..."
+    },
+    {
+     "title": "QA Engineer",
+     "company": "Load Infotech",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "qa",
+      "executive chef",
+      "service delivery",
+      "compliance",
+      "chef",
+      "costing",
+      "qa engineer",
+      "inventory management"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-qa-engineer-load-infotech-jaipur-0-to-5-years-180826503140",
+     "snippet": "Assist the Executive Chef in planning and preparing menus for special events and ..."
+    },
+    {
+     "title": "Asst. Design Engineer - Electrical / Eletronics",
+     "company": "Versil Pumps",
+     "location": "Jaipur, Indore, Pune, Rajkot",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "education_text": "B.tech / MTech in Electrical EngFresher",
+     "skills_listed": [
+      "Embedded C",
+      "C",
+      "Simulation",
+      "Electronic components",
+      "Programming",
+      "Design development",
+      "Electronics",
+      "Thermal analysis"
+     ],
+     "employment_type": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-asst-design-engineer-electrical-eletronics-versil-pumps-llp-indore-pune-jaipur-rajkot-0-to-1-years-030425503081",
+     "snippet": "Vacancy . 04 (Male / Female) . Qualifications ."
+    },
+    {
+     "title": "Technical Engineer- Mechanical",
+     "company": "Deep Materials",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3-4.75 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Engineering",
+      "Engineering Projects",
+      "Engineering Services",
+      "Mechanical",
+      "Technical",
+      "Project"
+     ],
+     "employment_type": "",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-technical-engineer-mechanical-deep-materials-jaipur-0-to-1-years-140926001064",
+     "snippet": "We make Thermal interface materials used for cooling of laptops and computers . We need..."
+    },
+    {
+     "title": "Engineering Fresher",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Audit Engineer",
+      "Mechanical Engg",
+      "Plant Maintenance",
+      "Maintenance",
+      "Utility Operation",
+      "Utility Management",
+      "Technical Audit",
+      "Maintenance Engineering"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-engineering-fresher-hindco-recruitment-consultants-jaipur-0-to-5-years-230926934056",
+     "snippet": "- Perform physical and technical audits of mechanical systems, equipment, and structure..."
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Manual Testing Jobs In Jaipur - 83 Manual Testing Job Vacancies In Jaipur - Naukri.com",
+   "sourceURL": "https://www.naukri.com/manual-testing-jobs-in-jaipur?experience=0",
+   "url": "https://www.naukri.com/manual-testing-jobs-in-jaipur?experience=0",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2a8-c86f-7445-8f07-5a1947029d49"
+  }
+ },
+ "checks": "13 postings of 83; all Jaipur; only ~3 are QA/testing, rest trainee engineers; SUSPICIOUS: 2 templated listings have mismatched skills/snippet (Nosegay Public School 'Software Engineer' w/ hotel-cleaning snippet; Load Infotech 'QA Engineer' w/ chef skills) - these mismatches appear to be on Naukri's page itself (low-quality templated ads), treat as noise"
+}

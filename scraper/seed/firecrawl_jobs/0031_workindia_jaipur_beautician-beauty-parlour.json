@@ -1,0 +1,359 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:03:49Z",
+ "city": "jaipur",
+ "role_hint": "beauty_therapist",
+ "query": null,
+ "page_url": "https://www.workindia.in/beautician-beauty-parlour-jobs-in-jaipur/",
+ "request": {
+  "url": "https://www.workindia.in/beautician-beauty-parlour-jobs-in-jaipur/",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "Jobs found: 30",
+   "postings": [
+    {
+     "title": "Tattoo Artist",
+     "company": "Tattoospace",
+     "location": "Jhotwara, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 10000 - Rs. 15000",
+     "education_text": "Tenth Pass / Female Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/tattoo_artist-jhotwara-jaipur-11317690/",
+     "snippet": "Tattoospace is looking for a Tattoo Artist with 1 - 2 years of experience."
+    },
+    {
+     "title": "Hairdresser",
+     "company": "The dream hair care unisex studio",
+     "location": "New Sanganer Road, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 15000 - Rs. 20000",
+     "education_text": "< 10th Pass",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 24/9/2026",
+     "job_url": "https://www.workindia.in/jobs/hairdresser-new_sanganer_road-jaipur-11315643/",
+     "snippet": "The dream hair care unisex studio is seeking a fresher Hairdresser."
+    },
+    {
+     "title": "Beautician",
+     "company": "",
+     "location": "Jairampura, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 5000 - Rs. 6000",
+     "education_text": "Tenth Pass / Female Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/beautician-jairampura-jaipur-11310508/",
+     "snippet": "Jairampura is hiring a Beautician with 1 - 2 years of experience."
+    },
+    {
+     "title": "Hairdresser",
+     "company": "Balaji hair salon",
+     "location": "Kotputli, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 10000 - Rs. 12000",
+     "education_text": "< 10th Pass",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/hairdresser-kotputli-jaipur-11306725/",
+     "snippet": "Balaji hair salon is looking for a fresher Hairdresser."
+    },
+    {
+     "title": "Hair Dresser",
+     "company": "POOJA JENTS HEAR CUTE",
+     "location": "Kotputli, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 10000 - Rs. 11000",
+     "education_text": "< 10th Pass",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/hair_dresser-kotputli-jaipur-11305907/",
+     "snippet": "POOJA JENTS HEAR CUTE is hiring a Hair Dresser."
+    },
+    {
+     "title": "Beautician",
+     "company": "Young Looks Health And Beauty",
+     "location": "Shyam Nagar, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 10000 - Rs. 11000",
+     "education_text": "Tenth Pass / Female Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/beautician-shyam_nagar-jaipur-11304358/",
+     "snippet": "Young Looks Health And Beauty is looking for a Beautician."
+    },
+    {
+     "title": "Hair Dresser",
+     "company": "Yash Hair Salon",
+     "location": "Virat Nagar, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 10000 - Rs. 12000",
+     "education_text": "< 10th Pass",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/hair_dresser-virat_nagar-jaipur-11302735/",
+     "snippet": "Yash Hair Salon is seeking a fresher Hair Dresser."
+    },
+    {
+     "title": "Skin Care Professional",
+     "company": "Kanishka Beauty Parlour",
+     "location": "Chomu, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 10000 - Rs. 12000",
+     "education_text": "Tenth Pass / Female Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/skin_care_professional-chomu-jaipur-11301882/",
+     "snippet": "Kanishka Beauty Parlour is hiring a Skin Care Professional."
+    },
+    {
+     "title": "Barber",
+     "company": "SMART SALOON'S",
+     "location": "Kukas, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 12000 - Rs. 15000",
+     "education_text": "< 10th Pass",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/barber-kukas-jaipur-11300029/",
+     "snippet": "SMART SALOON'S is looking for a fresher Barber."
+    },
+    {
+     "title": "Hair Dresser",
+     "company": "Siya Beauty Studio",
+     "location": "Mansarovar, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 10000 - Rs. 12000",
+     "education_text": "< 10th Pass",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 23/9/2026",
+     "job_url": "https://www.workindia.in/jobs/hair_dresser-mansarovar-jaipur-11299157/",
+     "snippet": "Siya Beauty Studio is seeking a fresher Hair Dresser."
+    },
+    {
+     "title": "Salon",
+     "company": "U Like Beauty Parlour",
+     "location": "Gopalpura, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 10000 - Rs. 15000",
+     "education_text": "Tenth Pass / Female Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 22/9/2026",
+     "job_url": "https://www.workindia.in/jobs/salon-gopalpura-jaipur-11292551/",
+     "snippet": "U Like Beauty Parlour is looking for a Salon with 1 - 2 years of experience."
+    },
+    {
+     "title": "Beautician",
+     "company": "[redacted]",
+     "location": "Mansarovar, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 5000 - Rs. 6000",
+     "education_text": "Tenth Pass / Female Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 22/9/2026",
+     "job_url": "https://www.workindia.in/jobs/beautician-mansarovar-jaipur-11291634/",
+     "snippet": ""
+    },
+    {
+     "title": "Hair Dresser",
+     "company": "Sparkle & scissor",
+     "location": "Adarsh Nagar, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 10000 - Rs. 15000",
+     "education_text": "< 10th Pass",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 21/9/2026",
+     "job_url": "https://www.workindia.in/jobs/hair_dresser-adarsh_nagar-jaipur-11282060/",
+     "snippet": "Sparkle & scissor is looking for a fresher Hair Dresser."
+    },
+    {
+     "title": "Senior Beautician",
+     "company": "Savya salon",
+     "location": "Adarsh Nagar, Jaipur",
+     "experience_text": "2+ Years of Experience",
+     "salary_text": "Rs. 10000 - Rs. 30000",
+     "education_text": "Tenth Pass / Female Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 21/9/2026",
+     "job_url": "https://www.workindia.in/jobs/senior_beautician-adarsh_nagar-jaipur-11278400/",
+     "snippet": "Savya salon is hiring a Senior Beautician."
+    },
+    {
+     "title": "Unisex Hair Dresser",
+     "company": "Savya salon",
+     "location": "Adarsh Nagar, Jaipur",
+     "experience_text": "2+ Years of Experience",
+     "salary_text": "Rs. 15000 - Rs. 60000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 21/9/2026",
+     "job_url": "https://www.workindia.in/jobs/unisex_hair_dresser-adarsh_nagar-jaipur-11278311/",
+     "snippet": "Savya salon is looking for a Unisex Hair Dresser."
+    },
+    {
+     "title": "Hair Dresser",
+     "company": "Galaxy men's salon",
+     "location": "Mahaveer Nagar, Jaipur",
+     "experience_text": "Fresher",
+     "salary_text": "Rs. 20000 - Rs. 25000",
+     "education_text": "< 10th Pass",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 21/9/2026",
+     "job_url": "https://www.workindia.in/jobs/hair_dresser-mahaveer_nagar-jaipur-11272614/",
+     "snippet": "Galaxy men's salon is hiring a fresher Hair Dresser."
+    },
+    {
+     "title": "Beautician",
+     "company": "PS lounge Premium Salon",
+     "location": "Jhotwara, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 10000 - Rs. 11000",
+     "education_text": "Tenth Pass / Female Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 21/9/2026",
+     "job_url": "https://www.workindia.in/jobs/beautician-jhotwara-jaipur-11272391/",
+     "snippet": "PS lounge Premium Salon is looking for a Beautician."
+    },
+    {
+     "title": "Hair Dresser",
+     "company": "Rajkamal Hair Dresser",
+     "location": "Tonk Road, Jaipur",
+     "experience_text": "1 - 2 Years of Experience",
+     "salary_text": "Rs. 15000 - Rs. 20000",
+     "education_text": "< 10th Pass",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 19/9/2026",
+     "job_url": "https://www.workindia.in/jobs/hair_dresser-tonk_road-jaipur-11241038/",
+     "snippet": "Rajkamal Hair Dresser is hiring a Hair Dresser."
+    },
+    {
+     "title": "Hair Dresser",
+     "company": "Winsome Hair Salon",
+     "location": "Sitapura, Jaipur",
+     "experience_text": "2+ Years of Experience",
+     "salary_text": "Rs. 15000 - Rs. 20000",
+     "education_text": "12th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 16/9/2026",
+     "job_url": "https://www.workindia.in/jobs/hair_dresser-sitapura-jaipur-11203461/",
+     "snippet": "Winsome Hair Salon is looking for a Hair Dresser."
+    },
+    {
+     "title": "Hairdresser",
+     "company": "Glo salon",
+     "location": "Mansarovar, Jaipur",
+     "experience_text": "2+ Years of Experience",
+     "salary_text": "Rs. 20000 - Rs. 27000",
+     "education_text": "< 10th Pass / Male Only",
+     "skills_listed": [],
+     "employment_type": "",
+     "posted_text": "Posted on: 13/9/2026",
+     "job_url": "https://www.workindia.in/jobs/hairdresser-mansarovar-jaipur-11197828/",
+     "snippet": "Glo salon is hiring a Hairdresser."
+    }
+   ]
+  },
+  "metadata": {
+   "title": "36 Latest Beautician Beauty Parlour Vacancies in Jaipur 2026",
+   "sourceURL": "https://www.workindia.in/beautician-beauty-parlour-jobs-in-jaipur/",
+   "url": "https://www.workindia.in/beautician-beauty-parlour-jobs-in-jaipur/",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2a6-1cc9-753e-b002-3d4c400f4e26"
+  }
+ },
+ "checks": "20 postings (title says 36); all Jaipur localities posted 13-24/9/2026; mostly hairdresser/barber (hair_stylist) + beautician; SUSPICIOUS: 'snippet' strings appear LLM-paraphrased, ignore snippet"
+}

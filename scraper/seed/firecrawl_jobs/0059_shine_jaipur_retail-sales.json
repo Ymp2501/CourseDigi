@@ -1,0 +1,459 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:26:25Z",
+ "city": "jaipur",
+ "role_hint": "retail_sales_associate",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/retail-sales-jobs-in-jaipur",
+ "request": {
+  "url": "https://www.shine.com/job-search/retail-sales-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "159 Jobs Found",
+   "postings": [
+    {
+     "title": "Sales Executive - Retail Store (Jaipur)",
+     "company": "JOKER & WITCH",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Experience",
+      "Styling",
+      "Retail Operations",
+      "Sales Reporting"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/sales-executive-retail-store-jaipur/joker-witch/19401694?position_in_results=1",
+     "snippet": ""
+    },
+    {
+     "title": "D Mart Retail Sales Executive,Cashier,Picker And Packer",
+     "company": "Dmart-Ready",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Sales",
+      "Cashier",
+      "Picker",
+      "Packer"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/d-mart-retail-sales-executivecashierpicker-and-packer/dmart-ready/19313939?position_in_results=2",
+     "snippet": ""
+    },
+    {
+     "title": "Retail Sales Petrol Pump Manager",
+     "company": "Bainada Petrol Pump",
+     "location": "Jaipur",
+     "experience_text": "5 to 9 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "customer service",
+      "inventory management",
+      "communication skills",
+      "point of sale"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/retail-sales-petrol-pump-manager/bainada-petrol-pump/19379534?position_in_results=3",
+     "snippet": ""
+    },
+    {
+     "title": "Sales & Inventory Planning Manager (Jaipur)",
+     "company": "Firvt",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "inventory planning",
+      "sales planning",
+      "analytical skills",
+      "Excel"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/sales-inventory-planning-manager-jaipur/firvt/19299467?position_in_results=4",
+     "snippet": ""
+    },
+    {
+     "title": "Sales Staff (In Shop)",
+     "company": "M/s Studio 41 Jaipur",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Retail Sales",
+      "Customer Service",
+      "Sales Experience",
+      "Alteration"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/sales-staff-in-shop/ms-studio-41-jaipur/19426666?position_in_results=5",
+     "snippet": ""
+    },
+    {
+     "title": "Manager - Retail Store Operations - Hiring Immediately (Jaipur)",
+     "company": "Leading",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "People Management",
+      "Planning",
+      "Customer Service",
+      "Sales"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/manager-retail-store-operations-hiring-immediately-jaipur/leading/19351598?position_in_results=6",
+     "snippet": ""
+    },
+    {
+     "title": "Retail Sales Executive -Electrical switches & Lighting",
+     "company": "RP Granules",
+     "location": "Jaipur",
+     "experience_text": "2 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "lighting",
+      "communication",
+      "negotiation",
+      "sales experience"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/retail-sales-executive-electrical-switches-lighting/rp-granules/19426652?position_in_results=7",
+     "snippet": ""
+    },
+    {
+     "title": "Full Time Sales Specialist Fashion Retail",
+     "company": "Fashion Dwar",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Effective Communication",
+      "Interpersonal Skills",
+      "Customer Service",
+      "Sales Management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/full-time-sales-specialist-fashion-retail/fashion-dwar/19379462?position_in_results=8",
+     "snippet": ""
+    },
+    {
+     "title": "Relationship Manager Retail Sales Jaipur",
+     "company": "Tata Capital",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Cross Selling",
+      "Client Relationship Management",
+      "Network Development",
+      "Team Management"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/relationship-manager-retail-sales-jaipur/tata-capital/19520264?position_in_results=9",
+     "snippet": ""
+    },
+    {
+     "title": "Sales Manager - Retail Home Loans and Housing Finance",
+     "company": "Tata Capital Finance Ltd",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Sales Management",
+      "Retail Sales",
+      "Cross Selling",
+      "Client Relationship Management"
+     ],
+     "employment_type": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.shine.com/jobs/sales-manager-retail-home-loans-and-housing-finance/tata-capital-finance-ltd/19512714?position_in_results=10",
+     "snippet": ""
+    },
+    {
+     "title": "Sales Staff",
+     "company": "Gaj Gamini Boutique",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer service",
+      "Retail sales",
+      "Cash handling",
+      "Inventory management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/sales-staff/gaj-gamini-boutique/19354982?position_in_results=11",
+     "snippet": ""
+    },
+    {
+     "title": "Walk-in || Retail Sales Executive",
+     "company": "Berger Paints",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Sales",
+      "Retail Sales",
+      "Business Development",
+      "Relationship Management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/walk-in-retail-sales-executive/berger-paints/19379359?position_in_results=12",
+     "snippet": ""
+    },
+    {
+     "title": "Product Sales Manager",
+     "company": "Equitas Small Finance Bank",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Sales Management",
+      "Retail Sales",
+      "Forex",
+      "Marketing Campaign Management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/product-sales-manager/equitas-small-finance-bank/<US_BANK_NUMBER>?position_in_results=13",
+     "snippet": ""
+    },
+    {
+     "title": "Retail Sales Specialist",
+     "company": "Gem Plaza",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Interpersonal Skills",
+      "Customer Service",
+      "Retail Sales",
+      "Product Knowledge"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/retail-sales-specialist/gem-plaza/19542108?position_in_results=14",
+     "snippet": ""
+    },
+    {
+     "title": "Sales Consultant - Replenishment (Full Time)",
+     "company": "<PRIVATE_PERSON>",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Retail Sales",
+      "Customer Service",
+      "Inventory Management",
+      "Stock Replenishment"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/sales-consultant-replenishment-full-time/tichch/19299506?position_in_results=15",
+     "snippet": ""
+    },
+    {
+     "title": "Retail Sales Officer",
+     "company": "Infinity Jewellers In",
+     "location": "Jaipur",
+     "experience_text": "1 to 6 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer Handling",
+      "Product Demo",
+      "Store Inventory Handling",
+      "Excellent Communication Skills"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/retail-sales-officer/infinity-jewellers-in/19524774?position_in_results=16",
+     "snippet": ""
+    },
+    {
+     "title": "Area Retail Sales Managers - Jaipur",
+     "company": "<PRIVATE_PERSON>",
+     "location": "Jaipur",
+     "experience_text": "8 to 12 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "sales",
+      "consultative selling",
+      "negotiation",
+      "CRM management"
+     ],
+     "employment_type": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/area-retail-sales-managers-jaipur/michael-page/19541992?position_in_results=17",
+     "snippet": ""
+    },
+    {
+     "title": "Relationship Executive - Retail Sales for Housing Loans",
+     "company": "Tata Capital Finance Limited",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "sales",
+      "relationship management",
+      "business development",
+      "prospecting"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/relationship-executive-retail-sales-for-housing-loans/tata-capital-finance-limited/19325481?position_in_results=18",
+     "snippet": ""
+    },
+    {
+     "title": "Retail Sales Assistant",
+     "company": "India Brand Bazzar",
+     "location": "Jaipur",
+     "experience_text": "1 to 5 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Customer handling",
+      "Stock management",
+      "Product knowledge",
+      "Inventory management"
+     ],
+     "employment_type": "",
+     "posted_text": "1 month ago",
+     "job_url": "https://www.shine.com/jobs/retail-sales-assistant/india-brand-bazzar/19454456?position_in_results=19",
+     "snippet": ""
+    },
+    {
+     "title": "Relationship Manager - Retail Sales - DSA Channel - Housing - DM - Sales",
+     "company": "Tata Capital",
+     "location": "Jaipur",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "education_text": "",
+     "skills_listed": [
+      "Cross Selling",
+      "Network Development",
+      "Team Management",
+      "Market Analysis"
+     ],
+     "employment_type": "",
+     "posted_text": "2 months ago",
+     "job_url": "https://www.shine.com/jobs/relationship-manager-retail-sales-dsa-channel-housing-dm-sales/tata-capital/19296567?position_in_results=20",
+     "snippet": ""
+    }
+   ]
+  },
+  "metadata": {
+   "title": "159 Retail Sales Jobs in Jaipur - Retail Sales Job Vacancies in Jaipur - Sep 2026",
+   "sourceURL": "https://www.shine.com/job-search/retail-sales-jobs-in-jaipur",
+   "url": "https://www.shine.com/job-search/retail-sales-jobs-in-jaipur",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2b9-b127-77bd-9f84-f557c1313f2a"
+  }
+ },
+ "checks": "20 postings of 159, all Jaipur; ~10 genuine store/retail sales (DMart, Berger, boutiques), rest housing-loan 'retail sales' RMs; 2 company names mis-redacted as <PRIVATE_PERSON> by redactPII"
+}

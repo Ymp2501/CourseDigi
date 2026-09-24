@@ -1,0 +1,256 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-09-24T09:22:50Z",
+ "city": "jaipur",
+ "role_hint": "social_media_executive",
+ "query": null,
+ "page_url": "https://www.naukri.com/social-media-marketing-jobs-in-jaipur?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/social-media-marketing-jobs-in-jaipur?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "page_ok": {
+      "type": "boolean"
+     },
+     "total_results_text": {
+      "type": "string"
+     },
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "education_text": {
+         "type": "string"
+        },
+        "skills_listed": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "employment_type": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        },
+        "snippet": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "page_ok": true,
+   "total_results_text": "90 Social Media Marketing Jobs in Jaipur",
+   "postings": [
+    {
+     "title": "Social Media Intern",
+     "company": "Viralchilly",
+     "location": "Jaipur",
+     "experience_text": "0 to 5 Years",
+     "salary_text": "Unpaid",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Internship",
+     "posted_text": "Starts in 1-3 months",
+     "job_url": "https://www.naukri.com/job-listings-social-media-intern-viralchilly-jaipur-0-to-5-years-180926503693",
+     "snippet": "Internship opportunity to work on social media strategies."
+    },
+    {
+     "title": "Digital Marketing Intern",
+     "company": "TCG Gold",
+     "location": "Jaipur (Mansarovar)",
+     "experience_text": "0 to 1 Years",
+     "salary_text": "60,000-1.44 Lacs PA",
+     "education_text": "",
+     "skills_listed": [
+      "Digital Marketing",
+      "Online Branding",
+      "Social Media Marketing",
+      "SEO"
+     ],
+     "employment_type": "Internship",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-intern-tcg-gold-private-limited-jaipur-0-to-1-years-210926911162",
+     "snippet": "Internship opportunity for Digital Marketing with a salary range."
+    },
+    {
+     "title": "Social Media Marketing - Intern",
+     "company": "Organic Drape Jaipur",
+     "location": "Jaipur",
+     "experience_text": "0 to 1 Years",
+     "salary_text": "Unpaid",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Internship",
+     "posted_text": "Starts in 1-3 months",
+     "job_url": "https://www.naukri.com/job-listings-social-media-marketing-intern-organic-drape-jaipur-0-to-1-years-060125503140",
+     "snippet": "Internship role focused on social media marketing."
+    },
+    {
+     "title": "Social Media Marketing Intern",
+     "company": "Hawkscode",
+     "location": "Jaipur",
+     "experience_text": "0 to 1 Years",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "digital marketing",
+      "email marketing",
+      "google adwords",
+      "branding",
+      "instagram"
+     ],
+     "employment_type": "Internship",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-social-media-marketing-intern-hawkscode-jaipur-0-to-1-years-130226506387",
+     "snippet": "Join Hawkscode as a Social Media Marketing Intern."
+    },
+    {
+     "title": "Social Media Marketing Intern",
+     "company": "Appyzie",
+     "location": "Jaipur",
+     "experience_text": "0 to 1 Years",
+     "salary_text": "Unpaid",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Internship",
+     "posted_text": "Starts in 1-3 months",
+     "job_url": "https://www.naukri.com/job-listings-social-media-marketing-intern-appyzie-jaipur-0-to-1-years-090126503903",
+     "snippet": "Internship opportunity with Appyzie focusing on social media."
+    },
+    {
+     "title": "Digital Marketing Intern",
+     "company": "LAXMI INDIA FINANCE",
+     "location": "Jaipur (MI Road)",
+     "experience_text": "0 to 1 Years",
+     "salary_text": "8,000/month",
+     "education_text": "",
+     "skills_listed": [],
+     "employment_type": "Internship",
+     "posted_text": "Starts within 1 month",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-intern-laxmi-india-finance-jaipur-0-to-1-years-180926020254",
+     "snippet": "Internship position to support digital marketing strategies."
+    },
+    {
+     "title": "Social Media Executive",
+     "company": "Aurum Crafts",
+     "location": "Jaipur (Vaishali Nagar)",
+     "experience_text": "0 to 5 Years",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Social Media",
+      "Instagram",
+      "Social Media Marketing"
+     ],
+     "employment_type": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-social-media-executive-bullzeye-consulting-jaipur-jaipur-0-to-5-years-160926017218",
+     "snippet": "Position available for a Social Media Executive."
+    },
+    {
+     "title": "Digital Marketing Intern",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0 to 1 Years",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Intern",
+      "Social Media",
+      "Canva",
+      "Digital Marketing"
+     ],
+     "employment_type": "Internship",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-intern-hindco-recruitment-consultants-jaipur-0-to-1-years-230926933731",
+     "snippet": "Internship position to assist with digital marketing campaigns."
+    },
+    {
+     "title": "Social Media Manager",
+     "company": "MCJ Jewels",
+     "location": "Jaipur",
+     "experience_text": "0 to 3 Years",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "marketing",
+      "branding",
+      "social media marketing"
+     ],
+     "employment_type": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-social-media-manager-mcj-jewels-jaipur-0-to-3-years-100926500949",
+     "snippet": "Seeking a Social Media Manager to enhance brand awareness."
+    },
+    {
+     "title": "Digital Marketing Trainee / Intern",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0 to 2 Years",
+     "salary_text": "",
+     "education_text": "",
+     "skills_listed": [
+      "Google AdWords",
+      "Digital Marketing"
+     ],
+     "employment_type": "Internship",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-trainee-intern-hindco-recruitment-consultants-jaipur-0-to-2-years-230926933715",
+     "snippet": "Internship role to support digital marketing initiatives."
+    }
+   ]
+  },
+  "metadata": {
+   "title": "Social Media Marketing Jobs In Jaipur - 90 Social Media Marketing Job Vacancies In Jaipur - Naukri.com",
+   "sourceURL": "https://www.naukri.com/social-media-marketing-jobs-in-jaipur?experience=0",
+   "url": "https://www.naukri.com/social-media-marketing-jobs-in-jaipur?experience=0",
+   "statusCode": 200,
+   "proxyUsed": "basic",
+   "cacheState": "miss",
+   "creditsUsed": 9,
+   "scrapeId": "01a0d2b8-4528-7709-b567-88b3da59c450"
+  }
+ },
+ "checks": "10 postings of 90, all Jaipur; mostly internships; SUSPICIOUS: snippets look LLM-paraphrased and experience format differs from other Naukri pages ('0 to 5 Years') - titles/companies/urls plausible, ignore snippets"
+}
