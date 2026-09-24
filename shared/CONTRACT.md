@@ -1,0 +1,121 @@
+# CourseDigi data contract (v1)
+
+Three parts of the repo exchange data through files in `shared/` and exports from
+`scraper/`. This file is the single source of truth for those formats. If you change a
+format, change it here first.
+
+```
+shared/taxonomy/skills.yaml     skill taxonomy          (hand-maintained)
+shared/taxonomy/roles.yaml      fields + target roles   (hand-maintained)
+shared/curated/courses.yaml     hand-verified courses   (hand-maintained)
+shared/reference/cities.json    cities                  (ids identical to web/src/api/mock/fixtures/cities.json)
+shared/validate.py              checks every cross-reference below; must pass in CI/tests
+
+scraper  --export-->  scraper/exports/courses.jsonl        scraped course catalog (normalised)
+scraper  --export-->  scraper/exports/skill_demand.csv     job-posting skill demand per city+role
+backend  --load---->  MySQL (reads all of the above)
+```
+
+All ids are lowercase `snake_case` ASCII. All human-readable text that reaches users is
+bilingual: `{en: "...", hi: "..."}` (Hindi in Devanagari, simple spoken Hindi).
+
+## 1. `skills.yaml`
+
+```yaml
+version: 1
+skills:
+  - id: excel_basic
+    name: {en: "Basic Excel / spreadsheets", hi: "बेसिक एक्सेल / स्प्रेडशीट"}
+    category: digital        # foundation | digital | language | domain | soft | trade
+    level: 1                 # 1 = foundation/entry, 2 = intermediate, 3 = advanced
+    prerequisites: [computer_basics]      # skill ids; must not form cycles
+    onboarding: true         # true -> offered in the onboarding "current skills" checklist
+    keywords:                # used by the tagger on job postings AND course text
+      en: ["excel", "ms excel", "spreadsheet", "vlookup"]
+      hi: ["एक्सेल"]
+```
+Keywords are matched case-insensitively on word boundaries after whitespace
+normalisation. Multi-word keywords match as phrases. Keep them specific enough to avoid
+false positives (e.g. not "office" alone).
+
+## 2. `roles.yaml`
+
+```yaml
+version: 1
+fields:
+  - id: it_support
+    name: {en: "IT & tech support", hi: "आईटी और टेक सपोर्ट"}
+roles:
+  - id: it_helpdesk
+    field: it_support
+    title: {en: "IT support / helpdesk executive", hi: "आईटी सपोर्ट / हेल्पडेस्क एग्ज़ीक्यूटिव"}
+    summary: {en: "...", hi: "..."}           # one line, used as the "reason" base text
+    min_qualification: class12   # class12 < iti = diploma < graduate = engineering < postgraduate ; 'other' = no minimum
+    accepted_subjects: []        # optional; if non-empty, graduates/postgrads must have one of these
+    requires_teaching_qual: []   # optional; any-of list of bed|deled|ctet|stet
+    english_min: medium          # low | medium | high
+    device_min: phone            # phone | shared_computer | own_computer  (what the JOB needs to train for)
+    interests: [computers]       # computers | people | numbers | teaching | field
+    required_skills: [computer_basics, troubleshooting_basic]
+    nice_skills: [networking_basic]
+    job_keywords:                # maps a job posting title/description to this role
+      en: ["it support", "helpdesk", "desktop support"]
+      hi: []
+    typical_salary_inr_month: [12000, 20000]   # optional, indicative only
+```
+Qualification order for eligibility: `other`/`class12` = 0, `iti` = 1, `diploma` = 1,
+`graduate` = 2, `engineering` = 2, `postgraduate` = 3.
+
+## 3. `curated/courses.yaml` (hand-verified) and `exports/courses.jsonl` (scraped)
+
+Both use the same record shape (JSONL = one JSON object per line). Keys mirror the web
+app's `Course` type (`web/src/api/types.ts`) in snake_case:
+
+```yaml
+courses:
+  - id: nptel_prog_c                 # stable; scraped ids are "<source>_<source_course_id>"
+    title: {en: "...", hi: "..."}    # hi may equal en if no Hindi title exists
+    provider: "NPTEL"
+    url: "https://..."
+    cost_inr: 0                      # total cost for the learner; 0 = free (audit/free cert). null = unknown
+    cost_note: {en: "...", hi: "..."}   # optional, e.g. "free to learn, ₹1,000 for exam certificate"
+    total_hours: 20                  # null = unknown
+    languages: [en, hi]              # subset of en|hi ; null = unknown
+    device: phone                    # phone | computer ; null = unknown
+    credential: {en: "...", hi: "..."}
+    recognition: government          # government | industry | university | completion ; null = unknown
+    prerequisites: []                # course ids
+    skills: [excel_basic]            # skill ids taught
+    fields: [it_support]             # field ids it is relevant to
+    free_alternative_id: null        # for paid courses: id of the closest free course
+    why_paid: null                   # bilingual; required when cost_inr > 0 and free_alternative_id set
+    level: 1                         # 1..3
+    # provenance
+    source: curated                  # curated | <scraper source name>
+    source_url: "https://..."
+    verified: true                   # true only if a human/agent confirmed the URL + facts
+    verified_at: "2026-09-24"
+    notes: ""
+```
+Scraped records may also carry `description`, `fetched_at`, `raw_hash`,
+`skills_confidence` (0..1 from the tagger). Merge rule in the loader: a curated record
+overrides a scraped record with the same `id` or the same normalised `url`.
+The recommender only recommends courses with non-null `cost_inr`, `total_hours`,
+`languages`, `device` and at least one skill; others are stored but marked incomplete.
+
+## 4. `exports/skill_demand.csv`
+
+```
+city_id,role_id,skill_id,postings_with_skill,postings_total,share,window_start,window_end
+jaipur,it_helpdesk,excel_basic,41,120,0.3417,2026-08-01,2026-09-24
+```
+Computed from deduplicated canonical postings: role = best `job_keywords` match,
+skills = tagger over title + description. `city_id` uses `shared/reference/cities.json` ids.
+Also exported: `exports/role_demand.csv` = `city_id,role_id,postings_total,window_start,window_end`.
+
+## 5. Backend HTTP API
+
+Paths and JSON shapes are exactly those in `web/src/api/http-api.ts` and
+`web/src/api/types.ts` (camelCase JSON). The recommender part is:
+`GET /config/skills`, `GET /cities?q=`, `GET /cities/{id}`, `GET /roles`,
+`POST /roadmap/preview {answers, roleId?}` -> `Roadmap`.
