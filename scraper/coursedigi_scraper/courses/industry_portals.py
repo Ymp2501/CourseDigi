@@ -54,7 +54,7 @@ class GoogleSkillshopAdapter(ListingCourseAdapter):
     fragility = "LMS catalogue markup; selectors unverified"
 
     def enrich(self, f: CourseFields, raw: RawResponse) -> None:
-        m = re.search(r"/(?:path|catalog)/show/(\d+)", f.url or "")
+        m = re.search(r"/(?:path|catalog/show)/(\d+)", f.url or "")
         if m:
             f.source_course_id = m.group(1)
 
@@ -75,7 +75,8 @@ class GreatLearningAdapter(ListingCourseAdapter):
         duration=("duration", "courseDuration"),
         languages=("language", "languages"),
         level=("level", "difficulty"),
-        require_any=("slug",),
+        # categories/tags also have name+slug; only course objects carry these keys
+        require_any=("isFree", "duration", "level"),
         url_prefix="https://www.mygreatlearning.com/academy/learn-for-free/courses/",
     )
     card_spec = CardSpec(card="div.course-card", title="h3, .course-name", link="a[href]",

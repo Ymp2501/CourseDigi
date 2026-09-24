@@ -1,0 +1,93 @@
+# TEST FIXTURE - small taxonomy in the CONTRACT.md §1 format. Not the real shared/ file.
+version: 1
+skills:
+  - id: computer_basics
+    name: {en: "Computer basics", hi: "कंप्यूटर की बुनियादी जानकारी"}
+    category: foundation
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["computer basics", "computer fundamentals", "ms office", "basic computer"]
+      hi: ["कंप्यूटर बेसिक्स", "कंप्यूटर की जानकारी"]
+  - id: excel_basic
+    name: {en: "Basic Excel / spreadsheets", hi: "बेसिक एक्सेल / स्प्रेडशीट"}
+    category: digital
+    level: 1
+    prerequisites: [computer_basics]
+    onboarding: true
+    keywords:
+      en: ["excel", "ms excel", "spreadsheet", "vlookup"]
+      hi: ["एक्सेल"]
+  - id: typing
+    name: {en: "Typing", hi: "टाइपिंग"}
+    category: digital
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["typing", "typing speed"]
+      hi: ["टाइपिंग"]
+  - id: tally_gst
+    name: {en: "Tally and GST", hi: "टैली और जीएसटी"}
+    category: domain
+    level: 2
+    prerequisites: [computer_basics]
+    onboarding: true
+    keywords:
+      en: ["tally", "tally prime", "tally erp", "gst"]
+      hi: ["टैली", "जीएसटी"]
+  - id: customer_service
+    name: {en: "Customer service", hi: "ग्राहक सेवा"}
+    category: soft
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["customer service", "customer handling", "customer support"]
+      hi: ["ग्राहक सेवा"]
+  - id: english_communication
+    name: {en: "Spoken English", hi: "बोलचाल की अंग्रेज़ी"}
+    category: language
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["spoken english", "english communication", "communication skills"]
+      hi: ["अंग्रेज़ी बोलना", "इंग्लिश स्पीकिंग"]
+  - id: troubleshooting_basic
+    name: {en: "Basic troubleshooting", hi: "बेसिक ट्रबलशूटिंग"}
+    category: digital
+    level: 1
+    prerequisites: [computer_basics]
+    onboarding: false
+    keywords:
+      en: ["troubleshooting", "hardware and networking", "desktop support", "windows installation"]
+      hi: ["हार्डवेयर"]
+  - id: manual_testing
+    name: {en: "Manual software testing", hi: "मैनुअल सॉफ्टवेयर टेस्टिंग"}
+    category: digital
+    level: 2
+    prerequisites: [computer_basics]
+    onboarding: false
+    keywords:
+      en: ["manual testing", "software testing", "test cases"]
+      hi: ["सॉफ्टवेयर टेस्टिंग"]
+  - id: c_programming
+    name: {en: "C / C++ programming", hi: "सी / सी++ प्रोग्रामिंग"}
+    category: digital
+    level: 2
+    prerequisites: [computer_basics]
+    onboarding: false
+    keywords:
+      en: ["c programming", "c++"]
+      hi: []
+  - id: digital_marketing
+    name: {en: "Digital marketing", hi: "डिजिटल मार्केटिंग"}
+    category: digital
+    level: 1
+    prerequisites: [computer_basics]
+    onboarding: true
+    keywords:
+      en: ["digital marketing", "seo", "social media marketing"]
+      hi: ["डिजिटल मार्केटिंग"]

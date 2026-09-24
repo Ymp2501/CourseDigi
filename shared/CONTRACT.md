@@ -8,6 +8,7 @@ format, change it here first.
 shared/taxonomy/skills.yaml     skill taxonomy          (hand-maintained)
 shared/taxonomy/roles.yaml      fields + target roles   (hand-maintained)
 shared/curated/courses.yaml     hand-verified courses   (hand-maintained)
+shared/curated/courses_web.yaml courses found/verified via Firecrawl + Parallel Search (same format)
 shared/reference/cities.json    cities                  (ids identical to web/src/api/mock/fixtures/cities.json)
 shared/validate.py              checks every cross-reference below; must pass in CI/tests
 
@@ -98,8 +99,9 @@ courses:
     notes: ""
 ```
 Scraped records may also carry `description`, `fetched_at`, `raw_hash`,
-`skills_confidence` (0..1 from the tagger). Merge rule in the loader: a curated record
-overrides a scraped record with the same `id` or the same normalised `url`.
+`skills_confidence` (0..1 from the tagger). Merge rule in the loader: every `shared/curated/*.yaml` file is loaded (courses.yaml wins over
+courses_web.yaml on conflicts), and any curated record overrides a scraped record with the same
+`id` or the same normalised `url`.
 The recommender only recommends courses with non-null `cost_inr`, `total_hours`,
 `languages`, `device` and at least one skill; others are stored but marked incomplete.
 

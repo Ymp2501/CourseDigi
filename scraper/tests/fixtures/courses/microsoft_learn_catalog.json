@@ -1,0 +1,68 @@
+{
+  "modules": [
+    {
+      "summary": "Learn how to enter data, use formulas and create simple charts in Excel.",
+      "levels": ["beginner"],
+      "roles": ["business-user", "student"],
+      "products": ["excel", "microsoft-365"],
+      "subjects": ["business-applications"],
+      "uid": "learn.excel.get-started-with-excel",
+      "type": "module",
+      "title": "Get started with Excel",
+      "duration_in_minutes": 45,
+      "rating": {"count": 1200, "average": 4.7},
+      "popularity": 0.61,
+      "icon_url": "https://learn.microsoft.com/en-us/training/achievements/excel-get-started.svg",
+      "social_image_url": "https://learn.microsoft.com/en-us/training/achievements/excel-get-started-social.png",
+      "locale": "en-us",
+      "last_modified": "2026-05-14T09:00:00+00:00",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-excel/?WT.mc_id=api_CatalogApi",
+      "firstUnitUrl": "https://learn.microsoft.com/en-us/training/modules/get-started-with-excel/1-introduction/?WT.mc_id=api_CatalogApi",
+      "units": ["learn.excel.get-started-with-excel.introduction", "learn.excel.get-started-with-excel.summary"],
+      "number_of_children": 6
+    },
+    {
+      "summary": "विंडोज़ में फ़ाइलें और फ़ोल्डर संभालना और बुनियादी समस्याएँ ठीक करना (troubleshooting) सीखें।",
+      "levels": ["beginner"],
+      "roles": ["student"],
+      "products": ["windows"],
+      "subjects": ["it-support"],
+      "uid": "learn.windows.windows-basics",
+      "type": "module",
+      "title": "विंडोज़ की बुनियादी बातें",
+      "duration_in_minutes": 32,
+      "locale": "hi-in",
+      "last_modified": "2026-03-02T09:00:00+00:00",
+      "url": "https://learn.microsoft.com/hi-in/training/modules/windows-basics/?WT.mc_id=api_CatalogApi",
+      "number_of_children": 5
+    },
+    {
+      "summary": "Not a module: an unknown type is ignored.",
+      "uid": "learn.x.unknown",
+      "type": "unit",
+      "title": "A unit",
+      "url": "https://learn.microsoft.com/en-us/training/modules/x/1/"
+    }
+  ],
+  "learningPaths": [
+    {
+      "summary": "Build basic computer and Microsoft 365 skills: Word, Excel and Outlook for the workplace.",
+      "levels": ["beginner", "intermediate"],
+      "roles": ["business-user"],
+      "products": ["microsoft-365", "excel", "word"],
+      "subjects": ["productivity"],
+      "uid": "learn.m365.computer-fundamentals-path",
+      "type": "learningPath",
+      "title": "Computer fundamentals with Microsoft 365",
+      "duration_in_minutes": 190,
+      "locale": "en-us",
+      "url": "https://learn.microsoft.com/en-us/training/paths/computer-fundamentals-m365/?WT.mc_id=api_CatalogApi",
+      "modules": ["learn.excel.get-started-with-excel", "learn.word.get-started"],
+      "number_of_children": 4
+    }
+  ],
+  "levels": [{"id": "beginner", "name": "Beginner"}],
+  "products": [{"id": "excel", "name": "Excel"}],
+  "roles": [{"id": "student", "name": "Student"}],
+  "subjects": [{"id": "business-applications", "name": "Business applications"}]
+}

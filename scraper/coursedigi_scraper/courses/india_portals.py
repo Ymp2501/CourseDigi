@@ -100,6 +100,10 @@ class SkillIndiaDigitalAdapter(ListingCourseAdapter):
                          provider=".partner-name", duration=".duration", price=".price", language=".language")
     fragility = "Next.js app; course data only if server-rendered into __NEXT_DATA__; some courses need login"
 
+    def enrich(self, f: CourseFields, raw: RawResponse) -> None:
+        if f.provider and "skill india" not in f.provider.lower():
+            f.provider = f"Skill India Digital Hub ({f.provider})"
+
 
 class NielitAdapter(ListingCourseAdapter):
     name = "nielit"
@@ -119,6 +123,9 @@ class NielitAdapter(ListingCourseAdapter):
 
     def enrich(self, f: CourseFields, raw: RawResponse) -> None:
         f.provider = f.provider or "NIELIT"
+        m = re.search(r"/content/([a-z0-9-]+)/?$", f.url or "")
+        if m and f.url != raw.url:
+            f.source_course_id = m.group(1)
         if f.url is None or f.url == raw.url:
             # Table rows without a link: identify by title within this page.
             f.source_course_id = f"{re.sub(r'[^a-z0-9]+', '_', f.title.lower()).strip('_')}"

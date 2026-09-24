@@ -22,6 +22,7 @@ import re
 from abc import ABC, abstractmethod
 from dataclasses import dataclass, field
 from typing import Any, Callable, ClassVar, Iterable
+from urllib.parse import urlsplit
 
 from .. import parsing as P
 from ..config import AppConfig, SourceConfig
@@ -98,6 +99,14 @@ class CourseFields:
     credential: Bilingual | None = None
     device: str | None = None               # only when the source STATES it
     notes: list[str] = field(default_factory=list)
+
+
+def _id_key(source_course_id: Any, url: str) -> str:
+    """Source id as text; a URL used as id is reduced to its path (host/query/fragment dropped)."""
+    key = str(source_course_id).strip() if source_course_id not in (None, "") else url
+    if re.match(r"https?://", key):
+        key = urlsplit(key).path.strip("/") or key
+    return key
 
 
 class CourseAdapter(ABC):
@@ -205,7 +214,7 @@ class CourseAdapter(ABC):
             return json.dumps(v, ensure_ascii=False) if isinstance(v, (list, dict)) else str(v)
 
         return CourseRecord(
-            id=CourseRecord.make_id(self.name, f.source_course_id or url, url),
+            id=CourseRecord.make_id(self.name, _id_key(f.source_course_id, url), url),
             title=Bilingual.same(title),
             provider=provider,
             url=url,

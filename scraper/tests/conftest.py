@@ -43,3 +43,25 @@ def cfg() -> AppConfig:
     c.http.per_host_delay = {}
     c.http.backoff_base_seconds = 0.01
     return c
+
+
+# ---------------------------------------------------------------- courses / tagging ----
+
+COURSE_FIXTURES = FIXTURES / "courses"
+TAXONOMY_DIR = FIXTURES / "taxonomy"      # small test taxonomy - never the real shared/ files
+REFERENCE_DIR = FIXTURES / "reference"
+
+
+def make_course_raw(source: str, fixture: str, url: str, query: str | None = None,
+                    fetched_at: datetime = FETCHED_AT, status: int = 200) -> RawResponse:
+    ctype = "application/json" if fixture.endswith(".json") else "text/html; charset=utf-8"
+    return RawResponse(source=source, url=url, status=status, content_type=ctype,
+                       body=(COURSE_FIXTURES / fixture).read_text(encoding="utf-8"), query=query, fetched_at=fetched_at)
+
+
+@pytest.fixture
+def tcfg(cfg) -> AppConfig:
+    """`cfg` pointed at the test taxonomy + cities fixtures."""
+    cfg.taxonomy_dir = str(TAXONOMY_DIR)
+    cfg.reference_dir = str(REFERENCE_DIR)
+    return cfg

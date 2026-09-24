@@ -1,0 +1,6 @@
+{"_comment": "TEST FIXTURE in the shared/reference/cities.json shape (same as web mock fixtures).",
+ "cities": [
+  {"id": "jaipur", "name": {"en": "Jaipur", "hi": "जयपुर"}, "state": {"en": "Rajasthan", "hi": "राजस्थान"}, "tier": 2, "aliases": ["Jaypur"]},
+  {"id": "lucknow", "name": {"en": "Lucknow", "hi": "लखनऊ"}, "state": {"en": "Uttar Pradesh", "hi": "उत्तर प्रदेश"}, "tier": 2, "aliases": ["Lakhnau"]},
+  {"id": "prayagraj", "name": {"en": "Prayagraj", "hi": "प्रयागराज"}, "state": {"en": "Uttar Pradesh", "hi": "उत्तर प्रदेश"}, "tier": 2, "aliases": ["Allahabad", "इलाहाबाद"]}
+ ]}

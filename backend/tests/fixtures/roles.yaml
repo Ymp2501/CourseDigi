@@ -1,0 +1,102 @@
+version: 1
+fields:
+  - id: office
+    name: {en: "Office & back office", hi: "ऑफ़िस का काम"}
+  - id: it_support
+    name: {en: "IT & tech support", hi: "आईटी और टेक सपोर्ट"}
+  - id: teaching
+    name: {en: "Teaching", hi: "पढ़ाना"}
+  - id: trades
+    name: {en: "Skilled trades", hi: "तकनीकी काम"}
+  - id: sales
+    name: {en: "Sales", hi: "बिक्री"}
+roles:
+  - id: data_entry
+    field: office
+    title: {en: "Data entry operator", hi: "डेटा एंट्री ऑपरेटर"}
+    summary: {en: "Types records into computer systems.", hi: "कंप्यूटर में रिकॉर्ड चढ़ाने का काम।"}
+    min_qualification: class12
+    english_min: low
+    device_min: shared_computer
+    interests: [computers, numbers]
+    required_skills: [computer_basics, typing_english, excel_basic]
+    nice_skills: [internet_email]
+    job_keywords: {en: ["data entry"], hi: ["डेटा एंट्री"]}
+    typical_salary_inr_month: [9000, 14000]
+  - id: customer_support
+    field: office
+    title: {en: "Customer support executive", hi: "कस्टमर सपोर्ट एग्ज़ीक्यूटिव"}
+    summary: {en: "Answers customer calls and chats.", hi: "ग्राहकों के कॉल और चैट का जवाब देना।"}
+    min_qualification: class12
+    english_min: medium
+    device_min: phone
+    interests: [people]
+    required_skills: [spoken_english, customer_handling, internet_email]
+    job_keywords: {en: ["customer support", "customer care"], hi: []}
+  - id: it_helpdesk
+    field: it_support
+    title: {en: "IT helpdesk executive", hi: "आईटी हेल्पडेस्क एग्ज़ीक्यूटिव"}
+    summary: {en: "Fixes everyday computer problems in offices.", hi: "ऑफ़िस में कंप्यूटर की रोज़ की दिक्कतें ठीक करना।"}
+    min_qualification: diploma
+    english_min: medium
+    device_min: shared_computer
+    interests: [computers]
+    required_skills: [computer_basics, hardware_basics, networking_basics]
+    nice_skills: [cyber_safety]
+  - id: accounts_assistant
+    field: office
+    title: {en: "Accounts assistant", hi: "अकाउंट्स असिस्टेंट"}
+    summary: {en: "Keeps the books of a small business.", hi: "छोटे व्यापार का हिसाब-किताब रखना।"}
+    min_qualification: graduate
+    accepted_subjects: [commerce]
+    english_min: medium
+    device_min: shared_computer
+    interests: [numbers]
+    required_skills: [accounting_basics, tally_gst, excel_basic]
+  - id: primary_teacher
+    field: teaching
+    title: {en: "Primary school teacher", hi: "प्राइमरी स्कूल शिक्षक"}
+    summary: {en: "Teaches classes 1 to 5.", hi: "कक्षा 1 से 5 तक पढ़ाना।"}
+    min_qualification: graduate
+    requires_teaching_qual: [bed, deled, ctet]
+    english_min: low
+    device_min: phone
+    interests: [teaching]
+    required_skills: [teaching_kids, child_development]
+  - id: solar_technician
+    field: trades
+    title: {en: "Solar technician", hi: "सोलर टेक्नीशियन"}
+    summary: {en: "Installs and repairs solar panels.", hi: "सोलर पैनल लगाना और ठीक करना।"}
+    min_qualification: iti
+    english_min: low
+    device_min: phone
+    interests: [field]
+    required_skills: [electrical_wiring, solar_install]
+  - id: field_sales
+    field: sales
+    title: {en: "Field sales executive", hi: "फ़ील्ड सेल्स एग्ज़ीक्यूटिव"}
+    summary: {en: "Visits shops and customers to sell products.", hi: "दुकानों और ग्राहकों के पास जाकर सामान बेचना।"}
+    min_qualification: class12
+    english_min: low
+    device_min: phone
+    interests: [people, field]
+    required_skills: [sales_talk, customer_handling]
+  - id: qa_tester
+    field: it_support
+    title: {en: "Software tester (manual)", hi: "सॉफ़्टवेयर टेस्टर"}
+    summary: {en: "Checks apps and websites for bugs.", hi: "ऐप और वेबसाइट में गलतियाँ ढूँढना।"}
+    min_qualification: graduate
+    accepted_subjects: [computer, science]
+    english_min: high
+    device_min: own_computer
+    interests: [computers]
+    required_skills: [computer_basics, testing_basics]
+  # bad rows
+  - id: ghost_role
+    field: not_a_field
+    title: {en: "Ghost", hi: "भूत"}
+    min_qualification: class12
+  - id: bad_qual_role
+    field: office
+    title: {en: "Bad", hi: "खराब"}
+    min_qualification: phd

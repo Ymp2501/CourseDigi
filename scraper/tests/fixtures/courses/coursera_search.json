@@ -1,0 +1,10 @@
+{"elements":[
+  {"courseType":"v2.ondemand","id":"AbC123","slug":"excel-basics-data-analysis-ibm","name":"Excel Basics for Data Analysis",
+   "description":"Learn spreadsheet fundamentals, data entry and cleaning in Excel.","primaryLanguages":["en"],
+   "subtitleLanguages":["hi","es"],"workload":"4 weeks of study, 3 hours/week","partnerIds":["55"],"domainTypes":[]},
+  {"courseType":"v2.ondemand","id":"DeF456","slug":"customer-service-fundamentals","name":"Customer Service Fundamentals",
+   "description":"Customer handling for new support agents.","primaryLanguages":["en"],"subtitleLanguages":[],
+   "workload":"4 weeks, 2-3 hours/week","partnerIds":["77"]}
+ ],
+ "paging":{"next":"20","total":57},
+ "linked":{"partners.v1":[{"id":"55","name":"IBM","shortName":"ibm"},{"id":"77","name":"Google","shortName":"google"}]}}

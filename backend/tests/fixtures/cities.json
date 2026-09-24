@@ -1,0 +1,10 @@
+{"cities": [
+ {"id": "jaipur", "name": {"hi": "जयपुर", "en": "Jaipur"}, "state": {"hi": "राजस्थान", "en": "Rajasthan"}, "tier": 2},
+ {"id": "jodhpur", "name": {"hi": "जोधपुर", "en": "Jodhpur"}, "state": {"hi": "राजस्थान", "en": "Rajasthan"}, "tier": 2},
+ {"id": "bhilwara", "name": {"hi": "भीलवाड़ा", "en": "Bhilwara"}, "state": {"hi": "राजस्थान", "en": "Rajasthan"}, "tier": 3},
+ {"id": "lucknow", "name": {"hi": "लखनऊ", "en": "Lucknow"}, "state": {"hi": "उत्तर प्रदेश", "en": "Uttar Pradesh"}, "aliases": ["Lakhnau"]},
+ {"id": "varanasi", "name": {"hi": "वाराणसी", "en": "Varanasi"}, "state": {"hi": "उत्तर प्रदेश", "en": "Uttar Pradesh"}, "aliases": ["Banaras", "Benares", "बनारस"]},
+ {"id": "pune", "name": {"hi": "पुणे", "en": "Pune"}, "state": {"hi": "महाराष्ट्र", "en": "Maharashtra"}},
+ {"id": "BadCity", "name": {"hi": "x", "en": "x"}, "state": {"hi": "x", "en": "x"}},
+ {"id": "no_state", "name": {"hi": "x", "en": "x"}}
+]}

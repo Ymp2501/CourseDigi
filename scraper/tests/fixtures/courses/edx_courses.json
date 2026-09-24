@@ -1,0 +1,11 @@
+{"count":2,"next":null,"previous":null,"results":[
+ {"key":"IITBombayX+IT101x","uuid":"a1b2","title":"IT Fundamentals: Troubleshooting","short_description":"<p>Basic troubleshooting and desktop support.</p>",
+  "marketing_url":"https://www.edx.org/learn/it/iitbombayx-it-fundamentals","owners":[{"key":"IITBombayX","name":"IIT Bombay"}],
+  "course_runs":[{"key":"course-v1:IITBombayX+IT101x+2T2026","start":"2026-08-01T00:00:00Z","pacing_type":"self_paced",
+    "seats":[{"type":"audit","price":"0.00","currency":"USD"},{"type":"verified","price":"49.00","currency":"USD"}],
+    "content_language":"en-us","weeks_to_complete":6,"min_effort":3,"max_effort":3,"level_type":"Introductory"}]},
+ {"key":"SomeX+ACC1","uuid":"c3d4","title":"Accounting with Tally","short_description":"Tally for small business.",
+  "marketing_url":"https://www.edx.org/learn/accounting/somex-tally","owners":[{"key":"SomeX","name":"Some Institute"}],
+  "course_runs":[{"key":"course-v1:SomeX+ACC1+1T2026","seats":[{"type":"verified","price":"99.00","currency":"USD"}],
+    "content_language":"hi","weeks_to_complete":4,"min_effort":2,"max_effort":4,"level_type":"Intermediate"}]}
+]}

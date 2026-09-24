@@ -1,0 +1,77 @@
+# TEST FIXTURE - small roles file in the CONTRACT.md §2 format. Not the real shared/ file.
+version: 1
+fields:
+  - id: it_support
+    name: {en: "IT & tech support", hi: "आईटी और टेक सपोर्ट"}
+  - id: office_admin
+    name: {en: "Office & data work", hi: "ऑफिस और डेटा का काम"}
+  - id: customer_service
+    name: {en: "Customer service", hi: "ग्राहक सेवा"}
+  - id: accounts
+    name: {en: "Accounts", hi: "अकाउंट्स"}
+roles:
+  - id: it_helpdesk
+    field: it_support
+    title: {en: "IT support / helpdesk executive", hi: "आईटी सपोर्ट / हेल्पडेस्क एग्ज़ीक्यूटिव"}
+    summary: {en: "Fix computer problems for staff.", hi: "कर्मचारियों की कंप्यूटर समस्याएँ ठीक करना।"}
+    min_qualification: class12
+    english_min: medium
+    device_min: phone
+    interests: [computers]
+    required_skills: [computer_basics, troubleshooting_basic]
+    nice_skills: [english_communication]
+    job_keywords:
+      en: ["it support", "helpdesk", "help desk", "desktop support", "technical support"]
+      hi: ["आईटी सपोर्ट"]
+  - id: qa_tester
+    field: it_support
+    title: {en: "Manual QA tester", hi: "मैनुअल क्यूए टेस्टर"}
+    summary: {en: "Test software by hand.", hi: "सॉफ्टवेयर को हाथ से टेस्ट करना।"}
+    min_qualification: graduate
+    english_min: medium
+    device_min: own_computer
+    interests: [computers]
+    required_skills: [computer_basics, manual_testing]
+    nice_skills: [excel_basic]
+    job_keywords:
+      en: ["manual testing", "software tester", "qa engineer", "test engineer"]
+      hi: []
+  - id: data_entry_operator
+    field: office_admin
+    title: {en: "Data entry operator", hi: "डाटा एंट्री ऑपरेटर"}
+    summary: {en: "Enter data accurately.", hi: "डेटा सही-सही भरना।"}
+    min_qualification: class12
+    english_min: low
+    device_min: shared_computer
+    interests: [computers, numbers]
+    required_skills: [computer_basics, typing, excel_basic]
+    nice_skills: []
+    job_keywords:
+      en: ["data entry", "computer operator", "back office"]
+      hi: ["डाटा एंट्री", "डेटा एंट्री", "कंप्यूटर ऑपरेटर"]
+  - id: customer_support_executive
+    field: customer_service
+    title: {en: "Customer support executive", hi: "कस्टमर सपोर्ट एग्ज़ीक्यूटिव"}
+    summary: {en: "Help customers on phone or chat.", hi: "फ़ोन या चैट पर ग्राहकों की मदद करना।"}
+    min_qualification: class12
+    english_min: medium
+    device_min: phone
+    interests: [people]
+    required_skills: [customer_service, english_communication]
+    nice_skills: [computer_basics]
+    job_keywords:
+      en: ["customer support", "customer care", "customer service", "call centre", "call center", "telecaller"]
+      hi: ["कस्टमर केयर", "टेलीकॉलर", "ग्राहक सेवा"]
+  - id: accounts_assistant
+    field: accounts
+    title: {en: "Accounts assistant", hi: "अकाउंट्स असिस्टेंट"}
+    summary: {en: "Keep books in Tally.", hi: "टैली में हिसाब रखना।"}
+    min_qualification: class12
+    english_min: low
+    device_min: shared_computer
+    interests: [numbers]
+    required_skills: [tally_gst, excel_basic]
+    nice_skills: []
+    job_keywords:
+      en: ["accounts assistant", "accountant", "tally operator"]
+      hi: ["अकाउंटेंट"]

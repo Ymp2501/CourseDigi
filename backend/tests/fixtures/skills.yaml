@@ -1,0 +1,106 @@
+version: 3
+skills:
+  - id: computer_basics
+    name: {en: "Computer basics", hi: "कंप्यूटर की बुनियादी जानकारी"}
+    label: {en: "I can use a computer", hi: "कंप्यूटर चलाना आता है"}
+    hint: {en: "Mouse, keyboard, files", hi: "माउस, कीबोर्ड, फ़ाइल"}
+    category: foundation
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords: {en: ["computer knowledge", "basic computer"], hi: ["कंप्यूटर"]}
+  - id: internet_email
+    name: {en: "Internet and email", hi: "इंटरनेट और ईमेल"}
+    category: digital
+    level: 1
+    prerequisites: [computer_basics]
+    onboarding: true
+  - id: typing_english
+    name: {en: "English typing", hi: "अंग्रेज़ी टाइपिंग"}
+    category: digital
+    level: 1
+    prerequisites: [computer_basics]
+    onboarding: true
+  - id: excel_basic
+    name: {en: "Basic Excel", hi: "बेसिक एक्सेल"}
+    category: digital
+    level: 1
+    prerequisites: [computer_basics]
+    onboarding: true
+  - id: excel_advanced
+    name: {en: "Advanced Excel", hi: "एडवांस एक्सेल"}
+    category: digital
+    level: 2
+    prerequisites: [excel_basic]
+  - id: spoken_english
+    name: {en: "Spoken English", hi: "बोलचाल की अंग्रेज़ी"}
+    category: language
+    level: 1
+    onboarding: true
+  - id: english_writing
+    name: {en: "Written English", hi: "अंग्रेज़ी लिखना"}
+    category: language
+    level: 2
+    prerequisites: [spoken_english]
+  - id: customer_handling
+    name: {en: "Handling customers", hi: "ग्राहकों से बात करना"}
+    category: soft
+    level: 1
+    onboarding: true
+  - id: accounting_basics
+    name: {en: "Accounting basics", hi: "हिसाब-किताब की बुनियाद"}
+    category: domain
+    level: 1
+    onboarding: true
+  - id: tally_gst
+    name: {en: "Tally and GST", hi: "टैली और जीएसटी"}
+    category: domain
+    level: 2
+    prerequisites: [accounting_basics, computer_basics]
+  - id: teaching_kids
+    name: {en: "Teaching children", hi: "बच्चों को पढ़ाना"}
+    category: domain
+    level: 1
+  - id: child_development
+    name: {en: "Child development", hi: "बाल विकास"}
+    category: domain
+    level: 1
+  - id: electrical_wiring
+    name: {en: "Electrical wiring", hi: "बिजली की वायरिंग"}
+    category: trade
+    level: 1
+    onboarding: true
+  - id: solar_install
+    name: {en: "Solar panel installation", hi: "सोलर पैनल लगाना"}
+    category: trade
+    level: 2
+    prerequisites: [electrical_wiring]
+  - id: hardware_basics
+    name: {en: "Computer hardware", hi: "कंप्यूटर हार्डवेयर"}
+    category: digital
+    level: 1
+    prerequisites: [computer_basics]
+  - id: networking_basics
+    name: {en: "Networking basics", hi: "नेटवर्किंग की बुनियाद"}
+    category: digital
+    level: 2
+    prerequisites: [hardware_basics]
+  - id: cyber_safety
+    name: {en: "Cyber safety", hi: "साइबर सुरक्षा"}
+    category: digital
+    level: 1
+  - id: sales_talk
+    name: {en: "Sales conversations", hi: "बिक्री की बातचीत"}
+    category: soft
+    level: 1
+  - id: testing_basics
+    name: {en: "Software testing basics", hi: "सॉफ़्टवेयर टेस्टिंग की बुनियाद"}
+    category: digital
+    level: 2
+    prerequisites: [computer_basics]
+  # bad rows (must be skipped, not crash)
+  - id: Bad-Id
+    name: {en: "Bad id", hi: "गलत"}
+    category: digital
+  - id: no_name_skill
+    category: digital

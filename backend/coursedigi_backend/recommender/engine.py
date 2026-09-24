@@ -334,20 +334,26 @@ def plan_path(snap: Snapshot, gap: list[str], held: set[str], a: Answers, cfg: R
         cands = [c for c in pool if c.id not in chosen_ids and new(c)]
         free = [c for c in cands if c.cost_inr == 0]
         paid = [c for c in cands if 0 < c.cost_inr <= budget_left]
-        best_free = min(free, key=key) if free else None
-        best_paid = min(paid, key=key) if paid else None
-        if best_free is None and best_paid is None:
+        if not free and not paid:
             break
-        if best_free is None:
-            pick = best_paid
+        # A paid course may replace the best free course *for the same skills* only if its
+        # recognition is strictly better and it covers at least as many missing skills.
+        upgrades: list[tuple[CourseDef, CourseDef]] = []
+        for p in paid:
+            rivals = [c for c in free if new(c) & new(p)]
+            if rivals:
+                rival = min(rivals, key=key)
+                if _recog(p) < _recog(rival) and len(new(p)) >= len(new(rival)):
+                    upgrades.append((p, rival))
+        if upgrades:
+            pick, rival = min(upgrades, key=lambda pr: key(pr[0]))
+            why_kind[pick.id] = ("recognition", rival)
+            free_alt[pick.id] = rival
+        elif free:
+            pick = min(free, key=key)
+        else:  # only paid courses teach what is left
+            pick = min(paid, key=key)
             why_kind[pick.id] = ("no_free", sorted(new(pick), key=gap.index))
-        elif best_paid is not None and _recog(best_paid) < _recog(best_free) and len(new(best_paid)) >= len(new(best_free)):
-            pick = best_paid
-            why_kind[pick.id] = ("recognition", best_free)
-            free_alt[pick.id] = best_free
-        else:
-            pick = best_free
-        assert pick is not None
         chosen.append(pick)
         chosen_ids.add(pick.id)
         uncovered -= set(pick.skills)

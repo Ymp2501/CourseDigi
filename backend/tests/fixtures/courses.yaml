@@ -1,0 +1,220 @@
+courses:
+  - id: pmgdisha
+    title: {en: "Digital literacy (PMGDISHA)", hi: "डिजिटल साक्षरता (PMGDISHA)"}
+    provider: "PMGDISHA"
+    url: "https://www.pmgdisha.in/"
+    cost_inr: 0
+    total_hours: 20
+    languages: [hi, en]
+    device: phone
+    credential: {en: "Government certificate", hi: "सरकारी सर्टिफ़िकेट"}
+    recognition: government
+    prerequisites: []
+    skills: [computer_basics, internet_email]
+    fields: [office, it_support]
+    level: 1
+    source: curated
+    verified: true
+    verified_at: 2026-09-20
+  - id: typing_tutor
+    title: {en: "Typing tutor", hi: "टाइपिंग ट्यूटर"}
+    provider: "TypingClub"
+    url: "https://www.typingclub.com/"
+    cost_inr: 0
+    total_hours: 10
+    languages: [en]
+    device: computer
+    credential: {en: "Completion badge", hi: "पूरा करने का बैज"}
+    recognition: completion
+    prerequisites: [pmgdisha]
+    skills: [typing_english]
+    fields: [office]
+    level: 1
+  - id: excel_free_en
+    title: {en: "Excel for beginners", hi: "एक्सेल शुरुआत"}
+    provider: "Example Academy"
+    url: "https://example.org/excel-en"
+    cost_inr: 0
+    total_hours: 12
+    languages: [en]
+    device: computer
+    credential: {en: "Completion certificate", hi: "पूरा करने का सर्टिफ़िकेट"}
+    recognition: completion
+    prerequisites: [pmgdisha]
+    skills: [excel_basic]
+    fields: [office]
+    level: 1
+  - id: excel_free_hi_phone
+    title: {en: "Excel in Hindi (mobile)", hi: "मोबाइल पर हिन्दी में एक्सेल"}
+    provider: "Example Hindi"
+    url: "https://example.org/excel-hi"
+    cost_inr: 0
+    total_hours: 15
+    languages: [hi]
+    device: phone
+    credential: {en: "Completion certificate", hi: "पूरा करने का सर्टिफ़िकेट"}
+    recognition: completion
+    skills: [excel_basic]
+    fields: [office]
+    level: 1
+  - id: excel_advanced_nptel
+    title: {en: "Advanced spreadsheets (NPTEL)", hi: "एडवांस स्प्रेडशीट (NPTEL)"}
+    provider: "NPTEL"
+    url: "https://nptel.ac.in/excel-adv"
+    cost_inr: 0
+    total_hours: 30
+    languages: [en]
+    device: computer
+    credential: {en: "University certificate", hi: "यूनिवर्सिटी सर्टिफ़िकेट"}
+    recognition: university
+    prerequisites: [excel_free_en]
+    skills: [excel_advanced]
+    level: 2
+  - id: english_hi_phone
+    title: {en: "Spoken English from Hindi", hi: "हिन्दी से अंग्रेज़ी बोलना"}
+    provider: "Example Hindi"
+    url: "https://example.org/english"
+    cost_inr: 0
+    total_hours: 30
+    languages: [hi, en]
+    device: phone
+    credential: {en: "Completion certificate", hi: "पूरा करने का सर्टिफ़िकेट"}
+    recognition: completion
+    skills: [spoken_english]
+    level: 1
+  - id: skill_india_customer
+    title: {en: "Customer service basics (Skill India)", hi: "ग्राहक सेवा (स्किल इंडिया)"}
+    provider: "Skill India"
+    url: "https://www.skillindiadigital.gov.in/customer"
+    cost_inr: 0
+    total_hours: 15
+    languages: [hi, en]
+    device: phone
+    credential: {en: "Government certificate", hi: "सरकारी सर्टिफ़िकेट"}
+    recognition: government
+    skills: [customer_handling]
+    level: 1
+  - id: accounting_free
+    title: {en: "Accounting basics", hi: "हिसाब-किताब की बुनियाद"}
+    provider: "SWAYAM"
+    url: "https://swayam.gov.in/accounting"
+    cost_inr: 0
+    total_hours: 25
+    languages: [hi, en]
+    device: phone
+    credential: {en: "University certificate", hi: "यूनिवर्सिटी सर्टिफ़िकेट"}
+    recognition: university
+    skills: [accounting_basics]
+    level: 1
+  - id: tally_free_yt
+    title: {en: "Tally in Hindi (free videos)", hi: "हिन्दी में टैली (मुफ़्त वीडियो)"}
+    provider: "Example Hindi"
+    url: "https://example.org/tally"
+    cost_inr: 0
+    total_hours: 20
+    languages: [hi]
+    device: computer
+    credential: {en: "No certificate", hi: "सर्टिफ़िकेट नहीं"}
+    recognition: completion
+    skills: [tally_gst]
+    level: 2
+  - id: tally_nsdc_paid
+    title: {en: "Tally Prime with GST (NSDC)", hi: "टैली प्राइम और जीएसटी (NSDC)"}
+    provider: "NSDC"
+    url: "https://example.gov.in/tally-nsdc"
+    cost_inr: 3000
+    cost_note: {en: "Includes the exam fee", hi: "परीक्षा फ़ीस शामिल"}
+    total_hours: 60
+    languages: [hi, en]
+    device: computer
+    credential: {en: "Government certificate", hi: "सरकारी सर्टिफ़िकेट"}
+    recognition: government
+    skills: [tally_gst]
+    free_alternative_id: tally_free_yt
+    level: 2
+  - id: nishtha_teaching
+    title: {en: "NISHTHA primary teaching", hi: "निष्ठा प्राथमिक शिक्षण"}
+    provider: "DIKSHA"
+    url: "https://diksha.gov.in/nishtha"
+    cost_inr: 0
+    total_hours: 40
+    languages: [hi, en]
+    device: phone
+    credential: {en: "Government certificate", hi: "सरकारी सर्टिफ़िकेट"}
+    recognition: government
+    skills: [teaching_kids, child_development]
+    level: 1
+  - id: solar_computer_only
+    title: {en: "Solar installation (lab)", hi: "सोलर इंस्टॉलेशन (लैब)"}
+    provider: "Suryamitra"
+    url: "https://example.gov.in/suryamitra"
+    cost_inr: 0
+    total_hours: 50
+    languages: [hi, en]
+    device: computer
+    credential: {en: "Government certificate", hi: "सरकारी सर्टिफ़िकेट"}
+    recognition: government
+    skills: [solar_install]
+    level: 2
+  - id: hardware_phone
+    title: {en: "Computer hardware basics", hi: "कंप्यूटर हार्डवेयर"}
+    provider: "Example Academy"
+    url: "https://example.org/hardware"
+    cost_inr: 0
+    total_hours: 20
+    languages: [hi, en]
+    device: phone
+    credential: {en: "Completion certificate", hi: "पूरा करने का सर्टिफ़िकेट"}
+    recognition: completion
+    skills: [hardware_basics]
+    level: 1
+  - id: netacad_networking
+    title: {en: "Networking essentials", hi: "नेटवर्किंग की बुनियाद"}
+    provider: "Cisco NetAcad"
+    url: "https://www.netacad.com/networking"
+    cost_inr: 0
+    total_hours: 35
+    languages: [en]
+    device: computer
+    credential: {en: "Industry badge", hi: "इंडस्ट्री बैज"}
+    recognition: industry
+    prerequisites: [hardware_phone]
+    skills: [networking_basics]
+    level: 2
+  - id: sales_hi
+    title: {en: "Selling skills in Hindi", hi: "हिन्दी में बिक्री कौशल"}
+    provider: "Example Hindi"
+    url: "https://example.org/sales"
+    cost_inr: 0
+    total_hours: 8
+    languages: [hi]
+    device: phone
+    credential: {en: "Completion certificate", hi: "पूरा करने का सर्टिफ़िकेट"}
+    recognition: completion
+    skills: [sales_talk]
+    level: 1
+  - id: testing_paid
+    title: {en: "Manual testing course", hi: "मैनुअल टेस्टिंग कोर्स"}
+    provider: "Example Paid"
+    url: "https://example.com/testing"
+    cost_inr: 2000
+    total_hours: 40
+    languages: [en]
+    device: computer
+    credential: {en: "Industry certificate", hi: "इंडस्ट्री सर्टिफ़िकेट"}
+    recognition: industry
+    skills: [testing_basics]
+    level: 2
+  - id: incomplete_curated
+    title: {en: "Hours unknown", hi: "घंटे पता नहीं"}
+    provider: "Unknown"
+    url: "https://example.org/unknown"
+    cost_inr: 0
+    total_hours: null
+    languages: [hi]
+    device: phone
+    skills: [sales_talk]
+  - id: bad_no_url
+    title: {en: "No url", hi: "यूआरएल नहीं"}
+    provider: "X"
+    skills: [sales_talk]

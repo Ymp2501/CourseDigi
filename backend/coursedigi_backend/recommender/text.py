@@ -59,11 +59,21 @@ def concat(*parts: Bi | None) -> Bi:
 # ---- reasons
 
 
+def _all(n: int) -> Bi:
+    if n == 1:
+        return Bi("the skill", "ज़रूरी हुनर")
+    if n == 2:
+        return Bi("both skills", "दोनों ज़रूरी हुनर")
+    return Bi(f"all {n} skills", f"सभी {n} ज़रूरी हुनर")
+
+
 def have_skills(k: int, n: int) -> Bi:
     if k == 0:
-        return Bi(f"You will learn all {n} skills it needs on this path.", f"इसके लिए ज़रूरी सभी {n} हुनर आप इस रास्ते में सीखेंगे।")
+        a = _all(n)
+        return Bi(f"You will learn {a.en} it needs on this path.", f"इसके लिए {a.hi} आप इस रास्ते में सीखेंगे।")
     if k >= n:
-        return Bi(f"You already have all {n} skills it needs.", f"इसके लिए ज़रूरी सभी {n} हुनर आपके पास पहले से हैं।")
+        a = _all(n)
+        return Bi(f"You already have {a.en} it needs.", f"इसके लिए {a.hi} आपके पास पहले से हैं।")
     return Bi(f"You already have {k} of the {n} skills it needs.", f"इसके लिए ज़रूरी {n} में से {k} हुनर आपके पास पहले से हैं।")
 
 

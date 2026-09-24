@@ -220,28 +220,22 @@ courses:
     # (card/title/link/provider/duration/price/language/level) when the sites change.
     swayam:
       enabled: true
-      max_terms: 30
     nptel:
       enabled: true
-      max_terms: 30
     skill_india_digital:
       enabled: true
-      max_terms: 30
     nielit:
       enabled: true
       # No site search: list centre course pages here (URL unverified).
       pages: ["https://www.nielit.gov.in/content/short-term-courses"]
     ibm_skillsbuild:
       enabled: true
-      max_terms: 30
     google_skillshop:
       enabled: true
-      max_terms: 30
       # Google Digital Garage pages can be added here:
       # pages: ["https://learndigital.withgoogle.com/digitalgarage/courses"]
     great_learning:
       enabled: true
-      max_terms: 30
     tcs_ion:
       enabled: true
       max_terms: 10
