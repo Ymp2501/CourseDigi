@@ -140,6 +140,47 @@ and get stricter rules automatically:
   (status `skipped`). Credentials go only into request headers/form data. They are never
   stored in `course_raw_responses` or logged.
 
+### Firecrawl (paid third-party API, disabled by default)
+
+`courses.sources.firecrawl` uses the [Firecrawl](https://www.firecrawl.dev) v2 API to find and
+read course pages on the domains listed in `firecrawl.domains` (Coursera, edX, Udemy,
+SWAYAM, NPTEL, Skill India Digital Hub, Microsoft Learn, IBM SkillsBuild). For each (domain, term) it runs
+`POST /v2/search` with `site:<domain> <term>`. It then scrapes the top `scrape_per_search` (5)
+course-looking URLs with `POST /v2/scrape` in JSON mode, using a fixed course schema.
+The results go through the same normalisation as every other source (`source: "firecrawl"`).
+
+**Cost warning.** Every call spends Firecrawl credits, and a JSON-mode scrape costs several.
+The worst case per run is about `max_requests` (300) calls. The per-domain cap is `max_scrapes_per_domain` (40).
+The defaults (8 domains × `max_terms` 10) give 80 searches plus up to 5 scrapes each, and the global cap stops the run at 300. Each
+call and the `creditsUsed` it reports are logged, and the run's summary line shows the totals.
+
+To enable it:
+
+1. Create an account at firecrawl.dev and copy your API key (`fc-...`) from the dashboard.
+2. `export FIRECRAWL_API_KEY=fc-...`. Without the key the adapter makes **zero** requests. The key is only
+   sent as an `Authorization` header and is never stored or logged.
+3. Read the Firecrawl caveats in DATA_NOTES.md. The target sites' ToS still apply.
+4. Set `courses.sources.firecrawl.enabled: true`, and start small:
+
+```bash
+coursedigi-scraper courses collect --source firecrawl --dry-run     # prints the planned searches, no calls
+coursedigi-scraper courses collect --source firecrawl --limit 5     # stop after 5 stored responses
+coursedigi-scraper courses parse --source firecrawl && coursedigi-scraper courses stats
+```
+
+Safety rules enforced in code:
+* Only `/v2/search` and `/v2/scrape` are used, never crawl/map/extract/batch/agent.
+* Request bodies come from a whitelist and are checked by `assert_safe_body`:
+  * `proxy` is always sent as `"basic"`, because Firecrawl's default `"auto"` can escalate to stealth proxies;
+  * `stealth`/`enhanced`/`auto`, `actions`, `profile`, `headers`/cookies and `location` are never sent.
+* The **target** page's robots.txt is checked before each scrape. An unreachable robots.txt counts as a disallow.
+* A domain is dropped for the rest of the run on the first Firecrawl-reported 401/403/407/429, captcha or "blocked" result.
+* The whole source stops on an API 401/402/403/429.
+* API calls are paced 1–2 s apart (never below 1 s) and never retried.
+* Every API response is stored raw (search responses under `https://api.firecrawl.dev/v2/search?q=...`, scrape
+  responses under the target page URL, with `{"endpoint", "domain", "term"}` in `query`), so `courses parse` re-runs
+  offline for free.
+
 ### Normalisation rules (`coursedigi_scraper/courses/normalise.py`)
 
 * **Cost → `cost_inr`**: "Free"/"मुफ़्त"/price 0/`isFree` → 0 with note "Free"; a free audit
@@ -292,6 +333,7 @@ provenance columns: `source_course_id`, `raw_id`, `first_seen_at`, `search_term`
 | `courses.default_max_requests` | Per-source request cap per run for enabled sources (100) |
 | `courses.opt_in_min_delay_seconds`, `opt_in_max_delay_seconds`, `opt_in_max_requests` | Opt-in floor spacing (10–15 s) and default cap (50) |
 | `courses.export_only_tagged` | `courses.jsonl` contains only courses with ≥ 1 skill (default true) |
+| `courses.sources.firecrawl` | `domains` (strings or `{domain, url_pattern}`), `max_requests` (global call cap, 300), `max_scrapes_per_domain` (40), `scrape_per_search` (5), `search_limit`, `min/max_delay_seconds` (1–2), `max_age_ms` (cache age accepted), `timeout_ms`, `max_terms` |
 | `courses.sources.<name>` | `enabled`, `max_requests`, `search_terms`, `max_terms`; listing sources: `search_url` (`{query}`), `pages`, `selectors`, `follow_links_matching`, `max_links_per_page`; `microsoft_learn`: `locales`, `types`, `level`, `filters`; `coursera`: `max_pages`, `page_size`; `edx`: `token_url`, `search_url`; `udemy`: `languages`, `price_filter` |
 | `tagging.*` | Confidence weights, `min_confidence`, `role_family_to_role` |
 | `demand.window_days` | Only count postings from the last N days (null = all) |
@@ -419,7 +461,7 @@ coursedigi_scraper/
   sources/        one module per source + base interface + registry
   courses/        course sources: models, base interface, normalise, extract (JSON-LD /
                   embedded JSON / CSS cards), microsoft_learn, india_portals, industry_portals,
-                  coursera / edx / udemy (opt-in), registry, pipeline
+                  coursera / edx / udemy (opt-in), firecrawl (paid API), registry, pipeline
   tagging.py      skill tagger + role assignment
   contract_exports.py  skill_demand.csv / role_demand.csv / courses.jsonl
 tests/            pytest suite and fixtures (fixtures/courses, fixtures/taxonomy, fixtures/reference)

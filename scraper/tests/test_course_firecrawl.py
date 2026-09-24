@@ -124,6 +124,7 @@ def test_full_flow_mapping_credits_and_raw_first(cfg, db, key):
     assert ex.cost_inr is None and ex.cost_note is None  # no price stated -> unknown
     assert ex.credential.en == "Shareable career certificate"
     assert "Skills: Data Cleansing, Spreadsheet, VLOOKUP" in ex.description
+    assert ex.search_term == "excel" and ex.source_url == EXCEL
     assert "domain=coursera.org" in ex.notes and "subtitles: Hindi, Spanish" in ex.notes
     csf = recs[CSF]
     assert csf.cost_inr is None and "USD" in csf.cost_note.en    # never converted

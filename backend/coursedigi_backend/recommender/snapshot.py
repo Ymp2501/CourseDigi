@@ -81,6 +81,11 @@ class CourseDef:
     free_alternative_id: str | None = None
     why_paid: Bi | None = None
     level: int = 1
+    mode: str | None = None  # online | in_person | blended ; None = online
+
+    @property
+    def in_person(self) -> bool:
+        return self.mode in ("in_person", "blended")
 
 
 @dataclass(frozen=True)
@@ -187,6 +192,7 @@ def load_snapshot(session: Session) -> Snapshot:
             free_alternative_id=c.free_alternative_id,
             why_paid=Bi.of(c.why_paid_en, c.why_paid_hi) if (c.why_paid_en or c.why_paid_hi) else None,
             level=c.level,
+            mode=c.mode,
         )
 
     cities = {

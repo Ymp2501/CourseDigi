@@ -192,7 +192,7 @@ def test_missing_files_are_reported_not_fatal(factory, tmp_path):
 
 def test_alembic_migration_runs_on_sqlite(tmp_path):
     url = f"sqlite:///{tmp_path / 'm.db'}"
-    upgrade(url)
+    upgrade(url)  # 0001 + 0002
     from coursedigi_backend.db import make_engine, make_sessionmaker
 
     engine = make_engine(url)
@@ -203,6 +203,10 @@ def test_alembic_migration_runs_on_sqlite(tmp_path):
         for t in ("users", "user_answers", "course_progress", "outcomes"):
             assert s.execute(select(func.count()).select_from(m.Base.metadata.tables[t])).scalar() == 0
     assert all(not r.missing for r in reports)
+    from coursedigi_backend.migrate import downgrade
+
+    downgrade(url, "0001")  # drop courses.mode (batch mode on SQLite)
+    downgrade(url, "base")
 
 
 def test_free_text_subjects_mapped_to_web_values(factory, tmp_path):
@@ -216,3 +220,35 @@ def test_free_text_subjects_mapped_to_web_values(factory, tmp_path):
         assert s.get(m.Role, "qa_tester").accepted_subjects == ["computer", "science"]
         assert s.get(m.Role, "accounts_assistant").accepted_subjects == []
     assert any("restriction DROPPED" in w for w in rep.warnings)
+
+
+def test_course_mode_parsed(loaded):
+    factory, reports = loaded
+    with factory() as s:
+        assert s.get(m.Course, "tally_nsdc_paid").mode == "in_person"
+        assert s.get(m.Course, "excel_advanced_nptel").mode is None  # invalid value
+        assert s.get(m.Course, "pmgdisha").mode is None  # absent = online
+    assert any("unknown mode 'teleport'" in w for r in reports for w in r.warnings)
+
+
+def test_url_fragment_keeps_courses_on_one_catalogue_page_apart(factory, tmp_path):
+    assert normalize_url("https://www.nsdc.example/catalogue/#iti_fitter") != normalize_url("https://nsdc.example/catalogue#iti_welder")
+    assert normalize_url("https://www.nsdc.example/catalogue/#iti_fitter") == normalize_url("http://nsdc.example/catalogue#iti_fitter")
+    rec = lambda cid: (  # noqa: E731
+        f"  - {{id: {cid}, title: {{en: {cid}, hi: {cid}}}, provider: NSDC, url: 'https://nsdc.example/catalogue#{cid}', "
+        "cost_inr: 0, total_hours: 10, languages: [hi], device: phone, skills: [sales_talk]}\n"
+    )
+    (tmp_path / "courses.yaml").write_text("courses:\n" + rec("iti_fitter") + rec("iti_welder"), encoding="utf-8")
+    (tmp_path / "courses.jsonl").write_text(
+        '{"id": "scr_fitter", "title": "F", "provider": "P", "url": "https://www.nsdc.example/catalogue/#iti_fitter", "skills": []}\n'
+        '{"id": "scr_page", "title": "P", "provider": "P", "url": "https://nsdc.example/catalogue", "skills": []}\n',
+        encoding="utf-8",
+    )
+    with factory() as s:
+        load_taxonomy(s, FIX / "skills.yaml", FIX / "roles.yaml")
+        reports = load_courses(s, tmp_path, tmp_path / "courses.jsonl")
+        s.commit()
+        assert s.get(m.Course, "iti_fitter") and s.get(m.Course, "iti_welder")
+        assert s.get(m.Course, "scr_fitter") is None  # same page + same fragment -> curated wins
+        assert s.get(m.Course, "scr_page") is not None  # the bare page is a different URL
+    assert reports[-1].details["overridden_by_higher_precedence"] == 1

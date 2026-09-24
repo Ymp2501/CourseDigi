@@ -21,6 +21,7 @@ SUBJECTS = {"commerce", "arts", "science", "computer", "education", "other"}
 TEACHING = {"bed", "deled", "ctet", "stet", "none"}
 RELOCATION = {"city", "state", "india"}
 INTERESTS = {"computers", "people", "numbers", "teaching", "field"}
+MODE_RANK = {"online": 0, "blended": 1, "in_person": 2}
 
 
 class RecommendationError(ValueError):
@@ -329,7 +330,8 @@ def plan_path(snap: Snapshot, gap: list[str], held: set[str], a: Answers, cfg: R
     def key(c: CourseDef) -> tuple:
         off_field = int(role_field is not None and role_field not in c.fields)
         off_topic = sum(1 for s in c.skills if s not in gap_set and s not in held)
-        return (-len(new(c)), off_field, off_topic, _recog(c), int(prefer_hi and "hi" not in c.languages), c.total_hours, c.cost_inr, c.id)
+        centre = MODE_RANK.get(c.mode or "online", 0)  # prefer online when otherwise equally good
+        return (-len(new(c)), off_field, off_topic, _recog(c), int(prefer_hi and "hi" not in c.languages), centre, c.total_hours, c.cost_inr, c.id)
 
     # 5a. greedy weighted set cover, free first
     while uncovered:
@@ -616,6 +618,12 @@ def recommend(snap: Snapshot, answers: Answers | Mapping[str, Any], role_id: str
     if plan.uncovered:
         notes.append(T.note_uncovered(T.join_bi([snap.skills[s].name for s in plan.uncovered]), plan.uncovered_by_constraints))
     notes.extend(plan.notes)
+    centre = [c for c in plan.courses if c.mode == "in_person"]
+    if centre:
+        notes.append(T.note_in_person(T.join_bi([c.title for c in centre])))
+    blended = [c for c in plan.courses if c.mode == "blended"]
+    if blended:
+        notes.append(T.note_blended(T.join_bi([c.title for c in blended])))
     if not sel.need:
         notes.append(T.NOTE_NOTHING_TO_LEARN)
     if plan.courses and all(c.cost_inr == 0 for c in plan.courses):

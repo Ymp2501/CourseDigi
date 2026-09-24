@@ -247,7 +247,8 @@ _TRACKING = re.compile(r"^(utm_\w+|gclid|fbclid|ref|source)$", re.I)
 
 def normalize_url(url: str) -> str:
     """Normalise a course URL for de-duplication (scheme/host case, www., default port,
-    trailing slash, fragment and tracking parameters removed, query sorted)."""
+    trailing slash and tracking parameters removed, query sorted). The #fragment is KEPT:
+    curated courses that share one catalogue page are told apart by `#<course_id>`."""
     url = (url or "").strip()
     if not url:
         return ""
@@ -261,7 +262,7 @@ def normalize_url(url: str) -> str:
     if len(path) > 1:
         path = path.rstrip("/")
     query = urlencode(sorted((k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if not _TRACKING.match(k)))
-    return urlunsplit(("https", netloc, path, query, ""))
+    return urlunsplit(("https", netloc, path, query, parts.fragment))
 
 
 def url_hash(url: str) -> str:

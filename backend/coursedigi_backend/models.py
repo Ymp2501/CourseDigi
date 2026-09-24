@@ -154,6 +154,8 @@ class Course(Base):
     total_hours: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
     languages: Mapped[Optional[list[Any]]] = mapped_column(JSON, nullable=True)
     device: Mapped[Optional[str]] = mapped_column(String(16), nullable=True)
+    # delivery: online | in_person (training centre) | blended ; NULL = online (migration 0002)
+    mode: Mapped[Optional[str]] = mapped_column(String(16), nullable=True)
     credential_en: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
     credential_hi: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
     recognition: Mapped[Optional[str]] = mapped_column(String(16), nullable=True)

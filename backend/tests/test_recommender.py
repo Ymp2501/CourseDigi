@@ -258,3 +258,27 @@ def test_overqualification_steers_graduates_to_degree_jobs(snap):
     flat = recommend(snap, base_answers(qualification="engineering", english="high", device="own_computer", relocation="india", interests=["computers"]),
                      None, RecConfig(overqualification_penalty=0))
     assert flat["roles"][0]["roleId"] == "data_entry"
+
+
+def test_in_person_course_gets_note(snap):
+    out = recommend(snap, base_answers(qualification="graduate", subject="commerce", budget="5000"), "accounts_assistant")
+    assert "tally_nsdc_paid" in step_ids(out)
+    note = next(n for n in out["notes"] if "training centre" in n["en"])
+    assert "Tally Prime with GST (NSDC)" in note["en"] and "ट्रेनिंग सेंटर" in note["hi"]
+    online = recommend(snap, base_answers(), "data_entry")
+    assert not any("training centre" in n["en"] for n in online["notes"])
+
+
+def test_online_preferred_when_otherwise_equal(snap):
+    from dataclasses import replace
+
+    base = snap.courses["sales_hi"]
+    twin = replace(base, id="aaa_sales_centre", mode="in_person")  # sorts first by id, same everything else
+    s2 = replace(snap, courses={**snap.courses, twin.id: twin})
+    out = recommend(s2, base_answers(device="phone", english="low"), "field_sales")
+    assert "sales_hi" in step_ids(out) and "aaa_sales_centre" not in step_ids(out)
+    # if the in-person course is the only one, it is used and flagged
+    s3 = replace(snap, courses={**{k: v for k, v in snap.courses.items() if k not in ("sales_hi", "web_sales_video")}, twin.id: twin})
+    out3 = recommend(s3, base_answers(device="phone", english="low"), "field_sales")
+    assert "aaa_sales_centre" in step_ids(out3)
+    assert any("training centre" in n["en"] for n in out3["notes"])

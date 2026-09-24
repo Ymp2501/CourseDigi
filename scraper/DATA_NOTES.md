@@ -192,3 +192,38 @@ or lead to legal action."* Leave these sources off unless you have permission.
 * The tests use their own small taxonomy (`tests/fixtures/taxonomy/`). The real
   `shared/taxonomy/*.yaml` was still being written when this was built, so `tag` has not been run
   against it. The role ids in `tagging.role_family_to_role` are candidates that must be checked against the final roles.yaml.
+
+## Firecrawl (paid third-party API) - caveats
+
+* **Disabled by default.** It also needs `FIRECRAWL_API_KEY`, and without it the adapter makes zero requests. **It costs
+  money:** every call uses Firecrawl credits. JSON-mode scrapes cost several credits each (Firecrawl's docs say JSON
+  mode adds 4 credits per page), and search costs credits too. A run is capped at `max_requests` (300) API calls and
+  `max_scrapes_per_domain` (40). Check the summary line (`firecrawl calls: search=.. scrape=..;
+  credits used: ..`) and the `firecrawl_call` log events.
+* **Terms still apply.** Firecrawl's own terms of service apply to your account. Having a third party fetch a page
+  for you does **not** remove the target site's Terms of Service: Coursera, edX and Udemy restrict automated
+  access, and scraping them through Firecrawl carries the same legal risk as scraping them directly. Keep
+  such domains out of `firecrawl.domains` unless you have permission. The government portals and Microsoft
+  Learn are the lower-risk targets.
+* **What the adapter does to limit risk.** It checks the target's robots.txt before every scrape. It always sends `proxy: "basic"`
+  (Firecrawl's v2 default is `"auto"`, which may retry through stealth proxies). It never sends stealth/enhanced
+  proxies, browser actions, profiles, cookies or location spoofing. It never crawls or maps sites, and it drops a domain on the first
+  blocked/captcha result.
+* **Cached content.** `maxAge` (default 2 days) lets Firecrawl answer from its own cache. That is cheaper and
+  puts no load on the target, but the data can be up to 2 days old. `metadata.cacheState` in the stored raw shows
+  whether the cache was hit.
+* **LLM extraction.** The JSON is produced by Firecrawl's LLM from the page. The schema and prompt ask for values
+  only when stated, and the normal rules then apply (INR only, never convert, hours only from explicit
+  numbers, languages only when stated). An LLM can still misread or invent a value. Treat Firecrawl records
+  as unverified (`verified: false`). `notes` says `extracted by Firecrawl LLM json mode`. Listed skills are
+  appended to `description` so the tagger can see them.
+* **Search results** are filtered to the configured domain plus a per-domain URL pattern (e.g. `/learn/` on
+  Coursera) to skip blog and article pages. The patterns are guesses.
+* **Nothing was tested live.** The request and response shapes follow Firecrawl's v2 docs and OpenAPI
+  (search → `data.web[]`, scrape → `data.json` + `data.metadata.statusCode`, `creditsUsed`). They were checked only
+  against the hand-made fixtures in `tests/fixtures/courses/firecrawl_*.json`. A single
+  `curl https://api.firecrawl.dev/` from the build sandbox on 2026-09-24 failed with
+  `CONNECT tunnel failed, response 403` (the sandbox proxy blocks it), and no API key was available.
+  In the sandbox, the target sites' robots.txt is also unreachable, and by the existing rule
+  (unreachable = disallow) every scrape would be skipped. On a normal network, the first run should
+  be `--dry-run`, then `--limit 5`.

@@ -160,6 +160,20 @@ def note_prereq_skipped(course: Bi, prereq: Bi) -> Bi:
     )
 
 
+def note_in_person(titles: Bi) -> Bi:
+    return Bi(
+        f"Classes for {titles.en} are held at a nearby training centre - check availability in your district.",
+        f"{titles.hi} की कक्षाएँ पास के ट्रेनिंग सेंटर में होती हैं - अपने ज़िले में उपलब्धता पता कर लें।",
+    )
+
+
+def note_blended(titles: Bi) -> Bi:
+    return Bi(
+        f"Part of {titles.en} is taught at a training centre - check availability in your district.",
+        f"{titles.hi} का कुछ हिस्सा ट्रेनिंग सेंटर में पढ़ाया जाता है - अपने ज़िले में उपलब्धता पता कर लें।",
+    )
+
+
 NOTE_ALL_FREE = Bi("Every course on your path is free.", "आपके रास्ते के सभी कोर्स मुफ़्त हैं।")
 NOTE_HINDI = Bi("Where possible, we picked courses taught in Hindi.", "जहाँ हो सका, हमने हिन्दी में पढ़ाए जाने वाले कोर्स चुने हैं।")
 NOTE_STRETCH = Bi(

@@ -43,6 +43,7 @@ from .common import (
 LANGS = {"en", "hi"}
 DEVICES = {"phone", "computer"}
 RECOGNITION = {"government", "industry", "university", "completion"}
+MODES = {"online", "in_person", "blended"}
 COURSE_ID_MAX = 191
 
 
@@ -87,6 +88,10 @@ def parse_course(raw: Any, default_source: str) -> ParsedCourse:
     if device is not None and device not in DEVICES:
         warnings.append(f"unknown device {device!r} -> null")
         device = None
+    mode = raw.get("mode")
+    if mode is not None and mode not in MODES:
+        warnings.append(f"unknown mode {mode!r} -> null (treated as online)")
+        mode = None
     recognition = raw.get("recognition")
     if recognition is not None and recognition not in RECOGNITION:
         warnings.append(f"unknown recognition {recognition!r} -> null")
@@ -120,6 +125,7 @@ def parse_course(raw: Any, default_source: str) -> ParsedCourse:
         total_hours=total_hours,
         languages=languages,
         device=device,
+        mode=mode,
         credential_en=cr_en, credential_hi=cr_hi,
         recognition=recognition,
         free_alternative_id=None,  # set after reference validation

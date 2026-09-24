@@ -362,7 +362,8 @@ class FirecrawlAdapter(CourseAdapter):
             return []
         url = meta.get("sourceURL") or meta.get("url") or raw.url
         domain = meta_q.get("domain") or _domain_of(url)
-        return self.build_many(raw, [info], lambda j: self._fields(j, url, domain))
+        recs = self.build_many(raw, [info], lambda j: self._fields(j, url, domain))
+        return [r.model_copy(update={"search_term": meta_q.get("term")}) for r in recs]
 
     def _fields(self, j: dict, url: str, domain: str) -> CourseFields | None:
         title = j.get("title")

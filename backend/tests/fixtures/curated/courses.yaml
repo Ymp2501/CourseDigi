@@ -70,6 +70,7 @@ courses:
     prerequisites: [excel_free_en]
     skills: [excel_advanced]
     level: 2
+    mode: teleport   # invalid -> null (online) + warning
   - id: english_hi_phone
     title: {en: "Spoken English from Hindi", hi: "हिन्दी से अंग्रेज़ी बोलना"}
     provider: "Example Hindi"
@@ -132,6 +133,7 @@ courses:
     skills: [tally_gst]
     free_alternative_id: tally_free_yt
     level: 2
+    mode: in_person
   - id: nishtha_teaching
     title: {en: "NISHTHA primary teaching", hi: "निष्ठा प्राथमिक शिक्षण"}
     provider: "DIKSHA"
