@@ -371,4 +371,4 @@ tagging:
     customer_support: [customer_support_executive, customer_support, bpo_associate]
 
 demand:
-  window_days: null             # null = all canonical postings; e.g. 60 = last 60 days only
+  window_days: 90               # null = all canonical postings; e.g. 60 = last 60 days only

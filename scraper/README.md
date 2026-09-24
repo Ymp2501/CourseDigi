@@ -51,7 +51,7 @@ Logs are JSON lines on stderr. Command results are printed to stdout.
 | `coursedigi-scraper stats` | Counts by source, city, role family and language, field coverage, duplicate rate, and the status of each source in the last run. |
 | `coursedigi-scraper export` | Writes canonical postings to `data/exports/postings.csv` and `.parquet`, **and** the CONTRACT.md files `exports/skill_demand.csv`, `exports/role_demand.csv`, `exports/role_coverage.csv`, `exports/courses.jsonl` (`--no-contract` to skip them). |
 | `coursedigi-scraper import-raw` | Stores a saved response file as a raw response, for offline work. |
-| `coursedigi-scraper import-firecrawl-seed [DIR]` | Stores Firecrawl / web-search job seed files (default `seed/firecrawl_jobs/`) as raw responses of source `firecrawl_jobs`. Idempotent. See "Firecrawl job collection". |
+| `coursedigi-scraper import-firecrawl-seed [DIR ...]` | Stores Firecrawl / web-search job seed files as raw responses (default: `seed/firecrawl_jobs/` **and** `seed/parallel_jobs/`; dirs or glob patterns accepted). Parallel files with an `extracted` block become source `parallel_jobs`, the rest `firecrawl_jobs`. Portal counts go to the `portal_counts` table. Idempotent. See "Firecrawl job collection". |
 | `coursedigi-scraper tag` | Tags postings and courses with skill ids and assigns a role to each posting. Rebuilds the tag tables, so it is safe to re-run. |
 | `coursedigi-scraper courses sources` | Lists course adapters, enabled/opt-in status, missing credentials, and how fragile each one is. |
 | `coursedigi-scraper courses collect` | Fetches enabled course sources into `course_raw_responses` (`--source`, `--limit`, `--dry-run`). |
@@ -120,8 +120,9 @@ normal `parse → dedupe → tag → export` flow and produce `exports/skill_dem
 ### 1. Import seed files (no API key needed here)
 
 ```bash
-coursedigi-scraper import-firecrawl-seed                 # default dir: seed/firecrawl_jobs/ (next to config.yaml)
-coursedigi-scraper import-firecrawl-seed path/to/dir     # or another directory (searched recursively for *.json)
+coursedigi-scraper import-firecrawl-seed                 # default: seed/firecrawl_jobs/ + seed/parallel_jobs/ (next to config.yaml)
+coursedigi-scraper import-firecrawl-seed path/to/dir     # or other directories (searched recursively for *.json)
+coursedigi-scraper import-firecrawl-seed 'seed/*_jobs'   # glob patterns work too (quote them)
 coursedigi-scraper parse && coursedigi-scraper tag && coursedigi-scraper export
 ```
 
@@ -145,6 +146,17 @@ One JSON file per tool call:
   matches the board's job-ad pattern (`/job-listings-`, `/viewjob`, `/job/` ...), or the title reads
   "<title> - <company>" / "<title> at <company>". Listing-style titles ("250+ Telecaller Vacancies in Lucknow") are
   always ignored. Turn this off with `sources.firecrawl_jobs.parse_search_hits: false`.
+* `parallel_web_search` **with an `extracted` block** (`seed/parallel_jobs/`, see its MANIFEST.md): stored as source
+  **`parallel_jobs`** (import-only adapter, `sources.parallel_jobs`, never fetches). `extracted.postings` are job cards
+  the collector copied from the search excerpts, with the same keys as Firecrawl cards. They become real postings
+  through the same mapping as below. `job_url` is `<listing url>#<n>` and is kept as `source_url`, but the id is
+  `<domain>:h:<hash(title, company, location, salary, experience)>`, so a card repeated on a page, or copied
+  from the same page by two searches, is one posting. `extracted.portal_counts` (the portal's own "N jobs"
+  headline) is stored in the `portal_counts` table and exported to `exports/portal_counts.csv`
+  (`city_id,role_id,domain,count,text,fetched_at`). It is **not** used in the demand CSVs yet and is kept as a
+  future signal.
+* Role coverage: a seed counts toward `role_coverage.csv` `sampled=1` when its call succeeded. For a Parallel file with
+  `extracted` that means "returned a results list", even if it produced 0 postings for the role.
 
 Posting mapping (same rules as every other source, via `make_posting`):
 
@@ -590,12 +602,14 @@ coursedigi_scraper/
   logging_setup.py JSON logging
   sources/        one module per source + base interface + registry
                   (firecrawl_jobs.py = paid-API job-board listings, opt-in)
-  firecrawl_seed.py  import-firecrawl-seed (coursedigi.firecrawl_jobs.v1 files -> raw_responses)
+  firecrawl_seed.py  import-firecrawl-seed (coursedigi.firecrawl_jobs.v1 files -> raw_responses, portal_counts)
+                  (sources/parallel_jobs.py = import-only parser for Parallel seed files)
   courses/        course sources: models, base interface, normalise, extract (JSON-LD /
                   embedded JSON / CSS cards), microsoft_learn, india_portals, industry_portals,
                   coursera / edx / udemy (opt-in), firecrawl (paid API), registry, pipeline
   tagging.py      skill tagger + role assignment
   contract_exports.py  skill_demand.csv / role_demand.csv / role_coverage.csv / courses.jsonl
 seed/firecrawl_jobs/  seed files for import-firecrawl-seed (filled by a separate collector)
-tests/            pytest suite and fixtures (fixtures/courses, fixtures/taxonomy, fixtures/reference, fixtures/firecrawl_jobs)
+seed/parallel_jobs/   Parallel web-search seed files with hand-copied `extracted` cards (see its MANIFEST.md)
+tests/            pytest suite and fixtures (fixtures/courses, fixtures/taxonomy, fixtures/reference, fixtures/firecrawl_jobs, fixtures/parallel_jobs)
 ```

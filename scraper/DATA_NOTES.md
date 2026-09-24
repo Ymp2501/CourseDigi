@@ -274,8 +274,8 @@ still appear in free text if a card shows them. The seed files on disk are store
   ads, because that is what was scraped, not because telecalling dominates Lucknow.
 * **The keyword × city choice decides the role mix.** `role_demand.csv` from this source tells you what was looked
   for as much as what exists. Compare roles only within the same collection plan. `role_coverage.csv` records
-  which roles were searched in each city. In the 2026-09-24 export Jaipur has 38 of 75 roles sampled and Lucknow
-  31 of 75, because Firecrawl credits ran out: most trade, healthcare and agriculture roles were never searched
+  which roles were searched in each city. With the Firecrawl seed alone, Jaipur had 38 of 75 roles sampled and
+  Lucknow 31 of 75 (after the Parallel top-up below: **Jaipur 63/75, Lucknow 56/75**), because Firecrawl credits ran out: most trade, healthcare and agriculture roles were never searched
   (0064–0066 were never executed; 0005, 0012, 0033, 0039, 0040, 0043, 0055 and 0056 failed or came back blank,
   and don't count). A role that is missing from `role_demand.csv` but has `sampled=0` is **unknown**, not zero.
   A few roles were searched and still got 0 postings (Jaipur `manual_tester`; Lucknow `primary_teacher`,
@@ -294,4 +294,77 @@ still appear in free text if a card shows them. The seed files on disk are store
   no location is assigned the page's city.
 * **Duplicates.** The same ad often appears on several boards or pages. `dedupe` links near-duplicates with the same
   description, but cross-board reposts with different snippets can survive, which inflates counts slightly.
+
+# Parallel web-search job data (`source = parallel_jobs`)
+
+Added 2026-09-24, after Firecrawl credits ran out (HTTP 402). Details and the per-file list are in
+`seed/parallel_jobs/MANIFEST.md`.
+
+## Method
+
+* **Tool:** Parallel Search MCP `web_search` (free tier), one call per role x city for roles that had `sampled=0`,
+  with 3 queries per call (English keyword, Hindi/Hinglish or portal-hinted variant, "vacancy <city> salary"). Calls were
+  paced and backed off on rate limits (60 s, then 120 s). The run stopped after 3 consecutive rate-limit errors.
+  Result: 52 calls, 39 successful (1 accidental duplicate), 13 rate-limited, **38 seed files**.
+* **What a result is:** a search-index entry for a job-board page (mostly listing pages on myworkapp.in, apna.co,
+  Indeed, SimplyHired, Quikr, Glassdoor, WorkIndia, Naukri, jobhai) with `excerpts` of that page's text. We never
+  fetch the pages ourselves.
+* **Extraction:** the collector read the excerpts and copied the job cards into `extracted.postings`
+  (literal values only, one per card, target city only, repeats and obvious spam skipped, no personal names, phones
+  or e-mails, private-person "companies" written as `[individual]`). `import-firecrawl-seed` stores those files as
+  source `parallel_jobs`, and `parse` turns the cards into postings with the same normalisation as Firecrawl cards
+  (`sources/parallel_jobs.py`). Parallel files without `extracted` keep the old weak-hit behaviour under
+  `firecrawl_jobs`.
+* **Coverage rule:** a successful call (`results` list returned, no error) marks that role x city `sampled=1` in
+  `role_coverage.csv` even when it produced 0 postings for the role. Rate-limited calls do not count.
+* **Portal counts:** the portal's own headline for that role and city ("39 live tailor jobs in Lucknow") goes to the
+  `portal_counts` table and `exports/portal_counts.csv`. It is **not** used in `role_demand.csv` / `skill_demand.csv`.
+  It is kept as a possible future signal, and would need per-portal normalisation first: portals count differently,
+  pad city pages with other cities (apna's "Jaipur AC technician" page leads with New Delhi cards), overlap each
+  other, and include expired or duplicate ads.
+
+## Result (2026-09-24 rebuild: Firecrawl seed + Parallel seed)
+
+* 450 cards copied (Jaipur 279, Lucknow 171). They give 412 postings (253 / 159) and 405 canonical after dedupe. 248
+  of these get a roles.yaml role.
+* All sources together: 944 canonical postings, of which 657 are counted in `role_demand.csv` (Jaipur 376, was 225;
+  Lucknow 281, was 184). The demand window now starts on 2026-03-01 because some Quikr cards are dated March-April 2026.
+* `role_coverage.csv`: **Jaipur 63/75 sampled (was 38), Lucknow 56/75 (was 31)**. Still never searched: Jaipur
+  `four_wheeler_technician, ev_technician, construction_worker_skilled, autocad_draughtsman, mobile_repair_technician,
+  telecom_tower_technician, digital_marketing_executive, junior_web_developer, junior_data_analyst, agri_input_sales,
+  dairy_farm_supervisor, cctv_technician`. Lucknow `network_support, automation_tester, home_tutor, teaching_assistant,
+  fnb_steward, fitter, four_wheeler_technician, ev_technician, construction_worker_skilled, site_supervisor,
+  autocad_draughtsman, mobile_repair_technician, fibre_technician, telecom_tower_technician, hair_stylist, video_editor,
+  junior_software_developer, junior_data_analyst, agri_input_sales` (a few of them are `sampled=1` only through
+  condition (b), because postings found for other searches were tagged with them).
+* Searched but 0 postings for the role: `bank_bc_agent`, `home_health_aide`, `forklift_operator` and
+  `sewing_machine_operator` in both cities, Jaipur `electronics_repair_technician`, Lucknow `preschool_teacher`
+  (its cards were tagged `primary_teacher`). Online boards barely list these jobs, which says little about real demand.
+
+## Biases specific to this source
+
+* **Search-index excerpts are not full listings.** An excerpt holds the first few (3-20) cards of a page, is often
+  cut mid-card, and can be days to months old (the index's copy, not the live page). Per-role numbers are small
+  **samples** of what the index happened to surface, not counts of open jobs.
+* **One aggregator dominates:** myworkapp.in supplies 45% of the cards, and its category and locality pages repeat
+  the same small shops (e.g. "Royal Discount Master" appears on the eye-wear, clothes and retail pages). Identical cards
+  collapse to one posting, but the shop mix reflects MyWork's catalogue.
+* **Cards come from pages about other roles too:** a "tailor" search returns MyWork "eye wear jobs" pages with
+  shop-assistant cards. They are kept and tagged by title, so a search for role X also adds postings for roles Y and Z.
+* **Hand extraction:** a person or model copied the cards. Errors in splitting title, company and locality are
+  possible when the excerpt runs cards together (apna "Tailor House of Ginija Chandralok" was kept only as a snippet).
+  Salaries are copied verbatim. Gig-delivery "₹35k-1L" figures are earning claims, not wages.
+* **Spam filtering is judgement:** "ground staff 35k-65k", "WFH packing", clickbait delivery ads, bulk "5000+ guards" ads
+  and the myworkapp *company* pages that list implausible roles (for example "Cab Driver" at a bank for over ₹1 lakh a
+  month) were skipped. Borderline ads were kept.
+* **ToS:** the excerpts come from job boards whose terms restrict automated collection. The same rules as for
+  Firecrawl data apply: aggregate use only, and do not republish individual postings.
+
+## PII
+
+Every text value of the stored tool response has e-mails and phone numbers replaced with `[redacted]`. Phone-like
+numbers inside URLs become `phone-redacted`, and "Contact person - <name>" is redacted. The importer scrubs again
+(`redact_pii_json`), and so does the parser (`scrub_pii`). A scan of `seed/` and `exports/` for e-mail addresses and
+10-digit Indian mobile numbers finds nothing. `tests/test_parallel_jobs.py` asserts that postings, raws and
+`portal_counts.csv` stay PII-free.
 

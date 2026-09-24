@@ -25,6 +25,22 @@
   "roadmap": {
     "roles": [
       {
+        "roleId": "hardware_technician",
+        "title": {
+          "hi": "कंप्यूटर और लैपटॉप रिपेयर टेक्नीशियन",
+          "en": "Computer & laptop repair technician"
+        },
+        "reason": {
+          "hi": "कंप्यूटर की दुकानें और सर्विस सेंटर PC, लैपटॉप और प्रिंटर जोड़ने और ठीक करने वाले टेक्नीशियन रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। इसमें आपकी इंजीनियरिंग की पढ़ाई काम आएगी। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
+          "en": "Computer shops and service centres hire technicians to assemble and repair PCs, laptops and printers. You already have 1 of the 4 skills it needs. It uses your engineering degree. Matches your interest in computers."
+        },
+        "demand": {
+          "hi": "जयपुर: 10, लखनऊ: 1 - पिछले 90 दिनों में नौकरियाँ",
+          "en": "Jaipur: 10, Lucknow: 1 job posts in the last 90 days"
+        },
+        "fit": "good"
+      },
+      {
         "roleId": "it_helpdesk",
         "title": {
           "hi": "आईटी सपोर्ट / हेल्पडेस्क एग्ज़ीक्यूटिव",
@@ -35,8 +51,8 @@
           "en": "Offices, hospitals and colleges need people who fix computer, printer and internet problems. You already have 1 of the 5 skills it needs. It uses your engineering degree. Matches your interest in computers."
         },
         "demand": {
-          "hi": "जयपुर: 9, लखनऊ: 1 - पिछले 60 दिनों में नौकरियाँ",
-          "en": "Jaipur: 9, Lucknow: 1 job posts in the last 60 days"
+          "hi": "जयपुर: 9, लखनऊ: 1 - पिछले 90 दिनों में नौकरियाँ",
+          "en": "Jaipur: 9, Lucknow: 1 job posts in the last 90 days"
         },
         "fit": "good"
       },
@@ -51,24 +67,8 @@
           "en": "Companies need back-office staff to maintain records, prepare documents and coordinate by email. You already have 2 of the 5 skills it needs. Matches your interest in computers."
         },
         "demand": {
-          "hi": "जयपुर: 21, लखनऊ: 12 - पिछले 60 दिनों में नौकरियाँ",
-          "en": "Jaipur: 21, Lucknow: 12 job posts in the last 60 days"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "hardware_technician",
-        "title": {
-          "hi": "कंप्यूटर और लैपटॉप रिपेयर टेक्नीशियन",
-          "en": "Computer & laptop repair technician"
-        },
-        "reason": {
-          "hi": "कंप्यूटर की दुकानें और सर्विस सेंटर PC, लैपटॉप और प्रिंटर जोड़ने और ठीक करने वाले टेक्नीशियन रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। इसमें आपकी इंजीनियरिंग की पढ़ाई काम आएगी। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
-          "en": "Computer shops and service centres hire technicians to assemble and repair PCs, laptops and printers. You already have 1 of the 4 skills it needs. It uses your engineering degree. Matches your interest in computers."
-        },
-        "demand": {
-          "hi": "जयपुर और लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
-          "en": "Jaipur and Lucknow: we haven't collected job posts for this role yet"
+          "hi": "जयपुर: 26, लखनऊ: 15 - पिछले 90 दिनों में नौकरियाँ",
+          "en": "Jaipur: 26, Lucknow: 15 job posts in the last 90 days"
         },
         "fit": "good"
       },
@@ -83,8 +83,8 @@
           "en": "IT services firms hire engineering and computer graduates as trainees in Java/Python. You will learn all 5 skills it needs on this path. It uses your engineering degree. Matches your interest in computers."
         },
         "demand": {
-          "hi": "जयपुर: पिछले 60 दिनों में सिर्फ़ 5 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Jaipur: only 5 job posts in the last 60 days - not enough data to be sure"
+          "hi": "जयपुर: पिछले 90 दिनों में सिर्फ़ 5 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+          "en": "Jaipur: only 5 job posts in the last 90 days - not enough data to be sure"
         },
         "fit": "good"
       },
@@ -105,6 +105,22 @@
         "fit": "good"
       },
       {
+        "roleId": "manual_tester",
+        "title": {
+          "hi": "मैनुअल सॉफ़्टवेयर टेस्टर (QA ट्रेनी)",
+          "en": "Manual software tester (QA trainee)"
+        },
+        "reason": {
+          "hi": "सॉफ़्टवेयर कंपनियाँ फ़्रेशर्स को ऐप/वेबसाइट टेस्ट करने, टेस्ट केस लिखने और बग रिपोर्ट करने के लिए रखती हैं। इसके लिए ज़रूरी 4 में से 2 हुनर आपके पास पहले से हैं। इसमें आपकी इंजीनियरिंग की पढ़ाई काम आएगी। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
+          "en": "Software companies hire freshers to test apps and websites, write test cases and report bugs. You already have 2 of the 4 skills it needs. It uses your engineering degree. Matches your interest in computers."
+        },
+        "demand": {
+          "hi": "जयपुर और लखनऊ: पिछले 90 दिनों में सिर्फ़ 1 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+          "en": "Jaipur and Lucknow: only 1 job post in the last 90 days - not enough data to be sure"
+        },
+        "fit": "good"
+      },
+      {
         "roleId": "hr_recruiter",
         "title": {
           "hi": "HR रिक्रूटर / HR एग्ज़ीक्यूटिव (फ़्रेशर)",
@@ -115,45 +131,29 @@
           "en": "Placement agencies and companies hire graduates to source, screen and schedule job candidates. You already have 1 of the 4 skills it needs. Matches your interest in computers."
         },
         "demand": {
-          "hi": "जयपुर: 4, लखनऊ: 11 - पिछले 60 दिनों में नौकरियाँ",
-          "en": "Jaipur: 4, Lucknow: 11 job posts in the last 60 days"
+          "hi": "जयपुर: 6, लखनऊ: 11 - पिछले 90 दिनों में नौकरियाँ",
+          "en": "Jaipur: 6, Lucknow: 11 job posts in the last 90 days"
         },
         "fit": "good"
       },
       {
-        "roleId": "medical_records_assistant",
+        "roleId": "network_support",
         "title": {
-          "hi": "मेडिकल रिकॉर्ड / कोडिंग ट्रेनी",
-          "en": "Medical records / coding trainee"
+          "hi": "नेटवर्क सपोर्ट टेक्नीशियन (L1)",
+          "en": "Network support technician (L1)"
         },
         "reason": {
-          "hi": "अस्पताल और हेल्थकेयर BPO लाइफ़-साइंस ग्रेजुएट्स को रिकॉर्ड और डायग्नोसिस की कोडिंग के लिए रखते हैं। इसके लिए ज़रूरी 4 में से 2 हुनर आपके पास पहले से हैं। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
-          "en": "Hospitals and healthcare BPOs hire life-science graduates to maintain records and code diagnoses. You already have 2 of the 4 skills it needs. Matches your interest in computers."
+          "hi": "इंटरनेट कंपनियों और IT फ़र्मों को ऑफ़िस नेटवर्क, राउटर और वाई-फ़ाई लगाने-ठीक करने वाले चाहिए। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी इंजीनियरिंग की पढ़ाई काम आएगी। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
+          "en": "ISPs and IT firms need people to set up and fix office networks, routers and Wi-Fi. You will learn all 4 skills it needs on this path. It uses your engineering degree. Matches your interest in computers."
         },
         "demand": {
-          "hi": "जयपुर और लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
-          "en": "Jaipur and Lucknow: we haven't collected job posts for this role yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "data_entry_operator",
-        "title": {
-          "hi": "डाटा एंट्री ऑपरेटर",
-          "en": "Data entry operator"
-        },
-        "reason": {
-          "hi": "शहर के लगभग हर ऑफ़िस, अस्पताल और दुकान को कंप्यूटर में सही-सही रिकॉर्ड चढ़ाने वाले लोग चाहिए। इसके लिए ज़रूरी 4 में से 3 हुनर आपके पास पहले से हैं। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
-          "en": "Almost every office, hospital and shop in the city needs people to type records into computers accurately. You already have 3 of the 4 skills it needs. Matches your interest in computers."
-        },
-        "demand": {
-          "hi": "जयपुर: 16, लखनऊ: 8 - पिछले 60 दिनों में नौकरियाँ",
-          "en": "Jaipur: 16, Lucknow: 8 job posts in the last 60 days"
+          "hi": "जयपुर: पिछले 90 दिनों में सिर्फ़ 3 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+          "en": "Jaipur: only 3 job posts in the last 90 days - not enough data to be sure"
         },
         "fit": "good"
       }
     ],
-    "selectedRoleId": "it_helpdesk",
+    "selectedRoleId": "hardware_technician",
     "gap": {
       "have": [
         {
@@ -180,24 +180,10 @@
           }
         },
         {
-          "id": "networking_basics",
+          "id": "electronics_basics",
           "name": {
-            "hi": "नेटवर्किंग की बुनियादी बातें (LAN, IP, राउटर)",
-            "en": "Computer networking basics (LAN, IP, router)"
-          }
-        },
-        {
-          "id": "workplace_communication",
-          "name": {
-            "hi": "काम पर साफ़ और विनम्र बातचीत",
-            "en": "Talking clearly and politely at work"
-          }
-        },
-        {
-          "id": "customer_handling",
-          "name": {
-            "hi": "ग्राहकों से बात करना और मदद करना",
-            "en": "Talking to and helping customers"
+            "hi": "इलेक्ट्रॉनिक्स की बुनियादी बातें (पुर्ज़े, मल्टीमीटर)",
+            "en": "Electronics basics (components, multimeter)"
           }
         }
       ]
@@ -205,64 +191,35 @@
     "steps": [
       {
         "course": {
-          "id": "web_sidh_customer_care_exec_domestic_voice",
+          "id": "web_alison_understanding_basic_electricity",
           "title": {
-            "hi": "कस्टमर केयर एग्ज़ीक्यूटिव - घरेलू - वॉइस",
-            "en": "Customer Care Executive - Domestic - Voice"
+            "hi": "बिजली की बुनियादी समझ",
+            "en": "Understanding Basic Electricity"
           },
-          "provider": "Skill India Digital Hub (NASSCOM)",
-          "url": "https://www.skillindiadigital.gov.in/courses/detail/97abc865-14d4-4387-8471-ec506d4fc41c",
+          "provider": "Alison (publisher: One Education)",
+          "url": "https://alison.com/course/understanding-basic-electricity",
           "costInr": 0,
-          "totalHours": 1,
+          "totalHours": 2.2,
           "languages": [
             "en"
           ],
           "device": "phone",
           "credential": {
-            "hi": "भागीदारी प्रमाणपत्र (स्किल इंडिया डिजिटल हब)",
-            "en": "Certificate of Participation (Skill India Digital Hub)"
+            "hi": "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स; डाउनलोड पेड)",
+            "en": "Alison certificate (CPD-accredited course; paid download)"
           },
-          "recognition": "government",
+          "recognition": "completion",
           "prerequisites": [],
           "skills": [
-            "customer_handling",
-            "workplace_communication"
+            "electrical_safety",
+            "electronics_basics"
           ],
           "costNote": {
-            "hi": "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)",
-            "en": "Free on Skill India Digital Hub (free registration)"
+            "hi": "एलिसन पर सीखना मुफ़्त (विज्ञापन के साथ); सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)",
+            "en": "Free to learn on Alison (ad-supported); certificate/diploma download is paid (price varies)"
           }
         },
         "weeks": 1,
-        "after": []
-      },
-      {
-        "course": {
-          "id": "cisco_networking_basics",
-          "title": {
-            "hi": "नेटवर्किंग की बुनियादी बातें",
-            "en": "Networking Basics"
-          },
-          "provider": "Cisco Networking Academy",
-          "url": "https://www.netacad.com/courses/networking-basics",
-          "costInr": 0,
-          "totalHours": 22,
-          "languages": [
-            "en"
-          ],
-          "device": "computer",
-          "credential": {
-            "hi": "कंपनी का सर्टिफ़िकेट / डिजिटल बैज",
-            "en": "Company certificate / digital badge"
-          },
-          "recognition": "industry",
-          "prerequisites": [],
-          "skills": [
-            "broadband_installation",
-            "networking_basics"
-          ]
-        },
-        "weeks": 2,
         "after": []
       },
       {
@@ -330,7 +287,7 @@
         "after": []
       }
     ],
-    "totalWeeks": 6,
+    "totalWeeks": 4,
     "totalCostInr": 0,
     "weeklyHours": 20,
     "notes": [

@@ -42,6 +42,8 @@ def cfg() -> AppConfig:
     c.http.min_delay_seconds = c.http.max_delay_seconds = 0.0
     c.http.per_host_delay = {}
     c.http.backoff_base_seconds = 0.01
+    # Fixture postings span months; tests that need a window set it explicitly.
+    c.demand.window_days = None
     return c
 
 

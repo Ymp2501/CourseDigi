@@ -7,9 +7,9 @@
     "courses_curated  read=222 loaded=222 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=214  <- /home/user/CourseDigi/shared/curated/courses.yaml",
     "courses_curated  read=199 loaded=199 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=162  <- /home/user/CourseDigi/shared/curated/courses_web.yaml",
     "courses_scraped  read=0 loaded=0 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=0  <- /home/user/CourseDigi/scraper/exports/courses.jsonl",
-    "skill_demand     read=318 loaded=318 skipped=0 warnings=0, pruned=0  <- /home/user/CourseDigi/scraper/exports/skill_demand.csv",
-    "role_demand      read=65 loaded=65 skipped=0 warnings=0, pruned=0  <- /home/user/CourseDigi/scraper/exports/role_demand.csv",
-    "role_coverage    read=150 loaded=150 skipped=0 warnings=0, pruned=0, sampled=69  <- /home/user/CourseDigi/scraper/exports/role_coverage.csv"
+    "skill_demand     read=414 loaded=414 skipped=0 warnings=0, pruned=0  <- /home/user/CourseDigi/scraper/exports/skill_demand.csv",
+    "role_demand      read=104 loaded=104 skipped=0 warnings=0, pruned=0  <- /home/user/CourseDigi/scraper/exports/role_demand.csv",
+    "role_coverage    read=150 loaded=150 skipped=0 warnings=0, pruned=0, sampled=119  <- /home/user/CourseDigi/scraper/exports/role_coverage.csv"
   ],
   "personas": {
     "class12_hindi_phone_lucknow": {
@@ -18,10 +18,10 @@
         "home_tutor",
         "fnb_steward",
         "social_media_executive",
-        "plumber",
-        "commis_cook",
-        "welder",
         "solar_technician",
+        "plumber",
+        "welder",
+        "housekeeping_attendant",
         "telecaller",
         "retail_sales_associate",
         "hair_stylist"
@@ -31,7 +31,6 @@
       "totalWeeks": 6,
       "totalCostInr": 0,
       "notes": [
-        "We haven't collected job posts for \"Tailor (boutique / self-employed)\" in Lucknow yet, so its place in the list doesn't use local job numbers.",
         "Classes for Usha Silai School – tailoring training (community schools) are held at a nearby training centre, usually full-time (about 25 hours a week) - check availability in your district.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
@@ -45,8 +44,8 @@
         "ev_technician",
         "field_sales_executive",
         "four_wheeler_technician",
-        "commis_cook",
-        "construction_worker_skilled",
+        "housekeeping_attendant",
+        "warehouse_associate",
         "tour_guide_facilitator",
         "site_supervisor"
       ],
@@ -62,10 +61,10 @@
       "roles": [
         "back_office_executive",
         "accounts_assistant",
-        "loan_sales_officer",
-        "bank_bc_agent",
         "digital_marketing_executive",
         "mis_executive",
+        "loan_sales_officer",
+        "bank_bc_agent",
         "data_entry_operator",
         "hr_recruiter"
       ],
@@ -86,12 +85,12 @@
         "preschool_teacher",
         "field_sales_executive",
         "electrician",
-        "warehouse_associate",
-        "plumber",
+        "tailor",
+        "solar_technician",
         "telecom_tower_technician",
         "telecaller",
         "security_guard",
-        "loan_sales_officer"
+        "construction_worker_skilled"
       ],
       "selectedRoleId": "primary_teacher",
       "steps": 2,
@@ -105,18 +104,18 @@
     },
     "engineering_grad_anywhere": {
       "roles": [
+        "hardware_technician",
         "it_helpdesk",
         "back_office_executive",
-        "hardware_technician",
         "junior_software_developer",
         "junior_data_analyst",
+        "manual_tester",
         "hr_recruiter",
-        "medical_records_assistant",
-        "data_entry_operator"
+        "network_support"
       ],
-      "selectedRoleId": "it_helpdesk",
-      "steps": 4,
-      "totalWeeks": 6,
+      "selectedRoleId": "hardware_technician",
+      "steps": 3,
+      "totalWeeks": 4,
       "totalCostInr": 0,
       "notes": [
         "You are willing to move, so job numbers include Lucknow.",
@@ -130,10 +129,10 @@
         "home_tutor",
         "fnb_steward",
         "social_media_executive",
-        "plumber",
-        "commis_cook",
-        "welder",
         "solar_technician",
+        "plumber",
+        "welder",
+        "housekeeping_attendant",
         "telecaller",
         "retail_sales_associate",
         "hair_stylist"
@@ -143,7 +142,6 @@
       "totalWeeks": 6,
       "totalCostInr": 0,
       "notes": [
-        "We haven't collected job posts for \"Tailor (boutique / self-employed)\" in Lucknow yet, so its place in the list doesn't use local job numbers.",
         "You are willing to move, so job numbers include Lucknow.",
         "Classes for Usha Silai School – tailoring training (community schools) are held at a nearby training centre, usually full-time (about 25 hours a week) - check availability in your district.",
         "Every course on your path is free.",
@@ -154,12 +152,12 @@
       "roles": [
         "fitter",
         "cnc_operator",
-        "quality_inspector",
         "production_operator",
+        "quality_inspector",
         "bpo_voice_domestic",
         "field_sales_executive",
         "delivery_executive",
-        "data_entry_operator"
+        "electrician"
       ],
       "selectedRoleId": "fitter",
       "steps": 2,
