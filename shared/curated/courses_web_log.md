@@ -374,3 +374,111 @@ Other curated records checked by scraping (no web record added):
 | 289 | firecrawl_scrape | https://www.mygreatlearning.com/academy/learn-for-free/courses/front-end-development-html (json) | 2026-09-24 | ok |
 | 290 | firecrawl_scrape | https://www.udemy.com/course/software-manual-testing-full-course-in-hindi-urdu/ (json) | 2026-09-24 | ok (price not rendered) |
 | 291 | firecrawl_scrape | https://www.coursera.org/learn/customer-service-fundamentals (json) | 2026-09-24 | ok (used only to check curated record coursera_customer_service_fundamentals; no new record) |
+
+## Fill-in pass for non-recommendable courses (2026-09-24)
+Goal: fill `cost_inr`, `total_hours`, `languages`, `device` for the 98 curated records that were not recommendable. Only `proxy: basic` was used (no stealth/actions/profiles/logins, no crawl/map); `location: IN` selected the Indian storefront on Udemy/edX/SIDH. 81 Firecrawl calls in total (Udemy: 37 page reads). No domain returned 403/captcha; learning.tsscindia.com failed to load (logged, not retried).
+
+**Result:** recommendable courses 323 -> 377 of 421 (Udemy 1 -> 36 of 36). `validate.py` ends with "OK: no errors".
+
+**Rules applied**
+- Udemy: `cost_inr` = the original/list (strikethrough) INR price, not the sale price; `cost_note` records both. Paid records without them got an honest bilingual `why_paid` and, where a free course with overlapping skills exists, a `free_alternative_id` (null for the two AutoCAD courses: no free AutoCAD course in the catalogue).
+- Price surprises: 4 Udemy courses are now **free** - `web_udemy_canva_graphic_design_hindi`, `web_udemy_canva_beginners_hindi`, `web_udemy_power_bi_hindi_part1`, `web_udemy_basic_computer_course_hindi` (cost 0; their free_alternative_id/why_paid cleared). Their `credential` still says "Udemy certificate of completion"; Udemy normally gives no certificate for free courses - re-check. List prices range from ₹799 to ₹3,959 while sale prices were ₹449-₹629.
+- IGNOU: full-programme fee from each programme page (CPHA ₹7,500, CCITSK ₹5,900, CIT ₹6,200, CNCC ₹2,600, CHHA ₹6,000; exam fee extra for CNCC/CHHA). Hours = credits x 30 (IGNOU: "one credit is equal to 30 hours of learners' study time"). CIT medium corrected to English only (page says "Medium of Instruction: English").
+- MSME TC Rohtak CNC turning: ₹25,000, 780 h (corrected from 200 h); no tuition fee for SC/ST.
+- SIDH: telecom electrician (hi) ₹199, mobile repairing (en) ₹199, web design (hi) free.
+- Coursera hours: weeks x hours/week as shown (20 h each for the three /learn courses); Meta SMM = sum of listed course hours (82 h). Note: the ASU lesson-design page FAQ says materials may need the paid Certificate experience/free trial - its existing `cost_inr: 0` should be re-checked.
+- edX: both show an audit option -> cost 0; hours use the upper end of the weekly range (ACCA 5x8 = 40 h, Dartmouth 4x5 = 20 h); device phone (official app, no software practice).
+- Device: FutureLearn -> phone (help centre: works at all browser widths incl. mobile); 3 Microsoft Learn reading modules -> phone by rule; IGNOU CNCC/CHHA -> phone (official IGNOU e-Content app; CHHA practicals in person); IGNOU CCITSK -> computer (IT skills practice).
+
+**Still not recommendable (44) and why**
+- Great Learning (11) and Simplilearn SkillUp (11): pages do not state the teaching language (re-checked a full GL page and a Simplilearn page); `web_simplilearn_business_analytics_excel` also has no hours.
+- SWAYAM/NIOS (6): preview pages render only the Course Information tab; duration/language/fees sit behind a tab click (actions not allowed).
+- HubSpot (3), Cisco NetAcad Digital Awareness/Safety (2), IBM SkillsBuild (2): no official learning app and the pages do not mention mobile access -> device unknown.
+- Wadhwani 21st Century Employability: no official page with hours/languages.
+- Cost unknown: ISTQB (only an unofficial fee source, ~₹6,844 incl. GST, not used), Red Cross first aid (no fee published; varies by branch), NIELIT online solar (URL now redirects to an error page), MSME TC metrology (page 404), TSSC portal (site failed to load), ATDC sewing operator (fee "as per the Common Norms notification"; learner cost not stated), PSARA guard training (fees vary, no single provider), PMGDISHA (main phase ended), Cisco IT Essentials (fee set by each partner institute).
+
+### Call log (this pass)
+
+| # | tool | query / url | date | result |
+|---|------|-------------|------|--------|
+| 1 | firecrawl_scrape | https://www.udemy.com/course/microsoft-excel-beginners-to-advance-level-course-hindi/ (query, IN) | 2026-09-24 | ok - ₹589 (list ₹3049) |
+| 2 | firecrawl_scrape | https://www.udemy.com/course/tally-prime-basic-to-advance-course-in-hindi/ (query, IN) | 2026-09-24 | ok (price not rendered; retried later) |
+| 3 | firecrawl_scrape | https://www.udemy.com/course/english-speaking-course-beginner-advance-hindi-to-english/ (query, IN) | 2026-09-24 | ok - ₹569 (list ₹3959) |
+| 4 | firecrawl_scrape | https://www.udemy.com/course/mobile-hardware-course/ (query, IN) | 2026-09-24 | ok - ₹459 (list ₹799) |
+| 5 | firecrawl_scrape | https://www.udemy.com/course/computerrepairing/ (query, IN) | 2026-09-24 | ok (price not rendered; retried later) |
+| 6 | firecrawl_scrape | https://www.udemy.com/course/learn-video-editing-beginner-to-advanced-in-hindi/ (query, IN) | 2026-09-24 | ok (price not rendered; retried later) |
+| 7 | firecrawl_scrape | https://www.udemy.com/course/canva-basic-to-advanced-graphic-designing-in-hindi/ (query, IN) | 2026-09-24 | ok - Free |
+| 8 | firecrawl_scrape | https://www.udemy.com/course/complete-autocad-course/ (query, IN) | 2026-09-24 | ok - ₹469 (list ₹3289) |
+| 9 | firecrawl_scrape | https://www.udemy.com/course/cctv-installation-course-hindi/ (query, IN) | 2026-09-24 | ok - ₹459 (list ₹1859) |
+| 10 | firecrawl_scrape | https://www.udemy.com/course/10kw-ongrid/ (query, IN) | 2026-09-24 | ok - ₹459 (list ₹799) |
+| 11 | firecrawl_scrape | https://www.udemy.com/course/data-entry-course-in-hindi-language/ (query, IN) | 2026-09-24 | ok - ₹499 (list ₹2779) |
+| 12 | firecrawl_scrape | https://www.udemy.com/course/basic-to-advance-makeup-course-in-hindi/ (query, IN) | 2026-09-24 | ok - ₹519 (list ₹1839) |
+| 13 | firecrawl_scrape | https://www.udemy.com/course/gst-the-complete-goods-and-services-tax-course-in-hindi/ (query, IN) | 2026-09-24 | ok - ₹619 (list ₹2799) |
+| 14 | firecrawl_scrape | https://www.udemy.com/course/manual_testing_for_job/ (query, IN) | 2026-09-24 | ok - ₹489 (list ₹2309) |
+| 15 | firecrawl_scrape | https://www.udemy.com/course/powerbi-learn-in-hindi-for-beginners-to-pro/ (query, IN) | 2026-09-24 | ok - ₹459 (list ₹2939) |
+| 16 | firecrawl_scrape | https://www.udemy.com/course/beginners-stitching-course-basic-indian-sewing-course/ (query, IN) | 2026-09-24 | ok - ₹469 (list ₹1909) |
+| 17 | firecrawl_scrape | https://www.udemy.com/course/indian-saree-blouse-stitching-course-for-beginners/ (query, IN) | 2026-09-24 | ok - ₹459 (list ₹1679) |
+| 18 | firecrawl_scrape | https://www.udemy.com/course/basic-computer-course-in-hindi/ (query, IN) | 2026-09-24 | ok - Free |
+| 19 | firecrawl_scrape | https://www.udemy.com/course/zero-to-advance-in-computers-in-hindi-2023/ (query, IN) | 2026-09-24 | ok - ₹519 (list ₹809) |
+| 20 | firecrawl_scrape | https://www.udemy.com/course/mobile-repairing-course-online-full-a-to-z-urdu-hindi/ (query, IN) | 2026-09-24 | ok - ₹449 (list ₹799) |
+| 21 | firecrawl_scrape | https://www.udemy.com/course/laptop-hardware-course/ (query, IN) | 2026-09-24 | ok - ₹449 (list ₹2319) |
+| 22 | firecrawl_scrape | https://www.udemy.com/course/ms-office-complete-training-in-hindi-basic-to-expert-level/ (query, IN) | 2026-09-24 | ok - ₹529 (list ₹3209) |
+| 23 | firecrawl_scrape | https://www.udemy.com/course/video-editing-course-for-beginner/ (query, IN) | 2026-09-24 | ok - ₹459 (list ₹799) |
+| 24 | firecrawl_scrape | https://www.udemy.com/course/tally-prime-full-course-in-hindi/ (query, IN) | 2026-09-24 | ok - ₹459 (list ₹799) |
+| 25 | firecrawl_scrape | https://www.udemy.com/course/learn-complete-data-entry-in-one-shot-in-hindi-language/ (query, IN) | 2026-09-24 | ok - ₹449 (list ₹799) |
+| 26 | firecrawl_scrape | https://www.udemy.com/course/autocad-electrical-in-hindi/ (query, IN) | 2026-09-24 | ok - ₹519 (list ₹2869) |
+| 27 | firecrawl_scrape | https://www.udemy.com/course/certificate-in-medical-records-management-g/ (query, IN) | 2026-09-24 | ok - ₹449 (list ₹799) |
+| 28 | firecrawl_scrape | https://www.udemy.com/course/certificate-course-in-pharmacy/ (query, IN) | 2026-09-24 | ok - ₹449 (list ₹799) |
+| 29 | firecrawl_scrape | https://www.udemy.com/course/excel-practical-training-in-hindi-for-job-and-office-work/ (query, IN) | 2026-09-24 | ok - ₹449 (list ₹799) |
+| 30 | firecrawl_scrape | https://www.udemy.com/course/learn-software-testing-in-hindi/ (query, IN) | 2026-09-24 | ok - ₹449 (list ₹1349) |
+| 31 | firecrawl_scrape | https://www.udemy.com/course/canva-for-beginners-in-hindi-learn-canva-make-design-easy/ (query, IN) | 2026-09-24 | ok - Free |
+| 32 | firecrawl_scrape | https://www.udemy.com/course/advance-computer-course-in-hindi-urdu/ (query, IN) | 2026-09-24 | ok - ₹449 (list ₹1409) |
+| 33 | firecrawl_scrape | https://www.udemy.com/course/tallyprime-training-with-gst-2022-updated-in-hindi/ (query, IN) | 2026-09-24 | ok - ₹449 (list ₹799) |
+| 34 | firecrawl_scrape | https://www.udemy.com/course/microsoft-power-bi-for-beginners-in-hindi/ (query, IN) | 2026-09-24 | ok - Free |
+| 35 | firecrawl_scrape | https://www.udemy.com/course/software-manual-testing-full-course-in-hindi-urdu/ (query, IN) | 2026-09-24 | ok - ₹519 (list ₹799) |
+| 36 | firecrawl_scrape | https://www.udemy.com/course/tally-prime-basic-to-advance-course-in-hindi/ (query, IN, waitFor 8000; retry) | 2026-09-24 | ok - ₹549 (list ₹2959) |
+| 37 | firecrawl_scrape | https://www.udemy.com/course/computerrepairing/ (query, IN, waitFor 8000; retry) | 2026-09-24 | ok - ₹449 (list ₹799) |
+| 38 | firecrawl_scrape | https://www.udemy.com/course/learn-video-editing-beginner-to-advanced-in-hindi/ (query, IN, waitFor 8000; retry) | 2026-09-24 | ok - ₹629 (list ₹2479) |
+| 39 | firecrawl_scrape | https://www.mygreatlearning.com/academy/learn-for-free/courses/tallyprime-tutorial (query) | 2026-09-24 | ok - no language stated |
+| 40 | firecrawl_scrape | https://www.simplilearn.com/learn-ms-excel-free-training-course-skillup (query) | 2026-09-24 | ok - no language stated |
+| 41 | firecrawl_scrape | https://www.mygreatlearning.com/academy/learn-for-free/courses/spoken-english (query) | 2026-09-24 | MCP timeout (60 s) |
+| 42 | firecrawl_scrape | https://www.mygreatlearning.com/academy/learn-for-free/courses/spoken-english (markdown) | 2026-09-24 | ok - full page, no language stated |
+| 43 | firecrawl_scrape | https://www.coursera.org/learn/lesson-design (query) | 2026-09-24 | ok - 2 weeks at 10 h/week |
+| 44 | firecrawl_scrape | https://www.coursera.org/learn/low-intermediate-english-shopping-customer-service (query) | 2026-09-24 | ok - 2 weeks at 10 h/week |
+| 45 | firecrawl_scrape | https://www.coursera.org/learn/retail-management-supply-chain-fundamentals (query) | 2026-09-24 | ok - 2 weeks at 10 h/week |
+| 46 | firecrawl_scrape | https://www.coursera.org/professional-certificates/facebook-social-media-marketing (query) | 2026-09-24 | ok - course hours 18+18+12+15+12+7 |
+| 47 | firecrawl_scrape | https://www.edx.org/learn/bookkeeping/acca-introduction-to-bookkeeping (query, IN) | 2026-09-24 | ok - 5 weeks, 5-8 h/week |
+| 48 | firecrawl_scrape | https://www.edx.org/learn/retail/dartmouth-college-retail-fundamentals (query, IN) | 2026-09-24 | ok - 4 weeks, 3-5 h/week |
+| 49 | firecrawl_scrape | https://www.edx.org/learn/retail/dartmouth-college-retail-fundamentals (query, enrolment tracks) | 2026-09-24 | ok - Audit (access expires) / Certificate US$249 |
+| 50 | firecrawl_scrape | https://www.edx.org/learn/bookkeeping/acca-introduction-to-bookkeeping (query, enrolment tracks) | 2026-09-24 | ok - 'Audit course' option |
+| 51 | firecrawl_scrape | https://academy.hubspot.com/courses/digital-marketing (query) | 2026-09-24 | ok - no mobile mention |
+| 52 | firecrawl_scrape | https://www.netacad.com/courses/digital-awareness?courseLang=en-US (query) | 2026-09-24 | ok - no mobile mention |
+| 53 | firecrawl_scrape | https://www.futurelearn.com/courses/workplace-english (query) | 2026-09-24 | ok - no mobile mention |
+| 54 | firecrawl_scrape | https://skillsbuild.org/adult-learners/try-it-before-you-register (query) | 2026-09-24 | ok - no mobile mention |
+| 55 | firecrawl_search | FutureLearn app Android iOS learn on mobile official | 2026-09-24 | ok |
+| 56 | firecrawl_search | Cisco Networking Academy courses mobile phone tablet supported devices netacad.com | 2026-09-24 | ok - nothing relevant |
+| 57 | firecrawl_scrape | https://futurelearn-for-business.zendesk.com/hc/en-us/articles/13365383604626-How-is-learning-delivered-on-FutureLearn (query) | 2026-09-24 | ok - works on mobile browsers |
+| 58 | firecrawl_scrape | https://onlinecourses.swayam2.ac.in/nos25_ge26/preview (query) | 2026-09-24 | ok - Summary tab not rendered |
+| 59 | firecrawl_search | swayam2 NIOS vocational "Basic Computing" 608 course duration language weeks | 2026-09-24 | ok - nothing usable |
+| 60 | firecrawl_scrape | https://onlinecourses.swayam2.ac.in/nos25_ge14/preview (markdown, waitFor 10000) | 2026-09-24 | ok - only Course Information tab; stopped SWAYAM |
+| 61 | firecrawl_scrape | https://www.ignou.ac.in/schools/programme/CCITSK (query, waitFor 6000) | 2026-09-24 | ok - ₹5,900 full programme |
+| 62 | firecrawl_scrape | https://www.ignou.ac.in/schools/programme/CIT (query, waitFor 6000) | 2026-09-24 | ok - ₹6,200 full programme |
+| 63 | firecrawl_scrape | https://www.ignou.ac.in/schools/programme/CNCC (query, waitFor 6000) | 2026-09-24 | ok - ₹2,600 full programme |
+| 64 | firecrawl_scrape | https://www.ignou.ac.in/schools/programme/CHHA (query, waitFor 6000) | 2026-09-24 | ok - ₹6,000 full programme |
+| 65 | firecrawl_scrape | https://www.ignou.ac.in/schools/programme/CPHA (query, waitFor 6000) | 2026-09-24 | ok - ₹7,500 full programme |
+| 66 | firecrawl_search | site:ignou.ac.in "one credit" "30 hours" study | 2026-09-24 | ok - 1 credit = 30 h |
+| 67 | firecrawl_search | IGNOU e-Content mobile app study material official ignou.ac.in | 2026-09-24 | ok - official e-Content app page |
+| 68 | firecrawl_scrape | https://www.nielit.gov.in/content/online-course-solar-power-installation (query) | 2026-09-24 | redirects to NIELIT error page |
+| 69 | firecrawl_scrape | https://www.msmetcrohtak.org/courses/cccm-2/ (query) | 2026-09-24 | ok - ₹25,000, 780 h |
+| 70 | firecrawl_scrape | https://atdcindia.co.in/atdc-sponsored-courses/ (query) | 2026-09-24 | ok - fee 'as per the Common Norms notification' |
+| 71 | firecrawl_scrape | https://msmetcblr.org/short-term-course/ (query) | 2026-09-24 | Page Not Found |
+| 72 | firecrawl_search | Indian Testing Board ISTQB Foundation Level CTFL exam fee INR | 2026-09-24 | ok - only unofficial fee source |
+| 73 | firecrawl_scrape | https://www.skillindiadigital.gov.in/courses/detail/59f81c85-efb5-41db-aaeb-f086a6ce9348 (query, IN) | 2026-09-24 | ok - Paid 199 |
+| 74 | firecrawl_scrape | https://learning.tsscindia.com/ (query) | 2026-09-24 | failed - all scraping engines failed; not retried |
+| 75 | firecrawl_scrape | https://www.skillindiadigital.gov.in/courses/detail/50225429-7095-4388-be7e-935c60a4c7c4 (query, IN) | 2026-09-24 | ok - Paid 199 |
+| 76 | firecrawl_scrape | https://www.skillindiadigital.gov.in/courses/detail/9ba1b184-eaae-4a5d-b007-4bad84273a22 (query, IN) | 2026-09-24 | ok - Free |
+| 77 | firecrawl_search | site:indiantestingboard.com Foundation Level exam fee | 2026-09-24 | no results |
+| 78 | firecrawl_scrape | https://www.pearsonvue.com/us/en/itb.html (query) | 2026-09-24 | ok - no fee shown |
+| 79 | firecrawl_search | Indian Red Cross Society first aid training course fee duration site:indianredcross.org | 2026-09-24 | ok |
+| 80 | firecrawl_search | Wadhwani Foundation "21st Century Employability Skills" course duration hours languages Hindi | 2026-09-24 | ok - no official hours/languages |
+| 81 | firecrawl_scrape | https://www.indianredcross.org/ircs/program/firstaid/ (query) | 2026-09-24 | ok - no fee shown |

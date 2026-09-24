@@ -192,8 +192,8 @@ courses:
     title: {en: "Telecom Electrician: Basics (Hindi)", hi: "टेलीकॉम इलेक्ट्रीशियन: बेसिक्स (हिंदी)"}
     provider: "Skill India Digital Hub (Telecom Sector Skill Council)"
     url: "https://www.skillindiadigital.gov.in/courses/detail/59f81c85-efb5-41db-aaeb-f086a6ce9348"
-    cost_inr: null
-    cost_note: {en: "Marked 'Paid' on Skill India Digital Hub; a price of ₹199 appeared but could not be confirmed — check on the page", hi: "स्किल इंडिया डिजिटल हब पर 'पेड' कोर्स; ₹199 दिखा पर पक्का नहीं — पेज पर जाँचें"}
+    cost_inr: 199
+    cost_note: {en: "₹199 on Skill India Digital Hub (shown as 'Paid 199' on 2026-09-24)", hi: "स्किल इंडिया डिजिटल हब पर ₹199 (24-09-2026 को 'Paid 199' दिखा)"}
     total_hours: 1
     languages: ["hi"]
     device: "phone"
@@ -203,14 +203,14 @@ courses:
     prerequisites: []
     skills: ["electrical_wiring", "telecom_field"]
     fields: ["mobile_telecom", "electrical_electronics"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "pmkvy_telecom_tower_technician"
+    why_paid: {en: "Low-cost (₹199) one-hour Hindi overview on the Skill India app; the free options are full in-person PMKVY trainings.", hi: "कम कीमत (₹199) का एक घंटे का हिंदी परिचय, स्किल इंडिया ऐप पर; मुफ़्त विकल्प सेंटर पर चलने वाली पूरी PMKVY ट्रेनिंग हैं।"}
     level: 1
     source: "firecrawl:www.skillindiadigital.gov.in"
     source_url: "https://www.skillindiadigital.gov.in/courses/detail/59f81c85-efb5-41db-aaeb-f086a6ce9348"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi basics of the Telecom Electrician role; NSQF level 3. Skill India Digital Hub has Android/iOS apps."
+    notes: "Hindi basics of the Telecom Electrician role; NSQF level 3. Skill India Digital Hub has Android/iOS apps. 2026-09-24: SIDH page shows 'Paid', '199', '1 Hour', 'Hindi'."
   - id: "web_sidh_field_technician_ac"
     title: {en: "Field Technician - AC", hi: "फील्ड टेक्नीशियन - एसी"}
     provider: "Skill India Digital Hub (NSDC)"
@@ -371,13 +371,13 @@ courses:
     source_url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/tallyprime-tutorial"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Beginner TallyPrime: company setup, vouchers, ledgers, GST. Language not stated on page."
+    notes: "Beginner TallyPrime: company setup, vouchers, ledgers, GST. Language not stated on page. 2026-09-24 re-check: course page states no teaching language (checked in full) - languages left null."
   - id: "web_udemy_tallyprime_gst_tds_payroll_hi"
     title: {en: "TallyPrime + GST + TDS + Payroll Complete Course in Hindi", hi: "टैलीप्राइम + जीएसटी + टीडीएस + पेरोल पूरा कोर्स (हिंदी में)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/tally-prime-basic-to-advance-course-in-hindi/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 2959
+    cost_note: {en: "Udemy price changes often; was on sale for ₹549 (list ₹2,959) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹549 थी (असली कीमत ₹2,959)।"}
     total_hours: 7.57
     languages: ["hi"]
     device: "computer"
@@ -394,7 +394,7 @@ courses:
     source_url: "https://www.udemy.com/course/tally-prime-basic-to-advance-course-in-hindi/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi TallyPrime course (7h 34m video), basic to advanced incl. GST, TDS, payroll; no prior knowledge needed."
+    notes: "Hindi TallyPrime course (7h 34m video), basic to advanced incl. GST, TDS, payroll; no prior knowledge needed. 2026-09-24: Udemy India page shows current price ₹549, original price ₹2,959; cost_inr set to the original (list) price."
   - id: "web_alison_intro_healthcare_assistance"
     title: {en: "Introduction to Healthcare Assistance", hi: "हेल्थकेयर असिस्टेंस का परिचय"}
     provider: "Alison (publisher: Digital Kampus)"
@@ -440,7 +440,7 @@ courses:
     source_url: "https://academy.hubspot.com/courses/digital-marketing"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Free certification course (3 hr 24 min) covering SEO, social media, email and content marketing."
+    notes: "Free certification course (3 hr 24 min) covering SEO, social media, email and content marketing. 2026-09-24 re-check: page does not mention mobile access and HubSpot has no learning app - device left null."
   - id: "web_sidh_assistant_beauty_therapist"
     title: {en: "Assistant Beauty Therapist", hi: "असिस्टेंट ब्यूटी थेरेपिस्ट"}
     provider: "Skill India Digital Hub (NSDC)"
@@ -514,8 +514,8 @@ courses:
     title: {en: "Mobile Repairing (English)", hi: "मोबाइल रिपेयरिंग (अंग्रेज़ी)"}
     provider: "Skill India Digital Hub (Telecom Sector Skill Council)"
     url: "https://www.skillindiadigital.gov.in/courses/detail/50225429-7095-4388-be7e-935c60a4c7c4"
-    cost_inr: null
-    cost_note: {en: "Price not shown on the page", hi: "पेज पर कीमत नहीं दी गई"}
+    cost_inr: 199
+    cost_note: {en: "₹199 on Skill India Digital Hub (shown as 'Paid 199' on 2026-09-24)", hi: "स्किल इंडिया डिजिटल हब पर ₹199 (24-09-2026 को 'Paid 199' दिखा)"}
     total_hours: 1
     languages: ["en"]
     device: "phone"
@@ -525,14 +525,14 @@ courses:
     prerequisites: []
     skills: ["mobile_repair", "mobile_software"]
     fields: ["mobile_telecom"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "pmkvy_mobile_hardware_repair"
+    why_paid: {en: "Low-cost (₹199) one-hour online overview; the free option is a full in-person PMKVY training.", hi: "कम कीमत (₹199) का एक घंटे का ऑनलाइन परिचय; मुफ़्त विकल्प सेंटर पर चलने वाली पूरी PMKVY ट्रेनिंग है।"}
     level: 1
     source: "firecrawl:www.skillindiadigital.gov.in"
     source_url: "https://www.skillindiadigital.gov.in/courses/detail/50225429-7095-4388-be7e-935c60a4c7c4"
     verified: true
     verified_at: "2026-09-24"
-    notes: "1-hour overview of diagnosing and repairing handset hardware/software faults; NSQF level 4. Skill India Digital Hub has Android/iOS apps."
+    notes: "1-hour overview of diagnosing and repairing handset hardware/software faults; NSQF level 4. Skill India Digital Hub has Android/iOS apps. 2026-09-24: SIDH page shows 'Paid', '199', '1 Hour', 'English'."
   - id: "web_sidh_field_tech_computing_peripherals"
     title: {en: "Field Technician - Computing & Peripherals", hi: "फील्ड टेक्नीशियन - कंप्यूटिंग और पेरिफेरल्स"}
     provider: "Skill India Digital Hub (Electronics Sector Skills Council of India)"
@@ -785,7 +785,7 @@ courses:
     source_url: "https://www.simplilearn.com/learn-ms-excel-free-training-course-skillup"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Beginner; 7 hours of self-paced video: formulas, charts, VLOOKUP, pivot tables. Language not stated on page."
+    notes: "Beginner; 7 hours of self-paced video: formulas, charts, VLOOKUP, pivot tables. Language not stated on page. 2026-09-24 re-check: course page states no teaching language (checked in full) - languages left null."
   - id: "web_simplilearn_digital_marketing_basics"
     title: {en: "Digital Marketing Basics (SkillUp)", hi: "डिजिटल मार्केटिंग की बुनियादी बातें (स्किलअप)"}
     provider: "Simplilearn SkillUp"
@@ -909,7 +909,7 @@ courses:
     cost_note: {en: "Free on Microsoft Learn (free Microsoft account needed to track progress)", hi: "माइक्रोसॉफ्ट लर्न पर मुफ़्त (प्रगति सेव करने के लिए मुफ़्त माइक्रोसॉफ्ट अकाउंट)"}
     total_hours: 1.75
     languages: ["en"]
-    device: null
+    device: "phone"
     mode: "online"
     credential: {en: "Microsoft Learn trophy/badge on your profile (no formal certificate)", hi: "माइक्रोसॉफ्ट लर्न प्रोफ़ाइल पर ट्रॉफी/बैज (औपचारिक सर्टिफिकेट नहीं)"}
     recognition: "industry"
@@ -923,16 +923,16 @@ courses:
     source_url: "https://learn.microsoft.com/en-us/training/paths/explore-basic-computer-concepts/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Beginner learning path (1 hr 45 min): how computers work, connect to the internet, and basics of programming. Price not printed on the page; Microsoft Learn training is free."
+    notes: "Beginner learning path (1 hr 45 min): how computers work, connect to the internet, and basics of programming. Price not printed on the page; Microsoft Learn training is free. 2026-09-24: device phone by rule - Microsoft Learn is responsive web and this path is reading/video about concepts with no software practice."
   - id: "web_edx_acca_intro_bookkeeping"
     title: {en: "ACCA: Introduction to Bookkeeping", hi: "एसीसीए: बुककीपिंग का परिचय"}
     provider: "edX (ACCA)"
     url: "https://www.edx.org/learn/bookkeeping/acca-introduction-to-bookkeeping"
-    cost_inr: null
-    cost_note: {en: "Price/audit option not shown on the page; no edX certificate — a certificate needs the separate paid ACCA exam", hi: "कीमत/ऑडिट विकल्प पेज पर नहीं; edX सर्टिफिकेट नहीं — सर्टिफिकेट के लिए अलग से पेड ACCA परीक्षा"}
-    total_hours: null
+    cost_inr: 0
+    cost_note: {en: "Free to audit on edX; no edX certificate - a certificate needs the separate paid ACCA exam", hi: "edX पर मुफ़्त ऑडिट; edX सर्टिफ़िकेट नहीं - सर्टिफ़िकेट के लिए ACCA की अलग पेड परीक्षा देनी होगी"}
+    total_hours: 40
     languages: ["en"]
-    device: null
+    device: "phone"
     mode: "online"
     credential: {en: "No edX certificate; ACCA certificate if you pass the ACCA exam", hi: "edX सर्टिफिकेट नहीं; ACCA परीक्षा पास करने पर ACCA सर्टिफिकेट"}
     recognition: "industry"
@@ -946,7 +946,7 @@ courses:
     source_url: "https://www.edx.org/learn/bookkeeping/acca-introduction-to-bookkeeping"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Introductory; 5 weeks at 5-8 hours/week (range, so total hours left null). Also offered in several other languages (not Hindi)."
+    notes: "Introductory; 5 weeks at 5-8 hours/week (range, so total hours left null). Also offered in several other languages (not Hindi). 2026-09-24: edX page (India) shows an 'Audit course' option and 'This course does not offer an edX certificate'; '5 Weeks, 5-8 hours per week', English. total_hours = 5 x 8 (upper end of the range, so learners are not told it is shorter). Device phone: edX has an official mobile app and the course is reading/video with no software practice."
   - id: "web_futurelearn_english_for_workplace"
     title: {en: "English for the Workplace", hi: "कार्यस्थल के लिए अंग्रेज़ी"}
     provider: "FutureLearn (British Council)"
@@ -955,7 +955,7 @@ courses:
     cost_note: {en: "Free limited access; unlimited access + certificate is a paid upgrade priced in USD (US$244.99/year shown) — not converted", hi: "सीमित समय के लिए मुफ़्त; पूरा एक्सेस + सर्टिफिकेट पेड (कीमत USD में, US$244.99/साल) — रुपये में नहीं बदली"}
     total_hours: 8
     languages: ["en"]
-    device: null
+    device: "phone"
     mode: "online"
     credential: {en: "FutureLearn certificate (paid upgrade; complete 90% of steps and all assessments)", hi: "फ्यूचरलर्न सर्टिफिकेट (पेड अपग्रेड; 90% स्टेप और सभी असेसमेंट पूरे करें)"}
     recognition: "completion"
@@ -969,7 +969,7 @@ courses:
     source_url: "https://www.futurelearn.com/courses/workplace-english"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Level about A2 (pre-intermediate); 4 weeks at 2 hours/week (4x2=8 h). Job applications, interviews and workplace communication."
+    notes: "Level about A2 (pre-intermediate); 4 weeks at 2 hours/week (4x2=8 h). Job applications, interviews and workplace communication. 2026-09-24: device phone - FutureLearn help centre says the app is not available but 'our platform is designed to work at all browser widths, including on mobile and tablet devices'; course is reading/video with no software."
   - id: "web_futurelearn_teaching_english_online"
     title: {en: "Teaching English Online", hi: "ऑनलाइन अंग्रेज़ी पढ़ाना"}
     provider: "FutureLearn (Cambridge University Press & Assessment)"
@@ -1020,8 +1020,8 @@ courses:
     title: {en: "MS Excel Course in Hindi: Beginner to Advanced", hi: "एमएस एक्सेल कोर्स हिंदी में: शुरुआती से एडवांस"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/microsoft-excel-beginners-to-advance-level-course-hindi/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 3049
+    cost_note: {en: "Udemy price changes often; was on sale for ₹589 (list ₹3,049) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹589 थी (असली कीमत ₹3,049)।"}
     total_hours: 11.27
     languages: ["hi"]
     device: "computer"
@@ -1038,13 +1038,13 @@ courses:
     source_url: "https://www.udemy.com/course/microsoft-excel-beginners-to-advance-level-course-hindi/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi; 11h 16m video from basics to pivot tables, VBA and macros."
+    notes: "Hindi; 11h 16m video from basics to pivot tables, VBA and macros. 2026-09-24: Udemy India page shows current price ₹589, original price ₹3,049; cost_inr set to the original (list) price."
   - id: "web_udemy_english_speaking_in_hindi"
     title: {en: "English Speaking Course in Hindi - English for Beginners", hi: "हिंदी से अंग्रेज़ी बोलना सीखें - शुरुआती लोगों के लिए"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/english-speaking-course-beginner-advance-hindi-to-english/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 3959
+    cost_note: {en: "Udemy price changes often; was on sale for ₹569 (list ₹3,959) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹569 थी (असली कीमत ₹3,959)।"}
     total_hours: 15
     languages: ["hi", "en"]
     device: "phone"
@@ -1054,20 +1054,20 @@ courses:
     prerequisites: []
     skills: ["spoken_english", "english_basic", "interview_skills"]
     fields: ["customer_service_bpo", "sales_retail_ecommerce", "hospitality_food", "office_admin_hr"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "duolingo_english_for_hindi"
+    why_paid: {en: "Explained in Hindi with grammar, vocabulary and speaking practice in one course; the free app is good but less structured for spoken English.", hi: "हिंदी में समझाया गया, ग्रामर, शब्द और बोलने का अभ्यास एक ही कोर्स में; मुफ़्त ऐप अच्छा है पर बोलचाल के लिए कम व्यवस्थित।"}
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/english-speaking-course-beginner-advance-hindi-to-english/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Taught in Hindi; about 15 hours video: grammar, 1000+ vocabulary, speaking practice, interview prep. Udemy has Android/iOS apps."
+    notes: "Taught in Hindi; about 15 hours video: grammar, 1000+ vocabulary, speaking practice, interview prep. Udemy has Android/iOS apps. 2026-09-24: Udemy India page shows current price ₹569, original price ₹3,959; cost_inr set to the original (list) price."
   - id: "web_udemy_mobile_hardware_repair_hindi"
     title: {en: "Mobile Hardware & Repairing Master Course (Hindi)", hi: "मोबाइल हार्डवेयर और रिपेयरिंग कोर्स (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/mobile-hardware-course/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 799
+    cost_note: {en: "Udemy price changes often; was on sale for ₹459 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹459 थी (असली कीमत ₹799)।"}
     total_hours: 0.9
     languages: ["hi"]
     device: "phone"
@@ -1077,20 +1077,20 @@ courses:
     prerequisites: []
     skills: ["mobile_repair", "mobile_software"]
     fields: ["mobile_telecom"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "pmkvy_mobile_hardware_repair"
+    why_paid: {en: "Hindi video course you can watch any time at home; the free option needs you to attend a training centre.", hi: "हिंदी वीडियो कोर्स, घर पर कभी भी देख सकते हैं; मुफ़्त विकल्प के लिए ट्रेनिंग सेंटर जाना पड़ता है।"}
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/mobile-hardware-course/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Short Hindi course (54 min) on handset components, common faults, part replacement and flashing. Hands-on practice needs tools and spare phones."
+    notes: "Short Hindi course (54 min) on handset components, common faults, part replacement and flashing. Hands-on practice needs tools and spare phones. 2026-09-24: Udemy India page shows current price ₹459, original price ₹799; cost_inr set to the original (list) price."
   - id: "web_udemy_desktop_hardware_repair_hindi"
     title: {en: "Desktop Computer Hardware Repairing Full Course in Hindi", hi: "डेस्कटॉप कंप्यूटर हार्डवेयर रिपेयरिंग (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/computerrepairing/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 799
+    cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹799)।"}
     total_hours: 1.12
     languages: ["hi"]
     device: "phone"
@@ -1100,14 +1100,14 @@ courses:
     prerequisites: []
     skills: ["hardware_basics", "it_troubleshooting"]
     fields: ["it_support"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "cisco_computer_hardware_basics"
+    why_paid: {en: "Taught in Hindi with practical repair examples; the free options are in English.", hi: "हिंदी में, रिपेयर के प्रैक्टिकल उदाहरणों के साथ; मुफ़्त विकल्प अंग्रेज़ी में हैं।"}
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/computerrepairing/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Short Hindi course (1h 7m, 5 lectures): PC parts, assembly and troubleshooting; beginner-friendly."
+    notes: "Short Hindi course (1h 7m, 5 lectures): PC parts, assembly and troubleshooting; beginner-friendly. 2026-09-24: Udemy India page shows current price ₹449, original price ₹799; cost_inr set to the original (list) price."
   - id: "web_sidh_intro_english_skills"
     title: {en: "Introduction to English Skills", hi: "अंग्रेज़ी कौशल का परिचय"}
     provider: "Skill India Digital Hub (Quest Alliance)"
@@ -1291,7 +1291,7 @@ courses:
     source_url: "https://skillsbuild.org/adult-learners/try-it-before-you-register"
     verified: true
     verified_at: "2026-09-24"
-    notes: "4-hour interview-preparation course; page lists Hindi among its languages. Course is listed on IBM's guest 'try it' page."
+    notes: "4-hour interview-preparation course; page lists Hindi among its languages. Course is listed on IBM's guest 'try it' page. 2026-09-24 re-check: IBM's try-it page does not mention mobile access - device left null."
   - id: "web_ibm_skillsbuild_exploring_cybersecurity"
     title: {en: "Exploring Cybersecurity", hi: "साइबर सुरक्षा की खोज"}
     provider: "IBM SkillsBuild"
@@ -1388,8 +1388,8 @@ courses:
     title: {en: "Learn Video Editing: Beginner to Advanced in Hindi", hi: "वीडियो एडिटिंग सीखें: शुरुआती से एडवांस (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/learn-video-editing-beginner-to-advanced-in-hindi/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 2479
+    cost_note: {en: "Udemy price changes often; was on sale for ₹629 (list ₹2,479) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹629 थी (असली कीमत ₹2,479)।"}
     total_hours: 3.5
     languages: ["hi"]
     device: "computer"
@@ -1406,36 +1406,36 @@ courses:
     source_url: "https://www.udemy.com/course/learn-video-editing-beginner-to-advanced-in-hindi/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi; 3h 30m using free editing software (and Audacity for audio). Needs a computer."
+    notes: "Hindi; 3h 30m using free editing software (and Audacity for audio). Needs a computer. 2026-09-24: Udemy India page shows current price ₹629, original price ₹2,479; cost_inr set to the original (list) price."
   - id: "web_udemy_canva_graphic_design_hindi"
     title: {en: "Canva: Basic to Advanced (Learn Graphic Designing in Hindi)", hi: "कैनवा: बेसिक से एडवांस (हिंदी में ग्राफ़िक डिज़ाइन)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/canva-basic-to-advanced-graphic-designing-in-hindi/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 0
+    cost_note: {en: "Shown as Free on Udemy (India) on 2026-09-24; Udemy can change this later", hi: "24-09-2026 को Udemy (भारत) पर मुफ़्त दिखा; Udemy इसे बाद में बदल सकता है"}
     total_hours: 1.83
     languages: ["hi"]
     device: "phone"
     mode: "online"
-    credential: {en: "Udemy certificate of completion", hi: "Udemy कोर्स पूरा करने का सर्टिफिकेट"}
+    credential: {en: "No certificate (Udemy gives certificates only on paid courses)", hi: "सर्टिफ़िकेट नहीं (Udemy सिर्फ़ पेड कोर्स पर सर्टिफ़िकेट देता है)"}
     recognition: "completion"
     prerequisites: []
     skills: ["canva_design", "graphic_design"]
     fields: ["design_video", "digital_marketing"]
-    free_alternative_id: "simplilearn_canva"
-    why_paid: {en: "Taught in Hindi; free Canva course alternatives are in English", hi: "हिंदी में; मुफ़्त कैनवा कोर्स अंग्रेज़ी में हैं"}
+    free_alternative_id: null
+    why_paid: null
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/canva-basic-to-advanced-graphic-designing-in-hindi/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi; 1h 50m (8 lectures): social media graphics, presentations, business cards, simple animations. No prior skill needed."
+    notes: "Hindi; 1h 50m (8 lectures): social media graphics, presentations, business cards, simple animations. No prior skill needed. 2026-09-24: Udemy India page shows 'Current price Free' (free course) - cost_inr 0."
   - id: "web_udemy_autocad_2d_3d_hindi"
     title: {en: "Complete AutoCAD 2D + 3D Course in Hindi", hi: "ऑटोकैड 2D + 3D पूरा कोर्स (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/complete-autocad-course/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 3289
+    cost_note: {en: "Udemy price changes often; was on sale for ₹469 (list ₹3,289) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹469 थी (असली कीमत ₹3,289)।"}
     total_hours: 57.43
     languages: ["hi"]
     device: "computer"
@@ -1446,13 +1446,13 @@ courses:
     skills: ["autocad", "engineering_drawing"]
     fields: ["construction_plumbing", "mechanical_manufacturing"]
     free_alternative_id: null
-    why_paid: null
+    why_paid: {en: "Full AutoCAD 2D and 3D course in Hindi; no free AutoCAD course is in our list.", hi: "हिंदी में पूरा AutoCAD 2D और 3D कोर्स; हमारी सूची में कोई मुफ़्त AutoCAD कोर्स नहीं है।"}
     level: 2
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/complete-autocad-course/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi; 57h 26m from basics to professional for civil/mechanical/architectural drawings. Needs a computer with AutoCAD."
+    notes: "Hindi; 57h 26m from basics to professional for civil/mechanical/architectural drawings. Needs a computer with AutoCAD. 2026-09-24: Udemy India page shows current price ₹469, original price ₹3,289; cost_inr set to the original (list) price."
   - id: "web_alison_pharmacy_technician_training"
     title: {en: "Pharmacy Technician Training", hi: "फ़ार्मेसी टेक्नीशियन ट्रेनिंग"}
     provider: "Alison"
@@ -1641,8 +1641,8 @@ courses:
     title: {en: "Web Design & Development - Hindi", hi: "वेब डिज़ाइन और डेवलपमेंट - हिंदी"}
     provider: "Skill India Digital Hub (NSDC)"
     url: "https://www.skillindiadigital.gov.in/courses/detail/9ba1b184-eaae-4a5d-b007-4bad84273a22"
-    cost_inr: null
-    cost_note: {en: "Price not shown on the page", hi: "पेज पर कीमत नहीं दी गई"}
+    cost_inr: 0
+    cost_note: {en: "Free on Skill India Digital Hub", hi: "स्किल इंडिया डिजिटल हब पर मुफ़्त"}
     total_hours: 3.65
     languages: ["hi"]
     device: "phone"
@@ -1659,7 +1659,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses/detail/9ba1b184-eaae-4a5d-b007-4bad84273a22"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi overview (3.65 hours) of designing and developing websites; NSQF level 5 job role. Practice needs a computer. Skill India Digital Hub has Android/iOS apps."
+    notes: "Hindi overview (3.65 hours) of designing and developing websites; NSQF level 5 job role. Practice needs a computer. Skill India Digital Hub has Android/iOS apps. 2026-09-24: SIDH page shows 'Free', '3.65 Hours', 'Hindi'."
   - id: "web_sidh_assistant_hair_dresser_stylist_hi"
     title: {en: "Assistant Hair Dresser & Stylist - Hindi", hi: "असिस्टेंट हेयर ड्रेसर और स्टाइलिस्ट - हिंदी"}
     provider: "Skill India Digital Hub (Beauty & Wellness SSC)"
@@ -1781,7 +1781,7 @@ courses:
     url: "https://www.coursera.org/professional-certificates/facebook-social-media-marketing"
     cost_inr: 0
     cost_note: {en: "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid", hi: "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड"}
-    total_hours: null
+    total_hours: 82
     languages: ["en"]
     device: "phone"
     mode: "online"
@@ -1797,7 +1797,7 @@ courses:
     source_url: "https://www.coursera.org/professional-certificates/facebook-social-media-marketing"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Beginner; 6-course series. Page says '5 months at 10 hours a week' (months, not weeks, so total hours left null; roughly 200 h). Subtitles in 22 languages (Hindi not confirmed)."
+    notes: "Beginner; 6-course series. Page says '5 months at 10 hours a week' (months, not weeks, so total hours left null; roughly 200 h). Subtitles in 22 languages (Hindi not confirmed). 2026-09-24: page lists course hours 18+18+12+15+12+7 = 82 h (total_hours); headline says '5 months at 10 hours a week', FAQ says 'approximately 5 months learning at 5 hours a week'."
   - id: "web_wadhwani_21st_century_employability"
     title: {en: "21st Century Employability Skills (Wadhwani Skilling)", hi: "21वीं सदी के रोज़गार कौशल (वाधवानी स्किलिंग)"}
     provider: "Wadhwani Foundation"
@@ -1820,7 +1820,7 @@ courses:
     source_url: "https://skilling.wadhwanifoundation.org/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Guest landing page lists this free course with online certification and says it has 700+ hours of mobile video content; course duration and languages not shown."
+    notes: "Guest landing page lists this free course with online certification and says it has 700+ hours of mobile video content; course duration and languages not shown. 2026-09-24 re-check: no official page with course hours or languages found (only a partner social-media post saying English and Hindi) - left null."
   - id: "web_alison_basics_touch_typing"
     title: {en: "Basics of Touch Typing", hi: "टच टाइपिंग की बुनियादी बातें"}
     provider: "Alison (publisher: Apex Learning)"
@@ -2032,8 +2032,8 @@ courses:
     title: {en: "CCTV Installation Course in Hindi: Basic to Advanced", hi: "सीसीटीवी इंस्टॉलेशन कोर्स (हिंदी): बेसिक से एडवांस"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/cctv-installation-course-hindi/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 1859
+    cost_note: {en: "Udemy price changes often; was on sale for ₹459 (list ₹1,859) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹459 थी (असली कीमत ₹1,859)।"}
     total_hours: 2.97
     languages: ["hi"]
     device: "phone"
@@ -2043,20 +2043,20 @@ courses:
     prerequisites: []
     skills: ["cctv_installation", "networking_basics"]
     fields: ["electrical_electronics", "security_services"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "pmkvy_cctv_technician"
+    why_paid: {en: "Hindi video course you can watch any time at home; the free option needs you to attend a training centre.", hi: "हिंदी वीडियो कोर्स, घर पर कभी भी देख सकते हैं; मुफ़्त विकल्प के लिए ट्रेनिंग सेंटर जाना पड़ता है।"}
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/cctv-installation-course-hindi/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi; 2h 58m: analog and IP cameras, DVR/NVR setup, networking, wiring/power, troubleshooting."
+    notes: "Hindi; 2h 58m: analog and IP cameras, DVR/NVR setup, networking, wiring/power, troubleshooting. 2026-09-24: Udemy India page shows current price ₹459, original price ₹1,859; cost_inr set to the original (list) price."
   - id: "web_udemy_solar_masterclass_hindi"
     title: {en: "Solar Energy Masterclass: Design, Installation & Business (Hindi)", hi: "सौर ऊर्जा मास्टरक्लास: डिज़ाइन, इंस्टॉलेशन व व्यवसाय"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/10kw-ongrid/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 799
+    cost_note: {en: "Udemy price changes often; was on sale for ₹459 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹459 थी (असली कीमत ₹799)।"}
     total_hours: 10.87
     languages: ["hi"]
     device: "computer"
@@ -2066,20 +2066,20 @@ courses:
     prerequisites: []
     skills: ["solar_installation"]
     fields: ["electrical_electronics"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "web_sidh_solar_panel_installation_tech_hi"
+    why_paid: {en: "Longer Hindi course that also covers solar pumps, heaters and starting a solar business; the free course is a shorter introduction.", hi: "लंबा हिंदी कोर्स जिसमें सोलर पंप, हीटर और सोलर बिज़नेस भी है; मुफ़्त कोर्स छोटा परिचय है।"}
     level: 2
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/10kw-ongrid/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi; 10h 52m: rooftop site survey, 10 kW on-grid design, inverter/cable selection, off-grid, solar pumps, costing. Some parts use Google Earth/SketchUp."
+    notes: "Hindi; 10h 52m: rooftop site survey, 10 kW on-grid design, inverter/cable selection, off-grid, solar pumps, costing. Some parts use Google Earth/SketchUp. 2026-09-24: Udemy India page shows current price ₹459, original price ₹799; cost_inr set to the original (list) price."
   - id: "web_udemy_data_entry_skill_hindi"
     title: {en: "Data Entry Skill Course - Basic to Advance Level (Hindi)", hi: "डेटा एंट्री स्किल कोर्स - बेसिक से एडवांस (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/data-entry-course-in-hindi-language/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 2779
+    cost_note: {en: "Udemy price changes often; was on sale for ₹499 (list ₹2,779) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹499 थी (असली कीमत ₹2,779)।"}
     total_hours: 11.53
     languages: ["hi"]
     device: "computer"
@@ -2096,7 +2096,7 @@ courses:
     source_url: "https://www.udemy.com/course/data-entry-course-in-hindi-language/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi; 11h 32m (56 lectures): Word, Excel basic/advanced, Google Sheets, PowerPoint, internet and email."
+    notes: "Hindi; 11h 32m (56 lectures): Word, Excel basic/advanced, Google Sheets, PowerPoint, internet and email. 2026-09-24: Udemy India page shows current price ₹499, original price ₹2,779; cost_inr set to the original (list) price."
   - id: "web_udemy_free_basic_gst_hindi"
     title: {en: "Free Basic GST Course in Hindi (without certificate)", hi: "मुफ़्त बेसिक जीएसटी कोर्स हिंदी में (बिना सर्टिफिकेट)"}
     provider: "Udemy"
@@ -2124,8 +2124,8 @@ courses:
     title: {en: "Basic to Advance Makeup Course (Hindi)", hi: "बेसिक से एडवांस मेकअप कोर्स (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/basic-to-advance-makeup-course-in-hindi/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 1839
+    cost_note: {en: "Udemy price changes often; was on sale for ₹519 (list ₹1,839) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹519 थी (असली कीमत ₹1,839)।"}
     total_hours: 2.8
     languages: ["hi"]
     device: "phone"
@@ -2142,13 +2142,13 @@ courses:
     source_url: "https://www.udemy.com/course/basic-to-advance-makeup-course-in-hindi/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi; 2h 48m: makeup basics, colour theory/correction, skin prep, party and smokey-eye looks."
+    notes: "Hindi; 2h 48m: makeup basics, colour theory/correction, skin prep, party and smokey-eye looks. 2026-09-24: Udemy India page shows current price ₹519, original price ₹1,839; cost_inr set to the original (list) price."
   - id: "web_udemy_gst_registration_filing_hindi"
     title: {en: "GST Course in Hindi: Registration, Filing & Certification", hi: "जीएसटी कोर्स (हिंदी): रजिस्ट्रेशन, फ़ाइलिंग और सर्टिफिकेशन"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/gst-the-complete-goods-and-services-tax-course-in-hindi/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 2799
+    cost_note: {en: "Udemy price changes often; was on sale for ₹619 (list ₹2,799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹619 थी (असली कीमत ₹2,799)।"}
     total_hours: 4.18
     languages: ["hi"]
     device: "computer"
@@ -2165,7 +2165,7 @@ courses:
     source_url: "https://www.udemy.com/course/gst-the-complete-goods-and-services-tax-course-in-hindi/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi; 4h 11m by a CA: GST registration, GSTR-1/3B/9 filing, ITC reconciliation, e-way bills, data from Tally."
+    notes: "Hindi; 4h 11m by a CA: GST registration, GSTR-1/3B/9 filing, ITC reconciliation, e-way bills, data from Tally. 2026-09-24: Udemy India page shows current price ₹619, original price ₹2,799; cost_inr set to the original (list) price."
   - id: "web_coursera_google_technical_support_fundamentals"
     title: {en: "Technical Support Fundamentals (Google)", hi: "टेक्निकल सपोर्ट की बुनियादी बातें (गूगल)"}
     provider: "Coursera (Google)"
@@ -2241,7 +2241,7 @@ courses:
     url: "https://www.coursera.org/learn/low-intermediate-english-shopping-customer-service"
     cost_inr: 0
     cost_note: {en: "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid", hi: "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड"}
-    total_hours: null
+    total_hours: 20
     languages: ["en"]
     device: "phone"
     mode: "online"
@@ -2257,38 +2257,38 @@ courses:
     source_url: "https://www.coursera.org/learn/low-intermediate-english-shopping-customer-service"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Low-intermediate English for describing products and assisting customers; '2 weeks to complete' (hours/week not given, so total hours null)."
+    notes: "Low-intermediate English for describing products and assisting customers; '2 weeks to complete' (hours/week not given, so total hours null). 2026-09-24: page shows '2 weeks to complete at 10 hours a week' (= 20 h; module times add up to 22 h)."
   - id: "web_ignou_ccitsk"
     title: {en: "Certificate in Communication & IT Skills (CCITSK)", hi: "कम्युनिकेशन और आईटी स्किल्स सर्टिफिकेट (CCITSK)"}
     provider: "IGNOU (SOVET)"
     url: "https://www.ignou.ac.in/schools/programme/CCITSK"
-    cost_inr: null
-    cost_note: {en: "IGNOU programme fee applies (amount not rendered on the page — check 'Duration & Fee' on the IGNOU site)", hi: "IGNOU प्रोग्राम फ़ीस लगती है (राशि पेज पर नहीं दिखी — IGNOU साइट पर 'Duration & Fee' देखें)"}
-    total_hours: null
+    cost_inr: 5900
+    cost_note: {en: "₹5,900 for the full programme (IGNOU programme page, 2026-09-24)", hi: "पूरे प्रोग्राम के लिए ₹5,900 (IGNOU प्रोग्राम पेज, 24-09-2026)"}
+    total_hours: 480
     languages: ["en"]
-    device: null
+    device: "computer"
     mode: "blended"
     credential: {en: "IGNOU certificate (university)", hi: "IGNOU सर्टिफिकेट (विश्वविद्यालय)"}
     recognition: "government"
     prerequisites: []
     skills: ["english_basic", "workplace_communication", "computer_basics"]
     fields: ["customer_service_bpo", "office_admin_hr", "data_entry_backoffice"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "wadhwani_employability"
+    why_paid: {en: "University certificate (IGNOU) in English communication and IT skills; the free course gives only a completion certificate.", hi: "अंग्रेज़ी बातचीत और IT स्किल में यूनिवर्सिटी (IGNOU) सर्टिफ़िकेट; मुफ़्त कोर्स में सिर्फ़ पूरा करने का सर्टिफ़िकेट मिलता है।"}
     level: 1
     source: "firecrawl:www.ignou.ac.in"
     source_url: "https://www.ignou.ac.in/schools/programme/CCITSK"
     verified: true
     verified_at: "2026-09-24"
-    notes: "16 credits: BPOI-006 English Communication + BPOI-007 IT Skills; medium English. Distance (ODL) programme; fee/duration not rendered."
+    notes: "16 credits: BPOI-006 English Communication + BPOI-007 IT Skills; medium English. Distance (ODL) programme; fee/duration not rendered. 2026-09-24: IGNOU page confirms 'INR(Rs.): 5,900.00/- for Full Programme', duration 6-24 months. total_hours = 16 credits x 30 h. One credit = 30 hours of study (IGNOU programme pages, e.g. BAM/BAGS). Device computer: the IT skills course (BPOI-007) needs computer practice."
   - id: "web_ignou_cit"
     title: {en: "Certificate in Information Technology (CIT)", hi: "सूचना प्रौद्योगिकी सर्टिफिकेट (CIT)"}
     provider: "IGNOU (SOCIS)"
     url: "https://www.ignou.ac.in/schools/programme/CIT"
-    cost_inr: null
-    cost_note: {en: "IGNOU programme fee applies (amount not rendered on the page — check 'Duration & Fee' on the IGNOU site)", hi: "IGNOU प्रोग्राम फ़ीस लगती है (राशि पेज पर नहीं दिखी — IGNOU साइट पर 'Duration & Fee' देखें)"}
-    total_hours: null
-    languages: ["en", "hi"]
+    cost_inr: 6200
+    cost_note: {en: "₹6,200 for the full programme (IGNOU programme page, 2026-09-24)", hi: "पूरे प्रोग्राम के लिए ₹6,200 (IGNOU प्रोग्राम पेज, 24-09-2026)"}
+    total_hours: 540
+    languages: ["en"]
     device: "computer"
     mode: "blended"
     credential: {en: "IGNOU certificate (university)", hi: "IGNOU सर्टिफिकेट (विश्वविद्यालय)"}
@@ -2296,60 +2296,60 @@ courses:
     prerequisites: []
     skills: ["computer_basics", "hardware_basics", "internet_email"]
     fields: ["it_support", "data_entry_backoffice"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "bharatskills_copa_content"
+    why_paid: {en: "University certificate (IGNOU) with a computer lab course; the free material has no university certificate.", hi: "कंप्यूटर लैब कोर्स के साथ यूनिवर्सिटी (IGNOU) सर्टिफ़िकेट; मुफ़्त सामग्री में यूनिवर्सिटी सर्टिफ़िकेट नहीं है।"}
     level: 1
     source: "firecrawl:www.ignou.ac.in"
     source_url: "https://www.ignou.ac.in/schools/programme/CIT"
     verified: true
     verified_at: "2026-09-24"
-    notes: "18 credits: computer systems, intro to IT, web/multimedia, plus a lab course; medium English/Hindi. ODL; fee/duration not rendered."
+    notes: "18 credits: computer systems, intro to IT, web/multimedia, plus a lab course; medium English/Hindi. ODL; fee/duration not rendered. 2026-09-24: IGNOU page confirms 'INR(Rs.): 6,200.00/- for Full Programme', duration 6-24 months, 'Medium of Instruction: English' (languages changed from en+hi to en to match the page). total_hours = 18 credits x 30 h. One credit = 30 hours of study (IGNOU programme pages, e.g. BAM/BAGS)."
   - id: "web_ignou_cncc"
     title: {en: "Certificate in Nutrition and Child Care (CNCC)", hi: "पोषण और बाल देखभाल सर्टिफिकेट (CNCC)"}
     provider: "IGNOU (SOCE)"
     url: "https://www.ignou.ac.in/schools/programme/CNCC"
-    cost_inr: null
-    cost_note: {en: "IGNOU programme fee applies (amount not rendered on the page — check 'Duration & Fee' on the IGNOU site)", hi: "IGNOU प्रोग्राम फ़ीस लगती है (राशि पेज पर नहीं दिखी — IGNOU साइट पर 'Duration & Fee' देखें)"}
-    total_hours: null
-    languages: null
-    device: null
+    cost_inr: 2600
+    cost_note: {en: "₹2,600 for the full programme; exam fee extra as decided by IGNOU (programme page, 2026-09-24)", hi: "पूरे प्रोग्राम के लिए ₹2,600; परीक्षा फ़ीस अलग, IGNOU तय करता है (प्रोग्राम पेज, 24-09-2026)"}
+    total_hours: 480
+    languages: ["en", "hi"]
+    device: "phone"
     mode: "blended"
     credential: {en: "IGNOU certificate (university)", hi: "IGNOU सर्टिफिकेट (विश्वविद्यालय)"}
     recognition: "government"
     prerequisites: []
     skills: ["nutrition_basics", "child_development"]
     fields: ["education_teaching", "healthcare_support"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "spoken_health_nutrition"
+    why_paid: {en: "Low-fee university certificate (IGNOU) in nutrition and child care, in Hindi or English; the free course is shorter and has no university certificate.", hi: "कम फ़ीस में पोषण और बच्चों की देखभाल का यूनिवर्सिटी (IGNOU) सर्टिफ़िकेट, हिंदी या अंग्रेज़ी में; मुफ़्त कोर्स छोटा है और यूनिवर्सिटी सर्टिफ़िकेट नहीं मिलता।"}
     level: 1
     source: "firecrawl:www.ignou.ac.in"
     source_url: "https://www.ignou.ac.in/schools/programme/CNCC"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Two 8-credit courses: Nutrition for the Community; Organizing Child Care Services. Medium/fee/duration not rendered."
+    notes: "Two 8-credit courses: Nutrition for the Community; Organizing Child Care Services. Medium/fee/duration not rendered. 2026-09-24: IGNOU page confirms 'INR(Rs.): 2,600.00/- for Full Programme' (exam fee not included), duration 6-24 months, 'Medium of Instruction: English and Hindi'. total_hours = 16 credits x 30 h. One credit = 30 hours of study (IGNOU programme pages, e.g. BAM/BAGS). Device phone: theory-only courses; study material is on IGNOU's official e-Content app."
   - id: "web_ignou_chha"
     title: {en: "Certificate in Home Health Assistance (CHHA)", hi: "होम हेल्थ असिस्टेंस सर्टिफिकेट (CHHA)"}
     provider: "IGNOU (SOHS)"
     url: "https://www.ignou.ac.in/schools/programme/CHHA"
-    cost_inr: null
-    cost_note: {en: "IGNOU programme fee applies (amount not rendered on the page — check 'Duration & Fee' on the IGNOU site)", hi: "IGNOU प्रोग्राम फ़ीस लगती है (राशि पेज पर नहीं दिखी — IGNOU साइट पर 'Duration & Fee' देखें)"}
-    total_hours: null
-    languages: null
-    device: null
+    cost_inr: 6000
+    cost_note: {en: "₹6,000 for the full programme; exam fee extra as decided by IGNOU (programme page, 2026-09-24)", hi: "पूरे प्रोग्राम के लिए ₹6,000; परीक्षा फ़ीस अलग, IGNOU तय करता है (प्रोग्राम पेज, 24-09-2026)"}
+    total_hours: 540
+    languages: ["en"]
+    device: "phone"
     mode: "blended"
     credential: {en: "IGNOU certificate (university)", hi: "IGNOU सर्टिफिकेट (विश्वविद्यालय)"}
     recognition: "government"
     prerequisites: []
     skills: ["patient_care", "elderly_care", "first_aid"]
     fields: ["healthcare_support"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "pmkvy_home_health_aide"
+    why_paid: {en: "University certificate (IGNOU) with a practical skills lab at a study centre; the free PMKVY course is a government skill certificate.", hi: "स्टडी सेंटर पर प्रैक्टिकल लैब के साथ यूनिवर्सिटी (IGNOU) सर्टिफ़िकेट; मुफ़्त PMKVY कोर्स में सरकारी स्किल सर्टिफ़िकेट मिलता है।"}
     level: 1
     source: "firecrawl:www.ignou.ac.in"
     source_url: "https://www.ignou.ac.in/schools/programme/CHHA"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Courses BHT-016/017 (theory) and BHTL-018 practical skills lab (credits 4+2+12); includes emergency care basics. Practical component needs a study centre. Medium/fee/duration not rendered."
+    notes: "Courses BHT-016/017 (theory) and BHTL-018 practical skills lab (credits 4+2+12); includes emergency care basics. Practical component needs a study centre. Medium/fee/duration not rendered. 2026-09-24: IGNOU page confirms 'INR(Rs.): 6,000.00/- for Full Programme' (exam fee not included), duration 6-24 months, 'Medium of Instruction: English'. total_hours = 18 credits (4+2+12) x 30 h. One credit = 30 hours of study (IGNOU programme pages, e.g. BAM/BAGS). Device phone: theory material is on IGNOU's official e-Content app; the practical lab is done in person at the study centre."
   - id: "web_ciscoacad_operating_systems_basics"
     title: {en: "Operating Systems Basics", hi: "ऑपरेटिंग सिस्टम की बुनियादी बातें"}
     provider: "Cisco Networking Academy"
@@ -2395,7 +2395,7 @@ courses:
     source_url: "https://www.netacad.com/courses/digital-awareness?courseLang=en-US"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Beginner, self-paced, 6 hours: internet search, strong passwords, fixing slow/Wi-Fi problems, avoiding phishing. Part of Cisco's Digital Literacy collection."
+    notes: "Beginner, self-paced, 6 hours: internet search, strong passwords, fixing slow/Wi-Fi problems, avoiding phishing. Part of Cisco's Digital Literacy collection. 2026-09-24 re-check: page does not mention mobile access; no official Cisco NetAcad learning app found - device left null."
   - id: "web_sidh_personal_security_officer"
     title: {en: "Personal Security Officer", hi: "पर्सनल सिक्योरिटी ऑफ़िसर"}
     provider: "Skill India Digital Hub (Management & Entrepreneurship and Professional Skills Council)"
@@ -2510,7 +2510,7 @@ courses:
     source_url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/spoken-english"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Beginner, 1.5 hours: pronunciation, vocabulary, professional etiquette, conversation. Language of instruction not stated (English)."
+    notes: "Beginner, 1.5 hours: pronunciation, vocabulary, professional etiquette, conversation. Language of instruction not stated (English). 2026-09-24 re-check: course page states no teaching language (checked in full) - languages left null."
   - id: "web_greatlearning_html_tutorial"
     title: {en: "HTML Tutorial (Free HTML Course)", hi: "एचटीएमएल ट्यूटोरियल (मुफ़्त कोर्स)"}
     provider: "Great Learning Academy"
@@ -2561,8 +2561,8 @@ courses:
     title: {en: "Job Oriented Manual Testing Course in Hindi", hi: "नौकरी के लिए मैनुअल टेस्टिंग कोर्स (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/manual_testing_for_job/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 2309
+    cost_note: {en: "Udemy price changes often; was on sale for ₹489 (list ₹2,309) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹489 थी (असली कीमत ₹2,309)।"}
     total_hours: 7.63
     languages: ["hi"]
     device: "computer"
@@ -2579,13 +2579,13 @@ courses:
     source_url: "https://www.udemy.com/course/manual_testing_for_job/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi; 7h 38m of manual testing concepts aimed at job interviews."
+    notes: "Hindi; 7h 38m of manual testing concepts aimed at job interviews. 2026-09-24: Udemy India page shows current price ₹489, original price ₹2,309; cost_inr set to the original (list) price."
   - id: "web_udemy_power_bi_hindi"
     title: {en: "Master Power BI in Hindi: Beginner to Pro", hi: "पावर बीआई हिंदी में: शुरुआती से प्रो"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/powerbi-learn-in-hindi-for-beginners-to-pro/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 2939
+    cost_note: {en: "Udemy price changes often; was on sale for ₹459 (list ₹2,939) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹459 थी (असली कीमत ₹2,939)।"}
     total_hours: 15.72
     languages: ["hi"]
     device: "computer"
@@ -2595,20 +2595,20 @@ courses:
     prerequisites: []
     skills: ["power_bi", "data_analysis", "mis_reporting"]
     fields: ["data_analytics", "data_entry_backoffice"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "web_greatlearning_business_intelligence_hindi"
+    why_paid: {en: "Longer Hindi Power BI course with DAX, dashboards and projects; the free Hindi course is a shorter introduction.", hi: "लंबा हिंदी Power BI कोर्स, DAX, डैशबोर्ड और प्रोजेक्ट के साथ; मुफ़्त हिंदी कोर्स छोटा परिचय है।"}
     level: 2
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/powerbi-learn-in-hindi-for-beginners-to-pro/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi; 15h 43m: dashboards, DAX, data visualisation with projects. Needs a Windows computer for Power BI Desktop."
+    notes: "Hindi; 15h 43m: dashboards, DAX, data visualisation with projects. Needs a Windows computer for Power BI Desktop. 2026-09-24: Udemy India page shows current price ₹459, original price ₹2,939; cost_inr set to the original (list) price."
   - id: "web_udemy_beginners_stitching_indian_sewing"
     title: {en: "Beginners Stitching Course (Basic Indian Sewing Course)", hi: "शुरुआती सिलाई कोर्स (बेसिक इंडियन सिलाई)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/beginners-stitching-course-basic-indian-sewing-course/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 1909
+    cost_note: {en: "Udemy price changes often; was on sale for ₹469 (list ₹1,909) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹469 थी (असली कीमत ₹1,909)।"}
     total_hours: 1.72
     languages: ["en"]
     device: "phone"
@@ -2618,20 +2618,20 @@ courses:
     prerequisites: []
     skills: ["tailoring", "sewing_machine_operation", "pattern_making"]
     fields: ["apparel_tailoring"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "usha_silai_school"
+    why_paid: {en: "Video lessons you can watch at home any time; the free option needs you to join a local silai school.", hi: "वीडियो पाठ, घर पर कभी भी देख सकते हैं; मुफ़्त विकल्प के लिए पास के सिलाई स्कूल में जाना पड़ता है।"}
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/beginners-stitching-course-basic-indian-sewing-course/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "1h 43m (English): machine handling, straight/zigzag stitches, measuring, drafting shorts/pants/skirts/petticoats. Needs a sewing machine to practise."
+    notes: "1h 43m (English): machine handling, straight/zigzag stitches, measuring, drafting shorts/pants/skirts/petticoats. Needs a sewing machine to practise. 2026-09-24: Udemy India page shows current price ₹469, original price ₹1,909; cost_inr set to the original (list) price."
   - id: "web_udemy_saree_blouse_stitching_beginners"
     title: {en: "Indian Saree Blouse Stitching Course for Beginners", hi: "शुरुआती लोगों के लिए साड़ी ब्लाउज़ सिलाई कोर्स"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/indian-saree-blouse-stitching-course-for-beginners/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 1679
+    cost_note: {en: "Udemy price changes often; was on sale for ₹459 (list ₹1,679) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹459 थी (असली कीमत ₹1,679)।"}
     total_hours: 2.93
     languages: ["en"]
     device: "phone"
@@ -2641,14 +2641,14 @@ courses:
     prerequisites: []
     skills: ["tailoring", "pattern_making"]
     fields: ["apparel_tailoring"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "usha_silai_school"
+    why_paid: {en: "Step-by-step blouse stitching videos you can watch at home; the free option needs you to join a local silai school.", hi: "ब्लाउज़ सिलाई के स्टेप-बाय-स्टेप वीडियो, घर पर देख सकते हैं; मुफ़्त विकल्प के लिए पास के सिलाई स्कूल में जाना पड़ता है।"}
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/indian-saree-blouse-stitching-course-for-beginners/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "2h 56m (English, auto-captions): blouse pattern drafting, cutting and stitching step by step."
+    notes: "2h 56m (English, auto-captions): blouse pattern drafting, cutting and stitching step by step. 2026-09-24: Udemy India page shows current price ₹459, original price ₹1,679; cost_inr set to the original (list) price."
   - id: "web_alison_warehouse_inventory_stock_supply"
     title: {en: "Warehouse Management: Inventory, Stock and Supply Chains", hi: "वेयरहाउस मैनेजमेंट: इन्वेंटरी, स्टॉक और सप्लाई चेन"}
     provider: "Alison"
@@ -3062,7 +3062,7 @@ courses:
     source_url: "https://onlinecourses.swayam2.ac.in/nos23_ge16/preview"
     verified: false
     verified_at: null
-    notes: "From search snippet; not page-verified. SWAYAM preview pages are JavaScript-rendered; the Summary tab (duration/language/fees) could not be read without browser clicks, so only search-snippet facts are used. NIOS vocational course for domestic voice customer-care roles."
+    notes: "From search snippet; not page-verified. SWAYAM preview pages are JavaScript-rendered; the Summary tab (duration/language/fees) could not be read without browser clicks, so only search-snippet facts are used. NIOS vocational course for domestic voice customer-care roles. 2026-09-24 re-check: the SWAYAM preview page renders only the Course Information tab; the Summary tab (duration, language, fees) needs a click, which is not allowed in this project - left null."
   - id: "web_swayam_nios_auto_service_tech_4w"
     title: {en: "Vocational: Automotive Service Technician (Four-Wheeler) (NIOS)", hi: "व्यावसायिक: ऑटोमोटिव सर्विस टेक्नीशियन (चार पहिया) (NIOS)"}
     provider: "SWAYAM (NIOS)"
@@ -3085,7 +3085,7 @@ courses:
     source_url: "https://onlinecourses.swayam2.ac.in/nos25_ge14/preview"
     verified: false
     verified_at: null
-    notes: "From search snippet; not page-verified. SWAYAM preview pages are JavaScript-rendered; the Summary tab (duration/language/fees) could not be read without browser clicks, so only search-snippet facts are used. Maintaining and repairing light and heavy vehicles."
+    notes: "From search snippet; not page-verified. SWAYAM preview pages are JavaScript-rendered; the Summary tab (duration/language/fees) could not be read without browser clicks, so only search-snippet facts are used. Maintaining and repairing light and heavy vehicles. 2026-09-24 re-check: the SWAYAM preview page renders only the Course Information tab; the Summary tab (duration, language, fees) needs a click, which is not allowed in this project - left null."
   - id: "web_swayam_nios_mushroom_production"
     title: {en: "Vocational: Mushroom Production (NIOS)", hi: "व्यावसायिक: मशरूम उत्पादन (NIOS)"}
     provider: "SWAYAM (NIOS)"
@@ -3108,7 +3108,7 @@ courses:
     source_url: "https://onlinecourses.swayam2.ac.in/nos25_ge20/preview"
     verified: false
     verified_at: null
-    notes: "From search snippet; not page-verified. SWAYAM preview pages are JavaScript-rendered; the Summary tab (duration/language/fees) could not be read without browser clicks, so only search-snippet facts are used. Mushroom cultivation as an add-on income source for farmers (closest taxonomy skill: crop_advisory)."
+    notes: "From search snippet; not page-verified. SWAYAM preview pages are JavaScript-rendered; the Summary tab (duration/language/fees) could not be read without browser clicks, so only search-snippet facts are used. Mushroom cultivation as an add-on income source for farmers (closest taxonomy skill: crop_advisory). 2026-09-24 re-check: the SWAYAM preview page renders only the Course Information tab; the Summary tab (duration, language, fees) needs a click, which is not allowed in this project - left null."
   - id: "web_swayam_nios_basic_computing_608"
     title: {en: "Vocational: Basic Computing (608) (NIOS)", hi: "व्यावसायिक: बेसिक कंप्यूटिंग (608) (NIOS)"}
     provider: "SWAYAM (NIOS)"
@@ -3131,7 +3131,7 @@ courses:
     source_url: "https://onlinecourses.swayam2.ac.in/nos25_ge26/preview"
     verified: false
     verified_at: null
-    notes: "From search snippet; not page-verified. SWAYAM preview pages are JavaScript-rendered; the Summary tab (duration/language/fees) could not be read without browser clicks, so only search-snippet facts are used. Components of a computer, files and folders, internet and browsers, office suite (per an earlier search snippet for the nos24 run)."
+    notes: "From search snippet; not page-verified. SWAYAM preview pages are JavaScript-rendered; the Summary tab (duration/language/fees) could not be read without browser clicks, so only search-snippet facts are used. Components of a computer, files and folders, internet and browsers, office suite (per an earlier search snippet for the nos24 run). 2026-09-24 re-check: the SWAYAM preview page renders only the Course Information tab; the Summary tab (duration, language, fees) needs a click, which is not allowed in this project - left null."
   - id: "web_swayam_nios_beauty_therapy"
     title: {en: "Vocational: Beauty Therapy (NIOS)", hi: "व्यावसायिक: ब्यूटी थेरेपी (NIOS)"}
     provider: "SWAYAM (NIOS)"
@@ -3154,7 +3154,7 @@ courses:
     source_url: "https://onlinecourses.swayam2.ac.in/nos22_ge03/preview"
     verified: false
     verified_at: null
-    notes: "From search snippet; not page-verified. SWAYAM preview pages are JavaScript-rendered; the Summary tab (duration/language/fees) could not be read without browser clicks, so only search-snippet facts are used. NIOS vocational beauty therapy course (2022 run; check for a current run)."
+    notes: "From search snippet; not page-verified. SWAYAM preview pages are JavaScript-rendered; the Summary tab (duration/language/fees) could not be read without browser clicks, so only search-snippet facts are used. NIOS vocational beauty therapy course (2022 run; check for a current run). 2026-09-24 re-check: the SWAYAM preview page renders only the Course Information tab; the Summary tab (duration, language, fees) needs a click, which is not allowed in this project - left null."
   - id: "web_swayam_nios_community_health"
     title: {en: "Vocational: Community Health (NIOS)", hi: "व्यावसायिक: सामुदायिक स्वास्थ्य (NIOS)"}
     provider: "SWAYAM (NIOS)"
@@ -3177,18 +3177,18 @@ courses:
     source_url: "https://onlinecourses.swayam2.ac.in/nos23_ge11/preview"
     verified: false
     verified_at: null
-    notes: "From search snippet; not page-verified. SWAYAM preview pages are JavaScript-rendered; the Summary tab (duration/language/fees) could not be read without browser clicks, so only search-snippet facts are used. NIOS vocational community health course (2023 run; check for a current run). Skills tagged from course title only."
+    notes: "From search snippet; not page-verified. SWAYAM preview pages are JavaScript-rendered; the Summary tab (duration/language/fees) could not be read without browser clicks, so only search-snippet facts are used. NIOS vocational community health course (2023 run; check for a current run). Skills tagged from course title only. 2026-09-24 re-check: the SWAYAM preview page renders only the Course Information tab; the Summary tab (duration, language, fees) needs a click, which is not allowed in this project - left null."
   - id: "web_udemy_basic_computer_course_hindi"
     title: {en: "Basic Computer Course (BCC) from Scratch in Hindi/Urdu", hi: "बेसिक कंप्यूटर कोर्स (BCC) शुरू से - हिंदी/उर्दू"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/basic-computer-course-in-hindi/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 0
+    cost_note: {en: "Shown as Free on Udemy (India) on 2026-09-24; Udemy can change this later", hi: "24-09-2026 को Udemy (भारत) पर मुफ़्त दिखा; Udemy इसे बाद में बदल सकता है"}
     total_hours: 3
     languages: ["hi"]
     device: "phone"
     mode: "online"
-    credential: {en: "Udemy certificate of completion", hi: "Udemy कोर्स पूरा करने का सर्टिफिकेट"}
+    credential: {en: "No certificate (Udemy gives certificates only on paid courses)", hi: "सर्टिफ़िकेट नहीं (Udemy सिर्फ़ पेड कोर्स पर सर्टिफ़िकेट देता है)"}
     recognition: "completion"
     prerequisites: []
     skills: ["computer_basics", "hardware_basics", "internet_email"]
@@ -3200,13 +3200,13 @@ courses:
     source_url: "https://www.udemy.com/course/basic-computer-course-in-hindi/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi, 3 hours, beginner: hardware, operating systems, networking and internet basics. (Not the NIELIT BCC certificate.) Price not rendered; extraction hinted it may be free — unconfirmed."
+    notes: "Hindi, 3 hours, beginner: hardware, operating systems, networking and internet basics. (Not the NIELIT BCC certificate.) Price not rendered; extraction hinted it may be free — unconfirmed. 2026-09-24: Udemy India page shows 'Current price Free' (free course) - cost_inr 0."
   - id: "web_udemy_zero_to_advance_computers_hindi"
     title: {en: "Zero to Advance in Computers (Hindi)", hi: "कंप्यूटर शून्य से एडवांस तक (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/zero-to-advance-in-computers-in-hindi-2023/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 809
+    cost_note: {en: "Udemy price changes often; was on sale for ₹519 (list ₹809) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹519 थी (असली कीमत ₹809)।"}
     total_hours: 2.67
     languages: ["hi"]
     device: "phone"
@@ -3216,21 +3216,21 @@ courses:
     prerequisites: []
     skills: ["computer_basics", "it_troubleshooting", "cyber_safety", "ai_tools_basics"]
     fields: ["data_entry_backoffice", "office_admin_hr", "it_support"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "web_ciscoacad_operating_systems_basics"
+    why_paid: {en: "Taught in Hindi from zero, including AI tools; the free option is in English.", hi: "हिंदी में बिल्कुल शुरू से, AI टूल्स समेत; मुफ़्त विकल्प अंग्रेज़ी में है।"}
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/zero-to-advance-in-computers-in-hindi-2023/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi, 2h 40m, beginner: OS, software, hardware, networks, storage, security, troubleshooting, intro to AI."
+    notes: "Hindi, 2h 40m, beginner: OS, software, hardware, networks, storage, security, troubleshooting, intro to AI. 2026-09-24: Udemy India page shows current price ₹519, original price ₹809; cost_inr set to the original (list) price."
   - id: "web_coursera_asu_teach_english_lesson_design"
     title: {en: "Teach English Now! Lesson Design and Assessment", hi: "अंग्रेज़ी पढ़ाएँ! पाठ योजना और आकलन"}
     provider: "Coursera (Arizona State University)"
     url: "https://www.coursera.org/learn/lesson-design"
-    cost_inr: 0
-    cost_note: {en: "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid", hi: "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड"}
-    total_hours: null
+    cost_inr: null
+    cost_note: {en: "Page says course materials may need the paid certificate track or a free trial; free access not confirmed", hi: "पेज के अनुसार कोर्स सामग्री के लिए पेड सर्टिफ़िकेट या फ़्री ट्रायल लग सकता है; मुफ़्त पहुँच पक्की नहीं"}
+    total_hours: 20
     languages: ["en"]
     device: "phone"
     mode: "online"
@@ -3246,7 +3246,7 @@ courses:
     source_url: "https://www.coursera.org/learn/lesson-design"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Lesson planning and assessment for English teachers; '2 weeks to complete' (hours/week not given, so total hours null). Subtitles in 26 languages."
+    notes: "Lesson planning and assessment for English teachers; '2 weeks to complete' (hours/week not given, so total hours null). Subtitles in 26 languages. 2026-09-24: page shows '2 weeks to complete at 10 hours a week' (= 20 h; module times add up to 19 h). Page FAQ also says course materials may need the paid Certificate experience or a free trial - audit availability should be re-checked."
   - id: "web_coursera_microsoft_intro_web_development"
     title: {en: "Introduction to Web Development (Microsoft)", hi: "वेब डेवलपमेंट का परिचय (माइक्रोसॉफ्ट)"}
     provider: "Coursera (Microsoft)"
@@ -3366,8 +3366,8 @@ courses:
     title: {en: "Mobile Repairing Course Online - Full A to Z (Urdu/Hindi)", hi: "मोबाइल रिपेयरिंग कोर्स - A से Z (उर्दू/हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/mobile-repairing-course-online-full-a-to-z-urdu-hindi/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 799
+    cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹799)।"}
     total_hours: 1.05
     languages: ["hi"]
     device: "phone"
@@ -3377,20 +3377,20 @@ courses:
     prerequisites: []
     skills: ["mobile_repair"]
     fields: ["mobile_telecom"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "pmkvy_mobile_hardware_repair"
+    why_paid: {en: "Hindi/Urdu video course you can watch any time at home; the free option needs you to attend a training centre.", hi: "हिंदी/उर्दू वीडियो कोर्स, घर पर कभी भी देख सकते हैं; मुफ़्त विकल्प के लिए ट्रेनिंग सेंटर जाना पड़ता है।"}
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/mobile-repairing-course-online-full-a-to-z-urdu-hindi/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "1h 3m beginner course: LCD, power IC, charging port, SIM jacket, mic/speaker repair, disassembly. Page lists the course language as Urdu; the title says Urdu/Hindi (spoken Hindustani)."
+    notes: "1h 3m beginner course: LCD, power IC, charging port, SIM jacket, mic/speaker repair, disassembly. Page lists the course language as Urdu; the title says Urdu/Hindi (spoken Hindustani). 2026-09-24: Udemy India page shows current price ₹449, original price ₹799; cost_inr set to the original (list) price."
   - id: "web_udemy_laptop_hardware_repair_hindi"
     title: {en: "Laptop Hardware & Repairing - Beginning to Advance (Hindi)", hi: "लैपटॉप हार्डवेयर और रिपेयरिंग (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/laptop-hardware-course/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 2319
+    cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹2,319) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹2,319)।"}
     total_hours: 4.2
     languages: ["hi"]
     device: "phone"
@@ -3400,20 +3400,20 @@ courses:
     prerequisites: []
     skills: ["hardware_basics", "it_troubleshooting", "electronics_repair"]
     fields: ["it_support", "electrical_electronics"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "cisco_computer_hardware_basics"
+    why_paid: {en: "Taught in Hindi with laptop repair practice; the free options are in English and cover computers in general.", hi: "हिंदी में, लैपटॉप रिपेयर के अभ्यास के साथ; मुफ़्त विकल्प अंग्रेज़ी में हैं और सामान्य कंप्यूटर पर हैं।"}
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/laptop-hardware-course/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi, 4h 12m, beginner: laptop components, safe disassembly/reassembly, diagnosing and replacing faulty parts."
+    notes: "Hindi, 4h 12m, beginner: laptop components, safe disassembly/reassembly, diagnosing and replacing faulty parts. 2026-09-24: Udemy India page shows current price ₹449, original price ₹2,319; cost_inr set to the original (list) price."
   - id: "web_udemy_ms_office_complete_hindi"
     title: {en: "MS Office Complete Training in Hindi - Basic to Expert", hi: "एमएस ऑफ़िस पूरी ट्रेनिंग हिंदी में - बेसिक से एक्सपर्ट"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/ms-office-complete-training-in-hindi-basic-to-expert-level/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 3209
+    cost_note: {en: "Udemy price changes often; was on sale for ₹529 (list ₹3,209) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹529 थी (असली कीमत ₹3,209)।"}
     total_hours: 17.07
     languages: ["hi"]
     device: "computer"
@@ -3430,13 +3430,13 @@ courses:
     source_url: "https://www.udemy.com/course/ms-office-complete-training-in-hindi-basic-to-expert-level/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi, 17h 4m: Word (styles, mail merge), Excel (functions, pivot tables, macros), PowerPoint, Access basics."
+    notes: "Hindi, 17h 4m: Word (styles, mail merge), Excel (functions, pivot tables, macros), PowerPoint, Access basics. 2026-09-24: Udemy India page shows current price ₹529, original price ₹3,209; cost_inr set to the original (list) price."
   - id: "web_udemy_video_editing_beginner_hindi"
     title: {en: "Video Editing Course for Beginner in Hindi", hi: "शुरुआती लोगों के लिए वीडियो एडिटिंग कोर्स (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/video-editing-course-for-beginner/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 799
+    cost_note: {en: "Udemy price changes often; was on sale for ₹459 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹459 थी (असली कीमत ₹799)।"}
     total_hours: 1.93
     languages: ["hi"]
     device: "phone"
@@ -3446,14 +3446,14 @@ courses:
     prerequisites: []
     skills: ["video_editing"]
     fields: ["design_video", "digital_marketing"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "davinci_resolve_training"
+    why_paid: {en: "Taught in Hindi for beginners; the free training is in English.", hi: "शुरुआती लोगों के लिए हिंदी में; मुफ़्त ट्रेनिंग अंग्रेज़ी में है।"}
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/video-editing-course-for-beginner/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi, 1h 56m beginner course on low-budget video editing with a practice project."
+    notes: "Hindi, 1h 56m beginner course on low-budget video editing with a practice project. 2026-09-24: Udemy India page shows current price ₹459, original price ₹799; cost_inr set to the original (list) price."
   - id: "web_mslearn_intro_collaborating_teams"
     title: {en: "Introduction to collaborating with Microsoft Teams", hi: "माइक्रोसॉफ्ट टीम्स के साथ मिलकर काम करने का परिचय"}
     provider: "Microsoft Learn"
@@ -3462,7 +3462,7 @@ courses:
     cost_note: {en: "Free on Microsoft Learn (free Microsoft account needed to track progress)", hi: "माइक्रोसॉफ्ट लर्न पर मुफ़्त (प्रगति सेव करने के लिए मुफ़्त माइक्रोसॉफ्ट अकाउंट)"}
     total_hours: 0.42
     languages: ["en"]
-    device: null
+    device: "phone"
     mode: "online"
     credential: {en: "Microsoft Learn trophy/badge on your profile (no formal certificate)", hi: "माइक्रोसॉफ्ट लर्न प्रोफ़ाइल पर ट्रॉफी/बैज (औपचारिक सर्टिफिकेट नहीं)"}
     recognition: "industry"
@@ -3476,7 +3476,7 @@ courses:
     source_url: "https://learn.microsoft.com/en-us/training/modules/introduction-to-collaborating-microsoft-teams/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Beginner module (25 min, 6 units) on communicating and collaborating in Microsoft Teams. Closest taxonomy skill for office collaboration tools is google_workspace; see taxonomy gaps."
+    notes: "Beginner module (25 min, 6 units) on communicating and collaborating in Microsoft Teams. Closest taxonomy skill for office collaboration tools is google_workspace; see taxonomy gaps. 2026-09-24: device phone by rule - Microsoft Learn is responsive web and this 25-minute module is reading, no hands-on exercise."
   - id: "web_mslearn_intro_office_home_business_2024"
     title: {en: "Introduction to Office Home & Business 2024", hi: "ऑफ़िस होम एंड बिज़नेस 2024 का परिचय"}
     provider: "Microsoft Learn"
@@ -3485,7 +3485,7 @@ courses:
     cost_note: {en: "Free on Microsoft Learn (free Microsoft account needed to track progress)", hi: "माइक्रोसॉफ्ट लर्न पर मुफ़्त (प्रगति सेव करने के लिए मुफ़्त माइक्रोसॉफ्ट अकाउंट)"}
     total_hours: 0.35
     languages: ["en"]
-    device: null
+    device: "phone"
     mode: "online"
     credential: {en: "Microsoft Learn trophy/badge on your profile (no formal certificate)", hi: "माइक्रोसॉफ्ट लर्न प्रोफ़ाइल पर ट्रॉफी/बैज (औपचारिक सर्टिफिकेट नहीं)"}
     recognition: "industry"
@@ -3499,16 +3499,16 @@ courses:
     source_url: "https://learn.microsoft.com/en-us/training/modules/introduction-to-office-home-and-business-2024/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Beginner module (21 min, 6 units): overview of Word, Excel, PowerPoint, Outlook and OneNote in Office 2024; no prerequisites. An overview, not hands-on training."
+    notes: "Beginner module (21 min, 6 units): overview of Word, Excel, PowerPoint, Outlook and OneNote in Office 2024; no prerequisites. An overview, not hands-on training. 2026-09-24: device phone by rule - Microsoft Learn is responsive web and this module is an overview (reading), not hands-on Office practice."
   - id: "web_edx_dartmouth_retail_fundamentals"
     title: {en: "Retail Fundamentals (DartmouthX)", hi: "रिटेल की बुनियादी बातें (डार्टमाउथX)"}
     provider: "edX (Dartmouth College)"
     url: "https://www.edx.org/learn/retail/dartmouth-college-retail-fundamentals"
-    cost_inr: null
-    cost_note: {en: "Verified certificate track priced in USD (US$249 shown) — not converted; audit availability not shown", hi: "सर्टिफिकेट ट्रैक की कीमत USD में (US$249) — रुपये में नहीं बदली; ऑडिट विकल्प पेज पर नहीं"}
-    total_hours: null
+    cost_inr: 0
+    cost_note: {en: "Free to audit (audit access expires after a set date); verified certificate US$249 (not converted)", hi: "मुफ़्त ऑडिट (ऑडिट की पहुँच एक तय तारीख़ तक); वेरिफ़ाइड सर्टिफ़िकेट US$249 (रुपये में नहीं बदला)"}
+    total_hours: 20
     languages: ["en"]
-    device: null
+    device: "phone"
     mode: "online"
     credential: {en: "edX verified certificate from DartmouthX (paid)", hi: "डार्टमाउथX का edX वेरिफ़ाइड सर्टिफिकेट (पेड)"}
     recognition: "university"
@@ -3522,7 +3522,7 @@ courses:
     source_url: "https://www.edx.org/learn/retail/dartmouth-college-retail-fundamentals"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Intermediate, 4 weeks (hours/week not given): forecasting, inventory, assortment planning and pricing. More suited to store supervisors than entry-level staff."
+    notes: "Intermediate, 4 weeks (hours/week not given): forecasting, inventory, assortment planning and pricing. More suited to store supervisors than entry-level staff. 2026-09-24: edX page shows 'Audit: Access Expires Oct 22' and 'Certificate: $249 USD'; '4 weeks, 3-5 hours per week'. total_hours = 4 x 5 (upper end of the range). Device phone: edX has an official mobile app and the course is video/reading with no software practice."
   - id: "web_coursera_hotel_front_office_operations"
     title: {en: "Hotel Front Office Operations", hi: "होटल फ्रंट ऑफ़िस ऑपरेशंस"}
     provider: "Coursera (Dubai College of Tourism)"
@@ -3734,8 +3734,8 @@ courses:
     title: {en: "Tally Prime Full Course in Hindi", hi: "टैली प्राइम पूरा कोर्स (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/tally-prime-full-course-in-hindi/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 799
+    cost_note: {en: "Udemy price changes often; was on sale for ₹459 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹459 थी (असली कीमत ₹799)।"}
     total_hours: 4.57
     languages: ["hi"]
     device: "computer"
@@ -3752,13 +3752,13 @@ courses:
     source_url: "https://www.udemy.com/course/tally-prime-full-course-in-hindi/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi, 4h 34m: company setup, vouchers, ledgers, inventory, GST, TDS, payroll, bank reconciliation."
+    notes: "Hindi, 4h 34m: company setup, vouchers, ledgers, inventory, GST, TDS, payroll, bank reconciliation. 2026-09-24: Udemy India page shows current price ₹459, original price ₹799; cost_inr set to the original (list) price."
   - id: "web_udemy_data_entry_basic_level_hindi"
     title: {en: "Data Entry Course - Basic Level (Hindi)", hi: "डेटा एंट्री कोर्स - बेसिक लेवल (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/learn-complete-data-entry-in-one-shot-in-hindi-language/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 799
+    cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹799)।"}
     total_hours: 4.67
     languages: ["hi"]
     device: "computer"
@@ -3775,13 +3775,13 @@ courses:
     source_url: "https://www.udemy.com/course/learn-complete-data-entry-in-one-shot-in-hindi-language/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi, 4h 40m: keyboarding, data entry software, verification, quality control, productivity."
+    notes: "Hindi, 4h 40m: keyboarding, data entry software, verification, quality control, productivity. 2026-09-24: Udemy India page shows current price ₹449, original price ₹799; cost_inr set to the original (list) price."
   - id: "web_udemy_autocad_electrical_hindi"
     title: {en: "Master AutoCAD Electrical from Scratch to Advance in Hindi", hi: "ऑटोकैड इलेक्ट्रिकल शुरू से एडवांस (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/autocad-electrical-in-hindi/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 2869
+    cost_note: {en: "Udemy price changes often; was on sale for ₹519 (list ₹2,869) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹519 थी (असली कीमत ₹2,869)।"}
     total_hours: 22.57
     languages: ["hi"]
     device: "computer"
@@ -3792,13 +3792,13 @@ courses:
     skills: ["autocad", "electrical_wiring"]
     fields: ["electrical_electronics"]
     free_alternative_id: null
-    why_paid: null
+    why_paid: {en: "AutoCAD Electrical taught in Hindi; no free AutoCAD Electrical course is in our list.", hi: "हिंदी में AutoCAD Electrical; हमारी सूची में कोई मुफ़्त AutoCAD Electrical कोर्स नहीं है।"}
     level: 2
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/autocad-electrical-in-hindi/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi/Urdu, 22h 34m: electrical schematic drawing, panel design and reports in AutoCAD Electrical (needs licensed software and a computer)."
+    notes: "Hindi/Urdu, 22h 34m: electrical schematic drawing, panel design and reports in AutoCAD Electrical (needs licensed software and a computer). 2026-09-24: Udemy India page shows current price ₹519, original price ₹2,869; cost_inr set to the original (list) price."
   - id: "web_ciscoacad_digital_safety_security"
     title: {en: "Digital Safety and Security Awareness", hi: "डिजिटल सुरक्षा और सिक्योरिटी जागरूकता"}
     provider: "Cisco Networking Academy (with OpenEDG)"
@@ -3918,8 +3918,8 @@ courses:
     title: {en: "Medical Records Department (MRD) Certification (Hindi)", hi: "मेडिकल रिकॉर्ड्स डिपार्टमेंट (MRD) सर्टिफिकेशन (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/certificate-in-medical-records-management-g/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 799
+    cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹799)।"}
     total_hours: 2.58
     languages: ["hi"]
     device: "phone"
@@ -3929,20 +3929,20 @@ courses:
     prerequisites: []
     skills: ["medical_terminology", "records_management", "medical_coding"]
     fields: ["healthcare_support", "data_entry_backoffice"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "web_alison_basics_medical_billing_coding"
+    why_paid: {en: "Focused on hospital medical records work, taught in Hindi; the free course is in English and about billing/coding.", hi: "अस्पताल के मेडिकल रिकॉर्ड के काम पर, हिंदी में; मुफ़्त कोर्स अंग्रेज़ी में और बिलिंग/कोडिंग पर है।"}
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/certificate-in-medical-records-management-g/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi, 2h 35m: types of medical records, terminology, hospital MRD workflow, coding/classification basics, retention and legal rules. 'Certification' is a Udemy completion certificate only."
+    notes: "Hindi, 2h 35m: types of medical records, terminology, hospital MRD workflow, coding/classification basics, retention and legal rules. 'Certification' is a Udemy completion certificate only. 2026-09-24: Udemy India page shows current price ₹449, original price ₹799; cost_inr set to the original (list) price."
   - id: "web_udemy_pharmacy_technician_basics"
     title: {en: "Certified Pharmacy Technician (CPhT) - Pharmacy Practice & Dispensing (Udemy)", hi: "फ़ार्मेसी टेक्नीशियन - दवा वितरण की बुनियादी बातें (Udemy)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/certificate-course-in-pharmacy/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 799
+    cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹799)।"}
     total_hours: 2.22
     languages: ["en"]
     device: "phone"
@@ -3952,14 +3952,14 @@ courses:
     prerequisites: []
     skills: ["pharmacy_dispensing", "medical_terminology"]
     fields: ["healthcare_support"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "pmkvy_pharmacy_assistant"
+    why_paid: {en: "Online video course you can watch any time; the free option needs you to attend a training centre.", hi: "ऑनलाइन वीडियो कोर्स, कभी भी देख सकते हैं; मुफ़्त विकल्प के लिए ट्रेनिंग सेंटर जाना पड़ता है।"}
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/certificate-course-in-pharmacy/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "English, 2h 13m: reading prescriptions, dispensing, dosage forms, storage and cold chain, controlled drugs. Despite the title, this is NOT the PTCB 'CPhT' credential and does not replace a D.Pharm for pharmacist roles in India."
+    notes: "English, 2h 13m: reading prescriptions, dispensing, dosage forms, storage and cold chain, controlled drugs. Despite the title, this is NOT the PTCB 'CPhT' credential and does not replace a D.Pharm for pharmacist roles in India. 2026-09-24: Udemy India page shows current price ₹449, original price ₹799; cost_inr set to the original (list) price."
   - id: "web_coursera_google_foundations_digital_marketing_ecommerce"
     title: {en: "Foundations of Digital Marketing and E-commerce (Google)", hi: "डिजिटल मार्केटिंग और ई-कॉमर्स की बुनियाद (गूगल)"}
     provider: "Coursera (Google)"
@@ -4194,8 +4194,8 @@ courses:
     title: {en: "Excel Practical Hindi Course - Office Work to Job Ready", hi: "एक्सेल प्रैक्टिकल हिंदी कोर्स - ऑफ़िस काम से नौकरी तक"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/excel-practical-training-in-hindi-for-job-and-office-work/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 799
+    cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹799)।"}
     total_hours: 5.48
     languages: ["hi"]
     device: "computer"
@@ -4212,13 +4212,13 @@ courses:
     source_url: "https://www.udemy.com/course/excel-practical-training-in-hindi-for-job-and-office-work/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi, 5h 29m, beginner-friendly practical Excel for office work and reporting."
+    notes: "Hindi, 5h 29m, beginner-friendly practical Excel for office work and reporting. 2026-09-24: Udemy India page shows current price ₹449, original price ₹799; cost_inr set to the original (list) price."
   - id: "web_udemy_learn_software_testing_hindi"
     title: {en: "Learn Software Testing in Hindi", hi: "सॉफ़्टवेयर टेस्टिंग सीखें (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/learn-software-testing-in-hindi/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 1349
+    cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹1,349) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹1,349)।"}
     total_hours: 1.85
     languages: ["hi"]
     device: "phone"
@@ -4228,43 +4228,43 @@ courses:
     prerequisites: []
     skills: ["manual_testing"]
     fields: ["software_testing"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "simplilearn_software_testing"
+    why_paid: {en: "Taught in Hindi with practical examples; the free options are in English.", hi: "हिंदी में, प्रैक्टिकल उदाहरणों के साथ; मुफ़्त विकल्प अंग्रेज़ी में हैं।"}
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/learn-software-testing-in-hindi/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi, 1h 51m overview of testing types and methodologies."
+    notes: "Hindi, 1h 51m overview of testing types and methodologies. 2026-09-24: Udemy India page shows current price ₹449, original price ₹1,349; cost_inr set to the original (list) price."
   - id: "web_udemy_canva_beginners_hindi"
     title: {en: "Canva for Beginners in Hindi - Learn Canva & Make Design Easy", hi: "शुरुआती लोगों के लिए कैनवा (हिंदी)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/canva-for-beginners-in-hindi-learn-canva-make-design-easy/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 0
+    cost_note: {en: "Shown as Free on Udemy (India) on 2026-09-24; Udemy can change this later", hi: "24-09-2026 को Udemy (भारत) पर मुफ़्त दिखा; Udemy इसे बाद में बदल सकता है"}
     total_hours: 1.97
     languages: ["hi"]
     device: "phone"
     mode: "online"
-    credential: {en: "Udemy certificate of completion", hi: "Udemy कोर्स पूरा करने का सर्टिफिकेट"}
+    credential: {en: "No certificate (Udemy gives certificates only on paid courses)", hi: "सर्टिफ़िकेट नहीं (Udemy सिर्फ़ पेड कोर्स पर सर्टिफ़िकेट देता है)"}
     recognition: "completion"
     prerequisites: []
     skills: ["canva_design"]
     fields: ["design_video", "digital_marketing"]
-    free_alternative_id: "simplilearn_canva"
-    why_paid: {en: "Taught in Hindi; free Canva course alternatives are in English", hi: "हिंदी में; मुफ़्त कैनवा कोर्स अंग्रेज़ी में हैं"}
+    free_alternative_id: null
+    why_paid: null
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/canva-for-beginners-in-hindi-learn-canva-make-design-easy/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi, 1h 58m, for complete beginners with no design knowledge."
+    notes: "Hindi, 1h 58m, for complete beginners with no design knowledge. 2026-09-24: Udemy India page shows 'Current price Free' (free course) - cost_inr 0."
   - id: "web_udemy_advance_computer_course_hindi"
     title: {en: "Advance Computer Course in Hindi/Urdu", hi: "एडवांस कंप्यूटर कोर्स (हिंदी/उर्दू)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/advance-computer-course-in-hindi-urdu/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 1409
+    cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹1,409) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹1,409)।"}
     total_hours: 5.35
     languages: ["hi"]
     device: "computer"
@@ -4274,14 +4274,14 @@ courses:
     prerequisites: []
     skills: ["computer_basics"]
     fields: ["data_entry_backoffice", "office_admin_hr"]
-    free_alternative_id: null
-    why_paid: null
+    free_alternative_id: "spoken_libreoffice_writer"
+    why_paid: {en: "One longer Hindi/Urdu course covering many computer topics; the free tutorials cover one software at a time.", hi: "एक ही लंबे हिंदी/उर्दू कोर्स में कई कंप्यूटर विषय; मुफ़्त ट्यूटोरियल एक समय में एक सॉफ़्टवेयर सिखाते हैं।"}
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/advance-computer-course-in-hindi-urdu/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi/Urdu, 5h 21m full computer course (page gives little topic detail; skills tagged conservatively)."
+    notes: "Hindi/Urdu, 5h 21m full computer course (page gives little topic detail; skills tagged conservatively). 2026-09-24: Udemy India page shows current price ₹449, original price ₹1,409; cost_inr set to the original (list) price."
   - id: "web_coursera_educba_logistics_management_fundamentals"
     title: {en: "Logistics Management Fundamentals (EDUCBA)", hi: "लॉजिस्टिक्स मैनेजमेंट की बुनियादी बातें (EDUCBA)"}
     provider: "Coursera (EDUCBA)"
@@ -4311,7 +4311,7 @@ courses:
     url: "https://www.coursera.org/learn/retail-management-supply-chain-fundamentals"
     cost_inr: 0
     cost_note: {en: "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid", hi: "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड"}
-    total_hours: null
+    total_hours: 20
     languages: ["en"]
     device: "phone"
     mode: "online"
@@ -4327,7 +4327,7 @@ courses:
     source_url: "https://www.coursera.org/learn/retail-management-supply-chain-fundamentals"
     verified: true
     verified_at: "2026-09-24"
-    notes: "'2 weeks to complete' (hours/week not given, so total hours null): retail supply chain, merchandising and pricing."
+    notes: "'2 weeks to complete' (hours/week not given, so total hours null): retail supply chain, merchandising and pricing. 2026-09-24: page shows '2 weeks to complete at 10 hours a week' (= 20 h; 9 module times also add up to 20 h)."
   - id: "web_coursera_asu_teach_english_technology"
     title: {en: "Teach English Now! Technology Enriched Teaching", hi: "अंग्रेज़ी पढ़ाएँ! तकनीक के साथ पढ़ाना"}
     provider: "Coursera (Arizona State University)"
@@ -4424,8 +4424,8 @@ courses:
     title: {en: "TallyPrime Full Course in Hindi - GST, TDS and Payroll", hi: "टैलीप्राइम पूरा कोर्स (हिंदी) - जीएसटी, टीडीएस और पेरोल"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/tallyprime-training-with-gst-2022-updated-in-hindi/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 799
+    cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹799)।"}
     total_hours: 5.03
     languages: ["hi"]
     device: "computer"
@@ -4442,30 +4442,30 @@ courses:
     source_url: "https://www.udemy.com/course/tallyprime-training-with-gst-2022-updated-in-hindi/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi, 5h 2m: accounting, inventory, sales/purchase orders, GST, taxation and payroll in TallyPrime."
+    notes: "Hindi, 5h 2m: accounting, inventory, sales/purchase orders, GST, taxation and payroll in TallyPrime. 2026-09-24: Udemy India page shows current price ₹449, original price ₹799; cost_inr set to the original (list) price."
   - id: "web_udemy_power_bi_hindi_part1"
     title: {en: "Microsoft Power BI in Hindi - Part 1", hi: "माइक्रोसॉफ्ट पावर बीआई हिंदी में - भाग 1"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/microsoft-power-bi-for-beginners-in-hindi/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 0
+    cost_note: {en: "Shown as Free on Udemy (India) on 2026-09-24; Udemy can change this later", hi: "24-09-2026 को Udemy (भारत) पर मुफ़्त दिखा; Udemy इसे बाद में बदल सकता है"}
     total_hours: 1.28
     languages: ["hi"]
     device: "computer"
     mode: "online"
-    credential: {en: "Udemy certificate of completion", hi: "Udemy कोर्स पूरा करने का सर्टिफिकेट"}
+    credential: {en: "No certificate (Udemy gives certificates only on paid courses)", hi: "सर्टिफ़िकेट नहीं (Udemy सिर्फ़ पेड कोर्स पर सर्टिफ़िकेट देता है)"}
     recognition: "completion"
     prerequisites: []
     skills: ["power_bi"]
     fields: ["data_analytics"]
-    free_alternative_id: "web_greatlearning_business_intelligence_hindi"
-    why_paid: {en: "Short Hindi intro; the free Great Learning BI course in Hindi covers concepts but less Power BI practice", hi: "छोटा हिंदी परिचय; मुफ़्त ग्रेट लर्निंग हिंदी BI कोर्स में पावर बीआई अभ्यास कम"}
+    free_alternative_id: null
+    why_paid: null
     level: 1
     source: "firecrawl:www.udemy.com"
     source_url: "https://www.udemy.com/course/microsoft-power-bi-for-beginners-in-hindi/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi, 1h 17m beginner intro to Power BI Desktop with hands-on assignments."
+    notes: "Hindi, 1h 17m beginner intro to Power BI Desktop with hands-on assignments. 2026-09-24: Udemy India page shows 'Current price Free' (free course) - cost_inr 0."
   - id: "web_coursera_calarts_fundamentals_graphic_design"
     title: {en: "Fundamentals of Graphic Design (CalArts)", hi: "ग्राफ़िक डिज़ाइन की बुनियादी बातें (CalArts)"}
     provider: "Coursera (California Institute of the Arts)"
@@ -4562,8 +4562,8 @@ courses:
     title: {en: "Software Manual Testing Full Course in Hindi/Urdu", hi: "सॉफ़्टवेयर मैनुअल टेस्टिंग पूरा कोर्स (हिंदी/उर्दू)"}
     provider: "Udemy"
     url: "https://www.udemy.com/course/software-manual-testing-full-course-in-hindi-urdu/"
-    cost_inr: null
-    cost_note: {en: "Paid Udemy course; price changes often (frequent sales) and was not shown on the page — check before buying", hi: "पेड Udemy कोर्स; कीमत अक्सर बदलती है (सेल) और पेज पर नहीं दिखी — खरीदने से पहले जाँचें"}
+    cost_inr: 799
+    cost_note: {en: "Udemy price changes often; was on sale for ₹519 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹519 थी (असली कीमत ₹799)।"}
     total_hours: 5.63
     languages: ["hi"]
     device: "computer"
@@ -4580,4 +4580,4 @@ courses:
     source_url: "https://www.udemy.com/course/software-manual-testing-full-course-in-hindi-urdu/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi/Urdu, 5h 38m, beginner: SDLC, STLC, bug life cycle, defect reporting."
+    notes: "Hindi/Urdu, 5h 38m, beginner: SDLC, STLC, bug life cycle, defect reporting. 2026-09-24: Udemy India page shows current price ₹519, original price ₹799; cost_inr set to the original (list) price."

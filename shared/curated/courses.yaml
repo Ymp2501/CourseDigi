@@ -947,7 +947,7 @@ courses:
     source_url: "https://www.istqb.org/"
     verified: false
     verified_at: null
-    notes: "Exam fee in India not confirmed (believed to be several thousand rupees) — cost left null. Not verified this session."
+    notes: "Exam fee in India not confirmed (believed to be several thousand rupees) — cost left null. Not verified this session. 2026-09-24 re-check: no official ITB/Pearson VUE page showing the India exam fee was found; an unofficial site (istqb.guru) quotes about ₹6,844 incl. GST - not used, cost left null."
   - id: "pmkvy_domestic_data_entry"
     title: {en: "Domestic data entry operator (Skill India job-role course)", hi: "डोमेस्टिक डाटा एंट्री ऑपरेटर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
@@ -1596,8 +1596,8 @@ courses:
     title: {en: "Certificate in Phlebotomy Assistance (CPHA)", hi: "फ़्लेबोटॉमी असिस्टेंस सर्टिफ़िकेट (CPHA)"}
     provider: "IGNOU (School of Health Sciences)"
     url: "https://www.ignou.ac.in/schools/programme/CPHA"
-    cost_inr: null
-    cost_note: null
+    cost_inr: 7500
+    cost_note: {en: "₹7,500 for the full programme (IGNOU programme page, 2026-09-24)", hi: "पूरे प्रोग्राम के लिए ₹7,500 (IGNOU प्रोग्राम पेज, 24-09-2026)"}
     total_hours: 480
     languages: ["en"]
     device: "phone"
@@ -1612,9 +1612,9 @@ courses:
     level: 1
     source: "curated"
     source_url: "https://www.ignou.ac.in/schools/programme/CPHA"
-    verified: false
-    verified_at: null
-    notes: "Programme existence and eligibility (12th with science) confirmed via search; fee not found — cost null. Hours estimated for a 6-month programme."
+    verified: true
+    verified_at: "2026-09-24"
+    notes: "Programme existence and eligibility (12th with science) confirmed via search; fee not found — cost null. Hours estimated for a 6-month programme. 2026-09-24: IGNOU programme page confirms 'INR(Rs.): 7,500.00/- for Full Programme', duration 6-24 months, medium English."
   - id: "openwho_hand_hygiene"
     title: {en: "Standard precautions: Hand hygiene / IPC courses", hi: "संक्रमण से बचाव: हाथों की सफ़ाई / IPC कोर्स"}
     provider: "OpenWHO (World Health Organization)"
@@ -1660,7 +1660,7 @@ courses:
     source_url: "https://www.indianredcross.org/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge: in-person first-aid courses at state/district branches. Fee and hours vary by branch — cost null. Not verified this session."
+    notes: "From prior knowledge: in-person first-aid courses at state/district branches. Fee and hours vary by branch — cost null. Not verified this session. 2026-09-24 re-check: IRCS first-aid page confirms a 16-hour Standard First Aid programme but shows no fee - cost left null (fees vary by branch)."
   - id: "aapc_cpc"
     title: {en: "Certified Professional Coder (CPC) — medical coding", hi: "सर्टिफ़ाइड प्रोफ़ेशनल कोडर (CPC) — मेडिकल कोडिंग"}
     provider: "AAPC (with Indian training partners)"
@@ -2442,7 +2442,7 @@ courses:
     source_url: "https://www.nielit.gov.in/content/online-course-solar-power-installation"
     verified: false
     verified_at: null
-    notes: "Course page seen via search; fee, hours and language not confirmed (cost null)."
+    notes: "Course page seen via search; fee, hours and language not confirmed (cost null). 2026-09-24 re-check: the course URL now redirects to NIELIT's error page; fee still unknown (cost null)."
   - id: "pmkvy_ac_technician"
     title: {en: "Field technician – air conditioner (Skill India job-role course)", hi: "फ़ील्ड टेक्नीशियन – एयर कंडीशनर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
@@ -2815,9 +2815,9 @@ courses:
     title: {en: "Certificate course in CNC turning", hi: "CNC टर्निंग सर्टिफ़िकेट कोर्स"}
     provider: "MSME Technology Centre (Tool Room), Rohtak"
     url: "https://www.msmetcrohtak.org/courses/cccm-2/"
-    cost_inr: null
-    cost_note: null
-    total_hours: 200
+    cost_inr: 25000
+    cost_note: {en: "₹25,000 course fee (Rohtak tool room page, 2026-09-24); no tuition fee for SC/ST candidates with a valid caste certificate", hi: "₹25,000 कोर्स फ़ीस (रोहतक टूल रूम पेज, 24-09-2026); SC/ST उम्मीदवारों से वैध जाति प्रमाणपत्र पर ट्यूशन फ़ीस नहीं"}
+    total_hours: 780
     languages: ["hi", "en"]
     device: "phone"
     mode: "in_person"
@@ -2831,9 +2831,9 @@ courses:
     level: 2
     source: "curated"
     source_url: "https://www.msmetcrohtak.org/courses/cccm-2/"
-    verified: false
-    verified_at: null
-    notes: "Course page seen via search; fee and hours not confirmed (cost null). Other MSME Tool Rooms (e.g. Kolkata, Bengaluru) run similar courses; SC/ST candidates may get them free."
+    verified: true
+    verified_at: "2026-09-24"
+    notes: "Course page seen via search; fee and hours not confirmed (cost null). Other MSME Tool Rooms (e.g. Kolkata, Bengaluru) run similar courses; SC/ST candidates may get them free. 2026-09-24: course page (MSME/CCCT/55) confirms 'Course Duration: 780 Hrs (6hrs/day)', 'Price : ₹ 25,000', eligibility SSC, age 15-40, and no tuition fee for SC/ST; total_hours corrected from 200 to 780."
   - id: "msme_tc_metrology_qc"
     title: {en: "Metrology and quality control short course", hi: "मेट्रोलॉजी और क्वालिटी कंट्रोल शॉर्ट कोर्स"}
     provider: "MSME Technology Centres"
@@ -2856,7 +2856,7 @@ courses:
     source_url: "https://msmetcblr.org/short-term-course/"
     verified: false
     verified_at: null
-    notes: "MSME TC short-term course page seen via search; a metrology/QC course specifically was not confirmed. Fee null, hours estimated."
+    notes: "MSME TC short-term course page seen via search; a metrology/QC course specifically was not confirmed. Fee null, hours estimated. 2026-09-24 re-check: https://msmetcblr.org/short-term-course/ returns 'Page Not Found'; fee still unknown (cost null)."
   - id: "nios_welding_technology"
     title: {en: "NIOS vocational: Welding technology", hi: "NIOS वोकेशनल: वेल्डिंग टेक्नोलॉजी"}
     provider: "NIOS"
@@ -3500,7 +3500,7 @@ courses:
     source_url: "https://learning.tsscindia.com/"
     verified: false
     verified_at: null
-    notes: "Portal seen in search results; courses, cost and hours not confirmed (cost null)."
+    notes: "Portal seen in search results; courses, cost and hours not confirmed (cost null). 2026-09-24 re-check: learning.tsscindia.com could not be retrieved (all scraping engines failed); cost still unknown."
   - id: "rseti_beauty_parlour"
     title: {en: "Beauty parlour management (RSETI, free residential)", hi: "ब्यूटी पार्लर मैनेजमेंट (RSETI, मुफ़्त आवासीय)"}
     provider: "RSETI (bank-sponsored, MoRD)"
@@ -3822,7 +3822,7 @@ courses:
     source_url: "https://atdcindia.co.in/atdc-sponsored-courses/"
     verified: false
     verified_at: null
-    notes: "Course (285 h) and sponsored-course page confirmed via search; whether the learner pays is not confirmed (cost null). ATDC's paid diplomas cost ₹30,000–47,500."
+    notes: "Course (285 h) and sponsored-course page confirmed via search; whether the learner pays is not confirmed (cost null). ATDC's paid diplomas cost ₹30,000–47,500. 2026-09-24 re-check: ATDC sponsored-courses page says 'Course Fee as per the Common Norms notification' and 285 h for Sewing Machine Operator, but does not say whether the learner pays - cost left null."
   - id: "iti_sewing_technology"
     title: {en: "ITI – Sewing technology (1 year)", hi: "ITI – सिलाई तकनीक (1 साल)"}
     provider: "DGT / ITIs"
