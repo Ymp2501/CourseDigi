@@ -1,7 +1,11 @@
-"""Load courses: shared/curated/courses.yaml (+ scraper/exports/courses.jsonl if present).
+"""Load courses: every shared/curated/*.yaml (+ scraper/exports/courses.jsonl if present).
 
-Merge rule (CONTRACT §3): a curated record overrides a scraped record with the same `id`
-or the same normalised `url`. Superseded scraped rows already in the DB are deactivated.
+Merge rule (CONTRACT §3), highest precedence first:
+  curated/courses.yaml  >  other curated/*.yaml (A-Z, e.g. courses_web.yaml)  >  scraped courses.jsonl
+A record is dropped when a higher-precedence record has the same `id` or the same
+normalised `url`. Rows already in the DB that are superseded this way, or that vanished
+from the file they came from (`origin`), are deactivated (never deleted: progress rows
+may reference them).
 
 `is_complete` (= recommendable) is computed here: non-null cost_inr, total_hours,
 languages, device and at least one known skill.
@@ -11,12 +15,13 @@ from __future__ import annotations
 import json
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any
+from typing import Any, Sequence
 
 import yaml
 from sqlalchemy import select, update
 from sqlalchemy.orm import Session
 
+from ..config import curated_files
 from ..models import Course, CourseField, CoursePrerequisite, CourseSkill, Field, Skill
 from .common import (
     LoadReport,
@@ -175,91 +180,67 @@ class _BadLine:
     error: str
 
 
-def load_courses(session: Session, curated_path: Path, scraped_path: Path | None) -> list[LoadReport]:
-    cur_rep = LoadReport("courses_curated", str(curated_path))
+def load_courses(session: Session, curated: Path | Sequence[Path], scraped_path: Path | None) -> list[LoadReport]:
+    """`curated` is a directory (all *.yaml, courses.yaml first) or an ordered list of files."""
+    files = curated_files(curated) if isinstance(curated, Path) else list(curated)
+    sources: list[tuple[str, LoadReport, list[Any] | None, str]] = []  # (origin, report, raw items, default source)
+    for f in files:
+        rep = LoadReport("courses_curated", str(f))
+        items = _read_curated(f, rep) if f.exists() else None
+        rep.missing = items is None
+        sources.append((f"curated:{f.name}", rep, items, "curated"))
     scr_rep = LoadReport("courses_scraped", str(scraped_path) if scraped_path else "-")
-
-    curated_raw = _read_curated(curated_path, cur_rep) if curated_path.exists() else None
-    if curated_raw is None:
-        cur_rep.missing = True
     scraped_raw = _read_jsonl(scraped_path, scr_rep) if scraped_path and scraped_path.exists() else None
-    if scraped_raw is None:
-        scr_rep.missing = True
-    if curated_raw is None and scraped_raw is None:
-        return [cur_rep, scr_rep]
+    scr_rep.missing = scraped_raw is None
+    scraped_origin = f"scraped:{scraped_path.name if scraped_path else 'courses.jsonl'}"
+    sources.append((scraped_origin, scr_rep, scraped_raw, "scraped"))
+    if isinstance(curated, Path) and not files:
+        sources.insert(0, (f"curated:{curated.name}", LoadReport("courses_curated", str(curated), missing=True), None, "curated"))
+    reports = [rep for _, rep, _, _ in sources]
+    if all(items is None for _, _, items, _ in sources):
+        return reports
 
-    def parse_all(items: list[Any], rep: LoadReport, source: str, label: str) -> list[ParsedCourse]:
-        out: list[ParsedCourse] = []
-        ids: set[str] = set()
-        for i, raw in enumerate(items):
-            rep.rows_read += 1
-            if isinstance(raw, _BadLine):
-                rep.skip(f"line {raw.line}", f"invalid JSON ({raw.error})")
-                continue
-            where = f"{label}[{i}]" + (f" {raw.get('id')}" if isinstance(raw, dict) and raw.get("id") else "")
-            try:
-                pc = parse_course(raw, source)
-            except (RowError, ValueError, TypeError) as e:
-                rep.skip(where, str(e))
-                continue
-            if pc.row["id"] in ids:
-                rep.skip(where, "duplicate id in the same file")
-                continue
-            ids.add(pc.row["id"])
-            pc.where = where
-            for w in pc.extra_warnings:
-                rep.warn(f"{where}: {w}")
-            out.append(pc)
-        return out
-
-    curated = parse_all(curated_raw or [], cur_rep, "curated", "curated")
-    for pc in curated:
-        pc.row["source"] = "curated"  # curated file is authoritative for provenance
-    scraped = parse_all(scraped_raw or [], scr_rep, "scraped", "scraped")
-
-    # ---- merge: curated wins by id or normalised URL
-    cur_ids = {pc.row["id"] for pc in curated}
-    cur_hashes = {pc.row["url_hash"] for pc in curated}
-    kept_scraped: list[ParsedCourse] = []
-    superseded = 0
-    for pc in scraped:
-        if pc.row["source"] == "curated":
-            pc.row["source"] = "scraped"
-        if pc.row["id"] in cur_ids or pc.row["url_hash"] in cur_hashes:
-            superseded += 1
+    # ---- parse + merge in precedence order
+    taken_ids: set[str] = set()
+    taken_hashes: set[str] = set()
+    final: list[tuple[ParsedCourse, LoadReport, str]] = []
+    kept_by_origin: dict[str, set[str]] = {}
+    for origin, rep, items, default_source in sources:
+        if items is None:
             continue
-        kept_scraped.append(pc)
-    scr_rep.details["superseded_by_curated"] = superseded
+        label = "scraped" if origin.startswith("scraped:") else origin.split(":", 1)[1]
+        parsed = _parse_all(items, rep, default_source, label)
+        overridden = 0
+        kept: set[str] = set()
+        for pc in parsed:
+            pc.row["origin"] = origin
+            if pc.row["id"] in taken_ids or pc.row["url_hash"] in taken_hashes:
+                overridden += 1
+                continue
+            final.append((pc, rep, origin))
+            kept.add(pc.row["id"])
+        # add this file's keys only after the file is done: duplicates *within* a file are
+        # handled by _parse_all (id) and allowed by URL (two courses may share a landing page)
+        for pc, _, o in final:
+            if o == origin:
+                taken_ids.add(pc.row["id"])
+                taken_hashes.add(pc.row["url_hash"])
+        kept_by_origin[origin] = kept
+        rep.details["overridden_by_higher_precedence"] = overridden
 
-    final = curated + kept_scraped
     known_skills = set(session.scalars(select(Skill.id).where(Skill.active.is_(True))))
     known_fields = set(session.scalars(select(Field.id)))
     if not known_skills:
-        cur_rep.warn("no skills in the database - load taxonomy first; every course will be incomplete")
+        reports[0].warn("no skills in the database - load taxonomy first; every course will be incomplete")
 
     # ---- upsert course rows (links need the rows to exist first because of FKs)
     rows = []
-    for pc in final:
-        rep = cur_rep if pc.row["source"] == "curated" else scr_rep
-        skills = []
-        for s in pc.skills:
-            if s in known_skills:
-                if s not in skills:
-                    skills.append(s)
-            else:
-                rep.warn(f"{pc.where}: unknown skill {s!r} dropped")
-        pc.skills = skills
-        flds = []
-        for f_ in pc.fields:
-            if f_ in known_fields:
-                if f_ not in flds:
-                    flds.append(f_)
-            else:
-                rep.warn(f"{pc.where}: unknown field {f_!r} dropped")
-        pc.fields = flds
+    for pc, rep, _ in final:
+        pc.skills = _keep_known(pc.skills, known_skills, rep, pc.where, "skill")
+        pc.fields = _keep_known(pc.fields, known_fields, rep, pc.where, "field")
         r = pc.row
         r["is_complete"] = bool(
-            r["cost_inr"] is not None and r["total_hours"] is not None and r["languages"] and r["device"] and skills
+            r["cost_inr"] is not None and r["total_hours"] is not None and r["languages"] and r["device"] and pc.skills
         )
         rows.append(r)
     upsert(session, Course, rows)
@@ -269,8 +250,7 @@ def load_courses(session: Session, curated_path: Path, scraped_path: Path | None
     known_courses = set(session.scalars(select(Course.id)))
     skill_links, prereq_links, field_links = [], [], []
     fa_updates: list[tuple[str, str | None]] = []
-    for pc in final:
-        rep = cur_rep if pc.row["source"] == "curated" else scr_rep
+    for pc, rep, _ in final:
         cid = pc.row["id"]
         skill_links += [dict(course_id=cid, skill_id=s) for s in pc.skills]
         field_links += [dict(course_id=cid, field_id=f_) for f_ in pc.fields]
@@ -286,7 +266,7 @@ def load_courses(session: Session, curated_path: Path, scraped_path: Path | None
         if (pc.row["cost_inr"] or 0) > 0 and fa and not pc.has_why_paid:
             rep.warn(f"{pc.where}: paid course with free_alternative_id but no why_paid (a generic reason will be shown)")
         fa_updates.append((cid, fa))
-    ids = [pc.row["id"] for pc in final]
+    ids = [pc.row["id"] for pc, _, _ in final]
     replace_children(session, CourseSkill, "course_id", ids, skill_links)
     replace_children(session, CourseField, "course_id", ids, field_links)
     replace_children(session, CoursePrerequisite, "course_id", ids, prereq_links)
@@ -294,20 +274,63 @@ def load_courses(session: Session, curated_path: Path, scraped_path: Path | None
         session.execute(update(Course).where(Course.id == cid).values(free_alternative_id=fa))
 
     # ---- activity flags
-    if curated_raw is not None:
-        session.execute(update(Course).where(Course.source == "curated", Course.id.not_in(cur_ids or {""})).values(active=False))
-    if scraped_raw is not None:
-        kept_ids = {pc.row["id"] for pc in kept_scraped}
-        session.execute(update(Course).where(Course.source != "curated", Course.id.not_in(kept_ids or {""})).values(active=False))
-    elif cur_hashes:  # no new export: still retire old scraped rows that a curated record now covers
+    for origin, kept in kept_by_origin.items():  # vanished from the file they came from
+        session.execute(update(Course).where(Course.origin == origin, Course.id.not_in(kept or {""})).values(active=False))
+    if isinstance(curated, Path) and curated.is_dir():  # a whole curated file was removed
+        present = [o for o, _, items, _ in sources if o.startswith("curated:") and items is not None]
         session.execute(
-            update(Course).where(Course.source != "curated", Course.url_hash.in_(cur_hashes)).values(active=False)
+            update(Course).where(Course.origin.like("curated:%"), Course.origin.not_in(present or [""])).values(active=False)
         )
+    final_hashes = {pc.row["url_hash"] for pc, _, _ in final}
+    for chunk in _chunked(sorted(final_hashes), 300):  # superseded by a higher-precedence record's URL
+        session.execute(update(Course).where(Course.url_hash.in_(chunk), Course.id.not_in(ids)).values(active=False))
 
-    for rep, group in ((cur_rep, curated), (scr_rep, kept_scraped)):
-        if rep.missing:
+    for origin, rep, items, _ in sources:
+        if items is None:
             continue
+        group = [pc for pc, _, o in final if o == origin]
         rep.rows_loaded = len(group)
         rep.details["complete"] = sum(1 for pc in group if pc.row["is_complete"])
         record_load(session, rep)
-    return [cur_rep, scr_rep]
+    return reports
+
+
+def _parse_all(items: list[Any], rep: LoadReport, source: str, label: str) -> list[ParsedCourse]:
+    out: list[ParsedCourse] = []
+    ids: set[str] = set()
+    for i, raw in enumerate(items):
+        rep.rows_read += 1
+        if isinstance(raw, _BadLine):
+            rep.skip(f"line {raw.line}", f"invalid JSON ({raw.error})")
+            continue
+        where = f"{label}[{i}]" + (f" {raw.get('id')}" if isinstance(raw, dict) and raw.get("id") else "")
+        try:
+            pc = parse_course(raw, source)
+        except (RowError, ValueError, TypeError) as e:
+            rep.skip(where, str(e))
+            continue
+        if pc.row["id"] in ids:
+            rep.skip(where, "duplicate id in the same file")
+            continue
+        ids.add(pc.row["id"])
+        pc.where = where
+        for w in pc.extra_warnings:
+            rep.warn(f"{where}: {w}")
+        out.append(pc)
+    return out
+
+
+def _keep_known(values: list[str], known: set[str], rep: LoadReport, where: str, what: str) -> list[str]:
+    out: list[str] = []
+    for v in values:
+        if v in known:
+            if v not in out:
+                out.append(v)
+        else:
+            rep.warn(f"{where}: unknown {what} {v!r} dropped")
+    return out
+
+
+def _chunked(seq: list[str], n: int):
+    for i in range(0, len(seq), n):
+        yield seq[i : i + n]

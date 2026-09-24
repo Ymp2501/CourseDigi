@@ -77,7 +77,7 @@ def db_current() -> None:
 SkillsOpt = typer.Option(None, "--skills", help="skills.yaml (default shared/taxonomy/skills.yaml)")
 RolesOpt = typer.Option(None, "--roles", help="roles.yaml (default shared/taxonomy/roles.yaml)")
 CitiesOpt = typer.Option(None, "--cities", help="cities.json (default shared/reference/cities.json)")
-CuratedOpt = typer.Option(None, "--curated", help="curated courses.yaml (default shared/curated/courses.yaml)")
+CuratedOpt = typer.Option(None, "--curated", help="curated courses dir (all *.yaml, courses.yaml wins) or one file (default shared/curated)")
 ExportsOpt = typer.Option(None, "--exports", help="scraper exports dir (default scraper/exports)")
 
 
@@ -85,7 +85,7 @@ def _paths(skills=None, roles=None, cities=None, curated=None, exports=None) -> 
     d = DataPaths()
     return DataPaths(
         skills=skills or d.skills, roles=roles or d.roles, cities=cities or d.cities,
-        curated_courses=curated or d.curated_courses, exports_dir=exports or d.exports_dir,
+        curated=curated or d.curated, exports_dir=exports or d.exports_dir,
     )
 
 
@@ -110,12 +110,12 @@ def load_cities_cmd(cities: Optional[Path] = CitiesOpt) -> None:
 
 @load_app.command("courses")
 def load_courses_cmd(curated: Optional[Path] = CuratedOpt, exports: Optional[Path] = ExportsOpt) -> None:
-    """Load curated courses + scraped courses.jsonl (curated wins by id or normalised URL)."""
+    """Load shared/curated/*.yaml + scraped courses.jsonl (courses.yaml > other curated > scraped, by id or URL)."""
     from .loader import load_courses
 
     p = _paths(curated=curated, exports=exports)
     with session_scope(_factory()) as s:
-        _print(load_courses(s, p.curated_courses, p.scraped_courses))
+        _print(load_courses(s, p.curated, p.scraped_courses))
 
 
 @load_app.command("demand")
@@ -176,6 +176,20 @@ def recommend_cmd(
         raise typer.Exit(2)
     json.dump(out, sys.stdout, ensure_ascii=False, indent=2)
     sys.stdout.write("\n")
+
+
+@app.command("examples")
+def examples_cmd(
+    out: Path = typer.Option(Path(__file__).resolve().parent.parent / "examples", help="Output directory."),
+    fixtures: bool = typer.Option(False, "--fixtures", help="Use the test fixtures even if shared/ data exists."),
+) -> None:
+    """Generate roadmaps for 5 personas into backend/examples/ (in-memory SQLite, no DB needed)."""
+    from .examples import generate
+
+    summary = generate(out, prefer_shared=not fixtures)
+    typer.echo(f"data source: {summary['dataSource']}")
+    for name, p in summary["personas"].items():
+        typer.echo(f"{name:<30} role={p['selectedRoleId']} steps={p['steps']} weeks={p['totalWeeks']} cost=Rs{p['totalCostInr']}  roles={p['roles']}")
 
 
 if __name__ == "__main__":

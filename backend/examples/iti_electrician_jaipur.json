@@ -1,0 +1,177 @@
+{
+  "persona": "iti_electrician_jaipur",
+  "about": "ITI electrician, uses a cyber-cafe computer, Jaipur, can move within Rajasthan, up to Rs 1,000",
+  "dataSource": "fixtures",
+  "request": {
+    "answers": {
+      "qualification": "iti",
+      "skills": [
+        "electrical_wiring",
+        "electrical_basics",
+        "wiring"
+      ],
+      "english": "low",
+      "device": "shared_computer",
+      "cityId": "jaipur",
+      "relocation": "state",
+      "hours": "10to20",
+      "budget": "1000",
+      "interests": [
+        "field"
+      ]
+    }
+  },
+  "roadmap": {
+    "roles": [
+      {
+        "roleId": "solar_technician",
+        "title": {
+          "hi": "सोलर टेक्नीशियन",
+          "en": "Solar technician"
+        },
+        "reason": {
+          "hi": "सोलर पैनल लगाना और ठीक करना। इसके लिए ज़रूरी 2 में से 1 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Installs and repairs solar panels. You already have 1 of the 2 skills it needs. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "जयपुर: पिछले 60 दिनों में 12 नौकरियाँ",
+          "en": "Jaipur: 12 job posts in the last 60 days"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "field_sales",
+        "title": {
+          "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव",
+          "en": "Field sales executive"
+        },
+        "reason": {
+          "hi": "दुकानों और ग्राहकों के पास जाकर सामान बेचना। इसके लिए दोनों ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Visits shops and customers to sell products. You will learn both skills it needs on this path. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "जयपुर: पिछले 60 दिनों में 30 नौकरियाँ",
+          "en": "Jaipur: 30 job posts in the last 60 days"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "data_entry",
+        "title": {
+          "hi": "डेटा एंट्री ऑपरेटर",
+          "en": "Data entry operator"
+        },
+        "reason": {
+          "hi": "कंप्यूटर में रिकॉर्ड चढ़ाने का काम। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Types records into computer systems. You will learn all 3 skills it needs on this path."
+        },
+        "demand": {
+          "hi": "जयपुर: 120, राजस्थान: पिछले 60 दिनों में 150 नौकरियाँ",
+          "en": "Jaipur: 120, Rajasthan: 150 job posts in the last 60 days"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "it_helpdesk",
+        "title": {
+          "hi": "आईटी हेल्पडेस्क एग्ज़ीक्यूटिव",
+          "en": "IT helpdesk executive"
+        },
+        "reason": {
+          "hi": "ऑफ़िस में कंप्यूटर की रोज़ की दिक्कतें ठीक करना। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसके लिए अभी से थोड़ी ज़्यादा अंग्रेज़ी चाहिए।",
+          "en": "Fixes everyday computer problems in offices. You will learn all 3 skills it needs on this path. It needs a little more English than you have now."
+        },
+        "demand": {
+          "hi": "जयपुर: पिछले 60 दिनों में 40 नौकरियाँ",
+          "en": "Jaipur: 40 job posts in the last 60 days"
+        },
+        "fit": "stretch"
+      },
+      {
+        "roleId": "customer_support",
+        "title": {
+          "hi": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
+          "en": "Customer support executive"
+        },
+        "reason": {
+          "hi": "ग्राहकों के कॉल और चैट का जवाब देना। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसके लिए अभी से थोड़ी ज़्यादा अंग्रेज़ी चाहिए।",
+          "en": "Answers customer calls and chats. You will learn all 3 skills it needs on this path. It needs a little more English than you have now."
+        },
+        "demand": {
+          "hi": "जयपुर: 80, राजस्थान: पिछले 60 दिनों में 85 नौकरियाँ",
+          "en": "Jaipur: 80, Rajasthan: 85 job posts in the last 60 days"
+        },
+        "fit": "stretch"
+      }
+    ],
+    "selectedRoleId": "solar_technician",
+    "gap": {
+      "have": [
+        {
+          "id": "electrical_wiring",
+          "name": {
+            "hi": "बिजली की वायरिंग",
+            "en": "Electrical wiring"
+          }
+        }
+      ],
+      "need": [
+        {
+          "id": "solar_install",
+          "name": {
+            "hi": "सोलर पैनल लगाना",
+            "en": "Solar panel installation"
+          }
+        }
+      ]
+    },
+    "steps": [
+      {
+        "course": {
+          "id": "solar_computer_only",
+          "title": {
+            "hi": "सोलर इंस्टॉलेशन (लैब)",
+            "en": "Solar installation (lab)"
+          },
+          "provider": "Suryamitra",
+          "url": "https://example.gov.in/suryamitra",
+          "costInr": 0,
+          "totalHours": 50,
+          "languages": [
+            "hi",
+            "en"
+          ],
+          "device": "computer",
+          "credential": {
+            "hi": "सरकारी सर्टिफ़िकेट",
+            "en": "Government certificate"
+          },
+          "recognition": "government",
+          "prerequisites": [],
+          "skills": [
+            "solar_install"
+          ]
+        },
+        "weeks": 4,
+        "after": []
+      }
+    ],
+    "totalWeeks": 4,
+    "totalCostInr": 0,
+    "weeklyHours": 14,
+    "notes": [
+      {
+        "hi": "आप दूसरी जगह जाने को तैयार हैं, इसलिए नौकरियों की गिनती में राजस्थान भी शामिल है।",
+        "en": "You are willing to move, so job numbers include Rajasthan."
+      },
+      {
+        "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",
+        "en": "Every course on your path is free."
+      },
+      {
+        "hi": "जहाँ हो सका, हमने हिन्दी में पढ़ाए जाने वाले कोर्स चुने हैं।",
+        "en": "Where possible, we picked courses taught in Hindi."
+      }
+    ]
+  }
+}

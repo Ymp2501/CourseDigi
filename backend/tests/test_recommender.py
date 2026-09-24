@@ -138,7 +138,7 @@ def test_curated_why_paid_is_used_when_present(snap):
     from coursedigi_backend.recommender.snapshot import Bi
 
     c = snap.courses["tally_nsdc_paid"]
-    snap.courses["tally_nsdc_paid"] = replace(c, why_paid=Bi("Curated reason", "क्यूरेटेड कारण"))
+    snap = replace(snap, courses={**snap.courses, c.id: replace(c, why_paid=Bi("Curated reason", "क्यूरेटेड कारण"))})
     out = recommend(snap, base_answers(qualification="graduate", subject="commerce", budget="more"), "accounts_assistant")
     step = next(s for s in out["steps"] if s["course"]["id"] == "tally_nsdc_paid")
     assert step["course"]["whyPaid"] == {"hi": "क्यूरेटेड कारण", "en": "Curated reason"}
@@ -247,3 +247,14 @@ def test_deterministic(snap):
     # input order of skills/interests doesn't matter
     b = {**a, "interests": ["people", "numbers"], "skills": list(reversed(a["skills"]))}
     assert json.dumps(recommend(snap, b), sort_keys=True) == json.dumps(recommend(snap, a), sort_keys=True)
+
+
+def test_overqualification_steers_graduates_to_degree_jobs(snap):
+    bcom = recommend(snap, base_answers(qualification="graduate", subject="commerce", budget="5000", interests=["numbers"]))
+    assert bcom["roles"][0]["roleId"] == "accounts_assistant"
+    eng = recommend(snap, base_answers(qualification="engineering", english="high", device="own_computer", relocation="india", interests=["computers"]))
+    assert eng["roles"][0]["roleId"] == "qa_tester"
+    # switched off -> the class-12 job with no skill gap wins again
+    flat = recommend(snap, base_answers(qualification="engineering", english="high", device="own_computer", relocation="india", interests=["computers"]),
+                     None, RecConfig(overqualification_penalty=0))
+    assert flat["roles"][0]["roleId"] == "data_entry"

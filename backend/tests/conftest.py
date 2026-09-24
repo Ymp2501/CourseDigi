@@ -17,7 +17,7 @@ FIX = Path(__file__).parent / "fixtures"
 def fixture_paths(**over) -> DataPaths:
     base = dict(
         skills=FIX / "skills.yaml", roles=FIX / "roles.yaml", cities=FIX / "cities.json",
-        curated_courses=FIX / "courses.yaml", exports_dir=FIX,
+        curated=FIX / "curated", exports_dir=FIX,
     )
     base.update(over)
     return DataPaths(**base)

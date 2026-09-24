@@ -138,6 +138,7 @@ class Course(Base):
         Index("ix_courses_url_hash", "url_hash"),
         Index("ix_courses_recommendable", "active", "is_complete"),
         Index("ix_courses_source", "source"),
+        Index("ix_courses_origin", "origin"),
     )
 
     id: Mapped[str] = mapped_column(COURSE_ID, primary_key=True)
@@ -163,7 +164,9 @@ class Course(Base):
     description: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
     skills_confidence: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
     # provenance
-    source: Mapped[str] = mapped_column(String(64))
+    source: Mapped[str] = mapped_column(String(64))  # record's `source` (curated | <scraper source>)
+    # which input file the row came from: "curated:courses.yaml", "curated:courses_web.yaml", "scraped:courses.jsonl"
+    origin: Mapped[str] = mapped_column(String(191))
     source_url: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
     verified: Mapped[bool] = mapped_column(Boolean, default=False)
     verified_at: Mapped[Optional[dt.date]] = mapped_column(Date, nullable=True)

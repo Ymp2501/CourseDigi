@@ -25,9 +25,8 @@ class DataPaths:
     skills: Path = field(default_factory=lambda: _path("COURSEDIGI_SKILLS_YAML", REPO_ROOT / "shared/taxonomy/skills.yaml"))
     roles: Path = field(default_factory=lambda: _path("COURSEDIGI_ROLES_YAML", REPO_ROOT / "shared/taxonomy/roles.yaml"))
     cities: Path = field(default_factory=lambda: _path("COURSEDIGI_CITIES_JSON", REPO_ROOT / "shared/reference/cities.json"))
-    curated_courses: Path = field(
-        default_factory=lambda: _path("COURSEDIGI_CURATED_COURSES", REPO_ROOT / "shared/curated/courses.yaml")
-    )
+    # Directory with curated course files (all *.yaml are loaded, courses.yaml wins), or one file.
+    curated: Path = field(default_factory=lambda: _path("COURSEDIGI_CURATED_DIR", REPO_ROOT / "shared/curated"))
     exports_dir: Path = field(default_factory=lambda: _path("COURSEDIGI_EXPORTS_DIR", REPO_ROOT / "scraper/exports"))
 
     @property
@@ -41,6 +40,18 @@ class DataPaths:
     @property
     def role_demand(self) -> Path:
         return self.exports_dir / "role_demand.csv"
+
+
+PRIMARY_CURATED = "courses.yaml"
+
+
+def curated_files(path: Path) -> list[Path]:
+    """Curated course files in precedence order: courses.yaml first, then the other *.yaml A-Z.
+    A file path is returned as-is."""
+    if not path.is_dir():
+        return [path]
+    files = sorted(p for p in path.glob("*.yaml") if p.is_file())
+    return sorted(files, key=lambda p: (p.name != PRIMARY_CURATED, p.name))
 
 
 def database_url() -> str:

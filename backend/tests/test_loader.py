@@ -22,7 +22,8 @@ def counts(s):
 
 
 def by_kind(reports):
-    return {r.kind: r for r in reports}
+    """kind -> report; curated reports are keyed by file name instead."""
+    return {(r.source_file.rsplit("/", 1)[-1] if r.kind == "courses_curated" else r.kind): r for r in reports}
 
 
 def test_load_counts_and_bad_rows_skipped(loaded):
@@ -31,10 +32,13 @@ def test_load_counts_and_bad_rows_skipped(loaded):
     assert (r["skills"].rows_loaded, r["skills"].rows_skipped) == (19, 2)
     assert (r["roles"].rows_loaded, r["roles"].rows_skipped) == (8, 2)
     assert (r["cities"].rows_loaded, r["cities"].rows_skipped) == (6, 2)
-    assert (r["courses_curated"].rows_loaded, r["courses_curated"].rows_skipped) == (17, 1)
-    # 6 lines: 1 bad JSON, 1 bad cost, 2 superseded by curated -> 2 kept
-    assert (r["courses_scraped"].rows_read, r["courses_scraped"].rows_loaded, r["courses_scraped"].rows_skipped) == (6, 2, 2)
-    assert r["courses_scraped"].details["superseded_by_curated"] == 2
+    assert (r["courses.yaml"].rows_loaded, r["courses.yaml"].rows_skipped) == (17, 1)
+    # courses_web.yaml: 4 records, 2 lose to courses.yaml (id / URL) -> 2 kept
+    assert (r["courses_web.yaml"].rows_read, r["courses_web.yaml"].rows_loaded) == (4, 2)
+    assert r["courses_web.yaml"].details["overridden_by_higher_precedence"] == 2
+    # 7 lines: 1 bad JSON, 1 bad cost, 3 superseded by curated -> 2 kept
+    assert (r["courses_scraped"].rows_read, r["courses_scraped"].rows_loaded, r["courses_scraped"].rows_skipped) == (7, 2, 2)
+    assert r["courses_scraped"].details["overridden_by_higher_precedence"] == 3
     assert (r["skill_demand"].rows_loaded, r["skill_demand"].rows_skipped) == (7, 2)
     assert (r["role_demand"].rows_loaded, r["role_demand"].rows_skipped) == (10, 1)
 
@@ -50,8 +54,8 @@ def test_load_is_idempotent(loaded):
     with factory() as s:
         assert counts(s) == before
         assert {c.id: (c.title_en, c.is_complete, c.active, c.source) for c in s.scalars(select(m.Course))} == snapshot_rows
-        # one audit row per file per run: 7 files x 2 runs
-        assert s.scalar(select(func.count()).select_from(m.DataLoad)) == 14
+        # one audit row per file per run: 8 files x 2 runs
+        assert s.scalar(select(func.count()).select_from(m.DataLoad)) == 16
         load = s.scalars(select(m.DataLoad).where(m.DataLoad.kind == "skills")).first()
         assert len(load.sha256) == 64 and load.rows_loaded == 19
 
@@ -85,9 +89,44 @@ def test_merge_rule_deactivates_previously_loaded_scraped_duplicate(factory, tmp
         load_courses(s, tmp_path / "missing.yaml", scraped)
         s.commit()
         assert s.get(m.Course, "src_excel").active
-        load_courses(s, FIX / "courses.yaml", None)  # curated has https://example.org/excel-hi
+        load_courses(s, FIX / "curated" / "courses.yaml", None)  # curated has https://example.org/excel-hi
         s.commit()
         assert not s.get(m.Course, "src_excel").active
+
+
+def test_multi_file_curated_precedence(loaded):
+    """courses.yaml > courses_web.yaml > scraped courses.jsonl, by id or normalised URL."""
+    factory, _ = loaded
+    with factory() as s:
+        excel = s.get(m.Course, "excel_free_en")  # id in both curated files
+        assert (excel.title_en, excel.origin) == ("Excel for beginners", "curated:courses.yaml")
+        assert s.get(m.Course, "web_pmgdisha") is None  # same URL as courses.yaml pmgdisha
+        sales = s.get(m.Course, "web_sales_video")  # id in courses_web.yaml and in the scraped export
+        assert (sales.title_en, sales.origin, sales.source) == ("Sales basics videos", "curated:courses_web.yaml", "web_search")
+        coursera = s.get(m.Course, "web_coursera_excel")  # non-INR price -> stored, not recommendable
+        assert coursera.cost_inr is None and coursera.is_complete is False and coursera.active
+        assert s.get(m.Course, "swayam_cyber").origin == "scraped:courses.jsonl"
+
+
+def test_curated_file_order(tmp_path):
+    from coursedigi_backend.config import curated_files
+
+    for n in ("a_extra.yaml", "courses_web.yaml", "courses.yaml", "notes.txt"):
+        (tmp_path / n).write_text("courses: []\n", encoding="utf-8")
+    assert [p.name for p in curated_files(tmp_path)] == ["courses.yaml", "a_extra.yaml", "courses_web.yaml"]
+
+
+def test_removed_curated_file_deactivates_its_rows(loaded, tmp_path):
+    factory, _ = loaded
+    shutil.copy(FIX / "curated" / "courses.yaml", tmp_path / "courses.yaml")  # courses_web.yaml gone
+    with factory() as s:
+        load_courses(s, tmp_path, FIX / "courses.jsonl")
+        s.commit()
+        assert s.get(m.Course, "web_coursera_excel").active is False
+        # the scraped duplicate of web_sales_video is still overridden by id? no: the curated
+        # record is gone, so the scraped record now takes the id
+        assert s.get(m.Course, "web_sales_video").origin == "scraped:courses.jsonl"
+        assert s.get(m.Course, "web_sales_video").active is True
 
 
 def test_is_complete_flags(loaded):
@@ -160,7 +199,7 @@ def test_alembic_migration_runs_on_sqlite(tmp_path):
     with make_sessionmaker(engine)() as s:
         reports = load_all(s, fixture_paths())
         s.commit()
-        assert s.scalar(select(func.count()).select_from(m.Course)) == 19
+        assert s.scalar(select(func.count()).select_from(m.Course)) == 21
         for t in ("users", "user_answers", "course_progress", "outcomes"):
             assert s.execute(select(func.count()).select_from(m.Base.metadata.tables[t])).scalar() == 0
     assert all(not r.missing for r in reports)

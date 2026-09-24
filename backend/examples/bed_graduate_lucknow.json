@@ -1,0 +1,110 @@
+{
+  "persona": "bed_graduate_lucknow",
+  "about": "B.Ed graduate who wants to teach, phone only, Lucknow, up to Rs 1,000",
+  "dataSource": "fixtures",
+  "request": {
+    "answers": {
+      "qualification": "graduate",
+      "subject": "education",
+      "teachingQuals": [
+        "bed"
+      ],
+      "skills": [],
+      "english": "medium",
+      "device": "phone",
+      "cityId": "lucknow",
+      "relocation": "city",
+      "hours": "5to10",
+      "budget": "1000",
+      "interests": [
+        "teaching"
+      ]
+    }
+  },
+  "roadmap": {
+    "roles": [
+      {
+        "roleId": "primary_teacher",
+        "title": {
+          "hi": "प्राइमरी स्कूल शिक्षक",
+          "en": "Primary school teacher"
+        },
+        "reason": {
+          "hi": "कक्षा 1 से 5 तक पढ़ाना। इसके लिए दोनों ज़रूरी हुनर आपके पास पहले से हैं। यह पढ़ाना में आपकी रुचि से मेल खाता है। आपका B.Ed इस नौकरी के लिए काम आएगा।",
+          "en": "Teaches classes 1 to 5. You already have both skills it needs. Matches your interest in teaching. Your B.Ed counts for this job."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "field_sales",
+        "title": {
+          "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव",
+          "en": "Field sales executive"
+        },
+        "reason": {
+          "hi": "दुकानों और ग्राहकों के पास जाकर सामान बेचना। इसके लिए दोनों ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Visits shops and customers to sell products. You will learn both skills it needs on this path."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "customer_support",
+        "title": {
+          "hi": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
+          "en": "Customer support executive"
+        },
+        "reason": {
+          "hi": "ग्राहकों के कॉल और चैट का जवाब देना। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Answers customer calls and chats. You will learn all 3 skills it needs on this path."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      }
+    ],
+    "selectedRoleId": "primary_teacher",
+    "gap": {
+      "have": [
+        {
+          "id": "teaching_kids",
+          "name": {
+            "hi": "बच्चों को पढ़ाना",
+            "en": "Teaching children"
+          }
+        },
+        {
+          "id": "child_development",
+          "name": {
+            "hi": "बाल विकास",
+            "en": "Child development"
+          }
+        }
+      ],
+      "need": []
+    },
+    "steps": [],
+    "totalWeeks": 0,
+    "totalCostInr": 0,
+    "weeklyHours": 7,
+    "notes": [
+      {
+        "hi": "लखनऊ के लिए अभी नौकरियों का डेटा नहीं है, इसलिए नौकरियाँ सिर्फ़ आपके जवाबों के आधार पर दिखाई गई हैं।",
+        "en": "We don't have job-post data for Lucknow yet, so jobs are ranked on your answers only."
+      },
+      {
+        "hi": "इस नौकरी के लिए ज़रूरी हुनर आपके पास पहले से हैं। आवेदन करना शुरू करें!",
+        "en": "You already have the skills employers ask for in this job. Start applying!"
+      }
+    ]
+  }
+}

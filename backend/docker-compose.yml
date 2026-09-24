@@ -1,0 +1,42 @@
+# MySQL 8 + the recommendation API.
+#   docker compose -f backend/docker-compose.yml up -d --build        (from the repo root, or cd backend)
+#   docker compose -f backend/docker-compose.yml exec api coursedigi-backend load all
+services:
+  mysql:
+    image: mysql:8.0
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+    environment:
+      MYSQL_DATABASE: coursedigi
+      MYSQL_USER: coursedigi
+      MYSQL_PASSWORD: coursedigi          # change for anything but local development
+      MYSQL_ROOT_PASSWORD: coursedigi-root
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-ucoursedigi", "-pcoursedigi"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: mysql+pymysql://coursedigi:coursedigi@mysql:3306/coursedigi?charset=utf8mb4
+      CORS_ORIGINS: http://localhost:5173,http://localhost:4173,http://127.0.0.1:5173,http://127.0.0.1:4173
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../shared:/app/shared:ro
+      - ../scraper/exports:/app/scraper/exports:ro
+
+volumes:
+  mysql-data:

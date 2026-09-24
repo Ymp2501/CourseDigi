@@ -1,0 +1,152 @@
+{
+  "persona": "class12_hindi_phone_lucknow",
+  "about": "Class 12 pass, Hindi medium, only a phone, no money for courses, Lucknow, won't move",
+  "dataSource": "fixtures",
+  "request": {
+    "answers": {
+      "qualification": "class12",
+      "skills": [],
+      "english": "low",
+      "device": "phone",
+      "cityId": "lucknow",
+      "relocation": "city",
+      "hours": "5to10",
+      "budget": "0",
+      "interests": [
+        "people"
+      ]
+    }
+  },
+  "roadmap": {
+    "roles": [
+      {
+        "roleId": "field_sales",
+        "title": {
+          "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव",
+          "en": "Field sales executive"
+        },
+        "reason": {
+          "hi": "दुकानों और ग्राहकों के पास जाकर सामान बेचना। इसके लिए दोनों ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Visits shops and customers to sell products. You will learn both skills it needs on this path. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "customer_support",
+        "title": {
+          "hi": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
+          "en": "Customer support executive"
+        },
+        "reason": {
+          "hi": "ग्राहकों के कॉल और चैट का जवाब देना। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है। इसके लिए अभी से थोड़ी ज़्यादा अंग्रेज़ी चाहिए।",
+          "en": "Answers customer calls and chats. You will learn all 3 skills it needs on this path. Matches your interest in working with people. It needs a little more English than you have now."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "stretch"
+      }
+    ],
+    "selectedRoleId": "field_sales",
+    "gap": {
+      "have": [],
+      "need": [
+        {
+          "id": "sales_talk",
+          "name": {
+            "hi": "बिक्री की बातचीत",
+            "en": "Sales conversations"
+          }
+        },
+        {
+          "id": "customer_handling",
+          "name": {
+            "hi": "ग्राहकों से बात करना",
+            "en": "Handling customers"
+          }
+        }
+      ]
+    },
+    "steps": [
+      {
+        "course": {
+          "id": "sales_hi",
+          "title": {
+            "hi": "हिन्दी में बिक्री कौशल",
+            "en": "Selling skills in Hindi"
+          },
+          "provider": "Example Hindi",
+          "url": "https://example.org/sales",
+          "costInr": 0,
+          "totalHours": 8,
+          "languages": [
+            "hi"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "पूरा करने का सर्टिफ़िकेट",
+            "en": "Completion certificate"
+          },
+          "recognition": "completion",
+          "prerequisites": [],
+          "skills": [
+            "sales_talk"
+          ]
+        },
+        "weeks": 2,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "skill_india_customer",
+          "title": {
+            "hi": "ग्राहक सेवा (स्किल इंडिया)",
+            "en": "Customer service basics (Skill India)"
+          },
+          "provider": "Skill India",
+          "url": "https://www.skillindiadigital.gov.in/customer",
+          "costInr": 0,
+          "totalHours": 15,
+          "languages": [
+            "hi",
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "सरकारी सर्टिफ़िकेट",
+            "en": "Government certificate"
+          },
+          "recognition": "government",
+          "prerequisites": [],
+          "skills": [
+            "customer_handling"
+          ]
+        },
+        "weeks": 3,
+        "after": []
+      }
+    ],
+    "totalWeeks": 5,
+    "totalCostInr": 0,
+    "weeklyHours": 7,
+    "notes": [
+      {
+        "hi": "लखनऊ के लिए अभी नौकरियों का डेटा नहीं है, इसलिए नौकरियाँ सिर्फ़ आपके जवाबों के आधार पर दिखाई गई हैं।",
+        "en": "We don't have job-post data for Lucknow yet, so jobs are ranked on your answers only."
+      },
+      {
+        "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",
+        "en": "Every course on your path is free."
+      },
+      {
+        "hi": "जहाँ हो सका, हमने हिन्दी में पढ़ाए जाने वाले कोर्स चुने हैं।",
+        "en": "Where possible, we picked courses taught in Hindi."
+      }
+    ]
+  }
+}

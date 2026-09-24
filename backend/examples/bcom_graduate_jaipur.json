@@ -1,0 +1,243 @@
+{
+  "persona": "bcom_graduate_jaipur",
+  "about": "B.Com graduate, medium English, shared computer, Jaipur, up to Rs 5,000",
+  "dataSource": "fixtures",
+  "request": {
+    "answers": {
+      "qualification": "graduate",
+      "subject": "commerce",
+      "skills": [
+        "computer_basics",
+        "internet_email"
+      ],
+      "english": "medium",
+      "device": "shared_computer",
+      "cityId": "jaipur",
+      "relocation": "city",
+      "hours": "10to20",
+      "budget": "5000",
+      "interests": [
+        "numbers"
+      ]
+    }
+  },
+  "roadmap": {
+    "roles": [
+      {
+        "roleId": "accounts_assistant",
+        "title": {
+          "hi": "अकाउंट्स असिस्टेंट",
+          "en": "Accounts assistant"
+        },
+        "reason": {
+          "hi": "छोटे व्यापार का हिसाब-किताब रखना। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Keeps the books of a small business. You already have 1 of the 3 skills it needs. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: पिछले 60 दिनों में 60 नौकरियाँ",
+          "en": "Jaipur: 60 job posts in the last 60 days"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "data_entry",
+        "title": {
+          "hi": "डेटा एंट्री ऑपरेटर",
+          "en": "Data entry operator"
+        },
+        "reason": {
+          "hi": "कंप्यूटर में रिकॉर्ड चढ़ाने का काम। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Types records into computer systems. You already have 1 of the 3 skills it needs. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: पिछले 60 दिनों में 120 नौकरियाँ",
+          "en": "Jaipur: 120 job posts in the last 60 days"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "it_helpdesk",
+        "title": {
+          "hi": "आईटी हेल्पडेस्क एग्ज़ीक्यूटिव",
+          "en": "IT helpdesk executive"
+        },
+        "reason": {
+          "hi": "ऑफ़िस में कंप्यूटर की रोज़ की दिक्कतें ठीक करना। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं।",
+          "en": "Fixes everyday computer problems in offices. You already have 1 of the 3 skills it needs."
+        },
+        "demand": {
+          "hi": "जयपुर: पिछले 60 दिनों में 40 नौकरियाँ",
+          "en": "Jaipur: 40 job posts in the last 60 days"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "customer_support",
+        "title": {
+          "hi": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
+          "en": "Customer support executive"
+        },
+        "reason": {
+          "hi": "ग्राहकों के कॉल और चैट का जवाब देना। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं।",
+          "en": "Answers customer calls and chats. You already have 1 of the 3 skills it needs."
+        },
+        "demand": {
+          "hi": "जयपुर: पिछले 60 दिनों में 80 नौकरियाँ",
+          "en": "Jaipur: 80 job posts in the last 60 days"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "field_sales",
+        "title": {
+          "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव",
+          "en": "Field sales executive"
+        },
+        "reason": {
+          "hi": "दुकानों और ग्राहकों के पास जाकर सामान बेचना। इसके लिए दोनों ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Visits shops and customers to sell products. You will learn both skills it needs on this path."
+        },
+        "demand": {
+          "hi": "जयपुर: पिछले 60 दिनों में 30 नौकरियाँ",
+          "en": "Jaipur: 30 job posts in the last 60 days"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "solar_technician",
+        "title": {
+          "hi": "सोलर टेक्नीशियन",
+          "en": "Solar technician"
+        },
+        "reason": {
+          "hi": "सोलर पैनल लगाना और ठीक करना। इसके लिए दोनों ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Installs and repairs solar panels. You will learn both skills it needs on this path."
+        },
+        "demand": {
+          "hi": "जयपुर: पिछले 60 दिनों में 12 नौकरियाँ",
+          "en": "Jaipur: 12 job posts in the last 60 days"
+        },
+        "fit": "good"
+      }
+    ],
+    "selectedRoleId": "accounts_assistant",
+    "gap": {
+      "have": [
+        {
+          "id": "accounting_basics",
+          "name": {
+            "hi": "हिसाब-किताब की बुनियाद",
+            "en": "Accounting basics"
+          }
+        },
+        {
+          "id": "computer_basics",
+          "name": {
+            "hi": "कंप्यूटर की बुनियादी जानकारी",
+            "en": "Computer basics"
+          }
+        }
+      ],
+      "need": [
+        {
+          "id": "tally_gst",
+          "name": {
+            "hi": "टैली और जीएसटी",
+            "en": "Tally and GST"
+          }
+        },
+        {
+          "id": "excel_basic",
+          "name": {
+            "hi": "बेसिक एक्सेल",
+            "en": "Basic Excel"
+          }
+        }
+      ]
+    },
+    "steps": [
+      {
+        "course": {
+          "id": "excel_free_hi_phone",
+          "title": {
+            "hi": "मोबाइल पर हिन्दी में एक्सेल",
+            "en": "Excel in Hindi (mobile)"
+          },
+          "provider": "Example Hindi",
+          "url": "https://example.org/excel-hi",
+          "costInr": 0,
+          "totalHours": 15,
+          "languages": [
+            "hi"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "पूरा करने का सर्टिफ़िकेट",
+            "en": "Completion certificate"
+          },
+          "recognition": "completion",
+          "prerequisites": [],
+          "skills": [
+            "excel_basic"
+          ]
+        },
+        "weeks": 2,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "tally_nsdc_paid",
+          "title": {
+            "hi": "टैली प्राइम और जीएसटी (NSDC)",
+            "en": "Tally Prime with GST (NSDC)"
+          },
+          "provider": "NSDC",
+          "url": "https://example.gov.in/tally-nsdc",
+          "costInr": 3000,
+          "totalHours": 60,
+          "languages": [
+            "hi",
+            "en"
+          ],
+          "device": "computer",
+          "credential": {
+            "hi": "सरकारी सर्टिफ़िकेट",
+            "en": "Government certificate"
+          },
+          "recognition": "government",
+          "prerequisites": [],
+          "skills": [
+            "tally_gst"
+          ],
+          "costNote": {
+            "hi": "परीक्षा फ़ीस शामिल",
+            "en": "Includes the exam fee"
+          },
+          "whyPaid": {
+            "hi": "इसकी फ़ीस ₹3,000 है, लेकिन इसका सरकारी मान्यता वाला सर्टिफ़िकेट मुफ़्त विकल्प (\"हिन्दी में टैली (मुफ़्त वीडियो)\") से ज़्यादा भरोसेमंद माना जाता है।",
+            "en": "Costs ₹3,000, but its government-recognised certificate is trusted more by employers than the free option (\"Tally in Hindi (free videos)\")."
+          },
+          "freeAlternativeId": "tally_free_yt"
+        },
+        "weeks": 5,
+        "after": [],
+        "freeAlternative": {
+          "id": "tally_free_yt",
+          "title": {
+            "hi": "हिन्दी में टैली (मुफ़्त वीडियो)",
+            "en": "Tally in Hindi (free videos)"
+          }
+        }
+      }
+    ],
+    "totalWeeks": 7,
+    "totalCostInr": 3000,
+    "weeklyHours": 14,
+    "notes": [
+      {
+        "hi": "जहाँ हो सका, हमने हिन्दी में पढ़ाए जाने वाले कोर्स चुने हैं।",
+        "en": "Where possible, we picked courses taught in Hindi."
+      }
+    ]
+  }
+}

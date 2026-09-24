@@ -1,0 +1,49 @@
+# Lower-precedence curated file (found via web search). Same record format.
+courses:
+  # same id as a courses.yaml record -> courses.yaml wins
+  - id: excel_free_en
+    title: {en: "WEB VERSION - must lose", hi: "वेब"}
+    provider: "Web"
+    url: "https://web.example/excel"
+    cost_inr: 0
+    total_hours: 1
+    languages: [en]
+    device: phone
+    skills: [excel_basic]
+    source: web_search
+  # same normalised URL as courses.yaml pmgdisha -> courses.yaml wins
+  - id: web_pmgdisha
+    title: {en: "PMGDISHA (web)", hi: "PMGDISHA (वेब)"}
+    provider: "Web"
+    url: "https://pmgdisha.in"
+    cost_inr: 0
+    total_hours: 20
+    languages: [hi]
+    device: phone
+    skills: [computer_basics]
+    source: web_search
+  # price not in INR -> cost_inr null -> stored but not recommendable
+  - id: web_coursera_excel
+    title: {en: "Excel Skills (Coursera)", hi: "एक्सेल स्किल्स (Coursera)"}
+    provider: "Coursera"
+    url: "https://www.coursera.org/learn/excel"
+    cost_inr: null
+    cost_note: {en: "USD 49/month", hi: "49 डॉलर/महीना"}
+    total_hours: 20
+    languages: [en]
+    device: computer
+    recognition: university
+    skills: [excel_basic]
+    source: web_search
+  # new course; also appears in the scraped export under the same id -> web (curated) wins
+  - id: web_sales_video
+    title: {en: "Sales basics videos", hi: "बिक्री के वीडियो"}
+    provider: "Web"
+    url: "https://web.example/sales"
+    cost_inr: 0
+    total_hours: 12
+    languages: [hi]
+    device: phone
+    recognition: completion
+    skills: [sales_talk]
+    source: web_search

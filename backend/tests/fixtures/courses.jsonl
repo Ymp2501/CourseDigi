@@ -4,3 +4,4 @@
 {"id": "swayam_no_hours", "title": {"en": "No hours", "hi": "घंटे नहीं"}, "provider": "SWAYAM", "url": "https://swayam.gov.in/nohours", "cost_inr": 0, "total_hours": null, "languages": ["hi"], "device": "phone", "skills": ["sales_talk"], "source": "swayam"}
 {this is not json
 {"id": "swayam_bad_cost", "title": {"en": "Bad cost", "hi": "x"}, "provider": "SWAYAM", "url": "https://swayam.gov.in/badcost", "cost_inr": "free!", "skills": ["sales_talk"]}
+{"id": "web_sales_video", "title": {"en": "SCRAPED - must lose", "hi": "x"}, "provider": "Scraped", "url": "https://scraped.example/sales", "cost_inr": 0, "total_hours": 2, "languages": ["hi"], "device": "phone", "skills": ["sales_talk"], "source": "scraped_src"}

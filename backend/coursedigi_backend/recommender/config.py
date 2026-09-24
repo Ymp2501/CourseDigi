@@ -34,6 +34,9 @@ class RecConfig:
     w_weeks: float = 0.20
     stretch_penalty: float = 0.15
     uncovered_penalty: float = 0.05  # per required skill no allowed course can teach
+    # per qualification rank above the role's minimum (steers graduates away from class-12 jobs
+    # when a job that uses their degree is also open to them)
+    overqualification_penalty: float = 0.1
     weeks_horizon: int = 52  # weeks beyond this score 0 on "time to job-ready"
     weekly_hours: dict[str, int] = field(default_factory=lambda: {"lt5": 3, "5to10": 7, "10to20": 14, "20plus": 20})
     budget_cap_inr: dict[str, float] = field(default_factory=lambda: {"0": 0, "1000": 1000, "5000": 5000, "more": math.inf})

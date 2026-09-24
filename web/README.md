@@ -134,6 +134,32 @@ validation, else server). Requests time out after 15 s.
 The recommendation logic in `src/api/mock/engine.ts` is only a stand-in so the UI can be built; the
 real engine belongs on the back end.
 
+## Hybrid mode: real recommendations, mocked accounts
+
+The recommendation back end in `../backend/` implements only the reference-data and roadmap
+endpoints. To use it while login, consent, progress and settings stay on the in-browser mock:
+
+```bash
+# terminal 1 (see backend/README.md for MySQL + data loading)
+cd backend && .venv/bin/coursedigi-backend serve          # http://127.0.0.1:8000
+# terminal 2
+cd web && VITE_RECS_API_BASE_URL=http://127.0.0.1:8000 npm run dev
+```
+
+(or put `VITE_RECS_API_BASE_URL=...` in `web/.env.local`; see `.env.example`). `VITE_API_BASE_URL`, when
+set, wins and turns hybrid mode off.
+
+In hybrid mode (`src/api/hybrid-api.ts`) `getSkillsConfig`, `searchCities`, `getCity`, `listRoles` and
+`getRoadmap` call the back end; `getRoadmap` sends the profile's answers (or the guest draft in guest mode)
+plus the role id to `POST /roadmap/preview`. Everything else is the mock, so the demo OTP `123456` still
+works. Skill, city and role ids all come from the back end: answers saved earlier with old mock ids are
+handled gracefully (unknown skill ids are ignored; an unknown city gives the normal "check your answers"
+error, and the city question shows empty so it can be picked again). The back end must allow the web
+origin in `CORS_ORIGINS` (default: `localhost`/`127.0.0.1` on ports 5173 and 4173).
+
+Known hybrid-mode limitation: the Settings "your data" view titles courses from the mock catalogue, so
+back-end course ids there show as ids.
+
 ## Parent consent: swapping the verification method
 
 Everything consent-related goes through `ConsentProvider` (`src/consent/types.ts`):

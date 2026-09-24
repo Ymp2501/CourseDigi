@@ -1,8 +1,10 @@
 // THE single entry point for talking to the back end. Screens import only from here.
 //
-// If VITE_API_BASE_URL is set at build time, calls go to the real REST API (./http-api.ts,
-// endpoints documented in README). Otherwise the in-browser mock (./mock) is used.
-// Either implementation is loaded lazily, so the landing page doesn't download it.
+// Three modes, chosen at build time (implementation loaded lazily, so the landing page doesn't download it):
+//  - VITE_API_BASE_URL set: everything goes to the real REST API (./http-api.ts, endpoints in README).
+//  - only VITE_RECS_API_BASE_URL set: HYBRID (./hybrid-api.ts). Reference data + roadmaps come from the
+//    recommendation back end (backend/), auth / progress / settings stay on the in-browser mock.
+//  - neither: the in-browser mock (./mock).
 import type {
   AccountData, Answers, CheckinAnswer, City, Contact, CourseStatus, CreateAccountInput, Outcome,
   OtpRequestResult, Profile, ProgressData, Roadmap, RoleSummary, SessionResult, SkillsConfig,
@@ -36,13 +38,18 @@ export interface ApiImpl {
   submitOutcome(outcome: Outcome): Promise<Outcome>;
 }
 
+/** True while auth/accounts are mocked (mock and hybrid modes): demo OTP, simulated consent, debug flags. */
 export const isMockApi = !import.meta.env.VITE_API_BASE_URL;
+export const apiMode: 'mock' | 'hybrid' | 'http' = !isMockApi ? 'http' : import.meta.env.VITE_RECS_API_BASE_URL ? 'hybrid' : 'mock';
 
 let implPromise: Promise<ApiImpl> | undefined;
 function impl(): Promise<ApiImpl> {
-  implPromise ??= isMockApi
-    ? import('./mock').then((m) => m.mockApi)
-    : import('./http-api').then((m) => m.httpApi);
+  implPromise ??=
+    apiMode === 'http'
+      ? import('./http-api').then((m) => m.httpApi)
+      : apiMode === 'hybrid'
+        ? import('./hybrid-api').then((m) => m.hybridApi)
+        : import('./mock').then((m) => m.mockApi);
   return implPromise;
 }
 

@@ -506,7 +506,8 @@ def evaluate_roles(snap: Snapshot, a: Answers, held: set[str], area: Area, cfg: 
         uncovered_req = sum(1 for s in e.plan.uncovered if s in req)
         e.score = round(
             cfg.w_demand * demand + cfg.w_interest * interest + cfg.w_skills * skills + cfg.w_weeks * weeks
-            - (cfg.stretch_penalty if e.fit == "stretch" else 0.0) - cfg.uncovered_penalty * uncovered_req,
+            - (cfg.stretch_penalty if e.fit == "stretch" else 0.0) - cfg.uncovered_penalty * uncovered_req
+            - cfg.overqualification_penalty * max(0, QUAL_RANK[a.qualification or "other"] - QUAL_RANK.get(e.role.min_qualification, 0)),
             6,
         )
     evals.sort(key=lambda e: (-e.score, e.role.sort_order, e.role.id))

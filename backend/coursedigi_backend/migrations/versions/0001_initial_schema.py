@@ -62,6 +62,7 @@ def upgrade() -> None:
     sa.Column('description', sa.Text(), nullable=True),
     sa.Column('skills_confidence', sa.Float(), nullable=True),
     sa.Column('source', sa.String(length=64), nullable=False),
+    sa.Column('origin', sa.String(length=191), nullable=False),
     sa.Column('source_url', sa.Text(), nullable=True),
     sa.Column('verified', sa.Boolean(), nullable=False),
     sa.Column('verified_at', sa.Date(), nullable=True),
@@ -76,6 +77,7 @@ def upgrade() -> None:
     mysql_collate='utf8mb4_0900_ai_ci',
     mysql_engine='InnoDB'
     )
+    op.create_index('ix_courses_origin', 'courses', ['origin'], unique=False)
     op.create_index('ix_courses_recommendable', 'courses', ['active', 'is_complete'], unique=False)
     op.create_index('ix_courses_source', 'courses', ['source'], unique=False)
     op.create_index('ix_courses_url_hash', 'courses', ['url_hash'], unique=False)
@@ -314,39 +316,12 @@ def upgrade() -> None:
 
 
 def downgrade() -> None:
-
-    op.drop_table('user_answers')
-    op.drop_index('ix_outcomes_user', table_name='outcomes')
-    op.drop_table('outcomes')
-    op.drop_index('ix_course_progress_course', table_name='course_progress')
-    op.drop_table('course_progress')
-    op.drop_table('users')
-    op.drop_index('ix_skill_demand_role', table_name='skill_demand')
-    op.drop_table('skill_demand')
-    op.drop_index('ix_role_skills_skill', table_name='role_skills')
-    op.drop_table('role_skills')
-    op.drop_table('role_keywords')
-    op.drop_index('ix_role_demand_role', table_name='role_demand')
-    op.drop_table('role_demand')
-    op.drop_index('ix_skill_prereq_prereq', table_name='skill_prerequisites')
-    op.drop_table('skill_prerequisites')
-    op.drop_index('ix_roles_field', table_name='roles')
-    op.drop_table('roles')
-    op.drop_index('ix_course_skills_skill', table_name='course_skills')
-    op.drop_table('course_skills')
-    op.drop_index('ix_course_prereq_prereq', table_name='course_prerequisites')
-    op.drop_table('course_prerequisites')
-    op.drop_index('ix_course_fields_field', table_name='course_fields')
-    op.drop_table('course_fields')
-    op.drop_index('ix_skills_onboarding', table_name='skills')
-    op.drop_table('skills')
-    op.drop_table('fields')
-    op.drop_index('ix_data_loads_kind', table_name='data_loads')
-    op.drop_table('data_loads')
-    op.drop_index('ix_courses_url_hash', table_name='courses')
-    op.drop_index('ix_courses_source', table_name='courses')
-    op.drop_index('ix_courses_recommendable', table_name='courses')
-    op.drop_table('courses')
-    op.drop_index('ix_cities_state', table_name='cities')
-    op.drop_table('cities')
-
+    # Drop whole tables, children before parents. (Dropping indexes first fails on MySQL
+    # when a foreign key still uses them; DROP TABLE removes its indexes anyway.)
+    for table in (
+        "outcomes", "course_progress", "user_answers", "users",
+        "data_loads", "role_demand", "skill_demand",
+        "course_fields", "course_prerequisites", "course_skills", "courses",
+        "role_keywords", "role_skills", "roles", "skill_prerequisites", "skills", "fields", "cities",
+    ):
+        op.drop_table(table)

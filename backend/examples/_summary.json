@@ -1,0 +1,97 @@
+{
+  "dataSource": "fixtures",
+  "loads": [
+    "skills           read=21 loaded=19 skipped=2 warnings=2, prerequisite_edges=11, onboarding=8  <- /home/user/CourseDigi/backend/tests/fixtures/skills.yaml",
+    "roles            read=10 loaded=8 skipped=2 warnings=2, fields=5, role_skills=22  <- /home/user/CourseDigi/backend/tests/fixtures/roles.yaml",
+    "cities           read=8 loaded=6 skipped=2 warnings=2  <- /home/user/CourseDigi/backend/tests/fixtures/cities.json",
+    "courses_curated  read=18 loaded=17 skipped=1 warnings=2, overridden_by_higher_precedence=0, complete=16  <- /home/user/CourseDigi/backend/tests/fixtures/curated/courses.yaml",
+    "courses_curated  read=4 loaded=2 skipped=0 warnings=0, overridden_by_higher_precedence=2, complete=1  <- /home/user/CourseDigi/backend/tests/fixtures/curated/courses_web.yaml",
+    "courses_scraped  read=7 loaded=2 skipped=2 warnings=3, overridden_by_higher_precedence=3, complete=1  <- /home/user/CourseDigi/backend/tests/fixtures/courses.jsonl",
+    "skill_demand     read=9 loaded=7 skipped=2 warnings=2, pruned=0  <- /home/user/CourseDigi/backend/tests/fixtures/skill_demand.csv",
+    "role_demand      read=11 loaded=10 skipped=1 warnings=1, pruned=0  <- /home/user/CourseDigi/backend/tests/fixtures/role_demand.csv"
+  ],
+  "personas": {
+    "class12_hindi_phone_lucknow": {
+      "roles": [
+        "field_sales",
+        "customer_support"
+      ],
+      "selectedRoleId": "field_sales",
+      "steps": 2,
+      "totalWeeks": 5,
+      "totalCostInr": 0,
+      "notes": [
+        "We don't have job-post data for Lucknow yet, so jobs are ranked on your answers only.",
+        "Every course on your path is free.",
+        "Where possible, we picked courses taught in Hindi."
+      ]
+    },
+    "iti_electrician_jaipur": {
+      "roles": [
+        "solar_technician",
+        "field_sales",
+        "data_entry",
+        "it_helpdesk",
+        "customer_support"
+      ],
+      "selectedRoleId": "solar_technician",
+      "steps": 1,
+      "totalWeeks": 4,
+      "totalCostInr": 0,
+      "notes": [
+        "You are willing to move, so job numbers include Rajasthan.",
+        "Every course on your path is free.",
+        "Where possible, we picked courses taught in Hindi."
+      ]
+    },
+    "bcom_graduate_jaipur": {
+      "roles": [
+        "accounts_assistant",
+        "data_entry",
+        "it_helpdesk",
+        "customer_support",
+        "field_sales",
+        "solar_technician"
+      ],
+      "selectedRoleId": "accounts_assistant",
+      "steps": 2,
+      "totalWeeks": 7,
+      "totalCostInr": 3000,
+      "notes": [
+        "Where possible, we picked courses taught in Hindi."
+      ]
+    },
+    "bed_graduate_lucknow": {
+      "roles": [
+        "primary_teacher",
+        "field_sales",
+        "customer_support"
+      ],
+      "selectedRoleId": "primary_teacher",
+      "steps": 0,
+      "totalWeeks": 0,
+      "totalCostInr": 0,
+      "notes": [
+        "We don't have job-post data for Lucknow yet, so jobs are ranked on your answers only.",
+        "You already have the skills employers ask for in this job. Start applying!"
+      ]
+    },
+    "engineering_grad_anywhere": {
+      "roles": [
+        "qa_tester",
+        "data_entry",
+        "it_helpdesk",
+        "customer_support",
+        "field_sales",
+        "solar_technician"
+      ],
+      "selectedRoleId": "qa_tester",
+      "steps": 1,
+      "totalWeeks": 2,
+      "totalCostInr": 2000,
+      "notes": [
+        "You are willing to move, so job numbers include All India."
+      ]
+    }
+  }
+}
