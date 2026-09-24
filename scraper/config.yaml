@@ -1,0 +1,126 @@
+# CourseDigi scraper configuration.
+# Every key is documented in README.md ("Config reference").
+
+db_path: data/coursedigi.duckdb
+export_dir: data/exports
+
+http:
+  # Honest identification. PLEASE replace the contact address before running `collect`.
+  contact_email: change-me@example.com
+  user_agent: "CourseDigiResearchBot/0.1 (+mailto:{contact_email}; non-commercial research on entry-level jobs)"
+  respect_robots: true
+  timeout_seconds: 30
+  # Default politeness: one request per host every 3-5 s (random jitter inside this window).
+  min_delay_seconds: 3.0
+  max_delay_seconds: 5.0
+  # Optional per-host overrides, e.g. slower for government sites.
+  per_host_delay:
+    www.ncs.gov.in: [6.0, 9.0]
+  max_retries: 3                # retries on 429 / 5xx / network errors
+  backoff_base_seconds: 5.0     # wait = base * 2**attempt (+ jitter), or Retry-After if given
+  backoff_max_seconds: 120.0
+  max_consecutive_failures: 3   # after this many failed requests in a row a source is abandoned for the run
+
+cities:
+  - name: Jaipur
+    state: Rajasthan
+    aliases: ["jaipur", "jaipur city", "जयपुर", "jaypur"]
+  - name: Lucknow
+    state: Uttar Pradesh
+    aliases: ["lucknow", "lakhnau", "lakhnow", "लखनऊ", "लखनउ"]
+
+# Role families. `keywords` are matched against the job TITLE (case-insensitive, substring
+# on word boundaries for Latin script). `search_queries` are what query-based sources
+# (NCS, Naukri, Indeed, Shine, Apna) type into their search box.
+role_families:
+  it_support:
+    keywords: ["it support", "it helpdesk", "help desk", "helpdesk", "desktop support", "technical support",
+               "tech support", "desktop engineer", "service desk", "it technician", "hardware engineer",
+               "system support", "l1 support", "it executive", "computer operator cum", "आईटी सपोर्ट"]
+    search_queries: ["it support", "desktop support", "technical support"]
+  qa_manual:
+    keywords: ["qa", "quality assurance", "manual testing", "manual tester", "software tester", "test engineer",
+               "testing engineer", "qa engineer", "qa analyst", "software testing", "सॉफ्टवेयर टेस्टर"]
+    search_queries: ["manual testing", "software tester"]
+  data_entry:
+    keywords: ["data entry", "back office", "backoffice", "mis executive", "mis operator", "computer operator",
+               "data operator", "typist", "data processing", "document verification", "data collection executive",
+               "डाटा एंट्री", "डेटा एंट्री", "कंप्यूटर ऑपरेटर", "बैक ऑफिस"]
+    search_queries: ["data entry", "back office", "mis executive", "computer operator"]
+  customer_support:
+    keywords: ["customer support", "customer service", "customer care", "call centre", "call center",
+               "voice process", "non voice", "non-voice", "telecaller", "tele caller", "telesales",
+               "customer relationship executive", "chat support", "email support", "bpo", "cce",
+               "customer success associate", "कस्टमर केयर", "कॉल सेंटर", "टेलीकॉलर", "ग्राहक सेवा"]
+    search_queries: ["customer support", "customer care", "call centre", "telecaller"]
+
+filters:
+  max_experience_years: 2       # drop postings whose experience_min is above this (raw is kept)
+  require_target_city: true     # keep only postings located in one of `cities` ...
+  include_remote: true          # ... or remote postings (city stays null, remote_flag = true)
+  require_role_family: true     # keep only postings whose title matches a role family
+  exclude_title_keywords: ["senior", "sr", "sr.", "lead", "manager", "head of", "director", "principal",
+                           "architect", "vice president", "vp"]
+
+dedupe:
+  similarity_threshold: 0.6     # token-shingle Jaccard on descriptions (0..1)
+  shingle_size: 3
+
+sources:
+  # ---------------------------------------------------------------- ENABLED (compliant) ----
+  greenhouse:
+    enabled: true
+    # EXAMPLES ONLY - board tokens of Indian employers believed to use Greenhouse.
+    # Verify each at https://boards.greenhouse.io/<token> before relying on it.
+    boards:
+      - {token: phonepe, company: PhonePe}
+      - {token: groww, company: Groww}
+      - {token: inmobi, company: InMobi}
+      - {token: druva, company: Druva}
+  lever:
+    enabled: true
+    # EXAMPLES ONLY - verify at https://jobs.lever.co/<company>
+    companies:
+      - {token: paytm, company: Paytm}
+      - {token: meesho, company: Meesho}
+      - {token: cred, company: CRED}
+      - {token: upgrad, company: upGrad}
+  ashby:
+    enabled: true
+    # EXAMPLES ONLY - verify at https://jobs.ashbyhq.com/<name>
+    boards:
+      - {token: zepto, company: Zepto}
+      - {token: sarvam, company: Sarvam AI}
+  ncs:
+    enabled: true
+    # National Career Service. The public search UI is JavaScript-heavy and some pages need
+    # login; this adapter is BEST-EFFORT (see DATA_NOTES.md). Check the template against the
+    # live site before a big run - it changes without notice.
+    search_url: "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx?OT=1&Keyword={query}&Location={city}"
+    max_pages: 1
+  schema_org:
+    enabled: true
+    # Company career pages that embed schema.org JobPosting JSON-LD.
+    # `follow_links_matching` (optional regex) follows same-host links from a listing page
+    # to individual job pages, up to `max_links_per_page`.
+    max_links_per_page: 30
+    pages: []
+    # - {url: "https://careers.example.in/jobs", company: "Example Pvt Ltd", follow_links_matching: "/jobs/\\d+"}
+
+  # --------------------------------------------------------- DISABLED (opt-in, ToS risk) ----
+  # WARNING: The Terms of Service of the sites below prohibit or restrict automated access.
+  # These adapters exist only so the project can evaluate them with explicit permission.
+  # Do NOT set `enabled: true` unless you have written permission from the site or have
+  # checked their current ToS and robots.txt and accept the responsibility.
+  naukri:
+    enabled: false
+    max_pages: 2
+  indeed:
+    enabled: false
+    max_pages: 2
+  shine:
+    enabled: false
+    max_pages: 2
+  apna:
+    enabled: false
+    max_pages: 2
