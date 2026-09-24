@@ -53,7 +53,7 @@ Keep `?charset=utf8mb4` in `DATABASE_URL`. (The mysql CLI shows `????` for Hindi
 .venv/bin/coursedigi-backend db downgrade base # drops everything
 ```
 
-Migrations live in `coursedigi_backend/migrations/versions/`. After changing `models.py`:
+Migrations live in `coursedigi_backend/migrations/versions/` (`0001` initial schema, `0002` `courses.mode`). After changing `models.py`:
 `DATABASE_URL=… .venv/bin/alembic revision --autogenerate -m "…"` (from `backend/`), then review the file —
 keep `server_default=sa.func.now()` (not `text('now()')`) so it also runs on SQLite.
 
@@ -63,7 +63,7 @@ keep `server_default=sa.func.now()` (not `text('now()')`) so it also runs on SQL
 |---|---|
 | `fields`, `skills`, `skill_prerequisites` | skill taxonomy (skills.yaml); `skills.onboarding` feeds `/config/skills` |
 | `roles`, `role_skills` (required/nice), `role_keywords` | roles.yaml |
-| `courses`, `course_skills`, `course_prerequisites`, `course_fields` | every CONTRACT §3 field; bilingual text as `*_en`/`*_hi`; `url_normalized` + `url_hash`; `origin` (source file); `is_complete` (= recommendable); `active` |
+| `courses`, `course_skills`, `course_prerequisites`, `course_fields` | every CONTRACT §3 field (+ `mode`); bilingual text as `*_en`/`*_hi`; `url_normalized` + `url_hash`; `origin` (source file); `is_complete` (= recommendable); `active` |
 | `cities` | cities.json (`aliases` JSON) |
 | `skill_demand`, `role_demand` | scraper exports (one row per city+role(+skill), latest window) |
 | `data_loads` | audit of every file loaded: kind, path, sha256, rows read/loaded/skipped, warnings |
@@ -94,7 +94,11 @@ unknown skill id) is dropped from that row with a warning.
 **Course merge rule** (CONTRACT §3), highest precedence first:
 `shared/curated/courses.yaml` > other `shared/curated/*.yaml` (A–Z, e.g. `courses_web.yaml`) >
 `scraper/exports/courses.jsonl`. A record loses when a higher-precedence record has the same `id` or the
-same normalised URL (https, no `www.`, no trailing slash / fragment / `utm_*`, sorted query). A course is
+same normalised URL (https, no `www.`, no trailing slash / `utm_*`, sorted query; the `#fragment` is **kept**
+because curated courses sharing one catalogue page are told apart by `#<course_id>`). Optional
+`mode: online | in_person | blended` is stored (missing = online); unknown values are warned about and nulled.
+`accepted_subjects` in roles.yaml must use the web `Subject` values; common degree names ("bca", "computer
+science", "zoology", "b.com" …) are mapped onto them with a warning. A course is
 `is_complete` (recommendable) only with non-null `cost_inr`, `total_hours`, `languages`, `device` and at
 least one known skill — e.g. web-found courses with non-INR prices (`cost_inr: null`) are stored but never
 recommended.

@@ -115,8 +115,12 @@ Share across several cities = Σ postings_with_skill / Σ postings_total over th
    * budget: the **total cost of the path** must stay ≤ the cap (`0` ⇒ ₹0, `1000`, `5000`, `more` ⇒ no cap).
      The web question is about the next 6 months; v1 treats the whole path as that period.
 2. **Greedy weighted set cover**, one course per step until every gap skill is covered or nothing fits:
-   * rank key: most still-missing skills covered → better recognition (government > industry > university >
-     completion; unknown = completion) → Hindi when preferred → fewer hours → lower cost → id;
+   * rank key: most still-missing skills covered → **relevance**: course is tagged with the role's field, then
+     fewest off-topic skills (taught skills that are neither in the gap nor already held) → better recognition
+     (government > industry > university > completion; unknown = completion) → Hindi when preferred →
+     **online before blended before in-person** (`mode`; missing = online) → fewer hours → lower cost → id.
+     (Without the relevance step an electrician was sent to a welder course for "workplace safety" and to a
+     teacher-training course for "basic maths", because those were shorter.);
    * **free first**: the best free course is taken, *unless* a paid course that fits the remaining budget has
      **strictly better recognition** than the best free course covering the same skills and covers at least as
      many missing skills — then the paid course is taken and that free course becomes its `freeAlternative`;
@@ -140,7 +144,9 @@ Share across several cities = Σ postings_with_skill / Σ postings_total over th
 
 **Notes** (bilingual, in this order when they apply): no local data; stretch role; numbers include the wider
 area; skills no course could cover (distinguishing "doesn't fit your device/language/budget" from "no course
-yet"); skipped prerequisites; nothing left to learn ("Start applying!"); every course free; Hindi courses
+yet"); skipped prerequisites; in-person / blended courses ("Classes for … are held at a nearby training centre -
+check availability in your district." — the web `RoadmapStep` has no per-step note field, so this is a
+roadmap note naming the courses); nothing left to learn ("Start applying!"); every course free; Hindi courses
 preferred. With no eligible role at all: empty roadmap, `selectedRoleId: null` and a note suggesting what to
 change.
 
@@ -183,6 +189,12 @@ change.
 * **Implied skills** are a small fixed table; self-reported skills are trusted.
 * **Hindi only** besides English; no regional languages.
 * Course prerequisites that don't fit the user's constraints are left out with a note, not replaced.
+* In-person courses (`mode`) are only flagged and ranked after equal online ones; there is no check that a
+  training centre exists in the user's district, and no travel cost.
+* Subject eligibility is only as fine as the web question (6 subjects): the loader maps degree names in
+  roles.yaml (e.g. "bca", "zoology") onto them, so "science" also admits a physics graduate to a role meant
+  for life sciences. Subjects never make a role *preferred*, only allowed (e.g. B.Com → accounts is not
+  boosted).
 
 ## Ideas for v2
 
