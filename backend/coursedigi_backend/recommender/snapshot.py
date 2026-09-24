@@ -60,6 +60,8 @@ class RoleDef:
     required_skills: tuple[str, ...] = ()
     nice_skills: tuple[str, ...] = ()
     sort_order: int = 0
+    preferred_subjects: tuple[str, ...] = ()
+    min_training_hours: int | None = None
 
 
 @dataclass(frozen=True)
@@ -166,6 +168,7 @@ def load_snapshot(session: Session) -> Snapshot:
             requires_teaching_qual=tuple(r.requires_teaching_qual or ()), english_min=r.english_min, device_min=r.device_min,
             interests=tuple(r.interests or ()), required_skills=tuple(rs[r.id]["required"]),
             nice_skills=tuple(rs[r.id]["nice"]), sort_order=r.sort_order,
+            preferred_subjects=tuple(r.preferred_subjects or ()), min_training_hours=r.min_training_hours,
         )
 
     links: dict[str, dict[str, list[str]]] = defaultdict(lambda: {"skills": [], "prereq": [], "fields": []})

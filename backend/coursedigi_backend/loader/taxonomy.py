@@ -193,16 +193,13 @@ def load_roles(session: Session, path: Path) -> LoadReport:
             if dev not in DEVICES:
                 raise RowError(f"unknown device_min {dev!r}")
             raw_subjects = str_list(raw.get("accepted_subjects"), "accepted_subjects")
-            mapped = []
-            for v in raw_subjects:
-                key = v.strip().lower()
-                if key not in SUBJECTS and key in SUBJECT_SYNONYMS:
-                    report.warn(f"{where}: accepted_subjects {v!r} mapped to {SUBJECT_SYNONYMS[key]!r}")
-                    key = SUBJECT_SYNONYMS[key]
-                mapped.append(key)
-            subjects = _known(report, where, "accepted_subjects", mapped, SUBJECTS)
+            subjects = _subjects(report, where, "accepted_subjects", raw_subjects)
             if raw_subjects and not subjects:
                 report.warn(f"{where}: no usable accepted_subjects left - subject restriction DROPPED (fix roles.yaml)")
+            preferred = _subjects(report, where, "preferred_subjects", str_list(raw.get("preferred_subjects"), "preferred_subjects"))
+            mth = raw.get("min_training_hours")
+            if mth is not None and (isinstance(mth, bool) or not isinstance(mth, (int, float)) or mth < 0):
+                raise RowError(f"min_training_hours must be a non-negative number, got {mth!r}")
             tq = _known(report, where, "requires_teaching_qual", str_list(raw.get("requires_teaching_qual"), "requires_teaching_qual"), TEACHING_QUALS)
             interests = _known(report, where, "interests", str_list(raw.get("interests"), "interests"), INTERESTS)
             required = _known(report, where, "required_skills", str_list(raw.get("required_skills"), "required_skills"), known_skills)
@@ -220,7 +217,9 @@ def load_roles(session: Session, path: Path) -> LoadReport:
         role_rows.append(
             dict(
                 id=rid, field_id=field_id, title_en=t_en, title_hi=t_hi, summary_en=s_en or "", summary_hi=s_hi or "",
-                min_qualification=minq, accepted_subjects=subjects, requires_teaching_qual=tq, english_min=eng,
+                min_qualification=minq, accepted_subjects=subjects,
+                preferred_subjects=(preferred or None) if "preferred_subjects" in raw else None,
+                min_training_hours=int(mth) if mth is not None else None, requires_teaching_qual=tq, english_min=eng,
                 device_min=dev, interests=interests, salary_min_inr=sal_min, salary_max_inr=sal_max, sort_order=i, active=True,
             )
         )
@@ -238,6 +237,18 @@ def load_roles(session: Session, path: Path) -> LoadReport:
     report.details["role_skills"] = len(skill_rows)
     record_load(session, report)
     return report
+
+
+def _subjects(report: LoadReport, where: str, what: str, values: list[str]) -> list[str]:
+    """Map free-text degree names onto web Subject values (with a warning), drop the rest."""
+    mapped = []
+    for v in values:
+        key = v.strip().lower()
+        if key not in SUBJECTS and key in SUBJECT_SYNONYMS:
+            report.warn(f"{where}: {what} {v!r} mapped to {SUBJECT_SYNONYMS[key]!r} - use web Subject values in roles.yaml")
+            key = SUBJECT_SYNONYMS[key]
+        mapped.append(key)
+    return _known(report, where, what, mapped, SUBJECTS)
 
 
 def _known(report: LoadReport, where: str, what: str, values: list[str], allowed: set[str]) -> list[str]:

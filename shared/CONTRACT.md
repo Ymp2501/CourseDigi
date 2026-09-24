@@ -52,7 +52,9 @@ roles:
     title: {en: "IT support / helpdesk executive", hi: "आईटी सपोर्ट / हेल्पडेस्क एग्ज़ीक्यूटिव"}
     summary: {en: "...", hi: "..."}           # one line, used as the "reason" base text
     min_qualification: class12   # class12 < iti = diploma < graduate = engineering < postgraduate ; 'other' = no minimum
-    accepted_subjects: []        # optional; if non-empty, graduates/postgrads must have one of these
+    accepted_subjects: []        # optional hard filter, web Subject values: commerce|arts|science|computer|education|other
+    preferred_subjects: []       # optional soft boost when the user's degree subject matches (same values)
+    min_training_hours: 40       # optional; shortest path the recommender treats as "job-ready"
     requires_teaching_qual: []   # optional; any-of list of bed|deled|ctet|stet
     english_min: medium          # low | medium | high
     device_min: phone            # phone | shared_computer | own_computer  (what the JOB needs to train for)

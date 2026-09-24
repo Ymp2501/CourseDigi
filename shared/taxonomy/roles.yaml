@@ -59,6 +59,7 @@ roles:
     summary: {en: "Offices, hospitals and colleges need people who fix computer, printer and internet problems.", hi: "ऑफ़िस, अस्पताल और कॉलेजों को कंप्यूटर, प्रिंटर और इंटरनेट की दिक्कतें ठीक करने वाले लोग चाहिए।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["computer"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "shared_computer"
@@ -75,6 +76,7 @@ roles:
     summary: {en: "Computer shops and service centres hire technicians to assemble and repair PCs, laptops and printers.", hi: "कंप्यूटर की दुकानें और सर्विस सेंटर PC, लैपटॉप और प्रिंटर जोड़ने और ठीक करने वाले टेक्नीशियन रखते हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["computer"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "shared_computer"
@@ -91,6 +93,7 @@ roles:
     summary: {en: "ISPs and IT firms need people to set up and fix office networks, routers and Wi-Fi.", hi: "इंटरनेट कंपनियों और IT फ़र्मों को ऑफ़िस नेटवर्क, राउटर और वाई-फ़ाई लगाने-ठीक करने वाले चाहिए।"}
     min_qualification: "diploma"
     accepted_subjects: []
+    preferred_subjects: ["computer"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "shared_computer"
@@ -107,6 +110,7 @@ roles:
     summary: {en: "Software companies hire freshers to test apps and websites, write test cases and report bugs.", hi: "सॉफ़्टवेयर कंपनियाँ फ़्रेशर्स को ऐप/वेबसाइट टेस्ट करने, टेस्ट केस लिखने और बग रिपोर्ट करने के लिए रखती हैं।"}
     min_qualification: "graduate"
     accepted_subjects: []
+    preferred_subjects: ["computer", "science"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "own_computer"
@@ -123,6 +127,7 @@ roles:
     summary: {en: "Engineering and computer graduates with coding basics can move into test automation with Selenium.", hi: "कोडिंग जानने वाले इंजीनियरिंग/कंप्यूटर ग्रेजुएट Selenium से टेस्ट ऑटोमेशन में जा सकते हैं।"}
     min_qualification: "engineering"
     accepted_subjects: []
+    preferred_subjects: ["computer"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "own_computer"
@@ -171,6 +176,7 @@ roles:
     summary: {en: "Companies need back-office staff to maintain records, prepare documents and coordinate by email.", hi: "कंपनियों को रिकॉर्ड रखने, डॉक्यूमेंट बनाने और ईमेल से तालमेल रखने वाला बैक-ऑफ़िस स्टाफ़ चाहिए।"}
     min_qualification: "graduate"
     accepted_subjects: []
+    preferred_subjects: ["commerce", "arts"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "shared_computer"
@@ -187,6 +193,7 @@ roles:
     summary: {en: "Companies need staff who can build daily Excel reports and dashboards for managers.", hi: "कंपनियों को मैनेजरों के लिए रोज़ की एक्सेल रिपोर्ट और डैशबोर्ड बनाने वाले लोग चाहिए।"}
     min_qualification: "graduate"
     accepted_subjects: []
+    preferred_subjects: ["commerce"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "shared_computer"
@@ -235,6 +242,7 @@ roles:
     summary: {en: "E-commerce and app companies hire people who answer customers by chat and email in good written English.", hi: "ई-कॉमर्स और ऐप कंपनियाँ अच्छी लिखित अंग्रेज़ी में चैट और ईमेल से जवाब देने वाले रखती हैं।"}
     min_qualification: "graduate"
     accepted_subjects: []
+    preferred_subjects: ["arts"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "shared_computer"
@@ -315,6 +323,7 @@ roles:
     summary: {en: "CA firms, traders and small factories hire accountants who know Tally and GST.", hi: "CA फ़र्म, व्यापारी और छोटी फ़ैक्टरियाँ टैली और GST जानने वाले अकाउंटेंट रखते हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["commerce"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "shared_computer"
@@ -331,6 +340,7 @@ roles:
     summary: {en: "Banks and CSC centres need business correspondents to open accounts, do KYC and cash transactions in their area.", hi: "बैंक और CSC सेंटर इलाक़े में खाता खोलने, KYC और लेन-देन करने के लिए बैंक मित्र रखते हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["commerce"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -347,6 +357,7 @@ roles:
     summary: {en: "Insurance companies and brokers hire licensed advisors to explain and sell life, health and motor insurance.", hi: "बीमा कंपनियाँ लाइसेंस वाले सलाहकार रखती हैं जो जीवन, हेल्थ और गाड़ी का बीमा समझाकर बेचें।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["commerce"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -363,6 +374,7 @@ roles:
     summary: {en: "NBFCs and microfinance firms hire field officers to source loans and collect repayments.", hi: "NBFC और माइक्रोफ़ाइनेंस कंपनियाँ लोन दिलाने और किस्त वसूलने वाले फ़ील्ड ऑफ़िसर रखती हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["commerce"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -379,6 +391,7 @@ roles:
     summary: {en: "Hospitals and nursing homes hire trained GDAs to help nurses with patient care (non-clinical).", hi: "अस्पताल और नर्सिंग होम मरीज़ों की देखभाल में नर्सों की मदद के लिए ट्रेन्ड GDA रखते हैं (बिना इलाज वाले काम)।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["science"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -411,6 +424,7 @@ roles:
     summary: {en: "Diagnostic labs hire trained staff to collect blood samples at centres and homes.", hi: "पैथोलॉजी लैब सेंटर और घर पर खून का सैंपल लेने के लिए ट्रेन्ड स्टाफ़ रखती हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["science"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -427,6 +441,7 @@ roles:
     summary: {en: "Chemist shops and pharmacy chains hire assistants for stock, billing and helping customers (the pharmacist signs prescriptions).", hi: "दवा की दुकानें स्टॉक, बिलिंग और ग्राहकों की मदद के लिए असिस्टेंट रखती हैं (पर्चा फ़ार्मासिस्ट देखता है)।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["science"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -442,7 +457,7 @@ roles:
     title: {en: "Medical records / coding trainee", hi: "मेडिकल रिकॉर्ड / कोडिंग ट्रेनी"}
     summary: {en: "Hospitals and healthcare BPOs hire life-science graduates to maintain records and code diagnoses.", hi: "अस्पताल और हेल्थकेयर BPO लाइफ़-साइंस ग्रेजुएट्स को रिकॉर्ड और डायग्नोसिस की कोडिंग के लिए रखते हैं।"}
     min_qualification: "graduate"
-    accepted_subjects: ["biology", "life sciences", "pharmacy", "nursing", "zoology", "botany", "biotechnology", "microbiology"]
+    accepted_subjects: ["science"]
     requires_teaching_qual: []
     english_min: "high"
     device_min: "shared_computer"
@@ -459,6 +474,7 @@ roles:
     summary: {en: "Private schools hire primary teachers; most require D.El.Ed/B.Ed and often CTET/STET.", hi: "प्राइवेट स्कूल प्राइमरी टीचर रखते हैं; ज़्यादातर में D.El.Ed/B.Ed और अक्सर CTET/STET चाहिए।"}
     min_qualification: "graduate"
     accepted_subjects: []
+    preferred_subjects: ["education"]
     requires_teaching_qual: ["bed", "deled", "ctet", "stet"]
     english_min: "medium"
     device_min: "phone"
@@ -475,6 +491,7 @@ roles:
     summary: {en: "Parents and coaching centres pay tutors to teach school subjects and clear doubts.", hi: "माता-पिता और कोचिंग सेंटर स्कूल के विषय पढ़ाने और डाउट साफ़ करने के लिए ट्यूटर रखते हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["education"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -491,6 +508,7 @@ roles:
     summary: {en: "Play schools, crèches and NGO/ECCE centres hire caring staff trained in early-childhood education.", hi: "प्ले स्कूल, क्रेच और NGO/ECCE सेंटर छोटे बच्चों की शिक्षा में ट्रेन्ड स्टाफ़ रखते हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["education"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -507,6 +525,7 @@ roles:
     summary: {en: "Schools and computer institutes hire assistants and lab instructors to support teachers and run computer classes.", hi: "स्कूल और कंप्यूटर इंस्टिट्यूट शिक्षकों की मदद और कंप्यूटर क्लास चलाने के लिए असिस्टेंट/इंस्ट्रक्टर रखते हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["education"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "shared_computer"
@@ -587,6 +606,7 @@ roles:
     summary: {en: "Travel agencies, hotels and heritage sites need people who guide tourists and book travel.", hi: "ट्रैवल एजेंसी, होटल और ऐतिहासिक जगहें पर्यटकों को घुमाने और टिकट बुक करने वाले लोग रखती हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["arts"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "phone"
@@ -779,6 +799,7 @@ roles:
     summary: {en: "Manufacturing units hire diploma/ITI holders to check parts with gauges and keep QC records.", hi: "फ़ैक्टरियाँ गेज से पुर्ज़े जाँचने और QC रिकॉर्ड रखने के लिए डिप्लोमा/ITI वाले रखती हैं।"}
     min_qualification: "diploma"
     accepted_subjects: []
+    preferred_subjects: ["science"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "phone"
@@ -1035,6 +1056,7 @@ roles:
     summary: {en: "Local businesses, coaching centres and agencies hire people to run Instagram, Facebook and YouTube pages.", hi: "लोकल बिज़नेस, कोचिंग और एजेंसियाँ इंस्टाग्राम, फ़ेसबुक और यूट्यूब पेज चलाने वाले लोग रखती हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["arts"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "phone"
@@ -1051,6 +1073,7 @@ roles:
     summary: {en: "Agencies and businesses hire graduates to run SEO, Google/Meta ads and track results.", hi: "एजेंसियाँ और कंपनियाँ SEO, Google/Meta विज्ञापन चलाने और नतीजे देखने के लिए ग्रेजुएट रखती हैं।"}
     min_qualification: "graduate"
     accepted_subjects: []
+    preferred_subjects: ["commerce", "arts"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "shared_computer"
@@ -1067,6 +1090,7 @@ roles:
     summary: {en: "Printing presses, agencies and online businesses hire designers for posters, logos and social posts.", hi: "प्रिंटिंग प्रेस, एजेंसियाँ और ऑनलाइन बिज़नेस पोस्टर, लोगो और सोशल पोस्ट के लिए डिज़ाइनर रखते हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["arts"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "own_computer"
@@ -1083,6 +1107,7 @@ roles:
     summary: {en: "YouTubers, coaching institutes, wedding studios and agencies hire video editors.", hi: "यूट्यूबर, कोचिंग, वेडिंग स्टूडियो और एजेंसियाँ वीडियो एडिटर रखते हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["arts"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "own_computer"
@@ -1098,7 +1123,7 @@ roles:
     title: {en: "Junior web developer", hi: "जूनियर वेब डेवलपर"}
     summary: {en: "Small IT firms and agencies hire freshers who can build websites with HTML, CSS, JavaScript/WordPress.", hi: "छोटी IT कंपनियाँ और एजेंसियाँ HTML, CSS, JavaScript/WordPress से वेबसाइट बनाने वाले फ़्रेशर रखती हैं।"}
     min_qualification: "graduate"
-    accepted_subjects: ["computer science", "computer applications", "information technology", "bca", "bsc it", "mca", "engineering"]
+    accepted_subjects: ["computer"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "own_computer"
@@ -1115,6 +1140,7 @@ roles:
     summary: {en: "IT services firms hire engineering and computer graduates as trainees in Java/Python.", hi: "IT सर्विस कंपनियाँ इंजीनियरिंग और कंप्यूटर ग्रेजुएट को Java/Python ट्रेनी के तौर पर रखती हैं।"}
     min_qualification: "engineering"
     accepted_subjects: []
+    preferred_subjects: ["computer"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "own_computer"
@@ -1131,6 +1157,7 @@ roles:
     summary: {en: "Companies hire graduates who can clean data and make reports in Excel, SQL and Power BI.", hi: "कंपनियाँ एक्सेल, SQL और Power BI में डेटा साफ़ करके रिपोर्ट बनाने वाले ग्रेजुएट रखती हैं।"}
     min_qualification: "graduate"
     accepted_subjects: []
+    preferred_subjects: ["computer", "science", "commerce"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "own_computer"
@@ -1147,6 +1174,7 @@ roles:
     summary: {en: "Seed, fertiliser and pesticide companies and dealers hire field staff to advise farmers and sell products.", hi: "बीज, खाद और दवा कंपनियाँ/डीलर किसानों को सलाह देने और बेचने के लिए फ़ील्ड स्टाफ़ रखते हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["science"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -1163,6 +1191,7 @@ roles:
     summary: {en: "Dairy cooperatives, milk plants and large farms hire supervisors for animals, milk collection and records.", hi: "डेयरी सहकारी, मिल्क प्लांट और बड़े फ़ार्म पशु, दूध संग्रह और रिकॉर्ड के लिए सुपरवाइज़र रखते हैं।"}
     min_qualification: "class12"
     accepted_subjects: []
+    preferred_subjects: ["science"]
     requires_teaching_qual: []
     english_min: "low"
     device_min: "phone"
@@ -1243,6 +1272,7 @@ roles:
     summary: {en: "Placement agencies and companies hire graduates to source, screen and schedule job candidates.", hi: "प्लेसमेंट एजेंसियाँ और कंपनियाँ उम्मीदवार ढूँढने, छाँटने और इंटरव्यू तय करने के लिए ग्रेजुएट रखती हैं।"}
     min_qualification: "graduate"
     accepted_subjects: []
+    preferred_subjects: ["arts", "commerce"]
     requires_teaching_qual: []
     english_min: "medium"
     device_min: "shared_computer"

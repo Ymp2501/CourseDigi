@@ -111,6 +111,13 @@ class Course(Camel):
     free_alternative_id: Optional[str] = None
 
 
+class CourseTitle(Camel):
+    """GET /courses?ids= item (backend addition, used by the web hybrid mode)."""
+
+    id: str
+    title: Bilingual
+
+
 class FreeAlternative(Camel):
     id: str
     title: Bilingual

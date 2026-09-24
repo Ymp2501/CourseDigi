@@ -1,0 +1,63 @@
+# Skills the recommender assumes a learner already has, from their onboarding answers.
+# Documented in backend/RECOMMENDER.md ("Skills held"). Override the whole file with
+# COURSEDIGI_IMPLIED_SKILLS=/path/to/file.yaml.
+#
+# Keep this CONSERVATIVE: an implied skill is never taught, so a wrong guess leaves a real gap.
+# Only add a skill that practically everyone with that answer has been taught and examined on.
+# The ITI trade is not asked, so no trade skills are implied - only what every ITI trade covers.
+#
+# Rule format:
+#   when:   answer -> list of values (any-of). Several keys = all must match.
+#           keys: qualification | subject | english | teaching | device
+#   skills: skill ids (ids missing from skills.yaml are ignored). Their prerequisites are implied too.
+version: 1
+rules:
+  - id: school_maths
+    why: "Class 12 and above passed maths up to at least class 10."
+    when: {qualification: [class12, iti, diploma, graduate, engineering, postgraduate]}
+    skills: [basic_maths]
+
+  - id: iti_workshop
+    why: "Every ITI trade teaches and examines workshop safety (Workshop Calculation & Science, safety practice)."
+    when: {qualification: [iti]}
+    skills: [workplace_safety]
+
+  - id: engineering_computers
+    why: "Engineering degrees include computer programming / computer lab courses."
+    when: {qualification: [engineering]}
+    skills: [computer_basics]
+
+  - id: computer_degree
+    why: "BCA / B.Sc computer science / similar."
+    when: {subject: [computer]}
+    skills: [computer_basics, internet_email]
+
+  - id: commerce_accounts
+    why: "B.Com / commerce degrees teach financial accounting."
+    when: {subject: [commerce]}
+    skills: [accounting_basics]
+
+  - id: english_basic
+    why: "Self-rated medium or good English."
+    when: {english: [medium, high]}
+    skills: [english_basic]
+
+  - id: english_good
+    why: "Self-rated good English (reads, writes and speaks)."
+    when: {english: [high]}
+    skills: [spoken_english, english_writing]
+
+  - id: owns_smartphone
+    why: "Everyone who uses the app on a phone can use a smartphone and mobile internet."
+    when: {device: [phone, shared_computer, own_computer]}
+    skills: [smartphone_internet]
+
+  - id: trained_teacher
+    why: "B.Ed / D.El.Ed include teaching practice and child psychology."
+    when: {teaching: [bed, deled]}
+    skills: [teaching_kids, child_development]
+
+  - id: tet_passed
+    why: "CTET / STET examine child development and pedagogy."
+    when: {teaching: [ctet, stet]}
+    skills: [child_development]

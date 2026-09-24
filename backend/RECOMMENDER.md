@@ -31,10 +31,31 @@ Defaults: `relocation=city`, `hours=5to10`, `budget=0`, `interests=[]`. Unknown 
 (e.g. old ids from the web mock); an unknown `cityId` is a `validation` error. Optional `roleId` selects
 the role whose path is built.
 
-**Skills held** = ticked skills ∪ skills implied by other answers (`implied_skills`, e.g. engineering or a
-computer degree ⇒ `computer_basics`; commerce ⇒ `accounting_basics`; B.Ed/D.El.Ed ⇒ `teaching_kids`,
-`child_development`; high English ⇒ `spoken_english`, `english_writing`; ids not in the taxonomy are
-skipped) ∪ all prerequisites of those (knowing Excel implies knowing computer basics).
+**Skills held** = ticked skills ∪ skills implied by the answers ∪ all prerequisites of those (knowing Excel
+implies knowing computer basics). Implied skills come from a rules file,
+`coursedigi_backend/recommender/implied_skills.yaml` (override the path with `COURSEDIGI_IMPLIED_SKILLS`, or
+inline via `COURSEDIGI_RECS_CONFIG={"implied_rules": {"rules": [...]}}`). Each rule has `when` (answer → any-of
+values; several keys must all match; keys `qualification | subject | english | teaching | device`) and
+`skills`. Skill ids missing from the taxonomy are ignored (a test checks the default file against
+`shared/taxonomy/skills.yaml`). Default rules:
+
+| Rule | When | Implies | Why |
+|---|---|---|---|
+| school_maths | qualification class12 or higher (not `other`) | `basic_maths` | maths to class 10 is compulsory |
+| iti_workshop | qualification `iti` | `workplace_safety` | every ITI trade teaches and examines workshop safety |
+| engineering_computers | qualification `engineering` | `computer_basics` | computer lab courses in every branch |
+| computer_degree | subject `computer` | `computer_basics`, `internet_email` | BCA / B.Sc CS |
+| commerce_accounts | subject `commerce` | `accounting_basics` | financial accounting is core to B.Com |
+| english_basic | english medium/high | `english_basic` | self-rated |
+| english_good | english high | `spoken_english`, `english_writing` | self-rated |
+| owns_smartphone | any device answer | `smartphone_internet` | they are using the app |
+| trained_teacher | B.Ed / D.El.Ed | `teaching_kids`, `child_development` | teaching practice + child psychology |
+| tet_passed | CTET / STET | `child_development` | examined |
+
+The table is deliberately **conservative**: an implied skill is never taught, so a wrong guess leaves a real
+gap. No trade skills are implied for ITI or diploma, because the trade/branch is not asked; `diploma` implies
+only `basic_maths` (a diploma may be pharmacy or fashion, not engineering). Skills held count towards
+"You already have N of M skills" in the reasons.
 
 ## 1. Eligibility (per role)
 
@@ -81,8 +102,21 @@ score = w_demand   × demand      demand = log(1+weighted) / log(1+max weighted 
       + w_weeks    × speed       1 − min(path weeks, weeks_horizon) / weeks_horizon
       − stretch_penalty          if fit = stretch
       − uncovered_penalty × (required skills no allowed course can teach)
-      − overqualification_penalty × (user qualification rank − role minimum rank)
+      + w_subject                if the role uses the user's degree subject (below)
+      − overqualification_penalty × (user qualification rank − role minimum rank)   [not applied when the role uses the degree]
 ```
+
+**Subject affinity** (graduates / postgraduates / engineers only). A role "uses the degree" when:
+* the user's subject is in the role's `preferred_subjects` (soft, optional roles.yaml key) or
+  `accepted_subjects` (hard) — for engineering graduates the subject counts as
+  `engineering_preferred_subjects` (default `computer`; narrower than the eligibility mapping, so an engineer
+  is *allowed* into a science role but it is not treated as using their degree);
+* or, for roles that declare neither list (and always for engineering), the role's field is in
+  `subject_field_affinity[subject]` (config; default commerce → banking/finance/accounts, computer → IT,
+  testing, web dev, data; science → healthcare support; education → teaching; engineering → IT, testing,
+  web dev, data, electrical, mechanical, automotive).
+
+The reason then says "It uses your commerce degree." ("इसमें आपकी कॉमर्स की पढ़ाई काम आएगी।").
 
 Sorted by score (rounded to 6 decimals), then the role's order in roles.yaml, then id; the top `max_roles`
 are returned. If a requested `roleId` is eligible but outside the top list it is appended, so
@@ -114,26 +148,55 @@ Share across several cities = Σ postings_with_skill / Σ postings_total over th
    * language: English `low` ⇒ the course must include Hindi; `medium` ⇒ Hindi preferred (tie-break);
    * budget: the **total cost of the path** must stay ≤ the cap (`0` ⇒ ₹0, `1000`, `5000`, `more` ⇒ no cap).
      The web question is about the next 6 months; v1 treats the whole path as that period.
-2. **Greedy weighted set cover**, one course per step until every gap skill is covered or nothing fits:
-   * rank key: most still-missing skills covered → **relevance**: course is tagged with the role's field, then
-     fewest off-topic skills (taught skills that are neither in the gap nor already held) → better recognition
-     (government > industry > university > completion; unknown = completion) → Hindi when preferred →
-     **online before blended before in-person** (`mode`; missing = online) → fewer hours → lower cost → id.
-     (Without the relevance step an electrician was sent to a welder course for "workplace safety" and to a
-     teacher-training course for "basic maths", because those were shorter.);
+2. **Greedy weighted set cover by coverage per effort**, one course per step until every gap skill is covered
+   or nothing fits. For each candidate:
+
+   ```
+   value  = Σ weight(still-missing gap skills it teaches)       weight 1.0 for the role's required skills and
+                                                                their prerequisites, extra_skill_weight (0.8)
+                                                                for skills added from local demand
+   effort = max(total_hours, min_effort_hours=10)
+            × recognition_effort_factor   government 0.8, industry 0.85, university 0.9, completion 1.0
+            × non_hindi_factor (1.3)      English-only course while Hindi is preferred (English = medium)
+            × off_field_factor (1.5)      course not tagged with the role's field
+            × (1 + off_topic_factor 0.15 × taught skills that are neither in the gap nor held)
+            × below_level_factor (2.0)    course level < the level the qualification implies
+                                          (qualification_course_level: ITI/diploma/graduate → 2) AND ≥ 50%
+                                          of what it teaches is already held
+            × mode_effort_factor          in_person 2.0, blended 1.4 — only when an online candidate also
+                                          teaches one of the skills it would cover
+   pick   = highest value / effort; ties: recognition → Hindi → online first → fewer hours → cheaper → id
+   ```
+
+   This replaced "most skills covered first, then recognition". Example from review: an ITI electrician who
+   already had wiring and safety was sent to a 300-hour, level-1, in-person "Assistant electrician" course just
+   to pick up "workplace safety"; that course now costs 300 × 0.8 × 2 (below level) × 2 (in person) effort,
+   and (with the implied-skills rules) workplace safety is not a gap for ITI graduates at all.
    * **free first**: the best free course is taken, *unless* a paid course that fits the remaining budget has
-     **strictly better recognition** than the best free course covering the same skills and covers at least as
-     many missing skills — then the paid course is taken and that free course becomes its `freeAlternative`;
+     **strictly better recognition** than the best free course covering the same skills, covers at least as
+     much value, and is at most `paid_upgrade_max_effort_ratio` (3×) the effort — then the paid course is
+     taken and that free course becomes its `freeAlternative`;
    * a paid course is also taken when **no free course** within the constraints teaches what is left.
 3. **Clean-up**: courses made redundant by later picks are dropped (budget refunded).
 4. **Course prerequisites** (`prerequisites` in the course data), transitively: skipped when the user already
    holds every skill the prerequisite teaches; replaced by an ordering edge when other courses on the path
    already teach those skills; otherwise added if it fits device/language/budget, else a note says the
    prerequisite was left out.
-5. **Order**: topological sort (Kahn) on course-prerequisite edges, plus soft edges from the skill
+5. **Readiness top-up.** A path of one 5-hour course is not "job-ready". Target hours = the role's
+   `min_training_hours` (optional roles.yaml key; `0` disables) else `min_training_hours[role.min_qualification]`
+   (config; 40 h, 20 h for roles open to everyone). If the path is shorter than the target **and** the learner
+   learns at least one of the role's required skills on it, up to `max_topup_courses` (2) extra courses are
+   added that teach those learned required skills again ("deepen"), each ≤ `topup_max_hours` (120 h), fitting
+   device/language/remaining budget and with any course prerequisites already on the path. Choice: free first →
+   in the role's field → one course that reaches the target → better recognition → higher level → more learned
+   skills → online first → effort → id; each top-up deepens different skills than the previous one. Top-ups
+   go last in the path and a note explains them ("Employers usually expect about 40 hours of training for this
+   job, so we added … to go deeper."); a paid top-up gets a generated `whyPaid`. No top-up when the learner
+   already holds every required skill (they get "Start applying!").
+6. **Order**: topological sort (Kahn) on course-prerequisite edges, plus soft edges from the skill
    prerequisite graph (a course teaching `excel_basic` comes before one teaching `excel_advanced`); ties by
-   course level, skill depth, id. If the soft edges make a cycle only the hard edges are used.
-6. **Step fields**: `weeks = max(1, ceil(totalHours / weeklyHours))` with weeklyHours from the hours answer
+   top-up last, course level, skill depth, id. If the soft edges make a cycle only the hard edges are used.
+7. **Step fields**: `weeks = max(1, ceil(totalHours / weeklyHours))` with weeklyHours from the hours answer
    (`lt5`→3, `5to10`→7, `10to20`→14, `20plus`→20); `after` = titles of prerequisite courses placed earlier;
    `totalWeeks` = Σ weeks (courses are done one after another); `totalCostInr` = Σ costs.
    For paid courses: `whyPaid` = the curated text if present, else generated
@@ -146,7 +209,7 @@ Share across several cities = Σ postings_with_skill / Σ postings_total over th
 area; skills no course could cover (distinguishing "doesn't fit your device/language/budget" from "no course
 yet"); skipped prerequisites; in-person / blended courses ("Classes for … are held at a nearby training centre -
 check availability in your district." — the web `RoadmapStep` has no per-step note field, so this is a
-roadmap note naming the courses); nothing left to learn ("Start applying!"); every course free; Hindi courses
+roadmap note naming the courses); readiness top-up; nothing left to learn ("Start applying!"); every course free; Hindi courses
 preferred. With no eligible role at all: empty roadmap, `selectedRoleId: null` and a note suggesting what to
 change.
 
@@ -167,8 +230,22 @@ change.
 | `weeks_horizon` | 52 | paths longer than this score 0 on speed |
 | `weekly_hours` | lt5 3, 5to10 7, 10to20 14, 20plus 20 | hours band → hours per week |
 | `budget_cap_inr` | 0, 1000, 5000, ∞ | budget answer → cap (`null` in JSON = ∞) |
-| `implied_skills` | see above | `"<answer>:<value>"` → skill ids |
-| `engineering_subjects` | science, computer | subjects an engineering degree satisfies |
+| `implied_rules` | `implied_skills.yaml` | skills implied by answers (see "Skills held") |
+| `engineering_subjects` | science, computer | subjects an engineering degree satisfies for `accepted_subjects` |
+| `engineering_preferred_subjects` | computer | subjects an engineering degree counts as for the subject boost |
+| `w_subject` | 0.15 | boost when the role uses the degree subject |
+| `subject_field_affinity` | see §3 | subject → field ids, for roles without subject lists |
+| `min_effort_hours` | 10 | floor on course hours in the effort model |
+| `extra_skill_weight` | 0.8 | value of a demand-added gap skill (required = 1.0) |
+| `mode_effort_factor` | online 1.0, blended 1.4, in_person 2.0 | effort multiplier when an online alternative exists |
+| `off_field_factor` / `off_topic_factor` | 1.5 / 0.15 | relevance multipliers |
+| `below_level_factor` / `below_level_held_share` | 2.0 / 0.5 | penalty for lower-level courses that mostly re-teach held skills |
+| `qualification_course_level` | other/class12 1, others 2 | course level a qualification implies |
+| `recognition_effort_factor` | 0.8 / 0.85 / 0.9 / 1.0 | government / industry / university / completion |
+| `non_hindi_factor` | 1.3 | English-only course when Hindi is preferred |
+| `paid_upgrade_max_effort_ratio` | 3.0 | a better-recognised paid course may be at most this much more effort |
+| `min_training_hours` | 40 h (other: 20 h) | readiness target by role min_qualification |
+| `max_topup_courses` / `topup_max_hours` | 2 / 120 | readiness top-up limits |
 
 ## Limitations (v1)
 
@@ -191,10 +268,14 @@ change.
 * Course prerequisites that don't fit the user's constraints are left out with a note, not replaced.
 * In-person courses (`mode`) are only flagged and ranked after equal online ones; there is no check that a
   training centre exists in the user's district, and no travel cost.
-* Subject eligibility is only as fine as the web question (6 subjects): the loader maps degree names in
-  roles.yaml (e.g. "bca", "zoology") onto them, so "science" also admits a physics graduate to a role meant
-  for life sciences. Subjects never make a role *preferred*, only allowed (e.g. B.Com → accounts is not
-  boosted).
+* Subject eligibility is only as fine as the web question (6 subjects): roles.yaml must use those values;
+  the loader maps common degree names (e.g. "bca", "zoology") onto them with a warning, so "science" also
+  admits a physics graduate to a role meant for life sciences.
+* The ITI trade and diploma branch are not asked, so no trade skills are implied and roles are not matched to
+  the trade (a mechanical diploma holder may see electrician first). A "trade / branch" question would fix it.
+* The readiness target is hours, not competence; the top-up only re-teaches skills learned on the path.
+* The effort model cannot fix catalogue gaps: if the only course for a skill is long and off-topic (e.g. no
+  short stand-alone "workplace safety" course), it is still picked — or left uncovered if it does not fit.
 
 ## Ideas for v2
 

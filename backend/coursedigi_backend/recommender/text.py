@@ -10,6 +10,14 @@ INTEREST = {
     "teaching": Bi("teaching", "पढ़ाना"),
     "field": Bi("field work", "बाहर घूमकर काम"),
 }
+SUBJECT = {
+    "commerce": Bi("commerce", "कॉमर्स"),
+    "arts": Bi("arts", "आर्ट्स"),
+    "science": Bi("science", "साइंस"),
+    "computer": Bi("computer", "कंप्यूटर"),
+    "education": Bi("education", "शिक्षा (एजुकेशन)"),
+    "engineering": Bi("engineering", "इंजीनियरिंग"),
+}
 TEACHING_QUAL = {"bed": "B.Ed", "deled": "D.El.Ed", "ctet": "CTET", "stet": "STET"}
 RECOGNITION = {
     "government": Bi("government-recognised", "सरकारी मान्यता वाला"),
@@ -85,6 +93,10 @@ def interest_match(items: list[Bi]) -> Bi:
 def teaching_qual_used(names: list[str]) -> Bi:
     j = ", ".join(names)
     return Bi(f"Your {j} counts for this job.", f"आपका {j} इस नौकरी के लिए काम आएगा।")
+
+
+def subject_used(subject: Bi) -> Bi:
+    return Bi(f"It uses your {subject.en} degree.", f"इसमें आपकी {subject.hi} की पढ़ाई काम आएगी।")
 
 
 STRETCH_REASON = Bi("It needs a little more English than you have now.", "इसके लिए अभी से थोड़ी ज़्यादा अंग्रेज़ी चाहिए।")
@@ -174,6 +186,14 @@ def note_blended(titles: Bi) -> Bi:
     )
 
 
+def note_topup(titles: Bi, hours: float) -> Bi:
+    h = int(round(hours))
+    return Bi(
+        f"Employers usually expect about {h} hours of training for this job, so we added {titles.en} to go deeper.",
+        f"इस नौकरी के लिए कंपनियाँ आम तौर पर लगभग {h} घंटे की ट्रेनिंग चाहती हैं, इसलिए गहराई से सीखने के लिए {titles.hi} भी जोड़ा है।",
+    )
+
+
 NOTE_ALL_FREE = Bi("Every course on your path is free.", "आपके रास्ते के सभी कोर्स मुफ़्त हैं।")
 NOTE_HINDI = Bi("Where possible, we picked courses taught in Hindi.", "जहाँ हो सका, हमने हिन्दी में पढ़ाए जाने वाले कोर्स चुने हैं।")
 NOTE_STRETCH = Bi(
@@ -209,4 +229,12 @@ def why_paid_prerequisite(cost: int, course: Bi) -> Bi:
     return Bi(
         f"Costs ₹{rupees(cost)}; \"{course.en}\" requires it first.",
         f"इसकी फ़ीस ₹{rupees(cost)} है; \"{course.hi}\" से पहले यह ज़रूरी है।",
+    )
+
+
+def why_paid_topup(cost: int, recognition: str | None) -> Bi:
+    r = RECOGNITION.get(recognition or "completion", RECOGNITION["completion"])
+    return Bi(
+        f"Costs ₹{rupees(cost)}; it adds a {r.en} certificate and deeper practice for this job, and fits your budget.",
+        f"इसकी फ़ीस ₹{rupees(cost)} है; इससे {r.hi} सर्टिफ़िकेट और इस नौकरी की गहरी प्रैक्टिस मिलती है, और यह आपके बजट में है।",
     )

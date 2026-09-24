@@ -30,8 +30,8 @@
           "en": "Electrician (house & building)"
         },
         "reason": {
-          "hi": "बिल्डर, ठेकेदार, फ़ैक्टरी और घरों को हमेशा सुरक्षित काम करने वाले ट्रेन्ड इलेक्ट्रीशियन चाहिए। इसके लिए ज़रूरी 4 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Builders, contractors, factories and households always need safe, trained electricians. You already have 2 of the 4 skills it needs. Matches your interest in field work."
+          "hi": "बिल्डर, ठेकेदार, फ़ैक्टरी और घरों को हमेशा सुरक्षित काम करने वाले ट्रेन्ड इलेक्ट्रीशियन चाहिए। इसके लिए सभी 4 ज़रूरी हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Builders, contractors, factories and households always need safe, trained electricians. You already have all 4 skills it needs. Matches your interest in field work."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
@@ -46,24 +46,8 @@
           "en": "Telecom tower / field technician"
         },
         "reason": {
-          "hi": "टावर कंपनियाँ और टेलीकॉम ठेकेदार साइट मेंटेनेंस के लिए ITI/डिप्लोमा टेक्नीशियन रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Tower companies and telecom contractors hire ITI/diploma technicians for site maintenance. You already have 1 of the 4 skills it needs. Matches your interest in field work."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "ac_technician",
-        "title": {
-          "hi": "AC और फ़्रिज टेक्नीशियन",
-          "en": "AC & refrigeration technician"
-        },
-        "reason": {
-          "hi": "AC डीलर, सर्विस कंपनियाँ और मॉल लगाने और ठीक करने वाले टेक्नीशियन रखते हैं, ख़ासकर गर्मी में। इसके लिए ज़रूरी 4 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "AC dealers, service companies and malls need technicians for installation and repair, especially in summer. You already have 2 of the 4 skills it needs. Matches your interest in field work."
+          "hi": "टावर कंपनियाँ और टेलीकॉम ठेकेदार साइट मेंटेनेंस के लिए ITI/डिप्लोमा टेक्नीशियन रखते हैं। इसके लिए ज़रूरी 4 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Tower companies and telecom contractors hire ITI/diploma technicians for site maintenance. You already have 2 of the 4 skills it needs. Matches your interest in field work."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
@@ -78,8 +62,56 @@
           "en": "Fitter (production / maintenance)"
         },
         "reason": {
-          "hi": "फ़ैक्टरियाँ असेंबली और मशीन मेंटेनेंस के लिए ITI फ़िटर रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Factories hire ITI fitters for assembly and machine maintenance. You will learn all 4 skills it needs on this path. Matches your interest in field work."
+          "hi": "फ़ैक्टरियाँ असेंबली और मशीन मेंटेनेंस के लिए ITI फ़िटर रखती हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Factories hire ITI fitters for assembly and machine maintenance. You already have 1 of the 4 skills it needs. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "warehouse_associate",
+        "title": {
+          "hi": "वेयरहाउस एसोसिएट (पिकर / पैकर)",
+          "en": "Warehouse associate (picker / packer)"
+        },
+        "reason": {
+          "hi": "ई-कॉमर्स और FMCG कंपनियों के गोदाम पिकिंग, पैकिंग, छँटाई और लोडिंग के लिए लोग रखते हैं। इसके लिए ज़रूरी 3 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Warehouses of e-commerce and FMCG firms hire staff for picking, packing, sorting and loading. You already have 2 of the 3 skills it needs. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "plumber",
+        "title": {
+          "hi": "प्लंबर",
+          "en": "Plumber"
+        },
+        "reason": {
+          "hi": "बिल्डर, होटल और घरों को पाइपलाइन और बाथरूम फ़िटिंग के लिए ट्रेन्ड प्लंबर चाहिए। इसके लिए ज़रूरी 3 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Builders, hotels and households need trained plumbers for pipelines and bathroom fittings. You already have 2 of the 3 skills it needs. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "construction_worker_skilled",
+        "title": {
+          "hi": "कुशल निर्माण कारीगर (सरिया, राजमिस्त्री, सेंटरिंग)",
+          "en": "Skilled construction worker (bar bender, mason, shuttering)"
+        },
+        "reason": {
+          "hi": "बड़े कंस्ट्रक्शन प्रोजेक्ट ट्रेन्ड सरिया बाँधने वाले, राजमिस्त्री और सेंटरिंग कारीगर रखते हैं। इसके लिए ज़रूरी 3 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Big construction projects hire trained bar benders, masons and shuttering carpenters. You already have 2 of the 3 skills it needs. Matches your interest in field work."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
@@ -104,46 +136,14 @@
         "fit": "good"
       },
       {
-        "roleId": "cctv_technician",
+        "roleId": "four_wheeler_technician",
         "title": {
-          "hi": "CCTV इंस्टॉलेशन टेक्नीशियन",
-          "en": "CCTV installation technician"
+          "hi": "कार (फ़ोर-व्हीलर) सर्विस टेक्नीशियन",
+          "en": "Car (four-wheeler) service technician"
         },
         "reason": {
-          "hi": "सिक्योरिटी सिस्टम डीलर दुकानों, घरों और ऑफ़िस में CCTV लगाने-ठीक करने वाले टेक्नीशियन रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Security system dealers hire technicians to install and maintain CCTV cameras in shops, homes and offices. You already have 1 of the 4 skills it needs. Matches your interest in field work."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "ev_technician",
-        "title": {
-          "hi": "EV सर्विस टेक्नीशियन (ई-रिक्शा, ई-स्कूटर)",
-          "en": "EV service technician (e-rickshaw, e-scooter)"
-        },
-        "reason": {
-          "hi": "ई-रिक्शा और इलेक्ट्रिक स्कूटर डीलरों को बैटरी, मोटर और चार्जर समझने वाले टेक्नीशियन चाहिए। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "E-rickshaw and electric scooter dealers need technicians who understand batteries, motors and chargers. You already have 1 of the 4 skills it needs. Matches your interest in field work."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "security_guard",
-        "title": {
-          "hi": "सिक्योरिटी गार्ड (PSARA ट्रेनिंग वाला)",
-          "en": "Security guard (PSARA-trained)"
-        },
-        "reason": {
-          "hi": "सिक्योरिटी एजेंसियाँ सोसाइटी, बैंक, मॉल और फ़ैक्टरियों में गार्ड भेजती हैं; PSARA ट्रेनिंग ज़रूरी है। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Security agencies supply guards to societies, banks, malls and factories; PSARA training is required. You will learn all 4 skills it needs on this path. Matches your interest in field work."
+          "hi": "कार डीलर वर्कशॉप सर्विस और मरम्मत के लिए ITI टेक्नीशियन रखती हैं। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Car dealer workshops hire ITI technicians for periodic service and repairs. You already have 1 of the 3 skills it needs. Matches your interest in field work."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
@@ -168,9 +168,7 @@
             "hi": "बिजली की सुरक्षा और अर्थिंग",
             "en": "Electrical safety and earthing"
           }
-        }
-      ],
-      "need": [
+        },
         {
           "id": "basic_maths",
           "name": {
@@ -185,74 +183,11 @@
             "en": "Factory and site safety (PPE, fire)"
           }
         }
-      ]
+      ],
+      "need": []
     },
-    "steps": [
-      {
-        "course": {
-          "id": "khan_academy_hindi_maths",
-          "title": {
-            "hi": "हिंदी में गणित (कक्षा 6–8 ब्रिज और आगे)",
-            "en": "Maths in Hindi (Class 6–8 bridge and more)"
-          },
-          "provider": "Khan Academy",
-          "url": "https://hi.khanacademy.org/math",
-          "costInr": 0,
-          "totalHours": 40,
-          "languages": [
-            "hi"
-          ],
-          "device": "phone",
-          "credential": {
-            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
-            "en": "No certificate (learning only)"
-          },
-          "recognition": "completion",
-          "prerequisites": [],
-          "skills": [
-            "basic_maths"
-          ]
-        },
-        "weeks": 3,
-        "after": []
-      },
-      {
-        "course": {
-          "id": "pmkvy_assistant_electrician",
-          "title": {
-            "hi": "असिस्टेंट इलेक्ट्रीशियन (स्किल इंडिया जॉब-रोल कोर्स)",
-            "en": "Assistant electrician (Skill India job-role course)"
-          },
-          "provider": "Skill India / NSDC (PMKVY training centres)",
-          "url": "https://www.skillindiadigital.gov.in/courses#pmkvy_assistant_electrician",
-          "costInr": 0,
-          "totalHours": 300,
-          "languages": [
-            "hi",
-            "en"
-          ],
-          "device": "phone",
-          "credential": {
-            "hi": "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट",
-            "en": "Skill India (Sector Skill Council) NSQF certificate after assessment"
-          },
-          "recognition": "government",
-          "prerequisites": [],
-          "skills": [
-            "electrical_safety",
-            "electrical_wiring",
-            "workplace_safety"
-          ],
-          "costNote": {
-            "hi": "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं",
-            "en": "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist"
-          }
-        },
-        "weeks": 22,
-        "after": []
-      }
-    ],
-    "totalWeeks": 25,
+    "steps": [],
+    "totalWeeks": 0,
     "totalCostInr": 0,
     "weeklyHours": 14,
     "notes": [
@@ -261,16 +196,8 @@
         "en": "We don't have job-post data for Rajasthan yet, so jobs are ranked on your answers only."
       },
       {
-        "hi": "असिस्टेंट इलेक्ट्रीशियन (स्किल इंडिया जॉब-रोल कोर्स) की कक्षाएँ पास के ट्रेनिंग सेंटर में होती हैं - अपने ज़िले में उपलब्धता पता कर लें।",
-        "en": "Classes for Assistant electrician (Skill India job-role course) are held at a nearby training centre - check availability in your district."
-      },
-      {
-        "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",
-        "en": "Every course on your path is free."
-      },
-      {
-        "hi": "जहाँ हो सका, हमने हिन्दी में पढ़ाए जाने वाले कोर्स चुने हैं।",
-        "en": "Where possible, we picked courses taught in Hindi."
+        "hi": "इस नौकरी के लिए ज़रूरी हुनर आपके पास पहले से हैं। आवेदन करना शुरू करें!",
+        "en": "You already have the skills employers ask for in this job. Start applying!"
       }
     ]
   }

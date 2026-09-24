@@ -100,6 +100,10 @@ class Role(Base):
     summary_hi: Mapped[str] = mapped_column(Text)
     min_qualification: Mapped[str] = mapped_column(String(16))
     accepted_subjects: Mapped[list[Any]] = mapped_column(JSON, default=list)
+    # soft preference (migration 0003): boosts the role when the user's subject matches
+    preferred_subjects: Mapped[Optional[list[Any]]] = mapped_column(JSON, nullable=True)
+    # minimum training hours a roadmap should reach for this role (NULL = config default)
+    min_training_hours: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
     requires_teaching_qual: Mapped[list[Any]] = mapped_column(JSON, default=list)
     english_min: Mapped[str] = mapped_column(String(8))
     device_min: Mapped[str] = mapped_column(String(16))

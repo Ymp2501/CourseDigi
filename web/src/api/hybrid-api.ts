@@ -5,10 +5,12 @@
 // Ids for skills, cities and roles therefore all come from the back end. Answers saved in the
 // mock earlier may hold old mock ids: the back end ignores unknown skill ids, and an unknown
 // city id comes back as a `validation` error, shown as the normal error state.
+// getAccountData is the mock's, with course titles filled in from the back end (`GET /courses?ids=`),
+// because progress now holds back-end course ids the mock catalogue doesn't know.
 import type { ApiImpl } from './index';
 import { requestTo } from './http';
 import { mockApi } from './mock';
-import { ApiError, type City, type Roadmap } from './types';
+import { ApiError, type Bilingual, type City, type Roadmap } from './types';
 import { isComplete } from '../config/questions';
 
 const BASE = (import.meta.env.VITE_RECS_API_BASE_URL ?? '').replace(/\/$/, '');
@@ -25,6 +27,17 @@ export const hybridApi: ApiImpl = {
       throw e;
     }),
   listRoles: () => recs('GET', '/roles'),
+  getAccountData: async () => {
+    const data = await mockApi.getAccountData();
+    const ids = data.progress.courses.map((c) => c.courseId);
+    if (!ids.length) return data;
+    try {
+      const titles = await recs<Array<{ id: string; title: Bilingual }>>('GET', `/courses?ids=${enc(ids.join(','))}`);
+      return { ...data, courseTitles: { ...data.courseTitles, ...Object.fromEntries(titles.map((t) => [t.id, t.title])) } };
+    } catch {
+      return data; // titles are nice-to-have; the ids are still shown
+    }
+  },
   getRoadmap: async ({ roleId, guestAnswers }) => {
     // Same rules as the mock: who is asking, and whose answers count (guest draft only in guest mode).
     const profile = await mockApi.getProfile();

@@ -9,12 +9,62 @@ import json
 import math
 import os
 from dataclasses import dataclass, field, fields, replace
+from functools import lru_cache
+from pathlib import Path
+from typing import Any
+
+import yaml
 
 QUAL_RANK = {"other": 0, "class12": 0, "iti": 1, "diploma": 1, "graduate": 2, "engineering": 2, "postgraduate": 3}
 ENGLISH_RANK = {"low": 0, "medium": 1, "high": 2}
 DEVICE_RANK = {"phone": 0, "shared_computer": 1, "own_computer": 2}
 # lower = better; unknown recognition is treated as "completion"
 RECOGNITION_RANK = {"government": 0, "industry": 1, "university": 2, "completion": 3}
+
+
+IMPLIED_FILE = Path(__file__).resolve().parent / "implied_skills.yaml"
+RULE_KEYS = {"qualification", "subject", "english", "teaching", "device"}
+
+
+@dataclass(frozen=True)
+class ImpliedRule:
+    id: str
+    when: tuple[tuple[str, frozenset[str]], ...]
+    skills: tuple[str, ...]
+
+    def matches(self, answers: dict[str, Any]) -> bool:
+        for key, values in self.when:
+            got = answers.get(key)
+            got_set = set(got) if isinstance(got, (list, tuple, set)) else {got}
+            if not got_set & values:
+                return False
+        return True
+
+
+def parse_implied_rules(data: dict[str, Any]) -> tuple[ImpliedRule, ...]:
+    rules = []
+    for i, r in enumerate(data.get("rules") or []):
+        when = r.get("when") or {}
+        bad = set(when) - RULE_KEYS
+        if bad:
+            raise ValueError(f"implied skills rule {r.get('id', i)}: unknown condition keys {sorted(bad)}")
+        rules.append(
+            ImpliedRule(
+                id=str(r.get("id") or i),
+                when=tuple(sorted((k, frozenset(str(x) for x in v)) for k, v in when.items())),
+                skills=tuple(str(s) for s in r.get("skills") or ()),
+            )
+        )
+    return tuple(rules)
+
+
+@lru_cache(maxsize=4)
+def _load_rules_file(path: str) -> tuple[ImpliedRule, ...]:
+    return parse_implied_rules(yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {})
+
+
+def load_implied_rules(path: str | None = None) -> tuple[ImpliedRule, ...]:
+    return _load_rules_file(path or os.environ.get("COURSEDIGI_IMPLIED_SKILLS") or str(IMPLIED_FILE))
 
 
 @dataclass(frozen=True)
@@ -40,21 +90,51 @@ class RecConfig:
     weeks_horizon: int = 52  # weeks beyond this score 0 on "time to job-ready"
     weekly_hours: dict[str, int] = field(default_factory=lambda: {"lt5": 3, "5to10": 7, "10to20": 14, "20plus": 20})
     budget_cap_inr: dict[str, float] = field(default_factory=lambda: {"0": 0, "1000": 1000, "5000": 5000, "more": math.inf})
-    # Skills implied by other answers ("<answer>:<value>" -> skill ids). Unknown ids are ignored.
-    implied_skills: dict[str, list[str]] = field(
+    # Skills implied by answers: rules in implied_skills.yaml (or COURSEDIGI_IMPLIED_SKILLS). See RECOMMENDER.md.
+    implied_rules: tuple = field(default_factory=lambda: load_implied_rules())
+    # ---- role scoring: subject affinity
+    w_subject: float = 0.15
+    # A role "uses the degree" when the user's subject is in its preferred_subjects/accepted_subjects;
+    # roles that declare neither fall back to this field affinity table (subject -> field ids).
+    subject_field_affinity: dict[str, list[str]] = field(
         default_factory=lambda: {
-            "qualification:engineering": ["computer_basics"],
-            "subject:computer": ["computer_basics", "internet_email"],
-            "subject:commerce": ["accounting_basics"],
-            "teaching:bed": ["teaching_kids", "child_development"],
-            "teaching:deled": ["teaching_kids", "child_development"],
-            "teaching:ctet": ["child_development"],
-            "teaching:stet": ["child_development"],
-            "english:high": ["spoken_english", "english_writing"],
+            "commerce": ["bfsi_accounts"],
+            "computer": ["it_support", "software_testing", "web_app_dev", "data_analytics"],
+            "science": ["healthcare_support"],
+            "education": ["education_teaching"],
+            "arts": [],
+            "engineering": ["it_support", "software_testing", "web_app_dev", "data_analytics",
+                            "electrical_electronics", "mechanical_manufacturing", "automotive"],
         }
     )
+    # ---- course choice: coverage per effort (see RECOMMENDER.md §5)
+    min_effort_hours: float = 10  # courses shorter than this count as this long
+    extra_skill_weight: float = 0.8  # demand-added skills vs required skills (1.0)
+    mode_effort_factor: dict[str, float] = field(default_factory=lambda: {"online": 1.0, "blended": 1.4, "in_person": 2.0})
+    off_field_factor: float = 1.5  # course not tagged with the role's field
+    off_topic_factor: float = 0.15  # per taught skill that is neither needed nor held
+    below_level_factor: float = 2.0  # course level below the learner's and mostly teaching held skills
+    below_level_held_share: float = 0.5
+    qualification_course_level: dict[str, int] = field(
+        default_factory=lambda: {"other": 1, "class12": 1, "iti": 2, "diploma": 2, "graduate": 2, "engineering": 2, "postgraduate": 2}
+    )
+    recognition_effort_factor: dict[str, float] = field(
+        default_factory=lambda: {"government": 0.8, "industry": 0.85, "university": 0.9, "completion": 1.0}
+    )
+    non_hindi_factor: float = 1.3  # English-only course when Hindi is preferred (english=medium)
+    paid_upgrade_max_effort_ratio: float = 3.0  # a better-recognised paid course may cost at most this much more effort
+    # ---- minimum readiness (see RECOMMENDER.md §5 "Readiness top-up")
+    # default training hours a path should reach, by the role's min_qualification (roles.yaml
+    # `min_training_hours` overrides per role)
+    min_training_hours: dict[str, int] = field(
+        default_factory=lambda: {"other": 20, "class12": 40, "iti": 40, "diploma": 40, "graduate": 40, "engineering": 40, "postgraduate": 40}
+    )
+    max_topup_courses: int = 2
+    topup_max_hours: float = 120  # a single top-up course longer than this is not added
     # Subjects an engineering degree counts as, for roles with accepted_subjects.
     engineering_subjects: tuple[str, ...] = ("science", "computer")
+    # Subjects an engineering degree counts as for the subject-affinity BOOST (narrower on purpose).
+    engineering_preferred_subjects: tuple[str, ...] = ("computer",)
 
     @classmethod
     def from_env(cls) -> "RecConfig":
@@ -69,6 +149,9 @@ class RecConfig:
             raise ValueError(f"unknown COURSEDIGI_RECS_CONFIG keys: {sorted(unknown)}")
         if "budget_cap_inr" in overrides:
             overrides["budget_cap_inr"] = {k: (math.inf if v is None else v) for k, v in overrides["budget_cap_inr"].items()}
-        if "engineering_subjects" in overrides:
-            overrides["engineering_subjects"] = tuple(overrides["engineering_subjects"])
+        if "implied_rules" in overrides:  # inline rules: {"implied_rules": {"rules": [...]}}
+            overrides["implied_rules"] = parse_implied_rules(overrides["implied_rules"])
+        for k in ("engineering_subjects", "engineering_preferred_subjects"):
+            if k in overrides:
+                overrides[k] = tuple(overrides[k])
         return replace(base, **overrides)

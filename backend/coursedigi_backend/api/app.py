@@ -6,15 +6,16 @@ from typing import Any
 
 from fastapi import FastAPI, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
-from sqlalchemy import text
+from sqlalchemy import select, text
 from sqlalchemy.orm import Session, sessionmaker
 
 from .. import __version__
+from .. import models as m
 from ..config import cors_origins
 from ..db import make_engine, make_sessionmaker
 from ..recommender import RecConfig, Snapshot, SnapshotCache, recommend, search_cities
 from ..recommender.engine import Answers
-from ..recommender.snapshot import CityDef, snapshot_stats
+from ..recommender.snapshot import Bi, CityDef, snapshot_stats
 from . import schemas as S
 from .errors import ApiError, install_error_handlers
 from .stubs import router as stub_router
@@ -93,6 +94,18 @@ def create_app(
     @app.get("/roles", response_model=list[S.RoleSummary], tags=["reference"], **RESPONSE_OPTS)
     def roles(request: Request) -> list[dict[str, Any]]:
         return [{"id": r.id, "title": r.title.json()} for r in snap(request).roles.values()]
+
+    @app.get("/courses", response_model=list[S.CourseTitle], tags=["reference"], **RESPONSE_OPTS)
+    def courses(request: Request, ids: str = Query("", max_length=4000, description="comma-separated course ids")) -> list[dict[str, Any]]:
+        """Titles for course ids (e.g. ids stored in progress). Includes courses that are no longer
+        recommendable; unknown ids are left out. At most 100 ids."""
+        wanted = [i for i in dict.fromkeys(x.strip() for x in ids.split(",")) if i][:100]
+        if not wanted:
+            return []
+        with request.app.state.session_factory() as s:
+            rows = s.execute(select(m.Course.id, m.Course.title_en, m.Course.title_hi).where(m.Course.id.in_(wanted))).all()
+        by_id = {r.id: r for r in rows}
+        return [{"id": i, "title": Bi.of(by_id[i].title_en, by_id[i].title_hi, i).json()} for i in wanted if i in by_id]
 
     @app.post("/roadmap/preview", response_model=S.Roadmap, tags=["roadmap"], **RESPONSE_OPTS)
     def roadmap_preview(request: Request, body: S.RoadmapPreviewIn) -> dict[str, Any]:

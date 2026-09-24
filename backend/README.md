@@ -53,7 +53,7 @@ Keep `?charset=utf8mb4` in `DATABASE_URL`. (The mysql CLI shows `????` for Hindi
 .venv/bin/coursedigi-backend db downgrade base # drops everything
 ```
 
-Migrations live in `coursedigi_backend/migrations/versions/` (`0001` initial schema, `0002` `courses.mode`). After changing `models.py`:
+Migrations live in `coursedigi_backend/migrations/versions/` (`0001` initial schema, `0002` `courses.mode`, `0003` `roles.preferred_subjects` + `roles.min_training_hours`). After changing `models.py`:
 `DATABASE_URL=… .venv/bin/alembic revision --autogenerate -m "…"` (from `backend/`), then review the file —
 keep `server_default=sa.func.now()` (not `text('now()')`) so it also runs on SQLite.
 
@@ -97,8 +97,15 @@ unknown skill id) is dropped from that row with a warning.
 same normalised URL (https, no `www.`, no trailing slash / `utm_*`, sorted query; the `#fragment` is **kept**
 because curated courses sharing one catalogue page are told apart by `#<course_id>`). Optional
 `mode: online | in_person | blended` is stored (missing = online); unknown values are warned about and nulled.
-`accepted_subjects` in roles.yaml must use the web `Subject` values; common degree names ("bca", "computer
-science", "zoology", "b.com" …) are mapped onto them with a warning. A course is
+**Roles**: `accepted_subjects` (hard) and the optional `preferred_subjects` (soft boost) must use the web
+`Subject` values `commerce | arts | science | computer | education | other`. As a safety net the loader maps
+common degree names onto them with a warning per value (computer ← "computer science", "computer
+applications", "information technology", "bca", "mca", "bsc it", "engineering", "btech" …; science ←
+"biology", "life sciences", "pharmacy", "nursing", "zoology", "botany", "physics", "chemistry", "maths" …;
+commerce ← "b.com", "accounting", "finance", "economics", "bba", "mba"; arts ← "ba", "humanities", "hindi",
+"english", "history", "sociology"; education ← "b.ed", "d.el.ed"); unknown values are dropped, and if that
+empties `accepted_subjects` the restriction is dropped with a loud warning. Optional `min_training_hours`
+(number) sets the readiness target for that role (RECOMMENDER.md §5). A course is
 `is_complete` (recommendable) only with non-null `cost_inr`, `total_hours`, `languages`, `device` and at
 least one known skill — e.g. web-found courses with non-INR prices (`cost_inr: null`) are stored but never
 recommended.
@@ -116,6 +123,9 @@ curl 'localhost:8000/cities?q=jai'
 curl -X POST localhost:8000/roadmap/preview -H 'Content-Type: application/json' \
   -d '{"answers":{"qualification":"class12","english":"low","device":"phone","cityId":"lucknow","hours":"5to10","budget":"0"}}'
 ```
+
+`GET /courses?ids=a,b` (≤ 100 ids) returns `[{id, title}]` for any stored course, including ones no longer
+recommendable — a small addition used by the web hybrid mode to title courses in progress data.
 
 Interactive docs: `http://localhost:8000/docs`. Errors are always `{"code": ApiErrorCode, "message"}`:
 `validation` (422: bad/missing answers, unknown `cityId`), `not_found` (404), `server` (500/503). Every other
@@ -135,6 +145,7 @@ One-off roadmap from the command line: `coursedigi-backend recommend answers.jso
 | `COURSEDIGI_CITIES_JSON` | `shared/reference/cities.json` | loaders |
 | `COURSEDIGI_CURATED_DIR` | `shared/curated` (dir of `*.yaml`, or one file) | loaders |
 | `COURSEDIGI_EXPORTS_DIR` | `scraper/exports` | loaders |
+| `COURSEDIGI_IMPLIED_SKILLS` | `coursedigi_backend/recommender/implied_skills.yaml` | rules for skills implied by answers |
 | `COURSEDIGI_RECS_CONFIG` | – | JSON overrides for recommender knobs ([RECOMMENDER.md](RECOMMENDER.md#configuration)) |
 | `COURSEDIGI_TEST_MYSQL_URL` | – | opt-in MySQL test (wipes that database) |
 

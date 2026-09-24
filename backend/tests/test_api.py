@@ -192,3 +192,13 @@ def test_cache_reloads_after_new_load(loaded, client):
             s.commit()
     assert client.get("/cities/newtown").status_code == 200
     assert client.get("/cities/jaipur").status_code == 200  # upsert, not replace
+
+
+def test_course_titles(client):
+    r = client.get("/courses", params={"ids": "pmgdisha, nope,incomplete_curated,pmgdisha"})
+    assert r.status_code == 200
+    assert r.json() == [
+        {"id": "pmgdisha", "title": {"hi": "डिजिटल साक्षरता (PMGDISHA)", "en": "Digital literacy (PMGDISHA)"}},
+        {"id": "incomplete_curated", "title": {"hi": "घंटे पता नहीं", "en": "Hours unknown"}},  # not recommendable, still titled
+    ]
+    assert client.get("/courses").json() == []

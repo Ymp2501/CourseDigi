@@ -225,7 +225,7 @@ def test_free_text_subjects_mapped_to_web_values(factory, tmp_path):
 def test_course_mode_parsed(loaded):
     factory, reports = loaded
     with factory() as s:
-        assert s.get(m.Course, "tally_nsdc_paid").mode == "in_person"
+        assert s.get(m.Course, "solar_computer_only").mode == "in_person"
         assert s.get(m.Course, "excel_advanced_nptel").mode is None  # invalid value
         assert s.get(m.Course, "pmgdisha").mode is None  # absent = online
     assert any("unknown mode 'teleport'" in w for r in reports for w in r.warnings)
@@ -252,3 +252,20 @@ def test_url_fragment_keeps_courses_on_one_catalogue_page_apart(factory, tmp_pat
         assert s.get(m.Course, "scr_fitter") is None  # same page + same fragment -> curated wins
         assert s.get(m.Course, "scr_page") is not None  # the bare page is a different URL
     assert reports[-1].details["overridden_by_higher_precedence"] == 1
+
+
+def test_role_preferred_subjects_and_min_training_hours(factory, tmp_path):
+    roles = (FIX / "roles.yaml").read_text(encoding="utf-8").replace(
+        "    required_skills: [accounting_basics, tally_gst, excel_basic]",
+        "    required_skills: [accounting_basics, tally_gst, excel_basic]\n"
+        "    preferred_subjects: [commerce, \"b.com\", astrology]\n    min_training_hours: 80",
+    ).replace("    required_skills: [sales_talk, customer_handling]", "    required_skills: [sales_talk, customer_handling]\n    min_training_hours: lots")
+    (tmp_path / "roles.yaml").write_text(roles, encoding="utf-8")
+    with factory() as s:
+        rep = load_taxonomy(s, FIX / "skills.yaml", tmp_path / "roles.yaml")[1]
+        s.commit()
+        acc = s.get(m.Role, "accounts_assistant")
+        assert (acc.preferred_subjects, acc.min_training_hours) == (["commerce"], 80)
+        assert s.get(m.Role, "data_entry").preferred_subjects is None  # not declared
+        assert s.get(m.Role, "field_sales") is None  # bad min_training_hours -> row skipped
+    assert any("astrology" in w for w in rep.warnings)

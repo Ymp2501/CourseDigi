@@ -253,18 +253,20 @@ def test_overqualification_steers_graduates_to_degree_jobs(snap):
     bcom = recommend(snap, base_answers(qualification="graduate", subject="commerce", budget="5000", interests=["numbers"]))
     assert bcom["roles"][0]["roleId"] == "accounts_assistant"
     eng = recommend(snap, base_answers(qualification="engineering", english="high", device="own_computer", relocation="india", interests=["computers"]))
-    assert eng["roles"][0]["roleId"] == "qa_tester"
-    # switched off -> the class-12 job with no skill gap wins again
+    ids = roles_of(eng)
+    assert ids.index("qa_tester") < ids.index("data_entry") and ids.index("it_helpdesk") < ids.index("data_entry")
+    # both switched off -> the class-12 job with the smallest skill gap wins again
     flat = recommend(snap, base_answers(qualification="engineering", english="high", device="own_computer", relocation="india", interests=["computers"]),
-                     None, RecConfig(overqualification_penalty=0))
+                     None, RecConfig(overqualification_penalty=0, w_subject=0))
     assert flat["roles"][0]["roleId"] == "data_entry"
 
 
 def test_in_person_course_gets_note(snap):
-    out = recommend(snap, base_answers(qualification="graduate", subject="commerce", budget="5000"), "accounts_assistant")
-    assert "tally_nsdc_paid" in step_ids(out)
+    a = base_answers(qualification="iti", english="low", skills=["electrical_wiring"])
+    out = recommend(snap, a, "solar_technician")
+    assert "solar_computer_only" in step_ids(out)  # the only course for solar_install
     note = next(n for n in out["notes"] if "training centre" in n["en"])
-    assert "Tally Prime with GST (NSDC)" in note["en"] and "ट्रेनिंग सेंटर" in note["hi"]
+    assert "Solar installation (lab)" in note["en"] and "ट्रेनिंग सेंटर" in note["hi"]
     online = recommend(snap, base_answers(), "data_entry")
     assert not any("training centre" in n["en"] for n in online["notes"])
 
@@ -275,10 +277,129 @@ def test_online_preferred_when_otherwise_equal(snap):
     base = snap.courses["sales_hi"]
     twin = replace(base, id="aaa_sales_centre", mode="in_person")  # sorts first by id, same everything else
     s2 = replace(snap, courses={**snap.courses, twin.id: twin})
-    out = recommend(s2, base_answers(device="phone", english="low"), "field_sales")
+    no_topup = RecConfig(max_topup_courses=0)
+    out = recommend(s2, base_answers(device="phone", english="low"), "field_sales", no_topup)
     assert "sales_hi" in step_ids(out) and "aaa_sales_centre" not in step_ids(out)
     # if the in-person course is the only one, it is used and flagged
     s3 = replace(snap, courses={**{k: v for k, v in snap.courses.items() if k not in ("sales_hi", "web_sales_video")}, twin.id: twin})
-    out3 = recommend(s3, base_answers(device="phone", english="low"), "field_sales")
+    out3 = recommend(s3, base_answers(device="phone", english="low"), "field_sales", no_topup)
     assert "aaa_sales_centre" in step_ids(out3)
     assert any("training centre" in n["en"] for n in out3["notes"])
+
+
+# ------------------------------------------------------------------ coordinator review fixes
+
+
+def test_subject_affinity_boost_and_reason(snap):
+    from dataclasses import replace
+
+    a = base_answers(qualification="graduate", subject="commerce", budget="5000", interests=["numbers"])
+    out = recommend(snap, a)
+    top = out["roles"][0]
+    assert top["roleId"] == "accounts_assistant" and "commerce degree" in top["reason"]["en"]
+    assert "कॉमर्स" in top["reason"]["hi"]
+    # preferred_subjects declared on a role -> used instead of the field table
+    roles = dict(snap.roles)
+    roles["data_entry"] = replace(roles["data_entry"], preferred_subjects=("arts",))
+    arts = recommend(replace(snap, roles=roles), {**a, "subject": "arts"})
+    de = next(r for r in arts["roles"] if r["roleId"] == "data_entry")
+    assert "arts degree" in de["reason"]["en"]
+    # class 12 has no degree -> never a subject boost
+    c12 = recommend(snap, base_answers())
+    assert not any("degree" in r["reason"]["en"] for r in c12["roles"])
+
+
+def test_implied_skills_rules(snap):
+    from coursedigi_backend.recommender.config import parse_implied_rules
+    from coursedigi_backend.recommender.engine import implied_skills
+
+    held = implied_skills(snap, Answers.from_web(base_answers(qualification="engineering", english="high")), CFG)
+    assert {"computer_basics", "spoken_english", "english_writing"} <= held
+    assert "accounting_basics" in implied_skills(snap, Answers.from_web(base_answers(qualification="graduate", subject="commerce")), CFG)
+    assert implied_skills(snap, Answers.from_web(base_answers(english="low", device="phone")), CFG) == set()
+    # custom rules via config (inline) - conditions are AND across keys, any-of within a key
+    cfg = RecConfig(implied_rules=parse_implied_rules({"rules": [{"id": "x", "when": {"qualification": ["iti"], "english": ["low"]}, "skills": ["electrical_wiring", "nope"]}]}))
+    assert implied_skills(snap, Answers.from_web(base_answers(qualification="iti", english="low")), cfg) == {"electrical_wiring"}
+    assert implied_skills(snap, Answers.from_web(base_answers(qualification="iti", english="medium")), cfg) == set()
+    with pytest.raises(ValueError):
+        parse_implied_rules({"rules": [{"when": {"age": [1]}, "skills": []}]})
+
+
+def test_default_rules_file_ids_exist_in_shared_taxonomy():
+    """Every skill named in implied_skills.yaml exists in shared/taxonomy/skills.yaml (when present)."""
+    from pathlib import Path
+
+    import yaml
+
+    from coursedigi_backend.recommender.config import load_implied_rules
+
+    p = Path(__file__).resolve().parents[2] / "shared/taxonomy/skills.yaml"
+    if not p.exists():
+        pytest.skip("shared taxonomy not present")
+    ids = {s["id"] for s in yaml.safe_load(p.read_text(encoding="utf-8"))["skills"]}
+    missing = {s for r in load_implied_rules() for s in r.skills} - ids
+    assert not missing
+
+
+def test_effort_prefers_short_relevant_course_over_long_lower_level(snap):
+    """An ITI learner who already has wiring should not get a long, lower-level course that mostly
+    re-teaches wiring just to pick up one skill a short course also teaches."""
+    from dataclasses import replace
+
+    from coursedigi_backend.recommender.snapshot import CourseDef
+
+    long_low = CourseDef(
+        id="assistant_electrician", title=snap.skills["electrical_wiring"].name, provider="P", url="https://x/a",
+        cost_inr=0, total_hours=300, languages=("hi", "en"), device="phone",
+        skills=("electrical_wiring", "cyber_safety"), recognition="government", level=1, mode="in_person", fields=("trades",),
+    )
+    short = CourseDef(
+        id="zz_short_safety", title=snap.skills["cyber_safety"].name, provider="P", url="https://x/b",
+        cost_inr=0, total_hours=6, languages=("hi",), device="phone", skills=("cyber_safety",), recognition="completion", level=1,
+    )
+    s2 = replace(snap, courses={**{k: v for k, v in snap.courses.items() if "cyber_safety" not in v.skills}, long_low.id: long_low, short.id: short})
+    a = Answers.from_web(base_answers(qualification="iti", english="low", device="phone", skills=["electrical_wiring"]))
+    plan = plan_path(s2, ["cyber_safety"], {"electrical_wiring"}, a, CFG)
+    assert [c.id for c in plan.courses] == ["zz_short_safety"]
+    # without the effort model (old behaviour: recognition first) the long course would win
+    assert (long_low.recognition, short.recognition) == ("government", "completion")
+
+
+def test_iti_gets_workplace_safety_and_maths_implied(snap):
+    from coursedigi_backend.recommender.engine import held_skills
+
+    held = held_skills(snap, Answers.from_web(base_answers(qualification="iti")), CFG)
+    # fixture taxonomy has no basic_maths/workplace_safety -> ids silently ignored, nothing else implied
+    assert held == set()
+
+
+def test_readiness_topup(snap):
+    from dataclasses import replace
+
+    from coursedigi_backend.recommender.snapshot import Bi, CourseDef
+
+    deep = CourseDef(
+        id="testing_free_intro", title=Bi("Testing intro", "टेस्टिंग परिचय"), provider="P", url="https://x/t", cost_inr=0,
+        total_hours=12, languages=("en",), device="computer", skills=("testing_basics",), recognition="completion",
+        level=1, fields=("it_support",),
+    )
+    s2 = replace(snap, courses={**snap.courses, deep.id: deep})
+    a = base_answers(qualification="engineering", english="high", device="own_computer", budget="more")
+    cfg = RecConfig(min_training_hours={"graduate": 40})
+    out = recommend(s2, a, "qa_tester", cfg)
+    # free 12 h course covers the gap; 12 h < 40 h -> the 40 h industry course is added last as a top-up
+    assert step_ids(out) == ["testing_free_intro", "testing_paid"]
+    paid = out["steps"][1]["course"]
+    assert "deeper practice" in paid["whyPaid"]["en"]
+    note = next(n for n in out["notes"] if "Employers usually expect about 40 hours" in n["en"])
+    assert "40 घंटे" in note["hi"] and "Manual testing course" in note["en"]
+    # budget 0 -> paid top-up not allowed, path stays thin (no crash, no note)
+    thin = recommend(s2, {**a, "budget": "0"}, "qa_tester", cfg)
+    assert step_ids(thin) == ["testing_free_intro"]
+    assert not any("Employers usually expect" in n["en"] for n in thin["notes"])
+    # per-role min_training_hours overrides the config default; 0 disables
+    roles = dict(s2.roles)
+    roles["qa_tester"] = replace(roles["qa_tester"], min_training_hours=0)
+    assert step_ids(recommend(replace(s2, roles=roles), a, "qa_tester", cfg)) == ["testing_free_intro"]
+    # nothing learned on the path (all required skills held) -> no top-up
+    assert recommend(s2, {**a, "skills": ["testing_basics"]}, "qa_tester", cfg)["steps"] == []

@@ -133,7 +133,6 @@ courses:
     skills: [tally_gst]
     free_alternative_id: tally_free_yt
     level: 2
-    mode: in_person
   - id: nishtha_teaching
     title: {en: "NISHTHA primary teaching", hi: "निष्ठा प्राथमिक शिक्षण"}
     provider: "DIKSHA"
@@ -158,6 +157,7 @@ courses:
     recognition: government
     skills: [solar_install]
     level: 2
+    mode: in_person
   - id: hardware_phone
     title: {en: "Computer hardware basics", hi: "कंप्यूटर हार्डवेयर"}
     provider: "Example Academy"

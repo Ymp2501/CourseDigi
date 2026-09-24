@@ -24,14 +24,46 @@
   "roadmap": {
     "roles": [
       {
+        "roleId": "accounts_assistant",
+        "title": {
+          "hi": "अकाउंट्स असिस्टेंट (टैली और GST)",
+          "en": "Accounts assistant (Tally & GST)"
+        },
+        "reason": {
+          "hi": "CA फ़र्म, व्यापारी और छोटी फ़ैक्टरियाँ टैली और GST जानने वाले अकाउंटेंट रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "CA firms, traders and small factories hire accountants who know Tally and GST. You already have 1 of the 4 skills it needs. It uses your commerce degree. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
         "roleId": "back_office_executive",
         "title": {
           "hi": "बैक ऑफ़िस एग्ज़ीक्यूटिव",
           "en": "Back office executive"
         },
         "reason": {
-          "hi": "कंपनियों को रिकॉर्ड रखने, डॉक्यूमेंट बनाने और ईमेल से तालमेल रखने वाला बैक-ऑफ़िस स्टाफ़ चाहिए। इसके लिए ज़रूरी 5 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
-          "en": "Companies need back-office staff to maintain records, prepare documents and coordinate by email. You already have 1 of the 5 skills it needs. Matches your interest in numbers and accounts."
+          "hi": "कंपनियों को रिकॉर्ड रखने, डॉक्यूमेंट बनाने और ईमेल से तालमेल रखने वाला बैक-ऑफ़िस स्टाफ़ चाहिए। इसके लिए ज़रूरी 5 में से 1 हुनर आपके पास पहले से हैं। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Companies need back-office staff to maintain records, prepare documents and coordinate by email. You already have 1 of the 5 skills it needs. It uses your commerce degree. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "bank_bc_agent",
+        "title": {
+          "hi": "बैंक मित्र / CSP ऑपरेटर",
+          "en": "Bank business correspondent / CSP operator"
+        },
+        "reason": {
+          "hi": "बैंक और CSC सेंटर इलाक़े में खाता खोलने, KYC और लेन-देन करने के लिए बैंक मित्र रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Banks and CSC centres need business correspondents to open accounts, do KYC and cash transactions in their area. You will learn all 4 skills it needs on this path. It uses your commerce degree. Matches your interest in numbers and accounts."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
@@ -46,8 +78,24 @@
           "en": "Digital marketing executive (SEO / ads)"
         },
         "reason": {
-          "hi": "एजेंसियाँ और कंपनियाँ SEO, Google/Meta विज्ञापन चलाने और नतीजे देखने के लिए ग्रेजुएट रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
-          "en": "Agencies and businesses hire graduates to run SEO, Google/Meta ads and track results. You will learn all 4 skills it needs on this path. Matches your interest in numbers and accounts."
+          "hi": "एजेंसियाँ और कंपनियाँ SEO, Google/Meta विज्ञापन चलाने और नतीजे देखने के लिए ग्रेजुएट रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Agencies and businesses hire graduates to run SEO, Google/Meta ads and track results. You will learn all 4 skills it needs on this path. It uses your commerce degree. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "loan_sales_officer",
+        "title": {
+          "hi": "लोन / माइक्रोफ़ाइनेंस फ़ील्ड ऑफ़िसर",
+          "en": "Loan / microfinance field officer"
+        },
+        "reason": {
+          "hi": "NBFC और माइक्रोफ़ाइनेंस कंपनियाँ लोन दिलाने और किस्त वसूलने वाले फ़ील्ड ऑफ़िसर रखती हैं। इसके लिए ज़रूरी 5 में से 1 हुनर आपके पास पहले से हैं। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "NBFCs and microfinance firms hire field officers to source loans and collect repayments. You already have 1 of the 5 skills it needs. It uses your commerce degree. Matches your interest in numbers and accounts."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
@@ -62,8 +110,8 @@
           "en": "MIS executive"
         },
         "reason": {
-          "hi": "कंपनियों को मैनेजरों के लिए रोज़ की एक्सेल रिपोर्ट और डैशबोर्ड बनाने वाले लोग चाहिए। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
-          "en": "Companies need staff who can build daily Excel reports and dashboards for managers. You will learn all 4 skills it needs on this path. Matches your interest in numbers and accounts."
+          "hi": "कंपनियों को मैनेजरों के लिए रोज़ की एक्सेल रिपोर्ट और डैशबोर्ड बनाने वाले लोग चाहिए। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Companies need staff who can build daily Excel reports and dashboards for managers. You will learn all 4 skills it needs on this path. It uses your commerce degree. Matches your interest in numbers and accounts."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
@@ -72,14 +120,14 @@
         "fit": "good"
       },
       {
-        "roleId": "quality_inspector",
+        "roleId": "hr_recruiter",
         "title": {
-          "hi": "क्वालिटी इंस्पेक्टर (फ़ैक्टरी)",
-          "en": "Quality inspector (manufacturing)"
+          "hi": "HR रिक्रूटर / HR एग्ज़ीक्यूटिव (फ़्रेशर)",
+          "en": "HR recruiter / HR executive (fresher)"
         },
         "reason": {
-          "hi": "फ़ैक्टरियाँ गेज से पुर्ज़े जाँचने और QC रिकॉर्ड रखने के लिए डिप्लोमा/ITI वाले रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
-          "en": "Manufacturing units hire diploma/ITI holders to check parts with gauges and keep QC records. You will learn all 4 skills it needs on this path. Matches your interest in numbers and accounts."
+          "hi": "प्लेसमेंट एजेंसियाँ और कंपनियाँ उम्मीदवार ढूँढने, छाँटने और इंटरव्यू तय करने के लिए ग्रेजुएट रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी।",
+          "en": "Placement agencies and companies hire graduates to source, screen and schedule job candidates. You will learn all 4 skills it needs on this path. It uses your commerce degree."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
@@ -88,62 +136,14 @@
         "fit": "good"
       },
       {
-        "roleId": "inventory_executive",
+        "roleId": "insurance_advisor",
         "title": {
-          "hi": "इन्वेंटरी / स्टोर कीपर एग्ज़ीक्यूटिव",
-          "en": "Inventory / store keeper executive"
+          "hi": "बीमा सलाहकार (इंश्योरेंस सेल्स)",
+          "en": "Insurance sales advisor"
         },
         "reason": {
-          "hi": "फ़ैक्टरी, अस्पताल और डिस्ट्रीब्यूटर रजिस्टर और सॉफ़्टवेयर में स्टॉक का हिसाब रखने वाले स्टोर कीपर रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
-          "en": "Factories, hospitals and distributors hire store keepers to track stock in registers and software. You already have 1 of the 4 skills it needs. Matches your interest in numbers and accounts."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "ecommerce_executive",
-        "title": {
-          "hi": "ई-कॉमर्स एग्ज़ीक्यूटिव (लिस्टिंग और ऑर्डर)",
-          "en": "E-commerce executive (listings & orders)"
-        },
-        "reason": {
-          "hi": "Amazon, Flipkart, Meesho पर बेचने वाले व्यापारी प्रोडक्ट लिस्ट करने और ऑर्डर संभालने के लिए स्टाफ़ रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
-          "en": "Local sellers on Amazon, Flipkart and Meesho hire staff to list products, manage orders and returns. You already have 1 of the 4 skills it needs. Matches your interest in numbers and accounts."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "data_entry_operator",
-        "title": {
-          "hi": "डाटा एंट्री ऑपरेटर",
-          "en": "Data entry operator"
-        },
-        "reason": {
-          "hi": "शहर के लगभग हर ऑफ़िस, अस्पताल और दुकान को कंप्यूटर में सही-सही रिकॉर्ड चढ़ाने वाले लोग चाहिए। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
-          "en": "Almost every office, hospital and shop in the city needs people to type records into computers accurately. You already have 1 of the 4 skills it needs. Matches your interest in numbers and accounts."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "accounts_assistant",
-        "title": {
-          "hi": "अकाउंट्स असिस्टेंट (टैली और GST)",
-          "en": "Accounts assistant (Tally & GST)"
-        },
-        "reason": {
-          "hi": "CA फ़र्म, व्यापारी और छोटी फ़ैक्टरियाँ टैली और GST जानने वाले अकाउंटेंट रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
-          "en": "CA firms, traders and small factories hire accountants who know Tally and GST. You already have 1 of the 4 skills it needs. Matches your interest in numbers and accounts."
+          "hi": "बीमा कंपनियाँ लाइसेंस वाले सलाहकार रखती हैं जो जीवन, हेल्थ और गाड़ी का बीमा समझाकर बेचें। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी।",
+          "en": "Insurance companies and brokers hire licensed advisors to explain and sell life, health and motor insurance. You will learn all 4 skills it needs on this path. It uses your commerce degree."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
@@ -152,65 +152,44 @@
         "fit": "good"
       }
     ],
-    "selectedRoleId": "back_office_executive",
+    "selectedRoleId": "accounts_assistant",
     "gap": {
       "have": [
+        {
+          "id": "accounting_basics",
+          "name": {
+            "hi": "हिसाब-किताब (अकाउंटिंग) की बुनियादी बातें",
+            "en": "Accounting and bookkeeping basics"
+          }
+        },
         {
           "id": "computer_basics",
           "name": {
             "hi": "कंप्यूटर चलाना (माउस, कीबोर्ड, फ़ाइलें)",
             "en": "Using a computer (mouse, keyboard, files)"
           }
-        },
-        {
-          "id": "internet_email",
-          "name": {
-            "hi": "इंटरनेट और ईमेल",
-            "en": "Internet and email"
-          }
         }
       ],
       "need": [
+        {
+          "id": "tally_prime",
+          "name": {
+            "hi": "टैली प्राइम (वाउचर, लेजर, रिपोर्ट)",
+            "en": "Tally Prime (vouchers, ledgers, reports)"
+          }
+        },
+        {
+          "id": "gst_basics",
+          "name": {
+            "hi": "GST की बुनियादी बातें (बिल, रिटर्न, ई-वे बिल)",
+            "en": "GST basics (invoices, returns, e-way bill)"
+          }
+        },
         {
           "id": "excel_basic",
           "name": {
             "hi": "बेसिक एक्सेल / स्प्रेडशीट",
             "en": "Basic Excel / spreadsheets"
-          }
-        },
-        {
-          "id": "ms_word",
-          "name": {
-            "hi": "MS Word (पत्र, डॉक्यूमेंट बनाना)",
-            "en": "MS Word (letters, documents)"
-          }
-        },
-        {
-          "id": "records_management",
-          "name": {
-            "hi": "फ़ाइलिंग और रिकॉर्ड रखना",
-            "en": "Filing and record keeping (paper and digital)"
-          }
-        },
-        {
-          "id": "english_basic",
-          "name": {
-            "hi": "थोड़ी अंग्रेज़ी (आसान अंग्रेज़ी पढ़ना-समझना)",
-            "en": "Basic English (read and understand simple English)"
-          }
-        },
-        {
-          "id": "english_writing",
-          "name": {
-            "hi": "अंग्रेज़ी में लिखना (ईमेल, मैसेज, रिपोर्ट)",
-            "en": "Writing English (emails, messages, reports)"
-          }
-        },
-        {
-          "id": "email_etiquette",
-          "name": {
-            "hi": "ऑफ़िस वाले ईमेल सही तरीके से लिखना",
-            "en": "Writing proper work emails"
           }
         }
       ]
@@ -218,105 +197,115 @@
     "steps": [
       {
         "course": {
-          "id": "bharatskills_copa_content",
+          "id": "gl_excel_beginners",
           "title": {
-            "hi": "COPA ट्रेड की ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)",
-            "en": "COPA trade e-books, videos and mock tests (free)"
+            "hi": "शुरुआती लोगों के लिए एक्सेल",
+            "en": "Excel for Beginners"
           },
-          "provider": "Bharat Skills (DGT)",
-          "url": "https://bharatskills.gov.in/#bharatskills_copa_content",
+          "provider": "Great Learning Academy",
+          "url": "https://www.mygreatlearning.com/academy/learn-for-free/courses/excel-for-beginners",
           "costInr": 0,
-          "totalHours": 100,
-          "languages": [
-            "hi",
-            "en"
-          ],
-          "device": "phone",
-          "credential": {
-            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
-            "en": "No certificate (learning only)"
-          },
-          "recognition": "government",
-          "prerequisites": [],
-          "skills": [
-            "computer_basics",
-            "excel_basic",
-            "internet_email",
-            "ms_word"
-          ]
-        },
-        "weeks": 8,
-        "after": []
-      },
-      {
-        "course": {
-          "id": "british_council_learnenglish",
-          "title": {
-            "hi": "LearnEnglish — मुफ़्त अंग्रेज़ी पाठ और अभ्यास",
-            "en": "LearnEnglish — free lessons and practice"
-          },
-          "provider": "British Council",
-          "url": "https://learnenglish.britishcouncil.org/",
-          "costInr": 0,
-          "totalHours": 40,
+          "totalHours": 8,
           "languages": [
             "en"
           ],
-          "device": "phone",
-          "credential": {
-            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
-            "en": "No certificate (learning only)"
-          },
-          "recognition": "completion",
-          "prerequisites": [],
-          "skills": [
-            "english_basic",
-            "english_writing",
-            "spoken_english"
-          ]
-        },
-        "weeks": 3,
-        "after": []
-      },
-      {
-        "course": {
-          "id": "sidh_office_administration",
-          "title": {
-            "hi": "ऑफ़िस एडमिनिस्ट्रेशन / ऑफ़िस असिस्टेंट शॉर्ट कोर्स",
-            "en": "Office administration / office assistant short course"
-          },
-          "provider": "Skill India Digital Hub",
-          "url": "https://www.skillindiadigital.gov.in/courses#sidh_office_administration",
-          "costInr": 0,
-          "totalHours": 30,
-          "languages": [
-            "hi",
-            "en"
-          ],
-          "device": "phone",
+          "device": "computer",
           "credential": {
             "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
             "en": "Certificate of completion"
           },
-          "recognition": "government",
+          "recognition": "completion",
           "prerequisites": [],
           "skills": [
-            "email_etiquette",
-            "office_admin",
-            "records_management"
-          ]
+            "excel_basic"
+          ],
+          "costNote": {
+            "hi": "कोर्स मुफ़्त; सर्टिफ़िकेट के लिए फ़ीस लगती है",
+            "en": "Course content free; the certificate needs a fee"
+          }
+        },
+        "weeks": 1,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "learnvern_tally_prime_hindi",
+          "title": {
+            "hi": "टैली प्राइम कोर्स हिंदी में (GST के साथ)",
+            "en": "Tally Prime course in Hindi (with GST)"
+          },
+          "provider": "LearnVern",
+          "url": "https://www.learnvern.com/course/tally-prime-tutorial",
+          "costInr": 0,
+          "totalHours": 20,
+          "languages": [
+            "hi"
+          ],
+          "device": "computer",
+          "credential": {
+            "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
+            "en": "Certificate of completion"
+          },
+          "recognition": "completion",
+          "prerequisites": [],
+          "skills": [
+            "accounting_basics",
+            "gst_basics",
+            "tally_prime"
+          ],
+          "costNote": {
+            "hi": "कोर्स मुफ़्त; NSDC/स्किल इंडिया सर्टिफ़िकेट लगभग ₹1,249 (वैकल्पिक)",
+            "en": "Free course; optional NSDC/Skill India certificate about ₹1,249"
+          }
+        },
+        "weeks": 2,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "swayam_gst_mysore",
+          "title": {
+            "hi": "वस्तु एवं सेवा कर — GST (मैसूर विश्वविद्यालय)",
+            "en": "Goods and Services Tax (University of Mysore)"
+          },
+          "provider": "SWAYAM (UGC)",
+          "url": "https://onlinecourses.swayam2.ac.in/ugc19_hs34/preview",
+          "costInr": 0,
+          "totalHours": 30,
+          "languages": [
+            "en"
+          ],
+          "device": "computer",
+          "credential": {
+            "hi": "वैकल्पिक परीक्षा के बाद SWAYAM सर्टिफ़िकेट",
+            "en": "SWAYAM certificate after optional exam"
+          },
+          "recognition": "university",
+          "prerequisites": [],
+          "skills": [
+            "accounting_basics",
+            "gst_basics"
+          ],
+          "costNote": {
+            "hi": "सीखना मुफ़्त; सर्टिफ़िकेट परीक्षा की फ़ीस हो सकती है",
+            "en": "Free to learn; certificate exam may have a fee"
+          }
         },
         "weeks": 3,
         "after": []
       }
     ],
-    "totalWeeks": 14,
+    "totalWeeks": 6,
     "totalCostInr": 0,
     "weeklyHours": 14,
     "notes": [
       {
         "hi": "जयपुर के लिए अभी नौकरियों का डेटा नहीं है, इसलिए नौकरियाँ सिर्फ़ आपके जवाबों के आधार पर दिखाई गई हैं।",
         "en": "We don't have job-post data for Jaipur yet, so jobs are ranked on your answers only."
+      },
+      {
+        "hi": "इस नौकरी के लिए कंपनियाँ आम तौर पर लगभग 40 घंटे की ट्रेनिंग चाहती हैं, इसलिए गहराई से सीखने के लिए वस्तु एवं सेवा कर — GST (मैसूर विश्वविद्यालय) भी जोड़ा है।",
+        "en": "Employers usually expect about 40 hours of training for this job, so we added Goods and Services Tax (University of Mysore) to go deeper."
       },
       {
         "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",

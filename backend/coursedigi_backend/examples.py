@@ -57,6 +57,22 @@ PERSONAS: dict[str, dict[str, Any]] = {
             "budget": "more", "interests": ["computers"],
         },
     },
+    "class12_girl_sitapur_phone": {
+        "about": "Class 12 pass young woman in Sitapur (small UP town), phone only, no money, Hindi, likes working with people, won't move",
+        "answers": {
+            "qualification": "class12", "skills": ["smartphone_internet", "hindi_communication", "tailoring"], "english": "low",
+            "device": "phone", "cityId": "sitapur", "relocation": "city", "hours": "5to10", "budget": "0",
+            "interests": ["people"],
+        },
+    },
+    "diploma_mechanical_lucknow": {
+        "about": "Diploma (mechanical) holder in Lucknow, cyber-cafe computer, up to Rs 5,000, can move within UP",
+        "answers": {
+            "qualification": "diploma", "skills": ["computer_basics", "basic_maths", "two_wheeler_service"], "english": "medium",
+            "device": "shared_computer", "cityId": "lucknow", "relocation": "state", "hours": "10to20", "budget": "5000",
+            "interests": ["field", "computers"],
+        },
+    },
 }
 
 

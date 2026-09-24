@@ -157,8 +157,9 @@ handled gracefully (unknown skill ids are ignored; an unknown city gives the nor
 error, and the city question shows empty so it can be picked again). The back end must allow the web
 origin in `CORS_ORIGINS` (default: `localhost`/`127.0.0.1` on ports 5173 and 4173).
 
-Known hybrid-mode limitation: the Settings "your data" view titles courses from the mock catalogue, so
-back-end course ids there show as ids.
+`getAccountData` (Settings → "your data") is the mock's, with course titles looked up on the back end via
+`GET /courses?ids=a,b` (a small back-end addition, not part of the full-API contract); if that call fails
+the ids are shown.
 
 ## Parent consent: swapping the verification method
 

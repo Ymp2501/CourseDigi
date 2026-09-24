@@ -36,6 +36,22 @@
         "fit": "good"
       },
       {
+        "roleId": "tailor",
+        "title": {
+          "hi": "टेलर (बुटीक / ख़ुद का काम)",
+          "en": "Tailor (boutique / self-employed)"
+        },
+        "reason": {
+          "hi": "बुटीक और टेलरिंग शॉप टेलर रखते हैं; बहुत से लोग घर से ही ग्राहकों के कपड़े सिलते हैं। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Boutiques and tailoring shops hire tailors; many work from home for local customers. You will learn all 3 skills it needs on this path. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
         "roleId": "insurance_advisor",
         "title": {
           "hi": "बीमा सलाहकार (इंश्योरेंस सेल्स)",
@@ -68,46 +84,14 @@
         "fit": "good"
       },
       {
-        "roleId": "tailor",
+        "roleId": "preschool_teacher",
         "title": {
-          "hi": "टेलर (बुटीक / ख़ुद का काम)",
-          "en": "Tailor (boutique / self-employed)"
+          "hi": "प्री-स्कूल / नर्सरी टीचर, ECCE कार्यकर्ता",
+          "en": "Pre-school / nursery teacher, ECCE worker"
         },
         "reason": {
-          "hi": "बुटीक और टेलरिंग शॉप टेलर रखते हैं; बहुत से लोग घर से ही ग्राहकों के कपड़े सिलते हैं। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Boutiques and tailoring shops hire tailors; many work from home for local customers. You will learn all 3 skills it needs on this path. Matches your interest in working with people."
-        },
-        "demand": {
-          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
-          "en": "Lucknow: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "mobile_repair_technician",
-        "title": {
-          "hi": "मोबाइल फ़ोन रिपेयर टेक्नीशियन",
-          "en": "Mobile phone repair technician"
-        },
-        "reason": {
-          "hi": "मोबाइल दुकानें और कंपनी के सर्विस सेंटर टेक्नीशियन रखते हैं; कई बाद में अपनी दुकान खोलते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Mobile shops and brand service centres hire technicians; many later open their own shop. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
-        },
-        "demand": {
-          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
-          "en": "Lucknow: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "home_health_aide",
-        "title": {
-          "hi": "होम हेल्थ एड / मरीज़ अटेंडेंट",
-          "en": "Home health aide / patient attendant"
-        },
-        "reason": {
-          "hi": "होम-केयर एजेंसियाँ घर पर बुज़ुर्ग और बीमार मरीज़ों की देखभाल के लिए ट्रेन्ड अटेंडेंट रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Home-care agencies hire trained attendants to look after elderly and bedridden patients at home. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
+          "hi": "प्ले स्कूल, क्रेच और NGO/ECCE सेंटर छोटे बच्चों की शिक्षा में ट्रेन्ड स्टाफ़ रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Play schools, crèches and NGO/ECCE centres hire caring staff trained in early-childhood education. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
         },
         "demand": {
           "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
@@ -132,14 +116,30 @@
         "fit": "good"
       },
       {
-        "roleId": "agri_input_sales",
+        "roleId": "mobile_repair_technician",
         "title": {
-          "hi": "कृषि-इनपुट सेल्स / फ़ील्ड असिस्टेंट",
-          "en": "Agri-input sales / field assistant"
+          "hi": "मोबाइल फ़ोन रिपेयर टेक्नीशियन",
+          "en": "Mobile phone repair technician"
         },
         "reason": {
-          "hi": "बीज, खाद और दवा कंपनियाँ/डीलर किसानों को सलाह देने और बेचने के लिए फ़ील्ड स्टाफ़ रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Seed, fertiliser and pesticide companies and dealers hire field staff to advise farmers and sell products. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
+          "hi": "मोबाइल दुकानें और कंपनी के सर्विस सेंटर टेक्नीशियन रखते हैं; कई बाद में अपनी दुकान खोलते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Mobile shops and brand service centres hire technicians; many later open their own shop. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "field_sales_executive",
+        "title": {
+          "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव",
+          "en": "Field sales executive"
+        },
+        "reason": {
+          "hi": "FMCG, टेलीकॉम और फ़िनटेक कंपनियाँ दुकानों/ग्राहकों के पास जाकर बिक्री बढ़ाने वाला फ़ील्ड स्टाफ़ रखती हैं। इसके लिए ज़रूरी 5 में से 1 हुनर आपके पास पहले से हैं। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "FMCG, telecom and fintech firms hire field staff to visit shops and customers and grow sales. You already have 1 of the 5 skills it needs. Matches your interest in working with people."
         },
         "demand": {
           "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
@@ -209,13 +209,13 @@
       },
       {
         "course": {
-          "id": "diksha_nishtha_ecce",
+          "id": "diksha_nishtha_fln",
           "title": {
-            "hi": "निष्ठा – प्रारंभिक बाल्यावस्था देखभाल और शिक्षा (ECCE)",
-            "en": "NISHTHA – Early Childhood Care and Education (ECCE)"
+            "hi": "निष्ठा – बुनियादी साक्षरता और संख्या ज्ञान (FLN)",
+            "en": "NISHTHA – Foundational Literacy and Numeracy (FLN)"
           },
           "provider": "NCERT / DIKSHA",
-          "url": "https://diksha.gov.in/#diksha_nishtha_ecce",
+          "url": "https://diksha.gov.in/#diksha_nishtha_fln",
           "costInr": 0,
           "totalHours": 30,
           "languages": [
@@ -230,8 +230,8 @@
           "recognition": "government",
           "prerequisites": [],
           "skills": [
-            "child_development",
-            "ecce_methods",
+            "basic_maths",
+            "lesson_planning",
             "teaching_kids"
           ]
         },

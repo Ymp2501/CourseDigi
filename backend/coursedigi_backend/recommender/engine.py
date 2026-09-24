@@ -108,15 +108,20 @@ def skill_closure(snap: Snapshot, skills: Iterable[str]) -> set[str]:
     return out
 
 
+def implied_skills(snap: Snapshot, a: Answers, cfg: RecConfig) -> set[str]:
+    """Skills implied by the answers (rules in implied_skills.yaml); unknown ids ignored."""
+    ans = {"qualification": a.qualification, "subject": a.subject, "english": a.english, "teaching": a.teaching_quals, "device": a.device}
+    out: set[str] = set()
+    for rule in cfg.implied_rules:
+        if rule.matches(ans):
+            out.update(s for s in rule.skills if s in snap.skills)
+    return out
+
+
 def held_skills(snap: Snapshot, a: Answers, cfg: RecConfig) -> set[str]:
     """Ticked onboarding skills (unknown ids ignored) + skills implied by other answers +
     prerequisites of anything held (knowing Excel implies knowing computer basics)."""
-    base = set(a.skills)
-    keys = [f"qualification:{a.qualification}", f"subject:{a.subject}", f"english:{a.english}"]
-    keys += [f"teaching:{t}" for t in a.teaching_quals]
-    for k in keys:
-        base.update(cfg.implied_skills.get(k, ()))
-    return skill_closure(snap, base)
+    return skill_closure(snap, set(a.skills) | implied_skills(snap, a, cfg))
 
 
 # ============================================================ 1. eligibility
@@ -286,6 +291,8 @@ class Plan:
     uncovered_by_constraints: bool
     notes: list[Bi]
     weekly_hours: int
+    topup: list[CourseDef] = field(default_factory=list)  # added for minimum readiness
+    target_hours: float = 0
 
     def weeks(self, c: CourseDef) -> int:
         return max(1, math.ceil(c.total_hours / self.weekly_hours))
@@ -297,6 +304,10 @@ class Plan:
     @property
     def total_cost(self) -> int:
         return sum(c.cost_inr for c in self.courses)
+
+    @property
+    def total_hours(self) -> float:
+        return sum(c.total_hours for c in self.courses)
 
 
 def course_allowed(c: CourseDef, a: Answers) -> bool:
@@ -311,11 +322,23 @@ def _recog(c: CourseDef) -> int:
     return RECOGNITION_RANK.get(c.recognition or "completion", 3)
 
 
-def plan_path(snap: Snapshot, gap: list[str], held: set[str], a: Answers, cfg: RecConfig, role_field: str | None = None) -> Plan:
+def min_training_hours(role: RoleDef, cfg: RecConfig) -> float:
+    if role.min_training_hours is not None:
+        return role.min_training_hours
+    return cfg.min_training_hours.get(role.min_qualification, 40)
+
+
+def plan_path(
+    snap: Snapshot, gap: list[str], held: set[str], a: Answers, cfg: RecConfig, role: RoleDef | None = None
+) -> Plan:
     weekly = cfg.weekly_hours.get(a.hours, 7)
     budget_left = cfg.budget_cap_inr.get(a.budget, 0)
     prefer_hi = a.english in ("low", "medium")
+    role_field = role.field if role is not None else None
     gap_set = set(gap)
+    core = skill_closure(snap, role.required_skills) if role is not None else gap_set
+    weight = {s: (1.0 if s in core else cfg.extra_skill_weight) for s in gap}
+    user_level = cfg.qualification_course_level.get(a.qualification or "other", 1)
     pool = sorted({c.id: c for s in gap for c in snap.courses_by_skill.get(s, []) if course_allowed(c, a)}.values(), key=lambda c: c.id)
 
     chosen: list[CourseDef] = []
@@ -327,13 +350,38 @@ def plan_path(snap: Snapshot, gap: list[str], held: set[str], a: Answers, cfg: R
     def new(c: CourseDef) -> set[str]:
         return set(c.skills) & uncovered
 
-    def key(c: CourseDef) -> tuple:
-        off_field = int(role_field is not None and role_field not in c.fields)
-        off_topic = sum(1 for s in c.skills if s not in gap_set and s not in held)
-        centre = MODE_RANK.get(c.mode or "online", 0)  # prefer online when otherwise equally good
-        return (-len(new(c)), off_field, off_topic, _recog(c), int(prefer_hi and "hi" not in c.languages), centre, c.total_hours, c.cost_inr, c.id)
+    def value(c: CourseDef) -> float:
+        return sum(weight[s] for s in new(c))
 
-    # 5a. greedy weighted set cover, free first
+    def base_effort(c: CourseDef) -> float:
+        """Hours, adjusted for how good a use of those hours the course is for THIS learner."""
+        e = max(c.total_hours, cfg.min_effort_hours)
+        e *= cfg.recognition_effort_factor.get(c.recognition or "completion", 1.0)
+        if prefer_hi and "hi" not in c.languages:
+            e *= cfg.non_hindi_factor
+        if role_field is not None and role_field not in c.fields:
+            e *= cfg.off_field_factor
+        e *= 1 + cfg.off_topic_factor * sum(1 for s in c.skills if s not in gap_set and s not in held)
+        if c.level < user_level and c.skills and sum(1 for s in c.skills if s in held) / len(c.skills) >= cfg.below_level_held_share:
+            e *= cfg.below_level_factor
+        return e
+
+    def effort(c: CourseDef) -> float:
+        e = base_effort(c)
+        mode = c.mode or "online"
+        if mode != "online":  # only penalised when an online course could teach the same missing skill
+            want = new(c)
+            if any((d.mode or "online") == "online" and d.id != c.id and set(d.skills) & want for d in pool if d.id not in chosen_ids):
+                e *= cfg.mode_effort_factor.get(mode, 1.0)
+        return e
+
+    def key(c: CourseDef) -> tuple:
+        return (
+            -round(value(c) / effort(c), 9), _recog(c), int(prefer_hi and "hi" not in c.languages),
+            MODE_RANK.get(c.mode or "online", 0), c.total_hours, c.cost_inr, c.id,
+        )
+
+    # 5a. greedy weighted set cover (coverage per effort), free first
     while uncovered:
         cands = [c for c in pool if c.id not in chosen_ids and new(c)]
         free = [c for c in cands if c.cost_inr == 0]
@@ -341,13 +389,17 @@ def plan_path(snap: Snapshot, gap: list[str], held: set[str], a: Answers, cfg: R
         if not free and not paid:
             break
         # A paid course may replace the best free course *for the same skills* only if its
-        # recognition is strictly better and it covers at least as many missing skills.
+        # recognition is strictly better, it covers at least as much, and it is not far more work.
         upgrades: list[tuple[CourseDef, CourseDef]] = []
         for p in paid:
             rivals = [c for c in free if new(c) & new(p)]
             if rivals:
                 rival = min(rivals, key=key)
-                if _recog(p) < _recog(rival) and len(new(p)) >= len(new(rival)):
+                if (
+                    _recog(p) < _recog(rival)
+                    and value(p) >= value(rival)
+                    and effort(p) <= cfg.paid_upgrade_max_effort_ratio * effort(rival)
+                ):
                     upgrades.append((p, rival))
         if upgrades:
             pick, rival = min(upgrades, key=lambda pr: key(pr[0]))
@@ -404,8 +456,42 @@ def plan_path(snap: Snapshot, gap: list[str], held: set[str], a: Answers, cfg: R
             else:
                 notes.append(T.note_prereq_skipped(c.title, p.title))
 
-    # 5d. order: course prerequisites (hard), then skill prerequisite order (soft), then level
-    ordered = _order(snap, chosen, hard)
+    # 5d. minimum readiness: deepen the role's required skills learned on this path
+    topup: list[CourseDef] = []
+    target = min_training_hours(role, cfg) if role is not None else 0
+    learned = {s for s in (role.required_skills if role is not None else ()) if s in gap_set and s not in uncovered}
+    total = sum(c.total_hours for c in chosen)
+    while learned and total < target and len(topup) < cfg.max_topup_courses:
+        cands = [
+            c for c in snap.courses.values()
+            if c.id not in chosen_ids and course_allowed(c, a) and c.cost_inr <= budget_left
+            and c.total_hours <= cfg.topup_max_hours and set(c.skills) & learned
+            and all(p in chosen_ids for p in c.prerequisites)
+        ]
+        if not cands:
+            break
+
+        def tkey(c: CourseDef) -> tuple:
+            return (
+                c.cost_inr > 0,  # free first
+                role_field is not None and role_field not in c.fields,  # in the role's field
+                total + c.total_hours < target,  # one course that reaches the target beats several
+                _recog(c), -c.level, -len(set(c.skills) & learned), MODE_RANK.get(c.mode or "online", 0),
+                round(base_effort(c) * cfg.mode_effort_factor.get(c.mode or "online", 1.0), 6), c.id,
+            )
+
+        pick = min(cands, key=tkey)
+        chosen.append(pick)
+        chosen_ids.add(pick.id)
+        topup.append(pick)
+        budget_left -= pick.cost_inr
+        total += pick.total_hours
+        learned -= set(pick.skills)  # the next top-up (if any) deepens a different skill
+        if pick.cost_inr > 0:
+            why_kind[pick.id] = ("topup", None)
+
+    # 5e. order: course prerequisites (hard), then skill prerequisite order (soft), then level; top-ups last
+    ordered = _order(snap, chosen, hard, last={c.id for c in topup})
     after = {c.id: [p for p in (o.id for o in ordered) if (p, c.id) in hard] for c in ordered}
 
     why_paid: dict[str, Bi] = {}
@@ -420,6 +506,8 @@ def plan_path(snap: Snapshot, gap: list[str], held: set[str], a: Answers, cfg: R
             why_paid[c.id] = T.why_paid_recognition(c.cost_inr, c.recognition, extra.title)
         elif kind == "prerequisite":
             why_paid[c.id] = T.why_paid_prerequisite(c.cost_inr, extra.title)
+        elif kind == "topup":
+            why_paid[c.id] = T.why_paid_topup(c.cost_inr, c.recognition)
         else:
             why_paid[c.id] = T.why_paid_no_free(c.cost_inr, T.join_bi([snap.skills[s].name for s in extra if s in snap.skills]))
         alt = snap.courses.get(c.free_alternative_id or "")
@@ -430,11 +518,12 @@ def plan_path(snap: Snapshot, gap: list[str], held: set[str], a: Answers, cfg: R
     by_constraints = any(snap.courses_by_skill.get(s) for s in left)
     return Plan(
         courses=ordered, after=after, why_paid=why_paid, free_alt=free_alt, uncovered=left,
-        uncovered_by_constraints=by_constraints, notes=notes, weekly_hours=weekly,
+        uncovered_by_constraints=by_constraints, notes=notes, weekly_hours=weekly, topup=topup, target_hours=target,
     )
 
 
-def _order(snap: Snapshot, chosen: list[CourseDef], hard: set[tuple[str, str]]) -> list[CourseDef]:
+def _order(snap: Snapshot, chosen: list[CourseDef], hard: set[tuple[str, str]], last: set[str] | None = None) -> list[CourseDef]:
+    last = last or set()
     by_id = {c.id: c for c in chosen}
     anc: dict[str, set[str]] = {s: skill_closure(snap, snap.skills[s].prerequisites) for c in chosen for s in c.skills if s in snap.skills}
     depth = {s: len(anc.get(s, ())) for s in anc}
@@ -448,7 +537,7 @@ def _order(snap: Snapshot, chosen: list[CourseDef], hard: set[tuple[str, str]]) 
                 soft.add((x.id, y.id))
 
     def prio(c: CourseDef) -> tuple:
-        return (c.level, min((depth.get(s, 0) for s in c.skills), default=0), c.id)
+        return (c.id in last, c.level, min((depth.get(s, 0) for s in c.skills), default=0), c.id)
 
     for edges in (hard | soft, hard):
         out = _kahn(by_id, edges, prio)
@@ -489,6 +578,31 @@ class RoleEval:
     need: list[str]
     plan: Plan
     score: float = 0.0
+    subject: str | None = None  # degree subject this role uses ("commerce", "engineering", ...)
+
+
+def subject_match(role: RoleDef, a: Answers, cfg: RecConfig) -> str | None:
+    """Degree subject key if the role uses the user's degree, else None.
+
+    Roles that declare preferred_subjects / accepted_subjects are matched against those (engineering
+    counts as cfg.engineering_subjects); roles that declare neither fall back to the
+    subject -> field affinity table in the config."""
+    if QUAL_RANK.get(a.qualification or "other", 0) < 2:
+        return None
+    if a.qualification == "engineering":
+        # not cfg.engineering_subjects: "science" admits engineers to a role, it doesn't make a
+        # life-science role a good use of an engineering degree
+        subs, fkey = set(cfg.engineering_preferred_subjects), "engineering"
+    elif a.subject and a.subject != "other":
+        subs, fkey = {a.subject}, a.subject
+    else:
+        return None
+    declared = set(role.preferred_subjects) | set(role.accepted_subjects)
+    if subs & declared:
+        return fkey
+    if not declared or fkey == "engineering":  # engineering spans many fields; use the field table too
+        return fkey if role.field in cfg.subject_field_affinity.get(fkey, ()) else None
+    return None
 
 
 def evaluate_roles(snap: Snapshot, a: Answers, held: set[str], area: Area, cfg: RecConfig) -> list[RoleEval]:
@@ -499,7 +613,7 @@ def evaluate_roles(snap: Snapshot, a: Answers, held: set[str], area: Area, cfg: 
             continue
         info = role_demand(snap, area, role.id, cfg)
         have, need = skill_gap(snap, role, info, held, cfg)
-        evals.append(RoleEval(role, fit, info, have, need, plan_path(snap, need, held, a, cfg, role.field)))
+        evals.append(RoleEval(role, fit, info, have, need, plan_path(snap, need, held, a, cfg, role), subject=subject_match(role, a, cfg)))
     max_w = max((e.info.weighted for e in evals), default=0.0)
     for e in evals:
         demand = 0.5 if not area.has_data else (math.log1p(e.info.weighted) / math.log1p(max_w) if max_w > 0 else 0.0)
@@ -510,8 +624,10 @@ def evaluate_roles(snap: Snapshot, a: Answers, held: set[str], area: Area, cfg: 
         uncovered_req = sum(1 for s in e.plan.uncovered if s in req)
         e.score = round(
             cfg.w_demand * demand + cfg.w_interest * interest + cfg.w_skills * skills + cfg.w_weeks * weeks
+            + (cfg.w_subject if e.subject else 0.0)
             - (cfg.stretch_penalty if e.fit == "stretch" else 0.0) - cfg.uncovered_penalty * uncovered_req
-            - cfg.overqualification_penalty * max(0, QUAL_RANK[a.qualification or "other"] - QUAL_RANK.get(e.role.min_qualification, 0)),
+            # a role that uses the degree subject is not "overqualified" work
+            - (0.0 if e.subject else cfg.overqualification_penalty * max(0, QUAL_RANK[a.qualification or "other"] - QUAL_RANK.get(e.role.min_qualification, 0))),
             6,
         )
     evals.sort(key=lambda e: (-e.score, e.role.sort_order, e.role.id))
@@ -523,6 +639,8 @@ def role_reason(snap: Snapshot, e: RoleEval, a: Answers, held: set[str]) -> Bi:
     parts: list[Bi | None] = [e.role.summary if (e.role.summary.en or e.role.summary.hi) else None]
     if req:
         parts.append(T.have_skills(sum(1 for s in req if s in held), len(req)))
+    if e.subject and e.subject in T.SUBJECT:
+        parts.append(T.subject_used(T.SUBJECT[e.subject]))
     matched = [i for i in e.role.interests if i in set(a.interests)]
     if matched:
         parts.append(T.interest_match([T.INTEREST[i] for i in matched if i in T.INTEREST]))
@@ -624,6 +742,8 @@ def recommend(snap: Snapshot, answers: Answers | Mapping[str, Any], role_id: str
     blended = [c for c in plan.courses if c.mode == "blended"]
     if blended:
         notes.append(T.note_blended(T.join_bi([c.title for c in blended])))
+    if plan.topup:
+        notes.append(T.note_topup(T.join_bi([c.title for c in plan.topup]), plan.target_hours))
     if not sel.need:
         notes.append(T.NOTE_NOTHING_TO_LEARN)
     if plan.courses and all(c.cost_inr == 0 for c in plan.courses):

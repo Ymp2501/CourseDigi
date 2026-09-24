@@ -54,6 +54,7 @@ INTERESTS = {"computers", "people", "numbers", "teaching", "field"}
 LANGS = {"en", "hi"}
 COURSE_DEVICES = {"phone", "computer"}
 COURSE_MODES = {"online", "in_person", "blended"}
+SUBJECTS = {"commerce", "arts", "science", "computer", "education", "other"}
 RECOGNITION = {"government", "industry", "university", "completion"}
 
 errors = []
@@ -260,9 +261,13 @@ def validate_roles(doc, skills):
         check_bilingual(f"{where}.summary", r.get("summary"))
         if r.get("min_qualification") not in QUALS:
             err(f"{where}: min_qualification {r.get('min_qualification')!r} not in {sorted(QUALS)}")
-        subj = r.get("accepted_subjects", [])
-        if not isinstance(subj, list) or not all(isinstance(x, str) for x in subj):
-            err(f"{where}: accepted_subjects must be a list of strings")
+        for key in ("accepted_subjects", "preferred_subjects"):
+            subj = r.get(key, [])
+            if not isinstance(subj, list) or any(x not in SUBJECTS for x in subj):
+                err(f"{where}: {key} must be a subset of {sorted(SUBJECTS)} (web Subject values)")
+        mth = r.get("min_training_hours")
+        if mth is not None and (not isinstance(mth, (int, float)) or isinstance(mth, bool) or mth <= 0):
+            err(f"{where}: min_training_hours must be a positive number")
         tq = r.get("requires_teaching_qual", [])
         if not isinstance(tq, list) or any(x not in TEACH_QUALS for x in tq):
             err(f"{where}: requires_teaching_qual must be a subset of {sorted(TEACH_QUALS)}")
