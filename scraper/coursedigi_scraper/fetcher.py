@@ -232,3 +232,38 @@ class Fetcher:
             raise FetchError(f"POST {url}: {exc}") from exc
         log.info("posted", extra={"source": source, "url": url, "status": resp.status_code})
         return resp
+
+    def post_json(
+        self,
+        api_url: str,
+        *,
+        source: str,
+        body: dict,
+        headers: dict | None = None,
+        record_url: str | None = None,
+        query: str | None = None,
+    ) -> RawResponse | None:
+        """One polite JSON POST to a third-party API (e.g. Firecrawl). No retries (calls may cost money).
+
+        robots.txt is NOT checked here: this calls an API with the caller's key, it does not
+        crawl `api_url`. Callers that ask an API to fetch a *target* page must check the
+        target's robots.txt themselves (see `robots.allowed`). `headers` (API keys) are sent
+        but never stored or logged. The RawResponse is stored under `record_url` (default
+        `api_url`) so raws can name the page they are about.
+        """
+        label = record_url or api_url
+        if self.dry_run:
+            self.planned_urls.append(f"POST {api_url} {body.get('query') or body.get('url') or ''}".rstrip())
+            log.info("dry_run_would_post", extra={"source": source, "url": api_url, "about": label})
+            return None
+        host = urlsplit(api_url).netloc
+        try:
+            with self.limiter.acquire(host):
+                self.request_count += 1
+                resp = self.client.post(api_url, json=body, headers=headers)
+        except httpx.HTTPError as exc:
+            raise FetchError(f"POST {api_url}: {exc}") from exc
+        log.info("posted", extra={"source": source, "url": api_url, "about": label, "status": resp.status_code,
+                                  "bytes": len(resp.content)})
+        return RawResponse(source=source, url=label, status=resp.status_code,
+                           content_type=resp.headers.get("content-type"), body=resp.text, query=query)

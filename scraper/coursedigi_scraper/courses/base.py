@@ -146,6 +146,10 @@ class CourseAdapter(ABC):
         """(can run?, reason if not). Credential-based adapters override this."""
         return True, None
 
+    def run_summary(self) -> str | None:
+        """Optional one-line summary appended to the run's message (e.g. API credits used)."""
+        return None
+
     # ---- config helpers ---------------------------------------------------------------
     def search_terms(self) -> list[str]:
         """The source's own `search_terms` override, else the global list; `max_terms` caps it."""

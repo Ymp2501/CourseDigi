@@ -1,0 +1,1448 @@
+# CourseDigi skill taxonomy — hand-maintained. Format: shared/CONTRACT.md §1.
+# category: foundation | digital | language | domain | soft | trade ; level 1..3
+# keywords are matched case-insensitively on word boundaries (phrases allowed) against job ads
+# and course text — keep them specific and unique across skills (validate.py checks duplicates).
+# Run: python3 shared/validate.py
+
+version: 1
+skills:
+  - id: "computer_basics"
+    name: {en: "Using a computer (mouse, keyboard, files)", hi: "कंप्यूटर चलाना (माउस, कीबोर्ड, फ़ाइलें)"}
+    category: "foundation"
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["computer knowledge", "basic computer", "computer literate", "computer operation", "knowledge of computers", "basic computer knowledge"]
+      hi: ["कंप्यूटर ज्ञान", "बेसिक कंप्यूटर", "कंप्यूटर की जानकारी", "कंप्यूटर चलाना"]
+  - id: "smartphone_internet"
+    name: {en: "Using a smartphone and apps (WhatsApp, search, forms)", hi: "स्मार्टफ़ोन और ऐप चलाना (व्हाट्सऐप, सर्च, फ़ॉर्म)"}
+    category: "foundation"
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["smartphone", "android phone", "android mobile", "mobile apps", "whatsapp"]
+      hi: ["स्मार्टफोन", "स्मार्टफ़ोन", "एंड्रॉइड फोन", "व्हाट्सएप"]
+  - id: "internet_email"
+    name: {en: "Internet and email", hi: "इंटरनेट और ईमेल"}
+    category: "foundation"
+    level: 1
+    prerequisites: ["computer_basics"]
+    onboarding: true
+    keywords:
+      en: ["email", "e-mail", "gmail", "internet browsing", "internet surfing", "outlook"]
+      hi: ["ईमेल", "ई-मेल", "इंटरनेट चलाना"]
+  - id: "typing_english"
+    name: {en: "English typing", hi: "अंग्रेज़ी टाइपिंग"}
+    category: "digital"
+    level: 1
+    prerequisites: ["computer_basics"]
+    onboarding: true
+    keywords:
+      en: ["typing speed", "english typing", "typing skills", "fast typing", "wpm", "touch typing"]
+      hi: ["अंग्रेजी टाइपिंग", "इंग्लिश टाइपिंग", "टाइपिंग स्पीड"]
+  - id: "typing_hindi"
+    name: {en: "Hindi typing (Unicode / Kruti Dev)", hi: "हिंदी टाइपिंग (यूनिकोड / कृतिदेव)"}
+    category: "digital"
+    level: 1
+    prerequisites: ["computer_basics"]
+    onboarding: true
+    keywords:
+      en: ["hindi typing", "krutidev", "kruti dev", "mangal font", "hindi unicode", "inscript"]
+      hi: ["हिंदी टाइपिंग", "हिन्दी टाइपिंग", "कृतिदेव", "मंगल फॉन्ट"]
+  - id: "basic_maths"
+    name: {en: "Basic maths (percent, profit-loss, measurement)", hi: "बुनियादी गणित (प्रतिशत, नफ़ा-नुकसान, नाप-तौल)"}
+    category: "foundation"
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["numerical ability", "basic mathematics", "arithmetic", "numeracy", "basic calculation", "good with numbers"]
+      hi: ["गणित", "हिसाब लगाना", "जोड़ घटाना"]
+  - id: "digital_payments"
+    name: {en: "UPI and digital payments", hi: "UPI और डिजिटल पेमेंट"}
+    category: "foundation"
+    level: 1
+    prerequisites: ["smartphone_internet"]
+    onboarding: true
+    keywords:
+      en: ["upi", "digital payments", "paytm", "phonepe", "google pay", "online payment", "bhim"]
+      hi: ["यूपीआई", "डिजिटल पेमेंट", "ऑनलाइन पेमेंट", "फोनपे"]
+  - id: "cyber_safety"
+    name: {en: "Staying safe online (fraud, passwords, phishing)", hi: "ऑनलाइन सुरक्षा (फ्रॉड, पासवर्ड, फ़िशिंग)"}
+    category: "foundation"
+    level: 1
+    prerequisites: ["smartphone_internet"]
+    onboarding: false
+    keywords:
+      en: ["cyber safety", "phishing", "online fraud", "cyber hygiene", "cyber security awareness", "password security"]
+      hi: ["साइबर सुरक्षा", "ऑनलाइन धोखाधड़ी", "साइबर फ्रॉड"]
+  - id: "driving_two_wheeler"
+    name: {en: "Riding a two-wheeler (with driving licence)", hi: "बाइक/स्कूटी चलाना (ड्राइविंग लाइसेंस के साथ)"}
+    category: "foundation"
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["two wheeler licence", "two wheeler license", "driving licence", "driving license", "own bike", "own two wheeler", "bike with licence", "bike with license"]
+      hi: ["ड्राइविंग लाइसेंस", "अपनी बाइक", "बाइक और लाइसेंस", "दोपहिया वाहन"]
+  - id: "map_navigation"
+    name: {en: "Finding addresses with Google Maps", hi: "गूगल मैप से पता ढूँढना"}
+    category: "foundation"
+    level: 1
+    prerequisites: ["smartphone_internet"]
+    onboarding: true
+    keywords:
+      en: ["google maps", "navigation app", "gps navigation", "route knowledge", "knowledge of local routes", "local area knowledge"]
+      hi: ["गूगल मैप", "रास्तों की जानकारी", "लोकल एरिया की जानकारी"]
+  - id: "ai_tools_basics"
+    name: {en: "Using AI tools (ChatGPT, Gemini) for work", hi: "काम में AI टूल (ChatGPT, Gemini) इस्तेमाल करना"}
+    category: "digital"
+    level: 1
+    prerequisites: ["smartphone_internet"]
+    onboarding: false
+    keywords:
+      en: ["chatgpt", "generative ai", "gemini ai", "ai tools", "prompt writing", "copilot"]
+      hi: ["एआई टूल", "चैटजीपीटी"]
+  - id: "english_basic"
+    name: {en: "Basic English (read and understand simple English)", hi: "थोड़ी अंग्रेज़ी (आसान अंग्रेज़ी पढ़ना-समझना)"}
+    category: "language"
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["basic english", "english reading", "read english", "understand english", "elementary english"]
+      hi: ["बेसिक इंग्लिश", "थोड़ी अंग्रेजी", "अंग्रेजी पढ़ना"]
+  - id: "spoken_english"
+    name: {en: "Speaking English at work", hi: "काम पर अंग्रेज़ी बोलना"}
+    category: "language"
+    level: 2
+    prerequisites: ["english_basic"]
+    onboarding: true
+    keywords:
+      en: ["spoken english", "english speaking", "communication in english", "good english", "conversational english", "english communication"]
+      hi: ["अंग्रेजी बोलना", "इंग्लिश बोलना", "इंग्लिश स्पीकिंग"]
+  - id: "english_fluent"
+    name: {en: "Fluent English (international calls, neutral accent)", hi: "धाराप्रवाह अंग्रेज़ी (इंटरनेशनल कॉल, साफ़ उच्चारण)"}
+    category: "language"
+    level: 3
+    prerequisites: ["spoken_english"]
+    onboarding: false
+    keywords:
+      en: ["fluent english", "excellent english", "neutral accent", "versant", "international voice", "excellent communication skills"]
+      hi: ["फ्लुएंट इंग्लिश", "धाराप्रवाह अंग्रेजी"]
+  - id: "english_writing"
+    name: {en: "Writing English (emails, messages, reports)", hi: "अंग्रेज़ी में लिखना (ईमेल, मैसेज, रिपोर्ट)"}
+    category: "language"
+    level: 2
+    prerequisites: ["english_basic"]
+    onboarding: true
+    keywords:
+      en: ["written communication", "written english", "english writing", "grammar", "business writing", "writing skills"]
+      hi: ["अंग्रेजी लेखन", "इंग्लिश लिखना"]
+  - id: "hindi_communication"
+    name: {en: "Clear spoken and written Hindi", hi: "साफ़ हिंदी बोलना और लिखना"}
+    category: "language"
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["hindi speaking", "fluent hindi", "hindi communication", "good hindi", "hindi proficiency", "hindi fluency"]
+      hi: ["हिंदी बोलना", "अच्छी हिंदी", "हिंदी भाषी", "साफ हिंदी"]
+  - id: "workplace_communication"
+    name: {en: "Talking clearly and politely at work", hi: "काम पर साफ़ और विनम्र बातचीत"}
+    category: "soft"
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["communication skills", "good communication", "verbal communication", "interpersonal skills", "convincing skills"]
+      hi: ["कम्युनिकेशन स्किल", "बातचीत का तरीका", "बात करने का तरीका"]
+  - id: "customer_handling"
+    name: {en: "Talking to and helping customers", hi: "ग्राहकों से बात करना और मदद करना"}
+    category: "soft"
+    level: 1
+    prerequisites: ["workplace_communication"]
+    onboarding: true
+    keywords:
+      en: ["customer handling", "customer service", "customer interaction", "customer query", "client handling", "customer satisfaction", "customer queries"]
+      hi: ["ग्राहक सेवा", "ग्राहक से बात", "कस्टमर हैंडलिंग", "कस्टमर सर्विस"]
+  - id: "telephone_etiquette"
+    name: {en: "Phone manners (greeting, hold, transfer, follow-up)", hi: "फ़ोन पर बात करने का सलीका"}
+    category: "soft"
+    level: 1
+    prerequisites: ["workplace_communication"]
+    onboarding: false
+    keywords:
+      en: ["telephone etiquette", "phone etiquette", "call handling", "call etiquette", "attending calls", "phone handling"]
+      hi: ["फोन पर बात", "कॉल अटेंड करना"]
+  - id: "email_etiquette"
+    name: {en: "Writing proper work emails", hi: "ऑफ़िस वाले ईमेल सही तरीके से लिखना"}
+    category: "soft"
+    level: 2
+    prerequisites: ["internet_email", "english_writing"]
+    onboarding: false
+    keywords:
+      en: ["email etiquette", "email drafting", "professional email", "business email", "email writing", "email communication"]
+      hi: ["ईमेल लिखना", "ईमेल ड्राफ्ट"]
+  - id: "teamwork"
+    name: {en: "Working in a team", hi: "टीम में मिलकर काम करना"}
+    category: "soft"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["teamwork", "team player", "team work", "collaboration", "cooperative"]
+      hi: ["टीम में काम", "मिलकर काम"]
+  - id: "time_management"
+    name: {en: "Time management and punctuality", hi: "समय का ध्यान और पाबंदी"}
+    category: "soft"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["time management", "punctuality", "punctual", "meet deadlines", "multitasking", "work under pressure"]
+      hi: ["समय का पाबंद", "समय प्रबंधन"]
+  - id: "problem_solving"
+    name: {en: "Problem solving", hi: "समस्या सुलझाना"}
+    category: "soft"
+    level: 2
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["problem solving", "problem-solving", "troubleshooting mindset", "analytical thinking", "critical thinking", "decision making"]
+      hi: ["समस्या सुलझाना", "समस्या का हल"]
+  - id: "interview_skills"
+    name: {en: "Resume writing and interview preparation", hi: "बायोडाटा बनाना और इंटरव्यू की तैयारी"}
+    category: "soft"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["resume writing", "cv writing", "interview preparation", "interview skills", "job readiness", "group discussion"]
+      hi: ["बायोडाटा", "इंटरव्यू की तैयारी"]
+  - id: "grooming_etiquette"
+    name: {en: "Grooming and professional behaviour", hi: "साफ़-सुथरा पहनावा और प्रोफ़ेशनल व्यवहार"}
+    category: "soft"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["well groomed", "presentable", "grooming", "professional appearance", "pleasing personality", "etiquette"]
+      hi: ["अच्छा व्यक्तित्व", "साफ सुथरा"]
+  - id: "team_supervision"
+    name: {en: "Supervising a small team", hi: "छोटी टीम को संभालना"}
+    category: "soft"
+    level: 3
+    prerequisites: ["teamwork", "workplace_communication"]
+    onboarding: false
+    keywords:
+      en: ["team handling", "team leader", "supervision", "manage team", "team management", "shift supervisor", "team lead"]
+      hi: ["टीम संभालना", "टीम लीडर", "सुपरविजन"]
+  - id: "ms_word"
+    name: {en: "MS Word (letters, documents)", hi: "MS Word (पत्र, डॉक्यूमेंट बनाना)"}
+    category: "digital"
+    level: 1
+    prerequisites: ["computer_basics"]
+    onboarding: true
+    keywords:
+      en: ["ms word", "microsoft word", "word processing", "ms office", "microsoft office", "libreoffice writer"]
+      hi: ["एमएस वर्ड", "एमएस ऑफिस"]
+  - id: "ms_powerpoint"
+    name: {en: "PowerPoint presentations", hi: "पावरपॉइंट प्रेजेंटेशन"}
+    category: "digital"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["powerpoint", "ms powerpoint", "presentation skills", "google slides", "ppt", "libreoffice impress"]
+      hi: ["पावरपॉइंट", "प्रेजेंटेशन"]
+  - id: "excel_basic"
+    name: {en: "Basic Excel / spreadsheets", hi: "बेसिक एक्सेल / स्प्रेडशीट"}
+    category: "digital"
+    level: 1
+    prerequisites: ["computer_basics"]
+    onboarding: true
+    keywords:
+      en: ["excel", "ms excel", "microsoft excel", "spreadsheet", "spreadsheets", "libreoffice calc"]
+      hi: ["एक्सेल", "एक्सल"]
+  - id: "excel_advanced"
+    name: {en: "Advanced Excel (VLOOKUP, pivot tables)", hi: "एडवांस एक्सेल (VLOOKUP, पिवट टेबल)"}
+    category: "digital"
+    level: 2
+    prerequisites: ["excel_basic"]
+    onboarding: false
+    keywords:
+      en: ["advanced excel", "vlookup", "xlookup", "pivot table", "pivot tables", "hlookup", "conditional formatting", "excel formulas"]
+      hi: ["एडवांस एक्सेल", "वीलुकअप", "पिवट टेबल"]
+  - id: "google_workspace"
+    name: {en: "Google Sheets, Docs and Forms", hi: "गूगल शीट, डॉक्स और फ़ॉर्म"}
+    category: "digital"
+    level: 1
+    prerequisites: ["internet_email"]
+    onboarding: false
+    keywords:
+      en: ["google sheets", "google docs", "google forms", "google workspace", "g suite", "google drive"]
+      hi: ["गूगल शीट", "गूगल फॉर्म"]
+  - id: "data_entry"
+    name: {en: "Fast and accurate data entry", hi: "तेज़ और सही डाटा एंट्री"}
+    category: "digital"
+    level: 1
+    prerequisites: ["typing_english"]
+    onboarding: true
+    keywords:
+      en: ["data entry", "data punching", "form filling", "data feeding", "online data entry", "offline data entry"]
+      hi: ["डाटा एंट्री", "डेटा एंट्री", "डाटा फीडिंग"]
+  - id: "records_management"
+    name: {en: "Filing and record keeping (paper and digital)", hi: "फ़ाइलिंग और रिकॉर्ड रखना"}
+    category: "digital"
+    level: 1
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["record keeping", "document management", "file management", "filing work", "scanning documents", "record maintenance"]
+      hi: ["रिकॉर्ड रखना", "फाइलिंग", "दस्तावेज़ संभालना"]
+  - id: "mis_reporting"
+    name: {en: "MIS reports and daily reporting", hi: "MIS रिपोर्ट और रोज़ की रिपोर्टिंग"}
+    category: "digital"
+    level: 2
+    prerequisites: ["excel_advanced"]
+    onboarding: false
+    keywords:
+      en: ["mis", "mis report", "mis reporting", "daily reports", "dashboard reporting", "report generation", "data reporting"]
+      hi: ["एमआईएस", "रिपोर्ट बनाना"]
+  - id: "power_bi"
+    name: {en: "Dashboards with Power BI / Tableau", hi: "Power BI / Tableau से डैशबोर्ड"}
+    category: "digital"
+    level: 3
+    prerequisites: ["excel_advanced"]
+    onboarding: false
+    keywords:
+      en: ["power bi", "powerbi", "tableau", "data visualization", "data visualisation", "looker studio"]
+      hi: ["पावर बीआई"]
+  - id: "sql_basics"
+    name: {en: "SQL database basics", hi: "SQL डेटाबेस की बुनियादी बातें"}
+    category: "digital"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["sql", "mysql", "postgresql", "database queries", "oracle sql", "sql server", "rdbms"]
+      hi: ["एसक्यूएल"]
+  - id: "data_analysis"
+    name: {en: "Data analysis basics (cleaning, summarising)", hi: "डेटा एनालिसिस की शुरुआत (डेटा साफ़ करना, सार निकालना)"}
+    category: "digital"
+    level: 2
+    prerequisites: ["excel_advanced", "basic_maths"]
+    onboarding: false
+    keywords:
+      en: ["data analysis", "data analyst", "data cleaning", "data analytics", "pandas", "exploratory data analysis"]
+      hi: ["डेटा एनालिसिस", "डाटा विश्लेषण"]
+  - id: "statistics_basics"
+    name: {en: "Basic statistics", hi: "बेसिक सांख्यिकी (स्टैटिस्टिक्स)"}
+    category: "digital"
+    level: 2
+    prerequisites: ["basic_maths"]
+    onboarding: false
+    keywords:
+      en: ["statistics", "descriptive statistics", "hypothesis testing", "probability", "statistical analysis"]
+      hi: ["सांख्यिकी", "स्टैटिस्टिक्स"]
+  - id: "python_basics"
+    name: {en: "Python programming basics", hi: "Python प्रोग्रामिंग की शुरुआत"}
+    category: "digital"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["python", "python programming", "python developer", "python scripting", "core python"]
+      hi: ["पायथन"]
+  - id: "java_basics"
+    name: {en: "Java programming basics", hi: "Java प्रोग्रामिंग की शुरुआत"}
+    category: "digital"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["java", "core java", "oops", "object oriented programming", "j2ee", "spring boot"]
+      hi: ["जावा"]
+  - id: "html_css"
+    name: {en: "HTML and CSS (web pages)", hi: "HTML और CSS (वेब पेज बनाना)"}
+    category: "digital"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["html", "css", "html5", "css3", "bootstrap", "responsive design", "tailwind"]
+      hi: ["एचटीएमएल"]
+  - id: "javascript_basics"
+    name: {en: "JavaScript basics", hi: "JavaScript की शुरुआत"}
+    category: "digital"
+    level: 2
+    prerequisites: ["html_css"]
+    onboarding: false
+    keywords:
+      en: ["javascript", "js", "es6", "dom manipulation", "jquery", "typescript"]
+      hi: ["जावास्क्रिप्ट"]
+  - id: "react_basics"
+    name: {en: "React front-end basics", hi: "React फ़्रंट-एंड की शुरुआत"}
+    category: "digital"
+    level: 3
+    prerequisites: ["javascript_basics"]
+    onboarding: false
+    keywords:
+      en: ["react", "reactjs", "react.js", "next.js", "redux", "frontend framework"]
+      hi: ["रिएक्ट"]
+  - id: "php_wordpress"
+    name: {en: "PHP and WordPress websites", hi: "PHP और WordPress वेबसाइट"}
+    category: "digital"
+    level: 2
+    prerequisites: ["html_css"]
+    onboarding: false
+    keywords:
+      en: ["php", "wordpress", "laravel", "codeigniter", "woocommerce", "elementor"]
+      hi: ["वर्डप्रेस"]
+  - id: "git_basics"
+    name: {en: "Git and GitHub basics", hi: "Git और GitHub की बुनियादी बातें"}
+    category: "digital"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["git", "github", "gitlab", "version control", "bitbucket"]
+      hi: ["गिट"]
+  - id: "manual_testing"
+    name: {en: "Manual software testing (test cases, bug reports)", hi: "मैनुअल सॉफ़्टवेयर टेस्टिंग (टेस्ट केस, बग रिपोर्ट)"}
+    category: "digital"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["manual testing", "test cases", "test case", "bug reporting", "stlc", "functional testing", "regression testing", "sdlc", "black box testing"]
+      hi: ["मैनुअल टेस्टिंग", "सॉफ्टवेयर टेस्टिंग"]
+  - id: "bug_tracking"
+    name: {en: "Bug tracking tools (Jira)", hi: "बग ट्रैकिंग टूल (Jira)"}
+    category: "digital"
+    level: 2
+    prerequisites: ["manual_testing"]
+    onboarding: false
+    keywords:
+      en: ["jira", "bugzilla", "bug tracking", "defect tracking", "defect life cycle", "mantis"]
+      hi: ["जीरा"]
+  - id: "automation_testing"
+    name: {en: "Test automation (Selenium)", hi: "टेस्ट ऑटोमेशन (Selenium)"}
+    category: "digital"
+    level: 3
+    prerequisites: ["manual_testing", "java_basics"]
+    onboarding: false
+    keywords:
+      en: ["selenium", "automation testing", "testng", "cypress", "appium", "test automation", "playwright"]
+      hi: ["ऑटोमेशन टेस्टिंग", "सेलेनियम"]
+  - id: "api_testing"
+    name: {en: "API testing (Postman)", hi: "API टेस्टिंग (Postman)"}
+    category: "digital"
+    level: 3
+    prerequisites: ["manual_testing"]
+    onboarding: false
+    keywords:
+      en: ["postman", "api testing", "rest api testing", "rest assured", "soapui"]
+      hi: ["एपीआई टेस्टिंग"]
+  - id: "hardware_basics"
+    name: {en: "Computer hardware (parts, assembling, printers)", hi: "कंप्यूटर हार्डवेयर (पुर्ज़े, असेंबल करना, प्रिंटर)"}
+    category: "digital"
+    level: 1
+    prerequisites: ["computer_basics"]
+    onboarding: true
+    keywords:
+      en: ["computer hardware", "hardware troubleshooting", "desktop assembly", "assembling computers", "printer installation", "hardware maintenance", "laptop repair"]
+      hi: ["हार्डवेयर", "कंप्यूटर रिपेयर", "कंप्यूटर हार्डवेयर"]
+  - id: "it_troubleshooting"
+    name: {en: "IT troubleshooting (Windows, software installation)", hi: "IT समस्या सुलझाना (Windows, सॉफ़्टवेयर इंस्टॉल)"}
+    category: "digital"
+    level: 2
+    prerequisites: ["hardware_basics"]
+    onboarding: false
+    keywords:
+      en: ["desktop support", "os installation", "windows installation", "software installation", "technical support", "l1 support", "computer troubleshooting", "system troubleshooting", "windows 10", "windows 11"]
+      hi: ["विंडोज इंस्टॉल", "सॉफ्टवेयर इंस्टॉल"]
+  - id: "networking_basics"
+    name: {en: "Computer networking basics (LAN, IP, router)", hi: "नेटवर्किंग की बुनियादी बातें (LAN, IP, राउटर)"}
+    category: "digital"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["computer networking", "network support", "network administration", "lan", "wan", "tcp/ip", "ip address", "router configuration", "network switches", "ccna", "lan cabling", "network troubleshooting"]
+      hi: ["नेटवर्किंग", "लैन"]
+  - id: "linux_basics"
+    name: {en: "Linux basics", hi: "Linux की बुनियादी बातें"}
+    category: "digital"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["linux", "ubuntu", "linux commands", "shell scripting", "red hat", "centos"]
+      hi: ["लिनक्स"]
+  - id: "cloud_basics"
+    name: {en: "Cloud basics (AWS / Azure)", hi: "क्लाउड की शुरुआत (AWS / Azure)"}
+    category: "digital"
+    level: 3
+    prerequisites: ["networking_basics"]
+    onboarding: false
+    keywords:
+      en: ["aws", "azure", "cloud computing", "gcp", "google cloud", "microsoft 365 admin"]
+      hi: ["क्लाउड"]
+  - id: "tally_prime"
+    name: {en: "Tally Prime (vouchers, ledgers, reports)", hi: "टैली प्राइम (वाउचर, लेजर, रिपोर्ट)"}
+    category: "digital"
+    level: 2
+    prerequisites: ["accounting_basics", "computer_basics"]
+    onboarding: true
+    keywords:
+      en: ["tally", "tally prime", "tallyprime", "tally erp", "tally erp 9", "busy accounting", "marg erp"]
+      hi: ["टैली", "टैली प्राइम"]
+  - id: "gst_basics"
+    name: {en: "GST basics (invoices, returns, e-way bill)", hi: "GST की बुनियादी बातें (बिल, रिटर्न, ई-वे बिल)"}
+    category: "domain"
+    level: 2
+    prerequisites: ["accounting_basics"]
+    onboarding: false
+    keywords:
+      en: ["gst", "gst return", "gstr", "gst filing", "e-way bill", "eway bill", "e-invoice", "gstr-1", "gstr-3b", "input tax credit"]
+      hi: ["जीएसटी", "जीएसटी रिटर्न"]
+  - id: "tds_payroll"
+    name: {en: "Payroll, PF/ESI and TDS basics", hi: "सैलरी, PF/ESI और TDS की बुनियादी बातें"}
+    category: "domain"
+    level: 3
+    prerequisites: ["accounting_basics", "excel_basic"]
+    onboarding: false
+    keywords:
+      en: ["payroll", "pf esi", "epf", "esic", "tds", "salary processing", "statutory compliance"]
+      hi: ["पीएफ", "ईएसआई", "सैलरी बनाना"]
+  - id: "crm_basics"
+    name: {en: "CRM and ticketing tools", hi: "CRM और टिकटिंग टूल"}
+    category: "digital"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["crm", "salesforce", "zoho crm", "leadsquared", "freshdesk", "zendesk", "ticketing tool", "hubspot crm"]
+      hi: ["सीआरएम"]
+  - id: "social_media_marketing"
+    name: {en: "Social media marketing (Instagram, Facebook, YouTube)", hi: "सोशल मीडिया मार्केटिंग (इंस्टाग्राम, फ़ेसबुक, यूट्यूब)"}
+    category: "digital"
+    level: 2
+    prerequisites: ["smartphone_internet"]
+    onboarding: true
+    keywords:
+      en: ["social media marketing", "smm", "instagram marketing", "facebook marketing", "social media management", "content calendar", "social media handling", "social media manager"]
+      hi: ["सोशल मीडिया मार्केटिंग", "सोशल मीडिया"]
+  - id: "digital_marketing_basics"
+    name: {en: "Digital marketing basics (online presence, email, analytics)", hi: "डिजिटल मार्केटिंग की शुरुआत"}
+    category: "digital"
+    level: 2
+    prerequisites: ["internet_email"]
+    onboarding: false
+    keywords:
+      en: ["digital marketing", "online marketing", "email marketing", "google analytics", "whatsapp marketing", "internet marketing"]
+      hi: ["डिजिटल मार्केटिंग", "ऑनलाइन मार्केटिंग"]
+  - id: "seo_basics"
+    name: {en: "SEO basics (search ranking)", hi: "SEO की बुनियादी बातें (गूगल में ऊपर लाना)"}
+    category: "digital"
+    level: 2
+    prerequisites: ["digital_marketing_basics"]
+    onboarding: false
+    keywords:
+      en: ["seo", "search engine optimization", "search engine optimisation", "on-page seo", "off-page seo", "keyword research", "backlinks", "local seo"]
+      hi: ["एसईओ"]
+  - id: "paid_ads"
+    name: {en: "Online ads (Google Ads, Meta Ads)", hi: "ऑनलाइन विज्ञापन (Google Ads, Meta Ads)"}
+    category: "digital"
+    level: 3
+    prerequisites: ["digital_marketing_basics"]
+    onboarding: false
+    keywords:
+      en: ["google ads", "facebook ads", "meta ads", "ppc", "sem", "performance marketing", "paid campaigns", "adwords"]
+      hi: ["गूगल ऐड्स", "फेसबुक ऐड्स"]
+  - id: "content_writing"
+    name: {en: "Content writing (English/Hindi)", hi: "कंटेंट राइटिंग (अंग्रेज़ी/हिंदी)"}
+    category: "digital"
+    level: 2
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["content writing", "copywriting", "blog writing", "content writer", "script writing", "article writing"]
+      hi: ["कंटेंट राइटिंग", "हिंदी कंटेंट", "लेख लिखना"]
+  - id: "canva_design"
+    name: {en: "Designing posts and posters in Canva", hi: "Canva में पोस्ट और पोस्टर बनाना"}
+    category: "digital"
+    level: 1
+    prerequisites: ["smartphone_internet"]
+    onboarding: true
+    keywords:
+      en: ["canva", "poster design", "social media creatives", "creatives design", "flyer design", "thumbnail design"]
+      hi: ["कैनवा", "पोस्टर बनाना"]
+  - id: "graphic_design"
+    name: {en: "Graphic design (Photoshop, CorelDRAW, Illustrator)", hi: "ग्राफ़िक डिज़ाइन (Photoshop, CorelDRAW, Illustrator)"}
+    category: "digital"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["photoshop", "adobe photoshop", "illustrator", "coreldraw", "corel draw", "graphic design", "logo design", "gimp", "inkscape", "figma"]
+      hi: ["फोटोशॉप", "कोरल ड्रॉ", "ग्राफिक डिजाइन"]
+  - id: "dtp_publishing"
+    name: {en: "DTP and print design (flex, visiting cards)", hi: "DTP और प्रिंट डिज़ाइन (फ़्लेक्स, विज़िटिंग कार्ड)"}
+    category: "digital"
+    level: 2
+    prerequisites: ["typing_hindi", "graphic_design"]
+    onboarding: false
+    keywords:
+      en: ["dtp", "desktop publishing", "pagemaker", "indesign", "flex printing", "dtp operator", "visiting card design"]
+      hi: ["डीटीपी", "फ्लेक्स डिजाइन"]
+  - id: "video_editing"
+    name: {en: "Video editing (reels, YouTube)", hi: "वीडियो एडिटिंग (रील्स, यूट्यूब)"}
+    category: "digital"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: true
+    keywords:
+      en: ["video editing", "premiere pro", "final cut", "davinci resolve", "capcut", "filmora", "reels editing", "video editor"]
+      hi: ["वीडियो एडिटिंग", "रील एडिटिंग"]
+  - id: "motion_graphics"
+    name: {en: "Motion graphics (After Effects)", hi: "मोशन ग्राफ़िक्स (After Effects)"}
+    category: "digital"
+    level: 3
+    prerequisites: ["video_editing", "graphic_design"]
+    onboarding: false
+    keywords:
+      en: ["after effects", "motion graphics", "animation", "2d animation", "kinetic typography"]
+      hi: ["मोशन ग्राफिक्स", "एनीमेशन"]
+  - id: "ecommerce_catalog"
+    name: {en: "E-commerce listing and seller-panel work", hi: "ई-कॉमर्स लिस्टिंग और सेलर पैनल का काम"}
+    category: "digital"
+    level: 2
+    prerequisites: ["excel_basic", "internet_email"]
+    onboarding: false
+    keywords:
+      en: ["catalog management", "catalogue management", "product listing", "amazon seller central", "flipkart seller", "meesho", "seller panel", "marketplace management"]
+      hi: ["प्रोडक्ट लिस्टिंग", "सेलर पैनल"]
+  - id: "autocad"
+    name: {en: "AutoCAD drafting", hi: "AutoCAD ड्राफ़्टिंग"}
+    category: "digital"
+    level: 2
+    prerequisites: ["computer_basics", "engineering_drawing"]
+    onboarding: false
+    keywords:
+      en: ["autocad", "auto cad", "cad drafting", "2d drafting", "draughtsman", "draftsman", "revit"]
+      hi: ["ऑटोकैड", "ड्राफ्टमैन"]
+  - id: "sales_talk"
+    name: {en: "Selling and sales conversations", hi: "सामान/सेवा बेचना — सेल्स की बातचीत"}
+    category: "domain"
+    level: 1
+    prerequisites: ["workplace_communication"]
+    onboarding: true
+    keywords:
+      en: ["sales", "selling skills", "sales target", "target achievement", "product demonstration", "closing sales", "b2c sales", "b2b sales"]
+      hi: ["सेल्स", "बिक्री", "टारगेट"]
+  - id: "lead_generation"
+    name: {en: "Finding and following up leads", hi: "नए ग्राहक (लीड) ढूँढना और फ़ॉलो-अप"}
+    category: "domain"
+    level: 2
+    prerequisites: ["sales_talk"]
+    onboarding: false
+    keywords:
+      en: ["lead generation", "lead follow up", "prospecting", "cold calling", "lead conversion", "client acquisition"]
+      hi: ["लीड", "फॉलो अप"]
+  - id: "telecalling"
+    name: {en: "Tele-calling (inbound / outbound calls)", hi: "टेलीकॉलिंग (कॉल करना और सुनना)"}
+    category: "domain"
+    level: 1
+    prerequisites: ["workplace_communication"]
+    onboarding: true
+    keywords:
+      en: ["telecalling", "tele calling", "telecaller", "outbound calls", "inbound calls", "calling process", "voice process"]
+      hi: ["टेलीकॉलिंग", "टेली कॉलिंग", "कॉलिंग का काम"]
+  - id: "retail_store_ops"
+    name: {en: "Store operations and visual merchandising", hi: "दुकान/स्टोर चलाना और सामान सजाना"}
+    category: "domain"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["visual merchandising", "merchandising", "shelf arrangement", "store operations", "stock replenishment", "planogram", "store display"]
+      hi: ["सामान सजाना", "स्टोर का काम"]
+  - id: "pos_billing"
+    name: {en: "Billing counter and POS software", hi: "बिलिंग काउंटर और POS सॉफ़्टवेयर"}
+    category: "domain"
+    level: 1
+    prerequisites: ["basic_maths", "computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["billing counter", "pos", "point of sale", "billing software", "retail billing", "billing executive", "pos machine", "barcode scanner"]
+      hi: ["बिलिंग", "बिल बनाना"]
+  - id: "cash_handling"
+    name: {en: "Handling cash accurately", hi: "कैश (नकद) सही तरीके से संभालना"}
+    category: "domain"
+    level: 1
+    prerequisites: ["basic_maths"]
+    onboarding: true
+    keywords:
+      en: ["cash handling", "cash counting", "cash management", "cashier", "cash collection", "petty cash"]
+      hi: ["कैश संभालना", "कैश हैंडलिंग", "नकद"]
+  - id: "inventory_management"
+    name: {en: "Stock and inventory management", hi: "स्टॉक और इन्वेंटरी संभालना"}
+    category: "domain"
+    level: 2
+    prerequisites: ["basic_maths", "excel_basic"]
+    onboarding: false
+    keywords:
+      en: ["inventory", "inventory management", "stock management", "stock keeping", "stock register", "grn", "inventory control", "stock audit"]
+      hi: ["स्टॉक", "इन्वेंटरी", "माल का हिसाब"]
+  - id: "accounting_basics"
+    name: {en: "Accounting and bookkeeping basics", hi: "हिसाब-किताब (अकाउंटिंग) की बुनियादी बातें"}
+    category: "domain"
+    level: 1
+    prerequisites: ["basic_maths"]
+    onboarding: true
+    keywords:
+      en: ["bookkeeping", "book keeping", "accounting", "journal entries", "ledger", "balance sheet", "bank reconciliation", "accounts payable"]
+      hi: ["हिसाब किताब", "बहीखाता", "लेखा", "अकाउंटिंग"]
+  - id: "banking_operations"
+    name: {en: "Banking operations and KYC", hi: "बैंकिंग काम और KYC"}
+    category: "domain"
+    level: 2
+    prerequisites: ["basic_maths"]
+    onboarding: false
+    keywords:
+      en: ["kyc", "account opening", "banking operations", "cheque clearing", "neft", "rtgs", "aeps", "business correspondent", "banking products"]
+      hi: ["खाता खोलना", "केवाईसी", "बैंकिंग"]
+  - id: "insurance_basics"
+    name: {en: "Insurance products and selling", hi: "बीमा (इंश्योरेंस) प्रोडक्ट और बिक्री"}
+    category: "domain"
+    level: 2
+    prerequisites: ["sales_talk"]
+    onboarding: false
+    keywords:
+      en: ["insurance sales", "life insurance", "general insurance", "health insurance", "irdai", "irda", "insurance advisor", "insurance agent", "posp"]
+      hi: ["बीमा", "इंश्योरेंस", "बीमा एजेंट"]
+  - id: "mutual_fund_basics"
+    name: {en: "Mutual funds and investment products", hi: "म्यूचुअल फंड और निवेश के प्रोडक्ट"}
+    category: "domain"
+    level: 2
+    prerequisites: ["basic_maths"]
+    onboarding: false
+    keywords:
+      en: ["mutual fund", "mutual funds", "nism", "sip investment", "amfi", "investment products", "demat"]
+      hi: ["म्यूचुअल फंड", "निवेश"]
+  - id: "loan_products"
+    name: {en: "Loan and credit products (incl. microfinance)", hi: "लोन और क्रेडिट प्रोडक्ट (माइक्रोफ़ाइनेंस सहित)"}
+    category: "domain"
+    level: 2
+    prerequisites: ["basic_maths"]
+    onboarding: false
+    keywords:
+      en: ["personal loan", "home loan", "business loan", "gold loan", "credit card sales", "microfinance", "loan sourcing", "two wheeler loan", "loan collection", "debt collection"]
+      hi: ["लोन", "ऋण", "माइक्रोफाइनेंस"]
+  - id: "warehouse_ops"
+    name: {en: "Warehouse work (picking, packing, dispatch)", hi: "गोदाम का काम (पिकिंग, पैकिंग, डिस्पैच)"}
+    category: "domain"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["warehouse", "picking", "packing", "picker", "packer", "loading unloading", "dispatch", "sorting", "wms", "order fulfillment"]
+      hi: ["वेयरहाउस", "गोदाम", "पैकिंग", "लोडिंग अनलोडिंग"]
+  - id: "forklift_safety"
+    name: {en: "Forklift / pallet truck operation and safety", hi: "फोर्कलिफ्ट / पैलेट ट्रक चलाना और सुरक्षा"}
+    category: "trade"
+    level: 2
+    prerequisites: ["warehouse_ops", "workplace_safety"]
+    onboarding: false
+    keywords:
+      en: ["forklift", "reach truck", "forklift operator", "pallet jack", "hand pallet truck", "stacker", "material handling equipment"]
+      hi: ["फोर्कलिफ्ट", "पैलेट ट्रक"]
+  - id: "delivery_ops"
+    name: {en: "Last-mile delivery (COD, app, proof of delivery)", hi: "लास्ट-माइल डिलीवरी (COD, ऐप, डिलीवरी प्रूफ़)"}
+    category: "domain"
+    level: 1
+    prerequisites: ["smartphone_internet"]
+    onboarding: false
+    keywords:
+      en: ["last mile delivery", "parcel delivery", "cod collection", "delivery boy", "delivery executive", "food delivery", "shipment delivery", "pickup and delivery"]
+      hi: ["डिलीवरी", "पार्सल", "डिलीवरी बॉय"]
+  - id: "supply_chain_basics"
+    name: {en: "Supply chain and purchase basics", hi: "सप्लाई चेन और ख़रीद की बुनियादी बातें"}
+    category: "domain"
+    level: 2
+    prerequisites: ["inventory_management"]
+    onboarding: false
+    keywords:
+      en: ["supply chain", "logistics coordination", "procurement", "vendor management", "purchase order", "logistics management", "shipment tracking"]
+      hi: ["सप्लाई चेन", "खरीद"]
+  - id: "first_aid"
+    name: {en: "First aid and CPR", hi: "प्राथमिक चिकित्सा (फ़र्स्ट एड) और CPR"}
+    category: "domain"
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["first aid", "cpr", "basic life support", "bls", "first-aid"]
+      hi: ["प्राथमिक चिकित्सा", "फर्स्ट एड"]
+  - id: "patient_care"
+    name: {en: "Basic patient care (bed, hygiene, vitals)", hi: "मरीज़ की बुनियादी देखभाल (बिस्तर, सफ़ाई, BP-पल्स)"}
+    category: "domain"
+    level: 2
+    prerequisites: ["first_aid"]
+    onboarding: false
+    keywords:
+      en: ["patient care", "bedside care", "patient handling", "vital signs", "ward assistant", "bed making", "patient hygiene", "general duty assistant"]
+      hi: ["मरीज की देखभाल", "वार्ड बॉय", "वार्ड आया"]
+  - id: "infection_control"
+    name: {en: "Infection control and biomedical waste", hi: "संक्रमण से बचाव और बायोमेडिकल कचरा"}
+    category: "domain"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["infection control", "biomedical waste", "sterilization", "sterilisation", "hand hygiene", "bmw management", "infection prevention"]
+      hi: ["संक्रमण नियंत्रण", "बायोमेडिकल वेस्ट"]
+  - id: "elderly_care"
+    name: {en: "Home care for elderly and bedridden people", hi: "बुज़ुर्गों और बीमार लोगों की घर पर देखभाल"}
+    category: "domain"
+    level: 2
+    prerequisites: ["patient_care"]
+    onboarding: false
+    keywords:
+      en: ["elderly care", "geriatric care", "home care", "caregiver", "home nursing attendant", "patient attendant", "home health aide"]
+      hi: ["बुजुर्गों की देखभाल", "केयरटेकर", "अटेंडेंट"]
+  - id: "phlebotomy"
+    name: {en: "Blood sample collection (phlebotomy)", hi: "खून का सैंपल लेना (फ़्लेबोटॉमी)"}
+    category: "domain"
+    level: 2
+    prerequisites: ["infection_control"]
+    onboarding: false
+    keywords:
+      en: ["phlebotomy", "blood collection", "sample collection", "venipuncture", "phlebotomist", "home sample collection"]
+      hi: ["ब्लड सैंपल", "सैंपल कलेक्शन", "खून की जांच का सैंपल"]
+  - id: "lab_basics"
+    name: {en: "Medical lab basics (sample handling, equipment)", hi: "मेडिकल लैब की बुनियादी बातें (सैंपल, उपकरण)"}
+    category: "domain"
+    level: 2
+    prerequisites: ["infection_control"]
+    onboarding: false
+    keywords:
+      en: ["lab assistant", "sample handling", "pathology lab", "specimen handling", "lab equipment", "diagnostic lab", "laboratory assistant"]
+      hi: ["लैब असिस्टेंट", "पैथोलॉजी"]
+  - id: "pharmacy_dispensing"
+    name: {en: "Medicine store work (storage, billing, names)", hi: "मेडिकल स्टोर का काम (दवा रखना, बिल, नाम)"}
+    category: "domain"
+    level: 2
+    prerequisites: ["basic_maths"]
+    onboarding: false
+    keywords:
+      en: ["medicine dispensing", "pharmacy billing", "medical store", "drug storage", "chemist shop", "pharmacy assistant", "medicine knowledge"]
+      hi: ["मेडिकल स्टोर", "दवा की दुकान", "दवाइयों की जानकारी"]
+  - id: "medical_terminology"
+    name: {en: "Medical terms and basic anatomy", hi: "मेडिकल शब्द और शरीर-रचना की बुनियादी बातें"}
+    category: "domain"
+    level: 2
+    prerequisites: ["english_basic"]
+    onboarding: false
+    keywords:
+      en: ["medical terminology", "anatomy", "physiology", "medical terms", "human anatomy"]
+      hi: ["मेडिकल शब्दावली", "शरीर रचना"]
+  - id: "medical_coding"
+    name: {en: "Medical coding and billing (ICD-10, CPT)", hi: "मेडिकल कोडिंग और बिलिंग (ICD-10, CPT)"}
+    category: "domain"
+    level: 3
+    prerequisites: ["medical_terminology", "english_writing"]
+    onboarding: false
+    keywords:
+      en: ["medical coding", "icd-10", "icd 10", "cpt coding", "medical billing", "rcm", "ar calling", "denial management", "cpc certified"]
+      hi: ["मेडिकल कोडिंग"]
+  - id: "nutrition_basics"
+    name: {en: "Nutrition and healthy food basics", hi: "पोषण और सेहतमंद खाने की बुनियादी बातें"}
+    category: "domain"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["nutrition", "diet planning", "healthy eating", "nutrition counselling", "mother and child nutrition"]
+      hi: ["पोषण", "पौष्टिक आहार"]
+  - id: "teaching_kids"
+    name: {en: "Teaching children", hi: "बच्चों को पढ़ाना"}
+    category: "domain"
+    level: 1
+    prerequisites: ["workplace_communication"]
+    onboarding: true
+    keywords:
+      en: ["teaching", "teaching children", "classroom teaching", "teaching skills", "pedagogy", "student engagement"]
+      hi: ["पढ़ाना", "बच्चों को पढ़ाना", "शिक्षण"]
+  - id: "child_development"
+    name: {en: "Child development and psychology", hi: "बाल विकास और मनोविज्ञान"}
+    category: "domain"
+    level: 2
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["child development", "child psychology", "cdp", "child care", "developmental psychology"]
+      hi: ["बाल विकास", "बाल मनोविज्ञान"]
+  - id: "ecce_methods"
+    name: {en: "Pre-school / early childhood teaching (play-way)", hi: "प्री-स्कूल / छोटे बच्चों को खेल-खेल में पढ़ाना"}
+    category: "domain"
+    level: 2
+    prerequisites: ["child_development"]
+    onboarding: false
+    keywords:
+      en: ["early childhood", "preschool", "pre-school", "nursery teacher", "montessori", "play way", "play school", "ecce", "kindergarten"]
+      hi: ["नर्सरी", "प्ले स्कूल", "आंगनवाड़ी", "आंगनबाड़ी"]
+  - id: "lesson_planning"
+    name: {en: "Lesson planning and classroom management", hi: "पाठ योजना और कक्षा संभालना"}
+    category: "domain"
+    level: 2
+    prerequisites: ["teaching_kids"]
+    onboarding: false
+    keywords:
+      en: ["lesson plan", "lesson planning", "classroom management", "activity based learning", "curriculum planning", "worksheet preparation"]
+      hi: ["पाठ योजना", "कक्षा प्रबंधन"]
+  - id: "subject_tutoring"
+    name: {en: "Tutoring school subjects (tuition)", hi: "स्कूल के विषयों की ट्यूशन पढ़ाना"}
+    category: "domain"
+    level: 1
+    prerequisites: ["teaching_kids"]
+    onboarding: true
+    keywords:
+      en: ["tuition", "home tutor", "tutoring", "home tuition", "doubt solving", "coaching classes", "private tutor"]
+      hi: ["ट्यूशन", "होम ट्यूटर", "कोचिंग"]
+  - id: "digital_teaching"
+    name: {en: "Teaching online / with smart classes", hi: "ऑनलाइन और स्मार्ट क्लास में पढ़ाना"}
+    category: "domain"
+    level: 2
+    prerequisites: ["teaching_kids", "smartphone_internet"]
+    onboarding: false
+    keywords:
+      en: ["online teaching", "smart class", "google classroom", "online classes", "zoom classes", "edtech"]
+      hi: ["ऑनलाइन पढ़ाना", "स्मार्ट क्लास"]
+  - id: "hotel_front_office"
+    name: {en: "Hotel front office (check-in, reservations)", hi: "होटल फ़्रंट ऑफ़िस (चेक-इन, बुकिंग)"}
+    category: "domain"
+    level: 2
+    prerequisites: ["customer_handling"]
+    onboarding: false
+    keywords:
+      en: ["hotel front office", "guest relations", "check in", "check out", "hotel reception", "reservations", "opera pms", "front office associate"]
+      hi: ["होटल रिसेप्शन", "चेक इन"]
+  - id: "food_beverage_service"
+    name: {en: "Food and beverage service (waiter / steward)", hi: "खाना परोसना (वेटर / स्टीवर्ड)"}
+    category: "domain"
+    level: 1
+    prerequisites: ["customer_handling"]
+    onboarding: false
+    keywords:
+      en: ["f&b service", "food and beverage service", "waiter", "steward", "table service", "banquet", "order taking", "room service"]
+      hi: ["वेटर", "सर्विस स्टाफ", "खाना परोसना"]
+  - id: "food_production"
+    name: {en: "Cooking and kitchen work", hi: "खाना बनाना और रसोई का काम"}
+    category: "trade"
+    level: 1
+    prerequisites: ["food_safety"]
+    onboarding: true
+    keywords:
+      en: ["commis", "cooking", "food production", "kitchen helper", "indian cuisine", "tandoor", "continental cuisine", "chef", "bakery", "cook"]
+      hi: ["कुक", "खाना बनाना", "रसोइया", "हलवाई", "तंदूर"]
+  - id: "food_safety"
+    name: {en: "Food safety and hygiene (FSSAI)", hi: "खाने की सुरक्षा और साफ़-सफ़ाई (FSSAI)"}
+    category: "domain"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["fssai", "food safety", "haccp", "fostac", "food hygiene", "kitchen hygiene"]
+      hi: ["खाद्य सुरक्षा", "एफएसएसएआई"]
+  - id: "housekeeping"
+    name: {en: "Housekeeping and cleaning", hi: "हाउसकीपिंग और सफ़ाई"}
+    category: "domain"
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["housekeeping", "room attendant", "cleaning staff", "office cleaning", "laundry", "facility management", "janitorial", "house keeping"]
+      hi: ["हाउसकीपिंग", "सफाई", "साफ सफाई"]
+  - id: "tourism_guiding"
+    name: {en: "Tourism, guiding and travel desk", hi: "पर्यटन, गाइड और ट्रैवल डेस्क"}
+    category: "domain"
+    level: 2
+    prerequisites: ["customer_handling"]
+    onboarding: false
+    keywords:
+      en: ["tour guide", "tourist guide", "travel desk", "ticketing", "tour operations", "itinerary", "travel agent", "heritage walk"]
+      hi: ["टूर गाइड", "पर्यटन", "टिकट बुकिंग"]
+  - id: "electrical_wiring"
+    name: {en: "House and building electrical wiring", hi: "घर और बिल्डिंग की बिजली वायरिंग"}
+    category: "trade"
+    level: 1
+    prerequisites: ["electrical_safety"]
+    onboarding: true
+    keywords:
+      en: ["house wiring", "electrical wiring", "electrician", "panel wiring", "mcb", "db wiring", "conduit wiring", "wireman"]
+      hi: ["वायरिंग", "बिजली का काम", "इलेक्ट्रीशियन", "बिजली मिस्त्री"]
+  - id: "electrical_safety"
+    name: {en: "Electrical safety and earthing", hi: "बिजली की सुरक्षा और अर्थिंग"}
+    category: "trade"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["electrical safety", "earthing", "lockout tagout", "loto", "shock safety", "insulation testing"]
+      hi: ["अर्थिंग", "बिजली सुरक्षा"]
+  - id: "motor_industrial_electrical"
+    name: {en: "Motors, starters and industrial electrical work", hi: "मोटर, स्टार्टर और फ़ैक्टरी का बिजली काम"}
+    category: "trade"
+    level: 2
+    prerequisites: ["electrical_wiring"]
+    onboarding: false
+    keywords:
+      en: ["motor winding", "rewinding", "motor control", "dol starter", "star delta", "industrial electrician", "transformer maintenance"]
+      hi: ["मोटर वाइंडिंग", "मोटर रिवाइंडिंग", "स्टार्टर"]
+  - id: "plc_basics"
+    name: {en: "PLC and industrial automation basics", hi: "PLC और इंडस्ट्रियल ऑटोमेशन की शुरुआत"}
+    category: "trade"
+    level: 3
+    prerequisites: ["motor_industrial_electrical"]
+    onboarding: false
+    keywords:
+      en: ["plc", "scada", "hmi", "industrial automation", "plc programming", "vfd"]
+      hi: ["पीएलसी"]
+  - id: "solar_installation"
+    name: {en: "Solar PV installation and maintenance", hi: "सोलर पैनल लगाना और रखरखाव"}
+    category: "trade"
+    level: 2
+    prerequisites: ["electrical_wiring"]
+    onboarding: false
+    keywords:
+      en: ["solar pv", "solar installation", "solar panel", "rooftop solar", "solar inverter", "suryamitra", "solar technician", "solar plant"]
+      hi: ["सोलर", "सोलर पैनल", "सोलर प्लांट"]
+  - id: "electronics_basics"
+    name: {en: "Electronics basics (components, multimeter)", hi: "इलेक्ट्रॉनिक्स की बुनियादी बातें (पुर्ज़े, मल्टीमीटर)"}
+    category: "trade"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["electronics", "electronic components", "multimeter", "circuit diagram", "resistor", "capacitor", "electronics basics"]
+      hi: ["इलेक्ट्रॉनिक्स", "मल्टीमीटर"]
+  - id: "electronics_repair"
+    name: {en: "Electronics repair and soldering", hi: "इलेक्ट्रॉनिक सामान की मरम्मत और सोल्डरिंग"}
+    category: "trade"
+    level: 2
+    prerequisites: ["electronics_basics"]
+    onboarding: false
+    keywords:
+      en: ["electronics repair", "pcb repair", "soldering", "smd rework", "led tv repair", "tv repair", "circuit board repair", "chip level"]
+      hi: ["इलेक्ट्रॉनिक रिपेयर", "सोल्डरिंग", "टीवी रिपेयर"]
+  - id: "ac_refrigeration"
+    name: {en: "AC and refrigerator repair", hi: "AC और फ़्रिज की मरम्मत"}
+    category: "trade"
+    level: 2
+    prerequisites: ["electrical_wiring"]
+    onboarding: false
+    keywords:
+      en: ["ac repair", "ac technician", "hvac", "refrigeration", "split ac", "gas charging", "fridge repair", "ac installation", "chiller"]
+      hi: ["एसी मैकेनिक", "एसी रिपेयर", "फ्रिज रिपेयर", "एसी फिटिंग"]
+  - id: "home_appliance_repair"
+    name: {en: "Home appliance repair (washing machine, RO, mixer)", hi: "घरेलू उपकरण की मरम्मत (वॉशिंग मशीन, RO, मिक्सर)"}
+    category: "trade"
+    level: 2
+    prerequisites: ["electrical_wiring", "electronics_basics"]
+    onboarding: false
+    keywords:
+      en: ["washing machine repair", "ro repair", "ro technician", "microwave repair", "geyser repair", "appliance repair", "mixer grinder repair"]
+      hi: ["वॉशिंग मशीन रिपेयर", "आरओ रिपेयर", "आरओ मैकेनिक"]
+  - id: "cctv_installation"
+    name: {en: "CCTV installation (DVR/NVR, IP cameras)", hi: "CCTV कैमरा लगाना (DVR/NVR, IP कैमरा)"}
+    category: "trade"
+    level: 2
+    prerequisites: ["electronics_basics", "networking_basics"]
+    onboarding: false
+    keywords:
+      en: ["cctv", "cctv installation", "dvr", "nvr", "ip camera", "surveillance camera", "cctv technician", "access control system"]
+      hi: ["सीसीटीवी", "कैमरा फिटिंग"]
+  - id: "workplace_safety"
+    name: {en: "Factory and site safety (PPE, fire)", hi: "फ़ैक्टरी/साइट पर सुरक्षा (PPE, आग)"}
+    category: "trade"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["ppe", "ehs", "safety norms", "workplace safety", "safety procedures", "hse", "safety shoes", "work at height"]
+      hi: ["सुरक्षा नियम", "सेफ्टी"]
+  - id: "fire_safety"
+    name: {en: "Fire safety and emergency response", hi: "आग से बचाव और आपात स्थिति में क्या करें"}
+    category: "trade"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["fire safety", "fire fighting", "fire extinguisher", "evacuation", "fire drill", "emergency response"]
+      hi: ["आग बुझाना", "फायर सेफ्टी"]
+  - id: "engineering_drawing"
+    name: {en: "Reading engineering drawings", hi: "इंजीनियरिंग ड्राइंग पढ़ना"}
+    category: "trade"
+    level: 1
+    prerequisites: ["basic_maths"]
+    onboarding: false
+    keywords:
+      en: ["engineering drawing", "blueprint reading", "drawing reading", "technical drawing", "gd&t", "machine drawing"]
+      hi: ["ड्राइंग पढ़ना", "इंजीनियरिंग ड्राइंग"]
+  - id: "measuring_instruments"
+    name: {en: "Measuring instruments (vernier, micrometer)", hi: "नापने के औज़ार (वर्नियर, माइक्रोमीटर)"}
+    category: "trade"
+    level: 1
+    prerequisites: ["basic_maths"]
+    onboarding: false
+    keywords:
+      en: ["vernier caliper", "vernier", "micrometer", "measuring instruments", "height gauge", "dial gauge", "bore gauge"]
+      hi: ["वर्नियर", "माइक्रोमीटर"]
+  - id: "fitting_benchwork"
+    name: {en: "Fitting and bench work", hi: "फ़िटिंग और बेंच का काम"}
+    category: "trade"
+    level: 1
+    prerequisites: ["measuring_instruments"]
+    onboarding: false
+    keywords:
+      en: ["fitter", "fitting", "bench work", "marking and filing", "drilling", "tapping", "assembly fitting", "maintenance fitter"]
+      hi: ["फिटर", "फिटिंग"]
+  - id: "machining"
+    name: {en: "Lathe, milling and grinding", hi: "लेथ (खराद), मिलिंग और ग्राइंडिंग"}
+    category: "trade"
+    level: 2
+    prerequisites: ["measuring_instruments", "engineering_drawing"]
+    onboarding: false
+    keywords:
+      en: ["lathe", "milling", "turning", "lathe machine", "grinding", "conventional machining", "turner", "machinist"]
+      hi: ["लेथ", "खराद", "टर्नर", "मिलिंग"]
+  - id: "cnc_operation"
+    name: {en: "CNC / VMC machine operation", hi: "CNC / VMC मशीन चलाना"}
+    category: "trade"
+    level: 2
+    prerequisites: ["machining"]
+    onboarding: false
+    keywords:
+      en: ["cnc", "cnc operator", "vmc", "vmc operator", "cnc turning", "cnc machine", "fanuc", "siemens controller", "hmc"]
+      hi: ["सीएनसी", "सीएनसी ऑपरेटर", "वीएमसी"]
+  - id: "cnc_programming"
+    name: {en: "CNC programming (G-code)", hi: "CNC प्रोग्रामिंग (G-code)"}
+    category: "trade"
+    level: 3
+    prerequisites: ["cnc_operation"]
+    onboarding: false
+    keywords:
+      en: ["cnc programming", "g code", "g-code", "cam programming", "mastercam", "cnc programmer"]
+      hi: ["सीएनसी प्रोग्रामिंग"]
+  - id: "welding"
+    name: {en: "Welding (arc, MIG, TIG, gas)", hi: "वेल्डिंग (आर्क, MIG, TIG, गैस)"}
+    category: "trade"
+    level: 1
+    prerequisites: ["workplace_safety"]
+    onboarding: false
+    keywords:
+      en: ["welding", "welder", "arc welding", "mig welding", "tig welding", "gas welding", "smaw", "fabrication", "co2 welding"]
+      hi: ["वेल्डिंग", "वेल्डर", "फैब्रिकेशन"]
+  - id: "quality_inspection"
+    name: {en: "Quality inspection and QC checks", hi: "क्वालिटी जाँच (QC)"}
+    category: "trade"
+    level: 2
+    prerequisites: ["measuring_instruments", "engineering_drawing"]
+    onboarding: false
+    keywords:
+      en: ["quality inspection", "quality control", "qc inspector", "quality inspector", "7 qc tools", "spc", "inspection report", "ppap"]
+      hi: ["क्वालिटी चेक", "क्वालिटी कंट्रोल"]
+  - id: "lean_5s"
+    name: {en: "5S, kaizen and lean basics", hi: "5S, काइज़ेन और लीन की बुनियादी बातें"}
+    category: "trade"
+    level: 2
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["5s", "kaizen", "lean manufacturing", "poka yoke", "six sigma", "tpm"]
+      hi: ["5एस", "काइज़ेन"]
+  - id: "machine_operation"
+    name: {en: "Production machine operation (assembly line, press)", hi: "प्रोडक्शन मशीन चलाना (असेंबली लाइन, प्रेस)"}
+    category: "trade"
+    level: 1
+    prerequisites: ["workplace_safety"]
+    onboarding: false
+    keywords:
+      en: ["machine operator", "production operator", "press operator", "injection moulding", "assembly line", "packing machine", "production line"]
+      hi: ["मशीन ऑपरेटर", "प्रोडक्शन"]
+  - id: "two_wheeler_service"
+    name: {en: "Two-wheeler servicing and repair", hi: "बाइक/स्कूटर की सर्विस और मरम्मत"}
+    category: "trade"
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["two wheeler mechanic", "bike mechanic", "two wheeler service", "bike repair", "scooter service", "two wheeler technician", "motorcycle mechanic"]
+      hi: ["बाइक मैकेनिक", "टू व्हीलर मैकेनिक", "मोटरसाइकिल मिस्त्री"]
+  - id: "four_wheeler_service"
+    name: {en: "Car servicing and repair", hi: "कार की सर्विस और मरम्मत"}
+    category: "trade"
+    level: 2
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["car mechanic", "four wheeler mechanic", "automobile technician", "car service", "periodic maintenance", "automobile mechanic", "service advisor"]
+      hi: ["कार मैकेनिक", "मोटर मैकेनिक", "गाड़ी मिस्त्री"]
+  - id: "auto_electrical"
+    name: {en: "Vehicle electrical systems", hi: "गाड़ी की बिजली (ऑटो इलेक्ट्रिकल)"}
+    category: "trade"
+    level: 2
+    prerequisites: ["electronics_basics"]
+    onboarding: false
+    keywords:
+      en: ["auto electrician", "vehicle wiring", "automobile electrical", "auto electrical", "vehicle diagnostics", "obd scanner"]
+      hi: ["ऑटो इलेक्ट्रीशियन", "गाड़ी की वायरिंग"]
+  - id: "ev_basics"
+    name: {en: "Electric vehicle and battery basics", hi: "इलेक्ट्रिक वाहन (EV) और बैटरी की बुनियादी बातें"}
+    category: "trade"
+    level: 2
+    prerequisites: ["electronics_basics"]
+    onboarding: false
+    keywords:
+      en: ["electric vehicle", "ev technician", "battery management system", "bms", "ev charging", "e-rickshaw", "lithium battery", "ev service"]
+      hi: ["इलेक्ट्रिक वाहन", "ई-रिक्शा", "ईवी", "बैटरी"]
+  - id: "plumbing"
+    name: {en: "Plumbing and pipe fitting", hi: "प्लंबिंग और पाइप फ़िटिंग"}
+    category: "trade"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["plumber", "plumbing", "pipe fitting", "cpvc", "upvc", "sanitary fitting", "bathroom fitting", "water line"]
+      hi: ["प्लंबर", "पाइप फिटिंग", "नल फिटिंग"]
+  - id: "construction_basics"
+    name: {en: "Construction trades (masonry, bar-bending, shuttering)", hi: "निर्माण का काम (चिनाई, सरिया, सेंटरिंग)"}
+    category: "trade"
+    level: 1
+    prerequisites: ["workplace_safety"]
+    onboarding: false
+    keywords:
+      en: ["masonry", "bar bending", "shuttering", "formwork", "brick work", "mason", "steel fixing", "scaffolding"]
+      hi: ["राजमिस्त्री", "सरिया", "सेंटरिंग", "चिनाई"]
+  - id: "site_supervision"
+    name: {en: "Construction site supervision", hi: "कंस्ट्रक्शन साइट की देखरेख"}
+    category: "trade"
+    level: 3
+    prerequisites: ["construction_basics", "engineering_drawing"]
+    onboarding: false
+    keywords:
+      en: ["site supervisor", "site engineer", "construction supervision", "site execution", "labour management", "civil supervisor"]
+      hi: ["साइट सुपरवाइजर", "साइट इंजीनियर"]
+  - id: "quantity_estimation"
+    name: {en: "Estimation and quantity surveying (BOQ)", hi: "अनुमान और मात्रा निकालना (BOQ)"}
+    category: "trade"
+    level: 3
+    prerequisites: ["engineering_drawing", "excel_basic"]
+    onboarding: false
+    keywords:
+      en: ["estimation", "costing", "boq", "bar bending schedule", "quantity surveying", "rate analysis", "billing engineer"]
+      hi: ["एस्टीमेट", "नाप जोख"]
+  - id: "mobile_repair"
+    name: {en: "Mobile phone hardware repair", hi: "मोबाइल फ़ोन हार्डवेयर रिपेयर"}
+    category: "trade"
+    level: 2
+    prerequisites: ["electronics_basics"]
+    onboarding: true
+    keywords:
+      en: ["mobile repair", "mobile repairing", "smartphone repair", "screen replacement", "mobile technician", "mobile phone repair", "handset repair"]
+      hi: ["मोबाइल रिपेयरिंग", "मोबाइल रिपेयर", "मोबाइल मैकेनिक"]
+  - id: "mobile_software"
+    name: {en: "Mobile software repair (flashing, updates)", hi: "मोबाइल सॉफ़्टवेयर रिपेयर (फ़्लैशिंग, अपडेट)"}
+    category: "trade"
+    level: 2
+    prerequisites: ["smartphone_internet"]
+    onboarding: false
+    keywords:
+      en: ["flashing", "firmware", "mobile software", "frp", "software repair", "unlocking tools"]
+      hi: ["फ्लैशिंग", "सॉफ्टवेयर रिपेयर"]
+  - id: "fibre_splicing"
+    name: {en: "Optical fibre splicing and FTTH", hi: "ऑप्टिकल फ़ाइबर जोड़ना (स्प्लाइसिंग) और FTTH"}
+    category: "trade"
+    level: 2
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["fiber splicing", "fibre splicing", "optical fiber", "optical fibre", "ftth", "splicing machine", "otdr", "fiber technician"]
+      hi: ["फाइबर", "स्प्लाइसिंग", "फाइबर जोड़ना"]
+  - id: "telecom_field"
+    name: {en: "Telecom tower and field work", hi: "टेलीकॉम टावर और फ़ील्ड का काम"}
+    category: "trade"
+    level: 2
+    prerequisites: ["electrical_safety"]
+    onboarding: false
+    keywords:
+      en: ["tower technician", "bts", "telecom technician", "4g installation", "5g installation", "antenna installation", "telecom field"]
+      hi: ["टावर टेक्नीशियन", "मोबाइल टावर"]
+  - id: "broadband_installation"
+    name: {en: "Broadband and Wi-Fi installation", hi: "ब्रॉडबैंड और वाई-फ़ाई लगाना"}
+    category: "trade"
+    level: 2
+    prerequisites: ["networking_basics"]
+    onboarding: false
+    keywords:
+      en: ["broadband installation", "wifi installation", "wi-fi installation", "router installation", "internet installation", "broadband technician"]
+      hi: ["वाईफाई लगाना", "ब्रॉडबैंड"]
+  - id: "beauty_basics"
+    name: {en: "Beauty services (facial, waxing, threading, mani-pedi)", hi: "ब्यूटी का काम (फ़ेशियल, वैक्सिंग, थ्रेडिंग, मैनीक्योर)"}
+    category: "trade"
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["beautician", "facial", "waxing", "threading", "manicure", "pedicure", "bleach", "cleanup", "beauty therapist"]
+      hi: ["ब्यूटीशियन", "फेशियल", "वैक्सिंग", "थ्रेडिंग", "पार्लर"]
+  - id: "makeup"
+    name: {en: "Make-up (party and bridal)", hi: "मेकअप (पार्टी और दुल्हन)"}
+    category: "trade"
+    level: 2
+    prerequisites: ["beauty_basics"]
+    onboarding: false
+    keywords:
+      en: ["makeup", "make-up", "bridal makeup", "party makeup", "makeup artist", "hd makeup", "airbrush makeup"]
+      hi: ["मेकअप", "ब्राइडल मेकअप", "दुल्हन मेकअप"]
+  - id: "hair_styling"
+    name: {en: "Haircut, hair styling and colour", hi: "बाल काटना, हेयर स्टाइल और कलर"}
+    category: "trade"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["haircut", "hair cut", "hair styling", "hair colour", "hair color", "hair spa", "hair stylist", "keratin", "barber"]
+      hi: ["हेयर कट", "बाल काटना", "सैलून", "हेयर स्टाइल"]
+  - id: "mehndi"
+    name: {en: "Mehndi design", hi: "मेहंदी डिज़ाइन"}
+    category: "trade"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["mehndi", "mehendi", "henna", "mehndi artist", "bridal mehndi"]
+      hi: ["मेहंदी", "मेंहदी"]
+  - id: "tailoring"
+    name: {en: "Tailoring (measurement, cutting, stitching)", hi: "सिलाई (नाप, कटिंग, सिलना)"}
+    category: "trade"
+    level: 1
+    prerequisites: []
+    onboarding: true
+    keywords:
+      en: ["tailoring", "stitching", "tailor", "ladies tailor", "blouse stitching", "cutting and tailoring", "alteration", "dress making"]
+      hi: ["सिलाई", "कटिंग", "दर्जी", "टेलर", "ब्लाउज सिलाई"]
+  - id: "sewing_machine_operation"
+    name: {en: "Industrial sewing machine operation", hi: "फ़ैक्टरी वाली सिलाई मशीन चलाना"}
+    category: "trade"
+    level: 1
+    prerequisites: ["tailoring"]
+    onboarding: false
+    keywords:
+      en: ["sewing machine operator", "industrial sewing machine", "overlock", "flatlock", "garment stitching", "single needle", "power machine"]
+      hi: ["सिलाई मशीन", "ओवरलॉक", "पावर मशीन"]
+  - id: "pattern_making"
+    name: {en: "Pattern making and garment design", hi: "पैटर्न बनाना और कपड़ों का डिज़ाइन"}
+    category: "trade"
+    level: 2
+    prerequisites: ["tailoring"]
+    onboarding: false
+    keywords:
+      en: ["pattern making", "pattern cutting", "draping", "garment construction", "fashion design", "pattern master"]
+      hi: ["पैटर्न", "पैटर्न मास्टर", "फैशन डिजाइन"]
+  - id: "embroidery"
+    name: {en: "Embroidery (hand, zari, aari)", hi: "कढ़ाई (हाथ, ज़री, आरी)"}
+    category: "trade"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["embroidery", "hand embroidery", "zari", "zardosi", "aari work", "machine embroidery"]
+      hi: ["कढ़ाई", "ज़री", "ज़रदोज़ी", "आरी वर्क"]
+  - id: "garment_quality"
+    name: {en: "Garment checking and finishing", hi: "कपड़ों की जाँच (चेकिंग) और फ़िनिशिंग"}
+    category: "trade"
+    level: 1
+    prerequisites: ["sewing_machine_operation"]
+    onboarding: false
+    keywords:
+      en: ["garment checker", "thread cutting", "garment finishing", "garment quality", "garment pressing", "ironing"]
+      hi: ["चेकर", "धागा कटिंग", "प्रेस करना"]
+  - id: "dairy_management"
+    name: {en: "Dairy and cattle management", hi: "डेयरी और पशुपालन"}
+    category: "domain"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["dairy farm", "cattle management", "milking", "animal husbandry", "dairy", "milk collection", "fodder management"]
+      hi: ["डेयरी", "पशुपालन", "दूध"]
+  - id: "poultry"
+    name: {en: "Poultry farming", hi: "मुर्गी पालन"}
+    category: "domain"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["poultry", "poultry farm", "broiler", "layer farm", "hatchery"]
+      hi: ["मुर्गी पालन", "पोल्ट्री"]
+  - id: "agri_inputs"
+    name: {en: "Seeds, fertiliser and pesticide knowledge", hi: "बीज, खाद और दवा (कीटनाशक) की जानकारी"}
+    category: "domain"
+    level: 2
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["seeds", "fertilizer", "fertiliser", "pesticide", "agro chemicals", "agri inputs", "crop protection", "agrochemicals"]
+      hi: ["खाद", "बीज", "कीटनाशक", "उर्वरक"]
+  - id: "crop_advisory"
+    name: {en: "Crop and soil advice to farmers", hi: "किसानों को फ़सल और मिट्टी की सलाह"}
+    category: "domain"
+    level: 2
+    prerequisites: ["agri_inputs"]
+    onboarding: false
+    keywords:
+      en: ["crop management", "agronomy", "soil testing", "drip irrigation", "farmer meeting", "crop advisory", "organic farming", "agriculture extension"]
+      hi: ["खेती", "फसल", "मिट्टी जांच", "जैविक खेती"]
+  - id: "security_guarding"
+    name: {en: "Security guarding (access control, patrolling)", hi: "सिक्योरिटी गार्ड का काम (गेट, गश्त)"}
+    category: "domain"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["security guard", "access control", "patrolling", "guarding", "gate security", "visitor register", "security supervisor", "bouncer"]
+      hi: ["सिक्योरिटी गार्ड", "गार्ड", "चौकीदार", "सुरक्षा गार्ड"]
+  - id: "reception_skills"
+    name: {en: "Reception and front desk", hi: "रिसेप्शन और फ़्रंट डेस्क"}
+    category: "domain"
+    level: 1
+    prerequisites: ["customer_handling", "telephone_etiquette"]
+    onboarding: false
+    keywords:
+      en: ["receptionist", "reception", "front desk", "visitor management", "call transfer", "front office executive"]
+      hi: ["रिसेप्शनिस्ट", "रिसेप्शन"]
+  - id: "office_admin"
+    name: {en: "Office administration (supplies, vendors, petty cash)", hi: "ऑफ़िस एडमिन (सामान, वेंडर, पेटी कैश)"}
+    category: "domain"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["office administration", "admin executive", "office management", "stationery management", "office coordinator", "facility coordination", "admin assistant"]
+      hi: ["ऑफिस का काम", "एडमिन"]
+  - id: "recruitment_basics"
+    name: {en: "Recruitment basics (sourcing, screening)", hi: "भर्ती (रिक्रूटमेंट) की बुनियादी बातें"}
+    category: "domain"
+    level: 2
+    prerequisites: ["workplace_communication"]
+    onboarding: false
+    keywords:
+      en: ["recruitment", "candidate sourcing", "resume screening", "talent acquisition", "naukri portal", "hr recruiter", "bulk hiring", "employee onboarding"]
+      hi: ["भर्ती", "रिक्रूटमेंट"]

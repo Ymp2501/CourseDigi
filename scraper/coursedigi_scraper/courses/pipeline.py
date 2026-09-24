@@ -76,6 +76,10 @@ def collect_courses(
                                 extra={"source": name, "min_delay_s": lo, "max_delay_s": hi,
                                        "max_requests": adapter.max_requests()})
                 _collect_one(adapter, db, run_id, limit, result, fetcher.dry_run)
+                summary = adapter.run_summary()
+                if summary:
+                    result.message = f"{result.message}; {summary}" if result.message else summary
+                    log.info("course_source_summary", extra={"source": name, "summary": summary})
         db.log_run(run_id, name, started, utcnow(), result.status, result.requests, result.raw_new,
                    result.raw_duplicate, result.message, table=RUNS_TABLE)
         log.info("course_source_done", extra={"run_id": run_id, "source": name, "status": result.status,

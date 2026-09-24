@@ -1,0 +1,1255 @@
+# CourseDigi fields and entry-level target roles — hand-maintained. Format: shared/CONTRACT.md §2.
+# min_qualification: other | class12 | iti | diploma | graduate | engineering | postgraduate
+# typical_salary_inr_month = conservative, indicative in-hand range for Tier-2/3 India (not a promise).
+
+version: 1
+fields:
+  - id: "it_support"
+    name: {en: "IT & tech support", hi: "आईटी और टेक सपोर्ट"}
+  - id: "software_testing"
+    name: {en: "Software testing / QA", hi: "सॉफ़्टवेयर टेस्टिंग / QA"}
+  - id: "data_entry_backoffice"
+    name: {en: "Data entry, back office & MIS", hi: "डाटा एंट्री, बैक ऑफ़िस और MIS"}
+  - id: "customer_service_bpo"
+    name: {en: "Customer service, BPO & tele-calling", hi: "कस्टमर सर्विस, BPO और टेलीकॉलिंग"}
+  - id: "sales_retail_ecommerce"
+    name: {en: "Sales, retail & e-commerce", hi: "सेल्स, रिटेल और ई-कॉमर्स"}
+  - id: "bfsi_accounts"
+    name: {en: "Banking, finance, insurance & accounts", hi: "बैंकिंग, फ़ाइनेंस, बीमा और अकाउंट्स"}
+  - id: "healthcare_support"
+    name: {en: "Healthcare support", hi: "हेल्थकेयर सपोर्ट (अस्पताल, लैब, फ़ार्मेसी)"}
+  - id: "education_teaching"
+    name: {en: "Education & teaching", hi: "शिक्षा और पढ़ाना"}
+  - id: "hospitality_food"
+    name: {en: "Hospitality, tourism & food service", hi: "होटल, पर्यटन और खाना-पीना"}
+  - id: "logistics_warehouse"
+    name: {en: "Logistics, warehouse & delivery", hi: "लॉजिस्टिक्स, गोदाम और डिलीवरी"}
+  - id: "electrical_electronics"
+    name: {en: "Electrical & electronics", hi: "बिजली और इलेक्ट्रॉनिक्स"}
+  - id: "mechanical_manufacturing"
+    name: {en: "Mechanical & manufacturing", hi: "मैकेनिकल और फ़ैक्टरी (मैन्युफ़ैक्चरिंग)"}
+  - id: "automotive"
+    name: {en: "Automotive & EV service", hi: "गाड़ी (ऑटोमोबाइल) और EV सर्विस"}
+  - id: "construction_plumbing"
+    name: {en: "Construction & plumbing", hi: "निर्माण (कंस्ट्रक्शन) और प्लंबिंग"}
+  - id: "mobile_telecom"
+    name: {en: "Mobile & telecom", hi: "मोबाइल और टेलीकॉम"}
+  - id: "beauty_wellness"
+    name: {en: "Beauty & wellness", hi: "ब्यूटी और वेलनेस"}
+  - id: "apparel_tailoring"
+    name: {en: "Apparel & tailoring", hi: "कपड़ा और सिलाई"}
+  - id: "digital_marketing"
+    name: {en: "Digital marketing & social media", hi: "डिजिटल मार्केटिंग और सोशल मीडिया"}
+  - id: "design_video"
+    name: {en: "Graphic design & video editing", hi: "ग्राफ़िक डिज़ाइन और वीडियो एडिटिंग"}
+  - id: "web_app_dev"
+    name: {en: "Web & software development (junior)", hi: "वेब और सॉफ़्टवेयर डेवलपमेंट (जूनियर)"}
+  - id: "data_analytics"
+    name: {en: "Data analytics (junior)", hi: "डेटा एनालिटिक्स (जूनियर)"}
+  - id: "agriculture_allied"
+    name: {en: "Agriculture & allied", hi: "खेती और उससे जुड़े काम"}
+  - id: "security_services"
+    name: {en: "Security services", hi: "सिक्योरिटी सेवाएँ"}
+  - id: "office_admin_hr"
+    name: {en: "Office administration, front desk & HR", hi: "ऑफ़िस एडमिन, रिसेप्शन और HR"}
+roles:
+  - id: "it_helpdesk"
+    field: "it_support"
+    title: {en: "IT support / helpdesk executive", hi: "आईटी सपोर्ट / हेल्पडेस्क एग्ज़ीक्यूटिव"}
+    summary: {en: "Offices, hospitals and colleges need people who fix computer, printer and internet problems.", hi: "ऑफ़िस, अस्पताल और कॉलेजों को कंप्यूटर, प्रिंटर और इंटरनेट की दिक्कतें ठीक करने वाले लोग चाहिए।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "shared_computer"
+    interests: ["computers", "people"]
+    required_skills: ["computer_basics", "hardware_basics", "it_troubleshooting", "networking_basics", "customer_handling"]
+    nice_skills: ["linux_basics", "cyber_safety", "email_etiquette", "cloud_basics"]
+    job_keywords:
+      en: ["it support", "helpdesk", "help desk", "desktop support", "it executive", "desktop engineer", "service desk", "technical support executive"]
+      hi: ["आईटी सपोर्ट", "कंप्यूटर इंजीनियर"]
+    typical_salary_inr_month: [12000, 20000]
+  - id: "hardware_technician"
+    field: "it_support"
+    title: {en: "Computer & laptop repair technician", hi: "कंप्यूटर और लैपटॉप रिपेयर टेक्नीशियन"}
+    summary: {en: "Computer shops and service centres hire technicians to assemble and repair PCs, laptops and printers.", hi: "कंप्यूटर की दुकानें और सर्विस सेंटर PC, लैपटॉप और प्रिंटर जोड़ने और ठीक करने वाले टेक्नीशियन रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "shared_computer"
+    interests: ["computers", "field"]
+    required_skills: ["computer_basics", "hardware_basics", "it_troubleshooting", "electronics_basics"]
+    nice_skills: ["networking_basics", "cctv_installation", "customer_handling"]
+    job_keywords:
+      en: ["hardware engineer", "hardware technician", "computer technician", "laptop technician", "field engineer", "printer technician", "computer mechanic"]
+      hi: ["कंप्यूटर मैकेनिक", "हार्डवेयर इंजीनियर", "लैपटॉप रिपेयर"]
+    typical_salary_inr_month: [10000, 18000]
+  - id: "network_support"
+    field: "it_support"
+    title: {en: "Network support technician (L1)", hi: "नेटवर्क सपोर्ट टेक्नीशियन (L1)"}
+    summary: {en: "ISPs and IT firms need people to set up and fix office networks, routers and Wi-Fi.", hi: "इंटरनेट कंपनियों और IT फ़र्मों को ऑफ़िस नेटवर्क, राउटर और वाई-फ़ाई लगाने-ठीक करने वाले चाहिए।"}
+    min_qualification: "diploma"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "shared_computer"
+    interests: ["computers", "field"]
+    required_skills: ["networking_basics", "hardware_basics", "it_troubleshooting", "linux_basics"]
+    nice_skills: ["cloud_basics", "cctv_installation", "broadband_installation"]
+    job_keywords:
+      en: ["network engineer", "network support", "noc engineer", "network technician", "network administrator", "l1 network"]
+      hi: ["नेटवर्क इंजीनियर"]
+    typical_salary_inr_month: [14000, 24000]
+  - id: "manual_tester"
+    field: "software_testing"
+    title: {en: "Manual software tester (QA trainee)", hi: "मैनुअल सॉफ़्टवेयर टेस्टर (QA ट्रेनी)"}
+    summary: {en: "Software companies hire freshers to test apps and websites, write test cases and report bugs.", hi: "सॉफ़्टवेयर कंपनियाँ फ़्रेशर्स को ऐप/वेबसाइट टेस्ट करने, टेस्ट केस लिखने और बग रिपोर्ट करने के लिए रखती हैं।"}
+    min_qualification: "graduate"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "own_computer"
+    interests: ["computers"]
+    required_skills: ["computer_basics", "manual_testing", "bug_tracking", "english_writing"]
+    nice_skills: ["sql_basics", "api_testing", "excel_basic", "html_css"]
+    job_keywords:
+      en: ["manual tester", "qa tester", "software tester", "test engineer", "qa trainee", "testing fresher", "quality analyst software"]
+      hi: ["सॉफ्टवेयर टेस्टर"]
+    typical_salary_inr_month: [15000, 25000]
+  - id: "automation_tester"
+    field: "software_testing"
+    title: {en: "Junior automation tester", hi: "जूनियर ऑटोमेशन टेस्टर"}
+    summary: {en: "Engineering and computer graduates with coding basics can move into test automation with Selenium.", hi: "कोडिंग जानने वाले इंजीनियरिंग/कंप्यूटर ग्रेजुएट Selenium से टेस्ट ऑटोमेशन में जा सकते हैं।"}
+    min_qualification: "engineering"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "own_computer"
+    interests: ["computers"]
+    required_skills: ["manual_testing", "automation_testing", "java_basics", "git_basics"]
+    nice_skills: ["api_testing", "sql_basics", "python_basics"]
+    job_keywords:
+      en: ["automation tester", "selenium tester", "automation test engineer", "sdet", "qa automation"]
+      hi: ["ऑटोमेशन टेस्टर"]
+    typical_salary_inr_month: [20000, 35000]
+  - id: "data_entry_operator"
+    field: "data_entry_backoffice"
+    title: {en: "Data entry operator", hi: "डाटा एंट्री ऑपरेटर"}
+    summary: {en: "Almost every office, hospital and shop in the city needs people to type records into computers accurately.", hi: "शहर के लगभग हर ऑफ़िस, अस्पताल और दुकान को कंप्यूटर में सही-सही रिकॉर्ड चढ़ाने वाले लोग चाहिए।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "shared_computer"
+    interests: ["computers", "numbers"]
+    required_skills: ["computer_basics", "typing_english", "data_entry", "excel_basic"]
+    nice_skills: ["typing_hindi", "ms_word", "google_workspace", "records_management"]
+    job_keywords:
+      en: ["data entry operator", "data entry", "deo", "computer typist", "data entry executive", "typist"]
+      hi: ["डाटा एंट्री ऑपरेटर", "कंप्यूटर ऑपरेटर", "टाइपिस्ट"]
+    typical_salary_inr_month: [9000, 15000]
+  - id: "computer_operator_hindi"
+    field: "data_entry_backoffice"
+    title: {en: "Computer operator (Hindi-English, DTP)", hi: "कंप्यूटर ऑपरेटर (हिंदी-अंग्रेज़ी, DTP)"}
+    summary: {en: "Courts, offices, printers and contractors hire operators who type Hindi and English and prepare documents.", hi: "कचहरी, ऑफ़िस, प्रिंटिंग प्रेस और ठेकेदारों को हिंदी-अंग्रेज़ी टाइपिंग और डॉक्यूमेंट बनाने वाले ऑपरेटर चाहिए।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "shared_computer"
+    interests: ["computers"]
+    required_skills: ["computer_basics", "typing_hindi", "typing_english", "ms_word"]
+    nice_skills: ["dtp_publishing", "excel_basic", "records_management", "canva_design"]
+    job_keywords:
+      en: ["computer operator", "dtp operator", "hindi typist", "hindi computer operator", "document writer", "photocopy computer operator"]
+      hi: ["कंप्यूटर ऑपरेटर", "हिंदी टाइपिस्ट", "डीटीपी ऑपरेटर"]
+    typical_salary_inr_month: [8000, 14000]
+  - id: "back_office_executive"
+    field: "data_entry_backoffice"
+    title: {en: "Back office executive", hi: "बैक ऑफ़िस एग्ज़ीक्यूटिव"}
+    summary: {en: "Companies need back-office staff to maintain records, prepare documents and coordinate by email.", hi: "कंपनियों को रिकॉर्ड रखने, डॉक्यूमेंट बनाने और ईमेल से तालमेल रखने वाला बैक-ऑफ़िस स्टाफ़ चाहिए।"}
+    min_qualification: "graduate"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "shared_computer"
+    interests: ["computers", "numbers"]
+    required_skills: ["excel_basic", "ms_word", "internet_email", "records_management", "email_etiquette"]
+    nice_skills: ["excel_advanced", "typing_english", "google_workspace", "crm_basics"]
+    job_keywords:
+      en: ["back office executive", "back office", "backend executive", "office executive", "documentation executive", "operations executive"]
+      hi: ["बैक ऑफिस"]
+    typical_salary_inr_month: [11000, 18000]
+  - id: "mis_executive"
+    field: "data_entry_backoffice"
+    title: {en: "MIS executive", hi: "MIS एग्ज़ीक्यूटिव"}
+    summary: {en: "Companies need staff who can build daily Excel reports and dashboards for managers.", hi: "कंपनियों को मैनेजरों के लिए रोज़ की एक्सेल रिपोर्ट और डैशबोर्ड बनाने वाले लोग चाहिए।"}
+    min_qualification: "graduate"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "shared_computer"
+    interests: ["computers", "numbers"]
+    required_skills: ["excel_basic", "excel_advanced", "mis_reporting", "email_etiquette"]
+    nice_skills: ["power_bi", "sql_basics", "google_workspace"]
+    job_keywords:
+      en: ["mis executive", "mis analyst", "mis coordinator", "reporting executive", "excel executive", "data coordinator"]
+      hi: ["एमआईएस एग्जीक्यूटिव"]
+    typical_salary_inr_month: [14000, 24000]
+  - id: "telecaller"
+    field: "customer_service_bpo"
+    title: {en: "Tele-caller (sales / service)", hi: "टेलीकॉलर (सेल्स / सर्विस)"}
+    summary: {en: "Loan, insurance, education and real-estate firms hire tele-callers who speak clear Hindi on the phone.", hi: "लोन, बीमा, कोचिंग और प्रॉपर्टी कंपनियाँ फ़ोन पर साफ़ हिंदी बोलने वाले टेलीकॉलर रखती हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["people"]
+    required_skills: ["telecalling", "hindi_communication", "customer_handling", "telephone_etiquette"]
+    nice_skills: ["sales_talk", "lead_generation", "crm_basics", "excel_basic"]
+    job_keywords:
+      en: ["telecaller", "tele caller", "telecalling executive", "tele sales", "telesales", "calling executive", "tele marketing"]
+      hi: ["टेलीकॉलर", "टेली कॉलर", "कॉलिंग जॉब"]
+    typical_salary_inr_month: [9000, 15000]
+  - id: "bpo_voice_domestic"
+    field: "customer_service_bpo"
+    title: {en: "Customer care executive (domestic voice)", hi: "कस्टमर केयर एग्ज़ीक्यूटिव (डोमेस्टिक वॉइस)"}
+    summary: {en: "Call centres for telecom, banks and e-commerce hire Hindi/English speakers to solve customer problems.", hi: "टेलीकॉम, बैंक और ई-कॉमर्स के कॉल सेंटर ग्राहकों की दिक्कतें सुलझाने के लिए हिंदी/अंग्रेज़ी बोलने वाले रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "shared_computer"
+    interests: ["people", "computers"]
+    required_skills: ["customer_handling", "telephone_etiquette", "hindi_communication", "computer_basics", "spoken_english"]
+    nice_skills: ["crm_basics", "typing_english", "problem_solving"]
+    job_keywords:
+      en: ["customer care executive", "customer support executive", "call centre", "call center", "bpo", "domestic bpo", "customer service executive", "voice process"]
+      hi: ["कस्टमर केयर", "कॉल सेंटर", "बीपीओ"]
+    typical_salary_inr_month: [10000, 17000]
+  - id: "chat_email_support"
+    field: "customer_service_bpo"
+    title: {en: "Chat / email support executive (non-voice)", hi: "चैट / ईमेल सपोर्ट एग्ज़ीक्यूटिव (नॉन-वॉइस)"}
+    summary: {en: "E-commerce and app companies hire people who answer customers by chat and email in good written English.", hi: "ई-कॉमर्स और ऐप कंपनियाँ अच्छी लिखित अंग्रेज़ी में चैट और ईमेल से जवाब देने वाले रखती हैं।"}
+    min_qualification: "graduate"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "shared_computer"
+    interests: ["computers", "people"]
+    required_skills: ["english_writing", "typing_english", "customer_handling", "email_etiquette", "crm_basics"]
+    nice_skills: ["excel_basic", "problem_solving", "ai_tools_basics"]
+    job_keywords:
+      en: ["chat support", "chat process", "email support", "non voice", "non-voice process", "customer support associate"]
+      hi: ["नॉन वॉइस", "चैट सपोर्ट"]
+    typical_salary_inr_month: [12000, 20000]
+  - id: "retail_sales_associate"
+    field: "sales_retail_ecommerce"
+    title: {en: "Retail sales associate", hi: "रिटेल सेल्स एसोसिएट (शोरूम/मॉल)"}
+    summary: {en: "Showrooms, malls and brand stores hire staff to help customers choose and buy products.", hi: "शोरूम, मॉल और ब्रांड स्टोर ग्राहकों को सामान चुनने और ख़रीदने में मदद करने वाला स्टाफ़ रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["people"]
+    required_skills: ["customer_handling", "sales_talk", "retail_store_ops", "grooming_etiquette"]
+    nice_skills: ["pos_billing", "inventory_management", "digital_payments", "spoken_english"]
+    job_keywords:
+      en: ["sales associate", "retail sales", "showroom sales", "store associate", "sales executive retail", "counter sales", "floor staff", "sales girl", "sales boy"]
+      hi: ["सेल्समैन", "शोरूम स्टाफ", "काउंटर सेल्स"]
+    typical_salary_inr_month: [9000, 15000]
+  - id: "cashier_billing"
+    field: "sales_retail_ecommerce"
+    title: {en: "Cashier / billing executive", hi: "कैशियर / बिलिंग एग्ज़ीक्यूटिव"}
+    summary: {en: "Supermarkets, petrol pumps, pharmacies and restaurants need accurate billing and cash staff.", hi: "सुपरमार्केट, पेट्रोल पंप, मेडिकल स्टोर और रेस्टोरेंट को सही बिलिंग और कैश संभालने वाले चाहिए।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "shared_computer"
+    interests: ["numbers", "people"]
+    required_skills: ["pos_billing", "cash_handling", "digital_payments", "basic_maths"]
+    nice_skills: ["computer_basics", "customer_handling", "excel_basic"]
+    job_keywords:
+      en: ["cashier", "billing executive", "billing operator", "cash counter", "billing staff", "billing clerk"]
+      hi: ["कैशियर", "बिलिंग", "कैश काउंटर"]
+    typical_salary_inr_month: [9000, 14000]
+  - id: "field_sales_executive"
+    field: "sales_retail_ecommerce"
+    title: {en: "Field sales executive", hi: "फ़ील्ड सेल्स एग्ज़ीक्यूटिव"}
+    summary: {en: "FMCG, telecom and fintech firms hire field staff to visit shops and customers and grow sales.", hi: "FMCG, टेलीकॉम और फ़िनटेक कंपनियाँ दुकानों/ग्राहकों के पास जाकर बिक्री बढ़ाने वाला फ़ील्ड स्टाफ़ रखती हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["people", "field"]
+    required_skills: ["sales_talk", "lead_generation", "driving_two_wheeler", "customer_handling", "smartphone_internet"]
+    nice_skills: ["map_navigation", "digital_payments", "crm_basics"]
+    job_keywords:
+      en: ["field sales", "field sales executive", "sales executive", "marketing executive", "territory sales", "business development executive", "fos"]
+      hi: ["फील्ड सेल्स", "सेल्स एग्जीक्यूटिव", "मार्केटिंग जॉब"]
+    typical_salary_inr_month: [11000, 20000]
+  - id: "ecommerce_executive"
+    field: "sales_retail_ecommerce"
+    title: {en: "E-commerce executive (listings & orders)", hi: "ई-कॉमर्स एग्ज़ीक्यूटिव (लिस्टिंग और ऑर्डर)"}
+    summary: {en: "Local sellers on Amazon, Flipkart and Meesho hire staff to list products, manage orders and returns.", hi: "Amazon, Flipkart, Meesho पर बेचने वाले व्यापारी प्रोडक्ट लिस्ट करने और ऑर्डर संभालने के लिए स्टाफ़ रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "shared_computer"
+    interests: ["computers", "numbers"]
+    required_skills: ["ecommerce_catalog", "excel_basic", "internet_email", "inventory_management"]
+    nice_skills: ["canva_design", "digital_marketing_basics", "paid_ads"]
+    job_keywords:
+      en: ["ecommerce executive", "e-commerce executive", "catalog executive", "listing executive", "amazon executive", "flipkart executive", "marketplace executive"]
+      hi: ["ई-कॉमर्स", "अमेज़न सेलर"]
+    typical_salary_inr_month: [11000, 18000]
+  - id: "accounts_assistant"
+    field: "bfsi_accounts"
+    title: {en: "Accounts assistant (Tally & GST)", hi: "अकाउंट्स असिस्टेंट (टैली और GST)"}
+    summary: {en: "CA firms, traders and small factories hire accountants who know Tally and GST.", hi: "CA फ़र्म, व्यापारी और छोटी फ़ैक्टरियाँ टैली और GST जानने वाले अकाउंटेंट रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "shared_computer"
+    interests: ["numbers", "computers"]
+    required_skills: ["accounting_basics", "tally_prime", "gst_basics", "excel_basic"]
+    nice_skills: ["tds_payroll", "banking_operations", "excel_advanced"]
+    job_keywords:
+      en: ["accountant", "accounts assistant", "accounts executive", "tally operator", "junior accountant", "billing accountant", "gst accountant"]
+      hi: ["अकाउंटेंट", "मुनीम", "टैली ऑपरेटर"]
+    typical_salary_inr_month: [10000, 18000]
+  - id: "bank_bc_agent"
+    field: "bfsi_accounts"
+    title: {en: "Bank business correspondent / CSP operator", hi: "बैंक मित्र / CSP ऑपरेटर"}
+    summary: {en: "Banks and CSC centres need business correspondents to open accounts, do KYC and cash transactions in their area.", hi: "बैंक और CSC सेंटर इलाक़े में खाता खोलने, KYC और लेन-देन करने के लिए बैंक मित्र रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["people", "numbers"]
+    required_skills: ["banking_operations", "cash_handling", "digital_payments", "customer_handling"]
+    nice_skills: ["computer_basics", "insurance_basics", "loan_products"]
+    job_keywords:
+      en: ["business correspondent", "bank mitra", "csp operator", "customer service point", "banking correspondent", "aeps operator"]
+      hi: ["बैंक मित्र", "सीएसपी", "ग्राहक सेवा केंद्र"]
+    typical_salary_inr_month: [8000, 15000]
+  - id: "insurance_advisor"
+    field: "bfsi_accounts"
+    title: {en: "Insurance sales advisor", hi: "बीमा सलाहकार (इंश्योरेंस सेल्स)"}
+    summary: {en: "Insurance companies and brokers hire licensed advisors to explain and sell life, health and motor insurance.", hi: "बीमा कंपनियाँ लाइसेंस वाले सलाहकार रखती हैं जो जीवन, हेल्थ और गाड़ी का बीमा समझाकर बेचें।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["people"]
+    required_skills: ["insurance_basics", "sales_talk", "customer_handling", "digital_payments"]
+    nice_skills: ["lead_generation", "mutual_fund_basics", "telecalling"]
+    job_keywords:
+      en: ["insurance advisor", "insurance agent", "relationship manager insurance", "insurance sales", "posp", "financial advisor", "bancassurance"]
+      hi: ["बीमा एजेंट", "बीमा सलाहकार", "एलआईसी एजेंट"]
+    typical_salary_inr_month: [10000, 20000]
+  - id: "loan_sales_officer"
+    field: "bfsi_accounts"
+    title: {en: "Loan / microfinance field officer", hi: "लोन / माइक्रोफ़ाइनेंस फ़ील्ड ऑफ़िसर"}
+    summary: {en: "NBFCs and microfinance firms hire field officers to source loans and collect repayments.", hi: "NBFC और माइक्रोफ़ाइनेंस कंपनियाँ लोन दिलाने और किस्त वसूलने वाले फ़ील्ड ऑफ़िसर रखती हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["people", "field", "numbers"]
+    required_skills: ["loan_products", "sales_talk", "driving_two_wheeler", "basic_maths", "customer_handling"]
+    nice_skills: ["banking_operations", "digital_payments", "map_navigation"]
+    job_keywords:
+      en: ["loan officer", "field officer", "credit officer", "microfinance", "relationship officer", "collection executive", "loan sales executive"]
+      hi: ["लोन ऑफिसर", "फील्ड ऑफिसर", "कलेक्शन"]
+    typical_salary_inr_month: [11000, 18000]
+  - id: "general_duty_assistant"
+    field: "healthcare_support"
+    title: {en: "General duty assistant (hospital)", hi: "जनरल ड्यूटी असिस्टेंट (अस्पताल)"}
+    summary: {en: "Hospitals and nursing homes hire trained GDAs to help nurses with patient care (non-clinical).", hi: "अस्पताल और नर्सिंग होम मरीज़ों की देखभाल में नर्सों की मदद के लिए ट्रेन्ड GDA रखते हैं (बिना इलाज वाले काम)।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["people"]
+    required_skills: ["patient_care", "first_aid", "infection_control", "workplace_communication"]
+    nice_skills: ["elderly_care", "hindi_communication"]
+    job_keywords:
+      en: ["general duty assistant", "gda", "ward boy", "ward attendant", "patient care assistant", "nursing assistant", "ward aaya"]
+      hi: ["वार्ड बॉय", "वार्ड आया", "जीडीए"]
+    typical_salary_inr_month: [9000, 15000]
+  - id: "home_health_aide"
+    field: "healthcare_support"
+    title: {en: "Home health aide / patient attendant", hi: "होम हेल्थ एड / मरीज़ अटेंडेंट"}
+    summary: {en: "Home-care agencies hire trained attendants to look after elderly and bedridden patients at home.", hi: "होम-केयर एजेंसियाँ घर पर बुज़ुर्ग और बीमार मरीज़ों की देखभाल के लिए ट्रेन्ड अटेंडेंट रखती हैं।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["people"]
+    required_skills: ["elderly_care", "patient_care", "first_aid", "infection_control"]
+    nice_skills: ["nutrition_basics", "hindi_communication"]
+    job_keywords:
+      en: ["home health aide", "patient attendant", "caretaker", "home care", "elderly caregiver", "care giver", "nursing attendant"]
+      hi: ["केयरटेकर", "मरीज अटेंडेंट", "आया"]
+    typical_salary_inr_month: [9000, 16000]
+  - id: "phlebotomist"
+    field: "healthcare_support"
+    title: {en: "Phlebotomy / lab assistant", hi: "फ़्लेबोटॉमी / लैब असिस्टेंट"}
+    summary: {en: "Diagnostic labs hire trained staff to collect blood samples at centres and homes.", hi: "पैथोलॉजी लैब सेंटर और घर पर खून का सैंपल लेने के लिए ट्रेन्ड स्टाफ़ रखती हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["people", "field"]
+    required_skills: ["phlebotomy", "infection_control", "lab_basics", "customer_handling"]
+    nice_skills: ["driving_two_wheeler", "map_navigation", "medical_terminology"]
+    job_keywords:
+      en: ["phlebotomist", "phlebotomy technician", "sample collector", "blood collection", "lab assistant", "home collection executive"]
+      hi: ["सैंपल कलेक्शन", "लैब असिस्टेंट", "फ्लेबोटोमिस्ट"]
+    typical_salary_inr_month: [10000, 16000]
+  - id: "pharmacy_assistant"
+    field: "healthcare_support"
+    title: {en: "Pharmacy / medical store assistant", hi: "फ़ार्मेसी / मेडिकल स्टोर असिस्टेंट"}
+    summary: {en: "Chemist shops and pharmacy chains hire assistants for stock, billing and helping customers (the pharmacist signs prescriptions).", hi: "दवा की दुकानें स्टॉक, बिलिंग और ग्राहकों की मदद के लिए असिस्टेंट रखती हैं (पर्चा फ़ार्मासिस्ट देखता है)।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["people", "numbers"]
+    required_skills: ["pharmacy_dispensing", "pos_billing", "inventory_management", "customer_handling"]
+    nice_skills: ["medical_terminology", "digital_payments", "computer_basics"]
+    job_keywords:
+      en: ["pharmacy assistant", "medical store assistant", "chemist assistant", "pharmacy helper", "medical shop", "pharmacy sales"]
+      hi: ["मेडिकल स्टोर", "दवा दुकान", "फार्मेसी"]
+    typical_salary_inr_month: [8000, 14000]
+  - id: "medical_records_assistant"
+    field: "healthcare_support"
+    title: {en: "Medical records / coding trainee", hi: "मेडिकल रिकॉर्ड / कोडिंग ट्रेनी"}
+    summary: {en: "Hospitals and healthcare BPOs hire life-science graduates to maintain records and code diagnoses.", hi: "अस्पताल और हेल्थकेयर BPO लाइफ़-साइंस ग्रेजुएट्स को रिकॉर्ड और डायग्नोसिस की कोडिंग के लिए रखते हैं।"}
+    min_qualification: "graduate"
+    accepted_subjects: ["biology", "life sciences", "pharmacy", "nursing", "zoology", "botany", "biotechnology", "microbiology"]
+    requires_teaching_qual: []
+    english_min: "high"
+    device_min: "shared_computer"
+    interests: ["computers"]
+    required_skills: ["medical_terminology", "medical_coding", "computer_basics", "english_writing"]
+    nice_skills: ["excel_basic", "records_management", "typing_english"]
+    job_keywords:
+      en: ["medical coder", "medical coding", "medical records", "mrd assistant", "medical billing", "ar caller", "coding trainee"]
+      hi: ["मेडिकल कोडिंग"]
+    typical_salary_inr_month: [15000, 25000]
+  - id: "primary_teacher"
+    field: "education_teaching"
+    title: {en: "Primary school teacher (private schools)", hi: "प्राइमरी स्कूल टीचर (प्राइवेट स्कूल)"}
+    summary: {en: "Private schools hire primary teachers; most require D.El.Ed/B.Ed and often CTET/STET.", hi: "प्राइवेट स्कूल प्राइमरी टीचर रखते हैं; ज़्यादातर में D.El.Ed/B.Ed और अक्सर CTET/STET चाहिए।"}
+    min_qualification: "graduate"
+    accepted_subjects: []
+    requires_teaching_qual: ["bed", "deled", "ctet", "stet"]
+    english_min: "medium"
+    device_min: "phone"
+    interests: ["teaching", "people"]
+    required_skills: ["teaching_kids", "child_development", "lesson_planning", "workplace_communication"]
+    nice_skills: ["digital_teaching", "spoken_english", "ms_powerpoint"]
+    job_keywords:
+      en: ["primary teacher", "prt", "school teacher", "class teacher", "primary school teacher", "ntt teacher"]
+      hi: ["प्राइमरी टीचर", "शिक्षक", "अध्यापक"]
+    typical_salary_inr_month: [8000, 18000]
+  - id: "home_tutor"
+    field: "education_teaching"
+    title: {en: "Home tutor / coaching assistant", hi: "होम ट्यूटर / कोचिंग असिस्टेंट"}
+    summary: {en: "Parents and coaching centres pay tutors to teach school subjects and clear doubts.", hi: "माता-पिता और कोचिंग सेंटर स्कूल के विषय पढ़ाने और डाउट साफ़ करने के लिए ट्यूटर रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["teaching", "people"]
+    required_skills: ["subject_tutoring", "teaching_kids", "workplace_communication"]
+    nice_skills: ["digital_teaching", "lesson_planning", "basic_maths"]
+    job_keywords:
+      en: ["home tutor", "tuition teacher", "private tutor", "coaching faculty", "academic counsellor", "tutor"]
+      hi: ["होम ट्यूटर", "ट्यूशन टीचर", "कोचिंग टीचर"]
+    typical_salary_inr_month: [6000, 15000]
+  - id: "preschool_teacher"
+    field: "education_teaching"
+    title: {en: "Pre-school / nursery teacher, ECCE worker", hi: "प्री-स्कूल / नर्सरी टीचर, ECCE कार्यकर्ता"}
+    summary: {en: "Play schools, crèches and NGO/ECCE centres hire caring staff trained in early-childhood education.", hi: "प्ले स्कूल, क्रेच और NGO/ECCE सेंटर छोटे बच्चों की शिक्षा में ट्रेन्ड स्टाफ़ रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["teaching", "people"]
+    required_skills: ["ecce_methods", "child_development", "teaching_kids", "first_aid"]
+    nice_skills: ["nutrition_basics", "spoken_english", "lesson_planning"]
+    job_keywords:
+      en: ["preschool teacher", "nursery teacher", "play school teacher", "montessori teacher", "kindergarten teacher", "creche", "daycare"]
+      hi: ["नर्सरी टीचर", "प्ले स्कूल टीचर"]
+    typical_salary_inr_month: [6000, 12000]
+  - id: "teaching_assistant"
+    field: "education_teaching"
+    title: {en: "Teaching assistant / computer lab instructor", hi: "टीचिंग असिस्टेंट / कंप्यूटर लैब इंस्ट्रक्टर"}
+    summary: {en: "Schools and computer institutes hire assistants and lab instructors to support teachers and run computer classes.", hi: "स्कूल और कंप्यूटर इंस्टिट्यूट शिक्षकों की मदद और कंप्यूटर क्लास चलाने के लिए असिस्टेंट/इंस्ट्रक्टर रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "shared_computer"
+    interests: ["teaching", "computers"]
+    required_skills: ["teaching_kids", "computer_basics", "ms_word", "excel_basic"]
+    nice_skills: ["digital_teaching", "ms_powerpoint", "internet_email"]
+    job_keywords:
+      en: ["teaching assistant", "computer teacher", "computer instructor", "lab assistant computer", "computer faculty", "ict instructor"]
+      hi: ["कंप्यूटर टीचर", "कंप्यूटर इंस्ट्रक्टर"]
+    typical_salary_inr_month: [8000, 15000]
+  - id: "hotel_front_office"
+    field: "hospitality_food"
+    title: {en: "Hotel front office associate", hi: "होटल फ़्रंट ऑफ़िस एसोसिएट"}
+    summary: {en: "Hotels in tourist cities hire front desk staff for check-in, bookings and guest help.", hi: "पर्यटन वाले शहरों के होटल चेक-इन, बुकिंग और मेहमानों की मदद के लिए फ़्रंट डेस्क स्टाफ़ रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "shared_computer"
+    interests: ["people"]
+    required_skills: ["hotel_front_office", "customer_handling", "spoken_english", "telephone_etiquette", "computer_basics"]
+    nice_skills: ["grooming_etiquette", "tourism_guiding", "cash_handling"]
+    job_keywords:
+      en: ["front office associate", "front desk", "hotel receptionist", "guest service associate", "gsa", "front office executive hotel"]
+      hi: ["होटल रिसेप्शनिस्ट"]
+    typical_salary_inr_month: [10000, 16000]
+  - id: "fnb_steward"
+    field: "hospitality_food"
+    title: {en: "Food & beverage steward / waiter", hi: "फ़ूड एंड बेवरेज स्टीवर्ड / वेटर"}
+    summary: {en: "Hotels, restaurants, cafés and banquet halls hire trained service staff.", hi: "होटल, रेस्टोरेंट, कैफ़े और बैंक्वेट हॉल ट्रेन्ड सर्विस स्टाफ़ रखते हैं।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["people"]
+    required_skills: ["food_beverage_service", "customer_handling", "food_safety", "grooming_etiquette"]
+    nice_skills: ["spoken_english", "digital_payments", "pos_billing"]
+    job_keywords:
+      en: ["steward", "waiter", "f&b associate", "service staff", "restaurant staff", "banquet staff", "captain", "server"]
+      hi: ["वेटर", "सर्विस बॉय", "होटल स्टाफ"]
+    typical_salary_inr_month: [8000, 14000]
+  - id: "commis_cook"
+    field: "hospitality_food"
+    title: {en: "Commis / cook / kitchen assistant", hi: "कमी शेफ़ / कुक / किचन असिस्टेंट"}
+    summary: {en: "Restaurants, cloud kitchens, hostels and caterers hire cooks and kitchen staff.", hi: "रेस्टोरेंट, क्लाउड किचन, हॉस्टल और कैटरर कुक और रसोई स्टाफ़ रखते हैं।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["food_production", "food_safety", "workplace_safety"]
+    nice_skills: ["inventory_management", "teamwork"]
+    job_keywords:
+      en: ["commis", "commis chef", "cook", "kitchen helper", "kitchen assistant", "chef", "tandoor cook", "chinese cook", "halwai"]
+      hi: ["कुक", "रसोइया", "हलवाई", "किचन हेल्पर"]
+    typical_salary_inr_month: [9000, 16000]
+  - id: "housekeeping_attendant"
+    field: "hospitality_food"
+    title: {en: "Housekeeping / room attendant", hi: "हाउसकीपिंग / रूम अटेंडेंट"}
+    summary: {en: "Hotels, hospitals, malls and offices hire trained housekeeping staff.", hi: "होटल, अस्पताल, मॉल और ऑफ़िस ट्रेन्ड हाउसकीपिंग स्टाफ़ रखते हैं।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["housekeeping", "workplace_safety", "grooming_etiquette"]
+    nice_skills: ["infection_control", "customer_handling"]
+    job_keywords:
+      en: ["housekeeping", "room attendant", "housekeeping attendant", "housekeeping staff", "facility staff", "office boy", "janitor"]
+      hi: ["हाउसकीपिंग", "सफाई कर्मचारी", "ऑफिस बॉय"]
+    typical_salary_inr_month: [8000, 13000]
+  - id: "tour_guide_facilitator"
+    field: "hospitality_food"
+    title: {en: "Tourist facilitator / travel desk executive", hi: "टूरिस्ट फ़ैसिलिटेटर / ट्रैवल डेस्क एग्ज़ीक्यूटिव"}
+    summary: {en: "Travel agencies, hotels and heritage sites need people who guide tourists and book travel.", hi: "ट्रैवल एजेंसी, होटल और ऐतिहासिक जगहें पर्यटकों को घुमाने और टिकट बुक करने वाले लोग रखती हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "phone"
+    interests: ["people", "field"]
+    required_skills: ["tourism_guiding", "customer_handling", "spoken_english", "hindi_communication"]
+    nice_skills: ["internet_email", "digital_payments", "hotel_front_office"]
+    job_keywords:
+      en: ["tour guide", "tourist guide", "travel executive", "travel consultant", "ticketing executive", "tour coordinator", "travel desk"]
+      hi: ["टूर गाइड", "ट्रैवल एजेंट"]
+    typical_salary_inr_month: [9000, 18000]
+  - id: "delivery_executive"
+    field: "logistics_warehouse"
+    title: {en: "Delivery executive (parcel / food)", hi: "डिलीवरी एग्ज़ीक्यूटिव (पार्सल / खाना)"}
+    summary: {en: "E-commerce, courier and food apps hire riders with a two-wheeler and licence.", hi: "ई-कॉमर्स, कूरियर और फ़ूड ऐप बाइक और लाइसेंस वाले राइडर रखते हैं।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["driving_two_wheeler", "delivery_ops", "map_navigation", "digital_payments", "smartphone_internet"]
+    nice_skills: ["customer_handling", "cash_handling"]
+    job_keywords:
+      en: ["delivery executive", "delivery boy", "delivery partner", "rider", "courier boy", "last mile", "delivery associate"]
+      hi: ["डिलीवरी बॉय", "डिलीवरी जॉब", "राइडर"]
+    typical_salary_inr_month: [12000, 20000]
+  - id: "warehouse_associate"
+    field: "logistics_warehouse"
+    title: {en: "Warehouse associate (picker / packer)", hi: "वेयरहाउस एसोसिएट (पिकर / पैकर)"}
+    summary: {en: "Warehouses of e-commerce and FMCG firms hire staff for picking, packing, sorting and loading.", hi: "ई-कॉमर्स और FMCG कंपनियों के गोदाम पिकिंग, पैकिंग, छँटाई और लोडिंग के लिए लोग रखते हैं।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["warehouse_ops", "workplace_safety", "smartphone_internet"]
+    nice_skills: ["inventory_management", "basic_maths", "teamwork"]
+    job_keywords:
+      en: ["warehouse associate", "picker", "packer", "warehouse helper", "loader", "sorter", "warehouse executive", "packing staff"]
+      hi: ["वेयरहाउस", "गोदाम", "पैकिंग हेल्पर", "लोडर"]
+    typical_salary_inr_month: [9000, 15000]
+  - id: "inventory_executive"
+    field: "logistics_warehouse"
+    title: {en: "Inventory / store keeper executive", hi: "इन्वेंटरी / स्टोर कीपर एग्ज़ीक्यूटिव"}
+    summary: {en: "Factories, hospitals and distributors hire store keepers to track stock in registers and software.", hi: "फ़ैक्टरी, अस्पताल और डिस्ट्रीब्यूटर रजिस्टर और सॉफ़्टवेयर में स्टॉक का हिसाब रखने वाले स्टोर कीपर रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "shared_computer"
+    interests: ["numbers", "computers"]
+    required_skills: ["inventory_management", "excel_basic", "records_management", "basic_maths"]
+    nice_skills: ["supply_chain_basics", "tally_prime", "warehouse_ops"]
+    job_keywords:
+      en: ["store keeper", "storekeeper", "inventory executive", "stock controller", "store executive", "store assistant", "inventory controller"]
+      hi: ["स्टोर कीपर", "स्टॉक"]
+    typical_salary_inr_month: [10000, 18000]
+  - id: "forklift_operator"
+    field: "logistics_warehouse"
+    title: {en: "Forklift / material handling operator", hi: "फोर्कलिफ्ट / मटीरियल हैंडलिंग ऑपरेटर"}
+    summary: {en: "Warehouses and factories hire trained forklift and reach-truck operators.", hi: "गोदाम और फ़ैक्टरियाँ ट्रेन्ड फोर्कलिफ्ट और रीच-ट्रक ऑपरेटर रखती हैं।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["forklift_safety", "warehouse_ops", "workplace_safety"]
+    nice_skills: ["inventory_management"]
+    job_keywords:
+      en: ["forklift operator", "reach truck operator", "forklift driver", "stacker operator", "bopt operator"]
+      hi: ["फोर्कलिफ्ट ऑपरेटर", "फोर्कलिफ्ट ड्राइवर"]
+    typical_salary_inr_month: [12000, 20000]
+  - id: "electrician"
+    field: "electrical_electronics"
+    title: {en: "Electrician (house & building)", hi: "इलेक्ट्रीशियन (घर और बिल्डिंग)"}
+    summary: {en: "Builders, contractors, factories and households always need safe, trained electricians.", hi: "बिल्डर, ठेकेदार, फ़ैक्टरी और घरों को हमेशा सुरक्षित काम करने वाले ट्रेन्ड इलेक्ट्रीशियन चाहिए।"}
+    min_qualification: "iti"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["electrical_wiring", "electrical_safety", "basic_maths", "workplace_safety"]
+    nice_skills: ["motor_industrial_electrical", "solar_installation", "customer_handling"]
+    job_keywords:
+      en: ["electrician", "wireman", "electrical technician", "maintenance electrician", "building electrician", "house wiring electrician"]
+      hi: ["इलेक्ट्रीशियन", "बिजली मिस्त्री", "वायरमैन"]
+    typical_salary_inr_month: [11000, 20000]
+  - id: "solar_technician"
+    field: "electrical_electronics"
+    title: {en: "Solar PV installer / technician", hi: "सोलर PV इंस्टॉलर / टेक्नीशियन"}
+    summary: {en: "Rooftop solar schemes and solar companies need trained installers and maintenance technicians.", hi: "रूफ़टॉप सोलर योजनाएँ और सोलर कंपनियाँ ट्रेन्ड इंस्टॉलर और मेंटेनेंस टेक्नीशियन रखती हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["solar_installation", "electrical_wiring", "electrical_safety", "workplace_safety"]
+    nice_skills: ["customer_handling", "electronics_basics"]
+    job_keywords:
+      en: ["solar technician", "solar installer", "solar pv installer", "solar engineer", "solar field technician", "rooftop solar technician"]
+      hi: ["सोलर टेक्नीशियन", "सोलर मिस्त्री"]
+    typical_salary_inr_month: [11000, 20000]
+  - id: "electronics_repair_technician"
+    field: "electrical_electronics"
+    title: {en: "Electronics & appliance repair technician", hi: "इलेक्ट्रॉनिक्स और घरेलू उपकरण रिपेयर टेक्नीशियन"}
+    summary: {en: "Service centres and brands hire technicians to repair TVs, washing machines, RO and small appliances.", hi: "सर्विस सेंटर और कंपनियाँ TV, वॉशिंग मशीन, RO और छोटे उपकरण ठीक करने वाले टेक्नीशियन रखती हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["electronics_basics", "electronics_repair", "home_appliance_repair", "customer_handling"]
+    nice_skills: ["electrical_safety", "driving_two_wheeler", "smartphone_internet"]
+    job_keywords:
+      en: ["service technician", "appliance technician", "electronics technician", "tv technician", "ro technician", "washing machine technician", "field service engineer"]
+      hi: ["टीवी मैकेनिक", "आरओ मैकेनिक", "इलेक्ट्रॉनिक्स मिस्त्री"]
+    typical_salary_inr_month: [10000, 18000]
+  - id: "ac_technician"
+    field: "electrical_electronics"
+    title: {en: "AC & refrigeration technician", hi: "AC और फ़्रिज टेक्नीशियन"}
+    summary: {en: "AC dealers, service companies and malls need technicians for installation and repair, especially in summer.", hi: "AC डीलर, सर्विस कंपनियाँ और मॉल लगाने और ठीक करने वाले टेक्नीशियन रखते हैं, ख़ासकर गर्मी में।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["ac_refrigeration", "electrical_wiring", "electrical_safety", "customer_handling"]
+    nice_skills: ["driving_two_wheeler", "home_appliance_repair"]
+    job_keywords:
+      en: ["ac technician", "ac mechanic", "hvac technician", "refrigeration technician", "ac service engineer", "ac helper"]
+      hi: ["एसी मैकेनिक", "एसी टेक्नीशियन", "फ्रिज मैकेनिक"]
+    typical_salary_inr_month: [11000, 20000]
+  - id: "fitter"
+    field: "mechanical_manufacturing"
+    title: {en: "Fitter (production / maintenance)", hi: "फ़िटर (प्रोडक्शन / मेंटेनेंस)"}
+    summary: {en: "Factories hire ITI fitters for assembly and machine maintenance.", hi: "फ़ैक्टरियाँ असेंबली और मशीन मेंटेनेंस के लिए ITI फ़िटर रखती हैं।"}
+    min_qualification: "iti"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["fitting_benchwork", "measuring_instruments", "engineering_drawing", "workplace_safety"]
+    nice_skills: ["lean_5s", "welding", "machining"]
+    job_keywords:
+      en: ["fitter", "maintenance fitter", "assembly fitter", "mechanical fitter", "iti fitter", "pipe fitter"]
+      hi: ["फिटर", "आईटीआई फिटर"]
+    typical_salary_inr_month: [11000, 18000]
+  - id: "cnc_operator"
+    field: "mechanical_manufacturing"
+    title: {en: "CNC / VMC operator", hi: "CNC / VMC ऑपरेटर"}
+    summary: {en: "Auto-part and engineering units hire trained CNC/VMC operators; programmers earn more.", hi: "ऑटो-पार्ट और इंजीनियरिंग यूनिट ट्रेन्ड CNC/VMC ऑपरेटर रखती हैं; प्रोग्रामर को ज़्यादा मिलता है।"}
+    min_qualification: "iti"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["cnc_operation", "machining", "measuring_instruments", "engineering_drawing"]
+    nice_skills: ["cnc_programming", "quality_inspection", "lean_5s"]
+    job_keywords:
+      en: ["cnc operator", "vmc operator", "cnc machine operator", "cnc setter", "cnc programmer", "machinist", "turner"]
+      hi: ["सीएनसी ऑपरेटर", "वीएमसी ऑपरेटर", "टर्नर"]
+    typical_salary_inr_month: [12000, 20000]
+  - id: "welder"
+    field: "mechanical_manufacturing"
+    title: {en: "Welder / fabricator", hi: "वेल्डर / फ़ैब्रिकेटर"}
+    summary: {en: "Fabrication shops, construction and factories hire skilled welders (arc, MIG, TIG).", hi: "फ़ैब्रिकेशन वर्कशॉप, कंस्ट्रक्शन और फ़ैक्टरियाँ कुशल वेल्डर (आर्क, MIG, TIG) रखती हैं।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["welding", "workplace_safety", "engineering_drawing", "measuring_instruments"]
+    nice_skills: ["fitting_benchwork", "fire_safety"]
+    job_keywords:
+      en: ["welder", "fabricator", "arc welder", "mig welder", "tig welder", "welding technician", "fabrication helper"]
+      hi: ["वेल्डर", "वेल्डिंग मिस्त्री", "फैब्रिकेटर"]
+    typical_salary_inr_month: [12000, 20000]
+  - id: "quality_inspector"
+    field: "mechanical_manufacturing"
+    title: {en: "Quality inspector (manufacturing)", hi: "क्वालिटी इंस्पेक्टर (फ़ैक्टरी)"}
+    summary: {en: "Manufacturing units hire diploma/ITI holders to check parts with gauges and keep QC records.", hi: "फ़ैक्टरियाँ गेज से पुर्ज़े जाँचने और QC रिकॉर्ड रखने के लिए डिप्लोमा/ITI वाले रखती हैं।"}
+    min_qualification: "diploma"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "phone"
+    interests: ["field", "numbers"]
+    required_skills: ["quality_inspection", "measuring_instruments", "engineering_drawing", "lean_5s"]
+    nice_skills: ["excel_basic", "records_management"]
+    job_keywords:
+      en: ["quality inspector", "qc inspector", "quality engineer trainee", "qa inspector", "quality checker", "line inspector"]
+      hi: ["क्वालिटी इंस्पेक्टर", "क्वालिटी चेकर"]
+    typical_salary_inr_month: [12000, 20000]
+  - id: "production_operator"
+    field: "mechanical_manufacturing"
+    title: {en: "Machine / production operator", hi: "मशीन / प्रोडक्शन ऑपरेटर"}
+    summary: {en: "Factories in industrial areas hire operators for assembly lines, presses and moulding machines.", hi: "औद्योगिक क्षेत्र की फ़ैक्टरियाँ असेंबली लाइन, प्रेस और मोल्डिंग मशीन के लिए ऑपरेटर रखती हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["machine_operation", "workplace_safety", "lean_5s"]
+    nice_skills: ["quality_inspection", "measuring_instruments", "teamwork"]
+    job_keywords:
+      en: ["machine operator", "production operator", "assembly operator", "press operator", "production associate", "neem trainee", "trainee operator"]
+      hi: ["मशीन ऑपरेटर", "प्रोडक्शन हेल्पर"]
+    typical_salary_inr_month: [10000, 16000]
+  - id: "two_wheeler_technician"
+    field: "automotive"
+    title: {en: "Two-wheeler service technician", hi: "टू-व्हीलर सर्विस टेक्नीशियन"}
+    summary: {en: "Bike and scooter showrooms and garages hire technicians for servicing and repairs.", hi: "बाइक-स्कूटर शोरूम और गैराज सर्विस और मरम्मत के लिए टेक्नीशियन रखते हैं।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["two_wheeler_service", "workplace_safety", "customer_handling"]
+    nice_skills: ["auto_electrical", "ev_basics"]
+    job_keywords:
+      en: ["two wheeler technician", "bike mechanic", "two wheeler mechanic", "service technician two wheeler", "motorcycle mechanic"]
+      hi: ["बाइक मैकेनिक", "टू व्हीलर मैकेनिक"]
+    typical_salary_inr_month: [9000, 16000]
+  - id: "four_wheeler_technician"
+    field: "automotive"
+    title: {en: "Car (four-wheeler) service technician", hi: "कार (फ़ोर-व्हीलर) सर्विस टेक्नीशियन"}
+    summary: {en: "Car dealer workshops hire ITI technicians for periodic service and repairs.", hi: "कार डीलर वर्कशॉप सर्विस और मरम्मत के लिए ITI टेक्नीशियन रखती हैं।"}
+    min_qualification: "iti"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["four_wheeler_service", "auto_electrical", "workplace_safety"]
+    nice_skills: ["customer_handling", "ev_basics"]
+    job_keywords:
+      en: ["car mechanic", "automobile technician", "four wheeler technician", "workshop technician", "motor mechanic", "car service technician"]
+      hi: ["कार मैकेनिक", "मोटर मैकेनिक"]
+    typical_salary_inr_month: [11000, 18000]
+  - id: "ev_technician"
+    field: "automotive"
+    title: {en: "EV service technician (e-rickshaw, e-scooter)", hi: "EV सर्विस टेक्नीशियन (ई-रिक्शा, ई-स्कूटर)"}
+    summary: {en: "E-rickshaw and electric scooter dealers need technicians who understand batteries, motors and chargers.", hi: "ई-रिक्शा और इलेक्ट्रिक स्कूटर डीलरों को बैटरी, मोटर और चार्जर समझने वाले टेक्नीशियन चाहिए।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["ev_basics", "electronics_basics", "auto_electrical", "electrical_safety"]
+    nice_skills: ["two_wheeler_service", "customer_handling"]
+    job_keywords:
+      en: ["ev technician", "electric vehicle technician", "e-rickshaw mechanic", "ev mechanic", "battery technician", "ev service engineer"]
+      hi: ["ई-रिक्शा मैकेनिक", "ईवी मैकेनिक", "बैटरी मिस्त्री"]
+    typical_salary_inr_month: [10000, 18000]
+  - id: "plumber"
+    field: "construction_plumbing"
+    title: {en: "Plumber", hi: "प्लंबर"}
+    summary: {en: "Builders, hotels and households need trained plumbers for pipelines and bathroom fittings.", hi: "बिल्डर, होटल और घरों को पाइपलाइन और बाथरूम फ़िटिंग के लिए ट्रेन्ड प्लंबर चाहिए।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["plumbing", "workplace_safety", "basic_maths"]
+    nice_skills: ["customer_handling", "construction_basics"]
+    job_keywords:
+      en: ["plumber", "plumbing technician", "pipe fitter plumber", "sanitary fitter", "plumbing helper"]
+      hi: ["प्लंबर", "नल मिस्त्री"]
+    typical_salary_inr_month: [10000, 18000]
+  - id: "construction_worker_skilled"
+    field: "construction_plumbing"
+    title: {en: "Skilled construction worker (bar bender, mason, shuttering)", hi: "कुशल निर्माण कारीगर (सरिया, राजमिस्त्री, सेंटरिंग)"}
+    summary: {en: "Big construction projects hire trained bar benders, masons and shuttering carpenters.", hi: "बड़े कंस्ट्रक्शन प्रोजेक्ट ट्रेन्ड सरिया बाँधने वाले, राजमिस्त्री और सेंटरिंग कारीगर रखते हैं।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["construction_basics", "workplace_safety", "basic_maths"]
+    nice_skills: ["engineering_drawing", "teamwork"]
+    job_keywords:
+      en: ["bar bender", "mason", "shuttering carpenter", "formwork carpenter", "steel fixer", "construction worker", "scaffolder"]
+      hi: ["राजमिस्त्री", "सरिया", "सेंटरिंग कारीगर", "मिस्त्री"]
+    typical_salary_inr_month: [12000, 20000]
+  - id: "site_supervisor"
+    field: "construction_plumbing"
+    title: {en: "Construction site supervisor (civil)", hi: "कंस्ट्रक्शन साइट सुपरवाइज़र (सिविल)"}
+    summary: {en: "Builders and contractors hire civil diploma holders to supervise work, labour and material.", hi: "बिल्डर और ठेकेदार काम, मज़दूर और सामान की देखरेख के लिए सिविल डिप्लोमा वाले रखते हैं।"}
+    min_qualification: "diploma"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "phone"
+    interests: ["field", "numbers"]
+    required_skills: ["site_supervision", "engineering_drawing", "quantity_estimation", "workplace_safety"]
+    nice_skills: ["autocad", "excel_basic", "team_supervision"]
+    job_keywords:
+      en: ["site supervisor", "civil supervisor", "site engineer", "junior engineer civil", "construction supervisor", "billing engineer"]
+      hi: ["साइट सुपरवाइजर", "सिविल सुपरवाइजर"]
+    typical_salary_inr_month: [14000, 25000]
+  - id: "autocad_draughtsman"
+    field: "construction_plumbing"
+    title: {en: "AutoCAD draughtsman (civil / mechanical)", hi: "AutoCAD ड्राफ़्ट्समैन (सिविल / मैकेनिकल)"}
+    summary: {en: "Architects, builders and engineering firms hire draughtsmen to prepare drawings in AutoCAD.", hi: "आर्किटेक्ट, बिल्डर और इंजीनियरिंग फ़र्म AutoCAD में नक्शे बनाने वाले ड्राफ़्ट्समैन रखते हैं।"}
+    min_qualification: "iti"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "own_computer"
+    interests: ["computers"]
+    required_skills: ["autocad", "engineering_drawing", "computer_basics"]
+    nice_skills: ["quantity_estimation", "excel_basic"]
+    job_keywords:
+      en: ["autocad draughtsman", "draughtsman", "draftsman", "cad operator", "autocad operator", "cad draftsman"]
+      hi: ["ड्राफ्ट्समैन", "ऑटोकैड ऑपरेटर", "नक्शा"]
+    typical_salary_inr_month: [12000, 20000]
+  - id: "mobile_repair_technician"
+    field: "mobile_telecom"
+    title: {en: "Mobile phone repair technician", hi: "मोबाइल फ़ोन रिपेयर टेक्नीशियन"}
+    summary: {en: "Mobile shops and brand service centres hire technicians; many later open their own shop.", hi: "मोबाइल दुकानें और कंपनी के सर्विस सेंटर टेक्नीशियन रखते हैं; कई बाद में अपनी दुकान खोलते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field", "people"]
+    required_skills: ["mobile_repair", "mobile_software", "electronics_basics", "customer_handling"]
+    nice_skills: ["electronics_repair", "digital_payments"]
+    job_keywords:
+      en: ["mobile technician", "mobile repair", "mobile repairing", "smartphone technician", "mobile engineer", "service centre technician"]
+      hi: ["मोबाइल मैकेनिक", "मोबाइल रिपेयरिंग"]
+    typical_salary_inr_month: [9000, 16000]
+  - id: "fibre_technician"
+    field: "mobile_telecom"
+    title: {en: "Fibre / broadband (FTTH) technician", hi: "फ़ाइबर / ब्रॉडबैंड (FTTH) टेक्नीशियन"}
+    summary: {en: "Broadband companies and their contractors hire technicians to lay, splice and install fibre connections.", hi: "ब्रॉडबैंड कंपनियाँ और ठेकेदार फ़ाइबर बिछाने, जोड़ने और कनेक्शन लगाने वाले टेक्नीशियन रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["fibre_splicing", "broadband_installation", "networking_basics", "workplace_safety"]
+    nice_skills: ["driving_two_wheeler", "customer_handling"]
+    job_keywords:
+      en: ["ftth technician", "fiber technician", "fibre technician", "splicer", "broadband technician", "installation technician", "field technician"]
+      hi: ["फाइबर टेक्नीशियन", "ब्रॉडबैंड टेक्नीशियन"]
+    typical_salary_inr_month: [11000, 18000]
+  - id: "telecom_tower_technician"
+    field: "mobile_telecom"
+    title: {en: "Telecom tower / field technician", hi: "टेलीकॉम टावर / फ़ील्ड टेक्नीशियन"}
+    summary: {en: "Tower companies and telecom contractors hire ITI/diploma technicians for site maintenance.", hi: "टावर कंपनियाँ और टेलीकॉम ठेकेदार साइट मेंटेनेंस के लिए ITI/डिप्लोमा टेक्नीशियन रखते हैं।"}
+    min_qualification: "iti"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["telecom_field", "electrical_safety", "workplace_safety", "electronics_basics"]
+    nice_skills: ["driving_two_wheeler", "electrical_wiring"]
+    job_keywords:
+      en: ["tower technician", "telecom technician", "site technician", "bts technician", "o&m technician", "rigger"]
+      hi: ["टावर टेक्नीशियन", "टेलीकॉम टेक्नीशियन"]
+    typical_salary_inr_month: [11000, 18000]
+  - id: "beauty_therapist"
+    field: "beauty_wellness"
+    title: {en: "Beautician / beauty therapist", hi: "ब्यूटीशियन / ब्यूटी थेरेपिस्ट"}
+    summary: {en: "Salons and parlours hire trained beauticians; many women run a home parlour.", hi: "सैलून और पार्लर ट्रेन्ड ब्यूटीशियन रखते हैं; कई महिलाएँ घर पर पार्लर चलाती हैं।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["people"]
+    required_skills: ["beauty_basics", "customer_handling", "infection_control"]
+    nice_skills: ["makeup", "mehndi", "hair_styling", "digital_payments"]
+    job_keywords:
+      en: ["beautician", "beauty therapist", "beauty advisor", "parlour staff", "salon executive", "makeup artist"]
+      hi: ["ब्यूटीशियन", "पार्लर", "मेकअप आर्टिस्ट"]
+    typical_salary_inr_month: [8000, 16000]
+  - id: "hair_stylist"
+    field: "beauty_wellness"
+    title: {en: "Hair stylist / salon assistant", hi: "हेयर स्टाइलिस्ट / सैलून असिस्टेंट"}
+    summary: {en: "Unisex salons and barber chains hire trained hair stylists.", hi: "यूनिसेक्स सैलून और सैलून चेन ट्रेन्ड हेयर स्टाइलिस्ट रखते हैं।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["people"]
+    required_skills: ["hair_styling", "customer_handling", "infection_control"]
+    nice_skills: ["beauty_basics", "grooming_etiquette"]
+    job_keywords:
+      en: ["hair stylist", "hairdresser", "barber", "salon assistant", "hair dresser", "unisex salon"]
+      hi: ["हेयर स्टाइलिस्ट", "नाई", "सैलून"]
+    typical_salary_inr_month: [9000, 18000]
+  - id: "tailor"
+    field: "apparel_tailoring"
+    title: {en: "Tailor (boutique / self-employed)", hi: "टेलर (बुटीक / ख़ुद का काम)"}
+    summary: {en: "Boutiques and tailoring shops hire tailors; many work from home for local customers.", hi: "बुटीक और टेलरिंग शॉप टेलर रखते हैं; बहुत से लोग घर से ही ग्राहकों के कपड़े सिलते हैं।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field", "people"]
+    required_skills: ["tailoring", "pattern_making", "customer_handling"]
+    nice_skills: ["embroidery", "digital_payments", "social_media_marketing"]
+    job_keywords:
+      en: ["tailor", "ladies tailor", "boutique tailor", "master tailor", "cutting master", "alteration tailor"]
+      hi: ["दर्जी", "टेलर", "कटिंग मास्टर", "सिलाई"]
+    typical_salary_inr_month: [8000, 15000]
+  - id: "sewing_machine_operator"
+    field: "apparel_tailoring"
+    title: {en: "Sewing machine operator (garment factory)", hi: "सिलाई मशीन ऑपरेटर (गारमेंट फ़ैक्टरी)"}
+    summary: {en: "Garment export units hire trained operators for industrial sewing machines.", hi: "गारमेंट एक्सपोर्ट यूनिट इंडस्ट्रियल सिलाई मशीन के लिए ट्रेन्ड ऑपरेटर रखती हैं।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["sewing_machine_operation", "tailoring", "workplace_safety"]
+    nice_skills: ["garment_quality", "embroidery"]
+    job_keywords:
+      en: ["sewing machine operator", "machine operator garment", "tailor garment factory", "stitching operator", "overlock operator", "garment operator"]
+      hi: ["सिलाई मशीन ऑपरेटर", "गारमेंट फैक्ट्री"]
+    typical_salary_inr_month: [9000, 14000]
+  - id: "social_media_executive"
+    field: "digital_marketing"
+    title: {en: "Social media executive", hi: "सोशल मीडिया एग्ज़ीक्यूटिव"}
+    summary: {en: "Local businesses, coaching centres and agencies hire people to run Instagram, Facebook and YouTube pages.", hi: "लोकल बिज़नेस, कोचिंग और एजेंसियाँ इंस्टाग्राम, फ़ेसबुक और यूट्यूब पेज चलाने वाले लोग रखती हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "phone"
+    interests: ["computers", "people"]
+    required_skills: ["social_media_marketing", "canva_design", "content_writing", "smartphone_internet"]
+    nice_skills: ["video_editing", "paid_ads", "digital_marketing_basics"]
+    job_keywords:
+      en: ["social media executive", "social media manager", "social media marketing", "smm executive", "instagram manager", "content creator"]
+      hi: ["सोशल मीडिया"]
+    typical_salary_inr_month: [10000, 18000]
+  - id: "digital_marketing_executive"
+    field: "digital_marketing"
+    title: {en: "Digital marketing executive (SEO / ads)", hi: "डिजिटल मार्केटिंग एग्ज़ीक्यूटिव (SEO / विज्ञापन)"}
+    summary: {en: "Agencies and businesses hire graduates to run SEO, Google/Meta ads and track results.", hi: "एजेंसियाँ और कंपनियाँ SEO, Google/Meta विज्ञापन चलाने और नतीजे देखने के लिए ग्रेजुएट रखती हैं।"}
+    min_qualification: "graduate"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "shared_computer"
+    interests: ["computers", "numbers"]
+    required_skills: ["digital_marketing_basics", "seo_basics", "paid_ads", "excel_basic"]
+    nice_skills: ["social_media_marketing", "content_writing", "canva_design"]
+    job_keywords:
+      en: ["digital marketing executive", "seo executive", "ppc executive", "performance marketing", "digital marketer", "sem executive"]
+      hi: ["डिजिटल मार्केटिंग"]
+    typical_salary_inr_month: [12000, 22000]
+  - id: "graphic_designer"
+    field: "design_video"
+    title: {en: "Graphic designer (junior)", hi: "ग्राफ़िक डिज़ाइनर (जूनियर)"}
+    summary: {en: "Printing presses, agencies and online businesses hire designers for posters, logos and social posts.", hi: "प्रिंटिंग प्रेस, एजेंसियाँ और ऑनलाइन बिज़नेस पोस्टर, लोगो और सोशल पोस्ट के लिए डिज़ाइनर रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "own_computer"
+    interests: ["computers"]
+    required_skills: ["graphic_design", "canva_design", "dtp_publishing"]
+    nice_skills: ["video_editing", "motion_graphics", "social_media_marketing"]
+    job_keywords:
+      en: ["graphic designer", "junior graphic designer", "designer", "photoshop designer", "coreldraw designer", "creative designer"]
+      hi: ["ग्राफिक डिजाइनर", "डिजाइनर"]
+    typical_salary_inr_month: [10000, 20000]
+  - id: "video_editor"
+    field: "design_video"
+    title: {en: "Video editor (reels / YouTube)", hi: "वीडियो एडिटर (रील्स / यूट्यूब)"}
+    summary: {en: "YouTubers, coaching institutes, wedding studios and agencies hire video editors.", hi: "यूट्यूबर, कोचिंग, वेडिंग स्टूडियो और एजेंसियाँ वीडियो एडिटर रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "own_computer"
+    interests: ["computers"]
+    required_skills: ["video_editing", "canva_design", "computer_basics"]
+    nice_skills: ["motion_graphics", "graphic_design", "social_media_marketing"]
+    job_keywords:
+      en: ["video editor", "video editing", "reels editor", "youtube editor", "wedding video editor", "post production"]
+      hi: ["वीडियो एडिटर"]
+    typical_salary_inr_month: [10000, 20000]
+  - id: "junior_web_developer"
+    field: "web_app_dev"
+    title: {en: "Junior web developer", hi: "जूनियर वेब डेवलपर"}
+    summary: {en: "Small IT firms and agencies hire freshers who can build websites with HTML, CSS, JavaScript/WordPress.", hi: "छोटी IT कंपनियाँ और एजेंसियाँ HTML, CSS, JavaScript/WordPress से वेबसाइट बनाने वाले फ़्रेशर रखती हैं।"}
+    min_qualification: "graduate"
+    accepted_subjects: ["computer science", "computer applications", "information technology", "bca", "bsc it", "mca", "engineering"]
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "own_computer"
+    interests: ["computers"]
+    required_skills: ["html_css", "javascript_basics", "git_basics", "php_wordpress"]
+    nice_skills: ["react_basics", "sql_basics", "seo_basics"]
+    job_keywords:
+      en: ["web developer", "junior web developer", "front end developer", "frontend developer", "wordpress developer", "php developer", "web designer"]
+      hi: ["वेब डेवलपर"]
+    typical_salary_inr_month: [12000, 25000]
+  - id: "junior_software_developer"
+    field: "web_app_dev"
+    title: {en: "Junior software developer / trainee", hi: "जूनियर सॉफ़्टवेयर डेवलपर / ट्रेनी"}
+    summary: {en: "IT services firms hire engineering and computer graduates as trainees in Java/Python.", hi: "IT सर्विस कंपनियाँ इंजीनियरिंग और कंप्यूटर ग्रेजुएट को Java/Python ट्रेनी के तौर पर रखती हैं।"}
+    min_qualification: "engineering"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "own_computer"
+    interests: ["computers"]
+    required_skills: ["python_basics", "java_basics", "sql_basics", "git_basics", "problem_solving"]
+    nice_skills: ["html_css", "javascript_basics", "cloud_basics", "linux_basics"]
+    job_keywords:
+      en: ["software developer", "junior developer", "trainee software engineer", "associate software engineer", "java developer", "python developer", "graduate engineer trainee"]
+      hi: ["सॉफ्टवेयर डेवलपर"]
+    typical_salary_inr_month: [18000, 35000]
+  - id: "junior_data_analyst"
+    field: "data_analytics"
+    title: {en: "Junior data analyst", hi: "जूनियर डेटा एनालिस्ट"}
+    summary: {en: "Companies hire graduates who can clean data and make reports in Excel, SQL and Power BI.", hi: "कंपनियाँ एक्सेल, SQL और Power BI में डेटा साफ़ करके रिपोर्ट बनाने वाले ग्रेजुएट रखती हैं।"}
+    min_qualification: "graduate"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "own_computer"
+    interests: ["computers", "numbers"]
+    required_skills: ["excel_advanced", "sql_basics", "data_analysis", "power_bi"]
+    nice_skills: ["python_basics", "statistics_basics", "mis_reporting"]
+    job_keywords:
+      en: ["data analyst", "junior data analyst", "business analyst trainee", "reporting analyst", "data analytics", "analyst trainee"]
+      hi: ["डेटा एनालिस्ट"]
+    typical_salary_inr_month: [15000, 28000]
+  - id: "agri_input_sales"
+    field: "agriculture_allied"
+    title: {en: "Agri-input sales / field assistant", hi: "कृषि-इनपुट सेल्स / फ़ील्ड असिस्टेंट"}
+    summary: {en: "Seed, fertiliser and pesticide companies and dealers hire field staff to advise farmers and sell products.", hi: "बीज, खाद और दवा कंपनियाँ/डीलर किसानों को सलाह देने और बेचने के लिए फ़ील्ड स्टाफ़ रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field", "people"]
+    required_skills: ["agri_inputs", "crop_advisory", "sales_talk", "driving_two_wheeler"]
+    nice_skills: ["digital_payments", "hindi_communication", "smartphone_internet"]
+    job_keywords:
+      en: ["agri sales", "field assistant agriculture", "agronomist trainee", "territory sales officer agri", "fertilizer sales", "seed sales", "krishi mitra"]
+      hi: ["कृषि सेल्स", "खाद बीज", "फील्ड असिस्टेंट"]
+    typical_salary_inr_month: [10000, 18000]
+  - id: "dairy_farm_supervisor"
+    field: "agriculture_allied"
+    title: {en: "Dairy / farm supervisor", hi: "डेयरी / फ़ार्म सुपरवाइज़र"}
+    summary: {en: "Dairy cooperatives, milk plants and large farms hire supervisors for animals, milk collection and records.", hi: "डेयरी सहकारी, मिल्क प्लांट और बड़े फ़ार्म पशु, दूध संग्रह और रिकॉर्ड के लिए सुपरवाइज़र रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["dairy_management", "records_management", "team_supervision"]
+    nice_skills: ["poultry", "basic_maths", "smartphone_internet"]
+    job_keywords:
+      en: ["dairy supervisor", "farm supervisor", "milk collection supervisor", "dairy farm manager", "cattle supervisor", "poultry supervisor"]
+      hi: ["डेयरी सुपरवाइजर", "फार्म सुपरवाइजर"]
+    typical_salary_inr_month: [10000, 16000]
+  - id: "security_guard"
+    field: "security_services"
+    title: {en: "Security guard (PSARA-trained)", hi: "सिक्योरिटी गार्ड (PSARA ट्रेनिंग वाला)"}
+    summary: {en: "Security agencies supply guards to societies, banks, malls and factories; PSARA training is required.", hi: "सिक्योरिटी एजेंसियाँ सोसाइटी, बैंक, मॉल और फ़ैक्टरियों में गार्ड भेजती हैं; PSARA ट्रेनिंग ज़रूरी है।"}
+    min_qualification: "other"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field", "people"]
+    required_skills: ["security_guarding", "fire_safety", "first_aid", "hindi_communication"]
+    nice_skills: ["cctv_installation", "grooming_etiquette", "english_basic"]
+    job_keywords:
+      en: ["security guard", "security officer", "security supervisor", "guard", "bouncer", "gunman"]
+      hi: ["सिक्योरिटी गार्ड", "गार्ड", "चौकीदार"]
+    typical_salary_inr_month: [10000, 16000]
+  - id: "cctv_technician"
+    field: "security_services"
+    title: {en: "CCTV installation technician", hi: "CCTV इंस्टॉलेशन टेक्नीशियन"}
+    summary: {en: "Security system dealers hire technicians to install and maintain CCTV cameras in shops, homes and offices.", hi: "सिक्योरिटी सिस्टम डीलर दुकानों, घरों और ऑफ़िस में CCTV लगाने-ठीक करने वाले टेक्नीशियन रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "low"
+    device_min: "phone"
+    interests: ["field"]
+    required_skills: ["cctv_installation", "electronics_basics", "networking_basics", "electrical_safety"]
+    nice_skills: ["customer_handling", "driving_two_wheeler"]
+    job_keywords:
+      en: ["cctv technician", "cctv installer", "security system technician", "surveillance technician", "cctv engineer"]
+      hi: ["सीसीटीवी टेक्नीशियन", "कैमरा मिस्त्री"]
+    typical_salary_inr_month: [10000, 18000]
+  - id: "front_desk_receptionist"
+    field: "office_admin_hr"
+    title: {en: "Receptionist / front desk executive", hi: "रिसेप्शनिस्ट / फ़्रंट डेस्क एग्ज़ीक्यूटिव"}
+    summary: {en: "Hospitals, clinics, schools and offices hire receptionists to greet visitors and manage calls.", hi: "अस्पताल, क्लिनिक, स्कूल और ऑफ़िस आने वालों का स्वागत और फ़ोन संभालने के लिए रिसेप्शनिस्ट रखते हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "shared_computer"
+    interests: ["people"]
+    required_skills: ["reception_skills", "telephone_etiquette", "spoken_english", "computer_basics"]
+    nice_skills: ["ms_word", "excel_basic", "grooming_etiquette", "records_management"]
+    job_keywords:
+      en: ["receptionist", "front desk executive", "front office executive", "reception executive", "clinic receptionist", "hospital receptionist"]
+      hi: ["रिसेप्शनिस्ट"]
+    typical_salary_inr_month: [9000, 16000]
+  - id: "office_assistant"
+    field: "office_admin_hr"
+    title: {en: "Office / admin assistant", hi: "ऑफ़िस / एडमिन असिस्टेंट"}
+    summary: {en: "Small companies hire admin assistants for supplies, vendors, petty cash, records and letters.", hi: "छोटी कंपनियाँ सामान, वेंडर, पेटी कैश, रिकॉर्ड और चिट्ठियों के लिए एडमिन असिस्टेंट रखती हैं।"}
+    min_qualification: "class12"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "shared_computer"
+    interests: ["people", "computers"]
+    required_skills: ["office_admin", "ms_word", "excel_basic", "records_management", "internet_email"]
+    nice_skills: ["email_etiquette", "cash_handling", "google_workspace"]
+    job_keywords:
+      en: ["office assistant", "admin assistant", "admin executive", "office coordinator", "office administrator", "admin cum accounts"]
+      hi: ["ऑफिस असिस्टेंट", "एडमिन"]
+    typical_salary_inr_month: [10000, 17000]
+  - id: "hr_recruiter"
+    field: "office_admin_hr"
+    title: {en: "HR recruiter / HR executive (fresher)", hi: "HR रिक्रूटर / HR एग्ज़ीक्यूटिव (फ़्रेशर)"}
+    summary: {en: "Placement agencies and companies hire graduates to source, screen and schedule job candidates.", hi: "प्लेसमेंट एजेंसियाँ और कंपनियाँ उम्मीदवार ढूँढने, छाँटने और इंटरव्यू तय करने के लिए ग्रेजुएट रखती हैं।"}
+    min_qualification: "graduate"
+    accepted_subjects: []
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "shared_computer"
+    interests: ["people", "computers"]
+    required_skills: ["recruitment_basics", "telephone_etiquette", "excel_basic", "email_etiquette"]
+    nice_skills: ["tds_payroll", "spoken_english", "crm_basics"]
+    job_keywords:
+      en: ["hr recruiter", "hr executive", "recruitment executive", "talent acquisition executive", "hr trainee", "hr fresher", "placement coordinator"]
+      hi: ["एचआर", "भर्ती"]
+    typical_salary_inr_month: [11000, 20000]
