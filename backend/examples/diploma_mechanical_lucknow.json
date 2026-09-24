@@ -57,62 +57,14 @@
         "fit": "good"
       },
       {
-        "roleId": "quality_inspector",
+        "roleId": "telecom_tower_technician",
         "title": {
-          "hi": "क्वालिटी इंस्पेक्टर (फ़ैक्टरी)",
-          "en": "Quality inspector (manufacturing)"
+          "hi": "टेलीकॉम टावर / फ़ील्ड टेक्नीशियन",
+          "en": "Telecom tower / field technician"
         },
         "reason": {
-          "hi": "फ़ैक्टरियाँ गेज से पुर्ज़े जाँचने और QC रिकॉर्ड रखने के लिए डिप्लोमा/ITI वाले रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Manufacturing units hire diploma/ITI holders to check parts with gauges and keep QC records. You will learn all 4 skills it needs on this path. Matches your interest in field work."
-        },
-        "demand": {
-          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
-          "en": "Lucknow: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "teaching_assistant",
-        "title": {
-          "hi": "टीचिंग असिस्टेंट / कंप्यूटर लैब इंस्ट्रक्टर",
-          "en": "Teaching assistant / computer lab instructor"
-        },
-        "reason": {
-          "hi": "स्कूल और कंप्यूटर इंस्टिट्यूट शिक्षकों की मदद और कंप्यूटर क्लास चलाने के लिए असिस्टेंट/इंस्ट्रक्टर रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
-          "en": "Schools and computer institutes hire assistants and lab instructors to support teachers and run computer classes. You already have 1 of the 4 skills it needs. Matches your interest in computers."
-        },
-        "demand": {
-          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
-          "en": "Lucknow: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "inventory_executive",
-        "title": {
-          "hi": "इन्वेंटरी / स्टोर कीपर एग्ज़ीक्यूटिव",
-          "en": "Inventory / store keeper executive"
-        },
-        "reason": {
-          "hi": "फ़ैक्टरी, अस्पताल और डिस्ट्रीब्यूटर रजिस्टर और सॉफ़्टवेयर में स्टॉक का हिसाब रखने वाले स्टोर कीपर रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
-          "en": "Factories, hospitals and distributors hire store keepers to track stock in registers and software. You already have 1 of the 4 skills it needs. Matches your interest in computers."
-        },
-        "demand": {
-          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
-          "en": "Lucknow: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "social_media_executive",
-        "title": {
-          "hi": "सोशल मीडिया एग्ज़ीक्यूटिव",
-          "en": "Social media executive"
-        },
-        "reason": {
-          "hi": "लोकल बिज़नेस, कोचिंग और एजेंसियाँ इंस्टाग्राम, फ़ेसबुक और यूट्यूब पेज चलाने वाले लोग रखती हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
-          "en": "Local businesses, coaching centres and agencies hire people to run Instagram, Facebook and YouTube pages. You already have 1 of the 4 skills it needs. Matches your interest in computers."
+          "hi": "टावर कंपनियाँ और टेलीकॉम ठेकेदार साइट मेंटेनेंस के लिए ITI/डिप्लोमा टेक्नीशियन रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Tower companies and telecom contractors hire ITI/diploma technicians for site maintenance. You will learn all 4 skills it needs on this path. Matches your interest in field work."
         },
         "demand": {
           "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
@@ -129,6 +81,54 @@
         "reason": {
           "hi": "फ़ैक्टरियाँ असेंबली और मशीन मेंटेनेंस के लिए ITI फ़िटर रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
           "en": "Factories hire ITI fitters for assembly and machine maintenance. You will learn all 4 skills it needs on this path. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "cnc_operator",
+        "title": {
+          "hi": "CNC / VMC ऑपरेटर",
+          "en": "CNC / VMC operator"
+        },
+        "reason": {
+          "hi": "ऑटो-पार्ट और इंजीनियरिंग यूनिट ट्रेन्ड CNC/VMC ऑपरेटर रखती हैं; प्रोग्रामर को ज़्यादा मिलता है। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Auto-part and engineering units hire trained CNC/VMC operators; programmers earn more. You will learn all 4 skills it needs on this path. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "plumber",
+        "title": {
+          "hi": "प्लंबर",
+          "en": "Plumber"
+        },
+        "reason": {
+          "hi": "बिल्डर, होटल और घरों को पाइपलाइन और बाथरूम फ़िटिंग के लिए ट्रेन्ड प्लंबर चाहिए। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Builders, hotels and households need trained plumbers for pipelines and bathroom fittings. You already have 1 of the 3 skills it needs. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "four_wheeler_technician",
+        "title": {
+          "hi": "कार (फ़ोर-व्हीलर) सर्विस टेक्नीशियन",
+          "en": "Car (four-wheeler) service technician"
+        },
+        "reason": {
+          "hi": "कार डीलर वर्कशॉप सर्विस और मरम्मत के लिए ITI टेक्नीशियन रखती हैं। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Car dealer workshops hire ITI technicians for periodic service and repairs. You will learn all 3 skills it needs on this path. Matches your interest in field work."
         },
         "demand": {
           "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
@@ -191,67 +191,137 @@
     "steps": [
       {
         "course": {
-          "id": "bharatskills_electrician_content",
+          "id": "web_alison_intro_electrical_trade",
           "title": {
-            "hi": "इलेक्ट्रीशियन ट्रेड ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)",
-            "en": "Electrician trade e-books, videos and mock tests (free)"
+            "hi": "इलेक्ट्रिकल ट्रेड का परिचय",
+            "en": "Introduction to the Electrical Trade"
           },
-          "provider": "Bharat Skills (DGT)",
-          "url": "https://bharatskills.gov.in/#bharatskills_electrician_content",
+          "provider": "Alison (publisher: USAID)",
+          "url": "https://alison.com/course/introduction-to-the-electrical-trade-revised",
           "costInr": 0,
-          "totalHours": 150,
+          "totalHours": 2.2,
           "languages": [
-            "hi",
             "en"
           ],
           "device": "phone",
           "credential": {
-            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
-            "en": "No certificate (learning only)"
+            "hi": "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स; डाउनलोड पेड)",
+            "en": "Alison certificate (CPD-accredited course; paid download)"
           },
-          "recognition": "government",
+          "recognition": "completion",
           "prerequisites": [],
           "skills": [
             "electrical_safety",
-            "electrical_wiring",
-            "electronics_basics"
-          ]
+            "electrical_wiring"
+          ],
+          "costNote": {
+            "hi": "एलिसन पर सीखना मुफ़्त (विज्ञापन के साथ); सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)",
+            "en": "Free to learn on Alison (ad-supported); certificate/diploma download is paid (price varies)"
+          }
         },
-        "weeks": 11,
+        "weeks": 1,
         "after": []
       },
       {
         "course": {
-          "id": "bharatskills_welder_content",
+          "id": "web_sidh_welding_assistant_arc",
           "title": {
-            "hi": "वेल्डर ट्रेड ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)",
-            "en": "Welder trade e-books, videos and mock tests (free)"
+            "hi": "वेल्डिंग असिस्टेंट (आर्क)",
+            "en": "Welding Assistant (ARC)"
           },
-          "provider": "Bharat Skills (DGT)",
-          "url": "https://bharatskills.gov.in/#bharatskills_welder_content",
+          "provider": "Skill India Digital Hub (NSDC)",
+          "url": "https://www.skillindiadigital.gov.in/courses/detail/56075317-4ee7-47e9-92d6-f20467f5557d",
           "costInr": 0,
-          "totalHours": 100,
+          "totalHours": 5.0,
           "languages": [
-            "hi",
             "en"
           ],
           "device": "phone",
           "credential": {
-            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
-            "en": "No certificate (learning only)"
+            "hi": "भागीदारी प्रमाणपत्र (स्किल इंडिया डिजिटल हब)",
+            "en": "Certificate of Participation (Skill India Digital Hub)"
           },
           "recognition": "government",
           "prerequisites": [],
           "skills": [
             "welding",
             "workplace_safety"
-          ]
+          ],
+          "costNote": {
+            "hi": "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)",
+            "en": "Free on Skill India Digital Hub (free registration)"
+          }
         },
-        "weeks": 8,
+        "weeks": 1,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "web_sidh_solar_pv_installer_suryamitra",
+          "title": {
+            "hi": "सोलर पीवी इंस्टॉलर (सूर्यमित्र)",
+            "en": "Solar PV Installer (Suryamitra)"
+          },
+          "provider": "Skill India Digital Hub (Skill Council for Green Jobs)",
+          "url": "https://www.skillindiadigital.gov.in/courses/detail/83f8141d-b4a0-49c5-b74e-9055fdb7d1b1",
+          "costInr": 0,
+          "totalHours": 14,
+          "languages": [
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "भागीदारी प्रमाणपत्र (स्किल इंडिया डिजिटल हब)",
+            "en": "Certificate of Participation (Skill India Digital Hub)"
+          },
+          "recognition": "government",
+          "prerequisites": [],
+          "skills": [
+            "electrical_safety",
+            "solar_installation"
+          ],
+          "costNote": {
+            "hi": "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)",
+            "en": "Free on Skill India Digital Hub (free registration)"
+          }
+        },
+        "weeks": 1,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "web_sidh_assistant_electrician",
+          "title": {
+            "hi": "असिस्टेंट इलेक्ट्रीशियन",
+            "en": "Assistant Electrician"
+          },
+          "provider": "Skill India Digital Hub (NSDC)",
+          "url": "https://www.skillindiadigital.gov.in/courses/detail/fa75d290-1063-4af3-8100-e4010915afbf",
+          "costInr": 0,
+          "totalHours": 5.0,
+          "languages": [
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "भागीदारी प्रमाणपत्र (स्किल इंडिया डिजिटल हब)",
+            "en": "Certificate of Participation (Skill India Digital Hub)"
+          },
+          "recognition": "government",
+          "prerequisites": [],
+          "skills": [
+            "electrical_wiring"
+          ],
+          "costNote": {
+            "hi": "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)",
+            "en": "Free on Skill India Digital Hub (free registration)"
+          }
+        },
+        "weeks": 1,
         "after": []
       }
     ],
-    "totalWeeks": 19,
+    "totalWeeks": 4,
     "totalCostInr": 0,
     "weeklyHours": 14,
     "notes": [
@@ -260,12 +330,12 @@
         "en": "We don't have job-post data for Uttar Pradesh yet, so jobs are ranked on your answers only."
       },
       {
-        "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",
-        "en": "Every course on your path is free."
+        "hi": "इस नौकरी के लिए कंपनियाँ आम तौर पर लगभग 40 घंटे की ट्रेनिंग चाहती हैं, इसलिए गहराई से सीखने के लिए असिस्टेंट इलेक्ट्रीशियन और सोलर पीवी इंस्टॉलर (सूर्यमित्र) भी जोड़ा है।",
+        "en": "Employers usually expect about 40 hours of training for this job, so we added Assistant Electrician and Solar PV Installer (Suryamitra) to go deeper."
       },
       {
-        "hi": "जहाँ हो सका, हमने हिन्दी में पढ़ाए जाने वाले कोर्स चुने हैं।",
-        "en": "Where possible, we picked courses taught in Hindi."
+        "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",
+        "en": "Every course on your path is free."
       }
     ]
   }

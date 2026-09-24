@@ -5,6 +5,7 @@
     "roles            read=75 loaded=75 skipped=0 warnings=0, fields=24, role_skills=504  <- /home/user/CourseDigi/shared/taxonomy/roles.yaml",
     "cities           read=246 loaded=246 skipped=0 warnings=0  <- /home/user/CourseDigi/shared/reference/cities.json",
     "courses_curated  read=222 loaded=222 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=212  <- /home/user/CourseDigi/shared/curated/courses.yaml",
+    "courses_curated  read=199 loaded=199 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=111  <- /home/user/CourseDigi/shared/curated/courses_web.yaml",
     "courses_scraped  /home/user/CourseDigi/scraper/exports/courses.jsonl: not found (skipped)",
     "skill_demand     /home/user/CourseDigi/scraper/exports/skill_demand.csv: not found (skipped)",
     "role_demand      /home/user/CourseDigi/scraper/exports/role_demand.csv: not found (skipped)"
@@ -12,21 +13,22 @@
   "personas": {
     "class12_hindi_phone_lucknow": {
       "roles": [
-        "home_tutor",
         "tailor",
+        "home_tutor",
         "insurance_advisor",
         "security_guard",
+        "retail_sales_associate",
         "preschool_teacher",
-        "bank_bc_agent",
         "mobile_repair_technician",
-        "field_sales_executive"
+        "bank_bc_agent"
       ],
-      "selectedRoleId": "home_tutor",
+      "selectedRoleId": "tailor",
       "steps": 3,
-      "totalWeeks": 17,
+      "totalWeeks": 12,
       "totalCostInr": 0,
       "notes": [
         "We don't have job-post data for Lucknow yet, so jobs are ranked on your answers only.",
+        "Classes for Usha Silai School – tailoring training (community schools) are held at a nearby training centre - check availability in your district.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]
@@ -34,13 +36,13 @@
     "iti_electrician_jaipur": {
       "roles": [
         "electrician",
+        "solar_technician",
+        "plumber",
         "telecom_tower_technician",
         "fitter",
+        "four_wheeler_technician",
         "warehouse_associate",
-        "plumber",
-        "construction_worker_skilled",
-        "cnc_operator",
-        "four_wheeler_technician"
+        "cnc_operator"
       ],
       "selectedRoleId": "electrician",
       "steps": 0,
@@ -55,20 +57,20 @@
       "roles": [
         "accounts_assistant",
         "back_office_executive",
-        "bank_bc_agent",
         "digital_marketing_executive",
         "loan_sales_officer",
         "mis_executive",
+        "bank_bc_agent",
         "hr_recruiter",
         "insurance_advisor"
       ],
       "selectedRoleId": "accounts_assistant",
       "steps": 3,
-      "totalWeeks": 6,
+      "totalWeeks": 10,
       "totalCostInr": 0,
       "notes": [
         "We don't have job-post data for Jaipur yet, so jobs are ranked on your answers only.",
-        "Employers usually expect about 40 hours of training for this job, so we added Goods and Services Tax (University of Mysore) to go deeper.",
+        "Employers usually expect about 40 hours of training for this job, so we added Certificate Course in Computer Basics and Accounting to go deeper.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]
@@ -78,11 +80,11 @@
         "primary_teacher",
         "home_tutor",
         "preschool_teacher",
-        "social_media_executive",
         "electrician",
-        "field_sales_executive",
-        "agri_input_sales",
-        "fitter"
+        "plumber",
+        "telecom_tower_technician",
+        "general_duty_assistant",
+        "four_wheeler_technician"
       ],
       "selectedRoleId": "primary_teacher",
       "steps": 2,
@@ -98,13 +100,13 @@
     "engineering_grad_anywhere": {
       "roles": [
         "manual_tester",
-        "it_helpdesk",
         "hardware_technician",
+        "it_helpdesk",
         "junior_web_developer",
-        "junior_software_developer",
         "junior_data_analyst",
         "network_support",
-        "automation_tester"
+        "automation_tester",
+        "junior_software_developer"
       ],
       "selectedRoleId": "manual_tester",
       "steps": 2,
@@ -122,14 +124,14 @@
         "security_guard",
         "home_tutor",
         "insurance_advisor",
+        "retail_sales_associate",
         "preschool_teacher",
         "telecaller",
-        "bank_bc_agent",
         "mobile_repair_technician"
       ],
       "selectedRoleId": "tailor",
       "steps": 3,
-      "totalWeeks": 17,
+      "totalWeeks": 12,
       "totalCostInr": 0,
       "notes": [
         "We don't have job-post data for Sitapur yet, so jobs are ranked on your answers only.",
@@ -142,21 +144,21 @@
       "roles": [
         "electrician",
         "network_support",
-        "quality_inspector",
-        "teaching_assistant",
-        "inventory_executive",
-        "social_media_executive",
+        "telecom_tower_technician",
         "fitter",
+        "cnc_operator",
+        "plumber",
+        "four_wheeler_technician",
         "two_wheeler_technician"
       ],
       "selectedRoleId": "electrician",
-      "steps": 2,
-      "totalWeeks": 19,
+      "steps": 4,
+      "totalWeeks": 4,
       "totalCostInr": 0,
       "notes": [
         "We don't have job-post data for Uttar Pradesh yet, so jobs are ranked on your answers only.",
-        "Every course on your path is free.",
-        "Where possible, we picked courses taught in Hindi."
+        "Employers usually expect about 40 hours of training for this job, so we added Assistant Electrician and Solar PV Installer (Suryamitra) to go deeper.",
+        "Every course on your path is free."
       ]
     }
   }

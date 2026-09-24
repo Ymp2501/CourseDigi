@@ -40,6 +40,38 @@
         "fit": "good"
       },
       {
+        "roleId": "solar_technician",
+        "title": {
+          "hi": "सोलर PV इंस्टॉलर / टेक्नीशियन",
+          "en": "Solar PV installer / technician"
+        },
+        "reason": {
+          "hi": "रूफ़टॉप सोलर योजनाएँ और सोलर कंपनियाँ ट्रेन्ड इंस्टॉलर और मेंटेनेंस टेक्नीशियन रखती हैं। इसके लिए ज़रूरी 4 में से 3 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Rooftop solar schemes and solar companies need trained installers and maintenance technicians. You already have 3 of the 4 skills it needs. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "plumber",
+        "title": {
+          "hi": "प्लंबर",
+          "en": "Plumber"
+        },
+        "reason": {
+          "hi": "बिल्डर, होटल और घरों को पाइपलाइन और बाथरूम फ़िटिंग के लिए ट्रेन्ड प्लंबर चाहिए। इसके लिए ज़रूरी 3 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Builders, hotels and households need trained plumbers for pipelines and bathroom fittings. You already have 2 of the 3 skills it needs. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
         "roleId": "telecom_tower_technician",
         "title": {
           "hi": "टेलीकॉम टावर / फ़ील्ड टेक्नीशियन",
@@ -72,6 +104,22 @@
         "fit": "good"
       },
       {
+        "roleId": "four_wheeler_technician",
+        "title": {
+          "hi": "कार (फ़ोर-व्हीलर) सर्विस टेक्नीशियन",
+          "en": "Car (four-wheeler) service technician"
+        },
+        "reason": {
+          "hi": "कार डीलर वर्कशॉप सर्विस और मरम्मत के लिए ITI टेक्नीशियन रखती हैं। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Car dealer workshops hire ITI technicians for periodic service and repairs. You already have 1 of the 3 skills it needs. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
         "roleId": "warehouse_associate",
         "title": {
           "hi": "वेयरहाउस एसोसिएट (पिकर / पैकर)",
@@ -88,38 +136,6 @@
         "fit": "good"
       },
       {
-        "roleId": "plumber",
-        "title": {
-          "hi": "प्लंबर",
-          "en": "Plumber"
-        },
-        "reason": {
-          "hi": "बिल्डर, होटल और घरों को पाइपलाइन और बाथरूम फ़िटिंग के लिए ट्रेन्ड प्लंबर चाहिए। इसके लिए ज़रूरी 3 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Builders, hotels and households need trained plumbers for pipelines and bathroom fittings. You already have 2 of the 3 skills it needs. Matches your interest in field work."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "construction_worker_skilled",
-        "title": {
-          "hi": "कुशल निर्माण कारीगर (सरिया, राजमिस्त्री, सेंटरिंग)",
-          "en": "Skilled construction worker (bar bender, mason, shuttering)"
-        },
-        "reason": {
-          "hi": "बड़े कंस्ट्रक्शन प्रोजेक्ट ट्रेन्ड सरिया बाँधने वाले, राजमिस्त्री और सेंटरिंग कारीगर रखते हैं। इसके लिए ज़रूरी 3 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Big construction projects hire trained bar benders, masons and shuttering carpenters. You already have 2 of the 3 skills it needs. Matches your interest in field work."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
         "roleId": "cnc_operator",
         "title": {
           "hi": "CNC / VMC ऑपरेटर",
@@ -128,22 +144,6 @@
         "reason": {
           "hi": "ऑटो-पार्ट और इंजीनियरिंग यूनिट ट्रेन्ड CNC/VMC ऑपरेटर रखती हैं; प्रोग्रामर को ज़्यादा मिलता है। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
           "en": "Auto-part and engineering units hire trained CNC/VMC operators; programmers earn more. You will learn all 4 skills it needs on this path. Matches your interest in field work."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "four_wheeler_technician",
-        "title": {
-          "hi": "कार (फ़ोर-व्हीलर) सर्विस टेक्नीशियन",
-          "en": "Car (four-wheeler) service technician"
-        },
-        "reason": {
-          "hi": "कार डीलर वर्कशॉप सर्विस और मरम्मत के लिए ITI टेक्नीशियन रखती हैं। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Car dealer workshops hire ITI technicians for periodic service and repairs. You already have 1 of the 3 skills it needs. Matches your interest in field work."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",

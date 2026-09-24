@@ -56,22 +56,6 @@
         "fit": "good"
       },
       {
-        "roleId": "bank_bc_agent",
-        "title": {
-          "hi": "बैंक मित्र / CSP ऑपरेटर",
-          "en": "Bank business correspondent / CSP operator"
-        },
-        "reason": {
-          "hi": "बैंक और CSC सेंटर इलाक़े में खाता खोलने, KYC और लेन-देन करने के लिए बैंक मित्र रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
-          "en": "Banks and CSC centres need business correspondents to open accounts, do KYC and cash transactions in their area. You will learn all 4 skills it needs on this path. It uses your commerce degree. Matches your interest in numbers and accounts."
-        },
-        "demand": {
-          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
-          "en": "Jaipur: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
         "roleId": "digital_marketing_executive",
         "title": {
           "hi": "डिजिटल मार्केटिंग एग्ज़ीक्यूटिव (SEO / विज्ञापन)",
@@ -112,6 +96,22 @@
         "reason": {
           "hi": "कंपनियों को मैनेजरों के लिए रोज़ की एक्सेल रिपोर्ट और डैशबोर्ड बनाने वाले लोग चाहिए। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
           "en": "Companies need staff who can build daily Excel reports and dashboards for managers. You will learn all 4 skills it needs on this path. It uses your commerce degree. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "bank_bc_agent",
+        "title": {
+          "hi": "बैंक मित्र / CSP ऑपरेटर",
+          "en": "Bank business correspondent / CSP operator"
+        },
+        "reason": {
+          "hi": "बैंक और CSC सेंटर इलाक़े में खाता खोलने, KYC और लेन-देन करने के लिए बैंक मित्र रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Banks and CSC centres need business correspondents to open accounts, do KYC and cash transactions in their area. You will learn all 4 skills it needs on this path. It uses your commerce degree. Matches your interest in numbers and accounts."
         },
         "demand": {
           "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
@@ -197,6 +197,41 @@
     "steps": [
       {
         "course": {
+          "id": "web_sidh_computer_basics_accounting",
+          "title": {
+            "hi": "कंप्यूटर बेसिक्स और अकाउंटिंग सर्टिफिकेट कोर्स",
+            "en": "Certificate Course in Computer Basics and Accounting"
+          },
+          "provider": "Skill India Digital Hub (Reliance Foundation Skilling Academy)",
+          "url": "https://www.skillindiadigital.gov.in/courses/detail/45623c0c-f741-4099-926c-8be044dcd16c",
+          "costInr": 0,
+          "totalHours": 90,
+          "languages": [
+            "en"
+          ],
+          "device": "computer",
+          "credential": {
+            "hi": "कोर्स पूरा करने का प्रमाणपत्र (स्किल इंडिया डिजिटल हब)",
+            "en": "Certificate of Completion (Skill India Digital Hub)"
+          },
+          "recognition": "government",
+          "prerequisites": [],
+          "skills": [
+            "accounting_basics",
+            "computer_basics",
+            "excel_basic",
+            "ms_word"
+          ],
+          "costNote": {
+            "hi": "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)",
+            "en": "Free on Skill India Digital Hub (free registration)"
+          }
+        },
+        "weeks": 7,
+        "after": []
+      },
+      {
+        "course": {
           "id": "gl_excel_beginners",
           "title": {
             "hi": "शुरुआती लोगों के लिए एक्सेल",
@@ -205,7 +240,7 @@
           "provider": "Great Learning Academy",
           "url": "https://www.mygreatlearning.com/academy/learn-for-free/courses/excel-for-beginners",
           "costInr": 0,
-          "totalHours": 8,
+          "totalHours": 6.8,
           "languages": [
             "en"
           ],
@@ -260,42 +295,9 @@
         },
         "weeks": 2,
         "after": []
-      },
-      {
-        "course": {
-          "id": "swayam_gst_mysore",
-          "title": {
-            "hi": "वस्तु एवं सेवा कर — GST (मैसूर विश्वविद्यालय)",
-            "en": "Goods and Services Tax (University of Mysore)"
-          },
-          "provider": "SWAYAM (UGC)",
-          "url": "https://onlinecourses.swayam2.ac.in/ugc19_hs34/preview",
-          "costInr": 0,
-          "totalHours": 30,
-          "languages": [
-            "en"
-          ],
-          "device": "computer",
-          "credential": {
-            "hi": "वैकल्पिक परीक्षा के बाद SWAYAM सर्टिफ़िकेट",
-            "en": "SWAYAM certificate after optional exam"
-          },
-          "recognition": "university",
-          "prerequisites": [],
-          "skills": [
-            "accounting_basics",
-            "gst_basics"
-          ],
-          "costNote": {
-            "hi": "सीखना मुफ़्त; सर्टिफ़िकेट परीक्षा की फ़ीस हो सकती है",
-            "en": "Free to learn; certificate exam may have a fee"
-          }
-        },
-        "weeks": 3,
-        "after": []
       }
     ],
-    "totalWeeks": 6,
+    "totalWeeks": 10,
     "totalCostInr": 0,
     "weeklyHours": 14,
     "notes": [
@@ -304,8 +306,8 @@
         "en": "We don't have job-post data for Jaipur yet, so jobs are ranked on your answers only."
       },
       {
-        "hi": "इस नौकरी के लिए कंपनियाँ आम तौर पर लगभग 40 घंटे की ट्रेनिंग चाहती हैं, इसलिए गहराई से सीखने के लिए वस्तु एवं सेवा कर — GST (मैसूर विश्वविद्यालय) भी जोड़ा है।",
-        "en": "Employers usually expect about 40 hours of training for this job, so we added Goods and Services Tax (University of Mysore) to go deeper."
+        "hi": "इस नौकरी के लिए कंपनियाँ आम तौर पर लगभग 40 घंटे की ट्रेनिंग चाहती हैं, इसलिए गहराई से सीखने के लिए कंप्यूटर बेसिक्स और अकाउंटिंग सर्टिफिकेट कोर्स भी जोड़ा है।",
+        "en": "Employers usually expect about 40 hours of training for this job, so we added Certificate Course in Computer Basics and Accounting to go deeper."
       },
       {
         "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",

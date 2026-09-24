@@ -494,7 +494,7 @@ courses:
     url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/excel-for-beginners"
     cost_inr: 0
     cost_note: {en: "Course content free; the certificate needs a fee", hi: "कोर्स मुफ़्त; सर्टिफ़िकेट के लिए फ़ीस लगती है"}
-    total_hours: 8
+    total_hours: 6.75
     languages: ["en"]
     device: "computer"
     mode: "online"
@@ -510,7 +510,7 @@ courses:
     source_url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/excel-for-beginners"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: 7.5 learning hours; content free, certificate requires a fee."
+    notes: "Checked by Firecrawl page scrape 2026-09-24 (see courses_web_log.md). 6.75 learning hours; content free, certificate requires a fee."
   - id: "gl_excel_intermediate"
     title: {en: "Excel Intermediate (lookups, pivot tables)", hi: "एक्सेल इंटरमीडिएट (लुकअप, पिवट टेबल)"}
     provider: "Great Learning Academy"
@@ -643,12 +643,12 @@ courses:
     fields: ["it_support", "mobile_telecom", "security_services"]
     free_alternative_id: null
     why_paid: null
-    level: 2
+    level: 1
     source: "curated"
     source_url: "https://www.netacad.com/courses/networking-basics"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: free self-paced, about 22 hours."
+    notes: "Checked by Firecrawl page scrape 2026-09-24 (see courses_web_log.md). Beginner level, free self-paced, about 22 hours."
   - id: "cisco_intro_cybersecurity"
     title: {en: "Introduction to Cybersecurity", hi: "साइबर सुरक्षा का परिचय"}
     provider: "Cisco Networking Academy"
@@ -1021,9 +1021,9 @@ courses:
     title: {en: "Customer Service Fundamentals", hi: "कस्टमर सर्विस की बुनियादी बातें"}
     provider: "Knowledge Accelerators (via Coursera)"
     url: "https://www.coursera.org/learn/customer-service-fundamentals"
-    cost_inr: 3000
-    cost_note: {en: "Paid Coursera subscription (₹ price shown at checkout). Financial aid is available per course and can make it free; audit (watch without certificate) is free for many courses", hi: "Coursera की पेड सदस्यता (₹ में कीमत चेकआउट पर)। हर कोर्स के लिए फ़ाइनेंशियल एड माँग सकते हैं जिससे मुफ़्त हो सकता है; बिना सर्टिफ़िकेट ऑडिट अक्सर मुफ़्त"}
-    total_hours: 15
+    cost_inr: 0
+    cost_note: {en: "Free to enroll and audit on Coursera; the certificate is paid (financial aid available)", hi: "Coursera पर मुफ़्त में जुड़ें और देखें; सर्टिफ़िकेट पेड है (फ़ाइनेंशियल एड मिल सकती है)"}
+    total_hours: 10
     languages: ["en"]
     device: "computer"
     mode: "online"
@@ -1032,14 +1032,14 @@ courses:
     prerequisites: []
     skills: ["customer_handling", "telephone_etiquette", "problem_solving"]
     fields: ["customer_service_bpo", "sales_retail_ecommerce"]
-    free_alternative_id: "tcs_ion_career_edge"
-    why_paid: {en: "Structured customer-service simulations; only worth paying if financial aid is refused and you need the certificate.", hi: "कस्टमर सर्विस की अभ्यास वाली ट्रेनिंग; फ़ाइनेंशियल एड न मिले और सर्टिफ़िकेट ज़रूरी हो तभी पैसे दें।"}
+    free_alternative_id: null
+    why_paid: null
     level: 1
     source: "curated"
     source_url: "https://www.coursera.org/learn/customer-service-fundamentals"
-    verified: false
-    verified_at: null
-    notes: "Course page and provider confirmed via search; ₹ cost and hours are rough estimates."
+    verified: true
+    verified_at: "2026-09-24"
+    notes: "Checked by Firecrawl page scrape 2026-09-24 (see courses_web_log.md). 1 week at 10 hours, free to enroll."
   - id: "trailhead_crm_essentials"
     title: {en: "CRM Essentials (Salesforce Trailhead)", hi: "CRM एसेंशियल्स (Salesforce ट्रेलहेड)"}
     provider: "Salesforce Trailhead"
@@ -1253,10 +1253,10 @@ courses:
     url: "https://tallyeducation.com/tepl/offline-courses/tally-essential/"
     cost_inr: 6000
     cost_note: {en: "Rounded estimate — confirm the current fee with the provider", hi: "मोटा अंदाज़ा — ताज़ा फ़ीस संस्थान से पक्का करें"}
-    total_hours: 60
+    total_hours: 35
     languages: ["hi", "en"]
     device: "computer"
-    mode: "online"
+    mode: "in_person"
     credential: {en: "Professional certificate from the company (paid track)", hi: "कंपनी का प्रोफ़ेशनल सर्टिफ़िकेट (पेड ट्रैक)"}
     recognition: "industry"
     prerequisites: []
@@ -1269,7 +1269,7 @@ courses:
     source_url: "https://tallyeducation.com/tepl/offline-courses/tally-essential/"
     verified: false
     verified_at: null
-    notes: "Course existence and 2-year certificate validity confirmed via search; fee and hours NOT confirmed (rough estimates — fees differ by partner centre)."
+    notes: "Checked by Firecrawl page scrape 2026-09-24 (see courses_web_log.md). Level 1 is 35 hours and listed under offline courses (partner centres). Fee not shown on page; ₹6,000 remains a rough estimate."
   - id: "pmkvy_accounts_executive"
     title: {en: "Accounts executive / accounts assistant (Tally) (Skill India job-role course)", hi: "अकाउंट्स एग्ज़ीक्यूटिव / अकाउंट्स असिस्टेंट (टैली) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
@@ -2216,10 +2216,10 @@ courses:
   - id: "coursera_supply_chain_logistics"
     title: {en: "Supply Chain Logistics", hi: "सप्लाई चेन लॉजिस्टिक्स"}
     provider: "Rutgers University (via Coursera)"
-    url: "https://www.coursera.org/#coursera_supply_chain_logistics"
+    url: "https://www.coursera.org/learn/supply-chain-logistics"
     cost_inr: 0
     cost_note: {en: "Free to audit on Coursera; certificate is paid (financial aid available)", hi: "Coursera पर ऑडिट मुफ़्त; सर्टिफ़िकेट पेड है (फ़ाइनेंशियल एड मिल सकती है)"}
-    total_hours: 12
+    total_hours: 10
     languages: ["en"]
     device: "computer"
     mode: "online"
@@ -2230,12 +2230,12 @@ courses:
     fields: ["logistics_warehouse"]
     free_alternative_id: null
     why_paid: null
-    level: 2
+    level: 1
     source: "curated"
-    source_url: "https://www.coursera.org/"
-    verified: false
-    verified_at: null
-    notes: "From prior knowledge; not verified. URL is the provider's catalogue/search page; exact course page not confirmed."
+    source_url: "https://www.coursera.org/learn/supply-chain-logistics"
+    verified: true
+    verified_at: "2026-09-24"
+    notes: "Checked by Firecrawl page scrape 2026-09-24 (see courses_web_log.md). 10 hours, Beginner; free to audit."
   - id: "iti_electrician"
     title: {en: "ITI – Electrician trade (2 years)", hi: "ITI – इलेक्ट्रीशियन ट्रेड (2 साल)"}
     provider: "DGT / ITIs"

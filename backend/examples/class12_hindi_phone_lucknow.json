@@ -20,22 +20,6 @@
   "roadmap": {
     "roles": [
       {
-        "roleId": "home_tutor",
-        "title": {
-          "hi": "होम ट्यूटर / कोचिंग असिस्टेंट",
-          "en": "Home tutor / coaching assistant"
-        },
-        "reason": {
-          "hi": "माता-पिता और कोचिंग सेंटर स्कूल के विषय पढ़ाने और डाउट साफ़ करने के लिए ट्यूटर रखते हैं। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Parents and coaching centres pay tutors to teach school subjects and clear doubts. You will learn all 3 skills it needs on this path. Matches your interest in working with people."
-        },
-        "demand": {
-          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
-          "en": "Lucknow: no job data collected yet"
-        },
-        "fit": "good"
-      },
-      {
         "roleId": "tailor",
         "title": {
           "hi": "टेलर (बुटीक / ख़ुद का काम)",
@@ -44,6 +28,22 @@
         "reason": {
           "hi": "बुटीक और टेलरिंग शॉप टेलर रखते हैं; बहुत से लोग घर से ही ग्राहकों के कपड़े सिलते हैं। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
           "en": "Boutiques and tailoring shops hire tailors; many work from home for local customers. You will learn all 3 skills it needs on this path. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "home_tutor",
+        "title": {
+          "hi": "होम ट्यूटर / कोचिंग असिस्टेंट",
+          "en": "Home tutor / coaching assistant"
+        },
+        "reason": {
+          "hi": "माता-पिता और कोचिंग सेंटर स्कूल के विषय पढ़ाने और डाउट साफ़ करने के लिए ट्यूटर रखते हैं। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Parents and coaching centres pay tutors to teach school subjects and clear doubts. You will learn all 3 skills it needs on this path. Matches your interest in working with people."
         },
         "demand": {
           "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
@@ -84,14 +84,14 @@
         "fit": "good"
       },
       {
-        "roleId": "preschool_teacher",
+        "roleId": "retail_sales_associate",
         "title": {
-          "hi": "प्री-स्कूल / नर्सरी टीचर, ECCE कार्यकर्ता",
-          "en": "Pre-school / nursery teacher, ECCE worker"
+          "hi": "रिटेल सेल्स एसोसिएट (शोरूम/मॉल)",
+          "en": "Retail sales associate"
         },
         "reason": {
-          "hi": "प्ले स्कूल, क्रेच और NGO/ECCE सेंटर छोटे बच्चों की शिक्षा में ट्रेन्ड स्टाफ़ रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Play schools, crèches and NGO/ECCE centres hire caring staff trained in early-childhood education. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
+          "hi": "शोरूम, मॉल और ब्रांड स्टोर ग्राहकों को सामान चुनने और ख़रीदने में मदद करने वाला स्टाफ़ रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Showrooms, malls and brand stores hire staff to help customers choose and buy products. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
         },
         "demand": {
           "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
@@ -100,14 +100,14 @@
         "fit": "good"
       },
       {
-        "roleId": "bank_bc_agent",
+        "roleId": "preschool_teacher",
         "title": {
-          "hi": "बैंक मित्र / CSP ऑपरेटर",
-          "en": "Bank business correspondent / CSP operator"
+          "hi": "प्री-स्कूल / नर्सरी टीचर, ECCE कार्यकर्ता",
+          "en": "Pre-school / nursery teacher, ECCE worker"
         },
         "reason": {
-          "hi": "बैंक और CSC सेंटर इलाक़े में खाता खोलने, KYC और लेन-देन करने के लिए बैंक मित्र रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Banks and CSC centres need business correspondents to open accounts, do KYC and cash transactions in their area. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
+          "hi": "प्ले स्कूल, क्रेच और NGO/ECCE सेंटर छोटे बच्चों की शिक्षा में ट्रेन्ड स्टाफ़ रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Play schools, crèches and NGO/ECCE centres hire caring staff trained in early-childhood education. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
         },
         "demand": {
           "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
@@ -132,14 +132,14 @@
         "fit": "good"
       },
       {
-        "roleId": "field_sales_executive",
+        "roleId": "bank_bc_agent",
         "title": {
-          "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव",
-          "en": "Field sales executive"
+          "hi": "बैंक मित्र / CSP ऑपरेटर",
+          "en": "Bank business correspondent / CSP operator"
         },
         "reason": {
-          "hi": "FMCG, टेलीकॉम और फ़िनटेक कंपनियाँ दुकानों/ग्राहकों के पास जाकर बिक्री बढ़ाने वाला फ़ील्ड स्टाफ़ रखती हैं। इसके लिए ज़रूरी 5 में से 1 हुनर आपके पास पहले से हैं। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "FMCG, telecom and fintech firms hire field staff to visit shops and customers and grow sales. You already have 1 of the 5 skills it needs. Matches your interest in working with people."
+          "hi": "बैंक और CSC सेंटर इलाक़े में खाता खोलने, KYC और लेन-देन करने के लिए बैंक मित्र रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Banks and CSC centres need business correspondents to open accounts, do KYC and cash transactions in their area. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
         },
         "demand": {
           "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
@@ -148,10 +148,24 @@
         "fit": "good"
       }
     ],
-    "selectedRoleId": "home_tutor",
+    "selectedRoleId": "tailor",
     "gap": {
       "have": [],
       "need": [
+        {
+          "id": "tailoring",
+          "name": {
+            "hi": "सिलाई (नाप, कटिंग, सिलना)",
+            "en": "Tailoring (measurement, cutting, stitching)"
+          }
+        },
+        {
+          "id": "pattern_making",
+          "name": {
+            "hi": "पैटर्न बनाना और कपड़ों का डिज़ाइन",
+            "en": "Pattern making and garment design"
+          }
+        },
         {
           "id": "workplace_communication",
           "name": {
@@ -160,17 +174,10 @@
           }
         },
         {
-          "id": "teaching_kids",
+          "id": "customer_handling",
           "name": {
-            "hi": "बच्चों को पढ़ाना",
-            "en": "Teaching children"
-          }
-        },
-        {
-          "id": "subject_tutoring",
-          "name": {
-            "hi": "स्कूल के विषयों की ट्यूशन पढ़ाना",
-            "en": "Tutoring school subjects (tuition)"
+            "hi": "ग्राहकों से बात करना और मदद करना",
+            "en": "Talking to and helping customers"
           }
         }
       ]
@@ -178,104 +185,117 @@
     "steps": [
       {
         "course": {
-          "id": "infosys_springboard",
+          "id": "usha_silai_school",
           "title": {
-            "hi": "इन्फ़ोसिस स्प्रिंगबोर्ड — बिज़नेस कम्युनिकेशन और डिजिटल कोर्स",
-            "en": "Infosys Springboard — business communication & digital courses"
+            "hi": "उषा सिलाई स्कूल – सिलाई ट्रेनिंग (गाँव/मोहल्ले के स्कूल)",
+            "en": "Usha Silai School – tailoring training (community schools)"
           },
-          "provider": "Infosys Springboard",
-          "url": "https://www.infosys.com/about/springboard.html",
+          "provider": "Usha International (CSR)",
+          "url": "https://ushasilaischool.com/",
           "costInr": 0,
-          "totalHours": 20,
+          "totalHours": 60,
           "languages": [
-            "hi",
-            "en"
-          ],
-          "device": "phone",
-          "credential": {
-            "hi": "कंपनी का सर्टिफ़िकेट / डिजिटल बैज",
-            "en": "Company certificate / digital badge"
-          },
-          "recognition": "industry",
-          "prerequisites": [],
-          "skills": [
-            "email_etiquette",
-            "english_writing",
-            "workplace_communication"
-          ]
-        },
-        "weeks": 3,
-        "after": []
-      },
-      {
-        "course": {
-          "id": "diksha_nishtha_fln",
-          "title": {
-            "hi": "निष्ठा – बुनियादी साक्षरता और संख्या ज्ञान (FLN)",
-            "en": "NISHTHA – Foundational Literacy and Numeracy (FLN)"
-          },
-          "provider": "NCERT / DIKSHA",
-          "url": "https://diksha.gov.in/#diksha_nishtha_fln",
-          "costInr": 0,
-          "totalHours": 30,
-          "languages": [
-            "hi",
-            "en"
+            "hi"
           ],
           "device": "phone",
           "credential": {
             "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
             "en": "Certificate of completion"
           },
-          "recognition": "government",
+          "recognition": "industry",
           "prerequisites": [],
           "skills": [
-            "basic_maths",
-            "lesson_planning",
-            "teaching_kids"
-          ]
+            "pattern_making",
+            "tailoring"
+          ],
+          "costNote": {
+            "hi": "टीचर की ट्रेनिंग मुफ़्त; मोहल्ले के उषा सिलाई स्कूल सीखने वालों से छोटी फ़ीस ले सकते हैं",
+            "en": "Teacher training is free; local Usha Silai Schools may charge a small fee to learners"
+          }
         },
-        "weeks": 5,
+        "weeks": 9,
         "after": []
       },
       {
         "course": {
-          "id": "khan_academy_for_tutors",
+          "id": "web_sidh_communication_skills_advanced_hi",
           "title": {
-            "hi": "ट्यूटर के लिए स्कूल गणित और विज्ञान (हिंदी)",
-            "en": "School maths & science content for tutors (Hindi)"
+            "hi": "संचार कौशल - उन्नत",
+            "en": "Communication Skills - Advanced (Hindi)"
           },
-          "provider": "Khan Academy",
-          "url": "https://hi.khanacademy.org/",
+          "provider": "Skill India Digital Hub (NSDC)",
+          "url": "https://www.skillindiadigital.gov.in/courses/detail/f47cb2bb-4638-42f0-aa4e-aae4f8698a6e",
           "costInr": 0,
-          "totalHours": 60,
+          "totalHours": 3,
           "languages": [
-            "hi",
-            "en"
+            "hi"
           ],
           "device": "phone",
           "credential": {
-            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
-            "en": "No certificate (learning only)"
+            "hi": "पेज पर प्रमाणपत्र का प्रकार NA लिखा है",
+            "en": "Certificate type shown as NA on page"
           },
-          "recognition": "completion",
+          "recognition": "government",
           "prerequisites": [],
           "skills": [
-            "basic_maths",
-            "subject_tutoring"
-          ]
+            "ai_tools_basics",
+            "email_etiquette",
+            "workplace_communication"
+          ],
+          "costNote": {
+            "hi": "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)",
+            "en": "Free on Skill India Digital Hub (free registration)"
+          }
         },
-        "weeks": 9,
+        "weeks": 1,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "web_sidh_retail_sales_specialist_cashier_hi",
+          "title": {
+            "hi": "रिटेल सेल्स स्पेशलिस्ट कम कैशियर (हिंदी)",
+            "en": "Retail Sales Specialist cum Cashier (Hindi)"
+          },
+          "provider": "Skill India Digital Hub (RASCI-GIZ)",
+          "url": "https://www.skillindiadigital.gov.in/courses/detail/1f5bf8db-924f-43cb-bb80-9f652d812627",
+          "costInr": 0,
+          "totalHours": 8.8,
+          "languages": [
+            "hi"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "भागीदारी प्रमाणपत्र (स्किल इंडिया डिजिटल हब)",
+            "en": "Certificate of Participation (Skill India Digital Hub)"
+          },
+          "recognition": "government",
+          "prerequisites": [],
+          "skills": [
+            "customer_handling",
+            "pos_billing",
+            "retail_store_ops"
+          ],
+          "costNote": {
+            "hi": "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)",
+            "en": "Free on Skill India Digital Hub (free registration)"
+          }
+        },
+        "weeks": 2,
         "after": []
       }
     ],
-    "totalWeeks": 17,
+    "totalWeeks": 12,
     "totalCostInr": 0,
     "weeklyHours": 7,
     "notes": [
       {
         "hi": "लखनऊ के लिए अभी नौकरियों का डेटा नहीं है, इसलिए नौकरियाँ सिर्फ़ आपके जवाबों के आधार पर दिखाई गई हैं।",
         "en": "We don't have job-post data for Lucknow yet, so jobs are ranked on your answers only."
+      },
+      {
+        "hi": "उषा सिलाई स्कूल – सिलाई ट्रेनिंग (गाँव/मोहल्ले के स्कूल) की कक्षाएँ पास के ट्रेनिंग सेंटर में होती हैं - अपने ज़िले में उपलब्धता पता कर लें।",
+        "en": "Classes for Usha Silai School – tailoring training (community schools) are held at a nearby training centre - check availability in your district."
       },
       {
         "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",
