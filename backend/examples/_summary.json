@@ -7,8 +7,8 @@
     "courses_curated  read=222 loaded=222 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=214  <- /home/user/CourseDigi/shared/curated/courses.yaml",
     "courses_curated  read=199 loaded=199 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=162  <- /home/user/CourseDigi/shared/curated/courses_web.yaml",
     "courses_scraped  read=0 loaded=0 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=0  <- /home/user/CourseDigi/scraper/exports/courses.jsonl",
-    "skill_demand     read=316 loaded=316 skipped=0 warnings=0, pruned=0  <- /home/user/CourseDigi/scraper/exports/skill_demand.csv",
-    "role_demand      read=64 loaded=64 skipped=0 warnings=0, pruned=0  <- /home/user/CourseDigi/scraper/exports/role_demand.csv",
+    "skill_demand     read=318 loaded=318 skipped=0 warnings=0, pruned=0  <- /home/user/CourseDigi/scraper/exports/skill_demand.csv",
+    "role_demand      read=65 loaded=65 skipped=0 warnings=0, pruned=0  <- /home/user/CourseDigi/scraper/exports/role_demand.csv",
     "role_coverage    read=150 loaded=150 skipped=0 warnings=0, pruned=0, sampled=69  <- /home/user/CourseDigi/scraper/exports/role_coverage.csv"
   ],
   "personas": {
@@ -50,7 +50,6 @@
       "totalWeeks": 0,
       "totalCostInr": 0,
       "notes": [
-        "You are willing to move, so job numbers include Rajasthan.",
         "You already have the skills employers ask for in this job. Start applying!"
       ]
     },
@@ -77,21 +76,21 @@
     },
     "bed_graduate_lucknow": {
       "roles": [
+        "primary_teacher",
         "home_tutor",
         "preschool_teacher",
-        "primary_teacher",
         "field_sales_executive",
         "delivery_executive",
         "electrician",
         "telecaller",
         "security_guard"
       ],
-      "selectedRoleId": "home_tutor",
-      "steps": 1,
-      "totalWeeks": 9,
+      "selectedRoleId": "primary_teacher",
+      "steps": 2,
+      "totalWeeks": 7,
       "totalCostInr": 0,
       "notes": [
-        "We haven't collected job posts for \"Home tutor / coaching assistant\" in Lucknow yet, so its place in the list doesn't use local job numbers.",
+        "Employers usually expect about 40 hours of training for this job, so we added NISHTHA – Foundational Literacy and Numeracy (FLN) to go deeper.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]
@@ -112,7 +111,7 @@
       "totalWeeks": 6,
       "totalCostInr": 0,
       "notes": [
-        "You are willing to move, so job numbers include all of India.",
+        "You are willing to move, so job numbers include Lucknow.",
         "Employers usually expect about 40 hours of training for this job, so we added IT Support learning plan to go deeper.",
         "Every course on your path is free."
       ]
@@ -133,7 +132,7 @@
       "totalWeeks": 53,
       "totalCostInr": 0,
       "notes": [
-        "You are willing to move, so job numbers include Uttar Pradesh.",
+        "You are willing to move, so job numbers include Lucknow.",
         "Classes for Customer care executive – domestic voice (CRM) (Skill India job-role course) are held at a nearby training centre - check availability in your district.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
@@ -155,8 +154,7 @@
       "totalWeeks": 12,
       "totalCostInr": 0,
       "notes": [
-        "We haven't collected job posts for \"Fitter (production / maintenance)\" in Uttar Pradesh yet, so its place in the list doesn't use local job numbers.",
-        "You are willing to move, so job numbers include Uttar Pradesh.",
+        "We haven't collected job posts for \"Fitter (production / maintenance)\" in Lucknow yet, so its place in the list doesn't use local job numbers.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]

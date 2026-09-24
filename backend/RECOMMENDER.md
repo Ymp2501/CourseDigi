@@ -18,7 +18,8 @@ recommend(snapshot, answers, roleId?) -> Roadmap        (web/src/api/types.ts, c
 job sites ──scraper (DuckDB)──► canonical postings ──role = best job_keywords match; skills = tagger──►
   scraper/exports/role_demand.csv  (city, role, postings_total, window)
   scraper/exports/skill_demand.csv (city, role, skill, postings_with_skill, postings_total, share, window)
-      ──coursedigi-backend load demand──► MySQL role_demand / skill_demand ──► Snapshot
+  scraper/exports/role_coverage.csv (city, role, sampled, postings_found, window)  - was the role searched?
+      ──coursedigi-backend load demand──► MySQL role_demand / skill_demand / role_coverage ──► Snapshot
 ```
 
 Demand is used three ways: (a) the honest `demand` sentence on each role card, (b) the demand part of the
@@ -95,20 +96,36 @@ users, not a device problem).
 
 ## 2. Demand
 
-Area = the user's city; `relocation=state` ⇒ all cities of that state; `india` ⇒ all cities.
+Area = the user's city; `relocation=state` ⇒ all cities of that state; `india` ⇒ all cities. **Data cities** =
+the cities in the area that have any demand or coverage rows (in the 2026-09 export: Jaipur and Lucknow only).
 Per role: `local` = postings in the user's city, `total` = postings in the area (from `role_demand`, or the
 largest `postings_total` in `skill_demand` for that city+role when `role_demand` is missing), and
 `weighted = local + relocation_weight × (total − local)` (moving is costly, so other cities count half).
+
+**Searched or not (role coverage).** The scraper could not search every role in every city (it ran out of
+Firecrawl credits), so a role missing from `role_demand` is *unknown*, not zero. `role_coverage.csv` records
+which roles were searched in each city (`sampled`; see CONTRACT §4). A role counts as searched in a city
+when it has postings there, or its coverage row says `sampled=1`. A city with demand rows but no coverage
+rows (an old export, or the file absent) counts every role as searched, which is the pre-coverage behaviour. A
+role is *sampled in the area* if it was searched in at least one data city.
 
 Demand sentence (bilingual), in order of precedence:
 
 | Situation | Text (en) |
 |---|---|
-| no demand rows at all in the area | `Lucknow: no job data collected yet` + note "We don't have job-post data for Lucknow yet, so jobs are ranked on your answers only." |
-| area has data, role has 0 postings | `Jaipur: no job posts found for this in the last 60 days` |
+| no data city in the area | `Lucknow: no job data collected yet` + note "We don't have job-post data for Lucknow yet, so jobs are ranked on your answers only." |
+| role not searched in any data city | `Jaipur: we haven't collected job posts for this role yet` ("…इकट्ठा नहीं किए हैं") |
+| searched, 0 postings | `Jaipur: no job posts found for this in the last 60 days` |
 | fewer than `min_postings_for_signal` | `Jaipur: only 6 job posts in the last 60 days - not enough data to be sure` |
-| widened area | `Jodhpur: 30, Rajasthan: 150 job posts in the last 60 days` + note that the numbers include the wider area |
+| ≤ 3 data cities in the area, role searched in several | per-city breakdown `Jaipur: 9, Lucknow: 1 job posts in the last 60 days` |
 | otherwise | `Jaipur: 120 job posts in the last 60 days` |
+| > 3 data cities (future) | `Jodhpur: 30, Rajasthan: 150 job posts…` (area label; home count left out when the role wasn't searched there) |
+
+Place names are the **data cities where the role was searched**, not the area. A Sitapur user who may move
+within UP sees "Lucknow: 25 job posts…", not "Uttar Pradesh: 25", because only Lucknow was searched. The
+"job numbers include …" note appears only when data cities other than the home city are really counted, and
+it names them. When the **selected** role was not searched, the roadmap adds a note: "We haven't collected job
+posts for "Tailor" in Lucknow yet, so its place in the list doesn't use local job numbers."
 
 Days = span of the export windows in the area.
 
@@ -117,8 +134,10 @@ Days = span of the export windows in the area.
 For every eligible role a full skill gap (§4) and course path (§5) are computed, then
 
 ```
-score = w_demand   × demand      demand = log(1+weighted) / log(1+max weighted among eligible roles);
-                                          0.5 for everyone when the area has no data
+score = w_demand   × demand      demand = log(1+weighted) / log(1+max weighted among SAMPLED eligible roles);
+                                          roles not searched in the area: neutral = unsampled_demand
+                                          (default: median of the sampled eligible roles' demand; 0.5 when
+                                          fewer than 3 sampled roles); 0.5 for everyone when the area has no data
       + w_interest × interest    1 if any of the user's interests is one of the role's, 0 if not, 0.5 if no interests given
       + w_skills   × held        share of the role's required skills already held
       + w_weeks    × speed       1 − min(path weeks, weeks_horizon) / weeks_horizon
@@ -253,6 +272,8 @@ change.
 | `max_roles` | 8 | roles returned |
 | `demand_share_threshold` | 0.25 | share of postings that makes a skill "demanded" |
 | `min_postings_for_signal` | 10 | below this, demand is "not enough data" and adds no skills |
+| `unsampled_demand` | `"median"` | demand component for roles never searched in the area: `"median"` of the sampled eligible roles, or a number 0..1 |
+| `unsampled_median_min_roles` / `unsampled_demand_fallback` | 3 / 0.5 | with fewer sampled eligible roles, use the fallback |
 | `relocation_weight` | 0.5 | weight of postings outside the home city |
 | `w_demand`, `w_interest`, `w_skills`, `w_weeks` | 0.35, 0.25, 0.20, 0.20 | score weights |
 | `stretch_penalty` | 0.15 | English one level short |
@@ -286,6 +307,10 @@ change.
 * **Demand quality depends on the scraper.** Role mapping is keyword-based; skill tagging is keyword-based;
   a few job boards and two cities to start. Thin data is labelled, not hidden, but rankings for cities with no
   data rely on answers alone.
+* **Coverage is partial.** In the 2026-09 export, 38/75 roles were searched in Jaipur and 31/75 in Lucknow.
+  Unsearched roles (most trades, healthcare, agriculture) get a neutral median demand, so they are neither
+  buried nor boosted, but their ranking uses answers only. Searched-with-zero can also mean the role's
+  `job_keywords` missed real ads (e.g. "English Teacher" matches no role).
 * **Demand is volume only** — no salary, competition, posting quality or seasonality. The latest window
   replaces the previous one (no history in the DB).
 * **Greedy set cover** is not optimal (cost/time); fine at this catalogue size, deterministic, explainable.

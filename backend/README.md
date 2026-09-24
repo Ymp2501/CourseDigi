@@ -53,7 +53,7 @@ Keep `?charset=utf8mb4` in `DATABASE_URL`. (The mysql CLI shows `????` for Hindi
 .venv/bin/coursedigi-backend db downgrade base # drops everything
 ```
 
-Migrations live in `coursedigi_backend/migrations/versions/` (`0001` initial schema, `0002` `courses.mode`, `0003` `roles.preferred_subjects` + `roles.min_training_hours`, `0004` `roles.preferred_trades`). After changing `models.py`:
+Migrations live in `coursedigi_backend/migrations/versions/` (`0001` initial schema, `0002` `courses.mode`, `0003` `roles.preferred_subjects` + `roles.min_training_hours`, `0004` `roles.preferred_trades`, `0005` `role_coverage` table). After changing `models.py`:
 `DATABASE_URL=… .venv/bin/alembic revision --autogenerate -m "…"` (from `backend/`), then review the file —
 keep `server_default=sa.func.now()` (not `text('now()')`) so it also runs on SQLite.
 
@@ -66,6 +66,7 @@ keep `server_default=sa.func.now()` (not `text('now()')`) so it also runs on SQL
 | `courses`, `course_skills`, `course_prerequisites`, `course_fields` | every CONTRACT §3 field (+ `mode`); bilingual text as `*_en`/`*_hi`; `url_normalized` + `url_hash`; `origin` (source file); `is_complete` (= recommendable); `active` |
 | `cities` | cities.json (`aliases` JSON) |
 | `skill_demand`, `role_demand` | scraper exports (one row per city+role(+skill), latest window) |
+| `role_coverage` | which roles were searched in each city (`sampled`, `postings_found`; migration `0005`). Absent file = every role in a city with data counts as searched |
 | `data_loads` | audit of every file loaded: kind, path, sha256, rows read/loaded/skipped, warnings |
 | `users`, `user_answers`, `course_progress`, `outcomes` | **placeholders** matching the web types; nothing reads or writes them in v1 (auth is out of scope) |
 
@@ -80,7 +81,7 @@ new export are deleted (`--no-prune` keeps them).
 .venv/bin/coursedigi-backend load taxonomy     # skills.yaml + roles.yaml
 .venv/bin/coursedigi-backend load cities
 .venv/bin/coursedigi-backend load courses      # shared/curated/*.yaml + scraper/exports/courses.jsonl (if present)
-.venv/bin/coursedigi-backend load demand       # skill_demand.csv + role_demand.csv (if present)
+.venv/bin/coursedigi-backend load demand       # skill_demand.csv + role_demand.csv + role_coverage.csv (each if present)
 .venv/bin/coursedigi-backend -v load all       # log every skipped row / warning
 ```
 
