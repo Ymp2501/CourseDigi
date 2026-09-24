@@ -130,6 +130,7 @@ roles:
     title: {en: "Junior automation tester", hi: "जूनियर ऑटोमेशन टेस्टर"}
     summary: {en: "Engineering and computer graduates with coding basics can move into test automation with Selenium.", hi: "कोडिंग जानने वाले इंजीनियरिंग/कंप्यूटर ग्रेजुएट Selenium से टेस्ट ऑटोमेशन में जा सकते हैं।"}
     min_qualification: "engineering"
+    max_training_hours: 300
     accepted_subjects: []
     preferred_subjects: ["computer"]
     requires_teaching_qual: []
@@ -198,6 +199,7 @@ roles:
     title: {en: "MIS executive", hi: "MIS एग्ज़ीक्यूटिव"}
     summary: {en: "Companies need staff who can build daily Excel reports and dashboards for managers.", hi: "कंपनियों को मैनेजरों के लिए रोज़ की एक्सेल रिपोर्ट और डैशबोर्ड बनाने वाले लोग चाहिए।"}
     min_qualification: "graduate"
+    max_training_hours: 150
     accepted_subjects: []
     preferred_subjects: ["commerce"]
     requires_teaching_qual: []
@@ -464,6 +466,7 @@ roles:
     title: {en: "Medical records / coding trainee", hi: "मेडिकल रिकॉर्ड / कोडिंग ट्रेनी"}
     summary: {en: "Hospitals and healthcare BPOs hire life-science graduates to maintain records and code diagnoses.", hi: "अस्पताल और हेल्थकेयर BPO लाइफ़-साइंस ग्रेजुएट्स को रिकॉर्ड और डायग्नोसिस की कोडिंग के लिए रखते हैं।"}
     min_qualification: "graduate"
+    max_training_hours: 200
     accepted_subjects: ["science"]
     requires_teaching_qual: []
     english_min: "high"
@@ -548,6 +551,7 @@ roles:
     title: {en: "Hotel front office associate", hi: "होटल फ़्रंट ऑफ़िस एसोसिएट"}
     summary: {en: "Hotels in tourist cities hire front desk staff for check-in, bookings and guest help.", hi: "पर्यटन वाले शहरों के होटल चेक-इन, बुकिंग और मेहमानों की मदद के लिए फ़्रंट डेस्क स्टाफ़ रखते हैं।"}
     min_qualification: "class12"
+    max_training_hours: 150
     accepted_subjects: []
     requires_teaching_qual: []
     english_min: "medium"
@@ -580,6 +584,7 @@ roles:
     title: {en: "Commis / cook / kitchen assistant", hi: "कमी शेफ़ / कुक / किचन असिस्टेंट"}
     summary: {en: "Restaurants, cloud kitchens, hostels and caterers hire cooks and kitchen staff.", hi: "रेस्टोरेंट, क्लाउड किचन, हॉस्टल और कैटरर कुक और रसोई स्टाफ़ रखते हैं।"}
     min_qualification: "other"
+    max_training_hours: 400
     accepted_subjects: []
     requires_teaching_qual: []
     english_min: "low"
@@ -612,6 +617,7 @@ roles:
     title: {en: "Tourist facilitator / travel desk executive", hi: "टूरिस्ट फ़ैसिलिटेटर / ट्रैवल डेस्क एग्ज़ीक्यूटिव"}
     summary: {en: "Travel agencies, hotels and heritage sites need people who guide tourists and book travel.", hi: "ट्रैवल एजेंसी, होटल और ऐतिहासिक जगहें पर्यटकों को घुमाने और टिकट बुक करने वाले लोग रखती हैं।"}
     min_qualification: "class12"
+    max_training_hours: 150
     accepted_subjects: []
     preferred_subjects: ["arts"]
     requires_teaching_qual: []
@@ -1153,6 +1159,7 @@ roles:
     title: {en: "Junior web developer", hi: "जूनियर वेब डेवलपर"}
     summary: {en: "Small IT firms and agencies hire freshers who can build websites with HTML, CSS, JavaScript/WordPress.", hi: "छोटी IT कंपनियाँ और एजेंसियाँ HTML, CSS, JavaScript/WordPress से वेबसाइट बनाने वाले फ़्रेशर रखती हैं।"}
     min_qualification: "graduate"
+    max_training_hours: 400
     accepted_subjects: ["computer"]
     requires_teaching_qual: []
     english_min: "medium"
@@ -1169,6 +1176,7 @@ roles:
     title: {en: "Junior software developer / trainee", hi: "जूनियर सॉफ़्टवेयर डेवलपर / ट्रेनी"}
     summary: {en: "IT services firms hire engineering and computer graduates as trainees in Java/Python.", hi: "IT सर्विस कंपनियाँ इंजीनियरिंग और कंप्यूटर ग्रेजुएट को Java/Python ट्रेनी के तौर पर रखती हैं।"}
     min_qualification: "engineering"
+    max_training_hours: 450
     accepted_subjects: []
     preferred_subjects: ["computer"]
     requires_teaching_qual: []
@@ -1186,6 +1194,7 @@ roles:
     title: {en: "Junior data analyst", hi: "जूनियर डेटा एनालिस्ट"}
     summary: {en: "Companies hire graduates who can clean data and make reports in Excel, SQL and Power BI.", hi: "कंपनियाँ एक्सेल, SQL और Power BI में डेटा साफ़ करके रिपोर्ट बनाने वाले ग्रेजुएट रखती हैं।"}
     min_qualification: "graduate"
+    max_training_hours: 300
     accepted_subjects: []
     preferred_subjects: ["computer", "science", "commerce"]
     requires_teaching_qual: []
@@ -1203,6 +1212,7 @@ roles:
     title: {en: "Agri-input sales / field assistant", hi: "कृषि-इनपुट सेल्स / फ़ील्ड असिस्टेंट"}
     summary: {en: "Seed, fertiliser and pesticide companies and dealers hire field staff to advise farmers and sell products.", hi: "बीज, खाद और दवा कंपनियाँ/डीलर किसानों को सलाह देने और बेचने के लिए फ़ील्ड स्टाफ़ रखते हैं।"}
     min_qualification: "class12"
+    max_training_hours: 150
     accepted_subjects: []
     preferred_subjects: ["science"]
     requires_teaching_qual: []
@@ -1237,6 +1247,7 @@ roles:
     title: {en: "Security guard (PSARA-trained)", hi: "सिक्योरिटी गार्ड (PSARA ट्रेनिंग वाला)"}
     summary: {en: "Security agencies supply guards to societies, banks, malls and factories; PSARA training is required.", hi: "सिक्योरिटी एजेंसियाँ सोसाइटी, बैंक, मॉल और फ़ैक्टरियों में गार्ड भेजती हैं; PSARA ट्रेनिंग ज़रूरी है।"}
     min_qualification: "other"
+    max_training_hours: 160
     accepted_subjects: []
     requires_teaching_qual: []
     english_min: "low"
@@ -1253,6 +1264,7 @@ roles:
     title: {en: "CCTV installation technician", hi: "CCTV इंस्टॉलेशन टेक्नीशियन"}
     summary: {en: "Security system dealers hire technicians to install and maintain CCTV cameras in shops, homes and offices.", hi: "सिक्योरिटी सिस्टम डीलर दुकानों, घरों और ऑफ़िस में CCTV लगाने-ठीक करने वाले टेक्नीशियन रखते हैं।"}
     min_qualification: "class12"
+    max_training_hours: 450
     accepted_subjects: []
     preferred_trades: ["electronics_mechanic", "electronics"]
     requires_teaching_qual: []
@@ -1303,6 +1315,7 @@ roles:
     title: {en: "HR recruiter / HR executive (fresher)", hi: "HR रिक्रूटर / HR एग्ज़ीक्यूटिव (फ़्रेशर)"}
     summary: {en: "Placement agencies and companies hire graduates to source, screen and schedule job candidates.", hi: "प्लेसमेंट एजेंसियाँ और कंपनियाँ उम्मीदवार ढूँढने, छाँटने और इंटरव्यू तय करने के लिए ग्रेजुएट रखती हैं।"}
     min_qualification: "graduate"
+    max_training_hours: 150
     accepted_subjects: []
     preferred_subjects: ["arts", "commerce"]
     requires_teaching_qual: []

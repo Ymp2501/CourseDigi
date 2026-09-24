@@ -282,6 +282,11 @@ def validate_roles(doc, skills):
         mth = r.get("min_training_hours")
         if mth is not None and (not isinstance(mth, (int, float)) or isinstance(mth, bool) or mth <= 0):
             err(f"{where}: min_training_hours must be a positive number")
+        xth = r.get("max_training_hours")
+        if xth is not None and (not isinstance(xth, (int, float)) or isinstance(xth, bool) or xth <= 0):
+            err(f"{where}: max_training_hours must be a positive number")
+        elif xth is not None and isinstance(mth, (int, float)) and not isinstance(mth, bool) and mth > xth:
+            err(f"{where}: min_training_hours ({mth}) > max_training_hours ({xth})")
         tq = r.get("requires_teaching_qual", [])
         if not isinstance(tq, list) or any(x not in TEACH_QUALS for x in tq):
             err(f"{where}: requires_teaching_qual must be a subset of {sorted(TEACH_QUALS)}")
@@ -372,6 +377,12 @@ def validate_courses(doc, skills, fields):
             err(f"{where}: device must be phone|computer|null")
         if c.get("mode") is not None and c.get("mode") not in COURSE_MODES:
             err(f"{where}: mode must be one of {sorted(COURSE_MODES)} or null")
+        shw = c.get("schedule_hours_per_week")
+        if shw is not None:
+            if not isinstance(shw, (int, float)) or isinstance(shw, bool) or not 0 < shw <= 60:
+                err(f"{where}: schedule_hours_per_week must be a number in (0, 60] or absent")
+            elif c.get("mode") not in ("in_person", "blended"):
+                warn(f"{where}: schedule_hours_per_week only matters for in_person / blended courses")
         if c.get("recognition") is not None and c.get("recognition") not in RECOGNITION:
             err(f"{where}: recognition must be one of {sorted(RECOGNITION)} or null")
         if c.get("level") not in (1, 2, 3):

@@ -232,10 +232,35 @@ def note_prereq_skipped(course: Bi, prereq: Bi) -> Bi:
     )
 
 
-def note_in_person(titles: Bi) -> Bi:
+def note_in_person(titles: Bi, hours_per_week: int) -> Bi:
     return Bi(
-        f"Classes for {titles.en} are held at a nearby training centre - check availability in your district.",
-        f"{titles.hi} की कक्षाएँ पास के ट्रेनिंग सेंटर में होती हैं - अपने ज़िले में उपलब्धता पता कर लें।",
+        f"Classes for {titles.en} are held at a nearby training centre, usually full-time (about {hours_per_week} hours a week) - check availability in your district.",
+        f"{titles.hi} की कक्षाएँ पास के ट्रेनिंग सेंटर में होती हैं, आम तौर पर फ़ुल-टाइम (हफ़्ते में लगभग {hours_per_week} घंटे) - अपने ज़िले में उपलब्धता पता कर लें।",
+    )
+
+
+def note_fulltime_centre(skills: Bi, hours_per_week: float, weeks: int) -> Bi:
+    h = int(round(hours_per_week))
+    return Bi(
+        f"Training for {skills.en} is usually full-time at a training centre: you'd need about {h} hours a week for about {weeks} weeks. "
+        f"If you can make that time, change your weekly hours answer to see it.",
+        f"{skills.hi} की ट्रेनिंग आम तौर पर ट्रेनिंग सेंटर में फ़ुल-टाइम होती है: लगभग {weeks} हफ़्ते तक हर हफ़्ते करीब {h} घंटे चाहिए। "
+        f"अगर आप इतना समय दे सकते हैं, तो हफ़्ते के घंटों वाला जवाब बदलकर देखें।",
+    )
+
+
+def note_trimmed(skills: Bi) -> Bi:
+    return Bi(
+        f"To keep the path short we left out {skills.en} (asked for in some local job posts, but not essential). You can learn it later.",
+        f"रास्ता छोटा रखने के लिए हमने {skills.hi} छोड़ दिया है (कुछ स्थानीय नौकरियों में माँगा गया, पर ज़रूरी नहीं)। इसे बाद में सीख सकते हैं।",
+    )
+
+
+def note_long_path(total: float, usual: float, course: Bi, skills: Bi) -> Bi:
+    t, u = int(round(total)), int(round(usual))
+    return Bi(
+        f"This path is longer than usual for this job (about {t} hours; up to {u} is typical) because \"{course.en}\" is the only course we found for {skills.en} that fits your answers.",
+        f"यह रास्ता इस नौकरी के लिए आम से लंबा है (लगभग {t} घंटे; आम तौर पर {u} तक) क्योंकि आपके जवाबों के हिसाब से {skills.hi} के लिए सिर्फ़ \"{course.hi}\" ही मिला।",
     )
 
 

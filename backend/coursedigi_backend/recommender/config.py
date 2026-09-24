@@ -149,6 +149,32 @@ class RecConfig:
         default_factory=lambda: {"other": 20, "class12": 40, "iti": 40, "diploma": 40, "graduate": 40, "engineering": 40, "postgraduate": 40}
     )
     max_topup_courses: int = 2
+    # ---- training budget: how long a sensible path to the role may be (RECOMMENDER.md §5 "Length")
+    # roles.yaml `max_training_hours` wins; else the role's field -> class -> hours.
+    field_training_class: dict[str, str] = field(
+        default_factory=lambda: {
+            # entry jobs open to class 12: a few weeks of focused training is enough
+            **dict.fromkeys(["customer_service_bpo", "sales_retail_ecommerce", "logistics_warehouse", "security_services",
+                             "office_admin_hr", "data_entry_backoffice", "hospitality_food"], "entry"),
+            # skilled digital / office / teaching jobs
+            **dict.fromkeys(["it_support", "software_testing", "bfsi_accounts", "digital_marketing", "design_video",
+                             "web_app_dev", "data_analytics", "education_teaching"], "skilled"),
+            # trades where the centre course IS the qualification
+            **dict.fromkeys(["electrical_electronics", "mechanical_manufacturing", "automotive", "construction_plumbing",
+                             "mobile_telecom", "beauty_wellness", "apparel_tailoring", "healthcare_support",
+                             "agriculture_allied"], "trade"),
+        }
+    )
+    default_training_class: str = "skilled"
+    max_training_hours_by_class: dict[str, int] = field(default_factory=lambda: {"entry": 100, "skilled": 200, "trade": 450})
+    long_course_share: float = 0.5  # a course longer than this share of the budget is "long" ...
+    long_course_factor: float = 3.0  # ... and costs this much more effort when shorter courses cover the same skills
+    max_swap_courses: int = 2  # a long course may be replaced by up to this many shorter ones
+    # ---- centre schedules: in-person / blended courses run on the centre's timetable, not the learner's
+    centre_hours_per_week: dict[str, float] = field(default_factory=lambda: {"in_person": 25, "blended": 12})
+    fulltime_modes: tuple[str, ...] = ("in_person",)
+    fulltime_exclude_hours: float = 60  # longer full-time centre courses ...
+    fulltime_blocked_bands: tuple[str, ...] = ("lt5", "5to10")  # ... are excluded for learners with these hours
     topup_max_hours: float = 120  # a single top-up course longer than this is not added
     # Subjects an engineering degree counts as, for roles with accepted_subjects.
     engineering_subjects: tuple[str, ...] = ("science", "computer")
@@ -170,7 +196,7 @@ class RecConfig:
             overrides["budget_cap_inr"] = {k: (math.inf if v is None else v) for k, v in overrides["budget_cap_inr"].items()}
         if "implied_rules" in overrides:  # inline rules: {"implied_rules": {"rules": [...]}}
             overrides["implied_rules"] = parse_implied_rules(overrides["implied_rules"])
-        for k in ("engineering_subjects", "engineering_preferred_subjects"):
+        for k in ("engineering_subjects", "engineering_preferred_subjects", "fulltime_modes", "fulltime_blocked_bands"):
             if k in overrides:
                 overrides[k] = tuple(overrides[k])
         return replace(base, **overrides)

@@ -198,6 +198,13 @@ Share across several cities = Σ postings_with_skill / Σ postings_total over th
    * language: English `low` ⇒ the course must include Hindi; `medium` ⇒ Hindi preferred (tie-break);
    * budget: the **total cost of the path** must stay ≤ the cap (`0` ⇒ ₹0, `1000`, `5000`, `more` ⇒ no cap).
      The web question is about the next 6 months; v1 treats the whole path as that period.
+   * **attendance**: a *full-time centre course* (`mode` in `fulltime_modes` = in_person, longer than
+     `fulltime_exclude_hours` = 60 h) is excluded for learners who answered `lt5` or `5to10` hours a week:
+     centres (PMKVY/Skill India job-role courses, ITI, RSETI, DDU-GKY, JSS) run ~4–6 h a day and can't be
+     attended in a few hours a week. Short centre courses (≤ 60 h) stay available. If a gap skill is left
+     uncovered only because of this, the roadmap says so instead of "no course found": "Training for
+     Tele-calling is usually full-time at a training centre: you'd need about 25 hours a week for about 12
+     weeks. If you can make that time, change your weekly hours answer to see it."
 2. **Greedy weighted set cover by coverage per effort**, one course per step until every gap skill is covered
    or nothing fits. For each candidate:
 
@@ -227,7 +234,28 @@ Share across several cities = Σ postings_with_skill / Σ postings_total over th
      much value, and is at most `paid_upgrade_max_effort_ratio` (3×) the effort — then the paid course is
      taken and that free course becomes its `freeAlternative`;
    * a paid course is also taken when **no free course** within the constraints teaches what is left.
+   * **long-course penalty**: a course longer than `long_course_share` (50 %) of the role's training budget
+     (below) costs `long_course_factor` (3×) the effort when up to `max_swap_courses` (2) shorter courses
+     together teach the same still-missing skills in fewer hours.
 3. **Clean-up**: courses made redundant by later picks are dropped (budget refunded).
+3a. **Training budget ("Length").** Each role has a budget of training hours a sensible path should stay
+   within: roles.yaml `max_training_hours`, else by the role's field class (`field_training_class` →
+   `max_training_hours_by_class`): **entry** jobs open to class 12 (BPO/telecalling, sales/retail, delivery &
+   warehouse, security, office/front desk, data entry, hospitality) 100 h; **skilled** digital/office/teaching jobs
+   (IT support, testing, accounts/BFSI, marketing, design, web/data, teaching) 200 h; **trades** where the
+   centre course *is* the qualification (electrical, mechanical, automotive, construction, telecom, beauty,
+   tailoring, healthcare, agriculture) 450 h. roles.yaml overrides the odd ones (security guard 160 = PSARA
+   training, CCTV technician 450, commis cook 400, developers 400–450 …). Then:
+   1. a course whose only contribution is demand-derived / nice skills (not the role's required skills or
+      their prerequisites) is dropped when the path is over budget **or** when that one course alone exceeds
+      `long_course_share` of the budget; a note says what was left out ("To keep the path short we left out
+      Basic English (asked for in some local job posts, but not essential). You can learn it later.");
+   2. while still over budget, each long course (longest first) is swapped for up to 2 shorter courses that
+      teach the same skills it alone provides in fewer total hours (free first; paid within the budget);
+   3. if still over budget (the long course is the only one that fits the answers), it is kept and a note
+      explains: "This path is longer than usual for this job (about 300 hours; up to 120 is typical) because
+      "Customer care executive…" is the only course we found for Tele-calling that fits your answers."
+   The readiness top-up (5) never pushes a path over the budget (its target is capped at the budget).
 4. **Course prerequisites** (`prerequisites` in the course data), transitively: skipped when the user already
    holds every skill the prerequisite teaches; replaced by an ordering edge when other courses on the path
    already teach those skills; otherwise added if it fits device/language/budget, else a note says the
@@ -246,8 +274,12 @@ Share across several cities = Σ postings_with_skill / Σ postings_total over th
 6. **Order**: topological sort (Kahn) on course-prerequisite edges, plus soft edges from the skill
    prerequisite graph (a course teaching `excel_basic` comes before one teaching `excel_advanced`); ties by
    top-up last, course level, skill depth, id. If the soft edges make a cycle only the hard edges are used.
-7. **Step fields**: `weeks = max(1, ceil(totalHours / weeklyHours))` with weeklyHours from the hours answer
-   (`lt5`→3, `5to10`→7, `10to20`→14, `20plus`→20); `after` = titles of prerequisite courses placed earlier;
+7. **Step fields**: `weeks = max(1, ceil(totalHours / hoursPerWeek))`. For online courses hoursPerWeek comes
+   from the hours answer (`lt5`→3, `5to10`→7, `10to20`→14, `20plus`→20). For **in_person / blended** courses
+   the centre sets the pace: the course's `schedule_hours_per_week` (CONTRACT §3, optional) else
+   `centre_hours_per_week` (in_person 25, blended 12). So a 300 h PMKVY course is 12 weeks for everyone, not 43
+   weeks for someone with 7 h a week. `weeklyHours` in the response stays the learner's own number.
+   `after` = titles of prerequisite courses placed earlier;
    `totalWeeks` = Σ weeks (courses are done one after another); `totalCostInr` = Σ costs.
    For paid courses: `whyPaid` = the curated text if present, else generated
    ("Costs ₹3,000, but its government-recognised certificate is trusted more by employers than the free
@@ -257,9 +289,10 @@ Share across several cities = Σ postings_with_skill / Σ postings_total over th
 
 **Notes** (bilingual, in this order when they apply): no local data; stretch role; numbers include the wider
 area; skills no course could cover (distinguishing "doesn't fit your device/language/budget" from "no course
-yet"); skipped prerequisites; in-person / blended courses ("Classes for … are held at a nearby training centre -
-check availability in your district." — the web `RoadmapStep` has no per-step note field, so this is a
-roadmap note naming the courses); readiness top-up; nothing left to learn ("Start applying!"); every course free; Hindi courses
+yet"); full-time centre course not attendable with the learner's hours; demand-only skills left out; path
+still over its budget; skipped prerequisites; in-person / blended courses ("Classes for … are held at a nearby
+training centre, usually full-time (about 25 hours a week) - check availability in your district." — the web
+`RoadmapStep` has no per-step note field, so this is a roadmap note naming the courses); readiness top-up; nothing left to learn ("Start applying!"); every course free; Hindi courses
 preferred. With no eligible role at all: empty roadmap, `selectedRoleId: null` and a note suggesting what to
 change.
 
@@ -299,6 +332,11 @@ change.
 | `paid_upgrade_max_effort_ratio` | 3.0 | a better-recognised paid course may be at most this much more effort |
 | `min_training_hours` | 40 h (other: 20 h) | readiness target by role min_qualification |
 | `max_topup_courses` / `topup_max_hours` | 2 / 120 | readiness top-up limits |
+| `field_training_class` / `default_training_class` | see §5 3a / skilled | field → entry / skilled / trade |
+| `max_training_hours_by_class` | entry 100, skilled 200, trade 450 | training budget when roles.yaml has no `max_training_hours` |
+| `long_course_share` / `long_course_factor` / `max_swap_courses` | 0.5 / 3.0 / 2 | long-course penalty and swaps |
+| `centre_hours_per_week` | in_person 25, blended 12 | centre timetable when the course has no `schedule_hours_per_week` |
+| `fulltime_modes` / `fulltime_exclude_hours` / `fulltime_blocked_bands` | in_person / 60 / lt5, 5to10 | full-time centre courses hidden from learners with few hours |
 
 ## Limitations (v1)
 
@@ -307,6 +345,10 @@ change.
 * **Demand quality depends on the scraper.** Role mapping is keyword-based; skill tagging is keyword-based;
   a few job boards and two cities to start. Thin data is labelled, not hidden, but rankings for cities with no
   data rely on answers alone.
+* **Budgets and centre timetables are defaults, not facts.** Field-class budgets are judgement calls; most
+  curated centre courses have no `schedule_hours_per_week` yet, so 25 h/week is assumed; the full-time
+  exclusion uses the weekly-hours answer only (someone with 5–10 h who could take 3 months off is not asked).
+  Weeks are still sequential; a learner can't combine a centre course with online study in this model.
 * **Coverage is partial.** In the 2026-09 export, 38/75 roles were searched in Jaipur and 31/75 in Lucknow.
   Unsearched roles (most trades, healthcare, agriculture) get a neutral median demand, so they are neither
   buried nor boosted, but their ranking uses answers only. Searched-with-zero can also mean the role's

@@ -491,3 +491,134 @@ def test_default_rules_trade_values_are_known():
 
     used = {v for r in load_implied_rules() for k, vals in r.when if k == "trade" for v in vals}
     assert used and used <= TRADES
+
+
+# ------------------------------------------------------------------ path length: budget + centre schedules
+
+
+def _course(cid, skills, hours, mode=None, cost=0, recognition="completion", **kw):
+    from coursedigi_backend.recommender.snapshot import Bi, CourseDef
+
+    return CourseDef(
+        id=cid, title=Bi(cid, cid), provider="P", url=f"https://x/{cid}", cost_inr=cost, total_hours=hours,
+        languages=("hi", "en"), device="phone", skills=tuple(skills), recognition=recognition, mode=mode, **kw,
+    )
+
+
+def _with(snap, *courses, roles=None, drop_skill=None):
+    from dataclasses import replace
+
+    base = {k: v for k, v in snap.courses.items() if not (drop_skill and drop_skill in v.skills)}
+    return replace(snap, courses={**base, **{c.id: c for c in courses}}, roles={**snap.roles, **(roles or {})})
+
+
+def test_centre_course_weeks_follow_centre_schedule(snap):
+    # solar_computer_only is in_person, 50 h -> 25 h/week centre timetable -> 2 weeks at ANY learner hours
+    for hours in ("lt5", "5to10", "20plus"):
+        out = recommend(snap, base_answers(qualification="iti", english="low", skills=["electrical_wiring"], hours=hours), "solar_technician")
+        step = next(s for s in out["steps"] if s["course"]["id"] == "solar_computer_only")
+        assert step["weeks"] == 2
+    # per-course schedule_hours_per_week overrides the default
+    from dataclasses import replace
+
+    s2 = _with(snap, replace(snap.courses["solar_computer_only"], schedule_hours_per_week=10))
+    out = recommend(s2, base_answers(qualification="iti", english="low", skills=["electrical_wiring"]), "solar_technician")
+    assert next(s for s in out["steps"] if s["course"]["id"] == "solar_computer_only")["weeks"] == 5
+    assert "about 10 hours a week" in next(n for n in out["notes"] if "training centre" in n["en"])["en"]
+
+
+def test_long_fulltime_centre_course_excluded_for_few_hours(snap):
+    centre = _course("zz_centre_solar", ["solar_install"], 200, mode="in_person", recognition="government")
+    s2 = _with(snap, centre, drop_skill="solar_install")
+    a = base_answers(qualification="iti", english="low", skills=["electrical_wiring"])
+    few = recommend(s2, {**a, "hours": "5to10"}, "solar_technician")
+    assert few["steps"] == []
+    note = next(n for n in few["notes"] if "full-time at a training centre" in n["en"])
+    assert "about 25 hours a week for about 8 weeks" in note["en"] and "25 घंटे" in note["hi"]
+    assert not any("couldn't find a course" in n["en"] for n in few["notes"])  # no misleading generic note
+    more = recommend(s2, {**a, "hours": "10to20"}, "solar_technician")
+    step = next(s for s in more["steps"] if s["course"]["id"] == "zz_centre_solar")
+    assert step["weeks"] == 8  # 200 h / 25 h a week, not 200 / 14
+    assert more["totalWeeks"] == sum(s["weeks"] for s in more["steps"])
+    # short centre courses (<= 60 h) stay available to everyone
+    short = _course("zz_centre_short", ["solar_install"], 40, mode="in_person")
+    s3 = _with(snap, short, drop_skill="solar_install")
+    assert "zz_centre_short" in step_ids(recommend(s3, {**a, "hours": "lt5"}, "solar_technician"))
+
+
+def test_long_course_penalty_prefers_shorter_combination(snap):
+    from dataclasses import replace
+
+    from coursedigi_backend.recommender.engine import Answers, plan_path
+
+    a = Answers.from_web(base_answers(device="phone", english="low"))
+    long_one = _course("aa_long_sales", ["sales_talk", "customer_handling"], 12, recognition="government")
+    short_a, short_b = _course("zz_talk", ["sales_talk"], 5), _course("zz_cust", ["customer_handling"], 5)
+    s2 = _with(snap, long_one, short_a, short_b, drop_skill="sales_talk")
+    s2 = _with(s2, long_one, short_a, short_b, drop_skill="customer_handling")
+    gap = ["sales_talk", "customer_handling"]
+    # generous budget: the 12 h two-skill government course is the best use of time
+    big = replace(snap.roles["field_sales"], max_training_hours=1000, min_training_hours=0)
+    assert [c.id for c in plan_path(s2, gap, set(), a, RecConfig(), big).courses] == ["aa_long_sales"]
+    # budget 20 h: 12 h > 50 % of it, and two 5 h courses (10 h) teach the same -> the pair wins
+    tight = replace(snap.roles["field_sales"], max_training_hours=20, min_training_hours=0)
+    assert sorted(c.id for c in plan_path(s2, gap, set(), a, RecConfig(), tight).courses) == ["zz_cust", "zz_talk"]
+    # the penalty is configurable
+    assert [c.id for c in plan_path(s2, gap, set(), a, RecConfig(long_course_factor=1.0), tight).courses] == ["aa_long_sales"]
+
+
+def test_over_budget_swap_trim_and_note(snap):
+    from dataclasses import replace
+
+    from coursedigi_backend.recommender.engine import Answers, plan_path
+
+    # swap: only a 90 h course is picked by the greedy step when shorter ones are paid; budget allows paid swaps
+    role = replace(snap.roles["field_sales"], max_training_hours=40, min_training_hours=0)
+    big = _course("aa_big", ["sales_talk", "customer_handling"], 90, recognition="government")
+    s2 = _with(snap, big, drop_skill="sales_talk")
+    a = Answers.from_web(base_answers(device="phone", english="low"))
+    plan = plan_path(s2, ["sales_talk", "customer_handling"], set(), a, RecConfig(long_course_factor=1.0), role)
+    # sales_talk is only taught by aa_big now -> kept, over budget -> note data
+    assert [c.id for c in plan.courses] == ["aa_big"] and plan.over_budget_course.id == "aa_big"
+    out = recommend(_with(s2, roles={"field_sales": role}), base_answers(device="phone", english="low"), "field_sales", RecConfig(long_course_factor=1.0))
+    note = next(n for n in out["notes"] if "longer than usual" in n["en"])
+    assert "about 90 hours; up to 40 is typical" in note["en"] and "आम से लंबा" in note["hi"]
+    # add two short free courses -> the 90 h course is swapped out after the greedy step
+    s3 = _with(s2, _course("zz_talk", ["sales_talk"], 10), _course("zz_cust", ["customer_handling"], 10))
+    plan3 = plan_path(s3, ["sales_talk", "customer_handling"], set(), a, RecConfig(long_course_factor=1.0), role)
+    assert sorted(c.id for c in plan3.courses) != ["aa_big"] and plan3.over_budget_course is None
+    assert sum(c.total_hours for c in plan3.courses) <= 40
+
+
+def test_trim_demand_only_course(snap):
+    from dataclasses import replace
+
+    from coursedigi_backend.recommender.engine import Answers, plan_path
+
+    role = replace(snap.roles["customer_support"], max_training_hours=60, min_training_hours=0)
+    a = Answers.from_web(base_answers(device="phone"))
+    # excel_basic is demand-derived for customer_support (not required); give it only a long course
+    long_excel = _course("zz_long_excel", ["excel_basic"], 40)
+    s2 = _with(snap, long_excel, drop_skill="excel_basic")
+    plan = plan_path(s2, ["spoken_english", "customer_handling", "excel_basic"], {"computer_basics", "internet_email"}, a, RecConfig(), role)
+    assert "zz_long_excel" not in [c.id for c in plan.courses]  # 40 h > 50% of 60 h for a demand-only skill
+    assert plan.trimmed == ["excel_basic"]
+    out = recommend(_with(s2, roles={"customer_support": role}), base_answers(device="phone", skills=["computer_basics", "internet_email"]), "customer_support")
+    assert any("left out" in n["en"] and "Basic Excel" in n["en"] for n in out["notes"])
+
+
+def test_topup_never_exceeds_max(snap):
+    from dataclasses import replace
+
+    from coursedigi_backend.recommender.snapshot import Bi, CourseDef
+
+    deep = CourseDef(
+        id="testing_free_intro", title=Bi("Testing intro", "टेस्टिंग परिचय"), provider="P", url="https://x/t", cost_inr=0,
+        total_hours=12, languages=("en",), device="computer", skills=("testing_basics",), recognition="completion",
+        level=1, fields=("it_support",),
+    )
+    roles = {"qa_tester": replace(snap.roles["qa_tester"], max_training_hours=30, min_training_hours=100)}
+    s2 = _with(snap, deep, roles=roles)
+    out = recommend(s2, base_answers(qualification="engineering", english="high", device="own_computer", budget="more"), "qa_tester")
+    # testing_paid (40 h) would reach the 100 h target but exceed the 30 h budget -> not added
+    assert step_ids(out) == ["testing_free_intro"]

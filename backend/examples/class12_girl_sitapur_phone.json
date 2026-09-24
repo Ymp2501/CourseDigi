@@ -40,22 +40,6 @@
         "fit": "good"
       },
       {
-        "roleId": "security_guard",
-        "title": {
-          "hi": "सिक्योरिटी गार्ड (PSARA ट्रेनिंग वाला)",
-          "en": "Security guard (PSARA-trained)"
-        },
-        "reason": {
-          "hi": "सिक्योरिटी एजेंसियाँ सोसाइटी, बैंक, मॉल और फ़ैक्टरियों में गार्ड भेजती हैं; PSARA ट्रेनिंग ज़रूरी है। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Security agencies supply guards to societies, banks, malls and factories; PSARA training is required. You already have 1 of the 4 skills it needs. Matches your interest in working with people."
-        },
-        "demand": {
-          "hi": "लखनऊ: पिछले 60 दिनों में सिर्फ़ 8 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Lucknow: only 8 job posts in the last 60 days - not enough data to be sure"
-        },
-        "fit": "good"
-      },
-      {
         "roleId": "field_sales_executive",
         "title": {
           "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव",
@@ -88,6 +72,22 @@
         "fit": "good"
       },
       {
+        "roleId": "security_guard",
+        "title": {
+          "hi": "सिक्योरिटी गार्ड (PSARA ट्रेनिंग वाला)",
+          "en": "Security guard (PSARA-trained)"
+        },
+        "reason": {
+          "hi": "सिक्योरिटी एजेंसियाँ सोसाइटी, बैंक, मॉल और फ़ैक्टरियों में गार्ड भेजती हैं; PSARA ट्रेनिंग ज़रूरी है। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Security agencies supply guards to societies, banks, malls and factories; PSARA training is required. You already have 1 of the 4 skills it needs. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "लखनऊ: पिछले 60 दिनों में सिर्फ़ 8 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+          "en": "Lucknow: only 8 job posts in the last 60 days - not enough data to be sure"
+        },
+        "fit": "good"
+      },
+      {
         "roleId": "home_tutor",
         "title": {
           "hi": "होम ट्यूटर / कोचिंग असिस्टेंट",
@@ -96,22 +96,6 @@
         "reason": {
           "hi": "माता-पिता और कोचिंग सेंटर स्कूल के विषय पढ़ाने और डाउट साफ़ करने के लिए ट्यूटर रखते हैं। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
           "en": "Parents and coaching centres pay tutors to teach school subjects and clear doubts. You will learn all 3 skills it needs on this path. Matches your interest in working with people."
-        },
-        "demand": {
-          "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
-          "en": "Lucknow: we haven't collected job posts for this role yet"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "insurance_advisor",
-        "title": {
-          "hi": "बीमा सलाहकार (इंश्योरेंस सेल्स)",
-          "en": "Insurance sales advisor"
-        },
-        "reason": {
-          "hi": "बीमा कंपनियाँ लाइसेंस वाले सलाहकार रखती हैं जो जीवन, हेल्थ और गाड़ी का बीमा समझाकर बेचें। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Insurance companies and brokers hire licensed advisors to explain and sell life, health and motor insurance. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
         },
         "demand": {
           "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
@@ -132,6 +116,22 @@
         "demand": {
           "hi": "लखनऊ: पिछले 60 दिनों में सिर्फ़ 2 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
           "en": "Lucknow: only 2 job posts in the last 60 days - not enough data to be sure"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "hair_stylist",
+        "title": {
+          "hi": "हेयर स्टाइलिस्ट / सैलून असिस्टेंट",
+          "en": "Hair stylist / salon assistant"
+        },
+        "reason": {
+          "hi": "यूनिसेक्स सैलून और सैलून चेन ट्रेन्ड हेयर स्टाइलिस्ट रखते हैं। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Unisex salons and barber chains hire trained hair stylists. You will learn all 3 skills it needs on this path. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Lucknow: we haven't collected job posts for this role yet"
         },
         "fit": "good"
       },
@@ -204,74 +204,6 @@
     "steps": [
       {
         "course": {
-          "id": "duolingo_english_for_hindi",
-          "title": {
-            "hi": "हिंदी बोलने वालों के लिए अंग्रेज़ी (ऐप)",
-            "en": "English for Hindi speakers (app)"
-          },
-          "provider": "Duolingo",
-          "url": "https://www.duolingo.com/courses/hi",
-          "costInr": 0,
-          "totalHours": 60,
-          "languages": [
-            "hi",
-            "en"
-          ],
-          "device": "phone",
-          "credential": {
-            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
-            "en": "No certificate (learning only)"
-          },
-          "recognition": "completion",
-          "prerequisites": [],
-          "skills": [
-            "english_basic",
-            "spoken_english"
-          ]
-        },
-        "weeks": 9,
-        "after": []
-      },
-      {
-        "course": {
-          "id": "pmkvy_crm_domestic_voice",
-          "title": {
-            "hi": "कस्टमर केयर एग्ज़ीक्यूटिव – डोमेस्टिक वॉइस (CRM) (स्किल इंडिया जॉब-रोल कोर्स)",
-            "en": "Customer care executive – domestic voice (CRM) (Skill India job-role course)"
-          },
-          "provider": "Skill India / NSDC (PMKVY training centres)",
-          "url": "https://www.skillindiadigital.gov.in/courses#pmkvy_crm_domestic_voice",
-          "costInr": 0,
-          "totalHours": 300,
-          "languages": [
-            "hi",
-            "en"
-          ],
-          "device": "phone",
-          "credential": {
-            "hi": "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट",
-            "en": "Skill India (Sector Skill Council) NSQF certificate after assessment"
-          },
-          "recognition": "government",
-          "prerequisites": [],
-          "skills": [
-            "computer_basics",
-            "crm_basics",
-            "customer_handling",
-            "hindi_communication",
-            "telecalling",
-            "telephone_etiquette"
-          ],
-          "costNote": {
-            "hi": "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं",
-            "en": "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist"
-          }
-        },
-        "weeks": 43,
-        "after": []
-      },
-      {
-        "course": {
           "id": "web_sidh_communication_skills_advanced_hi",
           "title": {
             "hi": "संचार कौशल - उन्नत",
@@ -303,9 +235,75 @@
         },
         "weeks": 1,
         "after": []
+      },
+      {
+        "course": {
+          "id": "sidh_front_office_reception",
+          "title": {
+            "hi": "फ़्रंट ऑफ़िस / रिसेप्शनिस्ट शॉर्ट कोर्स",
+            "en": "Front office / receptionist short course"
+          },
+          "provider": "Skill India Digital Hub",
+          "url": "https://www.skillindiadigital.gov.in/courses#sidh_front_office_reception",
+          "costInr": 0,
+          "totalHours": 30,
+          "languages": [
+            "hi",
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
+            "en": "Certificate of completion"
+          },
+          "recognition": "government",
+          "prerequisites": [],
+          "skills": [
+            "customer_handling",
+            "grooming_etiquette",
+            "reception_skills",
+            "telephone_etiquette"
+          ]
+        },
+        "weeks": 5,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "web_sidh_retail_sales_specialist_cashier_hi",
+          "title": {
+            "hi": "रिटेल सेल्स स्पेशलिस्ट कम कैशियर (हिंदी)",
+            "en": "Retail Sales Specialist cum Cashier (Hindi)"
+          },
+          "provider": "Skill India Digital Hub (RASCI-GIZ)",
+          "url": "https://www.skillindiadigital.gov.in/courses/detail/1f5bf8db-924f-43cb-bb80-9f652d812627",
+          "costInr": 0,
+          "totalHours": 8.8,
+          "languages": [
+            "hi"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "भागीदारी प्रमाणपत्र (स्किल इंडिया डिजिटल हब)",
+            "en": "Certificate of Participation (Skill India Digital Hub)"
+          },
+          "recognition": "government",
+          "prerequisites": [],
+          "skills": [
+            "customer_handling",
+            "pos_billing",
+            "retail_store_ops"
+          ],
+          "costNote": {
+            "hi": "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)",
+            "en": "Free on Skill India Digital Hub (free registration)"
+          }
+        },
+        "weeks": 2,
+        "after": []
       }
     ],
-    "totalWeeks": 53,
+    "totalWeeks": 8,
     "totalCostInr": 0,
     "weeklyHours": 7,
     "notes": [
@@ -314,8 +312,16 @@
         "en": "You are willing to move, so job numbers include Lucknow."
       },
       {
-        "hi": "कस्टमर केयर एग्ज़ीक्यूटिव – डोमेस्टिक वॉइस (CRM) (स्किल इंडिया जॉब-रोल कोर्स) की कक्षाएँ पास के ट्रेनिंग सेंटर में होती हैं - अपने ज़िले में उपलब्धता पता कर लें।",
-        "en": "Classes for Customer care executive – domestic voice (CRM) (Skill India job-role course) are held at a nearby training centre - check availability in your district."
+        "hi": "टेलीकॉलिंग (कॉल करना और सुनना) की ट्रेनिंग आम तौर पर ट्रेनिंग सेंटर में फ़ुल-टाइम होती है: लगभग 12 हफ़्ते तक हर हफ़्ते करीब 25 घंटे चाहिए। अगर आप इतना समय दे सकते हैं, तो हफ़्ते के घंटों वाला जवाब बदलकर देखें।",
+        "en": "Training for Tele-calling (inbound / outbound calls) is usually full-time at a training centre: you'd need about 25 hours a week for about 12 weeks. If you can make that time, change your weekly hours answer to see it."
+      },
+      {
+        "hi": "रास्ता छोटा रखने के लिए हमने थोड़ी अंग्रेज़ी (आसान अंग्रेज़ी पढ़ना-समझना) छोड़ दिया है (कुछ स्थानीय नौकरियों में माँगा गया, पर ज़रूरी नहीं)। इसे बाद में सीख सकते हैं।",
+        "en": "To keep the path short we left out Basic English (read and understand simple English) (asked for in some local job posts, but not essential). You can learn it later."
+      },
+      {
+        "hi": "इस नौकरी के लिए कंपनियाँ आम तौर पर लगभग 40 घंटे की ट्रेनिंग चाहती हैं, इसलिए गहराई से सीखने के लिए रिटेल सेल्स स्पेशलिस्ट कम कैशियर (हिंदी) भी जोड़ा है।",
+        "en": "Employers usually expect about 40 hours of training for this job, so we added Retail Sales Specialist cum Cashier (Hindi) to go deeper."
       },
       {
         "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",

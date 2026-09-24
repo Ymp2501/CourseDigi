@@ -53,7 +53,7 @@ Keep `?charset=utf8mb4` in `DATABASE_URL`. (The mysql CLI shows `????` for Hindi
 .venv/bin/coursedigi-backend db downgrade base # drops everything
 ```
 
-Migrations live in `coursedigi_backend/migrations/versions/` (`0001` initial schema, `0002` `courses.mode`, `0003` `roles.preferred_subjects` + `roles.min_training_hours`, `0004` `roles.preferred_trades`, `0005` `role_coverage` table). After changing `models.py`:
+Migrations live in `coursedigi_backend/migrations/versions/` (`0001` initial schema, `0002` `courses.mode`, `0003` `roles.preferred_subjects` + `roles.min_training_hours`, `0004` `roles.preferred_trades`, `0005` `role_coverage` table, `0006` `roles.max_training_hours` + `courses.schedule_hours_per_week`). After changing `models.py`:
 `DATABASE_URL=… .venv/bin/alembic revision --autogenerate -m "…"` (from `backend/`), then review the file —
 keep `server_default=sa.func.now()` (not `text('now()')`) so it also runs on SQLite.
 
@@ -106,7 +106,9 @@ applications", "information technology", "bca", "mca", "bsc it", "engineering", 
 commerce ← "b.com", "accounting", "finance", "economics", "bba", "mba"; arts ← "ba", "humanities", "hindi",
 "english", "history", "sociology"; education ← "b.ed", "d.el.ed"); unknown values are dropped, and if that
 empties `accepted_subjects` the restriction is dropped with a loud warning. Optional `min_training_hours`
-(number) sets the readiness target for that role (RECOMMENDER.md §5). Optional `preferred_trades` (ITI trade /
+(number) sets the readiness target for that role and optional `max_training_hours` its training-hours budget
+(must be ≥ the minimum; RECOMMENDER.md §5). Courses may carry `schedule_hours_per_week` (in_person/blended:
+the centre's timetable, 0–60). Optional `preferred_trades` (ITI trade /
 diploma branch ids from CONTRACT.md §2) gives a soft boost to users with that trade; unknown ids are dropped with a
 warning. A course is
 `is_complete` (recommendable) only with non-null `cost_inr`, `total_hours`, `languages`, `device` and at

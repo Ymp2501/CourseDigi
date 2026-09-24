@@ -54,3 +54,74 @@ def test_trade_personas_on_shared_data(shared):
     from coursedigi_backend.recommender.config import TRADES
 
     assert all(set(r.preferred_trades) <= TRADES for r in snap.roles.values())
+
+
+# ------------------------------------------------------------------ path-length regressions (real data)
+
+
+def _sitapur(**over):
+    return {**PERSONAS["class12_girl_sitapur_phone"]["answers"], **over}
+
+
+def test_sitapur_telecaller_path_is_short(shared):
+    snap, _ = shared
+    out = recommend(snap, _sitapur(), "telecaller")
+    assert out["selectedRoleId"] == "telecaller"
+    assert out["totalWeeks"] <= 12, out["totalWeeks"]
+    assert sum(s["course"]["totalHours"] for s in out["steps"]) <= 100
+    ids = step_ids = [s["course"]["id"] for s in out["steps"]]
+    assert "pmkvy_crm_domestic_voice" not in ids  # 300 h full-time centre course, she has 5-10 h a week
+    for cid in step_ids:
+        c = snap.courses[cid]
+        assert not (c.mode == "in_person" and c.total_hours > 60)
+    assert any("full-time at a training centre" in n["en"] for n in out["notes"])
+
+
+def test_sitapur_with_fulltime_hours_can_take_centre_course(shared):
+    snap, _ = shared
+    out = recommend(snap, _sitapur(hours="20plus"), "telecaller")
+    step = next(s for s in out["steps"] if s["course"]["id"] == "pmkvy_crm_domestic_voice")
+    assert step["weeks"] == 12  # 300 h on the centre's 25 h/week timetable, not the learner's hours
+    assert any("training centre, usually full-time" in n["en"] for n in out["notes"])
+
+
+def test_trade_roles_keep_centre_courses_for_fulltime_learners(shared):
+    """Trade roles whose skills only a full-time centre course teaches: available with 20+ h/week,
+    excluded (with the full-time note) at 5-10 h/week."""
+    from coursedigi_backend.recommender.config import RecConfig
+
+    snap, _ = shared
+    cfg = RecConfig()
+    trade_roles = [r for r in snap.roles.values() if cfg.field_training_class.get(r.field) == "trade"]
+    base = {"qualification": "iti", "skills": [], "english": "medium", "device": "shared_computer", "cityId": "lucknow",
+            "relocation": "state", "budget": "5000", "interests": ["field"]}
+    found = 0
+    for r in trade_roles:
+        full = recommend(snap, {**base, "hours": "20plus"}, r.id)
+        if full["selectedRoleId"] != r.id:
+            continue
+        centre = [s for s in full["steps"] if snap.courses[s["course"]["id"]].mode == "in_person"
+                  and s["course"]["totalHours"] > cfg.fulltime_exclude_hours]
+        if not centre:
+            continue
+        found += 1
+        part = recommend(snap, {**base, "hours": "5to10"}, r.id)
+        part_ids = {s["course"]["id"] for s in part["steps"]}
+        assert not part_ids & {s["course"]["id"] for s in centre}, r.id
+        if part["selectedRoleId"] == r.id:
+            assert any("full-time at a training centre" in n["en"] for n in part["notes"]) or part["steps"], r.id
+    assert found >= 3, f"only {found} trade roles use a full-time centre course at 20+ h/week"
+
+
+@pytest.mark.parametrize("name", sorted(PERSONAS))
+def test_persona_paths_respect_budget_or_explain(shared, name):
+    from coursedigi_backend.recommender.config import RecConfig
+    from coursedigi_backend.recommender.engine import max_training_hours
+
+    snap, _ = shared
+    out = recommend(snap, PERSONAS[name]["answers"])
+    if not out["selectedRoleId"]:
+        return
+    hours = sum(s["course"]["totalHours"] for s in out["steps"])
+    budget = max_training_hours(snap.roles[out["selectedRoleId"]], RecConfig())
+    assert hours <= budget or any("longer than usual" in n["en"] for n in out["notes"])

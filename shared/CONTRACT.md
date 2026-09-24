@@ -56,6 +56,8 @@ roles:
     preferred_subjects: []       # optional soft boost when the user's degree subject matches (same values)
     preferred_trades: []         # optional soft boost when the user's ITI trade / diploma branch matches (ids below)
     min_training_hours: 40       # optional; shortest path the recommender treats as "job-ready"
+    max_training_hours: 120      # optional; hours a sensible path to this job should stay within (default by
+                                 # field in the back-end config: entry ~100, skilled digital ~200, trade ~450)
     requires_teaching_qual: []   # optional; any-of list of bed|deled|ctet|stet
     english_min: medium          # low | medium | high
     device_min: phone            # phone | shared_computer | own_computer  (what the JOB needs to train for)
@@ -98,6 +100,8 @@ courses:
     languages: [en, hi]              # subset of en|hi ; null = unknown
     device: phone                    # phone | computer ; null = unknown
     mode: online                     # online | in_person | blended (training centre / study-centre practicals); null = treat as online
+    schedule_hours_per_week: 30      # optional, in_person/blended only: the centre's timetable (hours a week).
+                                     # Absent = back-end default (in_person 25, blended 12). Weeks = total_hours / this.
     credential: {en: "...", hi: "..."}
     recognition: government          # government | industry | university | completion ; null = unknown
     prerequisites: []                # course ids

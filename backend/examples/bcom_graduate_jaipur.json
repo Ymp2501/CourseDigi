@@ -56,22 +56,6 @@
         "fit": "good"
       },
       {
-        "roleId": "digital_marketing_executive",
-        "title": {
-          "hi": "डिजिटल मार्केटिंग एग्ज़ीक्यूटिव (SEO / विज्ञापन)",
-          "en": "Digital marketing executive (SEO / ads)"
-        },
-        "reason": {
-          "hi": "एजेंसियाँ और कंपनियाँ SEO, Google/Meta विज्ञापन चलाने और नतीजे देखने के लिए ग्रेजुएट रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
-          "en": "Agencies and businesses hire graduates to run SEO, Google/Meta ads and track results. You will learn all 4 skills it needs on this path. It uses your commerce degree. Matches your interest in numbers and accounts."
-        },
-        "demand": {
-          "hi": "जयपुर: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
-          "en": "Jaipur: we haven't collected job posts for this role yet"
-        },
-        "fit": "good"
-      },
-      {
         "roleId": "loan_sales_officer",
         "title": {
           "hi": "लोन / माइक्रोफ़ाइनेंस फ़ील्ड ऑफ़िसर",
@@ -96,6 +80,22 @@
         "reason": {
           "hi": "बैंक और CSC सेंटर इलाक़े में खाता खोलने, KYC और लेन-देन करने के लिए बैंक मित्र रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
           "en": "Banks and CSC centres need business correspondents to open accounts, do KYC and cash transactions in their area. You will learn all 4 skills it needs on this path. It uses your commerce degree. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Jaipur: we haven't collected job posts for this role yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "digital_marketing_executive",
+        "title": {
+          "hi": "डिजिटल मार्केटिंग एग्ज़ीक्यूटिव (SEO / विज्ञापन)",
+          "en": "Digital marketing executive (SEO / ads)"
+        },
+        "reason": {
+          "hi": "एजेंसियाँ और कंपनियाँ SEO, Google/Meta विज्ञापन चलाने और नतीजे देखने के लिए ग्रेजुएट रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी कॉमर्स की पढ़ाई काम आएगी। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Agencies and businesses hire graduates to run SEO, Google/Meta ads and track results. You will learn all 4 skills it needs on this path. It uses your commerce degree. Matches your interest in numbers and accounts."
         },
         "demand": {
           "hi": "जयपुर: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
@@ -230,38 +230,6 @@
       ]
     },
     "steps": [
-      {
-        "course": {
-          "id": "bharatskills_copa_content",
-          "title": {
-            "hi": "COPA ट्रेड की ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)",
-            "en": "COPA trade e-books, videos and mock tests (free)"
-          },
-          "provider": "Bharat Skills (DGT)",
-          "url": "https://bharatskills.gov.in/#bharatskills_copa_content",
-          "costInr": 0,
-          "totalHours": 100,
-          "languages": [
-            "hi",
-            "en"
-          ],
-          "device": "phone",
-          "credential": {
-            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
-            "en": "No certificate (learning only)"
-          },
-          "recognition": "government",
-          "prerequisites": [],
-          "skills": [
-            "computer_basics",
-            "excel_basic",
-            "internet_email",
-            "ms_word"
-          ]
-        },
-        "weeks": 8,
-        "after": []
-      },
       {
         "course": {
           "id": "infosys_springboard",
@@ -425,15 +393,47 @@
         },
         "weeks": 1,
         "after": []
+      },
+      {
+        "course": {
+          "id": "tcs_ion_career_edge",
+          "title": {
+            "hi": "करियर एज – यंग प्रोफ़ेशनल",
+            "en": "Career Edge – Young Professional"
+          },
+          "provider": "TCS iON",
+          "url": "https://www.tcsion.com/courses/career-edge-young-professional/",
+          "costInr": 0,
+          "totalHours": 20,
+          "languages": [
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "कंपनी का सर्टिफ़िकेट / डिजिटल बैज",
+            "en": "Company certificate / digital badge"
+          },
+          "recognition": "industry",
+          "prerequisites": [],
+          "skills": [
+            "email_etiquette",
+            "grooming_etiquette",
+            "interview_skills",
+            "time_management",
+            "workplace_communication"
+          ]
+        },
+        "weeks": 2,
+        "after": []
       }
     ],
-    "totalWeeks": 14,
+    "totalWeeks": 8,
     "totalCostInr": 0,
     "weeklyHours": 14,
     "notes": [
       {
-        "hi": "इस नौकरी के लिए कंपनियाँ आम तौर पर लगभग 40 घंटे की ट्रेनिंग चाहती हैं, इसलिए गहराई से सीखने के लिए COPA ट्रेड की ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त) भी जोड़ा है।",
-        "en": "Employers usually expect about 40 hours of training for this job, so we added COPA trade e-books, videos and mock tests (free) to go deeper."
+        "hi": "इस नौकरी के लिए कंपनियाँ आम तौर पर लगभग 40 घंटे की ट्रेनिंग चाहती हैं, इसलिए गहराई से सीखने के लिए करियर एज – यंग प्रोफ़ेशनल भी जोड़ा है।",
+        "en": "Employers usually expect about 40 hours of training for this job, so we added Career Edge – Young Professional to go deeper."
       },
       {
         "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",

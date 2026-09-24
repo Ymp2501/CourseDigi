@@ -316,3 +316,28 @@ def test_role_coverage_loader(factory, tmp_path):
         rep2 = load_role_coverage(s, tmp_path / "nope.csv")
         s.commit()
         assert rep2.missing and s.scalar(select(func.count()).select_from(m.RoleCoverage)) == 3
+
+
+def test_max_training_hours_and_schedule_loaded(factory, tmp_path):
+    roles = (FIX / "roles.yaml").read_text(encoding="utf-8").replace(
+        "    required_skills: [sales_talk, customer_handling]",
+        "    required_skills: [sales_talk, customer_handling]\n    max_training_hours: 90",
+    ).replace(
+        "    required_skills: [computer_basics, testing_basics]",
+        "    required_skills: [computer_basics, testing_basics]\n    min_training_hours: 50\n    max_training_hours: 20",
+    )
+    (tmp_path / "roles.yaml").write_text(roles, encoding="utf-8")
+    courses = (FIX / "curated" / "courses.yaml").read_text(encoding="utf-8").replace(
+        "    mode: in_person", "    mode: in_person\n    schedule_hours_per_week: 30"
+    ).replace("  - id: sales_hi\n", "  - id: sales_hi\n    schedule_hours_per_week: 99\n")
+    (tmp_path / "courses.yaml").write_text(courses, encoding="utf-8")
+    with factory() as s:
+        rep = load_taxonomy(s, FIX / "skills.yaml", tmp_path / "roles.yaml")[1]
+        crep = load_courses(s, tmp_path / "courses.yaml", None)[0]
+        s.commit()
+        assert s.get(m.Role, "field_sales").max_training_hours == 90
+        assert s.get(m.Role, "qa_tester") is None  # min > max -> row skipped
+        assert s.get(m.Course, "solar_computer_only").schedule_hours_per_week == 30
+        assert s.get(m.Course, "sales_hi") is None  # schedule out of range -> row skipped
+    assert any("min_training_hours 50 > max_training_hours 20" in w for w in rep.warnings)
+    assert any("schedule_hours_per_week" in w for w in crep.warnings)

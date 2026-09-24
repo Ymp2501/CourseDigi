@@ -352,9 +352,18 @@ class Plan:
     weekly_hours: int
     topup: list[CourseDef] = field(default_factory=list)  # added for minimum readiness
     target_hours: float = 0
+    rates: dict[str, float] = field(default_factory=dict)  # course id -> centre hours/week (in-person / blended)
+    max_hours: float = 0  # training budget for the role (0 = none)
+    trimmed: list[str] = field(default_factory=list)  # demand/nice-only skills left out to respect the budget
+    schedule_blocked: list[str] = field(default_factory=list)  # gap skills only full-time centre courses teach
+    blocked_course: CourseDef | None = None  # shortest such course (for the note)
+    over_budget_course: CourseDef | None = None  # longest course when the path is still over budget
+
+    def rate(self, c: CourseDef) -> float:
+        return self.rates.get(c.id, self.weekly_hours)
 
     def weeks(self, c: CourseDef) -> int:
-        return max(1, math.ceil(c.total_hours / self.weekly_hours))
+        return max(1, math.ceil(c.total_hours / self.rate(c)))
 
     @property
     def total_weeks(self) -> int:
@@ -381,6 +390,34 @@ def _recog(c: CourseDef) -> int:
     return RECOGNITION_RANK.get(c.recognition or "completion", 3)
 
 
+def centre_rate(c: CourseDef, cfg: RecConfig) -> float | None:
+    """Hours per week set by the centre's timetable for in-person / blended courses, else None."""
+    mode = c.mode or "online"
+    if mode not in cfg.centre_hours_per_week:
+        return None
+    return c.schedule_hours_per_week or cfg.centre_hours_per_week[mode]
+
+
+def schedule_blocked(c: CourseDef, a: Answers, cfg: RecConfig) -> bool:
+    """A long full-time centre course the learner can't attend with the hours they have."""
+    return (
+        (c.mode or "online") in cfg.fulltime_modes
+        and c.total_hours > cfg.fulltime_exclude_hours
+        and a.hours in cfg.fulltime_blocked_bands
+    )
+
+
+def usable(c: CourseDef, a: Answers, cfg: RecConfig) -> bool:
+    return course_allowed(c, a) and not schedule_blocked(c, a, cfg)
+
+
+def max_training_hours(role: RoleDef, cfg: RecConfig) -> float:
+    if role.max_training_hours is not None:
+        return role.max_training_hours
+    cls = cfg.field_training_class.get(role.field, cfg.default_training_class)
+    return cfg.max_training_hours_by_class.get(cls, 0)
+
+
 def min_training_hours(role: RoleDef, cfg: RecConfig) -> float:
     if role.min_training_hours is not None:
         return role.min_training_hours
@@ -398,7 +435,9 @@ def plan_path(
     core = skill_closure(snap, role.required_skills) if role is not None else gap_set
     weight = {s: (1.0 if s in core else cfg.extra_skill_weight) for s in gap}
     user_level = cfg.qualification_course_level.get(a.qualification or "other", 1)
-    pool = sorted({c.id: c for s in gap for c in snap.courses_by_skill.get(s, []) if course_allowed(c, a)}.values(), key=lambda c: c.id)
+    pool = sorted({c.id: c for s in gap for c in snap.courses_by_skill.get(s, []) if usable(c, a, cfg)}.values(), key=lambda c: c.id)
+    max_hours = max_training_hours(role, cfg) if role is not None else 0
+    long_hours = cfg.long_course_share * max_hours if max_hours else math.inf
 
     chosen: list[CourseDef] = []
     chosen_ids: set[str] = set()
@@ -425,8 +464,37 @@ def plan_path(
             e *= cfg.below_level_factor
         return e
 
+    cover_cache: dict[tuple[str, frozenset[str], int], tuple[list[CourseDef], float] | None] = {}
+
+    def shorter_cover(skills: set[str], than: CourseDef, money: float) -> tuple[list[CourseDef], float] | None:
+        """Up to max_swap_courses shorter courses (not on the path) that together teach `skills`,
+        with fewer total hours than `than`; free first, paid only within `money`."""
+        k = (than.id, frozenset(skills), int(min(money, 10**9)))
+        if k in cover_cache:
+            return cover_cache[k]
+        need, picks, hours, spend = set(skills), [], 0.0, 0.0
+        while need and len(picks) < cfg.max_swap_courses:
+            opts = [
+                d for d in pool
+                if d.id != than.id and d.id not in chosen_ids and d not in picks and d.total_hours < than.total_hours
+                and set(d.skills) & need and spend + d.cost_inr <= money
+            ]
+            if not opts:
+                break
+            d = min(opts, key=lambda d: (d.cost_inr > 0, -len(set(d.skills) & need) / max(d.total_hours, cfg.min_effort_hours),
+                                         _recog(d), d.total_hours, d.id))
+            picks.append(d)
+            hours += d.total_hours
+            spend += d.cost_inr
+            need -= set(d.skills)
+        out = (picks, hours) if not need and hours < than.total_hours else None
+        cover_cache[k] = out
+        return out
+
     def effort(c: CourseDef) -> float:
         e = base_effort(c)
+        if c.total_hours > long_hours and shorter_cover(new(c), c, budget_left + c.cost_inr) is not None:
+            e *= cfg.long_course_factor  # a shorter combination teaches the same missing skills
         mode = c.mode or "online"
         if mode != "online":  # only penalised when an online course could teach the same missing skill
             want = new(c)
@@ -484,6 +552,46 @@ def plan_path(
             why_kind.pop(c.id, None)
             free_alt.pop(c.id, None)
 
+    # 5b'. training budget: trim demand/nice-only courses, then swap long courses for shorter ones
+    trimmed: list[str] = []
+
+    def unique_skills(c: CourseDef) -> set[str]:
+        others = set().union(*(set(o.skills) for o in chosen if o.id != c.id)) if len(chosen) > 1 else set()
+        return (set(c.skills) & gap_set) - others
+
+    if max_hours:
+        for c in sorted(chosen, key=lambda c: (-c.total_hours, c.id)):
+            over = sum(o.total_hours for o in chosen) > max_hours
+            if not over and c.total_hours <= long_hours:
+                continue
+            u = unique_skills(c)
+            # only demand-derived / nice skills: leave them out when the path is over budget, or when
+            # this one course alone would take more than long_course_share of the budget
+            if u and not u & core:
+                chosen.remove(c)
+                chosen_ids.discard(c.id)
+                budget_left += c.cost_inr
+                why_kind.pop(c.id, None)
+                free_alt.pop(c.id, None)
+                trimmed += sorted(u, key=gap.index)
+        for c in sorted(chosen, key=lambda c: (-c.total_hours, c.id)):
+            if sum(o.total_hours for o in chosen) <= max_hours:
+                break
+            alt = shorter_cover(unique_skills(c), c, budget_left + c.cost_inr)
+            if alt is None:
+                continue
+            chosen.remove(c)
+            chosen_ids.discard(c.id)
+            budget_left += c.cost_inr
+            why_kind.pop(c.id, None)
+            free_alt.pop(c.id, None)
+            for d in alt[0]:
+                chosen.append(d)
+                chosen_ids.add(d.id)
+                budget_left -= d.cost_inr
+                if d.cost_inr > 0:
+                    why_kind[d.id] = ("no_free", sorted(set(d.skills) & gap_set, key=gap.index))
+
     # 5c. course prerequisites
     notes: list[Bi] = []
     hard: set[tuple[str, str]] = set()
@@ -504,7 +612,7 @@ def plan_path(
             if providers and all(any(s in o.skills for o in providers) for s in still):
                 hard.update((o.id, c.id) for o in providers)
                 continue
-            if course_allowed(p, a) and p.cost_inr <= budget_left:
+            if usable(p, a, cfg) and p.cost_inr <= budget_left:
                 chosen.append(p)
                 chosen_ids.add(p.id)
                 budget_left -= p.cost_inr
@@ -518,13 +626,16 @@ def plan_path(
     # 5d. minimum readiness: deepen the role's required skills learned on this path
     topup: list[CourseDef] = []
     target = min_training_hours(role, cfg) if role is not None else 0
+    if max_hours:
+        target = min(target, max_hours)  # the readiness top-up never pushes a path over its budget
     learned = {s for s in (role.required_skills if role is not None else ()) if s in gap_set and s not in uncovered}
     total = sum(c.total_hours for c in chosen)
     while learned and total < target and len(topup) < cfg.max_topup_courses:
         cands = [
             c for c in snap.courses.values()
-            if c.id not in chosen_ids and course_allowed(c, a) and c.cost_inr <= budget_left
+            if c.id not in chosen_ids and usable(c, a, cfg) and c.cost_inr <= budget_left
             and c.total_hours <= cfg.topup_max_hours and set(c.skills) & learned
+            and (not max_hours or total + c.total_hours <= max_hours)
             and all(p in chosen_ids for p in c.prerequisites)
         ]
         if not cands:
@@ -570,14 +681,26 @@ def plan_path(
         else:
             why_paid[c.id] = T.why_paid_no_free(c.cost_inr, T.join_bi([snap.skills[s].name for s in extra if s in snap.skills]))
         alt = snap.courses.get(c.free_alternative_id or "")
-        if c.id not in free_alt and alt is not None and alt.cost_inr == 0 and course_allowed(alt, a):
+        if c.id not in free_alt and alt is not None and alt.cost_inr == 0 and usable(alt, a, cfg):
             free_alt[c.id] = alt
 
     left = [s for s in gap if s in uncovered]
     by_constraints = any(snap.courses_by_skill.get(s) for s in left)
+    blocked_courses = sorted(
+        (c for s in left for c in snap.courses_by_skill.get(s, []) if course_allowed(c, a) and schedule_blocked(c, a, cfg)),
+        key=lambda c: (c.total_hours, c.id),
+    )
+    blocked = [s for s in left if any(s in c.skills for c in blocked_courses)]
+    # for the note: the centre course that would teach most of the blocked skills (then the shortest)
+    blocked_courses.sort(key=lambda c: (-len(set(c.skills) & set(blocked)), c.total_hours, c.id))
+    total_hours = sum(c.total_hours for c in ordered)
+    over = max(ordered, key=lambda c: (c.total_hours, c.id)) if max_hours and total_hours > max_hours and ordered else None
+    rates = {c.id: r for c in ordered if (r := centre_rate(c, cfg)) is not None}
     return Plan(
         courses=ordered, after=after, why_paid=why_paid, free_alt=free_alt, uncovered=left,
         uncovered_by_constraints=by_constraints, notes=notes, weekly_hours=weekly, topup=topup, target_hours=target,
+        rates=rates, max_hours=max_hours, trimmed=trimmed, schedule_blocked=blocked,
+        blocked_course=blocked_courses[0] if blocked_courses else None, over_budget_course=over,
     )
 
 
@@ -820,12 +943,28 @@ def recommend(snap: Snapshot, answers: Answers | Mapping[str, Any], role_id: str
         notes.append(T.NOTE_STRETCH)
     if area.other_label is not None:  # numbers really include other cities
         notes.append(T.note_widened(area.other_label))
-    if plan.uncovered:
-        notes.append(T.note_uncovered(T.join_bi([snap.skills[s].name for s in plan.uncovered]), plan.uncovered_by_constraints))
+    other_uncovered = [s for s in plan.uncovered if s not in plan.schedule_blocked]
+    if plan.schedule_blocked and plan.blocked_course is not None:
+        bc = plan.blocked_course
+        rate = centre_rate(bc, cfg) or cfg.centre_hours_per_week.get("in_person", 25)
+        notes.append(T.note_fulltime_centre(
+            T.join_bi([snap.skills[s].name for s in plan.schedule_blocked]), rate, max(1, math.ceil(bc.total_hours / rate)),
+        ))
+    if other_uncovered:
+        notes.append(T.note_uncovered(T.join_bi([snap.skills[s].name for s in other_uncovered]), plan.uncovered_by_constraints))
+    if plan.trimmed:
+        notes.append(T.note_trimmed(T.join_bi([snap.skills[s].name for s in plan.trimmed])))
+    if plan.over_budget_course is not None:
+        oc = plan.over_budget_course
+        notes.append(T.note_long_path(
+            plan.total_hours, plan.max_hours, oc.title,
+            T.join_bi([snap.skills[s].name for s in oc.skills if s in set(sel.need)] or [oc.title]),
+        ))
     notes.extend(plan.notes)
     centre = [c for c in plan.courses if c.mode == "in_person"]
     if centre:
-        notes.append(T.note_in_person(T.join_bi([c.title for c in centre])))
+        rates = sorted({int(round(plan.rate(c))) for c in centre})
+        notes.append(T.note_in_person(T.join_bi([c.title for c in centre]), rates[-1]))
     blended = [c for c in plan.courses if c.mode == "blended"]
     if blended:
         notes.append(T.note_blended(T.join_bi([c.title for c in blended])))

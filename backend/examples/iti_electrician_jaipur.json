@@ -121,22 +121,6 @@
         "fit": "good"
       },
       {
-        "roleId": "housekeeping_attendant",
-        "title": {
-          "hi": "हाउसकीपिंग / रूम अटेंडेंट",
-          "en": "Housekeeping / room attendant"
-        },
-        "reason": {
-          "hi": "होटल, अस्पताल, मॉल और ऑफ़िस ट्रेन्ड हाउसकीपिंग स्टाफ़ रखते हैं। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Hotels, hospitals, malls and offices hire trained housekeeping staff. You already have 1 of the 3 skills it needs. Matches your interest in field work."
-        },
-        "demand": {
-          "hi": "जयपुर: पिछले 60 दिनों में 10 नौकरियाँ",
-          "en": "Jaipur: 10 job posts in the last 60 days"
-        },
-        "fit": "good"
-      },
-      {
         "roleId": "commis_cook",
         "title": {
           "hi": "कमी शेफ़ / कुक / किचन असिस्टेंट",
@@ -149,6 +133,22 @@
         "demand": {
           "hi": "जयपुर: पिछले 60 दिनों में 14 नौकरियाँ",
           "en": "Jaipur: 14 job posts in the last 60 days"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "construction_worker_skilled",
+        "title": {
+          "hi": "कुशल निर्माण कारीगर (सरिया, राजमिस्त्री, सेंटरिंग)",
+          "en": "Skilled construction worker (bar bender, mason, shuttering)"
+        },
+        "reason": {
+          "hi": "बड़े कंस्ट्रक्शन प्रोजेक्ट ट्रेन्ड सरिया बाँधने वाले, राजमिस्त्री और सेंटरिंग कारीगर रखते हैं। इसके लिए ज़रूरी 3 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Big construction projects hire trained bar benders, masons and shuttering carpenters. You already have 2 of the 3 skills it needs. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "जयपुर: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Jaipur: we haven't collected job posts for this role yet"
         },
         "fit": "good"
       }
