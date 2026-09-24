@@ -203,3 +203,16 @@ def test_alembic_migration_runs_on_sqlite(tmp_path):
         for t in ("users", "user_answers", "course_progress", "outcomes"):
             assert s.execute(select(func.count()).select_from(m.Base.metadata.tables[t])).scalar() == 0
     assert all(not r.missing for r in reports)
+
+
+def test_free_text_subjects_mapped_to_web_values(factory, tmp_path):
+    roles = (FIX / "roles.yaml").read_text(encoding="utf-8").replace(
+        "accepted_subjects: [computer, science]", 'accepted_subjects: ["computer science", "bca", "zoology"]'
+    ).replace("accepted_subjects: [commerce]", 'accepted_subjects: ["astrology"]')
+    (tmp_path / "roles.yaml").write_text(roles, encoding="utf-8")
+    with factory() as s:
+        rep = load_taxonomy(s, FIX / "skills.yaml", tmp_path / "roles.yaml")[1]
+        s.commit()
+        assert s.get(m.Role, "qa_tester").accepted_subjects == ["computer", "science"]
+        assert s.get(m.Role, "accounts_assistant").accepted_subjects == []
+    assert any("restriction DROPPED" in w for w in rep.warnings)

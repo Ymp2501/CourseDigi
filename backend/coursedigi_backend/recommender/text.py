@@ -123,7 +123,7 @@ def demand_no_data(place: Bi) -> Bi:
     return Bi(f"{place.en}: no job data collected yet", f"{place.hi}: अभी नौकरियों का डेटा नहीं है")
 
 
-ALL_INDIA = Bi("All India", "पूरे भारत")
+ALL_INDIA = Bi("all of India", "पूरे भारत")
 
 # ---- notes
 

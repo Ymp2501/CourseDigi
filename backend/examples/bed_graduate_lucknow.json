@@ -1,7 +1,7 @@
 {
   "persona": "bed_graduate_lucknow",
   "about": "B.Ed graduate who wants to teach, phone only, Lucknow, up to Rs 1,000",
-  "dataSource": "fixtures",
+  "dataSource": "shared",
   "request": {
     "answers": {
       "qualification": "graduate",
@@ -26,12 +26,12 @@
       {
         "roleId": "primary_teacher",
         "title": {
-          "hi": "प्राइमरी स्कूल शिक्षक",
-          "en": "Primary school teacher"
+          "hi": "प्राइमरी स्कूल टीचर (प्राइवेट स्कूल)",
+          "en": "Primary school teacher (private schools)"
         },
         "reason": {
-          "hi": "कक्षा 1 से 5 तक पढ़ाना। इसके लिए दोनों ज़रूरी हुनर आपके पास पहले से हैं। यह पढ़ाना में आपकी रुचि से मेल खाता है। आपका B.Ed इस नौकरी के लिए काम आएगा।",
-          "en": "Teaches classes 1 to 5. You already have both skills it needs. Matches your interest in teaching. Your B.Ed counts for this job."
+          "hi": "प्राइवेट स्कूल प्राइमरी टीचर रखते हैं; ज़्यादातर में D.El.Ed/B.Ed और अक्सर CTET/STET चाहिए। इसके लिए ज़रूरी 4 में से 3 हुनर आपके पास पहले से हैं। यह पढ़ाना में आपकी रुचि से मेल खाता है। आपका B.Ed इस नौकरी के लिए काम आएगा।",
+          "en": "Private schools hire primary teachers; most require D.El.Ed/B.Ed and often CTET/STET. You already have 3 of the 4 skills it needs. Matches your interest in teaching. Your B.Ed counts for this job."
         },
         "demand": {
           "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
@@ -40,14 +40,14 @@
         "fit": "good"
       },
       {
-        "roleId": "field_sales",
+        "roleId": "home_tutor",
         "title": {
-          "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव",
-          "en": "Field sales executive"
+          "hi": "होम ट्यूटर / कोचिंग असिस्टेंट",
+          "en": "Home tutor / coaching assistant"
         },
         "reason": {
-          "hi": "दुकानों और ग्राहकों के पास जाकर सामान बेचना। इसके लिए दोनों ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
-          "en": "Visits shops and customers to sell products. You will learn both skills it needs on this path."
+          "hi": "माता-पिता और कोचिंग सेंटर स्कूल के विषय पढ़ाने और डाउट साफ़ करने के लिए ट्यूटर रखते हैं। इसके लिए ज़रूरी 3 में से 2 हुनर आपके पास पहले से हैं। यह पढ़ाना में आपकी रुचि से मेल खाता है।",
+          "en": "Parents and coaching centres pay tutors to teach school subjects and clear doubts. You already have 2 of the 3 skills it needs. Matches your interest in teaching."
         },
         "demand": {
           "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
@@ -56,14 +56,94 @@
         "fit": "good"
       },
       {
-        "roleId": "customer_support",
+        "roleId": "preschool_teacher",
         "title": {
-          "hi": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
-          "en": "Customer support executive"
+          "hi": "प्री-स्कूल / नर्सरी टीचर, ECCE कार्यकर्ता",
+          "en": "Pre-school / nursery teacher, ECCE worker"
         },
         "reason": {
-          "hi": "ग्राहकों के कॉल और चैट का जवाब देना। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
-          "en": "Answers customer calls and chats. You will learn all 3 skills it needs on this path."
+          "hi": "प्ले स्कूल, क्रेच और NGO/ECCE सेंटर छोटे बच्चों की शिक्षा में ट्रेन्ड स्टाफ़ रखते हैं। इसके लिए ज़रूरी 4 में से 2 हुनर आपके पास पहले से हैं। यह पढ़ाना में आपकी रुचि से मेल खाता है।",
+          "en": "Play schools, crèches and NGO/ECCE centres hire caring staff trained in early-childhood education. You already have 2 of the 4 skills it needs. Matches your interest in teaching."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "social_media_executive",
+        "title": {
+          "hi": "सोशल मीडिया एग्ज़ीक्यूटिव",
+          "en": "Social media executive"
+        },
+        "reason": {
+          "hi": "लोकल बिज़नेस, कोचिंग और एजेंसियाँ इंस्टाग्राम, फ़ेसबुक और यूट्यूब पेज चलाने वाले लोग रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Local businesses, coaching centres and agencies hire people to run Instagram, Facebook and YouTube pages. You will learn all 4 skills it needs on this path."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "telecom_tower_technician",
+        "title": {
+          "hi": "टेलीकॉम टावर / फ़ील्ड टेक्नीशियन",
+          "en": "Telecom tower / field technician"
+        },
+        "reason": {
+          "hi": "टावर कंपनियाँ और टेलीकॉम ठेकेदार साइट मेंटेनेंस के लिए ITI/डिप्लोमा टेक्नीशियन रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Tower companies and telecom contractors hire ITI/diploma technicians for site maintenance. You will learn all 4 skills it needs on this path."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "insurance_advisor",
+        "title": {
+          "hi": "बीमा सलाहकार (इंश्योरेंस सेल्स)",
+          "en": "Insurance sales advisor"
+        },
+        "reason": {
+          "hi": "बीमा कंपनियाँ लाइसेंस वाले सलाहकार रखती हैं जो जीवन, हेल्थ और गाड़ी का बीमा समझाकर बेचें। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Insurance companies and brokers hire licensed advisors to explain and sell life, health and motor insurance. You will learn all 4 skills it needs on this path."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "electrician",
+        "title": {
+          "hi": "इलेक्ट्रीशियन (घर और बिल्डिंग)",
+          "en": "Electrician (house & building)"
+        },
+        "reason": {
+          "hi": "बिल्डर, ठेकेदार, फ़ैक्टरी और घरों को हमेशा सुरक्षित काम करने वाले ट्रेन्ड इलेक्ट्रीशियन चाहिए। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Builders, contractors, factories and households always need safe, trained electricians. You will learn all 4 skills it needs on this path."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "fitter",
+        "title": {
+          "hi": "फ़िटर (प्रोडक्शन / मेंटेनेंस)",
+          "en": "Fitter (production / maintenance)"
+        },
+        "reason": {
+          "hi": "फ़ैक्टरियाँ असेंबली और मशीन मेंटेनेंस के लिए ITI फ़िटर रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
+          "en": "Factories hire ITI fitters for assembly and machine maintenance. You will learn all 4 skills it needs on this path."
         },
         "demand": {
           "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
@@ -85,15 +165,64 @@
         {
           "id": "child_development",
           "name": {
-            "hi": "बाल विकास",
-            "en": "Child development"
+            "hi": "बाल विकास और मनोविज्ञान",
+            "en": "Child development and psychology"
+          }
+        },
+        {
+          "id": "workplace_communication",
+          "name": {
+            "hi": "काम पर साफ़ और विनम्र बातचीत",
+            "en": "Talking clearly and politely at work"
           }
         }
       ],
-      "need": []
+      "need": [
+        {
+          "id": "lesson_planning",
+          "name": {
+            "hi": "पाठ योजना और कक्षा संभालना",
+            "en": "Lesson planning and classroom management"
+          }
+        }
+      ]
     },
-    "steps": [],
-    "totalWeeks": 0,
+    "steps": [
+      {
+        "course": {
+          "id": "coursera_foundations_teaching",
+          "title": {
+            "hi": "पढ़ाने की बुनियाद: परिचय",
+            "en": "Foundations of Teaching for Learning: Introduction"
+          },
+          "provider": "Commonwealth Education Trust (via Coursera)",
+          "url": "https://www.coursera.org/#coursera_foundations_teaching",
+          "costInr": 0,
+          "totalHours": 10,
+          "languages": [
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
+            "en": "Certificate of completion"
+          },
+          "recognition": "completion",
+          "prerequisites": [],
+          "skills": [
+            "lesson_planning",
+            "teaching_kids"
+          ],
+          "costNote": {
+            "hi": "Coursera पर ऑडिट मुफ़्त; सर्टिफ़िकेट पेड है (फ़ाइनेंशियल एड मिल सकती है)",
+            "en": "Free to audit on Coursera; certificate is paid (financial aid available)"
+          }
+        },
+        "weeks": 2,
+        "after": []
+      }
+    ],
+    "totalWeeks": 2,
     "totalCostInr": 0,
     "weeklyHours": 7,
     "notes": [
@@ -102,8 +231,8 @@
         "en": "We don't have job-post data for Lucknow yet, so jobs are ranked on your answers only."
       },
       {
-        "hi": "इस नौकरी के लिए ज़रूरी हुनर आपके पास पहले से हैं। आवेदन करना शुरू करें!",
-        "en": "You already have the skills employers ask for in this job. Start applying!"
+        "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",
+        "en": "Every course on your path is free."
       }
     ]
   }

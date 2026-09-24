@@ -14,6 +14,7 @@ courses:
     total_hours: 20
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Government certificate after assessment", hi: "असेसमेंट के बाद सरकारी सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -36,6 +37,7 @@ courses:
     total_hours: 80
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "NIELIT certificate after exam", hi: "परीक्षा के बाद NIELIT का सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -58,6 +60,7 @@ courses:
     total_hours: 40
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "NIELIT certificate after exam", hi: "परीक्षा के बाद NIELIT का सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -80,6 +83,7 @@ courses:
     total_hours: 500
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "NIELIT certificate after exam", hi: "परीक्षा के बाद NIELIT का सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -96,12 +100,13 @@ courses:
   - id: "sidh_digital_literacy"
     title: {en: "Digital literacy and digital safety short courses", hi: "डिजिटल साक्षरता और डिजिटल सुरक्षा के छोटे कोर्स"}
     provider: "Skill India Digital Hub"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#sidh_digital_literacy"
     cost_inr: 0
     cost_note: null
     total_hours: 10
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -124,6 +129,7 @@ courses:
     total_hours: 5
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "government"
     prerequisites: []
@@ -146,6 +152,7 @@ courses:
     total_hours: 4
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: []
@@ -168,6 +175,7 @@ courses:
     total_hours: 60
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "completion"
     prerequisites: []
@@ -190,6 +198,7 @@ courses:
     total_hours: 40
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "completion"
     prerequisites: []
@@ -212,6 +221,7 @@ courses:
     total_hours: 30
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "SWAYAM certificate after optional exam", hi: "वैकल्पिक परीक्षा के बाद SWAYAM सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -234,6 +244,7 @@ courses:
     total_hours: 36
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -256,6 +267,7 @@ courses:
     total_hours: 20
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -278,6 +290,7 @@ courses:
     total_hours: 30
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -300,6 +313,7 @@ courses:
     total_hours: 20
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -322,6 +336,7 @@ courses:
     total_hours: 40
     languages: ["hi"]
     device: "phone"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "completion"
     prerequisites: []
@@ -344,6 +359,7 @@ courses:
     total_hours: 30
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "completion"
     prerequisites: []
@@ -366,6 +382,7 @@ courses:
     total_hours: 10
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "completion"
     prerequisites: []
@@ -388,13 +405,14 @@ courses:
     total_hours: 15
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Licence / registration after passing the official exam", hi: "सरकारी परीक्षा पास करने पर लाइसेंस / रजिस्ट्रेशन"}
     recognition: "government"
     prerequisites: []
     skills: ["driving_two_wheeler"]
     fields: ["logistics_warehouse", "sales_retail_ecommerce", "bfsi_accounts", "agriculture_allied"]
     free_alternative_id: null
-    why_paid: null
+    why_paid: {en: "A valid driving licence is required for delivery, field-sales and field-officer jobs.", hi: "डिलीवरी, फ़ील्ड सेल्स और फ़ील्ड ऑफ़िसर की नौकरी के लिए ड्राइविंग लाइसेंस ज़रूरी है।"}
     level: 1
     source: "curated"
     source_url: "https://sarathi.parivahan.gov.in/"
@@ -404,12 +422,13 @@ courses:
   - id: "spoken_libreoffice_writer"
     title: {en: "LibreOffice Writer (Word-like documents) — Hindi available", hi: "LibreOffice Writer (Word जैसे डॉक्यूमेंट) — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/"
+    url: "https://spoken-tutorial.org/#spoken_libreoffice_writer"
     cost_inr: 0
     cost_note: {en: "Free videos; online certificate test may have a small fee", hi: "वीडियो मुफ़्त; ऑनलाइन सर्टिफ़िकेट टेस्ट की छोटी फ़ीस हो सकती है"}
     total_hours: 8
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "IIT Bombay Spoken Tutorial certificate after online test", hi: "ऑनलाइन टेस्ट के बाद IIT बॉम्बे स्पोकन ट्यूटोरियल सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -426,12 +445,13 @@ courses:
   - id: "spoken_libreoffice_calc"
     title: {en: "LibreOffice Calc (Excel-like spreadsheets) — Hindi available", hi: "LibreOffice Calc (एक्सेल जैसी स्प्रेडशीट) — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/"
+    url: "https://spoken-tutorial.org/#spoken_libreoffice_calc"
     cost_inr: 0
     cost_note: {en: "Free videos; online certificate test may have a small fee", hi: "वीडियो मुफ़्त; ऑनलाइन सर्टिफ़िकेट टेस्ट की छोटी फ़ीस हो सकती है"}
     total_hours: 10
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "IIT Bombay Spoken Tutorial certificate after online test", hi: "ऑनलाइन टेस्ट के बाद IIT बॉम्बे स्पोकन ट्यूटोरियल सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -448,12 +468,13 @@ courses:
   - id: "spoken_libreoffice_impress"
     title: {en: "LibreOffice Impress (presentations)", hi: "LibreOffice Impress (प्रेजेंटेशन)"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/"
+    url: "https://spoken-tutorial.org/#spoken_libreoffice_impress"
     cost_inr: 0
     cost_note: null
     total_hours: 5
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "IIT Bombay Spoken Tutorial certificate after online test", hi: "ऑनलाइन टेस्ट के बाद IIT बॉम्बे स्पोकन ट्यूटोरियल सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -476,6 +497,7 @@ courses:
     total_hours: 8
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "completion"
     prerequisites: []
@@ -498,6 +520,7 @@ courses:
     total_hours: 6
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "completion"
     prerequisites: ["gl_excel_beginners"]
@@ -520,6 +543,7 @@ courses:
     total_hours: 1
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -542,6 +566,7 @@ courses:
     total_hours: 30
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: ["ms_learn_data_analytics_intro"]
@@ -564,6 +589,7 @@ courses:
     total_hours: 5
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "industry"
     prerequisites: []
@@ -586,6 +612,7 @@ courses:
     total_hours: 6
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -608,6 +635,7 @@ courses:
     total_hours: 22
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -624,12 +652,13 @@ courses:
   - id: "cisco_intro_cybersecurity"
     title: {en: "Introduction to Cybersecurity", hi: "साइबर सुरक्षा का परिचय"}
     provider: "Cisco Networking Academy"
-    url: "https://www.netacad.com/"
+    url: "https://www.netacad.com/#cisco_intro_cybersecurity"
     cost_inr: 0
     cost_note: null
     total_hours: 6
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -646,12 +675,13 @@ courses:
   - id: "cisco_linux_unhatched"
     title: {en: "Linux Unhatched", hi: "लिनक्स अनहैच्ड (शुरुआत)"}
     provider: "Cisco Networking Academy / NDG"
-    url: "https://www.netacad.com/"
+    url: "https://www.netacad.com/#cisco_linux_unhatched"
     cost_inr: 0
     cost_note: null
     total_hours: 8
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -674,6 +704,7 @@ courses:
     total_hours: 150
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Professional certificate from the company (paid track)", hi: "कंपनी का प्रोफ़ेशनल सर्टिफ़िकेट (पेड ट्रैक)"}
     recognition: "industry"
     prerequisites: []
@@ -690,12 +721,13 @@ courses:
   - id: "ibm_skillsbuild_it_support"
     title: {en: "IT Support learning plan", hi: "IT सपोर्ट लर्निंग प्लान"}
     provider: "IBM SkillsBuild"
-    url: "https://skillsbuild.org/"
+    url: "https://skillsbuild.org/#ibm_skillsbuild_it_support"
     cost_inr: 0
     cost_note: null
     total_hours: 40
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -718,6 +750,7 @@ courses:
     total_hours: 6
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -740,6 +773,7 @@ courses:
     total_hours: 10
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -756,12 +790,13 @@ courses:
   - id: "iti_copa"
     title: {en: "ITI – Computer Operator & Programming Assistant (COPA), 1 year", hi: "ITI – कंप्यूटर ऑपरेटर एवं प्रोग्रामिंग असिस्टेंट (COPA), 1 साल"}
     provider: "DGT / ITIs"
-    url: "https://bharatskills.gov.in/home/cts"
+    url: "https://bharatskills.gov.in/home/cts#iti_copa"
     cost_inr: 4000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
     total_hours: 1200
     languages: ["hi", "en"]
     device: "computer"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -778,12 +813,13 @@ courses:
   - id: "bharatskills_copa_content"
     title: {en: "COPA trade e-books, videos and mock tests (free)", hi: "COPA ट्रेड की ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)"}
     provider: "Bharat Skills (DGT)"
-    url: "https://bharatskills.gov.in/"
+    url: "https://bharatskills.gov.in/#bharatskills_copa_content"
     cost_inr: 0
     cost_note: null
     total_hours: 100
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "government"
     prerequisites: []
@@ -806,6 +842,7 @@ courses:
     total_hours: 36
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -828,6 +865,7 @@ courses:
     total_hours: 5
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "completion"
     prerequisites: []
@@ -850,6 +888,7 @@ courses:
     total_hours: 8
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: ["nptel_programming_java"]
@@ -872,6 +911,7 @@ courses:
     total_hours: 5
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: []
@@ -894,6 +934,7 @@ courses:
     total_hours: 40
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certification after passing the exam", hi: "परीक्षा पास करने पर सर्टिफ़िकेशन"}
     recognition: "industry"
     prerequisites: []
@@ -910,12 +951,13 @@ courses:
   - id: "pmkvy_domestic_data_entry"
     title: {en: "Domestic data entry operator (Skill India job-role course)", hi: "डोमेस्टिक डाटा एंट्री ऑपरेटर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_domestic_data_entry"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -932,12 +974,13 @@ courses:
   - id: "pmkvy_crm_domestic_voice"
     title: {en: "Customer care executive – domestic voice (CRM) (Skill India job-role course)", hi: "कस्टमर केयर एग्ज़ीक्यूटिव – डोमेस्टिक वॉइस (CRM) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_crm_domestic_voice"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -954,12 +997,13 @@ courses:
   - id: "pmkvy_crm_non_voice"
     title: {en: "Customer care executive – non-voice (chat/email) (Skill India job-role course)", hi: "कस्टमर केयर एग्ज़ीक्यूटिव – नॉन-वॉइस (चैट/ईमेल) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_crm_non_voice"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -982,6 +1026,7 @@ courses:
     total_hours: 15
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "completion"
     prerequisites: []
@@ -1004,6 +1049,7 @@ courses:
     total_hours: 6
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -1026,6 +1072,7 @@ courses:
     total_hours: 5
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -1042,12 +1089,13 @@ courses:
   - id: "pmkvy_retail_sales_associate"
     title: {en: "Retail sales associate (Skill India job-role course)", hi: "रिटेल सेल्स एसोसिएट (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_retail_sales_associate"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1064,12 +1112,13 @@ courses:
   - id: "pmkvy_retail_team_member"
     title: {en: "Retail trainee / store operations assistant (Skill India job-role course)", hi: "रिटेल ट्रेनी / स्टोर ऑपरेशन असिस्टेंट (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_retail_team_member"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1086,12 +1135,13 @@ courses:
   - id: "pmkvy_field_sales"
     title: {en: "Field sales executive / distributor salesman (Skill India job-role course)", hi: "फ़ील्ड सेल्स एग्ज़ीक्यूटिव / डिस्ट्रीब्यूटर सेल्समैन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_field_sales"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1114,6 +1164,7 @@ courses:
     total_hours: 4
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -1136,6 +1187,7 @@ courses:
     total_hours: 20
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "industry"
     prerequisites: []
@@ -1158,6 +1210,7 @@ courses:
     total_hours: 8
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "industry"
     prerequisites: []
@@ -1180,6 +1233,7 @@ courses:
     total_hours: 20
     languages: ["hi"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "completion"
     prerequisites: []
@@ -1202,6 +1256,7 @@ courses:
     total_hours: 60
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Professional certificate from the company (paid track)", hi: "कंपनी का प्रोफ़ेशनल सर्टिफ़िकेट (पेड ट्रैक)"}
     recognition: "industry"
     prerequisites: []
@@ -1218,12 +1273,13 @@ courses:
   - id: "pmkvy_accounts_executive"
     title: {en: "Accounts executive / accounts assistant (Tally) (Skill India job-role course)", hi: "अकाउंट्स एग्ज़ीक्यूटिव / अकाउंट्स असिस्टेंट (टैली) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_accounts_executive"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1246,6 +1302,7 @@ courses:
     total_hours: 3
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "completion"
     prerequisites: []
@@ -1268,6 +1325,7 @@ courses:
     total_hours: 30
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "SWAYAM certificate after optional exam", hi: "वैकल्पिक परीक्षा के बाद SWAYAM सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -1290,6 +1348,7 @@ courses:
     total_hours: 30
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Licence / registration after passing the official exam", hi: "सरकारी परीक्षा पास करने पर लाइसेंस / रजिस्ट्रेशन"}
     recognition: "government"
     prerequisites: []
@@ -1312,6 +1371,7 @@ courses:
     total_hours: 50
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Licence / registration after passing the official exam", hi: "सरकारी परीक्षा पास करने पर लाइसेंस / रजिस्ट्रेशन"}
     recognition: "government"
     prerequisites: []
@@ -1334,6 +1394,7 @@ courses:
     total_hours: 30
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Certification after passing the exam", hi: "परीक्षा पास करने पर सर्टिफ़िकेशन"}
     recognition: "government"
     prerequisites: []
@@ -1350,12 +1411,13 @@ courses:
   - id: "pmkvy_bc_bf"
     title: {en: "Business correspondent & business facilitator (Skill India job-role course)", hi: "बिज़नेस कॉरेस्पॉन्डेंट और बिज़नेस फ़ैसिलिटेटर (बैंक मित्र) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_bc_bf"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1372,12 +1434,13 @@ courses:
   - id: "pmkvy_life_insurance_agent"
     title: {en: "Life insurance agent (Skill India job-role course)", hi: "जीवन बीमा एजेंट (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_life_insurance_agent"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 120
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1394,12 +1457,13 @@ courses:
   - id: "pmkvy_microfinance_executive"
     title: {en: "Microfinance / loan field executive (Skill India job-role course)", hi: "माइक्रोफ़ाइनेंस / लोन फ़ील्ड एग्ज़ीक्यूटिव (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_microfinance_executive"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1416,12 +1480,13 @@ courses:
   - id: "pmkvy_gda"
     title: {en: "General duty assistant (HSS/Q5101) (Skill India job-role course)", hi: "जनरल ड्यूटी असिस्टेंट (HSS/Q5101) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_gda"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 400
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1438,12 +1503,13 @@ courses:
   - id: "pmkvy_home_health_aide"
     title: {en: "Home health aide (Skill India job-role course)", hi: "होम हेल्थ एड (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_home_health_aide"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1460,12 +1526,13 @@ courses:
   - id: "pmkvy_phlebotomy"
     title: {en: "Phlebotomy technician (Skill India job-role course)", hi: "फ़्लेबोटॉमी टेक्नीशियन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_phlebotomy"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1482,12 +1549,13 @@ courses:
   - id: "pmkvy_pharmacy_assistant"
     title: {en: "Pharmacy assistant (Skill India job-role course)", hi: "फ़ार्मेसी असिस्टेंट (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_pharmacy_assistant"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1510,6 +1578,7 @@ courses:
     total_hours: 480
     languages: ["en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "IGNOU university certificate/diploma", hi: "इग्नू (IGNOU) यूनिवर्सिटी का सर्टिफ़िकेट/डिप्लोमा"}
     recognition: "university"
     prerequisites: []
@@ -1532,6 +1601,7 @@ courses:
     total_hours: 480
     languages: ["en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "IGNOU university certificate/diploma", hi: "इग्नू (IGNOU) यूनिवर्सिटी का सर्टिफ़िकेट/डिप्लोमा"}
     recognition: "university"
     prerequisites: []
@@ -1554,6 +1624,7 @@ courses:
     total_hours: 2
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: []
@@ -1576,6 +1647,7 @@ courses:
     total_hours: 16
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: []
@@ -1598,6 +1670,7 @@ courses:
     total_hours: 400
     languages: ["en"]
     device: "computer"
+    mode: "blended"
     credential: {en: "Certification after passing the exam", hi: "परीक्षा पास करने पर सर्टिफ़िकेशन"}
     recognition: "industry"
     prerequisites: []
@@ -1620,6 +1693,7 @@ courses:
     total_hours: 10
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "university"
     prerequisites: []
@@ -1642,6 +1716,7 @@ courses:
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "IGNOU university certificate/diploma", hi: "इग्नू (IGNOU) यूनिवर्सिटी का सर्टिफ़िकेट/डिप्लोमा"}
     recognition: "university"
     prerequisites: []
@@ -1658,12 +1733,13 @@ courses:
   - id: "diksha_nishtha_ecce"
     title: {en: "NISHTHA – Early Childhood Care and Education (ECCE)", hi: "निष्ठा – प्रारंभिक बाल्यावस्था देखभाल और शिक्षा (ECCE)"}
     provider: "NCERT / DIKSHA"
-    url: "https://diksha.gov.in/"
+    url: "https://diksha.gov.in/#diksha_nishtha_ecce"
     cost_inr: 0
     cost_note: null
     total_hours: 30
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1680,12 +1756,13 @@ courses:
   - id: "diksha_nishtha_fln"
     title: {en: "NISHTHA – Foundational Literacy and Numeracy (FLN)", hi: "निष्ठा – बुनियादी साक्षरता और संख्या ज्ञान (FLN)"}
     provider: "NCERT / DIKSHA"
-    url: "https://diksha.gov.in/"
+    url: "https://diksha.gov.in/#diksha_nishtha_fln"
     cost_inr: 0
     cost_note: null
     total_hours: 30
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1708,6 +1785,7 @@ courses:
     total_hours: 960
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "IGNOU university certificate/diploma", hi: "इग्नू (IGNOU) यूनिवर्सिटी का सर्टिफ़िकेट/डिप्लोमा"}
     recognition: "university"
     prerequisites: []
@@ -1724,12 +1802,13 @@ courses:
   - id: "nios_ecce"
     title: {en: "NIOS vocational: Early Childhood Care and Education", hi: "NIOS वोकेशनल: प्रारंभिक बाल्यावस्था देखभाल और शिक्षा"}
     provider: "NIOS"
-    url: "http://vos.nios.ac.in/vocational/course_details.html"
+    url: "http://vos.nios.ac.in/vocational/course_details.html#nios_ecce"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "NIOS vocational certificate", hi: "NIOS का व्यावसायिक (वोकेशनल) सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1746,12 +1825,13 @@ courses:
   - id: "coursera_foundations_teaching"
     title: {en: "Foundations of Teaching for Learning: Introduction", hi: "पढ़ाने की बुनियाद: परिचय"}
     provider: "Commonwealth Education Trust (via Coursera)"
-    url: "https://www.coursera.org/"
+    url: "https://www.coursera.org/#coursera_foundations_teaching"
     cost_inr: 0
     cost_note: {en: "Free to audit on Coursera; certificate is paid (financial aid available)", hi: "Coursera पर ऑडिट मुफ़्त; सर्टिफ़िकेट पेड है (फ़ाइनेंशियल एड मिल सकती है)"}
     total_hours: 10
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "completion"
     prerequisites: []
@@ -1774,6 +1854,7 @@ courses:
     total_hours: 10
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -1796,6 +1877,7 @@ courses:
     total_hours: 60
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "completion"
     prerequisites: []
@@ -1812,12 +1894,13 @@ courses:
   - id: "hsrt_fnb_service"
     title: {en: "Hunar Se Rozgar Tak – F&B service steward (6 weeks)", hi: "हुनर से रोज़गार तक – F&B सर्विस स्टीवर्ड (6 हफ़्ते)"}
     provider: "Ministry of Tourism / IHMs"
-    url: "https://ihmranchi.in/page-hunar-se-rozgar-tak"
+    url: "https://ihmranchi.in/page-hunar-se-rozgar-tak#hsrt_fnb_service"
     cost_inr: 0
     cost_note: {en: "No fee; ₹1,500 stipend at 80% attendance (ages 18–28, 8th pass)", hi: "कोई फ़ीस नहीं; 80% हाज़िरी पर ₹1,500 स्टाइपेंड (उम्र 18–28, 8वीं पास)"}
     total_hours: 288
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "Government certificate after assessment", hi: "असेसमेंट के बाद सरकारी सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1834,12 +1917,13 @@ courses:
   - id: "hsrt_food_production"
     title: {en: "Hunar Se Rozgar Tak – food production / cook (8 weeks)", hi: "हुनर से रोज़गार तक – फ़ूड प्रोडक्शन / कुक (8 हफ़्ते)"}
     provider: "Ministry of Tourism / IHMs"
-    url: "https://ihmranchi.in/page-hunar-se-rozgar-tak"
+    url: "https://ihmranchi.in/page-hunar-se-rozgar-tak#hsrt_food_production"
     cost_inr: 0
     cost_note: {en: "No fee; ₹2,000 stipend at 80% attendance", hi: "कोई फ़ीस नहीं; 80% हाज़िरी पर ₹2,000 स्टाइपेंड"}
     total_hours: 384
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "Government certificate after assessment", hi: "असेसमेंट के बाद सरकारी सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1856,12 +1940,13 @@ courses:
   - id: "pmkvy_fnb_steward"
     title: {en: "Food & beverage service steward (Skill India job-role course)", hi: "फ़ूड एंड बेवरेज सर्विस स्टीवर्ड (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_fnb_steward"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1878,12 +1963,13 @@ courses:
   - id: "pmkvy_commis_chef"
     title: {en: "Commis chef / multi-cuisine cook (Skill India job-role course)", hi: "कमी शेफ़ / मल्टी-क्विज़ीन कुक (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_commis_chef"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 360
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1900,12 +1986,13 @@ courses:
   - id: "pmkvy_room_attendant"
     title: {en: "Room attendant (housekeeping) (Skill India job-role course)", hi: "रूम अटेंडेंट (हाउसकीपिंग) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_room_attendant"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1922,12 +2009,13 @@ courses:
   - id: "pmkvy_front_office_associate"
     title: {en: "Front office associate (hotel) (Skill India job-role course)", hi: "फ़्रंट ऑफ़िस एसोसिएट (होटल) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_front_office_associate"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1950,6 +2038,7 @@ courses:
     total_hours: 4
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Government certificate after assessment", hi: "असेसमेंट के बाद सरकारी सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1972,6 +2061,7 @@ courses:
     total_hours: 60
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Government certificate after assessment", hi: "असेसमेंट के बाद सरकारी सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -1994,6 +2084,7 @@ courses:
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "IGNOU university certificate/diploma", hi: "इग्नू (IGNOU) यूनिवर्सिटी का सर्टिफ़िकेट/डिप्लोमा"}
     recognition: "university"
     prerequisites: []
@@ -2010,12 +2101,13 @@ courses:
   - id: "nios_bakery"
     title: {en: "NIOS vocational: Bakery and Confectionery", hi: "NIOS वोकेशनल: बेकरी और कन्फ़ेक्शनरी"}
     provider: "NIOS"
-    url: "http://vos.nios.ac.in/vocational/course_details.html"
+    url: "http://vos.nios.ac.in/vocational/course_details.html#nios_bakery"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "NIOS vocational certificate", hi: "NIOS का व्यावसायिक (वोकेशनल) सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2032,12 +2124,13 @@ courses:
   - id: "pmkvy_warehouse_picker"
     title: {en: "Warehouse picker / packer (Skill India job-role course)", hi: "वेयरहाउस पिकर / पैकर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_warehouse_picker"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 200
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2054,12 +2147,13 @@ courses:
   - id: "pmkvy_forklift_operator"
     title: {en: "Forklift operator (Skill India job-role course)", hi: "फोर्कलिफ्ट ऑपरेटर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_forklift_operator"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 200
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2076,12 +2170,13 @@ courses:
   - id: "pmkvy_delivery_associate"
     title: {en: "Last-mile delivery associate (Skill India job-role course)", hi: "लास्ट-माइल डिलीवरी एसोसिएट (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_delivery_associate"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 150
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2098,12 +2193,13 @@ courses:
   - id: "pmkvy_inventory_clerk"
     title: {en: "Inventory clerk / store keeper (Skill India job-role course)", hi: "इन्वेंटरी क्लर्क / स्टोर कीपर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_inventory_clerk"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2120,12 +2216,13 @@ courses:
   - id: "coursera_supply_chain_logistics"
     title: {en: "Supply Chain Logistics", hi: "सप्लाई चेन लॉजिस्टिक्स"}
     provider: "Rutgers University (via Coursera)"
-    url: "https://www.coursera.org/"
+    url: "https://www.coursera.org/#coursera_supply_chain_logistics"
     cost_inr: 0
     cost_note: {en: "Free to audit on Coursera; certificate is paid (financial aid available)", hi: "Coursera पर ऑडिट मुफ़्त; सर्टिफ़िकेट पेड है (फ़ाइनेंशियल एड मिल सकती है)"}
     total_hours: 12
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -2148,6 +2245,7 @@ courses:
     total_hours: 2400
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -2164,12 +2262,13 @@ courses:
   - id: "bharatskills_electrician_content"
     title: {en: "Electrician trade e-books, videos and mock tests (free)", hi: "इलेक्ट्रीशियन ट्रेड ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)"}
     provider: "Bharat Skills (DGT)"
-    url: "https://bharatskills.gov.in/"
+    url: "https://bharatskills.gov.in/#bharatskills_electrician_content"
     cost_inr: 0
     cost_note: null
     total_hours: 150
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "government"
     prerequisites: []
@@ -2186,12 +2285,13 @@ courses:
   - id: "pmkvy_assistant_electrician"
     title: {en: "Assistant electrician (Skill India job-role course)", hi: "असिस्टेंट इलेक्ट्रीशियन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_assistant_electrician"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2208,12 +2308,13 @@ courses:
   - id: "nios_electrical_technician"
     title: {en: "NIOS vocational: Electrical technician / house wiring & appliance repair", hi: "NIOS वोकेशनल: इलेक्ट्रिकल टेक्नीशियन / घरेलू वायरिंग और उपकरण मरम्मत"}
     provider: "NIOS"
-    url: "http://vos.nios.ac.in/vocational/course_details.html"
+    url: "http://vos.nios.ac.in/vocational/course_details.html#nios_electrical_technician"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "NIOS vocational certificate", hi: "NIOS का व्यावसायिक (वोकेशनल) सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2230,12 +2331,13 @@ courses:
   - id: "nios_motor_rewinding"
     title: {en: "NIOS vocational: Motor & transformer rewinding", hi: "NIOS वोकेशनल: मोटर और ट्रांसफ़ॉर्मर रिवाइंडिंग"}
     provider: "NIOS"
-    url: "http://vos.nios.ac.in/vocational/course_details.html"
+    url: "http://vos.nios.ac.in/vocational/course_details.html#nios_motor_rewinding"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "NIOS vocational certificate", hi: "NIOS का व्यावसायिक (वोकेशनल) सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2252,12 +2354,13 @@ courses:
   - id: "lnt_csti_electrical"
     title: {en: "L&T CSTI – Electrical (construction) trade", hi: "L&T CSTI – इलेक्ट्रिकल (कंस्ट्रक्शन) ट्रेड"}
     provider: "L&T Construction Skills Training Institutes"
-    url: "https://www.lntsustainability.com/skill-building"
+    url: "https://www.lntsustainability.com/skill-building#lnt_csti_electrical"
     cost_inr: 0
     cost_note: {en: "Free training; some centres also give food, stay or a stipend", hi: "ट्रेनिंग मुफ़्त; कुछ सेंटर खाना, रहना या स्टाइपेंड भी देते हैं"}
     total_hours: 360
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: []
@@ -2280,6 +2383,7 @@ courses:
     total_hours: 600
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "Government certificate after assessment", hi: "असेसमेंट के बाद सरकारी सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2296,12 +2400,13 @@ courses:
   - id: "nielit_solar_pv_installer"
     title: {en: "Solar PV installer (Suryamitra) – NIELIT short-term", hi: "सोलर PV इंस्टॉलर (सूर्यमित्र) – NIELIT शॉर्ट-टर्म"}
     provider: "NIELIT"
-    url: "https://www.nielit.gov.in/content/short-term-courses-0"
+    url: "https://www.nielit.gov.in/content/short-term-courses-0#nielit_solar_pv_installer"
     cost_inr: 5000
     cost_note: {en: "Rounded estimate — confirm the current fee with the provider", hi: "मोटा अंदाज़ा — ताज़ा फ़ीस संस्थान से पक्का करें"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2324,6 +2429,7 @@ courses:
     total_hours: 30
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "NIELIT certificate after exam", hi: "परीक्षा के बाद NIELIT का सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2340,12 +2446,13 @@ courses:
   - id: "pmkvy_ac_technician"
     title: {en: "Field technician – air conditioner (Skill India job-role course)", hi: "फ़ील्ड टेक्नीशियन – एयर कंडीशनर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_ac_technician"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2362,12 +2469,13 @@ courses:
   - id: "iti_rac"
     title: {en: "ITI – Refrigeration & air-conditioner technician (2 years)", hi: "ITI – रेफ़्रिजरेशन और AC टेक्नीशियन (2 साल)"}
     provider: "DGT / ITIs"
-    url: "https://bharatskills.gov.in/home/cts"
+    url: "https://bharatskills.gov.in/home/cts#iti_rac"
     cost_inr: 8000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
     total_hours: 2400
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -2384,12 +2492,13 @@ courses:
   - id: "nios_rac"
     title: {en: "NIOS vocational: Refrigeration & air conditioning", hi: "NIOS वोकेशनल: रेफ़्रिजरेशन और एयर कंडीशनिंग"}
     provider: "NIOS"
-    url: "http://vos.nios.ac.in/vocational/course_details.html"
+    url: "http://vos.nios.ac.in/vocational/course_details.html#nios_rac"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "NIOS vocational certificate", hi: "NIOS का व्यावसायिक (वोकेशनल) सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2406,12 +2515,13 @@ courses:
   - id: "pmkvy_home_appliance_technician"
     title: {en: "Field technician – home appliances (washing machine, RO, microwave) (Skill India job-role course)", hi: "फ़ील्ड टेक्नीशियन – घरेलू उपकरण (वॉशिंग मशीन, RO, माइक्रोवेव) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_home_appliance_technician"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2434,6 +2544,7 @@ courses:
     total_hours: 2400
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -2450,12 +2561,13 @@ courses:
   - id: "nielit_cctv_technician"
     title: {en: "CCTV installation technician – NIELIT short-term (200 h)", hi: "CCTV इंस्टॉलेशन टेक्नीशियन – NIELIT शॉर्ट-टर्म (200 घंटे)"}
     provider: "NIELIT"
-    url: "https://www.nielit.gov.in/content/short-term-courses-0"
+    url: "https://www.nielit.gov.in/content/short-term-courses-0#nielit_cctv_technician"
     cost_inr: 5000
     cost_note: {en: "Rounded estimate — confirm the current fee with the provider", hi: "मोटा अंदाज़ा — ताज़ा फ़ीस संस्थान से पक्का करें"}
     total_hours: 200
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2472,12 +2584,13 @@ courses:
   - id: "pmkvy_cctv_technician"
     title: {en: "CCTV installation technician (Skill India job-role course)", hi: "CCTV इंस्टॉलेशन टेक्नीशियन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_cctv_technician"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2494,12 +2607,13 @@ courses:
   - id: "iti_fitter"
     title: {en: "ITI – Fitter trade (2 years)", hi: "ITI – फ़िटर ट्रेड (2 साल)"}
     provider: "DGT / ITIs"
-    url: "https://bharatskills.gov.in/home/cts"
+    url: "https://bharatskills.gov.in/home/cts#iti_fitter"
     cost_inr: 8000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
     total_hours: 2400
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -2516,12 +2630,13 @@ courses:
   - id: "bharatskills_fitter_content"
     title: {en: "Fitter trade e-books, videos and mock tests (free)", hi: "फ़िटर ट्रेड ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)"}
     provider: "Bharat Skills (DGT)"
-    url: "https://bharatskills.gov.in/"
+    url: "https://bharatskills.gov.in/#bharatskills_fitter_content"
     cost_inr: 0
     cost_note: null
     total_hours: 150
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "government"
     prerequisites: []
@@ -2538,12 +2653,13 @@ courses:
   - id: "iti_welder"
     title: {en: "ITI – Welder trade (1 year)", hi: "ITI – वेल्डर ट्रेड (1 साल)"}
     provider: "DGT / ITIs"
-    url: "https://bharatskills.gov.in/home/cts"
+    url: "https://bharatskills.gov.in/home/cts#iti_welder"
     cost_inr: 4000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
     total_hours: 1200
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -2560,12 +2676,13 @@ courses:
   - id: "bharatskills_welder_content"
     title: {en: "Welder trade e-books, videos and mock tests (free)", hi: "वेल्डर ट्रेड ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)"}
     provider: "Bharat Skills (DGT)"
-    url: "https://bharatskills.gov.in/"
+    url: "https://bharatskills.gov.in/#bharatskills_welder_content"
     cost_inr: 0
     cost_note: null
     total_hours: 100
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "government"
     prerequisites: []
@@ -2582,12 +2699,13 @@ courses:
   - id: "iti_machinist"
     title: {en: "ITI – Machinist trade (2 years)", hi: "ITI – मशीनिस्ट ट्रेड (2 साल)"}
     provider: "DGT / ITIs"
-    url: "https://bharatskills.gov.in/home/cts"
+    url: "https://bharatskills.gov.in/home/cts#iti_machinist"
     cost_inr: 8000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
     total_hours: 2400
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -2604,12 +2722,13 @@ courses:
   - id: "pmkvy_fitter_assembly"
     title: {en: "Fitter – mechanical assembly (Skill India job-role course)", hi: "फ़िटर – मैकेनिकल असेंबली (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_fitter_assembly"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2626,12 +2745,13 @@ courses:
   - id: "pmkvy_cnc_operator"
     title: {en: "CNC operator – turning / VMC (Skill India job-role course)", hi: "CNC ऑपरेटर – टर्निंग / VMC (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_cnc_operator"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2648,12 +2768,13 @@ courses:
   - id: "pmkvy_welder"
     title: {en: "Welding technician (arc / MIG) (Skill India job-role course)", hi: "वेल्डिंग टेक्नीशियन (आर्क / MIG) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_welder"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2670,12 +2791,13 @@ courses:
   - id: "pmkvy_assembly_operator"
     title: {en: "Assembly / production line operator (Skill India job-role course)", hi: "असेंबली / प्रोडक्शन लाइन ऑपरेटर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_assembly_operator"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2698,6 +2820,7 @@ courses:
     total_hours: 200
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Government certificate after assessment", hi: "असेसमेंट के बाद सरकारी सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2720,6 +2843,7 @@ courses:
     total_hours: 80
     languages: ["en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Government certificate after assessment", hi: "असेसमेंट के बाद सरकारी सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2736,12 +2860,13 @@ courses:
   - id: "nios_welding_technology"
     title: {en: "NIOS vocational: Welding technology", hi: "NIOS वोकेशनल: वेल्डिंग टेक्नोलॉजी"}
     provider: "NIOS"
-    url: "http://vos.nios.ac.in/vocational/course_details.html"
+    url: "http://vos.nios.ac.in/vocational/course_details.html#nios_welding_technology"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "NIOS vocational certificate", hi: "NIOS का व्यावसायिक (वोकेशनल) सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2758,12 +2883,13 @@ courses:
   - id: "nptel_quality_control"
     title: {en: "Quality control and improvement (NPTEL)", hi: "क्वालिटी कंट्रोल और सुधार (NPTEL)"}
     provider: "NPTEL"
-    url: "https://nptel.ac.in/courses"
+    url: "https://nptel.ac.in/courses#nptel_quality_control"
     cost_inr: 0
     cost_note: {en: "Free to learn; optional proctored exam about ₹1,000 for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए परीक्षा लगभग ₹1,000 (वैकल्पिक)"}
     total_hours: 30
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -2786,6 +2912,7 @@ courses:
     total_hours: 2400
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -2808,6 +2935,7 @@ courses:
     total_hours: 2400
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -2824,12 +2952,13 @@ courses:
   - id: "iti_mech_auto_electrical"
     title: {en: "ITI – Mechanic auto electrical & electronics", hi: "ITI – मैकेनिक ऑटो इलेक्ट्रिकल एवं इलेक्ट्रॉनिक्स"}
     provider: "DGT / ITIs"
-    url: "https://bharatskills.gov.in/home/cts"
+    url: "https://bharatskills.gov.in/home/cts#iti_mech_auto_electrical"
     cost_inr: 4000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
     total_hours: 1200
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -2846,12 +2975,13 @@ courses:
   - id: "iti_mech_two_three_wheeler"
     title: {en: "ITI – Mechanic two & three wheeler (1 year)", hi: "ITI – मैकेनिक टू एवं थ्री व्हीलर (1 साल)"}
     provider: "DGT / ITIs"
-    url: "https://bharatskills.gov.in/home/cts"
+    url: "https://bharatskills.gov.in/home/cts#iti_mech_two_three_wheeler"
     cost_inr: 4000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
     total_hours: 1200
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -2868,12 +2998,13 @@ courses:
   - id: "rseti_two_wheeler"
     title: {en: "Two-wheeler mechanic (RSETI, free residential)", hi: "टू-व्हीलर मैकेनिक (RSETI, मुफ़्त आवासीय)"}
     provider: "RSETI (bank-sponsored, MoRD)"
-    url: "http://www.nacer.in/training_programs.html"
+    url: "http://www.nacer.in/training_programs.html#rseti_two_wheeler"
     cost_inr: 0
     cost_note: {en: "Free, including food and stay at the institute (for rural candidates, usually 18–45 years)", hi: "मुफ़्त — संस्थान में खाना और रहना भी मुफ़्त (ग्रामीण उम्मीदवार, आमतौर पर 18–45 साल)"}
     total_hours: 240
     languages: ["hi"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "RSETI certificate; help with bank loan to start your own work", hi: "RSETI सर्टिफ़िकेट; अपना काम शुरू करने के लिए बैंक लोन में मदद"}
     recognition: "government"
     prerequisites: []
@@ -2890,12 +3021,13 @@ courses:
   - id: "pmkvy_2w_technician"
     title: {en: "Two-wheeler service technician (Skill India job-role course)", hi: "टू-व्हीलर सर्विस टेक्नीशियन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_2w_technician"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2912,12 +3044,13 @@ courses:
   - id: "pmkvy_4w_technician"
     title: {en: "Automotive (car) service technician (Skill India job-role course)", hi: "ऑटोमोटिव (कार) सर्विस टेक्नीशियन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_4w_technician"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 400
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2934,12 +3067,13 @@ courses:
   - id: "pmkvy_ev_technician"
     title: {en: "EV / e-rickshaw service technician (Skill India job-role course)", hi: "EV / ई-रिक्शा सर्विस टेक्नीशियन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_ev_technician"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -2956,12 +3090,13 @@ courses:
   - id: "nptel_electric_vehicles"
     title: {en: "Electric Vehicles (NPTEL)", hi: "इलेक्ट्रिक वाहन (NPTEL)"}
     provider: "NPTEL"
-    url: "https://nptel.ac.in/courses"
+    url: "https://nptel.ac.in/courses#nptel_electric_vehicles"
     cost_inr: 0
     cost_note: {en: "Free to learn; optional proctored exam about ₹1,000 for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए परीक्षा लगभग ₹1,000 (वैकल्पिक)"}
     total_hours: 30
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -2978,12 +3113,13 @@ courses:
   - id: "nios_four_wheeler"
     title: {en: "NIOS vocational: Four-wheeler technician", hi: "NIOS वोकेशनल: फ़ोर-व्हीलर टेक्नीशियन"}
     provider: "NIOS"
-    url: "http://vos.nios.ac.in/vocational/course_details.html"
+    url: "http://vos.nios.ac.in/vocational/course_details.html#nios_four_wheeler"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "NIOS vocational certificate", hi: "NIOS का व्यावसायिक (वोकेशनल) सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3000,12 +3136,13 @@ courses:
   - id: "lnt_csti_construction"
     title: {en: "L&T CSTI – Formwork, bar bending, masonry, scaffolding", hi: "L&T CSTI – सेंटरिंग, सरिया, चिनाई, स्कैफ़ोल्डिंग"}
     provider: "L&T Construction Skills Training Institutes"
-    url: "https://www.lntsustainability.com/skill-building"
+    url: "https://www.lntsustainability.com/skill-building#lnt_csti_construction"
     cost_inr: 0
     cost_note: {en: "Free training; some centres also give food, stay or a stipend", hi: "ट्रेनिंग मुफ़्त; कुछ सेंटर खाना, रहना या स्टाइपेंड भी देते हैं"}
     total_hours: 360
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: []
@@ -3022,12 +3159,13 @@ courses:
   - id: "lnt_csti_plumbing"
     title: {en: "L&T CSTI – Plumbing and sanitary", hi: "L&T CSTI – प्लंबिंग और सैनिटरी"}
     provider: "L&T Construction Skills Training Institutes"
-    url: "https://www.lntsustainability.com/skill-building"
+    url: "https://www.lntsustainability.com/skill-building#lnt_csti_plumbing"
     cost_inr: 0
     cost_note: {en: "Free training; some centres also give food, stay or a stipend", hi: "ट्रेनिंग मुफ़्त; कुछ सेंटर खाना, रहना या स्टाइपेंड भी देते हैं"}
     total_hours: 360
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: []
@@ -3044,12 +3182,13 @@ courses:
   - id: "iti_plumber"
     title: {en: "ITI – Plumber trade (1 year)", hi: "ITI – प्लंबर ट्रेड (1 साल)"}
     provider: "DGT / ITIs"
-    url: "https://bharatskills.gov.in/home/cts"
+    url: "https://bharatskills.gov.in/home/cts#iti_plumber"
     cost_inr: 4000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
     total_hours: 1200
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -3066,12 +3205,13 @@ courses:
   - id: "pmkvy_plumber"
     title: {en: "Plumber (general) (Skill India job-role course)", hi: "प्लंबर (जनरल) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_plumber"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3088,12 +3228,13 @@ courses:
   - id: "pmkvy_construction_trades"
     title: {en: "Bar bender / mason / shuttering carpenter (Skill India job-role course)", hi: "सरिया बाँधने वाला / राजमिस्त्री / सेंटरिंग कारीगर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_construction_trades"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3110,12 +3251,13 @@ courses:
   - id: "nios_plumbing"
     title: {en: "NIOS vocational: Plumbing", hi: "NIOS वोकेशनल: प्लंबिंग"}
     provider: "NIOS"
-    url: "http://vos.nios.ac.in/vocational/course_details.html"
+    url: "http://vos.nios.ac.in/vocational/course_details.html#nios_plumbing"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "NIOS vocational certificate", hi: "NIOS का व्यावसायिक (वोकेशनल) सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3132,12 +3274,13 @@ courses:
   - id: "nios_construction_supervisor"
     title: {en: "NIOS vocational: Construction supervisor", hi: "NIOS वोकेशनल: कंस्ट्रक्शन सुपरवाइज़र"}
     provider: "NIOS"
-    url: "http://vos.nios.ac.in/vocational/course_details.html"
+    url: "http://vos.nios.ac.in/vocational/course_details.html#nios_construction_supervisor"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
     total_hours: 480
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "NIOS vocational certificate", hi: "NIOS का व्यावसायिक (वोकेशनल) सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3160,12 +3303,13 @@ courses:
     total_hours: 60
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Professional certificate from the company (paid track)", hi: "कंपनी का प्रोफ़ेशनल सर्टिफ़िकेट (पेड ट्रैक)"}
     recognition: "industry"
     prerequisites: []
     skills: ["site_supervision", "construction_basics", "quantity_estimation"]
     fields: ["construction_plumbing"]
-    free_alternative_id: "nios_construction_supervisor"
+    free_alternative_id: null
     why_paid: {en: "Industry content from L&T for civil diploma holders aiming at site supervisor jobs.", hi: "सिविल डिप्लोमा वालों के लिए L&T का इंडस्ट्री कंटेंट, साइट सुपरवाइज़र नौकरी के लिए।"}
     level: 3
     source: "curated"
@@ -3176,12 +3320,13 @@ courses:
   - id: "iti_draughtsman_civil"
     title: {en: "ITI – Draughtsman (civil), 2 years", hi: "ITI – ड्राफ़्ट्समैन (सिविल), 2 साल"}
     provider: "DGT / ITIs"
-    url: "https://bharatskills.gov.in/home/cts"
+    url: "https://bharatskills.gov.in/home/cts#iti_draughtsman_civil"
     cost_inr: 8000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
     total_hours: 2400
     languages: ["hi", "en"]
     device: "computer"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -3204,6 +3349,7 @@ courses:
     total_hours: 30
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "industry"
     prerequisites: []
@@ -3220,12 +3366,13 @@ courses:
   - id: "rseti_mobile_repair"
     title: {en: "Mobile phone repair (RSETI, free residential)", hi: "मोबाइल फ़ोन रिपेयर (RSETI, मुफ़्त आवासीय)"}
     provider: "RSETI (bank-sponsored, MoRD)"
-    url: "http://www.nacer.in/training_programs.html"
+    url: "http://www.nacer.in/training_programs.html#rseti_mobile_repair"
     cost_inr: 0
     cost_note: {en: "Free, including food and stay at the institute (for rural candidates, usually 18–45 years)", hi: "मुफ़्त — संस्थान में खाना और रहना भी मुफ़्त (ग्रामीण उम्मीदवार, आमतौर पर 18–45 साल)"}
     total_hours: 240
     languages: ["hi"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "RSETI certificate; help with bank loan to start your own work", hi: "RSETI सर्टिफ़िकेट; अपना काम शुरू करने के लिए बैंक लोन में मदद"}
     recognition: "government"
     prerequisites: []
@@ -3242,12 +3389,13 @@ courses:
   - id: "pmkvy_mobile_hardware_repair"
     title: {en: "Mobile phone hardware repair technician (ELE/Q8104) (Skill India job-role course)", hi: "मोबाइल फ़ोन हार्डवेयर रिपेयर टेक्नीशियन (ELE/Q8104) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_mobile_hardware_repair"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 400
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3264,12 +3412,13 @@ courses:
   - id: "nielit_mobile_hardware"
     title: {en: "Mobile phone hardware – NIELIT short-term (200 h)", hi: "मोबाइल फ़ोन हार्डवेयर – NIELIT शॉर्ट-टर्म (200 घंटे)"}
     provider: "NIELIT"
-    url: "https://www.nielit.gov.in/content/short-term-courses-0"
+    url: "https://www.nielit.gov.in/content/short-term-courses-0#nielit_mobile_hardware"
     cost_inr: 5000
     cost_note: {en: "Rounded estimate — confirm the current fee with the provider", hi: "मोटा अंदाज़ा — ताज़ा फ़ीस संस्थान से पक्का करें"}
     total_hours: 200
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3286,12 +3435,13 @@ courses:
   - id: "pmkvy_fibre_splicer"
     title: {en: "Optical fibre splicer (TEL/Q6400) (Skill India job-role course)", hi: "ऑप्टिकल फ़ाइबर स्प्लाइसर (TEL/Q6400) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_fibre_splicer"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3308,12 +3458,13 @@ courses:
   - id: "pmkvy_telecom_tower_technician"
     title: {en: "Telecom tower technician (Skill India job-role course)", hi: "टेलीकॉम टावर टेक्नीशियन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_telecom_tower_technician"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3336,6 +3487,7 @@ courses:
     total_hours: 20
     languages: ["en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: []
@@ -3352,12 +3504,13 @@ courses:
   - id: "rseti_beauty_parlour"
     title: {en: "Beauty parlour management (RSETI, free residential)", hi: "ब्यूटी पार्लर मैनेजमेंट (RSETI, मुफ़्त आवासीय)"}
     provider: "RSETI (bank-sponsored, MoRD)"
-    url: "http://www.nacer.in/training_programs.html"
+    url: "http://www.nacer.in/training_programs.html#rseti_beauty_parlour"
     cost_inr: 0
     cost_note: {en: "Free, including food and stay at the institute (for rural candidates, usually 18–45 years)", hi: "मुफ़्त — संस्थान में खाना और रहना भी मुफ़्त (ग्रामीण उम्मीदवार, आमतौर पर 18–45 साल)"}
     total_hours: 240
     languages: ["hi"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "RSETI certificate; help with bank loan to start your own work", hi: "RSETI सर्टिफ़िकेट; अपना काम शुरू करने के लिए बैंक लोन में मदद"}
     recognition: "government"
     prerequisites: []
@@ -3374,12 +3527,13 @@ courses:
   - id: "jss_beauty_culture"
     title: {en: "Beauty culture (Jan Shikshan Sansthan)", hi: "ब्यूटी कल्चर (जन शिक्षण संस्थान)"}
     provider: "Jan Shikshan Sansthan – MSDE"
-    url: "https://jss.gov.in/"
+    url: "https://jss.gov.in/#jss_beauty_culture"
     cost_inr: 0
     cost_note: {en: "Free or nominal fee at the district JSS", hi: "ज़िले के JSS में मुफ़्त या नाममात्र फ़ीस"}
     total_hours: 240
     languages: ["hi"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3396,12 +3550,13 @@ courses:
   - id: "pmkvy_beauty_therapist"
     title: {en: "Assistant beauty therapist (Skill India job-role course)", hi: "असिस्टेंट ब्यूटी थेरेपिस्ट (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_beauty_therapist"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3418,12 +3573,13 @@ courses:
   - id: "pmkvy_hair_stylist"
     title: {en: "Assistant hair stylist (Skill India job-role course)", hi: "असिस्टेंट हेयर स्टाइलिस्ट (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_hair_stylist"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3440,12 +3596,13 @@ courses:
   - id: "pmkvy_makeup_artist"
     title: {en: "Make-up artist (bridal/party) (Skill India job-role course)", hi: "मेकअप आर्टिस्ट (दुल्हन/पार्टी) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_makeup_artist"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3462,12 +3619,13 @@ courses:
   - id: "nios_beauty_culture"
     title: {en: "NIOS vocational: Beauty culture / hair care", hi: "NIOS वोकेशनल: ब्यूटी कल्चर / हेयर केयर"}
     provider: "NIOS"
-    url: "http://vos.nios.ac.in/vocational/course_details.html"
+    url: "http://vos.nios.ac.in/vocational/course_details.html#nios_beauty_culture"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "NIOS vocational certificate", hi: "NIOS का व्यावसायिक (वोकेशनल) सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3490,6 +3648,7 @@ courses:
     total_hours: 60
     languages: ["hi"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: []
@@ -3506,12 +3665,13 @@ courses:
   - id: "jss_tailoring"
     title: {en: "Cutting and tailoring (Jan Shikshan Sansthan)", hi: "कटिंग और टेलरिंग (जन शिक्षण संस्थान)"}
     provider: "Jan Shikshan Sansthan – MSDE"
-    url: "https://jss.gov.in/"
+    url: "https://jss.gov.in/#jss_tailoring"
     cost_inr: 0
     cost_note: {en: "Free or nominal fee at the district JSS", hi: "ज़िले के JSS में मुफ़्त या नाममात्र फ़ीस"}
     total_hours: 300
     languages: ["hi"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3528,12 +3688,13 @@ courses:
   - id: "rseti_tailoring"
     title: {en: "Tailoring / dress designing (RSETI, free residential)", hi: "सिलाई / ड्रेस डिज़ाइनिंग (RSETI, मुफ़्त आवासीय)"}
     provider: "RSETI (bank-sponsored, MoRD)"
-    url: "http://www.nacer.in/training_programs.html"
+    url: "http://www.nacer.in/training_programs.html#rseti_tailoring"
     cost_inr: 0
     cost_note: {en: "Free, including food and stay at the institute (for rural candidates, usually 18–45 years)", hi: "मुफ़्त — संस्थान में खाना और रहना भी मुफ़्त (ग्रामीण उम्मीदवार, आमतौर पर 18–45 साल)"}
     total_hours: 240
     languages: ["hi"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "RSETI certificate; help with bank loan to start your own work", hi: "RSETI सर्टिफ़िकेट; अपना काम शुरू करने के लिए बैंक लोन में मदद"}
     recognition: "government"
     prerequisites: []
@@ -3550,12 +3711,13 @@ courses:
   - id: "nios_cutting_tailoring"
     title: {en: "NIOS vocational: Cutting and tailoring", hi: "NIOS वोकेशनल: कटिंग और टेलरिंग"}
     provider: "NIOS"
-    url: "http://vos.nios.ac.in/vocational/course_details.html"
+    url: "http://vos.nios.ac.in/vocational/course_details.html#nios_cutting_tailoring"
     cost_inr: 2000
-    cost_note: {en: "₹2,000 (NIOS)", hi: "₹2,000 (NIOS)"}
+    cost_note: {en: "₹2,000 (NIOS)", hi: "₹2,000 (NIOS की फ़ीस)"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "NIOS vocational certificate", hi: "NIOS का व्यावसायिक (वोकेशनल) सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3572,12 +3734,13 @@ courses:
   - id: "nios_dress_making"
     title: {en: "NIOS vocational: Dress making", hi: "NIOS वोकेशनल: ड्रेस मेकिंग"}
     provider: "NIOS"
-    url: "http://vos.nios.ac.in/vocational/course_details.html"
+    url: "http://vos.nios.ac.in/vocational/course_details.html#nios_dress_making"
     cost_inr: 2000
-    cost_note: {en: "₹2,000 (NIOS)", hi: "₹2,000 (NIOS)"}
+    cost_note: {en: "₹2,000 (NIOS)", hi: "₹2,000 (NIOS की फ़ीस)"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "NIOS vocational certificate", hi: "NIOS का व्यावसायिक (वोकेशनल) सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3594,12 +3757,13 @@ courses:
   - id: "pmkvy_sewing_machine_operator"
     title: {en: "Sewing machine operator (AMH/Q0301) (Skill India job-role course)", hi: "सिलाई मशीन ऑपरेटर (AMH/Q0301) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_sewing_machine_operator"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 285
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3616,12 +3780,13 @@ courses:
   - id: "pmkvy_self_employed_tailor"
     title: {en: "Self-employed tailor (Skill India job-role course)", hi: "स्व-रोज़गार टेलर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_self_employed_tailor"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -3644,6 +3809,7 @@ courses:
     total_hours: 285
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: []
@@ -3660,12 +3826,13 @@ courses:
   - id: "iti_sewing_technology"
     title: {en: "ITI – Sewing technology (1 year)", hi: "ITI – सिलाई तकनीक (1 साल)"}
     provider: "DGT / ITIs"
-    url: "https://bharatskills.gov.in/home/cts"
+    url: "https://bharatskills.gov.in/home/cts#iti_sewing_technology"
     cost_inr: 4000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
     total_hours: 1200
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -3688,6 +3855,7 @@ courses:
     total_hours: 40
     languages: ["en", "hi"]
     device: "phone"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -3710,6 +3878,7 @@ courses:
     total_hours: 113
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Professional certificate from the company (paid track)", hi: "कंपनी का प्रोफ़ेशनल सर्टिफ़िकेट (पेड ट्रैक)"}
     recognition: "industry"
     prerequisites: []
@@ -3732,6 +3901,7 @@ courses:
     total_hours: 5
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -3754,6 +3924,7 @@ courses:
     total_hours: 6
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -3776,6 +3947,7 @@ courses:
     total_hours: 8
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "industry"
     prerequisites: []
@@ -3798,6 +3970,7 @@ courses:
     total_hours: 5
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: ["google_dg_fundamentals"]
@@ -3820,6 +3993,7 @@ courses:
     total_hours: 4
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -3836,12 +4010,13 @@ courses:
   - id: "canva_design_school"
     title: {en: "Canva Design School — Graphic Design Basics", hi: "Canva डिज़ाइन स्कूल — ग्राफ़िक डिज़ाइन की बुनियादी बातें"}
     provider: "Canva"
-    url: "https://www.canva.com/design-school/courses/"
+    url: "https://www.canva.com/design-school/courses/#canva_design_school"
     cost_inr: 0
     cost_note: null
     total_hours: 4
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: []
@@ -3864,6 +4039,7 @@ courses:
     total_hours: 3
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "completion"
     prerequisites: []
@@ -3880,12 +4056,13 @@ courses:
   - id: "spoken_gimp"
     title: {en: "GIMP image editing (Photoshop-like) — Hindi available", hi: "GIMP इमेज एडिटिंग (Photoshop जैसा) — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/"
+    url: "https://spoken-tutorial.org/#spoken_gimp"
     cost_inr: 0
     cost_note: null
     total_hours: 10
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "IIT Bombay Spoken Tutorial certificate after online test", hi: "ऑनलाइन टेस्ट के बाद IIT बॉम्बे स्पोकन ट्यूटोरियल सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -3902,12 +4079,13 @@ courses:
   - id: "spoken_inkscape"
     title: {en: "Inkscape vector design (Illustrator/Corel-like) — Hindi available", hi: "Inkscape वेक्टर डिज़ाइन (Illustrator/Corel जैसा) — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/"
+    url: "https://spoken-tutorial.org/#spoken_inkscape"
     cost_inr: 0
     cost_note: null
     total_hours: 10
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "IIT Bombay Spoken Tutorial certificate after online test", hi: "ऑनलाइन टेस्ट के बाद IIT बॉम्बे स्पोकन ट्यूटोरियल सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -3930,6 +4108,7 @@ courses:
     total_hours: 30
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -3946,12 +4125,13 @@ courses:
   - id: "canva_video_editing"
     title: {en: "Video editing and reels in Canva", hi: "Canva में वीडियो एडिटिंग और रील्स"}
     provider: "Canva"
-    url: "https://www.canva.com/design-school/courses/"
+    url: "https://www.canva.com/design-school/courses/#canva_video_editing"
     cost_inr: 0
     cost_note: null
     total_hours: 3
     languages: ["en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: []
@@ -3968,12 +4148,13 @@ courses:
   - id: "coursera_calarts_graphic_design"
     title: {en: "Graphic Design Specialization (CalArts)", hi: "ग्राफ़िक डिज़ाइन स्पेशलाइज़ेशन (CalArts)"}
     provider: "CalArts (via Coursera)"
-    url: "https://www.coursera.org/"
+    url: "https://www.coursera.org/#coursera_calarts_graphic_design"
     cost_inr: 8000
     cost_note: {en: "Paid Coursera subscription (₹ price shown at checkout). Financial aid is available per course and can make it free; audit (watch without certificate) is free for many courses", hi: "Coursera की पेड सदस्यता (₹ में कीमत चेकआउट पर)। हर कोर्स के लिए फ़ाइनेंशियल एड माँग सकते हैं जिससे मुफ़्त हो सकता है; बिना सर्टिफ़िकेट ऑडिट अक्सर मुफ़्त"}
     total_hours: 100
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Professional certificate from the company (paid track)", hi: "कंपनी का प्रोफ़ेशनल सर्टिफ़िकेट (पेड ट्रैक)"}
     recognition: "university"
     prerequisites: []
@@ -3990,12 +4171,13 @@ courses:
   - id: "iti_dtp_operator"
     title: {en: "ITI – Desktop publishing operator (1 year)", hi: "ITI – डेस्कटॉप पब्लिशिंग ऑपरेटर (1 साल)"}
     provider: "DGT / ITIs"
-    url: "https://bharatskills.gov.in/home/cts"
+    url: "https://bharatskills.gov.in/home/cts#iti_dtp_operator"
     cost_inr: 4000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
     total_hours: 1200
     languages: ["hi", "en"]
     device: "computer"
+    mode: "in_person"
     credential: {en: "National Trade Certificate (NTC) from DGT after ITI exam", hi: "ITI परीक्षा के बाद DGT का नेशनल ट्रेड सर्टिफ़िकेट (NTC)"}
     recognition: "government"
     prerequisites: []
@@ -4012,12 +4194,13 @@ courses:
   - id: "typing_practice_hindi_english"
     title: {en: "Typing tutor practice — Hindi (Unicode/Inscript) and English", hi: "टाइपिंग अभ्यास — हिंदी (यूनिकोड/इनस्क्रिप्ट) और अंग्रेज़ी"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/"
+    url: "https://spoken-tutorial.org/#typing_practice_hindi_english"
     cost_inr: 0
     cost_note: null
     total_hours: 30
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "university"
     prerequisites: []
@@ -4040,6 +4223,7 @@ courses:
     total_hours: 300
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "completion"
     prerequisites: []
@@ -4056,12 +4240,13 @@ courses:
   - id: "fcc_javascript"
     title: {en: "JavaScript certification", hi: "JavaScript सर्टिफ़िकेशन"}
     provider: "freeCodeCamp"
-    url: "https://www.freecodecamp.org/learn"
+    url: "https://www.freecodecamp.org/learn#fcc_javascript"
     cost_inr: 0
     cost_note: null
     total_hours: 300
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "completion"
     prerequisites: ["fcc_responsive_web_design"]
@@ -4078,12 +4263,13 @@ courses:
   - id: "fcc_frontend_libraries"
     title: {en: "Front End Development Libraries (React) certification", hi: "फ़्रंट-एंड लाइब्रेरी (React) सर्टिफ़िकेशन"}
     provider: "freeCodeCamp"
-    url: "https://www.freecodecamp.org/learn"
+    url: "https://www.freecodecamp.org/learn#fcc_frontend_libraries"
     cost_inr: 0
     cost_note: null
     total_hours: 300
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "completion"
     prerequisites: ["fcc_javascript"]
@@ -4106,6 +4292,7 @@ courses:
     total_hours: 80
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -4122,12 +4309,13 @@ courses:
   - id: "spoken_html"
     title: {en: "HTML (web pages) — Hindi available", hi: "HTML (वेब पेज) — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/"
+    url: "https://spoken-tutorial.org/#spoken_html"
     cost_inr: 0
     cost_note: null
     total_hours: 8
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "IIT Bombay Spoken Tutorial certificate after online test", hi: "ऑनलाइन टेस्ट के बाद IIT बॉम्बे स्पोकन ट्यूटोरियल सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -4144,12 +4332,13 @@ courses:
   - id: "spoken_php_mysql"
     title: {en: "PHP and MySQL — Hindi available", hi: "PHP और MySQL — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/"
+    url: "https://spoken-tutorial.org/#spoken_php_mysql"
     cost_inr: 0
     cost_note: null
     total_hours: 15
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "IIT Bombay Spoken Tutorial certificate after online test", hi: "ऑनलाइन टेस्ट के बाद IIT बॉम्बे स्पोकन ट्यूटोरियल सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: ["spoken_html"]
@@ -4166,12 +4355,13 @@ courses:
   - id: "spoken_python"
     title: {en: "Python — Hindi available", hi: "Python — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/"
+    url: "https://spoken-tutorial.org/#spoken_python"
     cost_inr: 0
     cost_note: null
     total_hours: 15
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "IIT Bombay Spoken Tutorial certificate after online test", hi: "ऑनलाइन टेस्ट के बाद IIT बॉम्बे स्पोकन ट्यूटोरियल सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -4188,12 +4378,13 @@ courses:
   - id: "spoken_java"
     title: {en: "Java — Hindi available", hi: "Java — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/"
+    url: "https://spoken-tutorial.org/#spoken_java"
     cost_inr: 0
     cost_note: null
     total_hours: 15
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "IIT Bombay Spoken Tutorial certificate after online test", hi: "ऑनलाइन टेस्ट के बाद IIT बॉम्बे स्पोकन ट्यूटोरियल सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -4210,12 +4401,13 @@ courses:
   - id: "spoken_linux"
     title: {en: "Linux — Hindi available", hi: "Linux — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/"
+    url: "https://spoken-tutorial.org/#spoken_linux"
     cost_inr: 0
     cost_note: null
     total_hours: 8
     languages: ["hi", "en"]
     device: "computer"
+    mode: "online"
     credential: {en: "IIT Bombay Spoken Tutorial certificate after online test", hi: "ऑनलाइन टेस्ट के बाद IIT बॉम्बे स्पोकन ट्यूटोरियल सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -4238,6 +4430,7 @@ courses:
     total_hours: 15
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "completion"
     prerequisites: []
@@ -4260,6 +4453,7 @@ courses:
     total_hours: 5
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "industry"
     prerequisites: []
@@ -4276,12 +4470,13 @@ courses:
   - id: "ibm_skillsbuild_web_dev"
     title: {en: "Web Developer learning plan", hi: "वेब डेवलपर लर्निंग प्लान"}
     provider: "IBM SkillsBuild"
-    url: "https://skillsbuild.org/"
+    url: "https://skillsbuild.org/#ibm_skillsbuild_web_dev"
     cost_inr: 0
     cost_note: null
     total_hours: 40
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -4304,6 +4499,7 @@ courses:
     total_hours: 160
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Professional certificate from the company (paid track)", hi: "कंपनी का प्रोफ़ेशनल सर्टिफ़िकेट (पेड ट्रैक)"}
     recognition: "industry"
     prerequisites: []
@@ -4320,12 +4516,13 @@ courses:
   - id: "nptel_programming_java"
     title: {en: "Programming in Java (NPTEL)", hi: "Java प्रोग्रामिंग (NPTEL)"}
     provider: "NPTEL"
-    url: "https://nptel.ac.in/courses"
+    url: "https://nptel.ac.in/courses#nptel_programming_java"
     cost_inr: 0
     cost_note: {en: "Free to learn; optional proctored exam about ₹1,000 for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए परीक्षा लगभग ₹1,000 (वैकल्पिक)"}
     total_hours: 36
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -4348,6 +4545,7 @@ courses:
     total_hours: 30
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -4370,6 +4568,7 @@ courses:
     total_hours: 30
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -4392,6 +4591,7 @@ courses:
     total_hours: 180
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Professional certificate from the company (paid track)", hi: "कंपनी का प्रोफ़ेशनल सर्टिफ़िकेट (पेड ट्रैक)"}
     recognition: "industry"
     prerequisites: []
@@ -4414,6 +4614,7 @@ courses:
     total_hours: 40
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
@@ -4436,6 +4637,7 @@ courses:
     total_hours: 5
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: []
@@ -4458,6 +4660,7 @@ courses:
     total_hours: 8
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: ["kaggle_python"]
@@ -4474,12 +4677,13 @@ courses:
   - id: "nptel_python_data_science"
     title: {en: "Python for Data Science (NPTEL)", hi: "डेटा साइंस के लिए Python (NPTEL)"}
     provider: "NPTEL"
-    url: "https://nptel.ac.in/courses"
+    url: "https://nptel.ac.in/courses#nptel_python_data_science"
     cost_inr: 0
     cost_note: {en: "Free to learn; optional proctored exam about ₹1,000 for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए परीक्षा लगभग ₹1,000 (वैकल्पिक)"}
     total_hours: 12
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -4502,6 +4706,7 @@ courses:
     total_hours: 20
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -4524,6 +4729,7 @@ courses:
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Government certificate after assessment", hi: "असेसमेंट के बाद सरकारी सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -4546,6 +4752,7 @@ courses:
     total_hours: 480
     languages: ["hi", "en"]
     device: "phone"
+    mode: "blended"
     credential: {en: "IGNOU university certificate/diploma", hi: "इग्नू (IGNOU) यूनिवर्सिटी का सर्टिफ़िकेट/डिप्लोमा"}
     recognition: "university"
     prerequisites: []
@@ -4562,12 +4769,13 @@ courses:
   - id: "rseti_dairy"
     title: {en: "Dairy farming and vermicompost (RSETI, free)", hi: "डेयरी फ़ार्मिंग और केंचुआ खाद (RSETI, मुफ़्त)"}
     provider: "RSETI (bank-sponsored, MoRD)"
-    url: "http://www.nacer.in/training_programs.html"
+    url: "http://www.nacer.in/training_programs.html#rseti_dairy"
     cost_inr: 0
     cost_note: {en: "Free, including food and stay at the institute (for rural candidates, usually 18–45 years)", hi: "मुफ़्त — संस्थान में खाना और रहना भी मुफ़्त (ग्रामीण उम्मीदवार, आमतौर पर 18–45 साल)"}
     total_hours: 80
     languages: ["hi"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "RSETI certificate; help with bank loan to start your own work", hi: "RSETI सर्टिफ़िकेट; अपना काम शुरू करने के लिए बैंक लोन में मदद"}
     recognition: "government"
     prerequisites: []
@@ -4584,12 +4792,13 @@ courses:
   - id: "rseti_poultry"
     title: {en: "Poultry farming (RSETI, free)", hi: "मुर्गी पालन (RSETI, मुफ़्त)"}
     provider: "RSETI (bank-sponsored, MoRD)"
-    url: "http://www.nacer.in/training_programs.html"
+    url: "http://www.nacer.in/training_programs.html#rseti_poultry"
     cost_inr: 0
     cost_note: {en: "Free, including food and stay at the institute (for rural candidates, usually 18–45 years)", hi: "मुफ़्त — संस्थान में खाना और रहना भी मुफ़्त (ग्रामीण उम्मीदवार, आमतौर पर 18–45 साल)"}
     total_hours: 80
     languages: ["hi"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "RSETI certificate; help with bank loan to start your own work", hi: "RSETI सर्टिफ़िकेट; अपना काम शुरू करने के लिए बैंक लोन में मदद"}
     recognition: "government"
     prerequisites: []
@@ -4606,12 +4815,13 @@ courses:
   - id: "pmkvy_dairy_farm_supervisor"
     title: {en: "Dairy farmer / dairy farm supervisor (Skill India job-role course)", hi: "डेयरी किसान / डेयरी फ़ार्म सुपरवाइज़र (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_dairy_farm_supervisor"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 200
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -4628,12 +4838,13 @@ courses:
   - id: "pmkvy_agri_extension"
     title: {en: "Agriculture extension service provider (Skill India job-role course)", hi: "कृषि विस्तार सेवा प्रदाता (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_agri_extension"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 200
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -4656,6 +4867,7 @@ courses:
     total_hours: 30
     languages: ["hi"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -4672,12 +4884,13 @@ courses:
   - id: "pmkvy_security_guard"
     title: {en: "Unarmed security guard (Skill India job-role course)", hi: "बिना हथियार सिक्योरिटी गार्ड (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_security_guard"
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 160
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -4694,12 +4907,13 @@ courses:
   - id: "psara_guard_training"
     title: {en: "PSARA security guard training (100 h classroom + 60 h field)", hi: "PSARA सिक्योरिटी गार्ड ट्रेनिंग (100 घंटे क्लास + 60 घंटे फ़ील्ड)"}
     provider: "State-approved security training institutes"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#psara_guard_training"
     cost_inr: null
     cost_note: null
     total_hours: 160
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Government certificate after assessment", hi: "असेसमेंट के बाद सरकारी सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -4716,12 +4930,13 @@ courses:
   - id: "sidh_front_office_reception"
     title: {en: "Front office / receptionist short course", hi: "फ़्रंट ऑफ़िस / रिसेप्शनिस्ट शॉर्ट कोर्स"}
     provider: "Skill India Digital Hub"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#sidh_front_office_reception"
     cost_inr: 0
     cost_note: null
     total_hours: 30
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -4738,12 +4953,13 @@ courses:
   - id: "sidh_office_administration"
     title: {en: "Office administration / office assistant short course", hi: "ऑफ़िस एडमिनिस्ट्रेशन / ऑफ़िस असिस्टेंट शॉर्ट कोर्स"}
     provider: "Skill India Digital Hub"
-    url: "https://www.skillindiadigital.gov.in/courses"
+    url: "https://www.skillindiadigital.gov.in/courses#sidh_office_administration"
     cost_inr: 0
     cost_note: null
     total_hours: 30
     languages: ["hi", "en"]
     device: "phone"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -4760,12 +4976,13 @@ courses:
   - id: "coursera_recruiting_hiring"
     title: {en: "Recruiting, Hiring, and Onboarding Employees", hi: "भर्ती, चयन और नए कर्मचारी को जोड़ना"}
     provider: "University of Minnesota (via Coursera)"
-    url: "https://www.coursera.org/"
+    url: "https://www.coursera.org/#coursera_recruiting_hiring"
     cost_inr: 0
     cost_note: {en: "Free to audit on Coursera; certificate is paid (financial aid available)", hi: "Coursera पर ऑडिट मुफ़्त; सर्टिफ़िकेट पेड है (फ़ाइनेंशियल एड मिल सकती है)"}
     total_hours: 15
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "university"
     prerequisites: []
@@ -4788,6 +5005,7 @@ courses:
     total_hours: 3
     languages: ["en"]
     device: "computer"
+    mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "completion"
     prerequisites: []
@@ -4810,6 +5028,7 @@ courses:
     total_hours: 576
     languages: ["hi", "en"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Scheme certificate after assessment; placement support", hi: "असेसमेंट के बाद योजना का सर्टिफ़िकेट; नौकरी दिलाने में मदद"}
     recognition: "government"
     prerequisites: []
@@ -4826,12 +5045,13 @@ courses:
   - id: "jss_computer_basics"
     title: {en: "Computer basics (Jan Shikshan Sansthan)", hi: "कंप्यूटर की बुनियादी जानकारी (जन शिक्षण संस्थान)"}
     provider: "Jan Shikshan Sansthan – MSDE"
-    url: "https://jss.gov.in/"
+    url: "https://jss.gov.in/#jss_computer_basics"
     cost_inr: 0
     cost_note: {en: "Free or nominal fee at the district JSS", hi: "ज़िले के JSS में मुफ़्त या नाममात्र फ़ीस"}
     total_hours: 120
     languages: ["hi"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
@@ -4848,12 +5068,13 @@ courses:
   - id: "rseti_computer_hardware"
     title: {en: "Computer hardware & DTP (RSETI, free)", hi: "कंप्यूटर हार्डवेयर और DTP (RSETI, मुफ़्त)"}
     provider: "RSETI (bank-sponsored, MoRD)"
-    url: "http://www.nacer.in/training_programs.html"
+    url: "http://www.nacer.in/training_programs.html#rseti_computer_hardware"
     cost_inr: 0
     cost_note: {en: "Free, including food and stay at the institute (for rural candidates, usually 18–45 years)", hi: "मुफ़्त — संस्थान में खाना और रहना भी मुफ़्त (ग्रामीण उम्मीदवार, आमतौर पर 18–45 साल)"}
     total_hours: 240
     languages: ["hi"]
     device: "phone"
+    mode: "in_person"
     credential: {en: "RSETI certificate; help with bank loan to start your own work", hi: "RSETI सर्टिफ़िकेट; अपना काम शुरू करने के लिए बैंक लोन में मदद"}
     recognition: "government"
     prerequisites: []
@@ -4870,12 +5091,13 @@ courses:
   - id: "nios_computer_applications"
     title: {en: "NIOS vocational: Certificate in computer applications", hi: "NIOS वोकेशनल: कंप्यूटर एप्लिकेशन सर्टिफ़िकेट"}
     provider: "NIOS"
-    url: "http://vos.nios.ac.in/vocational/course_details.html"
+    url: "http://vos.nios.ac.in/vocational/course_details.html#nios_computer_applications"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
     total_hours: 240
     languages: ["hi", "en"]
     device: "computer"
+    mode: "blended"
     credential: {en: "NIOS vocational certificate", hi: "NIOS का व्यावसायिक (वोकेशनल) सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []

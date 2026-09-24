@@ -1,24 +1,29 @@
 {
-  "dataSource": "fixtures",
+  "dataSource": "shared",
   "loads": [
-    "skills           read=21 loaded=19 skipped=2 warnings=2, prerequisite_edges=11, onboarding=8  <- /home/user/CourseDigi/backend/tests/fixtures/skills.yaml",
-    "roles            read=10 loaded=8 skipped=2 warnings=2, fields=5, role_skills=22  <- /home/user/CourseDigi/backend/tests/fixtures/roles.yaml",
-    "cities           read=8 loaded=6 skipped=2 warnings=2  <- /home/user/CourseDigi/backend/tests/fixtures/cities.json",
-    "courses_curated  read=18 loaded=17 skipped=1 warnings=2, overridden_by_higher_precedence=0, complete=16  <- /home/user/CourseDigi/backend/tests/fixtures/curated/courses.yaml",
-    "courses_curated  read=4 loaded=2 skipped=0 warnings=0, overridden_by_higher_precedence=2, complete=1  <- /home/user/CourseDigi/backend/tests/fixtures/curated/courses_web.yaml",
-    "courses_scraped  read=7 loaded=2 skipped=2 warnings=3, overridden_by_higher_precedence=3, complete=1  <- /home/user/CourseDigi/backend/tests/fixtures/courses.jsonl",
-    "skill_demand     read=9 loaded=7 skipped=2 warnings=2, pruned=0  <- /home/user/CourseDigi/backend/tests/fixtures/skill_demand.csv",
-    "role_demand      read=11 loaded=10 skipped=1 warnings=1, pruned=0  <- /home/user/CourseDigi/backend/tests/fixtures/role_demand.csv"
+    "skills           read=160 loaded=160 skipped=0 warnings=0, prerequisite_edges=143, onboarding=37  <- /home/user/CourseDigi/shared/taxonomy/skills.yaml",
+    "roles            read=75 loaded=75 skipped=0 warnings=15, fields=24, role_skills=504  <- /home/user/CourseDigi/shared/taxonomy/roles.yaml",
+    "cities           read=246 loaded=246 skipped=0 warnings=0  <- /home/user/CourseDigi/shared/reference/cities.json",
+    "courses_curated  read=222 loaded=222 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=212  <- /home/user/CourseDigi/shared/curated/courses.yaml",
+    "courses_scraped  /home/user/CourseDigi/scraper/exports/courses.jsonl: not found (skipped)",
+    "skill_demand     /home/user/CourseDigi/scraper/exports/skill_demand.csv: not found (skipped)",
+    "role_demand      /home/user/CourseDigi/scraper/exports/role_demand.csv: not found (skipped)"
   ],
   "personas": {
     "class12_hindi_phone_lucknow": {
       "roles": [
-        "field_sales",
-        "customer_support"
+        "home_tutor",
+        "insurance_advisor",
+        "security_guard",
+        "tailor",
+        "mobile_repair_technician",
+        "home_health_aide",
+        "bank_bc_agent",
+        "agri_input_sales"
       ],
-      "selectedRoleId": "field_sales",
-      "steps": 2,
-      "totalWeeks": 5,
+      "selectedRoleId": "home_tutor",
+      "steps": 3,
+      "totalWeeks": 17,
       "totalCostInr": 0,
       "notes": [
         "We don't have job-post data for Lucknow yet, so jobs are ranked on your answers only.",
@@ -28,69 +33,84 @@
     },
     "iti_electrician_jaipur": {
       "roles": [
-        "solar_technician",
-        "field_sales",
-        "data_entry",
-        "it_helpdesk",
-        "customer_support"
+        "electrician",
+        "telecom_tower_technician",
+        "ac_technician",
+        "fitter",
+        "cnc_operator",
+        "cctv_technician",
+        "ev_technician",
+        "security_guard"
       ],
-      "selectedRoleId": "solar_technician",
-      "steps": 1,
-      "totalWeeks": 4,
+      "selectedRoleId": "electrician",
+      "steps": 2,
+      "totalWeeks": 25,
       "totalCostInr": 0,
       "notes": [
-        "You are willing to move, so job numbers include Rajasthan.",
+        "We don't have job-post data for Rajasthan yet, so jobs are ranked on your answers only.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]
     },
     "bcom_graduate_jaipur": {
       "roles": [
-        "accounts_assistant",
-        "data_entry",
-        "it_helpdesk",
-        "customer_support",
-        "field_sales",
-        "solar_technician"
+        "back_office_executive",
+        "digital_marketing_executive",
+        "mis_executive",
+        "quality_inspector",
+        "inventory_executive",
+        "ecommerce_executive",
+        "data_entry_operator",
+        "accounts_assistant"
       ],
-      "selectedRoleId": "accounts_assistant",
-      "steps": 2,
-      "totalWeeks": 7,
-      "totalCostInr": 3000,
+      "selectedRoleId": "back_office_executive",
+      "steps": 3,
+      "totalWeeks": 14,
+      "totalCostInr": 0,
       "notes": [
+        "We don't have job-post data for Jaipur yet, so jobs are ranked on your answers only.",
+        "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]
     },
     "bed_graduate_lucknow": {
       "roles": [
         "primary_teacher",
-        "field_sales",
-        "customer_support"
+        "home_tutor",
+        "preschool_teacher",
+        "social_media_executive",
+        "telecom_tower_technician",
+        "insurance_advisor",
+        "electrician",
+        "fitter"
       ],
       "selectedRoleId": "primary_teacher",
-      "steps": 0,
-      "totalWeeks": 0,
+      "steps": 1,
+      "totalWeeks": 2,
       "totalCostInr": 0,
       "notes": [
         "We don't have job-post data for Lucknow yet, so jobs are ranked on your answers only.",
-        "You already have the skills employers ask for in this job. Start applying!"
+        "Every course on your path is free."
       ]
     },
     "engineering_grad_anywhere": {
       "roles": [
-        "qa_tester",
-        "data_entry",
-        "it_helpdesk",
-        "customer_support",
-        "field_sales",
-        "solar_technician"
+        "manual_tester",
+        "back_office_executive",
+        "mis_executive",
+        "digital_marketing_executive",
+        "medical_records_assistant",
+        "chat_email_support",
+        "junior_web_developer",
+        "junior_data_analyst"
       ],
-      "selectedRoleId": "qa_tester",
+      "selectedRoleId": "manual_tester",
       "steps": 1,
-      "totalWeeks": 2,
-      "totalCostInr": 2000,
+      "totalWeeks": 1,
+      "totalCostInr": 0,
       "notes": [
-        "You are willing to move, so job numbers include All India."
+        "We don't have job-post data for all of India yet, so jobs are ranked on your answers only.",
+        "Every course on your path is free."
       ]
     }
   }

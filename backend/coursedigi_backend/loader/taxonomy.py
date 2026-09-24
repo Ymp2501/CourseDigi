@@ -18,6 +18,19 @@ TEACHING_QUALS = {"bed", "deled", "ctet", "stet"}
 ENGLISH = {"low", "medium", "high"}
 DEVICES = {"phone", "shared_computer", "own_computer"}
 INTERESTS = {"computers", "people", "numbers", "teaching", "field"}
+# accepted_subjects must use the web app's Subject values. Common degree names are mapped
+# onto them (lossy: the onboarding question only has these six options).
+SUBJECT_SYNONYMS = {
+    **dict.fromkeys(
+        ["computer science", "computer applications", "information technology", "it", "bca", "mca", "bsc it",
+         "b.sc it", "cs", "engineering", "btech", "b.tech", "be"], "computer"),
+    **dict.fromkeys(
+        ["biology", "life sciences", "pharmacy", "nursing", "zoology", "botany", "biotechnology", "microbiology",
+         "physics", "chemistry", "mathematics", "maths", "bsc", "b.sc"], "science"),
+    **dict.fromkeys(["bcom", "b.com", "accounting", "accountancy", "finance", "economics", "mba", "bba"], "commerce"),
+    **dict.fromkeys(["ba", "b.a", "humanities", "hindi", "english", "history", "sociology", "arts"], "arts"),
+    **dict.fromkeys(["bed", "b.ed", "d.el.ed", "deled", "teaching"], "education"),
+}
 
 
 def _read_yaml(path: Path, report: LoadReport) -> dict[str, Any] | None:
@@ -179,7 +192,17 @@ def load_roles(session: Session, path: Path) -> LoadReport:
             dev = str(raw.get("device_min") or "phone")
             if dev not in DEVICES:
                 raise RowError(f"unknown device_min {dev!r}")
-            subjects = _known(report, where, "accepted_subjects", str_list(raw.get("accepted_subjects"), "accepted_subjects"), SUBJECTS)
+            raw_subjects = str_list(raw.get("accepted_subjects"), "accepted_subjects")
+            mapped = []
+            for v in raw_subjects:
+                key = v.strip().lower()
+                if key not in SUBJECTS and key in SUBJECT_SYNONYMS:
+                    report.warn(f"{where}: accepted_subjects {v!r} mapped to {SUBJECT_SYNONYMS[key]!r}")
+                    key = SUBJECT_SYNONYMS[key]
+                mapped.append(key)
+            subjects = _known(report, where, "accepted_subjects", mapped, SUBJECTS)
+            if raw_subjects and not subjects:
+                report.warn(f"{where}: no usable accepted_subjects left - subject restriction DROPPED (fix roles.yaml)")
             tq = _known(report, where, "requires_teaching_qual", str_list(raw.get("requires_teaching_qual"), "requires_teaching_qual"), TEACHING_QUALS)
             interests = _known(report, where, "interests", str_list(raw.get("interests"), "interests"), INTERESTS)
             required = _known(report, where, "required_skills", str_list(raw.get("required_skills"), "required_skills"), known_skills)

@@ -28,7 +28,7 @@ def test_relocation_widens_to_state_then_india(snap):
     assert demand_of(out, "data_entry")["en"] == "Jodhpur: 30, Rajasthan: 150 job posts in the last 60 days"
     assert any("Rajasthan" in n["en"] for n in out["notes"])
     india = recommend(snap, base_answers(qualification="diploma", english="high", cityId="jodhpur", relocation="india"))
-    assert "All India: 240" in demand_of(india, "it_helpdesk")["en"]
+    assert "all of India: 240" in demand_of(india, "it_helpdesk")["en"]
 
 
 def test_thin_data_is_honest(snap):

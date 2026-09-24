@@ -270,6 +270,37 @@ courses:
       languages: [en, hi]
       price_filter: price-free
 
+    # ------------------------------------------ DISABLED: Firecrawl (PAID third-party API) ----
+    # Uses api.firecrawl.dev (search + single-page scrape with JSON extraction). Needs
+    # FIRECRAWL_API_KEY in the environment; without it the adapter makes ZERO requests.
+    # COST WARNING: every call spends Firecrawl credits (JSON-mode scrapes cost several credits
+    # each). Worst case per run ~= max_requests calls. Credits used are logged and summarised.
+    # Target sites' Terms of Service still apply when a third party fetches them for you
+    # (Coursera/edX/Udemy restrict automated access) - see DATA_NOTES.md before enabling.
+    # Always sends proxy "basic" (never stealth/enhanced/auto), no actions/login/profile; checks the
+    # target's robots.txt before each scrape; drops a domain on the first blocked/captcha result.
+    firecrawl:
+      enabled: false
+      max_requests: 300             # global cap on Firecrawl API calls per run (search + scrape)
+      max_scrapes_per_domain: 40    # hard cap on scrapes per domain per run
+      scrape_per_search: 5          # top N course URLs scraped per (domain, term) search
+      search_limit: 10              # results requested per search
+      min_delay_seconds: 1.0        # pacing of calls to api.firecrawl.dev (never below 1 s)
+      max_delay_seconds: 2.0
+      max_age_ms: 172800000         # accept Firecrawl-cached pages up to 2 days old (cheaper, gentler)
+      timeout_ms: 30000
+      max_terms: 10                 # 8 domains x 10 terms = 80 searches; raise carefully
+      domains:
+        - coursera.org
+        - edx.org
+        - udemy.com
+        - swayam.gov.in
+        - onlinecourses.nptel.ac.in
+        - skillindiadigital.gov.in
+        - learn.microsoft.com
+        - skillsbuild.org
+        # - {domain: example.org, url_pattern: "/courses/"}   # url_pattern = which result URLs are course pages
+
 # =====================================================================================
 # TAGGING  (`coursedigi-scraper tag`) - skills.yaml / roles.yaml from taxonomy_dir
 # =====================================================================================

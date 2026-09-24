@@ -20,10 +20,11 @@ def parse(cfg, source, fixture, url, query=None):
 def test_registry_and_default_enablement(cfg):
     assert set(COURSE_REGISTRY) == {
         "microsoft_learn", "swayam", "nptel", "skill_india_digital", "nielit", "ibm_skillsbuild",
-        "google_skillshop", "great_learning", "tcs_ion", "infosys_springboard", "coursera", "edx", "udemy"}
+        "google_skillshop", "great_learning", "tcs_ion", "infosys_springboard", "coursera", "edx", "udemy", "firecrawl"}
     for name, cls in COURSE_REGISTRY.items():
         enabled = cfg.courses.sources[name].enabled
-        assert enabled is (not cls.opt_in), name  # compliant on, opt-in off
+        # compliant sources on; opt-in and the paid Firecrawl API off
+        assert enabled is (not cls.opt_in and name != "firecrawl"), name
 
 
 def test_microsoft_learn(cfg):

@@ -1,7 +1,7 @@
 {
   "persona": "iti_electrician_jaipur",
   "about": "ITI electrician, uses a cyber-cafe computer, Jaipur, can move within Rajasthan, up to Rs 1,000",
-  "dataSource": "fixtures",
+  "dataSource": "shared",
   "request": {
     "answers": {
       "qualification": "iti",
@@ -24,103 +24,165 @@
   "roadmap": {
     "roles": [
       {
-        "roleId": "solar_technician",
+        "roleId": "electrician",
         "title": {
-          "hi": "सोलर टेक्नीशियन",
-          "en": "Solar technician"
+          "hi": "इलेक्ट्रीशियन (घर और बिल्डिंग)",
+          "en": "Electrician (house & building)"
         },
         "reason": {
-          "hi": "सोलर पैनल लगाना और ठीक करना। इसके लिए ज़रूरी 2 में से 1 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Installs and repairs solar panels. You already have 1 of the 2 skills it needs. Matches your interest in field work."
+          "hi": "बिल्डर, ठेकेदार, फ़ैक्टरी और घरों को हमेशा सुरक्षित काम करने वाले ट्रेन्ड इलेक्ट्रीशियन चाहिए। इसके लिए ज़रूरी 4 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Builders, contractors, factories and households always need safe, trained electricians. You already have 2 of the 4 skills it needs. Matches your interest in field work."
         },
         "demand": {
-          "hi": "जयपुर: पिछले 60 दिनों में 12 नौकरियाँ",
-          "en": "Jaipur: 12 job posts in the last 60 days"
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
         },
         "fit": "good"
       },
       {
-        "roleId": "field_sales",
+        "roleId": "telecom_tower_technician",
         "title": {
-          "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव",
-          "en": "Field sales executive"
+          "hi": "टेलीकॉम टावर / फ़ील्ड टेक्नीशियन",
+          "en": "Telecom tower / field technician"
         },
         "reason": {
-          "hi": "दुकानों और ग्राहकों के पास जाकर सामान बेचना। इसके लिए दोनों ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
-          "en": "Visits shops and customers to sell products. You will learn both skills it needs on this path. Matches your interest in field work."
+          "hi": "टावर कंपनियाँ और टेलीकॉम ठेकेदार साइट मेंटेनेंस के लिए ITI/डिप्लोमा टेक्नीशियन रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Tower companies and telecom contractors hire ITI/diploma technicians for site maintenance. You already have 1 of the 4 skills it needs. Matches your interest in field work."
         },
         "demand": {
-          "hi": "जयपुर: पिछले 60 दिनों में 30 नौकरियाँ",
-          "en": "Jaipur: 30 job posts in the last 60 days"
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
         },
         "fit": "good"
       },
       {
-        "roleId": "data_entry",
+        "roleId": "ac_technician",
         "title": {
-          "hi": "डेटा एंट्री ऑपरेटर",
-          "en": "Data entry operator"
+          "hi": "AC और फ़्रिज टेक्नीशियन",
+          "en": "AC & refrigeration technician"
         },
         "reason": {
-          "hi": "कंप्यूटर में रिकॉर्ड चढ़ाने का काम। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
-          "en": "Types records into computer systems. You will learn all 3 skills it needs on this path."
+          "hi": "AC डीलर, सर्विस कंपनियाँ और मॉल लगाने और ठीक करने वाले टेक्नीशियन रखते हैं, ख़ासकर गर्मी में। इसके लिए ज़रूरी 4 में से 2 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "AC dealers, service companies and malls need technicians for installation and repair, especially in summer. You already have 2 of the 4 skills it needs. Matches your interest in field work."
         },
         "demand": {
-          "hi": "जयपुर: 120, राजस्थान: पिछले 60 दिनों में 150 नौकरियाँ",
-          "en": "Jaipur: 120, Rajasthan: 150 job posts in the last 60 days"
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
         },
         "fit": "good"
       },
       {
-        "roleId": "it_helpdesk",
+        "roleId": "fitter",
         "title": {
-          "hi": "आईटी हेल्पडेस्क एग्ज़ीक्यूटिव",
-          "en": "IT helpdesk executive"
+          "hi": "फ़िटर (प्रोडक्शन / मेंटेनेंस)",
+          "en": "Fitter (production / maintenance)"
         },
         "reason": {
-          "hi": "ऑफ़िस में कंप्यूटर की रोज़ की दिक्कतें ठीक करना। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसके लिए अभी से थोड़ी ज़्यादा अंग्रेज़ी चाहिए।",
-          "en": "Fixes everyday computer problems in offices. You will learn all 3 skills it needs on this path. It needs a little more English than you have now."
+          "hi": "फ़ैक्टरियाँ असेंबली और मशीन मेंटेनेंस के लिए ITI फ़िटर रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Factories hire ITI fitters for assembly and machine maintenance. You will learn all 4 skills it needs on this path. Matches your interest in field work."
         },
         "demand": {
-          "hi": "जयपुर: पिछले 60 दिनों में 40 नौकरियाँ",
-          "en": "Jaipur: 40 job posts in the last 60 days"
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
         },
-        "fit": "stretch"
+        "fit": "good"
       },
       {
-        "roleId": "customer_support",
+        "roleId": "cnc_operator",
         "title": {
-          "hi": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
-          "en": "Customer support executive"
+          "hi": "CNC / VMC ऑपरेटर",
+          "en": "CNC / VMC operator"
         },
         "reason": {
-          "hi": "ग्राहकों के कॉल और चैट का जवाब देना। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसके लिए अभी से थोड़ी ज़्यादा अंग्रेज़ी चाहिए।",
-          "en": "Answers customer calls and chats. You will learn all 3 skills it needs on this path. It needs a little more English than you have now."
+          "hi": "ऑटो-पार्ट और इंजीनियरिंग यूनिट ट्रेन्ड CNC/VMC ऑपरेटर रखती हैं; प्रोग्रामर को ज़्यादा मिलता है। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Auto-part and engineering units hire trained CNC/VMC operators; programmers earn more. You will learn all 4 skills it needs on this path. Matches your interest in field work."
         },
         "demand": {
-          "hi": "जयपुर: 80, राजस्थान: पिछले 60 दिनों में 85 नौकरियाँ",
-          "en": "Jaipur: 80, Rajasthan: 85 job posts in the last 60 days"
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
         },
-        "fit": "stretch"
+        "fit": "good"
+      },
+      {
+        "roleId": "cctv_technician",
+        "title": {
+          "hi": "CCTV इंस्टॉलेशन टेक्नीशियन",
+          "en": "CCTV installation technician"
+        },
+        "reason": {
+          "hi": "सिक्योरिटी सिस्टम डीलर दुकानों, घरों और ऑफ़िस में CCTV लगाने-ठीक करने वाले टेक्नीशियन रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Security system dealers hire technicians to install and maintain CCTV cameras in shops, homes and offices. You already have 1 of the 4 skills it needs. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "ev_technician",
+        "title": {
+          "hi": "EV सर्विस टेक्नीशियन (ई-रिक्शा, ई-स्कूटर)",
+          "en": "EV service technician (e-rickshaw, e-scooter)"
+        },
+        "reason": {
+          "hi": "ई-रिक्शा और इलेक्ट्रिक स्कूटर डीलरों को बैटरी, मोटर और चार्जर समझने वाले टेक्नीशियन चाहिए। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "E-rickshaw and electric scooter dealers need technicians who understand batteries, motors and chargers. You already have 1 of the 4 skills it needs. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "security_guard",
+        "title": {
+          "hi": "सिक्योरिटी गार्ड (PSARA ट्रेनिंग वाला)",
+          "en": "Security guard (PSARA-trained)"
+        },
+        "reason": {
+          "hi": "सिक्योरिटी एजेंसियाँ सोसाइटी, बैंक, मॉल और फ़ैक्टरियों में गार्ड भेजती हैं; PSARA ट्रेनिंग ज़रूरी है। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह बाहर घूमकर काम में आपकी रुचि से मेल खाता है।",
+          "en": "Security agencies supply guards to societies, banks, malls and factories; PSARA training is required. You will learn all 4 skills it needs on this path. Matches your interest in field work."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
       }
     ],
-    "selectedRoleId": "solar_technician",
+    "selectedRoleId": "electrician",
     "gap": {
       "have": [
         {
           "id": "electrical_wiring",
           "name": {
-            "hi": "बिजली की वायरिंग",
-            "en": "Electrical wiring"
+            "hi": "घर और बिल्डिंग की बिजली वायरिंग",
+            "en": "House and building electrical wiring"
+          }
+        },
+        {
+          "id": "electrical_safety",
+          "name": {
+            "hi": "बिजली की सुरक्षा और अर्थिंग",
+            "en": "Electrical safety and earthing"
           }
         }
       ],
       "need": [
         {
-          "id": "solar_install",
+          "id": "basic_maths",
           "name": {
-            "hi": "सोलर पैनल लगाना",
-            "en": "Solar panel installation"
+            "hi": "बुनियादी गणित (प्रतिशत, नफ़ा-नुकसान, नाप-तौल)",
+            "en": "Basic maths (percent, profit-loss, measurement)"
+          }
+        },
+        {
+          "id": "workplace_safety",
+          "name": {
+            "hi": "फ़ैक्टरी/साइट पर सुरक्षा (PPE, आग)",
+            "en": "Factory and site safety (PPE, fire)"
           }
         }
       ]
@@ -128,41 +190,75 @@
     "steps": [
       {
         "course": {
-          "id": "solar_computer_only",
+          "id": "khan_academy_hindi_maths",
           "title": {
-            "hi": "सोलर इंस्टॉलेशन (लैब)",
-            "en": "Solar installation (lab)"
+            "hi": "हिंदी में गणित (कक्षा 6–8 ब्रिज और आगे)",
+            "en": "Maths in Hindi (Class 6–8 bridge and more)"
           },
-          "provider": "Suryamitra",
-          "url": "https://example.gov.in/suryamitra",
+          "provider": "Khan Academy",
+          "url": "https://hi.khanacademy.org/math",
           "costInr": 0,
-          "totalHours": 50,
+          "totalHours": 40,
+          "languages": [
+            "hi"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
+            "en": "No certificate (learning only)"
+          },
+          "recognition": "completion",
+          "prerequisites": [],
+          "skills": [
+            "basic_maths"
+          ]
+        },
+        "weeks": 3,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "pmkvy_assistant_electrician",
+          "title": {
+            "hi": "असिस्टेंट इलेक्ट्रीशियन (स्किल इंडिया जॉब-रोल कोर्स)",
+            "en": "Assistant electrician (Skill India job-role course)"
+          },
+          "provider": "Skill India / NSDC (PMKVY training centres)",
+          "url": "https://www.skillindiadigital.gov.in/courses#pmkvy_assistant_electrician",
+          "costInr": 0,
+          "totalHours": 300,
           "languages": [
             "hi",
             "en"
           ],
-          "device": "computer",
+          "device": "phone",
           "credential": {
-            "hi": "सरकारी सर्टिफ़िकेट",
-            "en": "Government certificate"
+            "hi": "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट",
+            "en": "Skill India (Sector Skill Council) NSQF certificate after assessment"
           },
           "recognition": "government",
           "prerequisites": [],
           "skills": [
-            "solar_install"
-          ]
+            "electrical_safety",
+            "electrical_wiring",
+            "workplace_safety"
+          ],
+          "costNote": {
+            "hi": "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं",
+            "en": "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist"
+          }
         },
-        "weeks": 4,
+        "weeks": 22,
         "after": []
       }
     ],
-    "totalWeeks": 4,
+    "totalWeeks": 25,
     "totalCostInr": 0,
     "weeklyHours": 14,
     "notes": [
       {
-        "hi": "आप दूसरी जगह जाने को तैयार हैं, इसलिए नौकरियों की गिनती में राजस्थान भी शामिल है।",
-        "en": "You are willing to move, so job numbers include Rajasthan."
+        "hi": "राजस्थान के लिए अभी नौकरियों का डेटा नहीं है, इसलिए नौकरियाँ सिर्फ़ आपके जवाबों के आधार पर दिखाई गई हैं।",
+        "en": "We don't have job-post data for Rajasthan yet, so jobs are ranked on your answers only."
       },
       {
         "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",

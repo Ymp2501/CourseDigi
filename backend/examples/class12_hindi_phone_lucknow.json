@@ -1,7 +1,7 @@
 {
   "persona": "class12_hindi_phone_lucknow",
   "about": "Class 12 pass, Hindi medium, only a phone, no money for courses, Lucknow, won't move",
-  "dataSource": "fixtures",
+  "dataSource": "shared",
   "request": {
     "answers": {
       "qualification": "class12",
@@ -20,14 +20,14 @@
   "roadmap": {
     "roles": [
       {
-        "roleId": "field_sales",
+        "roleId": "home_tutor",
         "title": {
-          "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव",
-          "en": "Field sales executive"
+          "hi": "होम ट्यूटर / कोचिंग असिस्टेंट",
+          "en": "Home tutor / coaching assistant"
         },
         "reason": {
-          "hi": "दुकानों और ग्राहकों के पास जाकर सामान बेचना। इसके लिए दोनों ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
-          "en": "Visits shops and customers to sell products. You will learn both skills it needs on this path. Matches your interest in working with people."
+          "hi": "माता-पिता और कोचिंग सेंटर स्कूल के विषय पढ़ाने और डाउट साफ़ करने के लिए ट्यूटर रखते हैं। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Parents and coaching centres pay tutors to teach school subjects and clear doubts. You will learn all 3 skills it needs on this path. Matches your interest in working with people."
         },
         "demand": {
           "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
@@ -36,38 +36,141 @@
         "fit": "good"
       },
       {
-        "roleId": "customer_support",
+        "roleId": "insurance_advisor",
         "title": {
-          "hi": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
-          "en": "Customer support executive"
+          "hi": "बीमा सलाहकार (इंश्योरेंस सेल्स)",
+          "en": "Insurance sales advisor"
         },
         "reason": {
-          "hi": "ग्राहकों के कॉल और चैट का जवाब देना। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है। इसके लिए अभी से थोड़ी ज़्यादा अंग्रेज़ी चाहिए।",
-          "en": "Answers customer calls and chats. You will learn all 3 skills it needs on this path. Matches your interest in working with people. It needs a little more English than you have now."
+          "hi": "बीमा कंपनियाँ लाइसेंस वाले सलाहकार रखती हैं जो जीवन, हेल्थ और गाड़ी का बीमा समझाकर बेचें। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Insurance companies and brokers hire licensed advisors to explain and sell life, health and motor insurance. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
         },
         "demand": {
           "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
           "en": "Lucknow: no job data collected yet"
         },
-        "fit": "stretch"
+        "fit": "good"
+      },
+      {
+        "roleId": "security_guard",
+        "title": {
+          "hi": "सिक्योरिटी गार्ड (PSARA ट्रेनिंग वाला)",
+          "en": "Security guard (PSARA-trained)"
+        },
+        "reason": {
+          "hi": "सिक्योरिटी एजेंसियाँ सोसाइटी, बैंक, मॉल और फ़ैक्टरियों में गार्ड भेजती हैं; PSARA ट्रेनिंग ज़रूरी है। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Security agencies supply guards to societies, banks, malls and factories; PSARA training is required. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "tailor",
+        "title": {
+          "hi": "टेलर (बुटीक / ख़ुद का काम)",
+          "en": "Tailor (boutique / self-employed)"
+        },
+        "reason": {
+          "hi": "बुटीक और टेलरिंग शॉप टेलर रखते हैं; बहुत से लोग घर से ही ग्राहकों के कपड़े सिलते हैं। इसके लिए सभी 3 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Boutiques and tailoring shops hire tailors; many work from home for local customers. You will learn all 3 skills it needs on this path. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "mobile_repair_technician",
+        "title": {
+          "hi": "मोबाइल फ़ोन रिपेयर टेक्नीशियन",
+          "en": "Mobile phone repair technician"
+        },
+        "reason": {
+          "hi": "मोबाइल दुकानें और कंपनी के सर्विस सेंटर टेक्नीशियन रखते हैं; कई बाद में अपनी दुकान खोलते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Mobile shops and brand service centres hire technicians; many later open their own shop. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "home_health_aide",
+        "title": {
+          "hi": "होम हेल्थ एड / मरीज़ अटेंडेंट",
+          "en": "Home health aide / patient attendant"
+        },
+        "reason": {
+          "hi": "होम-केयर एजेंसियाँ घर पर बुज़ुर्ग और बीमार मरीज़ों की देखभाल के लिए ट्रेन्ड अटेंडेंट रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Home-care agencies hire trained attendants to look after elderly and bedridden patients at home. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "bank_bc_agent",
+        "title": {
+          "hi": "बैंक मित्र / CSP ऑपरेटर",
+          "en": "Bank business correspondent / CSP operator"
+        },
+        "reason": {
+          "hi": "बैंक और CSC सेंटर इलाक़े में खाता खोलने, KYC और लेन-देन करने के लिए बैंक मित्र रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Banks and CSC centres need business correspondents to open accounts, do KYC and cash transactions in their area. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "agri_input_sales",
+        "title": {
+          "hi": "कृषि-इनपुट सेल्स / फ़ील्ड असिस्टेंट",
+          "en": "Agri-input sales / field assistant"
+        },
+        "reason": {
+          "hi": "बीज, खाद और दवा कंपनियाँ/डीलर किसानों को सलाह देने और बेचने के लिए फ़ील्ड स्टाफ़ रखते हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह लोगों से मिलना-जुलना में आपकी रुचि से मेल खाता है।",
+          "en": "Seed, fertiliser and pesticide companies and dealers hire field staff to advise farmers and sell products. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
+        },
+        "demand": {
+          "hi": "लखनऊ: अभी नौकरियों का डेटा नहीं है",
+          "en": "Lucknow: no job data collected yet"
+        },
+        "fit": "good"
       }
     ],
-    "selectedRoleId": "field_sales",
+    "selectedRoleId": "home_tutor",
     "gap": {
       "have": [],
       "need": [
         {
-          "id": "sales_talk",
+          "id": "workplace_communication",
           "name": {
-            "hi": "बिक्री की बातचीत",
-            "en": "Sales conversations"
+            "hi": "काम पर साफ़ और विनम्र बातचीत",
+            "en": "Talking clearly and politely at work"
           }
         },
         {
-          "id": "customer_handling",
+          "id": "teaching_kids",
           "name": {
-            "hi": "ग्राहकों से बात करना",
-            "en": "Handling customers"
+            "hi": "बच्चों को पढ़ाना",
+            "en": "Teaching children"
+          }
+        },
+        {
+          "id": "subject_tutoring",
+          "name": {
+            "hi": "स्कूल के विषयों की ट्यूशन पढ़ाना",
+            "en": "Tutoring school subjects (tuition)"
           }
         }
       ]
@@ -75,63 +178,98 @@
     "steps": [
       {
         "course": {
-          "id": "sales_hi",
+          "id": "infosys_springboard",
           "title": {
-            "hi": "हिन्दी में बिक्री कौशल",
-            "en": "Selling skills in Hindi"
+            "hi": "इन्फ़ोसिस स्प्रिंगबोर्ड — बिज़नेस कम्युनिकेशन और डिजिटल कोर्स",
+            "en": "Infosys Springboard — business communication & digital courses"
           },
-          "provider": "Example Hindi",
-          "url": "https://example.org/sales",
+          "provider": "Infosys Springboard",
+          "url": "https://www.infosys.com/about/springboard.html",
           "costInr": 0,
-          "totalHours": 8,
-          "languages": [
-            "hi"
-          ],
-          "device": "phone",
-          "credential": {
-            "hi": "पूरा करने का सर्टिफ़िकेट",
-            "en": "Completion certificate"
-          },
-          "recognition": "completion",
-          "prerequisites": [],
-          "skills": [
-            "sales_talk"
-          ]
-        },
-        "weeks": 2,
-        "after": []
-      },
-      {
-        "course": {
-          "id": "skill_india_customer",
-          "title": {
-            "hi": "ग्राहक सेवा (स्किल इंडिया)",
-            "en": "Customer service basics (Skill India)"
-          },
-          "provider": "Skill India",
-          "url": "https://www.skillindiadigital.gov.in/customer",
-          "costInr": 0,
-          "totalHours": 15,
+          "totalHours": 20,
           "languages": [
             "hi",
             "en"
           ],
           "device": "phone",
           "credential": {
-            "hi": "सरकारी सर्टिफ़िकेट",
-            "en": "Government certificate"
+            "hi": "कंपनी का सर्टिफ़िकेट / डिजिटल बैज",
+            "en": "Company certificate / digital badge"
           },
-          "recognition": "government",
+          "recognition": "industry",
           "prerequisites": [],
           "skills": [
-            "customer_handling"
+            "email_etiquette",
+            "english_writing",
+            "workplace_communication"
           ]
         },
         "weeks": 3,
         "after": []
+      },
+      {
+        "course": {
+          "id": "diksha_nishtha_ecce",
+          "title": {
+            "hi": "निष्ठा – प्रारंभिक बाल्यावस्था देखभाल और शिक्षा (ECCE)",
+            "en": "NISHTHA – Early Childhood Care and Education (ECCE)"
+          },
+          "provider": "NCERT / DIKSHA",
+          "url": "https://diksha.gov.in/#diksha_nishtha_ecce",
+          "costInr": 0,
+          "totalHours": 30,
+          "languages": [
+            "hi",
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
+            "en": "Certificate of completion"
+          },
+          "recognition": "government",
+          "prerequisites": [],
+          "skills": [
+            "child_development",
+            "ecce_methods",
+            "teaching_kids"
+          ]
+        },
+        "weeks": 5,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "khan_academy_for_tutors",
+          "title": {
+            "hi": "ट्यूटर के लिए स्कूल गणित और विज्ञान (हिंदी)",
+            "en": "School maths & science content for tutors (Hindi)"
+          },
+          "provider": "Khan Academy",
+          "url": "https://hi.khanacademy.org/",
+          "costInr": 0,
+          "totalHours": 60,
+          "languages": [
+            "hi",
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
+            "en": "No certificate (learning only)"
+          },
+          "recognition": "completion",
+          "prerequisites": [],
+          "skills": [
+            "basic_maths",
+            "subject_tutoring"
+          ]
+        },
+        "weeks": 9,
+        "after": []
       }
     ],
-    "totalWeeks": 5,
+    "totalWeeks": 17,
     "totalCostInr": 0,
     "weeklyHours": 7,
     "notes": [

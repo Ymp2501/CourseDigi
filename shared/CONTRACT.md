@@ -83,6 +83,7 @@ courses:
     total_hours: 20                  # null = unknown
     languages: [en, hi]              # subset of en|hi ; null = unknown
     device: phone                    # phone | computer ; null = unknown
+    mode: online                     # online | in_person | blended (training centre / study-centre practicals); null = treat as online
     credential: {en: "...", hi: "..."}
     recognition: government          # government | industry | university | completion ; null = unknown
     prerequisites: []                # course ids

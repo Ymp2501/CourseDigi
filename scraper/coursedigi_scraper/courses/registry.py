@@ -8,6 +8,7 @@ from __future__ import annotations
 from .base import CourseAdapter
 from .coursera import CourseraAdapter
 from .edx import EdxAdapter
+from .firecrawl import FirecrawlAdapter
 from .india_portals import NielitAdapter, NptelAdapter, SkillIndiaDigitalAdapter, SwayamAdapter
 from .industry_portals import (GoogleSkillshopAdapter, GreatLearningAdapter, IbmSkillsBuildAdapter,
                                InfosysSpringboardAdapter, TcsIonAdapter)
@@ -21,5 +22,7 @@ COURSE_REGISTRY: dict[str, type[CourseAdapter]] = {
         IbmSkillsBuildAdapter, GoogleSkillshopAdapter, GreatLearningAdapter, TcsIonAdapter, InfosysSpringboardAdapter,
         # Opt-in only (ToS-sensitive; official APIs with your own credentials where needed):
         CourseraAdapter, EdxAdapter, UdemyAdapter,
+        # Paid third-party API (disabled by default, needs FIRECRAWL_API_KEY):
+        FirecrawlAdapter,
     )
 }

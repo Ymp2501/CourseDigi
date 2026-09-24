@@ -1,7 +1,7 @@
 {
   "persona": "bcom_graduate_jaipur",
   "about": "B.Com graduate, medium English, shared computer, Jaipur, up to Rs 5,000",
-  "dataSource": "fixtures",
+  "dataSource": "shared",
   "request": {
     "answers": {
       "qualification": "graduate",
@@ -24,133 +24,193 @@
   "roadmap": {
     "roles": [
       {
-        "roleId": "accounts_assistant",
+        "roleId": "back_office_executive",
         "title": {
-          "hi": "अकाउंट्स असिस्टेंट",
-          "en": "Accounts assistant"
+          "hi": "बैक ऑफ़िस एग्ज़ीक्यूटिव",
+          "en": "Back office executive"
         },
         "reason": {
-          "hi": "छोटे व्यापार का हिसाब-किताब रखना। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
-          "en": "Keeps the books of a small business. You already have 1 of the 3 skills it needs. Matches your interest in numbers and accounts."
+          "hi": "कंपनियों को रिकॉर्ड रखने, डॉक्यूमेंट बनाने और ईमेल से तालमेल रखने वाला बैक-ऑफ़िस स्टाफ़ चाहिए। इसके लिए ज़रूरी 5 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Companies need back-office staff to maintain records, prepare documents and coordinate by email. You already have 1 of the 5 skills it needs. Matches your interest in numbers and accounts."
         },
         "demand": {
-          "hi": "जयपुर: पिछले 60 दिनों में 60 नौकरियाँ",
-          "en": "Jaipur: 60 job posts in the last 60 days"
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
         },
         "fit": "good"
       },
       {
-        "roleId": "data_entry",
+        "roleId": "digital_marketing_executive",
         "title": {
-          "hi": "डेटा एंट्री ऑपरेटर",
+          "hi": "डिजिटल मार्केटिंग एग्ज़ीक्यूटिव (SEO / विज्ञापन)",
+          "en": "Digital marketing executive (SEO / ads)"
+        },
+        "reason": {
+          "hi": "एजेंसियाँ और कंपनियाँ SEO, Google/Meta विज्ञापन चलाने और नतीजे देखने के लिए ग्रेजुएट रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Agencies and businesses hire graduates to run SEO, Google/Meta ads and track results. You will learn all 4 skills it needs on this path. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "mis_executive",
+        "title": {
+          "hi": "MIS एग्ज़ीक्यूटिव",
+          "en": "MIS executive"
+        },
+        "reason": {
+          "hi": "कंपनियों को मैनेजरों के लिए रोज़ की एक्सेल रिपोर्ट और डैशबोर्ड बनाने वाले लोग चाहिए। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Companies need staff who can build daily Excel reports and dashboards for managers. You will learn all 4 skills it needs on this path. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "quality_inspector",
+        "title": {
+          "hi": "क्वालिटी इंस्पेक्टर (फ़ैक्टरी)",
+          "en": "Quality inspector (manufacturing)"
+        },
+        "reason": {
+          "hi": "फ़ैक्टरियाँ गेज से पुर्ज़े जाँचने और QC रिकॉर्ड रखने के लिए डिप्लोमा/ITI वाले रखती हैं। इसके लिए सभी 4 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Manufacturing units hire diploma/ITI holders to check parts with gauges and keep QC records. You will learn all 4 skills it needs on this path. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "inventory_executive",
+        "title": {
+          "hi": "इन्वेंटरी / स्टोर कीपर एग्ज़ीक्यूटिव",
+          "en": "Inventory / store keeper executive"
+        },
+        "reason": {
+          "hi": "फ़ैक्टरी, अस्पताल और डिस्ट्रीब्यूटर रजिस्टर और सॉफ़्टवेयर में स्टॉक का हिसाब रखने वाले स्टोर कीपर रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Factories, hospitals and distributors hire store keepers to track stock in registers and software. You already have 1 of the 4 skills it needs. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "ecommerce_executive",
+        "title": {
+          "hi": "ई-कॉमर्स एग्ज़ीक्यूटिव (लिस्टिंग और ऑर्डर)",
+          "en": "E-commerce executive (listings & orders)"
+        },
+        "reason": {
+          "hi": "Amazon, Flipkart, Meesho पर बेचने वाले व्यापारी प्रोडक्ट लिस्ट करने और ऑर्डर संभालने के लिए स्टाफ़ रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Local sellers on Amazon, Flipkart and Meesho hire staff to list products, manage orders and returns. You already have 1 of the 4 skills it needs. Matches your interest in numbers and accounts."
+        },
+        "demand": {
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
+        },
+        "fit": "good"
+      },
+      {
+        "roleId": "data_entry_operator",
+        "title": {
+          "hi": "डाटा एंट्री ऑपरेटर",
           "en": "Data entry operator"
         },
         "reason": {
-          "hi": "कंप्यूटर में रिकॉर्ड चढ़ाने का काम। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
-          "en": "Types records into computer systems. You already have 1 of the 3 skills it needs. Matches your interest in numbers and accounts."
+          "hi": "शहर के लगभग हर ऑफ़िस, अस्पताल और दुकान को कंप्यूटर में सही-सही रिकॉर्ड चढ़ाने वाले लोग चाहिए। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "Almost every office, hospital and shop in the city needs people to type records into computers accurately. You already have 1 of the 4 skills it needs. Matches your interest in numbers and accounts."
         },
         "demand": {
-          "hi": "जयपुर: पिछले 60 दिनों में 120 नौकरियाँ",
-          "en": "Jaipur: 120 job posts in the last 60 days"
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
         },
         "fit": "good"
       },
       {
-        "roleId": "it_helpdesk",
+        "roleId": "accounts_assistant",
         "title": {
-          "hi": "आईटी हेल्पडेस्क एग्ज़ीक्यूटिव",
-          "en": "IT helpdesk executive"
+          "hi": "अकाउंट्स असिस्टेंट (टैली और GST)",
+          "en": "Accounts assistant (Tally & GST)"
         },
         "reason": {
-          "hi": "ऑफ़िस में कंप्यूटर की रोज़ की दिक्कतें ठीक करना। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं।",
-          "en": "Fixes everyday computer problems in offices. You already have 1 of the 3 skills it needs."
+          "hi": "CA फ़र्म, व्यापारी और छोटी फ़ैक्टरियाँ टैली और GST जानने वाले अकाउंटेंट रखते हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह हिसाब-किताब में आपकी रुचि से मेल खाता है।",
+          "en": "CA firms, traders and small factories hire accountants who know Tally and GST. You already have 1 of the 4 skills it needs. Matches your interest in numbers and accounts."
         },
         "demand": {
-          "hi": "जयपुर: पिछले 60 दिनों में 40 नौकरियाँ",
-          "en": "Jaipur: 40 job posts in the last 60 days"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "customer_support",
-        "title": {
-          "hi": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
-          "en": "Customer support executive"
-        },
-        "reason": {
-          "hi": "ग्राहकों के कॉल और चैट का जवाब देना। इसके लिए ज़रूरी 3 में से 1 हुनर आपके पास पहले से हैं।",
-          "en": "Answers customer calls and chats. You already have 1 of the 3 skills it needs."
-        },
-        "demand": {
-          "hi": "जयपुर: पिछले 60 दिनों में 80 नौकरियाँ",
-          "en": "Jaipur: 80 job posts in the last 60 days"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "field_sales",
-        "title": {
-          "hi": "फ़ील्ड सेल्स एग्ज़ीक्यूटिव",
-          "en": "Field sales executive"
-        },
-        "reason": {
-          "hi": "दुकानों और ग्राहकों के पास जाकर सामान बेचना। इसके लिए दोनों ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
-          "en": "Visits shops and customers to sell products. You will learn both skills it needs on this path."
-        },
-        "demand": {
-          "hi": "जयपुर: पिछले 60 दिनों में 30 नौकरियाँ",
-          "en": "Jaipur: 30 job posts in the last 60 days"
-        },
-        "fit": "good"
-      },
-      {
-        "roleId": "solar_technician",
-        "title": {
-          "hi": "सोलर टेक्नीशियन",
-          "en": "Solar technician"
-        },
-        "reason": {
-          "hi": "सोलर पैनल लगाना और ठीक करना। इसके लिए दोनों ज़रूरी हुनर आप इस रास्ते में सीखेंगे।",
-          "en": "Installs and repairs solar panels. You will learn both skills it needs on this path."
-        },
-        "demand": {
-          "hi": "जयपुर: पिछले 60 दिनों में 12 नौकरियाँ",
-          "en": "Jaipur: 12 job posts in the last 60 days"
+          "hi": "जयपुर: अभी नौकरियों का डेटा नहीं है",
+          "en": "Jaipur: no job data collected yet"
         },
         "fit": "good"
       }
     ],
-    "selectedRoleId": "accounts_assistant",
+    "selectedRoleId": "back_office_executive",
     "gap": {
       "have": [
         {
-          "id": "accounting_basics",
+          "id": "computer_basics",
           "name": {
-            "hi": "हिसाब-किताब की बुनियाद",
-            "en": "Accounting basics"
+            "hi": "कंप्यूटर चलाना (माउस, कीबोर्ड, फ़ाइलें)",
+            "en": "Using a computer (mouse, keyboard, files)"
           }
         },
         {
-          "id": "computer_basics",
+          "id": "internet_email",
           "name": {
-            "hi": "कंप्यूटर की बुनियादी जानकारी",
-            "en": "Computer basics"
+            "hi": "इंटरनेट और ईमेल",
+            "en": "Internet and email"
           }
         }
       ],
       "need": [
         {
-          "id": "tally_gst",
+          "id": "excel_basic",
           "name": {
-            "hi": "टैली और जीएसटी",
-            "en": "Tally and GST"
+            "hi": "बेसिक एक्सेल / स्प्रेडशीट",
+            "en": "Basic Excel / spreadsheets"
           }
         },
         {
-          "id": "excel_basic",
+          "id": "ms_word",
           "name": {
-            "hi": "बेसिक एक्सेल",
-            "en": "Basic Excel"
+            "hi": "MS Word (पत्र, डॉक्यूमेंट बनाना)",
+            "en": "MS Word (letters, documents)"
+          }
+        },
+        {
+          "id": "records_management",
+          "name": {
+            "hi": "फ़ाइलिंग और रिकॉर्ड रखना",
+            "en": "Filing and record keeping (paper and digital)"
+          }
+        },
+        {
+          "id": "english_basic",
+          "name": {
+            "hi": "थोड़ी अंग्रेज़ी (आसान अंग्रेज़ी पढ़ना-समझना)",
+            "en": "Basic English (read and understand simple English)"
+          }
+        },
+        {
+          "id": "english_writing",
+          "name": {
+            "hi": "अंग्रेज़ी में लिखना (ईमेल, मैसेज, रिपोर्ट)",
+            "en": "Writing English (emails, messages, reports)"
+          }
+        },
+        {
+          "id": "email_etiquette",
+          "name": {
+            "hi": "ऑफ़िस वाले ईमेल सही तरीके से लिखना",
+            "en": "Writing proper work emails"
           }
         }
       ]
@@ -158,82 +218,110 @@
     "steps": [
       {
         "course": {
-          "id": "excel_free_hi_phone",
+          "id": "bharatskills_copa_content",
           "title": {
-            "hi": "मोबाइल पर हिन्दी में एक्सेल",
-            "en": "Excel in Hindi (mobile)"
+            "hi": "COPA ट्रेड की ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)",
+            "en": "COPA trade e-books, videos and mock tests (free)"
           },
-          "provider": "Example Hindi",
-          "url": "https://example.org/excel-hi",
+          "provider": "Bharat Skills (DGT)",
+          "url": "https://bharatskills.gov.in/#bharatskills_copa_content",
           "costInr": 0,
-          "totalHours": 15,
-          "languages": [
-            "hi"
-          ],
-          "device": "phone",
-          "credential": {
-            "hi": "पूरा करने का सर्टिफ़िकेट",
-            "en": "Completion certificate"
-          },
-          "recognition": "completion",
-          "prerequisites": [],
-          "skills": [
-            "excel_basic"
-          ]
-        },
-        "weeks": 2,
-        "after": []
-      },
-      {
-        "course": {
-          "id": "tally_nsdc_paid",
-          "title": {
-            "hi": "टैली प्राइम और जीएसटी (NSDC)",
-            "en": "Tally Prime with GST (NSDC)"
-          },
-          "provider": "NSDC",
-          "url": "https://example.gov.in/tally-nsdc",
-          "costInr": 3000,
-          "totalHours": 60,
+          "totalHours": 100,
           "languages": [
             "hi",
             "en"
           ],
-          "device": "computer",
+          "device": "phone",
           "credential": {
-            "hi": "सरकारी सर्टिफ़िकेट",
-            "en": "Government certificate"
+            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
+            "en": "No certificate (learning only)"
           },
           "recognition": "government",
           "prerequisites": [],
           "skills": [
-            "tally_gst"
-          ],
-          "costNote": {
-            "hi": "परीक्षा फ़ीस शामिल",
-            "en": "Includes the exam fee"
-          },
-          "whyPaid": {
-            "hi": "इसकी फ़ीस ₹3,000 है, लेकिन इसका सरकारी मान्यता वाला सर्टिफ़िकेट मुफ़्त विकल्प (\"हिन्दी में टैली (मुफ़्त वीडियो)\") से ज़्यादा भरोसेमंद माना जाता है।",
-            "en": "Costs ₹3,000, but its government-recognised certificate is trusted more by employers than the free option (\"Tally in Hindi (free videos)\")."
-          },
-          "freeAlternativeId": "tally_free_yt"
+            "computer_basics",
+            "excel_basic",
+            "internet_email",
+            "ms_word"
+          ]
         },
-        "weeks": 5,
-        "after": [],
-        "freeAlternative": {
-          "id": "tally_free_yt",
+        "weeks": 8,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "british_council_learnenglish",
           "title": {
-            "hi": "हिन्दी में टैली (मुफ़्त वीडियो)",
-            "en": "Tally in Hindi (free videos)"
-          }
-        }
+            "hi": "LearnEnglish — मुफ़्त अंग्रेज़ी पाठ और अभ्यास",
+            "en": "LearnEnglish — free lessons and practice"
+          },
+          "provider": "British Council",
+          "url": "https://learnenglish.britishcouncil.org/",
+          "costInr": 0,
+          "totalHours": 40,
+          "languages": [
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
+            "en": "No certificate (learning only)"
+          },
+          "recognition": "completion",
+          "prerequisites": [],
+          "skills": [
+            "english_basic",
+            "english_writing",
+            "spoken_english"
+          ]
+        },
+        "weeks": 3,
+        "after": []
+      },
+      {
+        "course": {
+          "id": "sidh_office_administration",
+          "title": {
+            "hi": "ऑफ़िस एडमिनिस्ट्रेशन / ऑफ़िस असिस्टेंट शॉर्ट कोर्स",
+            "en": "Office administration / office assistant short course"
+          },
+          "provider": "Skill India Digital Hub",
+          "url": "https://www.skillindiadigital.gov.in/courses#sidh_office_administration",
+          "costInr": 0,
+          "totalHours": 30,
+          "languages": [
+            "hi",
+            "en"
+          ],
+          "device": "phone",
+          "credential": {
+            "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
+            "en": "Certificate of completion"
+          },
+          "recognition": "government",
+          "prerequisites": [],
+          "skills": [
+            "email_etiquette",
+            "office_admin",
+            "records_management"
+          ]
+        },
+        "weeks": 3,
+        "after": []
       }
     ],
-    "totalWeeks": 7,
-    "totalCostInr": 3000,
+    "totalWeeks": 14,
+    "totalCostInr": 0,
     "weeklyHours": 14,
     "notes": [
+      {
+        "hi": "जयपुर के लिए अभी नौकरियों का डेटा नहीं है, इसलिए नौकरियाँ सिर्फ़ आपके जवाबों के आधार पर दिखाई गई हैं।",
+        "en": "We don't have job-post data for Jaipur yet, so jobs are ranked on your answers only."
+      },
+      {
+        "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",
+        "en": "Every course on your path is free."
+      },
       {
         "hi": "जहाँ हो सका, हमने हिन्दी में पढ़ाए जाने वाले कोर्स चुने हैं।",
         "en": "Where possible, we picked courses taught in Hindi."

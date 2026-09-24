@@ -310,7 +310,7 @@ def _recog(c: CourseDef) -> int:
     return RECOGNITION_RANK.get(c.recognition or "completion", 3)
 
 
-def plan_path(snap: Snapshot, gap: list[str], held: set[str], a: Answers, cfg: RecConfig) -> Plan:
+def plan_path(snap: Snapshot, gap: list[str], held: set[str], a: Answers, cfg: RecConfig, role_field: str | None = None) -> Plan:
     weekly = cfg.weekly_hours.get(a.hours, 7)
     budget_left = cfg.budget_cap_inr.get(a.budget, 0)
     prefer_hi = a.english in ("low", "medium")
@@ -327,7 +327,9 @@ def plan_path(snap: Snapshot, gap: list[str], held: set[str], a: Answers, cfg: R
         return set(c.skills) & uncovered
 
     def key(c: CourseDef) -> tuple:
-        return (-len(new(c)), _recog(c), int(prefer_hi and "hi" not in c.languages), c.total_hours, c.cost_inr, c.id)
+        off_field = int(role_field is not None and role_field not in c.fields)
+        off_topic = sum(1 for s in c.skills if s not in gap_set and s not in held)
+        return (-len(new(c)), off_field, off_topic, _recog(c), int(prefer_hi and "hi" not in c.languages), c.total_hours, c.cost_inr, c.id)
 
     # 5a. greedy weighted set cover, free first
     while uncovered:
@@ -495,7 +497,7 @@ def evaluate_roles(snap: Snapshot, a: Answers, held: set[str], area: Area, cfg: 
             continue
         info = role_demand(snap, area, role.id, cfg)
         have, need = skill_gap(snap, role, info, held, cfg)
-        evals.append(RoleEval(role, fit, info, have, need, plan_path(snap, need, held, a, cfg)))
+        evals.append(RoleEval(role, fit, info, have, need, plan_path(snap, need, held, a, cfg, role.field)))
     max_w = max((e.info.weighted for e in evals), default=0.0)
     for e in evals:
         demand = 0.5 if not area.has_data else (math.log1p(e.info.weighted) / math.log1p(max_w) if max_w > 0 else 0.0)

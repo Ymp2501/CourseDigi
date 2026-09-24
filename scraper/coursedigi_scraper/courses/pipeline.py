@@ -105,7 +105,8 @@ def _collect_one(adapter: CourseAdapter, db: Database, run_id: str, limit: int |
     attempts = 0
     while queue:
         req = queue.popleft()
-        key = f"{req.url}|{sorted((req.params or {}).items())}"
+        # meta["key"] distinguishes POST requests to the same API endpoint (e.g. Firecrawl).
+        key = f"{req.url}|{sorted((req.params or {}).items())}|{req.meta.get('key', '')}"
         if key in seen:
             continue
         seen.add(key)
@@ -162,7 +163,9 @@ def _collect_one(adapter: CourseAdapter, db: Database, run_id: str, limit: int |
         if raw.status == 404:
             log.warning("not_found", extra={"source": adapter.name, "url": raw.url})
         try:
-            queue.extend(adapter.follow(raw, req))
+            # Depth-first: follow-ups (detail pages, scrapes) run right after their parent, so a
+            # block they reveal takes effect before further searches on the same site.
+            queue.extendleft(reversed(adapter.follow(raw, req)))
         except Exception as exc:  # noqa: BLE001
             log.warning("course_follow_failed", extra={"source": adapter.name, "url": raw.url, "error": repr(exc)})
         if limit and result.raw_new + result.raw_duplicate >= limit:
