@@ -63,6 +63,7 @@ class RoleDef:
     preferred_subjects: tuple[str, ...] = ()
     preferred_trades: tuple[str, ...] = ()
     min_training_hours: int | None = None
+    max_training_hours: int | None = None
 
 
 @dataclass(frozen=True)
@@ -85,6 +86,7 @@ class CourseDef:
     why_paid: Bi | None = None
     level: int = 1
     mode: str | None = None  # online | in_person | blended ; None = online
+    schedule_hours_per_week: float | None = None  # centre timetable (in_person / blended)
 
     @property
     def in_person(self) -> bool:
@@ -175,6 +177,7 @@ def load_snapshot(session: Session) -> Snapshot:
             interests=tuple(r.interests or ()), required_skills=tuple(rs[r.id]["required"]),
             nice_skills=tuple(rs[r.id]["nice"]), sort_order=r.sort_order,
             preferred_subjects=tuple(r.preferred_subjects or ()), min_training_hours=r.min_training_hours,
+            max_training_hours=r.max_training_hours,
             preferred_trades=tuple(r.preferred_trades or ()),
         )
 
@@ -203,6 +206,7 @@ def load_snapshot(session: Session) -> Snapshot:
             why_paid=Bi.of(c.why_paid_en, c.why_paid_hi) if (c.why_paid_en or c.why_paid_hi) else None,
             level=c.level,
             mode=c.mode,
+            schedule_hours_per_week=c.schedule_hours_per_week,
         )
 
     cities = {

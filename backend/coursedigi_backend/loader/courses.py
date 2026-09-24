@@ -88,6 +88,9 @@ def parse_course(raw: Any, default_source: str) -> ParsedCourse:
     if device is not None and device not in DEVICES:
         warnings.append(f"unknown device {device!r} -> null")
         device = None
+    sched = opt_float(raw.get("schedule_hours_per_week"), "schedule_hours_per_week")
+    if sched is not None and not 0 < sched <= 60:
+        raise RowError(f"schedule_hours_per_week must be in (0, 60], got {sched}")
     mode = raw.get("mode")
     if mode is not None and mode not in MODES:
         warnings.append(f"unknown mode {mode!r} -> null (treated as online)")
@@ -126,6 +129,7 @@ def parse_course(raw: Any, default_source: str) -> ParsedCourse:
         languages=languages,
         device=device,
         mode=mode,
+        schedule_hours_per_week=sched,
         credential_en=cr_en, credential_hi=cr_hi,
         recognition=recognition,
         free_alternative_id=None,  # set after reference validation

@@ -202,6 +202,11 @@ def load_roles(session: Session, path: Path) -> LoadReport:
             mth = raw.get("min_training_hours")
             if mth is not None and (isinstance(mth, bool) or not isinstance(mth, (int, float)) or mth < 0):
                 raise RowError(f"min_training_hours must be a non-negative number, got {mth!r}")
+            xth = raw.get("max_training_hours")
+            if xth is not None and (isinstance(xth, bool) or not isinstance(xth, (int, float)) or xth <= 0):
+                raise RowError(f"max_training_hours must be a positive number, got {xth!r}")
+            if mth is not None and xth is not None and mth > xth:
+                raise RowError(f"min_training_hours {mth} > max_training_hours {xth}")
             tq = _known(report, where, "requires_teaching_qual", str_list(raw.get("requires_teaching_qual"), "requires_teaching_qual"), TEACHING_QUALS)
             interests = _known(report, where, "interests", str_list(raw.get("interests"), "interests"), INTERESTS)
             required = _known(report, where, "required_skills", str_list(raw.get("required_skills"), "required_skills"), known_skills)
@@ -222,7 +227,8 @@ def load_roles(session: Session, path: Path) -> LoadReport:
                 min_qualification=minq, accepted_subjects=subjects,
                 preferred_subjects=(preferred or None) if "preferred_subjects" in raw else None,
                 preferred_trades=trades or None,
-                min_training_hours=int(mth) if mth is not None else None, requires_teaching_qual=tq, english_min=eng,
+                min_training_hours=int(mth) if mth is not None else None,
+                max_training_hours=int(xth) if xth is not None else None, requires_teaching_qual=tq, english_min=eng,
                 device_min=dev, interests=interests, salary_min_inr=sal_min, salary_max_inr=sal_max, sort_order=i, active=True,
             )
         )
