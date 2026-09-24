@@ -60,7 +60,11 @@ def collect(
         else:
             if adapter_cls.tos_restricted:
                 log.warning("tos_restricted_source_enabled", extra={"source": name})
-            _collect_one(adapter_cls(cfg, src_cfg, fetcher), db, run_id, city, limit, result, fetcher.dry_run)
+            adapter = adapter_cls(cfg, src_cfg, fetcher)
+            _collect_one(adapter, db, run_id, city, limit, result, fetcher.dry_run)
+            summary = adapter.run_summary() if hasattr(adapter, "run_summary") else None
+            if summary:  # e.g. Firecrawl calls / credits used / stop reason
+                result.message = f"{result.message}; {summary}" if result.message else summary
         db.log_run(run_id, name, started, utcnow(), result.status, result.requests, result.raw_new,
                    result.raw_duplicate, result.message)
         log.info("source_done", extra={"run_id": run_id, "source": name, "status": result.status,
@@ -130,9 +134,13 @@ def _collect_one(adapter, db: Database, run_id: str, city: str | None, limit: in
 def filter_reason(p: JobPosting, cfg: AppConfig) -> str | None:
     """Why a posting is out of scope (None = keep)."""
     f = cfg.filters
+    src = cfg.sources.get(p.source)
+    # A source may relax the role-family filter (e.g. firecrawl_jobs covers every roles.yaml role;
+    # postings without a taxonomy role are then skipped by the demand export instead).
+    require_family = src.get("require_role_family", f.require_role_family) if src else f.require_role_family
     if f.require_target_city and p.city is None and not (f.include_remote and p.remote_flag):
         return "not_target_city"
-    if f.require_role_family and p.role_family_guess is None:
+    if require_family and p.role_family_guess is None:
         return "no_role_family"
     if p.experience_min is not None and p.experience_min > f.max_experience_years:
         return "too_experienced"

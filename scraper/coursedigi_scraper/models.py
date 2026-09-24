@@ -74,6 +74,8 @@ class JobPosting(BaseModel):
     role_family_guess: str | None = None
     raw_id: str
     raw_hash: str
+    #: JSON list of skill tags shown on the posting (only some sources, e.g. firecrawl_jobs); tagged by `tag`.
+    skills_listed: str | None = None
 
     @staticmethod
     def make_id(source: str, source_job_id: str | None, source_url: str | None, title: str = "") -> str:

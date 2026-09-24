@@ -66,7 +66,8 @@ CREATE TABLE IF NOT EXISTS postings (
     language_detected  VARCHAR,              -- en | hi | mixed
     role_family_guess  VARCHAR,
     raw_id             VARCHAR,
-    raw_hash           VARCHAR
+    raw_hash           VARCHAR,
+    skills_listed      VARCHAR               -- JSON list of skill tags shown on the posting (firecrawl_jobs)
 );
 
 CREATE TABLE IF NOT EXISTS source_runs (
@@ -156,6 +157,8 @@ class Database:
         self.path = path
         self.con = duckdb.connect(path)
         self.con.execute(SCHEMA)
+        # Migrations for databases created by older versions.
+        self.con.execute("ALTER TABLE postings ADD COLUMN IF NOT EXISTS skills_listed VARCHAR")
 
     def close(self) -> None:
         self.con.close()

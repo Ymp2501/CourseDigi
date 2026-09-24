@@ -7,6 +7,7 @@ from __future__ import annotations
 from .apna import ApnaAdapter
 from .ashby import AshbyAdapter
 from .base import PostingFields, SourceAdapter, looks_blocked
+from .firecrawl_jobs import FirecrawlJobsAdapter
 from .greenhouse import GreenhouseAdapter
 from .indeed import IndeedAdapter
 from .lever import LeverAdapter
@@ -21,6 +22,8 @@ REGISTRY: dict[str, type[SourceAdapter]] = {
         GreenhouseAdapter, LeverAdapter, AshbyAdapter, NcsAdapter, SchemaOrgAdapter,
         # Opt-in only (ToS restricted):
         NaukriAdapter, IndeedAdapter, ShineAdapter, ApnaAdapter,
+        # Opt-in only (paid API + job boards' ToS):
+        FirecrawlJobsAdapter,
     )
 }
 

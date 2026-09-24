@@ -51,6 +51,7 @@ Logs are JSON lines on stderr. Command results are printed to stdout.
 | `coursedigi-scraper stats` | Counts by source, city, role family and language, field coverage, duplicate rate, and the status of each source in the last run. |
 | `coursedigi-scraper export` | Writes canonical postings to `data/exports/postings.csv` and `.parquet`, **and** the CONTRACT.md files `exports/skill_demand.csv`, `exports/role_demand.csv`, `exports/courses.jsonl` (`--no-contract` to skip them). |
 | `coursedigi-scraper import-raw` | Stores a saved response file as a raw response, for offline work. |
+| `coursedigi-scraper import-firecrawl-seed [DIR]` | Stores Firecrawl / web-search job seed files (default `seed/firecrawl_jobs/`) as raw responses of source `firecrawl_jobs`. Idempotent. See "Firecrawl job collection". |
 | `coursedigi-scraper tag` | Tags postings and courses with skill ids and assigns a role to each posting. Rebuilds the tag tables, so it is safe to re-run. |
 | `coursedigi-scraper courses sources` | Lists course adapters, enabled/opt-in status, missing credentials, and how fragile each one is. |
 | `coursedigi-scraper courses collect` | Fetches enabled course sources into `course_raw_responses` (`--source`, `--limit`, `--dry-run`). |
@@ -108,6 +109,109 @@ coursedigi-scraper import-raw -s greenhouse -f tests/fixtures/greenhouse_board.j
     --url "https://boards-api.greenhouse.io/v1/boards/phonepe/jobs?content=true"
 coursedigi-scraper parse && coursedigi-scraper stats
 ```
+
+## Firecrawl job collection (paid API, disabled by default)
+
+Job boards are where Tier-2 entry-level jobs are actually posted, so there are two ways to get
+Firecrawl-extracted postings into the pipeline as source **`firecrawl_jobs`**. Both end in the
+normal `parse → dedupe → tag → export` flow and produce `exports/skill_demand.csv` and
+`exports/role_demand.csv` (CONTRACT §4). **Read the ToS caveats in DATA_NOTES.md first.**
+
+### 1. Import seed files (no API key needed here)
+
+```bash
+coursedigi-scraper import-firecrawl-seed                 # default dir: seed/firecrawl_jobs/ (next to config.yaml)
+coursedigi-scraper import-firecrawl-seed path/to/dir     # or another directory (searched recursively for *.json)
+coursedigi-scraper parse && coursedigi-scraper tag && coursedigi-scraper export
+```
+
+One JSON file per tool call:
+
+```json
+{"format": "coursedigi.firecrawl_jobs.v1", "tool": "firecrawl_scrape" | "firecrawl_search" | "parallel_web_search",
+ "fetched_at": "ISO8601", "city": "jaipur" | "lucknow", "role_hint": "<role id or null>", "query": "... | null",
+ "page_url": "... | null", "request": {...}, "response": {...tool JSON...}, "checks": "..."}
+```
+
+* Each valid file becomes **one** raw response (raw-first). E-mails and phone numbers are removed from every
+  text value first (URL fields untouched). The body is serialised with sorted keys, so the content hash is
+  stable and re-importing, or importing a renamed copy, stores nothing new.
+  `url` = `page_url` for scrapes, else `seed://<tool>?q=<query>`; `fetched_at` = the file's timestamp.
+* Files with bad JSON, a wrong `format`/`tool` or no `response` are skipped and listed in the output.
+* `firecrawl_scrape`: postings come from `response.json.postings` (also accepted: `response.data.json.postings`,
+  `response.postings`). A `metadata.statusCode` other than 200, or an `{"error": ...}` response, gives no postings.
+* `firecrawl_search` / `parallel_web_search`: hits come from `response.web[]`, `response.data.web[]` or `response.results[]`
+  (title / url / description or excerpts). A hit becomes a **weak** posting only if it looks like ONE job ad: its URL
+  matches the board's job-ad pattern (`/job-listings-`, `/viewjob`, `/job/` ...), or the title reads
+  "<title> - <company>" / "<title> at <company>". Listing-style titles ("250+ Telecaller Vacancies in Lucknow") are
+  always ignored. Turn this off with `sources.firecrawl_jobs.parse_search_hits: false`.
+
+Posting mapping (same rules as every other source, via `make_posting`):
+
+| card field | posting |
+|---|---|
+| `title`, `company` | `title_raw`, `company` (Devanagari kept) |
+| `location` | `location_raw` and city/locality. **A card with no location gets the file's city.** A location that names no target city (e.g. "Prayagraj") gives no city, so the posting is dropped as `not_target_city`. `page_city_for_unmatched_location: true` changes this (risky) |
+| `salary_text`, `experience_text`, `education_text` | parsed with `parsing.py` ("₹12,000 - 15,000 a month" → 12000–15000/month, "Fresher" → 0–0, "0-1 Yrs" → 0–1). Nothing is guessed, and "Not disclosed" stays unparsed |
+| `snippet` + `skills_listed` | `description_text` = snippet + `"Skills: a, b, c"` |
+| `skills_listed` | also kept as a JSON list in `postings.skills_listed`, and tagged separately (below) |
+| `posted_text` | `posted_at` ("2 days ago", relative to `fetched_at`) |
+| `job_url` | `source_url` (resolved against `page_url`). If it is missing, equals the page URL, or repeats within the page, `source_url` = `page_url#<index>` |
+| id | `source_job_id` = `<domain>:<job_url>`, or `h:` + hash(title, company, city) when there is no per-job URL, so ids stay stable across re-imports |
+
+`firecrawl_jobs` sets `require_role_family: false` (a per-source override of `filters.require_role_family`), so
+postings for **any** roles.yaml role (electrician, delivery, sales ...) are kept, not only the four
+config role families. The seniority/experience/city filters still apply. Postings that `tag` cannot give a roles.yaml
+role are left out of the demand export.
+
+**Tagging `skills_listed`.** The skill tags on a card are the best signal. `tag` runs each listed tag through the
+same keyword matcher, and a hit gets `tagging.listed_skill_confidence` (0.95). The higher of this and the
+title/description confidence is kept.
+
+### 2. Live collection with the adapter
+
+`sources.firecrawl_jobs` (in `config.yaml`) is **disabled** and ToS-restricted. `collect --source firecrawl_jobs` refuses
+to run until `enabled: true` is set. Listing pages come first:
+
+1. for each keyword × city × domain (naukri.com, in.indeed.com, apna.co, workindia.in, shine.com, timesjobs.com,
+   foundit.in, internshala.com, ncs.gov.in): `POST /v2/search {"query": "site:<domain> <keyword> jobs in <city>",
+   "limit": 10, "sources": ["web"]}`;
+2. up to `scrape_per_search` (2) on-domain result URLs that match the domain's **listing** pattern (`url_pattern`)
+   and that the target's robots.txt allows: `POST /v2/scrape` with a JSON schema for `postings[]` {title, company,
+   location, experience_text, salary_text, education_text, skills_listed[], employment_type, posted_text, job_url,
+   snippet}, `proxy: "basic"`, `redactPII: true`, `location: {"country": "IN"}`, `onlyMainContent`, `blockAds`,
+   `maxAge` (2 days).
+
+Keywords: `keywords` if set (default: 6 entry-level terms). Otherwise `keywords_from: role_families` uses the
+role-family search queries, and failing that the first English `job_keywords` entry of each roles.yaml role is used
+(optionally only the ids in `roles`). The list is capped by `max_keywords` (6).
+
+**Credits and cost.** Search costs credits. A JSON-mode scrape costs several (the collector's seed scrapes report
+`creditsUsed` ≈ 9 per listing page). The defaults are 6 keywords × 2 cities × 9 domains = 108 searches, plus scrapes.
+Two caps stop the run: the global `max_requests` (**220** calls) and `max_scrapes_per_domain` (**35**). So one full
+run can cost roughly 1,000–1,500 credits. Start with `--dry-run`, then a small `--limit`:
+
+```bash
+export FIRECRAWL_API_KEY=fc-...        # without it: zero requests
+coursedigi-scraper collect --source firecrawl_jobs --dry-run
+coursedigi-scraper collect --source firecrawl_jobs --city Jaipur --limit 5
+coursedigi-scraper parse --source firecrawl_jobs && coursedigi-scraper tag && coursedigi-scraper export
+```
+
+The course adapter's safety machinery is reused (`assert_safe_job_body` wraps `assert_safe_body`):
+* whitelisted body keys only;
+* proxy always `basic`;
+* no actions/profile/headers/cookies/mobile;
+* `redactPII` must be `true`;
+* `location` may only be `{"country": "IN"}`;
+* only search + single scrape, with no crawl/map/extract/batch/agent;
+* the target robots.txt is checked;
+* calls are paced ≥ 1 s apart and never retried;
+* a domain is dropped on its first blocked/captcha/401/403/429 scrape;
+* the whole source stops on an API 401/402/403/429.
+
+Each call and its `creditsUsed` are logged (`firecrawl_jobs_call`). The `collect` summary line shows the totals.
+Responses are PII-scrubbed before storage.
 
 ## Courses
 
@@ -322,11 +426,11 @@ provenance columns: `source_course_id`, `raw_id`, `first_seen_at`, `search_term`
 | `cities[]` | `name`, `state`, `aliases` (Latin and Devanagari spellings) |
 | `role_families.<name>.keywords` | Matched against job titles (word boundaries for Latin script) |
 | `role_families.<name>.search_queries` | Search terms that query-based sources type into the site's search |
-| `filters.*` | `max_experience_years`, `require_target_city`, `include_remote`, `require_role_family`, `exclude_title_keywords` |
+| `filters.*` | `max_experience_years`, `require_target_city`, `include_remote`, `require_role_family`, `exclude_title_keywords`. A source may override `require_role_family` in its own block (`firecrawl_jobs` does) |
 | `dedupe.similarity_threshold`, `dedupe.shingle_size` | Near-duplicate settings |
 | `sources.<name>.enabled` | On/off switch. Other keys are specific to each source (see below) |
 
-| `contract_export_dir` | Where `export` writes the CONTRACT.md files (default `exports`) |
+| `contract_export_dir` | Where `export` writes the CONTRACT.md files (default `exports`, **relative to the config file's directory**, i.e. `scraper/exports/`, which is where the backend loader looks by default: `backend/coursedigi_backend/config.py` → `REPO_ROOT/scraper/exports`, override with `COURSEDIGI_EXPORTS_DIR`) |
 | `taxonomy_dir`, `reference_dir` | `shared/taxonomy` and `shared/reference`, relative to the config file (read only) |
 | `courses.search_terms` | Search terms for query-based course sources |
 | `courses.recognition_by_provider`, `default_recognition` | Provider/source substring → recognition |
@@ -444,6 +548,25 @@ parse → courses parse → tag → export) that checks every export against CON
 taxonomy and cities in `tests/fixtures/taxonomy/` and `tests/fixtures/reference/`, never the
 real `shared/` files.
 
+`test_firecrawl_jobs.py` uses hand-made seed files in `tests/fixtures/firecrawl_jobs/`: a scrape with Hindi
+cards, a search, a malformed file and a wrong-format file. It checks:
+* the importer: idempotency, renamed copies, and malformed files reported;
+* parsing: salary/experience, Devanagari, job-URL identity, city fallback, weak search hits;
+* that no e-mail or phone survives in postings or stored raws;
+* `skills_listed` tagging;
+* the demand CSV numbers;
+* a CLI import → parse → tag → export run.
+
+Its adapter tests use `httpx.MockTransport`. They cover:
+* disabled by default;
+* no key → no requests;
+* forbidden options refused, and `redactPII`/`location`/`proxy` always set;
+* global and per-domain caps;
+* target block drops the domain;
+* API 401/402/403/429 stops the source;
+* target robots.txt;
+* dry run.
+
 ## Layout
 
 ```
@@ -459,10 +582,13 @@ coursedigi_scraper/
   db.py           DuckDB schema and queries
   logging_setup.py JSON logging
   sources/        one module per source + base interface + registry
+                  (firecrawl_jobs.py = paid-API job-board listings, opt-in)
+  firecrawl_seed.py  import-firecrawl-seed (coursedigi.firecrawl_jobs.v1 files -> raw_responses)
   courses/        course sources: models, base interface, normalise, extract (JSON-LD /
                   embedded JSON / CSS cards), microsoft_learn, india_portals, industry_portals,
                   coursera / edx / udemy (opt-in), firecrawl (paid API), registry, pipeline
   tagging.py      skill tagger + role assignment
   contract_exports.py  skill_demand.csv / role_demand.csv / courses.jsonl
-tests/            pytest suite and fixtures (fixtures/courses, fixtures/taxonomy, fixtures/reference)
+seed/firecrawl_jobs/  seed files for import-firecrawl-seed (filled by a separate collector)
+tests/            pytest suite and fixtures (fixtures/courses, fixtures/taxonomy, fixtures/reference, fixtures/firecrawl_jobs)
 ```

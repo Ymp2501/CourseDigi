@@ -92,6 +92,7 @@ class TaggingConfig(BaseModel):
     description_confidence: float = 0.6    # ... only in the description (one keyword)
     description_bonus_per_extra_keyword: float = 0.1
     description_confidence_max: float = 0.9
+    listed_skill_confidence: float = 0.95  # skill tag listed on the posting card (postings.skills_listed)
     min_confidence: float = 0.5            # skills below this are not exported
     #: Fallback when no roles.yaml job_keywords match: existing role family -> role id, or a
     #: list of candidate ids (the first one present in roles.yaml is used). Unknown ids are

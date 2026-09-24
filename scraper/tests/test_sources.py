@@ -10,13 +10,14 @@ def by_title(postings):
 
 
 def test_registry_has_all_sources():
-    assert set(REGISTRY) == {"greenhouse", "lever", "ashby", "ncs", "schema_org", "naukri", "indeed", "shine", "apna"}
-    assert all(REGISTRY[n].tos_restricted for n in ("naukri", "indeed", "shine", "apna"))
+    assert set(REGISTRY) == {"greenhouse", "lever", "ashby", "ncs", "schema_org", "naukri", "indeed", "shine", "apna",
+                             "firecrawl_jobs"}
+    assert all(REGISTRY[n].tos_restricted for n in ("naukri", "indeed", "shine", "apna", "firecrawl_jobs"))
     assert not any(REGISTRY[n].tos_restricted for n in ("greenhouse", "lever", "ashby", "ncs", "schema_org"))
 
 
 def test_disabled_by_default_in_config(cfg):
-    for name in ("naukri", "indeed", "shine", "apna"):
+    for name in ("naukri", "indeed", "shine", "apna", "firecrawl_jobs"):
         assert cfg.sources[name].enabled is False
 
 

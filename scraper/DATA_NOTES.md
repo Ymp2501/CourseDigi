@@ -31,6 +31,7 @@ skipped.
 | **Indeed** | adapter written, `enabled: false` | Its ToS forbid scraping, and its robots.txt restricts many search paths (with `respect_robots: true` it may be refused anyway) |
 | **Shine** | adapter written, `enabled: false` | Its ToS restrict automated collection. It parses Next.js `__NEXT_DATA__`, and the field names are best guesses |
 | **Apna** | adapter written, `enabled: false` | Its ToS restrict automated access. It parses `__NEXT_DATA__`, and the field names are best guesses |
+| **Firecrawl job listings** (`firecrawl_jobs`) | adapter written, `enabled: false`; seed import available | Paid API, and the target job boards' ToS restrict automated collection. See "Firecrawl job data" below |
 | **LinkedIn** | **not built at all** | Its ToS explicitly ban scraping, LinkedIn has gone to court against scrapers, and it needs a login |
 
 The four opt-in adapters carry a ToS warning in their module docstring and in `config.yaml`.
@@ -227,3 +228,63 @@ or lead to legal action."* Leave these sources off unless you have permission.
   In the sandbox, the target sites' robots.txt is also unreachable, and by the existing rule
   (unreachable = disallow) every scrape would be skipped. On a normal network, the first run should
   be `--dry-run`, then `--limit 5`.
+
+# Firecrawl job data (`source = firecrawl_jobs`)
+
+## Where it comes from
+
+* **Seed files** (`seed/firecrawl_jobs/`, imported with `import-firecrawl-seed`). A separate collector writes one
+  file per tool call: Firecrawl scrapes of job-board **listing pages** (JSON extraction of the posting cards),
+  Firecrawl searches, and Parallel web searches. Snapshot on 2026-09-24, while the collector was still running:
+  * 11 files (9 scrapes, 1 Firecrawl search, 1 Parallel search);
+  * 108 cards parsed and 100 kept (7 in another city, 1 senior title);
+  * 98 left after dedupe, of which 79 have a roles.yaml role and are counted in the demand CSVs.
+  One Indeed scrape failed (`error`: all engines failed), so it gave 0 postings. The Firecrawl search returned
+  only listing pages, so it also gave 0 postings.
+* **The live adapter** (`sources.firecrawl_jobs`, disabled). It covers naukri.com, in.indeed.com, apna.co,
+  workindia.in, shine.com, timesjobs.com, foundit.in, internshala.com and ncs.gov.in, with listing pages first
+  (see README).
+
+## Legal / ToS
+
+These job boards' Terms of Service restrict or prohibit automated collection. Having Firecrawl (a third party)
+fetch the page does **not** change that, and Firecrawl's own terms also apply. Using this data, and
+enabling the adapter, is **the project owner's choice and responsibility**. Keep volumes small (the caps
+default to 220 calls and 35 scrapes per domain per run). Use the data only in aggregate (skill/role demand
+counts). Do not republish individual postings.
+
+The adapter never uses stealth proxies, browser actions, logins or cookies. It checks the target's robots.txt
+and stops a domain on the first block.
+
+## PII
+
+Scrape requests always send `redactPII: true`. On top of that, e-mail addresses and Indian phone numbers
+(mobiles, `+91`/STD landlines, 1800 numbers) are replaced with `[redacted]`:
+* in every text value of a response before it is stored (URL-valued fields are left alone, so job ids survive);
+* again in every posting field at parse time.
+
+The tests assert that no e-mail/phone pattern ends up in postings or stored raws. Names of recruiters can
+still appear in free text if a card shows them. The seed files on disk are stored as the collector wrote them.
+
+## Bias: a sample, not a census
+
+* **Listing pages favour what boards show first**: promoted/featured ads, recently refreshed posts, and big
+  recruiters and consultancies that post many similar ads. One listing page shows about 10–25 cards, so counts reflect
+  the board's ranking, not the market. In the 2026-09-24 snapshot, 25 of 79 counted postings are Lucknow telecaller
+  ads, because that is what was scraped, not because telecalling dominates Lucknow.
+* **The keyword × city choice decides the role mix.** `role_demand.csv` from this source tells you what was looked
+  for as much as what exists. Compare roles only within the same collection plan.
+* **Online boards under-represent informal and trade jobs** (electricians, helpers, tailors, shop staff hired
+  via WhatsApp, word of mouth, local agents). They over-represent BPO/telecalling, sales and office work.
+* **Weak search hits** (search results accepted as single job ads) have only a title, maybe a company and a
+  snippet: no salary, often no experience. The title heuristics can mislabel an aggregator page. Their share is
+  small, and `parse_search_hits: false` drops them.
+* **LLM extraction.** Card fields come from Firecrawl's LLM. It can merge or mis-split cards, or put a
+  skill into the wrong field. Salary and experience are parsed only from the copied text, never guessed.
+  `skills_listed` sometimes holds non-skills ("Part Time", "BCom", "Remote"). The tagger ignores anything
+  that is not a taxonomy keyword.
+* **Locations.** A card whose location names another city (Prayagraj ads on a Lucknow page) is dropped. A card with
+  no location is assigned the page's city.
+* **Duplicates.** The same ad often appears on several boards or pages. `dedupe` links near-duplicates with the same
+  description, but cross-board reposts with different snippets can survive, which inflates counts slightly.
+

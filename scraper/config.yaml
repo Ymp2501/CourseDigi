@@ -3,7 +3,8 @@
 
 db_path: data/coursedigi.duckdb
 export_dir: data/exports
-# CONTRACT.md exports (skill_demand.csv, role_demand.csv, courses.jsonl). Relative to the CWD.
+# CONTRACT.md exports (skill_demand.csv, role_demand.csv, courses.jsonl). Relative to THIS file's
+# directory, i.e. scraper/exports/ - where the backend loader looks by default.
 contract_export_dir: exports
 # shared/ inputs (read only). Relative to THIS file's directory.
 taxonomy_dir: ../shared/taxonomy
@@ -134,6 +135,48 @@ sources:
   apna:
     enabled: false
     max_pages: 2
+
+  # ------------------------------ DISABLED: Firecrawl job collection (PAID API + ToS risk) ----
+  # !!! TERMS-OF-SERVICE WARNING !!! The job boards below restrict automated collection in their
+  # Terms of Service. A third party (Firecrawl) fetching the pages for you does NOT change that.
+  # Enabling this is YOUR choice and responsibility - keep volumes small. See DATA_NOTES.md.
+  # Needs FIRECRAWL_API_KEY; without it ZERO requests are made. Every call costs Firecrawl
+  # credits (JSON-mode scrapes cost several each); worst case per run ~= max_requests calls.
+  # Flow: search "site:<domain> <keyword> jobs in <city>" -> scrape up to scrape_per_search
+  # LISTING pages (JSON schema -> postings[]). Always proxy "basic", redactPII true,
+  # location {country: IN}; target robots.txt checked; a domain is dropped on its first
+  # blocked/captcha result; the whole source stops on API 401/402/403/429.
+  # Offline alternative: `coursedigi-scraper import-firecrawl-seed` (seed/firecrawl_jobs/).
+  firecrawl_jobs:
+    enabled: false
+    max_requests: 220             # global cap on Firecrawl API calls per run (search + scrape)
+    max_scrapes_per_domain: 35    # hard cap on listing-page scrapes per domain per run
+    scrape_per_search: 2          # listing pages scraped per (keyword, city, domain) search
+    search_limit: 10              # results requested per search
+    min_delay_seconds: 1.0        # pacing of calls to api.firecrawl.dev (never below 1 s)
+    max_delay_seconds: 2.0
+    max_age_ms: 172800000         # accept Firecrawl-cached pages up to 2 days old (cheaper, gentler)
+    timeout_ms: 45000
+    check_target_robots: true     # skip listing pages the TARGET's robots.txt disallows
+    # Keywords: `keywords` if set; else `keywords_from: role_families` (their search_queries);
+    # else the first English job_keywords entry of each roles.yaml role (optionally only `roles`).
+    max_keywords: 6               # 6 keywords x 2 cities x 9 domains = 108 searches (+ scrapes, capped at 220)
+    keywords: ["data entry", "telecaller", "customer care", "it support", "retail sales", "accountant"]
+    # roles: [data_entry_operator, telecaller]
+    require_role_family: false    # keep postings of ANY roles.yaml role (the demand export needs a taxonomy role)
+    parse_search_hits: true       # search hits that look like ONE job ad become weak postings
+    page_city_for_unmatched_location: false  # true = card location w/o a target city falls back to the page's city
+    domains:
+      - naukri.com
+      - in.indeed.com
+      - apna.co
+      - workindia.in
+      - shine.com
+      - timesjobs.com
+      - foundit.in
+      - internshala.com
+      - ncs.gov.in
+      # - {domain: example.in, url_pattern: "/jobs-in-"}   # url_pattern = which result URLs are LISTING pages
 
 # =====================================================================================
 # COURSES  (`coursedigi-scraper courses collect|parse|stats|export`)
@@ -309,6 +352,7 @@ tagging:
   description_confidence: 0.6
   description_bonus_per_extra_keyword: 0.1
   description_confidence_max: 0.9
+  listed_skill_confidence: 0.95   # skill tag listed on a posting card (firecrawl_jobs skills_listed)
   min_confidence: 0.5
   # Fallback role when no roles.yaml job_keywords match: role family -> candidate role ids
   # (first id present in roles.yaml wins). Update once shared/taxonomy/roles.yaml is final.

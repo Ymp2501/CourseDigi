@@ -15,6 +15,9 @@ Skill confidence (per item, 0..1)
   * keyword in the TITLE                     -> tagging.title_confidence (1.0)
   * only in the description, n distinct keywords -> description_confidence (0.6)
     + description_bonus_per_extra_keyword (0.1) * (n - 1), capped at description_confidence_max (0.9)
+  * skill tags LISTED on the posting (`postings.skills_listed`, e.g. Firecrawl job cards) are the
+    strongest signal: each tag is run through the same matcher and a hit gets
+    tagging.listed_skill_confidence (0.95); the higher of this and the text confidence is kept.
 Role assignment (postings)
   1. roles with >= 1 `job_keywords` match in the TITLE: most distinct keywords, then the
      longest matched keyword, then more description matches, then roles.yaml order;
@@ -25,6 +28,7 @@ Role assignment (postings)
 """
 from __future__ import annotations
 
+import json
 import re
 import unicodedata
 from dataclasses import dataclass, field
@@ -176,6 +180,18 @@ class Tagger:
                 out[s.id] = round(min(conf, self.t.description_confidence_max), 3)
         return out
 
+    def tag_listed(self, listed: Iterable[str]) -> dict[str, float]:
+        """skill_id -> listed_skill_confidence for skills matched by any listed skill tag."""
+        out: dict[str, float] = {}
+        for tag in listed:
+            nt = normalise_for_match(str(tag))
+            if not nt:
+                continue
+            for s in self.tax.skills:
+                if s.matcher.matches(nt):
+                    out[s.id] = round(self.t.listed_skill_confidence, 3)
+        return out
+
     def assign_role(self, title: str | None, description: str | None = None,
                     role_family_guess: str | None = None) -> RoleMatch | None:
         nt, nd = normalise_for_match(title or ""), normalise_for_match(description or "")
@@ -221,6 +237,16 @@ class TagSummary:
     course_skill_rows: int = 0
 
 
+def _listed(value: str | None) -> list[str]:
+    if not value:
+        return []
+    try:
+        v = json.loads(value)
+    except ValueError:
+        return []
+    return [str(x) for x in v if isinstance(x, str)] if isinstance(v, list) else []
+
+
 def _replace(db: Database, table: str, columns: list[list]) -> None:
     """Replace the whole table with the given column lists (fast bulk insert via UNNEST)."""
     db.con.execute(f"DELETE FROM {table}")
@@ -235,10 +261,13 @@ def run_tagging(cfg: AppConfig, db: Database, taxonomy: Taxonomy) -> TagSummary:
     s = TagSummary()
     ps: list[list] = [[], [], []]
     pr: list[list] = [[], [], [], []]
-    rows = db.con.execute("SELECT id, title_raw, description_text, role_family_guess FROM postings ORDER BY id").fetchall()
-    for pid, title, desc, fam in rows:
+    rows = db.con.execute(
+        "SELECT id, title_raw, description_text, role_family_guess, skills_listed FROM postings ORDER BY id").fetchall()
+    for pid, title, desc, fam, listed in rows:
         s.postings += 1
         tags = tagger.tag(title, desc)
+        for sid, conf in tagger.tag_listed(_listed(listed)).items():
+            tags[sid] = max(conf, tags.get(sid, 0.0))
         if tags:
             s.postings_with_skills += 1
         for sid, conf in sorted(tags.items()):

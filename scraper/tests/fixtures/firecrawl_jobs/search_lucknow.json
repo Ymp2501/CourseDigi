@@ -1,0 +1,16 @@
+{"format": "coursedigi.firecrawl_jobs.v1", "tool": "firecrawl_search",
+ "fetched_at": "2026-09-23T11:00:00+05:30", "city": "lucknow", "role_hint": null,
+ "query": "site:naukri.com telecaller jobs in Lucknow", "page_url": null,
+ "request": {"query": "site:naukri.com telecaller jobs in Lucknow", "limit": 10, "sources": ["web"]},
+ "response": {"success": true, "data": {"web": [
+   {"title": "Telecaller - Sai Services - 0 to 1 years - Lucknow",
+    "url": "https://www.naukri.com/job-listings-telecaller-sai-services-lucknow-0-to-1-years-230924900333",
+    "description": "Telecaller job in Gomti Nagar. Freshers can apply. Customer care and Hindi calling. Mail cv@saiservices.co.in"},
+   {"title": "Telecaller Jobs in Lucknow - 250+ Vacancies | Naukri.com",
+    "url": "https://www.naukri.com/telecaller-jobs-in-lucknow", "description": "Apply to 250 telecaller jobs."},
+   {"title": "IT Support Executive at Tech Solutions",
+    "url": "https://in.indeed.com/viewjob?jk=abc123def",
+    "description": "IT support / helpdesk role, 0-1 years. Walk-in, call 0522-2345678."},
+   {"title": "Customer Care Jobs", "url": "https://apna.co/jobs/customer-care-jobs-in-lucknow", "description": "Many jobs"}
+ ]}, "creditsUsed": 2},
+ "checks": "hand-made test fixture"}

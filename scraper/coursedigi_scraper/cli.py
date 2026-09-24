@@ -14,6 +14,7 @@ from .courses.registry import COURSE_REGISTRY
 from .db import Database
 from .dedupe import run_dedupe
 from .fetcher import Fetcher
+from .firecrawl_seed import import_seed_dir
 from .logging_setup import setup_logging
 from .models import RawResponse, utcnow
 from .pipeline import collect as run_collect, parse_all
@@ -172,7 +173,7 @@ def export(
         csv_path, pq_path, n = run_export(db, out_dir or cfg.export_dir)
         typer.echo(f"wrote {n} postings to {csv_path} and {pq_path}")
         if contract:
-            _contract_exports(cfg, db, out_dir or Path(cfg.contract_export_dir), courses_all)
+            _contract_exports(cfg, db, out_dir or cfg.resolve_path(cfg.contract_export_dir), courses_all)
     finally:
         db.close()
 
@@ -236,6 +237,31 @@ def import_raw(
     finally:
         db.close()
     typer.echo(f"{'stored' if new else 'already stored'}: {raw.id}")
+
+
+@app.command("import-firecrawl-seed")
+def import_firecrawl_seed(
+    directory: Optional[Path] = typer.Argument(None, help="Seed directory (default: seed/firecrawl_jobs/ next to the config)."),
+):
+    """Store Firecrawl / web-search job seed files (coursedigi.firecrawl_jobs.v1) as raw responses.
+
+    Idempotent. Then run: parse -> tag -> export.
+    """
+    cfg = _cfg()
+    d = directory or cfg.resolve_path("seed/firecrawl_jobs")
+    db = _db(cfg)
+    try:
+        s = import_seed_dir(cfg, db, d)
+    except FileNotFoundError as exc:
+        typer.echo(f"error: {exc}", err=True)
+        raise typer.Exit(1)
+    finally:
+        db.close()
+    typer.echo(f"seed files: {s.files_seen}; stored new: {s.stored_new}; already stored: {s.already_stored}; "
+               f"by tool: {s.by_tool}; malformed: {len(s.malformed)}")
+    for name, err in s.malformed:
+        typer.echo(f"  skipped {name}: {err}")
+    typer.echo("next: coursedigi-scraper parse && coursedigi-scraper tag && coursedigi-scraper export")
 
 
 # ------------------------------------------------------------------ courses ----
@@ -339,7 +365,7 @@ def courses_export(
     db = _db(cfg)
     try:
         only_tagged = cfg.courses.export_only_tagged if all_courses is None else not all_courses
-        path, n = export_courses_jsonl(cfg, db, out_dir or Path(cfg.contract_export_dir), only_tagged=only_tagged)
+        path, n = export_courses_jsonl(cfg, db, out_dir or cfg.resolve_path(cfg.contract_export_dir), only_tagged=only_tagged)
     finally:
         db.close()
     typer.echo(f"wrote {n} courses to {path} ({'only tagged' if only_tagged else 'all'})")
