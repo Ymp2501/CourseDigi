@@ -25,8 +25,8 @@ const eSine = (t: number) => (1 - Math.cos(Math.PI * t)) / 2;
 const eBack = (t: number) => 1 + 2.2 * (t - 1) ** 3 + 1.2 * (t - 1) ** 2;
 const f3 = (n: number) => n.toFixed(3);
 const pt = (q: Pt) => `${q[0].toFixed(1)} ${q[1].toFixed(1)}`;
-// When the comet reaches the start, Questions, Roadmap, the arrow and Job.
-const T = [0.08, 0.2, 0.34, 0.5, 0.7];
+// When the comet leaves Questions, and reaches Roadmap's far side, the arrow's far side and Job.
+const T = [0.14, 0.34, 0.52, 0.7];
 
 function bezier(a: Pt, b: Pt, c: Pt, d: Pt): Seg {
   const s: Seg = { x: [], y: [], l: [], len: 0 };
@@ -55,7 +55,6 @@ export function useJourney(sceneRef: RefObject<HTMLElement>, bandRef: RefObject<
     const line = paths[1];
     const comet = band.querySelector<HTMLElement>('.pband__comet')!;
     const tracks = Array.from(scene.querySelectorAll<HTMLElement>('.jmq__track'));
-    const sticky = typeof CSS !== 'undefined' && CSS.supports('position', 'sticky');
     const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
     scene.setAttribute('data-js', '');
 
@@ -67,7 +66,7 @@ export function useJourney(sceneRef: RefObject<HTMLElement>, bandRef: RefObject<
     };
 
     // Geometry (measured, cached)
-    let secTop = 0, secH = 1, vh = 1, stageH = 0, bandTop = 0, bandLeft = 0, total = 0;
+    let secTop = 0, secH = 1, vh = 1, stageH = 0, stTop = 0, bandTop = 0, bandLeft = 0, total = 0;
     let segs: Seg[] = [];
     let cum: number[] = [];
     let centres: Pt[] = [];
@@ -79,46 +78,58 @@ export function useJourney(sceneRef: RefObject<HTMLElement>, bandRef: RefObject<
       secH = sr.height;
       vh = innerHeight;
       stageH = st.height;
+      stTop = parseFloat(getComputedStyle(stage).top) || 0;
       bandTop = br.top - st.top;
       bandLeft = br.left;
       const bw = band.clientWidth, bh = band.clientHeight;
       // offset* ignore transforms, so this is where the pills end up, not where they are mid-animation.
-      const R = pills.map((p) => [p.offsetLeft, p.offsetTop, p.offsetWidth, p.offsetHeight]);
+      const row = pills[0].offsetParent as HTMLElement; // .pband__row (positioned), inside the band's padding
+      const R = pills.map((p) => [p.offsetLeft + row.offsetLeft, p.offsetTop + row.offsetTop, p.offsetWidth, p.offsetHeight]);
       const col = R[1][1] > R[0][1] + R[0][3] / 2;
       centres = R.map(([x, y2, w, h]) => [x + w / 2, y2 + h / 2]);
-      // One stop per pill in its free space: alternately below/above (row), or beside it (stacked phones).
-      // The last stop is inside Job itself: the comet dives in, then Job flips.
-      const stops = R.map(([x, y2, w, h], i): Pt => {
-        if (i === 3) return col ? [x + w / 2, y2 + h * 0.4] : [x + w * 0.35, y2 + h / 2];
-        if (!col) return [x + w / 2, i % 2 ? y2 / 2 : (y2 + h + bh) / 2];
-        const l = x, r = bw - x - w;
-        const right = Math.abs(l - r) < 8 ? i % 2 === 0 : r > l;
-        return [right ? bw - r / 2 : l / 2, y2 + h / 2];
-      });
-      const [x0, y0, w0, h0] = R[0];
-      let a: Pt = col ? [x0 + w0 / 2, y0 + h0 * 0.3] : [x0 + w0 * 0.3, y0 + h0 / 2]; // starts behind Questions
-      let d = `M${pt(a)}`;
+      // Three short legs, Questions → Roadmap → arrow → into Job (the comet dives in, then Job flips).
+      // Row: a cable leaving each gap at the mid-line and sagging just below the next pill. Stacked
+      // (phones): a tight arc from the side of one pill into the top of the next, clamped to the column.
+      const lo = Math.min(...R.map((r) => r[0])) + 2, hi = Math.max(...R.map((r) => r[0] + r[2])) - 2;
+      const cl = (x: number) => Math.max(lo, Math.min(hi, x));
+      const legs: Pt[][] = [];
+      for (let i = 0; i < 3; i++) {
+        const [ax, ay, aw, ah] = R[i], [bx, by, bw2, bh2] = R[i + 1];
+        const cy = ay + ah / 2;
+        if (!col) {
+          const s: Pt = [(ax + aw + bx) / 2, cy]; // the gap after pill i
+          const last = i === 2;
+          const e: Pt = last ? [bx + bw2 * 0.3, by + bh2 / 2] : [(bx + bw2 + R[i + 2][0]) / 2, cy];
+          const dip = last || bw2 < bh2 * 2.5 ? 0 : (by + bh2 + 12 - cy) / 0.75; // wide pills: sag ≈ 12px under them
+          const dx = (e[0] - s[0]) * 0.3;
+          legs.push([s, [s[0] + dx, cy + dip], [e[0] - dx, cy + dip], e]);
+          continue;
+        }
+        const right = bx + bw2 / 2 > ax + aw / 2;
+        const s: Pt = [right ? ax + aw : ax, cy]; // the end cap facing the next pill
+        const e: Pt = [Math.max(bx + bh2 / 2, Math.min(bx + bw2 - bh2 / 2, s[0])), by + bh2 * 0.3]; // lands under the cap: no hook
+        const r = Math.min(24, (e[1] - s[1]) * 0.5);
+        legs.push([s, [cl(s[0] + (right ? r : -r) * 0.6), s[1]], [cl(e[0]), e[1] - r * 1.5], e]);
+      }
+      let d = '';
       segs = [];
       cum = [];
       total = 0;
-      for (const b of stops) {
-        const c1: Pt = col ? [a[0], (a[1] + b[1]) / 2] : [(a[0] + b[0]) / 2, a[1]];
-        const c2: Pt = col ? [b[0], (a[1] + b[1]) / 2] : [(a[0] + b[0]) / 2, b[1]];
-        d += `C${pt(c1)} ${pt(c2)} ${pt(b)}`;
-        const s = bezier(a, c1, c2, b);
+      for (const [s0, c1, c2, e] of legs) {
+        d += `M${pt(s0)}C${pt(c1)} ${pt(c2)} ${pt(e)}`; // stacked legs jump behind a pill between them
+        const sg = bezier(s0, c1, c2, e);
         cum.push(total);
-        total += s.len;
-        segs.push(s);
-        a = b;
+        total += sg.len;
+        segs.push(sg);
       }
       svg.setAttribute('viewBox', `0 0 ${bw} ${bh}`);
       paths.forEach((p) => p.setAttribute('d', d));
       line.style.strokeDasharray = `${total.toFixed(1)} ${total.toFixed(1)}`;
-      delete last['lineds'];
+      delete last['linestroke-dashoffset'];
       widths = tracks.map((t) => (t.firstElementChild as HTMLElement).offsetWidth);
     };
 
-    const progress = (y: number) => c01((y - secTop + vh * 0.6) / (Math.max(secH - vh, 0) + vh * 0.6));
+    const progress = (y: number) => c01((y - secTop + vh * 0.6) / (Math.max(secH - stTop - stageH, 0) + vh * 0.6));
 
     const story = (p: number) => {
       pills.forEach((el, i) => {
@@ -162,7 +173,7 @@ export function useJourney(sceneRef: RefObject<HTMLElement>, bandRef: RefObject<
       // Path + comet: eased per leg, so the comet slows into each stop.
       if (!segs.length) return;
       let k = 0;
-      while (k < 3 && p >= T[k + 1]) k++;
+      while (k < 2 && p >= T[k + 1]) k++;
       const S = segs[k];
       const L = eSine(seg(p, T[k], T[k + 1])) * S.len;
       let j = 1;
@@ -208,7 +219,7 @@ export function useJourney(sceneRef: RefObject<HTMLElement>, bandRef: RefObject<
 
       if (!fine) return;
       const s = secTop - y;
-      const px = cx - bandLeft, py = cy - (sticky ? Math.min(Math.max(s, 0), s + secH - stageH) : s) - bandTop;
+      const px = cx - bandLeft, py = cy - Math.min(Math.max(s, stTop), s + secH - stageH) - bandTop;
       if (hover) {
         put(band, 'b', '--mx', `${Math.round(px)}px`);
         put(band, 'b', '--my', `${Math.round(py)}px`);
@@ -246,9 +257,8 @@ export function useJourney(sceneRef: RefObject<HTMLElement>, bandRef: RefObject<
     const remeasure = () => {
       geo = true;
     };
-    const ro = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(remeasure);
-    if (ro) [scene, band, ...pills].forEach((el) => ro.observe(el));
-    else addEventListener('resize', remeasure, { passive: true });
+    const ro = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(remeasure); // (very old browsers: no re-measure)
+    [scene, band, ...pills].forEach((el) => ro?.observe(el));
 
     const move = (e: PointerEvent) => {
       cx = e.clientX;
@@ -271,7 +281,6 @@ export function useJourney(sceneRef: RefObject<HTMLElement>, bandRef: RefObject<
       cancelAnimationFrame(raf);
       io.disconnect();
       ro?.disconnect();
-      removeEventListener('resize', remeasure);
       stage.removeEventListener('pointermove', move);
       stage.removeEventListener('pointerenter', enter);
       stage.removeEventListener('pointerleave', leave);

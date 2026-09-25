@@ -19,8 +19,8 @@ const STEP_TAGS = { answer: 2, roadmap: 1, learn: 1, job: 1 } as const;
 const FIELDS = ['it', 'office', 'sales', 'trades', 'health', 'teach'] as const;
 const CARD = ['city', 'free', 'lang'] as const;
 // Job finale sparks: direction (unit x/y from the pill's outline), distance and spin. Shapes/colours are CSS.
-const BURST = [0, 32, 62, 96, 124, 152, 184, 214, 238, 268, 302, 332].map((deg, i) => {
-  const r = (deg * Math.PI) / 180;
+const BURST = Array.from({ length: 12 }, (_, i) => {
+  const r = ((i * 30 + (i % 3) * 5) * Math.PI) / 180;
   return {
     '--x': Math.cos(r).toFixed(2), '--y': Math.sin(r).toFixed(2),
     '--d': `${(0.7 + ((i * 7) % 5) * 0.16).toFixed(2)}em`, '--r': `${(i % 2 ? 1 : -1) * (90 + i * 25)}deg`,
