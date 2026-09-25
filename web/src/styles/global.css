@@ -238,36 +238,127 @@ h1:focus { outline: none; } /* receives programmatic focus on route change */
 .lhero ~ .section { margin-top: 4rem; }
 .sec-title { font-size: 2rem; line-height: 1.25; max-width: 22ch; margin: 0 0 1.5rem; }
 
-/* Pill band */
-.pband { display: flex; flex-direction: column; gap: 0.5rem; }
+/* Pill band: a scroll-linked journey. useJourney sets --p (0→1) on .pband; each stage maps its own slice.
+   Every text layer is ink on light or white on dark/orange at every step: fills wipe in with the white
+   label riding inside them (counter-translated), so no glyph ever sits on a mid-tone. */
+.pband {
+  --p: 0;
+  --s1: clamp(0, var(--p) / 0.25, 1);          /* Questions lights up */
+  --s2: clamp(0, (var(--p) - 0.15) / 0.35, 1); /* Roadmap fills from the left */
+  --s3: clamp(0, (var(--p) - 0.45) / 0.2, 1);  /* arrow travels */
+  --s4: clamp(0, (var(--p) - 0.62) / 0.3, 1);  /* Job fills from the bottom */
+  position: relative; isolation: isolate; overflow: hidden; padding: 0.5rem; margin-inline: -0.5rem; background: var(--bg); /* opaque backdrop for the screen-blended glow */
+}
+.pband__row { display: flex; flex-direction: column; gap: 0.5rem; }
 .pband__pill {
+  position: relative; overflow: hidden; isolation: isolate;
   display: flex; align-items: center; justify-content: center; min-height: 5.5rem; padding: 0.25rem 2rem;
   border-radius: var(--r-pill); font-size: 2.5rem; font-weight: 600; line-height: 1.3; color: var(--ink); transition: transform 0.3s ease;
 }
-.pband__pill--light { background: var(--surface); }
-.pband__pill--accent { background: linear-gradient(120deg, #b15f2c, #8a4719); color: #fff; } /* white text ≥4.6:1 at the lightest end */
+.pband__pill--light, .pband__pill--accent { background: var(--surface); }
+.pband__pill--light::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; opacity: var(--s1);
+  background: linear-gradient(120deg, #fff 10%, var(--accent-soft)); box-shadow: inset 0 0 0 1px rgba(177, 95, 44, 0.35);
+}
+.pband__fill { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; color: #fff; }
+.pband__txt { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 0.25rem 2rem; }
+.pband__pill--accent .pband__fill { background: linear-gradient(120deg, #b15f2c, #8a4719); transform: translateX(calc((var(--s2) - 1) * 100%)); } /* white ≥4.6:1 */
+.pband__pill--accent .pband__txt { transform: translateX(calc((1 - var(--s2)) * 100%)); }
+.pband__shine {
+  position: absolute; top: 0; bottom: 0; left: -40%; width: 35%; transform: skewX(-20deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+  animation: pb-shine 6s ease-in-out 1.5s infinite;
+}
+@keyframes pb-shine { 30%, 100% { transform: translateX(450%) skewX(-20deg); } }
 .pband__pill--dark { background: var(--ink); color: #fff; }
-.pband__pill--dark svg { transform: rotate(90deg); }
-.pband__pill--ghost { border: 1px solid var(--line-strong); }
-.pband > :nth-child(2) { animation-delay: 0.12s; }
-.pband > :nth-child(3) { animation-delay: 0.24s; }
-.pband > :nth-child(4) { animation-delay: 0.36s; }
+.pband__mv { display: flex; transform: rotate(90deg); } /* phones: the stack is vertical, so the arrow points and travels down */
+.pband__arrow { position: relative; display: flex; opacity: calc(0.4 + 0.6 * var(--s3)); transform: translateX(calc((var(--s3) - 1) * 0.6em)); }
+.pband__arrow::before { /* motion trail: only while the arrow is between its two stops */
+  content: ''; position: absolute; right: 70%; top: 50%; width: 1em; height: 0.08em; margin-top: -0.04em; border-radius: 1em;
+  background: linear-gradient(90deg, transparent, #d98a55); transform-origin: right; transform: scaleX(calc(var(--s3) * (1 - var(--s3)) * 4));
+}
+.pband[data-done] .pband__arrow { animation: pb-nudge 2.8s ease-in-out 1s infinite; }
+@keyframes pb-nudge { 50% { transform: translateX(0.12em); } }
+.pband__pill--ghost { background: var(--bg); box-shadow: inset 0 0 0 1px var(--line-strong); }
+.pband__pill--ghost .pband__fill { top: -1.5rem; background: var(--ink); border-radius: 50% 50% 0 0 / 1.5rem 1.5rem 0 0; transform: translateY(calc((1 - var(--s4)) * 100%)); }
+.pband__pill--ghost .pband__txt { top: 1.5rem; transform: translateY(calc((var(--s4) - 1) * (100% + 1.5rem))); }
+.pband__burst { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+.pband__burst i { position: absolute; width: 0.2em; height: 0.2em; border-radius: 50%; background: #d98a55; opacity: 0; }
+.pband__burst i:nth-child(even) { width: 0.12em; height: 0.12em; background: #fff; }
+.pband[data-done] .pband__burst i { animation: pb-burst 0.9s cubic-bezier(0.2, 0.7, 0.3, 1) 0.1s both; }
+@keyframes pb-burst {
+  from { opacity: 1; transform: rotate(var(--a)) translateX(0.7em) scale(0.3); }
+  70% { opacity: 1; }
+  to { opacity: 0; transform: rotate(var(--a)) translateX(1.9em) scale(1); }
+}
+.pband__rail { position: relative; display: block; height: 1rem; margin-top: 0.5rem; overflow: hidden; }
+.pband__rail::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--line); }
+.pband__rail > span { position: absolute; inset: 0; transform: translateX(calc((var(--p) - 1) * 100%)); }
+.pband__rail > span::before { content: ''; position: absolute; left: 0; right: 0.25rem; top: 50%; height: 2px; margin-top: -1px; background: linear-gradient(90deg, transparent, var(--accent)); }
+.pband__rail > span::after { content: ''; position: absolute; right: 0; top: 50%; width: 0.5rem; height: 0.5rem; margin-top: -0.25rem; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.pband__glow { /* pointer glow (fine pointers): screen blend, so it lights the pills and vanishes on white */
+  position: absolute; left: 0; top: 0; width: 20rem; height: 20rem; margin: -10rem 0 0 -10rem; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(217, 138, 85, 0.35), transparent); mix-blend-mode: screen;
+  opacity: 0; transform: translate(var(--mx, 0), var(--my, 0)); transition: opacity 0.4s ease;
+}
+.pband[data-hover] .pband__glow { opacity: 1; }
+.pband:not([data-live]) :is(.pband__shine, .pband__arrow) { animation-play-state: paused; }
+.pband__row > :nth-child(2) { animation-delay: 0.12s; }
+.pband__row > :nth-child(3) { animation-delay: 0.24s; }
+.pband__row > :nth-child(4) { animation-delay: 0.36s; }
+.pband > .pband__rail { animation-delay: 0.48s; }
 
 /* How it works: portfolio-style cards */
 .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
 .scard {
-  position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; gap: 5rem;
+  position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; gap: 1.25rem;
   padding: 1.5rem; border-radius: var(--r-card); background: var(--surface); transition: transform 0.45s cubic-bezier(0.215, 0.61, 0.355, 1);
 }
 .scard__meta { display: flex; justify-content: space-between; align-items: center; font-weight: 600; color: var(--muted); }
 .scard__badge, .frow__badge { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 3rem; height: 3rem; border-radius: 50%; font-size: 1.25rem; transition: transform 0.45s cubic-bezier(0.215, 0.61, 0.355, 1); }
 .scard__badge { background: var(--bg); color: var(--ink); }
-.scard__spark { position: absolute; left: 50%; top: 42%; transform: translate(-50%, -50%); font-size: 9rem; color: var(--surface-2); }
 .scard > div:last-child { position: relative; }
 .scard__title { font-size: 1.5rem; margin: 0 0 0.5rem; }
 .scard p { margin: 0; }
 .scard .chips { margin: 0.75rem 0 0; }
 .scard .chip { background: var(--bg); }
+
+/* Step art (components/StepArt.tsx). Resting styles are the final frame; --i = card index, --k = item. */
+.sa { display: block; width: 74%; max-width: 17rem; height: auto; margin: auto; overflow: visible; transition: transform 0.45s cubic-bezier(0.215, 0.61, 0.355, 1); }
+.sa .w { fill: #fff; }
+.sa .g { fill: #e4e2de; }
+.sa .o { fill: #b15f2c; }
+.sa .p { fill: #d98a55; }
+.sa .k { fill: #0b0b0b; }
+.sa .n { stroke: none; }
+.sa .l { stroke: #c9c7c3; }
+.sa-t { fill: #fff; stroke: none; font: 700 11px var(--font); text-anchor: middle; }
+.sa-tick, .sa-pin, .sa-stamp, .sa-bob, .sa-flag, .sa-ring, .sa-tw, .sa-bar, .sa-knob { transform-box: fill-box; transform-origin: center; }
+.sa-pin { transform-origin: 50% 100%; }
+.sa-flag, .sa-bar { transform-origin: 0 50%; }
+.sa-draw { stroke-dasharray: 1; }
+.sa-ring { opacity: 0; }
+.is-in .sa-tick { animation: sa-pop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) calc(0.55s + var(--i) * 0.12s + var(--k) * 0.12s) both; }
+.is-in .sa-draw { animation: sa-draw 1.2s cubic-bezier(0.45, 0, 0.2, 1) calc(0.4s + var(--i) * 0.12s) both; }
+.is-in .sa-pin { animation: sa-drop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) calc(0.75s + var(--i) * 0.12s + var(--k) * 0.25s) both; }
+.is-in .sa-bar { animation: sa-grow 1.3s cubic-bezier(0.215, 0.61, 0.355, 1) calc(0.5s + var(--i) * 0.12s) both; }
+.is-in .sa-knob { animation: sa-knob 1.3s cubic-bezier(0.215, 0.61, 0.355, 1) calc(0.5s + var(--i) * 0.12s) both; }
+.is-in .sa-stamp { animation: sa-stamp 0.6s cubic-bezier(0.34, 1.4, 0.64, 1) calc(0.65s + var(--i) * 0.12s) both; }
+.sa-bob { animation: sa-bob 3.2s ease-in-out infinite; }
+.sa-flag { animation: sa-wave 2.4s ease-in-out infinite; }
+.sa-ring { animation: sa-ring 2.4s ease-out 2s infinite; }
+.sa-tw { animation: sa-tw 2.8s ease-in-out calc(var(--k, 0) * -0.9s) infinite; }
+.steps:not([data-live]) :is(.sa-bob, .sa-flag, .sa-ring, .sa-tw) { animation-play-state: paused; }
+@keyframes sa-pop { from { opacity: 0; transform: scale(0.6); } }
+@keyframes sa-draw { from { stroke-dashoffset: 1; } }
+@keyframes sa-drop { from { opacity: 0; transform: translateY(-14px); } }
+@keyframes sa-grow { from { transform: scaleX(0); } }
+@keyframes sa-knob { from { transform: translateX(-70px); } }
+@keyframes sa-stamp { from { opacity: 0; transform: scale(1.8) rotate(-25deg); } 60% { opacity: 1; transform: scale(0.94) rotate(4deg); } }
+@keyframes sa-bob { 50% { transform: translateY(-3px); } }
+@keyframes sa-wave { 50% { transform: skewY(7deg) scaleX(0.88); } }
+@keyframes sa-ring { from { opacity: 0.6; transform: scale(1); } to { opacity: 0; transform: scale(1.7); } }
+@keyframes sa-tw { 50% { opacity: 0.5; transform: scale(0.5) rotate(20deg); } }
 
 /* Fields: services-style rows */
 .frows { list-style: none; padding: 0; margin: 0 0 1rem; border-top: 1px solid var(--line); }
@@ -293,6 +384,7 @@ h1:focus { outline: none; } /* receives programmatic focus on route change */
   .pband__pill:hover { transform: scale(1.03); }
   .scard:hover { transform: translateY(-8px) scale(1.012); }
   .scard:hover .scard__badge { transform: rotate(45deg); }
+  .scard:hover .sa { transform: translateY(-4px); }
 }
 
 /* ---------- Footer (light, rounded top, CTA, watermark) ---------- */
@@ -442,10 +534,10 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
 }
 @media (min-width: 48rem) {
   .sec-title { font-size: 2.75rem; }
-  .pband { flex-direction: row; }
+  .pband__row { flex-direction: row; }
   .pband__pill { flex: 1 1 auto; min-height: 7rem; font-size: 3rem; }
   .pband__pill--dark { flex: 0 0 7rem; }
-  .pband__pill--dark svg { transform: none; }
+  .pband__mv { transform: none; }
   .frow { grid-template-columns: 4rem minmax(0, 1.1fr) minmax(0, 1fr) auto; padding: 1.75rem 1.25rem; }
   .frow__title { font-size: 1.75rem; }
   .frow__desc { display: block; }
@@ -480,5 +572,7 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
 /* Motion: small transitions only, and none for people who ask for less motion. */
 @media (prefers-reduced-motion: reduce) {
   .lhero::before, .rv, .lr__in { animation: none !important; opacity: 1 !important; transform: none !important; }
+  .pband { --p: 1 !important; } /* final state, static */
+  .pband *, .pband *::before, .sa * { animation: none !important; }
   *, *::before, *::after { transition: none !important; animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
 }

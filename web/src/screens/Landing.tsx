@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useRef, useState, type CSSProperties } from 'react';
 import { useI18n } from '../i18n';
 import { useSession } from '../store/session';
 import { PageTitle } from '../components/PageTitle';
@@ -6,7 +6,9 @@ import { Pill, PillLink } from '../components/PillButton';
 import { Chip, Eyebrow } from '../components/Bits';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Spark } from '../components/Icons';
 import { CountUp, LineReveal } from '../components/Motion';
+import { StepArt } from '../components/StepArt';
 import { reducedMotion, useReveal } from '../lib/useReveal';
+import { useJourney, useLive } from '../lib/useJourney';
 
 // Catalogue facts shown in the stats panel. Not imported at build time (the catalogue lives in shared/,
 // outside the web bundle); keep in sync with: shared/curated/courses*.yaml (421 courses, 308 with
@@ -27,6 +29,8 @@ export default function Landing() {
   const [fieldsRef, fieldsIn] = useReveal<HTMLOListElement>();
   const [statsRef, statsIn] = useReveal<HTMLUListElement>();
   const howRef = useRef<HTMLHeadingElement>(null);
+  useJourney(bandRef);
+  useLive(stepsRef);
   const on = (shown: boolean) => (shown ? ' rvp is-in' : ' rvp');
 
   const toHow = () => {
@@ -73,14 +77,27 @@ export default function Landing() {
         </div>
       </section>
 
-      {/* Template's "We / Build / → / Better" pill band */}
+      {/* Template's "We / Build / → / Better" pill band, as a scroll-linked journey (useJourney + CSS) */}
       <div className="shell section">
         <p className="visually-hidden">{t('landing.band.sr')}</p>
         <div ref={bandRef} className={`pband${on(bandIn)}`} aria-hidden="true">
-          <span className="rv pband__pill pband__pill--light">{t('landing.band.a')}</span>
-          <span className="rv pband__pill pband__pill--accent">{t('landing.band.b')}</span>
-          <span className="rv pband__pill pband__pill--dark"><ArrowRight /></span>
-          <span className="rv pband__pill pband__pill--ghost">{t('landing.band.c')}</span>
+          <div className="pband__row">
+            <span className="rv pband__pill pband__pill--light">{t('landing.band.a')}</span>
+            <span className="rv pband__pill pband__pill--accent">
+              {t('landing.band.b')}
+              <span className="pband__fill"><span className="pband__shine" /><span className="pband__txt">{t('landing.band.b')}</span></span>
+            </span>
+            <span className="rv pband__pill pband__pill--dark">
+              <span className="pband__mv"><span className="pband__arrow"><ArrowRight /></span></span>
+            </span>
+            <span className="rv pband__pill pband__pill--ghost">
+              {t('landing.band.c')}
+              <span className="pband__fill"><span className="pband__txt">{t('landing.band.c')}</span></span>
+              <span className="pband__burst">{[0, 1, 2, 3, 4, 5].map((i) => <i key={i} style={{ '--a': `${[-20, 0, 20, 160, 180, 200][i]}deg` } as CSSProperties} />)}</span>
+            </span>
+          </div>
+          <span className="rv pband__rail"><span /></span>
+          <span className="pband__glow" />
         </div>
       </div>
 
@@ -89,12 +106,12 @@ export default function Landing() {
         <h2 id="how" ref={howRef} tabIndex={-1} className="sec-title">{t('landing.howTitle')}</h2>
         <ol ref={stepsRef} className={`steps${on(stepsIn)}`}>
           {STEPS.map((s, i) => (
-            <li key={s} className="scard rv">
+            <li key={s} className="scard rv" style={{ '--i': i } as CSSProperties}>
               <div className="scard__meta" aria-hidden="true">
                 <span>0{i + 1}</span>
                 <span className="scard__badge"><ArrowUpRight /></span>
               </div>
-              <Spark className="scard__spark" />
+              <StepArt step={s} />
               <div>
                 <h3 className="scard__title">{t(`landing.step.${s}`)}</h3>
                 <p>{t(`landing.stepDesc.${s}`)}</p>
