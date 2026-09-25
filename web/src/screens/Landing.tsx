@@ -5,7 +5,7 @@ import { PageTitle } from '../components/PageTitle';
 import { Pill, PillLink } from '../components/PillButton';
 import { Chip, Eyebrow } from '../components/Bits';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Spark } from '../components/Icons';
-import { CountUp, LineReveal } from '../components/Motion';
+import { CountUp, LineReveal, SplitWord } from '../components/Motion';
 import { StepArt } from '../components/StepArt';
 import { reducedMotion, useReveal } from '../lib/useReveal';
 import { useJourney, useLive } from '../lib/useJourney';
@@ -18,18 +18,30 @@ const STEPS = ['answer', 'roadmap', 'learn', 'job'] as const;
 const STEP_TAGS = { answer: 2, roadmap: 1, learn: 1, job: 1 } as const;
 const FIELDS = ['it', 'office', 'sales', 'trades', 'health', 'teach'] as const;
 const CARD = ['city', 'free', 'lang'] as const;
+// Job finale sparks: direction (unit x/y from the pill's outline), distance and spin. Shapes/colours are CSS.
+const BURST = [0, 32, 62, 96, 124, 152, 184, 214, 238, 268, 302, 332].map((deg, i) => {
+  const r = (deg * Math.PI) / 180;
+  return {
+    '--x': Math.cos(r).toFixed(2), '--y': Math.sin(r).toFixed(2),
+    '--d': `${(0.7 + ((i * 7) % 5) * 0.16).toFixed(2)}em`, '--r': `${(i % 2 ? 1 : -1) * (90 + i * 25)}deg`,
+  } as CSSProperties;
+});
 
 // Not lazy-loaded: this is the first thing most people see, so it ships in the main chunk.
 export default function Landing() {
-  const { t, num } = useI18n();
+  const { t, num, lang } = useI18n();
   const { status, storageBlocked } = useSession();
   const [heroRef, heroIn] = useReveal<HTMLDivElement>();
-  const [bandRef, bandIn] = useReveal<HTMLDivElement>();
+  const sceneRef = useRef<HTMLDivElement>(null);
+  const bandRef = useRef<HTMLDivElement>(null);
   const [stepsRef, stepsIn] = useReveal<HTMLOListElement>();
   const [fieldsRef, fieldsIn] = useReveal<HTMLOListElement>();
   const [statsRef, statsIn] = useReveal<HTMLUListElement>();
   const howRef = useRef<HTMLHeadingElement>(null);
-  useJourney(bandRef);
+  useJourney(sceneRef, bandRef, lang);
+  const whole = lang === 'hi'; // Devanagari: animate whole words, never split letters
+  const roles = t('landing.band.roles').split(/\s*·\s*/);
+  const half = Math.ceil(roles.length / 2);
   useLive(stepsRef);
   const on = (shown: boolean) => (shown ? ' rvp is-in' : ' rvp');
 
@@ -77,27 +89,41 @@ export default function Landing() {
         </div>
       </section>
 
-      {/* Template's "We / Build / → / Better" pill band, as a scroll-linked journey (useJourney + CSS) */}
-      <div className="shell section">
+      {/* Template's "We / Build / → / Better" pill band, told as a pinned scroll story (useJourney + CSS "Journey scene") */}
+      <div ref={sceneRef} className="jscene section">
         <p className="visually-hidden">{t('landing.band.sr')}</p>
-        <div ref={bandRef} className={`pband${on(bandIn)}`} aria-hidden="true">
-          <div className="pband__row">
-            <span className="rv pband__pill pband__pill--light">{t('landing.band.a')}</span>
-            <span className="rv pband__pill pband__pill--accent">
-              {t('landing.band.b')}
-              <span className="pband__fill"><span className="pband__shine" /><span className="pband__txt">{t('landing.band.b')}</span></span>
-            </span>
-            <span className="rv pband__pill pband__pill--dark">
-              <span className="pband__mv"><span className="pband__arrow"><ArrowRight /></span></span>
-            </span>
-            <span className="rv pband__pill pband__pill--ghost">
-              {t('landing.band.c')}
-              <span className="pband__fill"><span className="pband__txt">{t('landing.band.c')}</span></span>
-              <span className="pband__burst">{[0, 1, 2, 3, 4, 5].map((i) => <i key={i} style={{ '--a': `${[-20, 0, 20, 160, 180, 200][i]}deg` } as CSSProperties} />)}</span>
-            </span>
+        <div className="jscene__stage" aria-hidden="true">
+          <div className="jmq">
+            {[roles.slice(0, half), roles.slice(half)].map((row, i) => {
+              const text = row.join('\u00a0· ') + '\u00a0·\u00a0';
+              return <div key={i} className="jmq__track"><span>{text}</span><span>{text}</span></div>;
+            })}
           </div>
-          <span className="rv pband__rail"><span /></span>
-          <span className="pband__glow" />
+          <div className="shell">
+            <div ref={bandRef} className="pband">
+              <svg className="pband__path" focusable="false"><path className="pband__track" /><path className="pband__line" /></svg>
+              <span className="pband__comet" />
+              <div className="pband__row">
+                <span className="pband__pill pband__pill--light"><SplitWord text={t('landing.band.a')} whole={whole} /></span>
+                <span className="pband__pill pband__pill--accent">
+                  <SplitWord text={t('landing.band.b')} whole={whole} />
+                  <span className="pband__liq pband__wave"><span><i /><i /></span></span>
+                  <span className="pband__liq pband__fill"><span className="pband__txt"><SplitWord text={t('landing.band.b')} whole={whole} /></span></span>
+                </span>
+                <span className="pband__pill pband__pill--dark">
+                  <span className="pband__mv"><span className="pband__arrow"><i /><i /><i /><ArrowRight /></span></span>
+                </span>
+                <span className="pband__pill pband__pill--job">
+                  <span className="pband__flip">
+                    <span className="pband__face"><SplitWord text={t('landing.band.c')} whole={whole} /></span>
+                    <span className="pband__face pband__face--back">{t('landing.band.c')}</span>
+                  </span>
+                  <span className="pband__burst">{BURST.map((st, i) => <i key={i} style={st} />)}</span>
+                </span>
+              </div>
+              <span className="pband__glow" />
+            </div>
+          </div>
         </div>
       </div>
 

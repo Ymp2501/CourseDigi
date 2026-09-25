@@ -238,75 +238,133 @@ h1:focus { outline: none; } /* receives programmatic focus on route change */
 .lhero ~ .section { margin-top: 4rem; }
 .sec-title { font-size: 2rem; line-height: 1.25; max-width: 22ch; margin: 0 0 1.5rem; }
 
-/* Pill band: a scroll-linked journey. useJourney sets --p (0→1) on .pband; each stage maps its own slice.
-   Every text layer is ink on light or white on dark/orange at every step: fills wipe in with the white
-   label riding inside them (counter-translated), so no glyph ever sits on a mid-tone. */
-.pband {
-  --p: 0;
-  --s1: clamp(0, var(--p) / 0.25, 1);          /* Questions lights up */
-  --s2: clamp(0, (var(--p) - 0.15) / 0.35, 1); /* Roadmap fills from the left */
-  --s3: clamp(0, (var(--p) - 0.45) / 0.2, 1);  /* arrow travels */
-  --s4: clamp(0, (var(--p) - 0.62) / 0.3, 1);  /* Job fills from the bottom */
-  position: relative; isolation: isolate; overflow: hidden; padding: 0.5rem; margin-inline: -0.5rem; background: var(--bg); /* opaque backdrop for the screen-blended glow */
+/* Journey scene: "Questions → Roadmap → Job" as a pinned scroll story. useJourney writes the custom properties;
+   every default below IS the final state, so without JS / with reduced motion it is static and nothing pins.
+   Text is always ink on light or white on orange/dark: fills carry their own white copy of the word. */
+.jscene { --mq: clamp(3.5rem, 10vw, 9.5rem); position: relative; }
+.jscene__stage { position: relative; isolation: isolate; overflow: hidden; background: var(--bg); display: flex; flex-direction: column; justify-content: center; padding-block: calc(var(--mq) * 1.4); }
+@supports (position: sticky) {
+  .jscene[data-js] { height: 180vh; height: 180svh; }
+  .lhero ~ .jscene[data-js] { margin-top: 0; }
+  .jscene[data-js] .jscene__stage { position: sticky; top: 0; height: 100vh; height: 100svh; padding-block: 0; }
 }
-.pband__row { display: flex; flex-direction: column; gap: 0.5rem; }
+/* Huge faint role names drifting behind the band (transform only; speed follows scroll velocity). */
+.jmq {
+  position: absolute; inset: 0; z-index: -1; display: flex; flex-direction: column; justify-content: space-between; padding-block: 0.75rem;
+  pointer-events: none; font-size: var(--mq); font-weight: 700; line-height: 1.25; letter-spacing: -0.03em; white-space: nowrap; color: #f1f0ee;
+}
+.jmq__track { display: flex; width: max-content; }
+.jmq > :last-child { color: #f8eee7; }
+.jscene[data-live] :is(.jmq__track, .pband__pill, .pband__comet) { will-change: transform; }
+
+.pband { position: relative; padding: 0.5rem; margin-inline: -0.5rem; }
+.pband__path { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; display: none; fill: none; stroke-linecap: round; }
+.pband__track { stroke: var(--surface-2); stroke-width: 1.5; stroke-dasharray: 2 7; }
+.pband__line { stroke: var(--accent); stroke-width: 2.5; }
+.pband__comet { position: absolute; left: 0; top: 0; display: none; opacity: 0; }
+.jscene[data-js] :is(.pband__path, .pband__comet) { display: block; }
+.pband__comet::before { content: ''; position: absolute; right: 0; top: -1.5px; width: 3.5rem; height: 3px; border-radius: 3px; background: linear-gradient(90deg, transparent, #d98a55); }
+.pband__comet::after { content: ''; position: absolute; left: -0.875rem; top: -0.875rem; width: 1.75rem; height: 1.75rem; border-radius: 50%; background: radial-gradient(closest-side, #fff 25%, #e39a66 40%, rgba(217, 138, 85, 0.3) 65%, transparent); }
+.pband__row { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+
+/* Pills fly in from a scattered, tilted pose: --a 0 → 1 (eased in JS), plus a small magnetic pull --gx/--gy. */
 .pband__pill {
+  --a: 1; --w: 1; --e: calc(1 - var(--a));
   position: relative; overflow: hidden; isolation: isolate;
-  display: flex; align-items: center; justify-content: center; min-height: 5.5rem; padding: 0.25rem 2rem;
-  border-radius: var(--r-pill); font-size: 2.5rem; font-weight: 600; line-height: 1.3; color: var(--ink); transition: transform 0.3s ease;
+  display: flex; align-items: center; justify-content: center; max-width: 100%; min-height: 5rem; padding: 0.25rem 1.5rem;
+  border-radius: var(--r-pill); font-size: 2.5rem; font-weight: 600; line-height: 1.3; color: var(--ink); white-space: nowrap;
+  opacity: calc(0.25 + 0.75 * var(--a));
+  transform: perspective(60rem) translate3d(calc(var(--e) * var(--ox) + var(--gx, 0px)), calc(var(--e) * var(--oy) + var(--gy, 0px)), 0)
+    rotate(calc(var(--e) * var(--or))) rotateX(calc(var(--e) * var(--rx))) rotateY(calc(var(--e) * var(--ry))) scale(calc(1 - 0.15 * var(--e)));
 }
-.pband__pill--light, .pband__pill--accent { background: var(--surface); }
+.pband__pill:nth-child(1) { --ox: -1.5rem; --oy: 2rem; --or: -6deg; --rx: 30deg; --ry: -24deg; }
+.pband__pill:nth-child(2) { --ox: 1.5rem; --oy: 2.5rem; --or: 5deg; --rx: -26deg; --ry: 20deg; }
+.pband__pill:nth-child(3) { --ox: 0rem; --oy: 3rem; --or: 24deg; --rx: 36deg; --ry: 0deg; }
+.pband__pill:nth-child(4) { --ox: -1rem; --oy: 3.5rem; --or: -5deg; --rx: -22deg; --ry: -28deg; }
+
+/* Kinetic words: each letter rises out of a mask; stagger/easing computed here from the pill's --w. */
+.kw { display: inline-block; overflow: hidden; padding: 0.2em 0.05em 0.25em; margin: -0.2em -0.05em -0.25em; vertical-align: top; }
+.kw__c {
+  --x: clamp(0, (var(--w) - var(--k) * var(--g)) * var(--m), 1); --y: calc(1 - var(--x));
+  display: inline-block; transform-origin: 0 100%;
+  transform: translateY(calc(var(--y) * var(--y) * var(--y) * 115%)) rotate(calc(var(--y) * var(--y) * 14deg));
+}
+.kw--w .kw__c { transform: translateY(calc(var(--y) * var(--y) * var(--y) * 40%)); clip-path: inset(-0.3em calc(var(--y) * 100%) -0.3em -0.1em); }
+
+.pband__pill--light { --hl: 1; background: var(--surface); }
 .pband__pill--light::before {
-  content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; opacity: var(--s1);
+  content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; opacity: var(--hl);
   background: linear-gradient(120deg, #fff 10%, var(--accent-soft)); box-shadow: inset 0 0 0 1px rgba(177, 95, 44, 0.35);
 }
-.pband__fill { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; color: #fff; }
-.pband__txt { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 0.25rem 2rem; }
-.pband__pill--accent .pband__fill { background: linear-gradient(120deg, #b15f2c, #8a4719); transform: translateX(calc((var(--s2) - 1) * 100%)); } /* white ≥4.6:1 */
-.pband__pill--accent .pband__txt { transform: translateX(calc((1 - var(--s2)) * 100%)); }
-.pband__shine {
-  position: absolute; top: 0; bottom: 0; left: -40%; width: 35%; transform: skewX(-20deg);
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
-  animation: pb-shine 6s ease-in-out 1.5s infinite;
+/* Roadmap: liquid fill rising with a wobbling wave edge (two SVG waves sliding, only while filling). */
+.pband__pill--accent { --fl: 1; --wv: 0; align-self: flex-end; background: var(--surface); }
+.pband__liq { position: absolute; inset: 0; transform: translateY(calc((1 - var(--fl)) * (100% + 0.4em))); }
+.pband__fill { overflow: hidden; color: #fff; background: linear-gradient(180deg, #b15f2c, #8a4719); } /* white ≥4.6:1 */
+.pband__txt { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; transform: translateY(calc((var(--fl) - 1) * (100% + 0.4em))); }
+.pband__wave > span { position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); height: 0.4em; overflow: hidden; transform-origin: 50% 100%; transform: scaleY(var(--wv)); }
+.pband__wave i {
+  position: absolute; top: 0; bottom: 0; left: 0; width: 200%;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M0 5C8 0 17 0 25 5S42 10 50 5 67 0 75 5 92 10 100 5V10H0Z' fill='%23b15f2c'/%3E%3C/svg%3E") 0 100% / 50% 100% repeat-x;
 }
-@keyframes pb-shine { 30%, 100% { transform: translateX(450%) skewX(-20deg); } }
-.pband__pill--dark { background: var(--ink); color: #fff; }
+.pband__wave i + i { opacity: 0.45; left: -25%; }
+.pband__pill[data-wet] .pband__wave i { animation: pb-wave 2.6s linear infinite; }
+.pband__pill[data-wet] .pband__wave i + i { animation-duration: 3.8s; animation-direction: reverse; }
+@keyframes pb-wave { to { transform: translateX(-50%); } }
+
+/* Arrow: charges (swell + glow), shoots out of its pill with speed lines, re-enters and settles. */
+.pband__pill--dark { --ax: 0; --as: 1; --sx: 1; --sl: 0; --ch: 0; align-self: center; width: 5.5rem; height: 5.5rem; min-height: 0; padding: 0; background: var(--ink); color: #fff; }
+.pband__pill--dark::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; opacity: var(--ch);
+  background: radial-gradient(closest-side, rgba(217, 138, 85, 0.65), transparent); transform: scale(calc(0.5 + 0.6 * var(--ch)));
+}
 .pband__mv { display: flex; transform: rotate(90deg); } /* phones: the stack is vertical, so the arrow points and travels down */
-.pband__arrow { position: relative; display: flex; opacity: calc(0.4 + 0.6 * var(--s3)); transform: translateX(calc((var(--s3) - 1) * 0.6em)); }
-.pband__arrow::before { /* motion trail: only while the arrow is between its two stops */
-  content: ''; position: absolute; right: 70%; top: 50%; width: 1em; height: 0.08em; margin-top: -0.04em; border-radius: 1em;
-  background: linear-gradient(90deg, transparent, #d98a55); transform-origin: right; transform: scaleX(calc(var(--s3) * (1 - var(--s3)) * 4));
+.pband__arrow { position: relative; display: flex; transform: translateX(calc(var(--ax) * 1em)) scale(calc(var(--as) * var(--sx)), var(--as)); }
+.pband__arrow i {
+  position: absolute; right: 80%; top: 50%; width: 1.1em; height: 0.06em; margin-top: -0.03em; border-radius: 1em;
+  background: linear-gradient(90deg, transparent, #e39a66); transform-origin: 100% 50%; transform: scaleX(var(--sl)); opacity: var(--sl);
 }
-.pband[data-done] .pband__arrow { animation: pb-nudge 2.8s ease-in-out 1s infinite; }
-@keyframes pb-nudge { 50% { transform: translateX(0.12em); } }
-.pband__pill--ghost { background: var(--bg); box-shadow: inset 0 0 0 1px var(--line-strong); }
-.pband__pill--ghost .pband__fill { top: -1.5rem; background: var(--ink); border-radius: 50% 50% 0 0 / 1.5rem 1.5rem 0 0; transform: translateY(calc((1 - var(--s4)) * 100%)); }
-.pband__pill--ghost .pband__txt { top: 1.5rem; transform: translateY(calc((var(--s4) - 1) * (100% + 1.5rem))); }
-.pband__burst { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
-.pband__burst i { position: absolute; width: 0.2em; height: 0.2em; border-radius: 50%; background: #d98a55; opacity: 0; }
-.pband__burst i:nth-child(even) { width: 0.12em; height: 0.12em; background: #fff; }
-.pband[data-done] .pband__burst i { animation: pb-burst 0.9s cubic-bezier(0.2, 0.7, 0.3, 1) 0.1s both; }
+.pband__arrow i:nth-child(1) { top: 28%; width: 0.7em; }
+.pband__arrow i:nth-child(3) { top: 72%; width: 0.85em; right: 90%; }
+
+/* Job: flips (rotateX) from outline to a warm orange→dark face, then sparks + glow pulse (once per pass). */
+.pband__pill--job { --f: 1; align-self: flex-end; padding: 0; overflow: visible; perspective: 40rem; }
+.pband__flip { flex: 1; align-self: stretch; display: grid; border-radius: inherit; transform-style: preserve-3d; transform: rotateX(calc(var(--f) * 180deg)); }
+.pband__face {
+  position: relative; grid-area: 1 / 1; display: flex; align-items: center; justify-content: center; padding: 0.25rem 1.5rem;
+  border-radius: inherit; overflow: hidden; background: var(--bg); box-shadow: inset 0 0 0 1px var(--line-strong);
+  -webkit-backface-visibility: hidden; backface-visibility: hidden;
+}
+.pband__face--back { transform: rotateX(180deg); color: #fff; background: linear-gradient(125deg, #a85a28, #7a4018 50%, #2a1509); box-shadow: none; }
+.pband__face--back::after {
+  content: ''; position: absolute; top: 0; bottom: 0; left: -40%; width: 30%; opacity: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+}
+.pband__pill--job::before {
+  content: ''; position: absolute; inset: -40% -12%; z-index: -1; border-radius: inherit; opacity: 0;
+  background: radial-gradient(closest-side, rgba(217, 138, 85, 0.5), transparent);
+}
+.pband__burst { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.pband__burst i { position: absolute; left: calc(50% + var(--x) * 46%); top: calc(50% + var(--y) * 50%); width: 0.16em; height: 0.16em; margin: -0.08em; border-radius: 50%; background: #d98a55; opacity: 0; }
+.pband__burst i:nth-child(3n+2) { border-radius: 0.03em; background: var(--accent); }
+.pband__burst i:nth-child(3n) { width: 0.3em; height: 0.07em; margin: -0.035em -0.15em; border-radius: 1em; background: var(--ink); }
+.pband__burst i:nth-child(4n+1) { width: 0.2em; height: 0.18em; border-radius: 0; background: #e8b48c; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.pband[data-done] .pband__burst i { animation: pb-burst 1s cubic-bezier(0.15, 0.75, 0.3, 1) 0.1s both; }
+.pband[data-done] .pband__pill--job::before { animation: pb-glow 1.4s ease-out both; }
+.pband[data-done] .pband__face--back::after { animation: pb-sheen 1.1s 0.15s ease-out both; }
 @keyframes pb-burst {
-  from { opacity: 1; transform: rotate(var(--a)) translateX(0.7em) scale(0.3); }
+  from { opacity: 1; transform: translate(0, 0) rotate(0) scale(0.4); }
   70% { opacity: 1; }
-  to { opacity: 0; transform: rotate(var(--a)) translateX(1.9em) scale(1); }
+  to { opacity: 0; transform: translate(calc(var(--x) * var(--d)), calc(var(--y) * var(--d))) rotate(var(--r)) scale(1); }
 }
-.pband__rail { position: relative; display: block; height: 1rem; margin-top: 0.5rem; overflow: hidden; }
-.pband__rail::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--line); }
-.pband__rail > span { position: absolute; inset: 0; transform: translateX(calc((var(--p) - 1) * 100%)); }
-.pband__rail > span::before { content: ''; position: absolute; left: 0; right: 0.25rem; top: 50%; height: 2px; margin-top: -1px; background: linear-gradient(90deg, transparent, var(--accent)); }
-.pband__rail > span::after { content: ''; position: absolute; right: 0; top: 50%; width: 0.5rem; height: 0.5rem; margin-top: -0.25rem; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+@keyframes pb-glow { from { opacity: 0; transform: scale(0.7); } 25% { opacity: 1; } to { opacity: 0.3; transform: scale(1.15); } }
+@keyframes pb-sheen { from { opacity: 1; transform: translateX(0) skewX(-20deg); } to { opacity: 1; transform: translateX(560%) skewX(-20deg); } }
 .pband__glow { /* pointer glow (fine pointers): screen blend, so it lights the pills and vanishes on white */
-  position: absolute; left: 0; top: 0; width: 20rem; height: 20rem; margin: -10rem 0 0 -10rem; pointer-events: none;
+  position: absolute; left: 0; top: 0; z-index: 2; width: 20rem; height: 20rem; margin: -10rem 0 0 -10rem; pointer-events: none;
   background: radial-gradient(closest-side, rgba(217, 138, 85, 0.35), transparent); mix-blend-mode: screen;
   opacity: 0; transform: translate(var(--mx, 0), var(--my, 0)); transition: opacity 0.4s ease;
 }
-.pband[data-hover] .pband__glow { opacity: 1; }
-.pband:not([data-live]) :is(.pband__shine, .pband__arrow) { animation-play-state: paused; }
-.pband__row > :nth-child(2) { animation-delay: 0.12s; }
-.pband__row > :nth-child(3) { animation-delay: 0.24s; }
-.pband__row > :nth-child(4) { animation-delay: 0.36s; }
-.pband > .pband__rail { animation-delay: 0.48s; }
+.jscene__stage[data-hover] .pband__glow { opacity: 1; }
+.jscene:not([data-live]) .pband__wave i { animation-play-state: paused; }
 
 /* How it works: portfolio-style cards */
 .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
@@ -381,7 +439,6 @@ h1:focus { outline: none; } /* receives programmatic focus on route change */
 .nums > :nth-child(4), .steps > :nth-child(4) { animation-delay: 0.36s; }
 
 @media (hover: hover) and (pointer: fine) {
-  .pband__pill:hover { transform: scale(1.03); }
   .scard:hover { transform: translateY(-8px) scale(1.012); }
   .scard:hover .scard__badge { transform: rotate(45deg); }
   .scard:hover .sa { transform: translateY(-4px); }
@@ -534,10 +591,16 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
 }
 @media (min-width: 48rem) {
   .sec-title { font-size: 2.75rem; }
-  .pband__row { flex-direction: row; }
-  .pband__pill { flex: 1 1 auto; min-height: 7rem; font-size: 3rem; }
-  .pband__pill--dark { flex: 0 0 7rem; }
+  @supports (position: sticky) { .jscene[data-js] { height: 220vh; height: 220svh; } }
+  .pband { padding-block: 2.75rem; }
+  .pband__row { flex-direction: row; align-items: stretch; gap: 0.5rem; }
+  .pband__pill { flex: 1 1 auto; min-height: 7rem; font-size: 2.5rem; }
+  .pband__pill--dark { flex: 0 0 6rem; width: auto; height: auto; }
   .pband__mv { transform: none; }
+  .pband__pill:nth-child(1) { --ox: -4rem; --oy: 3.5rem; --or: -7deg; --rx: 35deg; --ry: -25deg; }
+  .pband__pill:nth-child(2) { --ox: 1rem; --oy: -4rem; --or: 6deg; --rx: -30deg; --ry: 20deg; }
+  .pband__pill:nth-child(3) { --oy: 5rem; --or: 30deg; --rx: 40deg; }
+  .pband__pill:nth-child(4) { --ox: 4rem; --oy: -3rem; --or: -5deg; --rx: -25deg; --ry: -30deg; }
   .frow { grid-template-columns: 4rem minmax(0, 1.1fr) minmax(0, 1fr) auto; padding: 1.75rem 1.25rem; }
   .frow__title { font-size: 1.75rem; }
   .frow__desc { display: block; }
@@ -557,8 +620,8 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
   .sec-title { font-size: 3.5rem; }
   .steps { grid-template-columns: repeat(4, 1fr); }
   .scard { min-height: 26rem; }
-  .pband__pill { min-height: 9rem; font-size: 4.5rem; }
-  .pband__pill--dark { flex-basis: 9rem; }
+  .pband__pill { min-height: 8rem; font-size: 3.5rem; }
+  .pband__pill--dark { flex-basis: 8rem; }
   .npanel { padding: 3.5rem; }
   .nums { grid-template-columns: repeat(4, 1fr); }
   .nums__big { font-size: 4.5rem; }
@@ -572,7 +635,14 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
 /* Motion: small transitions only, and none for people who ask for less motion. */
 @media (prefers-reduced-motion: reduce) {
   .lhero::before, .rv, .lr__in { animation: none !important; opacity: 1 !important; transform: none !important; }
-  .pband { --p: 1 !important; } /* final state, static */
-  .pband *, .pband *::before, .sa * { animation: none !important; }
+  .jscene[data-js] { height: auto; } /* no pinning, final state, static */
+  .jscene[data-js] .jscene__stage { position: relative; height: auto; padding-block: calc(var(--mq) * 1.4); }
+  .jscene :is(.pband__path, .pband__comet) { display: none !important; }
+  .pband__pill { --a: 1 !important; --w: 1 !important; --gx: 0px !important; --gy: 0px !important; }
+  .pband__pill--light { --hl: 1 !important; }
+  .pband__pill--accent { --fl: 1 !important; --wv: 0 !important; }
+  .pband__pill--dark { --ax: 0 !important; --as: 1 !important; --sx: 1 !important; --sl: 0 !important; --ch: 0 !important; }
+  .pband__pill--job { --f: 1 !important; }
+  .pband *, .pband *::before, .pband *::after, .sa * { animation: none !important; }
   *, *::before, *::after { transition: none !important; animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
 }
