@@ -121,8 +121,11 @@ def create_app(
         return recommend(snap(request), answers, body.role_id, cfg)
 
     app.include_router(stub_router)
-    app.include_router(admin_router)
-    _mount_admin_ui(app)
+    from ..config import admin_enabled
+
+    if admin_enabled():
+        app.include_router(admin_router)
+        _mount_admin_ui(app)
     return app
 
 

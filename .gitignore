@@ -12,3 +12,6 @@ scraper/data/
 # admin web app (admin/)
 admin/node_modules/
 admin/dist/
+# local admin database (laptop only)
+backend/local.db
+*.sqlite3

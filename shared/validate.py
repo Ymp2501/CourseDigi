@@ -38,6 +38,7 @@ P_SKILLS = os.path.join(HERE, "taxonomy", "skills.yaml")
 P_ROLES = os.path.join(HERE, "taxonomy", "roles.yaml")
 P_COURSES = os.path.join(HERE, "curated", "courses.yaml")
 P_COURSES_WEB = os.path.join(HERE, "curated", "courses_web.yaml")  # optional (Firecrawl/Parallel)
+P_ADMIN_OVERRIDES = os.path.join(HERE, "curated", "admin_overrides.yaml")  # optional (published admin edits)
 P_CITIES = os.path.join(HERE, "reference", "cities.json")
 P_FIXTURE = os.path.join(REPO, "web", "src", "api", "mock", "fixtures", "cities.json")
 
@@ -527,6 +528,13 @@ def main():
     if courses_doc and os.path.exists(P_COURSES_WEB):
         web_doc = load_yaml(P_COURSES_WEB) or {}
         courses_doc = {**courses_doc, "courses": (courses_doc.get("courses") or []) + (web_doc.get("courses") or [])}
+    # admin_overrides.yaml replaces records with the same id (that is how the loader applies it),
+    # so the catalogue is validated as it will actually be served.
+    if courses_doc and os.path.exists(P_ADMIN_OVERRIDES):
+        over = [c for c in ((load_yaml(P_ADMIN_OVERRIDES) or {}).get("courses") or []) if isinstance(c, dict)]
+        by_id = {c.get("id"): c for c in over}
+        merged = [by_id.pop(c.get("id"), c) if isinstance(c, dict) else c for c in courses_doc.get("courses") or []]
+        courses_doc = {**courses_doc, "courses": merged + list(by_id.values())}
     courses = validate_courses(courses_doc, skills, fields)
     cities = validate_cities()
     rows, _ = coverage(fields, roles, courses, skills)

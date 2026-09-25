@@ -66,3 +66,73 @@ def test_admin_ui_mounted_same_origin(monkeypatch, tmp_path):
     assert "CourseDigi Admin" in c.get("/admin/").text
     assert c.get("/admin", follow_redirects=False).status_code in (301, 302, 307, 308)
     assert c.get("/admin/api/me").status_code == 401  # the API still wins over the static mount
+
+
+def test_admin_can_be_switched_off(monkeypatch):
+    from fastapi.testclient import TestClient
+
+    from coursedigi_backend.api.app import create_app
+    from coursedigi_backend.db import make_engine, make_sessionmaker
+    from coursedigi_backend.models import Base
+
+    monkeypatch.setenv("ADMIN_ENABLED", "false")
+    engine = make_engine("sqlite://")
+    Base.metadata.create_all(engine)
+    c = TestClient(create_app(session_factory=make_sessionmaker(engine)))
+    assert c.get("/admin/api/me").status_code == 404
+    assert c.post("/admin/api/login", json={"username": "x", "password": "y"}, headers={"X-CourseDigi-Admin": "1"}).status_code == 404
+    assert c.get("/health").status_code in (200, 503)
+
+
+def test_admin_overrides_file_has_top_precedence(tmp_path):
+    from coursedigi_backend.config import curated_files
+
+    for name in ("courses_web.yaml", "courses.yaml", "admin_overrides.yaml", "a_extra.yaml"):
+        (tmp_path / name).write_text("version: 1\ncourses: []\n")
+    assert [p.name for p in curated_files(tmp_path)] == ["admin_overrides.yaml", "courses.yaml", "a_extra.yaml", "courses_web.yaml"]
+
+
+def test_publish_then_fresh_load_serves_the_edit(tmp_path, monkeypatch):
+    """Laptop: edit a course in admin -> publish -> the file alone (fresh DB, as on Render) carries the edit."""
+    import shutil
+
+    import yaml
+
+    from coursedigi_backend.admin.courses import publish_overrides
+    from coursedigi_backend.db import make_engine, make_sessionmaker
+    from coursedigi_backend.loader import load_all
+    from coursedigi_backend.models import Base, Course, CourseOverride
+
+    from conftest import fixture_paths
+
+    src = fixture_paths()
+    curated = tmp_path / "curated"
+    shutil.copytree(src.curated if src.curated.is_dir() else src.curated.parent, curated)
+    paths = fixture_paths(curated=curated)
+
+    def fresh():
+        e = make_engine("sqlite://")
+        Base.metadata.create_all(e)
+        return make_sessionmaker(e)
+
+    f = fresh()
+    with f() as s:
+        load_all(s, paths)
+        s.commit()
+        course = s.query(Course).order_by(Course.id).first()
+        cid = course.id
+        s.add(CourseOverride(course_id=cid, fields={"total_hours": 7.5, "notes": "edited in admin"}, updated_by="t"))
+        s.commit()
+        load_all(s, paths)  # overrides are applied on load
+        s.commit()
+        assert s.get(Course, cid).total_hours == 7.5
+        target, n = publish_overrides(s, curated)
+    assert target.name == "admin_overrides.yaml" and n == 1
+    assert yaml.safe_load(target.read_text())["courses"][0]["id"] == cid
+
+    f2 = fresh()  # "Render": empty database, only the files
+    with f2() as s:
+        load_all(s, paths)
+        s.commit()
+        assert s.get(Course, cid).total_hours == 7.5
+        assert s.query(CourseOverride).count() == 0

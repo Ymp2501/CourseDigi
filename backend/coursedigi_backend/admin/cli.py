@@ -105,6 +105,20 @@ def bootstrap() -> None:
     typer.echo(f"admin bootstrap: created {username!r}. Remove ADMIN_BOOTSTRAP_PASSWORD from the environment now.")
 
 
+@admin_app.command("publish")
+def publish() -> None:
+    """Write your admin course edits to shared/curated/admin_overrides.yaml. Then commit + push it
+    and the live site picks the edits up on its next deploy."""
+    from ..config import DataPaths
+    from .courses import publish_overrides
+
+    cur = DataPaths().curated
+    with _session() as s:
+        target, n = publish_overrides(s, cur if cur.is_dir() else cur.parent)
+    typer.echo(f"wrote {n} edited course(s) to {target}")
+    typer.echo("next: git add shared/curated/admin_overrides.yaml && git commit -m 'Course edits' && git push")
+
+
 @admin_app.command("set-password")
 def set_password(username: str = UserOpt, password_env: Optional[str] = EnvOpt) -> None:
     """Change an admin's password, clear any lockout and sign out all their sessions."""

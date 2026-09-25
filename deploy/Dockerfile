@@ -1,15 +1,10 @@
-# One container for Render (or any Docker host): the recommendation API + the admin UI + the data files.
+# One container for Render (or any Docker host): the public recommendation API + its data files.
+# Database: SQLite inside the container, rebuilt from the data files on every start (nothing to
+# keep). Set DATABASE_URL to a MySQL URL instead if you ever want a persistent database.
+# The admin area is switched off here (ADMIN_ENABLED=false); it runs on the owner's laptop.
 # Build from the REPO ROOT:  docker build -f deploy/Dockerfile .
 
-# ---- 1. build the admin web app (served by the API at /admin/) ----
-FROM node:20-slim AS admin
-WORKDIR /src/admin
-COPY admin/package.json admin/package-lock.json ./
-RUN npm ci --no-audit --no-fund
-COPY admin/ ./
-RUN npm run build
-
-# ---- 2. the API ----
+# ---- the API ----
 FROM python:3.11-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1
 WORKDIR /app/backend
@@ -22,7 +17,6 @@ COPY shared/taxonomy /app/shared/taxonomy
 COPY shared/curated /app/shared/curated
 COPY shared/reference /app/shared/reference
 COPY scraper/exports /app/scraper/exports
-COPY --from=admin /src/admin/dist /app/admin-ui
 COPY deploy/start.sh /app/start.sh
 
 ENV COURSEDIGI_SKILLS_YAML=/app/shared/taxonomy/skills.yaml \
@@ -30,7 +24,8 @@ ENV COURSEDIGI_SKILLS_YAML=/app/shared/taxonomy/skills.yaml \
     COURSEDIGI_CITIES_JSON=/app/shared/reference/cities.json \
     COURSEDIGI_CURATED_DIR=/app/shared/curated \
     COURSEDIGI_EXPORTS_DIR=/app/scraper/exports \
-    ADMIN_STATIC_DIR=/app/admin-ui \
+    DATABASE_URL=sqlite:////tmp/coursedigi.db \
+    ADMIN_ENABLED=false \
     PORT=8000
 
 RUN useradd --create-home app && chmod +x /app/start.sh

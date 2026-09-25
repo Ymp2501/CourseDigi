@@ -2,6 +2,8 @@
 shared/CONTRACT.md §3), applying/storing overrides, and the YAML export for shared/curated/."""
 from __future__ import annotations
 
+from pathlib import Path
+
 import datetime as dt
 import re
 from collections import defaultdict
@@ -408,10 +410,20 @@ def export_overrides_yaml(session: Session) -> tuple[str, int]:
     head = [
         "# CourseDigi admin export: final records of every course edited in the admin area.",
         f"# Generated {_now().replace(microsecond=0).isoformat()}Z. Format: shared/CONTRACT.md section 3.",
-        "# To make an edit permanent, replace the matching record in the file named after 'from'",
-        "# (shared/curated/courses.yaml or courses_web.yaml), then run shared/validate.py.",
-        "# Edits stay in the database (course_overrides) either way and are re-applied on every load.",
+        "# Saved as shared/curated/admin_overrides.yaml this file wins over every other course file",
+        "# (same id or URL), so committing + pushing it publishes the edits to the live site.",
+        "# Edits also stay in the local database (course_overrides) and are re-applied on every load.",
         *lines,
     ]
     body = yaml.safe_dump({"version": 1, "courses": recs}, allow_unicode=True, sort_keys=False, width=120)
     return "\n".join(head) + "\n" + body, len(recs)
+
+
+def publish_overrides(session: Session, curated_dir: Path) -> tuple[Path, int]:
+    """Write the admin edits to shared/curated/admin_overrides.yaml (what gets committed + deployed)."""
+    from ..config import ADMIN_OVERRIDES_FILE
+
+    text, n = export_overrides_yaml(session)
+    target = curated_dir / ADMIN_OVERRIDES_FILE
+    target.write_text(text, encoding="utf-8")
+    return target, n

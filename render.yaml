@@ -1,5 +1,6 @@
-# Render Blueprint: New + > Blueprint > pick this repo. Secrets marked sync:false are asked for in the
-# dashboard and never stored in the repo. See DEPLOY.md.
+# Render Blueprint: New + > Blueprint > pick this repo. See DEPLOY.md.
+# Public API only: SQLite inside the container (rebuilt from the repo's data files on every start),
+# no admin area (admin runs on the owner's laptop and publishes edits via git).
 services:
   - type: web
     name: coursedigi-api
@@ -11,17 +12,5 @@ services:
     healthCheckPath: /health
     autoDeploy: true
     envVars:
-      - key: DATABASE_URL          # Aiven "Service URI" (mysql://avnadmin:...@...:PORT/defaultdb?ssl-mode=REQUIRED)
-        sync: false
-      - key: DATABASE_SSL_CA_PEM   # Aiven "CA certificate" (paste the whole -----BEGIN CERTIFICATE----- block)
-        sync: false
       - key: CORS_ORIGINS          # your Vercel URL(s), comma-separated, e.g. https://coursedigi.vercel.app
         sync: false
-      - key: ADMIN_BOOTSTRAP_USERNAME
-        value: AdminVardaan
-      - key: ADMIN_BOOTSTRAP_PASSWORD   # set once for the first deploy, then delete it
-        sync: false
-      - key: ADMIN_COOKIE_SECURE
-        value: "true"
-      - key: ADMIN_ALLOWED_ORIGINS      # the admin UI is served by this service itself, so no other origin needed
-        value: ""

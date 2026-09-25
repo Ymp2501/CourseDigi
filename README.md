@@ -43,7 +43,7 @@ reminders, analytics, deployment, skill extraction.
 
 ## Deploying
 
-Full free-tier setup (Vercel + Render + Aiven MySQL), step by step: **[DEPLOY.md](DEPLOY.md)**.
+Free setup (Vercel for the website + Render for the API; admin stays on your laptop), step by step: **[DEPLOY.md](DEPLOY.md)**.
 
 ### Learner site on Vercel
 

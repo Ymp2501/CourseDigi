@@ -1,7 +1,7 @@
 """Load courses: every shared/curated/*.yaml (+ scraper/exports/courses.jsonl if present).
 
 Merge rule (CONTRACT §3), highest precedence first:
-  curated/courses.yaml  >  other curated/*.yaml (A-Z, e.g. courses_web.yaml)  >  scraped courses.jsonl
+  curated/admin_overrides.yaml (published admin edits)  >  curated/courses.yaml  >  other curated/*.yaml (A-Z, e.g. courses_web.yaml)  >  scraped courses.jsonl
 A record is dropped when a higher-precedence record has the same `id` or the same
 normalised `url`. Rows already in the DB that are superseded this way, or that vanished
 from the file they came from (`origin`), are deactivated (never deleted: progress rows

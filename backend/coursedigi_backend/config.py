@@ -49,13 +49,22 @@ class DataPaths:
 PRIMARY_CURATED = "courses.yaml"
 
 
+ADMIN_OVERRIDES_FILE = "admin_overrides.yaml"
+
+
 def curated_files(path: Path) -> list[Path]:
-    """Curated course files in precedence order: courses.yaml first, then the other *.yaml A-Z.
-    A file path is returned as-is."""
+    """Curated course files in precedence order: admin_overrides.yaml (edits published from the
+    admin area) first, then courses.yaml, then the other *.yaml A-Z. A file path is returned as-is."""
     if not path.is_dir():
         return [path]
     files = sorted(p for p in path.glob("*.yaml") if p.is_file())
-    return sorted(files, key=lambda p: (p.name != PRIMARY_CURATED, p.name))
+    return sorted(files, key=lambda p: (p.name != ADMIN_OVERRIDES_FILE, p.name != PRIMARY_CURATED, p.name))
+
+
+def admin_enabled() -> bool:
+    """ADMIN_ENABLED=false removes the whole /admin/api (used on the public deployment: admin runs
+    only on the owner's laptop)."""
+    return os.environ.get("ADMIN_ENABLED", "true").strip().lower() not in ("0", "false", "no", "off")
 
 
 def database_url() -> str:

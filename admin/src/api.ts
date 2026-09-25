@@ -83,6 +83,7 @@ export const api = {
     const res = await request('GET', '/overrides/export');
     return { text: await res.text(), count: Number(res.headers.get('X-Course-Count') || 0) };
   },
+  publishOverrides: () => json<{ path: string; count: number }>('POST', '/overrides/publish'),
   debug: (answers: Answers, roleId?: string) => json<DebugResult>('POST', '/recommend/debug', { answers, ...(roleId ? { roleId } : {}) }),
   demand: () => json<DemandResponse>('GET', '/demand'),
   usersSummary: () => json<UsersSummary>('GET', '/users/summary'),

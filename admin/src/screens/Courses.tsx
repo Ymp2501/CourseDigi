@@ -48,6 +48,19 @@ export function Courses() {
     }
   };
 
+  const [publishing, setPublishing] = useState(false);
+  const publish = async () => {
+    setPublishing(true);
+    try {
+      const { count } = await api.publishOverrides();
+      toast(`Saved ${count} edited course${count === 1 ? '' : 's'} to shared/curated/admin_overrides.yaml. Commit and push it to update the live site.`);
+    } catch (e) {
+      toast(e instanceof Error ? e.message : 'Publish failed', 'error');
+    } finally {
+      setPublishing(false);
+    }
+  };
+
   const data = list.data;
   return (
     <>
@@ -56,9 +69,15 @@ export function Courses() {
           <h1 tabIndex={-1}>Courses</h1>
           <p className="muted">Search, check and fix course records. Edits are saved as overrides and survive data reloads.</p>
         </div>
-        <button type="button" className="pill pill--outline pill--sm" onClick={exportYaml} disabled={exporting}>
-          {exporting ? 'Exporting…' : 'Export overrides YAML'}
-        </button>
+        <div className="row-actions">
+          <button type="button" className="pill pill--dark pill--sm" onClick={publish} disabled={publishing}
+            title="Writes shared/curated/admin_overrides.yaml in your repo folder. Then commit and push.">
+            {publishing ? 'Saving…' : 'Save edits for the live site'}
+          </button>
+          <button type="button" className="pill pill--outline pill--sm" onClick={exportYaml} disabled={exporting}>
+            {exporting ? 'Exporting…' : 'Download YAML'}
+          </button>
+        </div>
       </div>
       <form className="filters" role="search" onSubmit={(e) => e.preventDefault()}>
         <div className="field field--grow">

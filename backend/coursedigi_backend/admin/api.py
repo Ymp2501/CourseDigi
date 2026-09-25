@@ -439,6 +439,19 @@ def delete_override(request: Request, course_id: str, ctx: AdminCtx = Admin) -> 
     return {"ok": True, "note": "Override removed. File values come back on the next `load courses`."}
 
 
+@router.post("/overrides/publish")
+def publish_overrides(request: Request, ctx: AdminCtx = Admin) -> dict[str, Any]:
+    """Write shared/curated/admin_overrides.yaml on this machine; then commit + push it."""
+    from ..config import DataPaths
+
+    with _session(request) as s:
+        cur = DataPaths().curated
+        target, n = C.publish_overrides(s, cur if cur.is_dir() else cur.parent)
+        audit(s, ctx.id, "overrides.publish", "file", target.name, None, {"courses": n})
+        s.commit()
+    return {"path": str(target), "count": n}
+
+
 @router.get("/overrides/export")
 def export_overrides(request: Request, _: AdminCtx = Admin) -> Response:
     with _session(request) as s:
