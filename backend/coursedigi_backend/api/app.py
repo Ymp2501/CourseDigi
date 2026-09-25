@@ -55,10 +55,12 @@ def create_app(
     app.state.admin = AdminState(admin)
     # innermost first: the admin guard (CSRF header + security headers) runs inside CORS, so CORS
     # headers are added to its 403s too. Learner routes keep their own CORS rules (no credentials).
+    learner_origins = origins if origins is not None else cors_origins()
+    log.info("CORS: learner origins allowed: %s", learner_origins)
     app.add_middleware(AdminGuardMiddleware)
     app.add_middleware(
         SplitCORSMiddleware,
-        learner_origins=origins if origins is not None else cors_origins(),
+        learner_origins=learner_origins,
         admin_origins=list(admin.allowed_origins),
     )
     install_error_handlers(app)
@@ -72,7 +74,8 @@ def create_app(
             with request.app.state.session_factory() as s:
                 s.execute(text("SELECT 1"))
             data = snapshot_stats(snap(request))
-            return {"status": "ok", "db": "ok", "data": data}
+            # Public anyway (browsers see them in every CORS reply); shown so a hosting typo is easy to spot.
+            return {"status": "ok", "db": "ok", "data": data, "cors_origins": learner_origins}
         except Exception as e:  # noqa: BLE001 - health must answer, not crash
             log.warning("health check failed: %s", e)
             raise ApiError(503, "server", "database unavailable") from e

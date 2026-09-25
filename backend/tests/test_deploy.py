@@ -143,3 +143,5 @@ def test_cors_origins_tolerate_trailing_slash(monkeypatch):
 
     monkeypatch.setenv("CORS_ORIGINS", " https://coursedigi.vercel.app/ ,http://localhost:5173")
     assert cors_origins() == ["https://coursedigi.vercel.app", "http://localhost:5173"]
+    monkeypatch.setenv("CORS_ORIGINS", '"https://CourseDigi.vercel.app/start"\n')
+    assert cors_origins() == ["https://coursedigi.vercel.app"]

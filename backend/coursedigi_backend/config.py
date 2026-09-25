@@ -106,8 +106,17 @@ def mysql_connect_args() -> dict:
 
 def cors_origins() -> list[str]:
     raw = os.environ.get("CORS_ORIGINS", "http://localhost:5173,http://localhost:4173,http://127.0.0.1:5173,http://127.0.0.1:4173")
-    # Browsers send Origin without a trailing slash; tolerate "https://site.app/" typos in the setting.
-    return [o.strip().rstrip("/") for o in raw.split(",") if o.strip().rstrip("/")]
+    # Browsers send Origin as scheme://host, lower-case, no slash. Tolerate typos pasted into a hosting
+    # dashboard: quotes, spaces/newlines, a trailing slash or path, capitals, semicolons as separators.
+    out = []
+    for part in raw.replace(";", ",").replace("\n", ",").split(","):
+        o = part.strip().strip("'\"").strip()
+        if "://" in o:
+            scheme, rest = o.split("://", 1)
+            o = f"{scheme.lower()}://{rest.split('/', 1)[0].lower()}"
+        if o:
+            out.append(o)
+    return out
 
 
 # ------------------------------------------------------------------ admin area (see admin/README.md)
