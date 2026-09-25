@@ -12,5 +12,5 @@ services:
     healthCheckPath: /health
     autoDeploy: true
     envVars:
-      - key: CORS_ORIGINS          # your Vercel URL(s), comma-separated, e.g. https://coursedigi.vercel.app
-        sync: false
+      - key: CORS_ORIGINS          # the website address(es) allowed to call the API, comma-separated
+        value: https://coursedigi.vercel.app
