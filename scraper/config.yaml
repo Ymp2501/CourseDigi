@@ -39,6 +39,30 @@ cities:
   - name: Lucknow
     state: Uttar Pradesh
     aliases: ["lucknow", "lakhnau", "lakhnow", "लखनऊ", "लखनउ"]
+  - name: Indore
+    state: Madhya Pradesh
+    aliases: ["indore", "इंदौर"]
+  - name: Bhopal
+    state: Madhya Pradesh
+    aliases: ["bhopal", "भोपाल"]
+  - name: Patna
+    state: Bihar
+    aliases: ["patna", "पटना"]
+  - name: Kanpur
+    state: Uttar Pradesh
+    aliases: ["kanpur", "cawnpore", "कानपुर"]
+  - name: Delhi
+    state: Delhi
+    aliases: ["delhi", "new delhi", "delhi ncr", "दिल्ली", "नई दिल्ली"]
+  - name: Mumbai
+    state: Maharashtra
+    aliases: ["mumbai", "bombay", "navi mumbai", "मुंबई"]
+  - name: Bengaluru
+    state: Karnataka
+    aliases: ["bengaluru", "bangalore", "bengalooru", "बेंगलुरु", "बैंगलोर"]
+  - name: Hyderabad
+    state: Telangana
+    aliases: ["hyderabad", "secunderabad", "हैदराबाद"]
 
 # Role families. `keywords` are matched against the job TITLE (case-insensitive, substring
 # on word boundaries for Latin script). `search_queries` are what query-based sources

@@ -15,3 +15,6 @@ admin/dist/
 # local admin database (laptop only)
 backend/local.db
 *.sqlite3
+
+# Claude Code personal settings
+.claude/settings.local.json

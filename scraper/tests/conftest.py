@@ -44,6 +44,8 @@ def cfg() -> AppConfig:
     c.http.backoff_base_seconds = 0.01
     # Fixture postings span months; tests that need a window set it explicitly.
     c.demand.window_days = None
+    # Fixtures treat Mumbai/Bengaluru etc. as "other cities"; keep tests on the original two.
+    c.cities = [x for x in c.cities if x.name in ("Jaipur", "Lucknow")]
     return c
 
 
