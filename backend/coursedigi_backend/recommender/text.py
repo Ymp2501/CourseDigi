@@ -180,8 +180,8 @@ def demand_breakdown(parts: list[tuple[Bi, int]], days: int) -> Bi:
 def demand_thin(place: Bi, n: int, days: int) -> Bi:
     word = "job post" if n == 1 else "job posts"
     return Bi(
-        f"{place.en}: only {n} {word} in the last {days} days - not enough data to be sure",
-        f"{place.hi}: पिछले {days} दिनों में सिर्फ़ {n} नौकरियाँ - पक्का कहने के लिए डेटा कम है",
+        f"{place.en}: we found {n} {word} from the last {days} days - a small sample, so not enough to be sure",
+        f"{place.hi}: पिछले {days} दिनों की {n} नौकरियाँ मिलीं - हमारा सैंपल छोटा है, इसलिए पक्का नहीं कह सकते",
     )
 
 

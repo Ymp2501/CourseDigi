@@ -39,7 +39,7 @@ def test_relocation_widens_to_state_then_india(snap):
 
 def test_thin_data_is_honest(snap):
     out = recommend(snap, base_answers(cityId="jodhpur"))
-    assert "not enough data" in demand_of(out, "customer_support")["en"]
+    assert "small sample" in demand_of(out, "customer_support")["en"]
     assert "no job posts" in demand_of(out, "field_sales")["en"]
 
 
@@ -92,7 +92,7 @@ def test_unsampled_role_is_unknown_not_zero(snap):
 def test_sampled_with_zero_keeps_no_posts_text(snap):
     out = recommend(snap, base_answers(cityId="jodhpur"))
     assert "no job posts found" in demand_of(out, "field_sales")["en"]   # searched, found none
-    assert "not enough data" in demand_of(out, "customer_support")["en"]  # min_postings_for_signal wording kept
+    assert "small sample" in demand_of(out, "customer_support")["en"]  # min_postings_for_signal wording kept
     q = recommend(snap, base_answers(qualification="engineering", english="high", device="own_computer", budget="more"), "qa_tester")
     assert "no job posts found" in demand_of(q, "qa_tester")["en"]
     # no "not collected" note for a sampled role
@@ -157,4 +157,4 @@ def test_small_town_uses_named_data_city_and_no_false_widened_note(snap):
     from coursedigi_backend.recommender import text as T
     from coursedigi_backend.recommender.snapshot import Bi
 
-    assert "only 1 job post in" in T.demand_thin(Bi("X", "X"), 1, 60).en
+    assert "we found 1 job post from" in T.demand_thin(Bi("X", "X"), 1, 60).en

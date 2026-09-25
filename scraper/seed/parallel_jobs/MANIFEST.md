@@ -102,3 +102,67 @@ Collected 2026-09-24 for CourseDigi (Jaipur, Lucknow; entry level / fresher) wit
 | 0036_lucknow_cnc_operator.json | lucknow | cnc_operator | 10 | 4 | 1 |
 | 0037_jaipur_quality_inspector.json | jaipur | quality_inspector | 10 | 13 | 1 |
 | 0038_lucknow_quality_inspector.json | lucknow | quality_inspector | 10 | 7 | 1 |
+
+
+## Run 2 - eight new cities (2026-09-25)
+
+Collected 2026-09-25 for Indore, Bhopal, Patna, Kanpur, Delhi, Mumbai, Bengaluru and Hyderabad with the same tool,
+format and rules as run 1 (files `0039`-`0064`). The tool's top-level `session_id` is dropped from every saved
+`response`; `request` holds only `objective` and `search_queries`.
+
+- **Order:** breadth-first by role in the priority order electrician, tailor, data_entry_operator, home_tutor,
+  field_sales_executive, ... (telecaller was done first for all 8 cities). One call per role x city.
+- **Calls: 38.** **26 succeeded** (26 files), **12 were rate-limited** (`-32000 free-tier rate limit`), each followed by a
+  5-minute back-off. Collection **stopped after 4 consecutive rate-limit errors** at `hyderabad / tailor`.
+- **Covered:** telecaller (8 cities), electrician (8), tailor (7 - not Hyderabad), data_entry_operator (Indore, Bhopal,
+  Patna). Not reached: data_entry_operator for the other 5 cities and home_tutor, field_sales_executive,
+  social_media_executive, back_office_executive, cnc_operator, plumber, inventory_executive for all 8.
+- **Cards copied: 357** (Delhi 62, Bengaluru 60, Bhopal 44, Mumbai 44, Hyderabad 44, Patna 43, Indore 34, Kanpur 26).
+  Sources: myworkapp.in 105, apna.co 99, in.indeed.com 65, quikr.com 17, foundit.in 16, workindia.in 15,
+  simplyhired.co.in 10, jobhai.com 9, glassdoor.co.in 6, placementindia.com 5, others 10.
+- **Portal counts: 46.** One Kanpur count found on an electrician search (Tally jobs) carries its own
+  `role_hint: accounts_assistant`.
+- **Extra rules used in this run** (on top of run 1):
+  * expired or closed postings are skipped and named in `checks`: Glassdoor "Job expired", apna walk-ins whose date
+    range has passed, apna "last date to apply" in the past, internshala "Apply By" in the past / "Applications are
+    closed", scikey "Job is expired", CEDMAP closing date passed; WorkIndia cards from 2023/2024 are skipped as stale;
+  * Delhi means Delhi proper: Noida, Gurgaon, Greater Noida and Ghaziabad cards are skipped; Mumbai keeps MMR
+    localities that the portal itself labels Mumbai (Thane, Navi Mumbai, Bhiwandi, Uran ...); Mandideep (Bhopal) and
+    Nizamabad (Hyderabad) are skipped;
+  * cards whose title is not visible in the excerpt are skipped; so are job-seeker profile lists (kaam24; the
+    seekers' names in that excerpt are replaced with `[redacted]`), shop directories (rawdress) and salary-estimate pages;
+  * HR first names and "Contact HR <name>-<phone>" in excerpts are replaced with `[redacted]`.
+- **Thin results:** tailor searches for Indore, Bhopal, Patna and Kanpur returned only 1-3 tailor cards each; the
+  Patna tailor search returned none (its file holds other-role cards from the same pages). Several electrician
+  searches drifted to generic ITI pages.
+- The literal `+91` left in `0043_delhi_telecaller.json` is WorkIndia's form label ("Enter your mobile number +91"),
+  not a number; 10-digit strings starting 6-9 in `0044` / `0048` are parts of Glassdoor / Zoho job ids in URLs.
+
+| file | city | role_hint | results | cards copied | portal counts |
+|---|---|---|---|---|---|
+| 0039_indore_telecaller.json | indore | telecaller | 10 | 14 | 2 |
+| 0040_bhopal_telecaller.json | bhopal | telecaller | 10 | 14 | 2 |
+| 0041_patna_telecaller.json | patna | telecaller | 10 | 19 | 5 |
+| 0042_kanpur_telecaller.json | kanpur | telecaller | 10 | 16 | 2 |
+| 0043_delhi_telecaller.json | delhi | telecaller | 10 | 14 | 3 |
+| 0044_mumbai_telecaller.json | mumbai | telecaller | 10 | 13 | 1 |
+| 0045_bengaluru_telecaller.json | bengaluru | telecaller | 10 | 23 | 1 |
+| 0046_hyderabad_telecaller.json | hyderabad | telecaller | 10 | 19 | 0 |
+| 0047_indore_data_entry_operator.json | indore | data_entry_operator | 10 | 8 | 1 |
+| 0048_bhopal_data_entry_operator.json | bhopal | data_entry_operator | 10 | 18 | 3 |
+| 0049_patna_data_entry_operator.json | patna | data_entry_operator | 10 | 15 | 1 |
+| 0050_indore_electrician.json | indore | electrician | 10 | 9 | 2 |
+| 0051_bhopal_electrician.json | bhopal | electrician | 10 | 5 | 0 |
+| 0052_patna_electrician.json | patna | electrician | 10 | 6 | 0 |
+| 0053_kanpur_electrician.json | kanpur | electrician | 10 | 7 | 1 |
+| 0054_delhi_electrician.json | delhi | electrician | 10 | 24 | 4 |
+| 0055_mumbai_electrician.json | mumbai | electrician | 10 | 16 | 3 |
+| 0056_bengaluru_electrician.json | bengaluru | electrician | 10 | 15 | 3 |
+| 0057_hyderabad_electrician.json | hyderabad | electrician | 10 | 25 | 3 |
+| 0058_indore_tailor.json | indore | tailor | 10 | 3 | 0 |
+| 0059_bhopal_tailor.json | bhopal | tailor | 10 | 7 | 0 |
+| 0060_patna_tailor.json | patna | tailor | 10 | 3 | 0 |
+| 0061_kanpur_tailor.json | kanpur | tailor | 10 | 3 | 0 |
+| 0062_delhi_tailor.json | delhi | tailor | 10 | 24 | 3 |
+| 0063_mumbai_tailor.json | mumbai | tailor | 10 | 15 | 2 |
+| 0064_bengaluru_tailor.json | bengaluru | tailor | 10 | 22 | 4 |
