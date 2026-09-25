@@ -136,3 +136,10 @@ def test_publish_then_fresh_load_serves_the_edit(tmp_path, monkeypatch):
         s.commit()
         assert s.get(Course, cid).total_hours == 7.5
         assert s.query(CourseOverride).count() == 0
+
+
+def test_cors_origins_tolerate_trailing_slash(monkeypatch):
+    from coursedigi_backend.config import cors_origins
+
+    monkeypatch.setenv("CORS_ORIGINS", " https://coursedigi.vercel.app/ ,http://localhost:5173")
+    assert cors_origins() == ["https://coursedigi.vercel.app", "http://localhost:5173"]
