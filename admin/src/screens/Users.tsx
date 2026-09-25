@@ -1,5 +1,5 @@
 import { api } from '../api';
-import { ErrorBox, Loading, Tile, fmt } from '../components/ui';
+import { ErrorBox, Loading, PageHead, Tile, fmt } from '../components/ui';
 import { useAsync } from '../hooks';
 
 export function Users() {
@@ -7,12 +7,9 @@ export function Users() {
   const d = res.data;
   return (
     <>
-      <div className="page-head">
-        <div>
-          <h1 tabIndex={-1}>Users &amp; outcomes</h1>
-          <p className="muted">Aggregates only. No individual learner data is shown in the admin.</p>
-        </div>
-      </div>
+      <PageHead eyebrow="Learners" title="Users & outcomes">
+        Aggregates only. No individual learner data is shown in the admin.
+      </PageHead>
       {res.loading && !d && <Loading />}
       {res.error && <ErrorBox error={res.error} onRetry={res.reload} />}
       {d && (

@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import { useMeta } from '../App';
 import { api } from '../api';
-import { Empty, ErrorBox, InlineLoading, Loading, inr, useToast } from '../components/ui';
+import { Download } from '../components/Icons';
+import { Badge, Empty, ErrorBox, InlineLoading, Loading, PageHead, inr, useToast } from '../components/ui';
 import { useAsync, useDebounced } from '../hooks';
 import { setQuery, useLoc } from '../router';
 import { CourseEditor } from './CourseEditor';
@@ -64,21 +65,17 @@ export function Courses() {
   const data = list.data;
   return (
     <>
-      <div className="page-head">
-        <div>
-          <h1 tabIndex={-1}>Courses</h1>
-          <p className="muted">Search, check and fix course records. Edits are saved as overrides and survive data reloads.</p>
-        </div>
-        <div className="row-actions">
-          <button type="button" className="pill pill--dark pill--sm" onClick={publish} disabled={publishing}
-            title="Writes shared/curated/admin_overrides.yaml in your repo folder. Then commit and push.">
-            {publishing ? 'Saving…' : 'Save edits for the live site'}
-          </button>
-          <button type="button" className="pill pill--outline pill--sm" onClick={exportYaml} disabled={exporting}>
-            {exporting ? 'Exporting…' : 'Download YAML'}
-          </button>
-        </div>
-      </div>
+      <PageHead eyebrow="Catalogue" title="Courses" actions={<>
+        <button type="button" className="pill pill--dark pill--sm" onClick={publish} disabled={publishing}
+          title="Writes shared/curated/admin_overrides.yaml in your repo folder. Then commit and push.">
+          <span className="pill__label">{publishing ? 'Saving…' : 'Save edits for the live site'}</span><Badge />
+        </button>
+        <button type="button" className="pill pill--outline pill--sm" onClick={exportYaml} disabled={exporting}>
+          <Download className="pill__icon" />{exporting ? 'Exporting…' : 'Download YAML'}
+        </button>
+      </>}>
+        Search, check and fix course records. Edits are saved as overrides and survive data reloads.
+      </PageHead>
       <form className="filters" role="search" onSubmit={(e) => e.preventDefault()}>
         <div className="field field--grow">
           <label className="field__label" htmlFor="cq">Search</label>

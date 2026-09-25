@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { api } from '../api';
-import { Empty, ErrorBox, Loading, when } from '../components/ui';
+import { Refresh } from '../components/Icons';
+import { Empty, ErrorBox, Loading, PageHead, when } from '../components/ui';
 import { useAsync } from '../hooks';
 
 export function Audit() {
@@ -11,13 +12,10 @@ export function Audit() {
   const rows = (res.data ?? []).filter((a) => !action || a.action === action);
   return (
     <>
-      <div className="page-head">
-        <div>
-          <h1 tabIndex={-1}>Audit log</h1>
-          <p className="muted">Sign-ins, course edits and account changes, newest first.</p>
-        </div>
-        <button type="button" className="pill pill--outline pill--sm" onClick={res.reload} disabled={res.loading}>Refresh</button>
-      </div>
+      <PageHead eyebrow="Security" title="Audit log"
+        actions={<button type="button" className="pill pill--outline pill--sm" onClick={res.reload} disabled={res.loading}><Refresh className="pill__icon" />Refresh</button>}>
+        Sign-ins, course edits and account changes, newest first.
+      </PageHead>
       <div className="filters">
         <div className="field">
           <label className="field__label" htmlFor="aa">Action</label>

@@ -1,6 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import { api, ApiError, setSessionExpiredHandler } from './api';
-import { ErrorBox, Loading, ToastProvider, useToast } from './components/ui';
+import { Book, Chart, Flask, Grid, LogOut, People, Shield, Spark } from './components/Icons';
+import { ErrorBox, Loading, PageHead, ToastProvider, useToast } from './components/ui';
 import { useAsync } from './hooks';
 import { useLoc } from './router';
 import { Audit } from './screens/Audit';
@@ -20,12 +21,12 @@ export const useMeta = (): Meta => {
 };
 
 const NAV = [
-  { path: '/', label: 'Dashboard' },
-  { path: '/courses', label: 'Courses' },
-  { path: '/recommender', label: 'Recommender tester' },
-  { path: '/demand', label: 'Demand' },
-  { path: '/users', label: 'Users & outcomes' },
-  { path: '/audit', label: 'Audit log' },
+  { path: '/', label: 'Dashboard', Icon: Grid },
+  { path: '/courses', label: 'Courses', Icon: Book },
+  { path: '/recommender', label: 'Recommender tester', Icon: Flask },
+  { path: '/demand', label: 'Demand', Icon: Chart },
+  { path: '/users', label: 'Users & outcomes', Icon: People },
+  { path: '/audit', label: 'Audit log', Icon: Shield },
 ];
 
 export function App() {
@@ -65,8 +66,8 @@ function Root() {
     return () => setSessionExpiredHandler(null);
   }, []);
 
-  if (status === 'checking') return <Loading label="Checking your session…" />;
-  if (status === 'error' && checkError) return <div className="content"><ErrorBox error={checkError} onRetry={check} /></div>;
+  if (status === 'checking') return <div className="boot"><Loading label="Checking your session…" /></div>;
+  if (status === 'error' && checkError) return <div className="boot"><ErrorBox error={checkError} onRetry={check} /></div>;
   if (status === 'out' || !me) {
     return <Login notice={notice} onSignedIn={(m) => { setNotice(null); setMe(m); setStatus('in'); }} />;
   }
@@ -104,33 +105,44 @@ function Shell({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
     case '/demand': page = <Demand />; break;
     case '/users': page = <Users />; break;
     case '/audit': page = <Audit />; break;
-    default: page = <><h1 tabIndex={-1}>Page not found</h1><p><a href="#/">Go to the dashboard</a></p></>;
+    default: page = <><PageHead eyebrow="Error 404" title="Page not found" /><p><a href="#/">Go to the dashboard</a></p></>;
   }
 
   return (
     <div className="app">
       <a className="skip" href="#main" onClick={(e) => { e.preventDefault(); main.current?.focus(); }}>Skip to content</a>
-      <header className="topbar">
-        <a className="brand" href="#/"><span className="brand__mark" aria-hidden="true">✦</span>CourseDigi <span className="brand__tag">Admin</span></a>
-        <div className="topbar__user">
-          <span className="muted">Signed in as <strong style={{ color: 'var(--ink)' }}>{me.username}</strong></span>
-          <button type="button" className="pill pill--outline pill--sm" onClick={logout} disabled={busy}>{busy ? 'Signing out…' : 'Sign out'}</button>
-        </div>
-      </header>
-      <div className="layout">
+      <header className="side">
+        <a className="brand" href="#/">
+          <span className="brand__mark" aria-hidden="true"><Spark /></span>
+          <span className="brand__name">CourseDigi</span> <span className="brand__tag">Admin</span>
+        </a>
         <nav className="nav" aria-label="Admin sections">
           <ul>
-            {NAV.map((n) => (
-              <li key={n.path}><a href={`#${n.path}`} aria-current={loc.path === n.path ? 'page' : undefined}>{n.label}</a></li>
+            {NAV.map(({ path, label, Icon }) => (
+              <li key={path}>
+                <a href={`#${path}`} aria-current={loc.path === path ? 'page' : undefined}>
+                  <span className="nav__icon"><Icon /></span>{label}
+                </a>
+              </li>
             ))}
           </ul>
         </nav>
-        <main className="content" id="main" ref={main} tabIndex={-1} style={{ outline: 'none' }}>
+        <div className="side__user">
+          <span className="side__avatar" aria-hidden="true">{me.username.slice(0, 1).toUpperCase()}</span>
+          <span className="side__who">Signed in as <strong>{me.username}</strong></span>
+          <button type="button" className="pill pill--outline pill--sm side__out" onClick={logout} disabled={busy}>
+            <LogOut className="pill__icon" />{busy ? 'Signing out…' : 'Sign out'}
+          </button>
+        </div>
+      </header>
+      <main className="content" id="main" ref={main} tabIndex={-1} style={{ outline: 'none' }}>
+        <div className="content__inner">
           {meta.loading && !meta.data ? <Loading /> : meta.error ? <ErrorBox error={meta.error} onRetry={meta.reload} /> : meta.data && (
             <MetaCtx.Provider value={meta.data}>{page}</MetaCtx.Provider>
           )}
-        </main>
-      </div>
+        </div>
+        <p className="content__mark" aria-hidden="true">CourseDigi</p>
+      </main>
     </div>
   );
 }

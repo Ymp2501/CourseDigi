@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import { useMeta } from '../App';
 import { api, ApiError } from '../api';
-import { Empty, ErrorBox, InlineLoading, MultiSelect, inr } from '../components/ui';
+import { Badge, Empty, ErrorBox, InlineLoading, MultiSelect, PageHead, inr } from '../components/ui';
 import { useDebounced } from '../hooks';
 import type { Answers, City, DebugResult, DebugRole } from '../types';
 
@@ -83,12 +83,9 @@ export function Recommender() {
 
   return (
     <>
-      <div className="page-head">
-        <div>
-          <h1 tabIndex={-1}>Recommender tester</h1>
-          <p className="muted">Runs the real recommender on any answers and shows why each role ranked where it did. Nothing is saved.</p>
-        </div>
-      </div>
+      <PageHead eyebrow="Diagnostics" title="Recommender tester">
+        Runs the real recommender on any answers and shows why each role ranked where it did. Nothing is saved.
+      </PageHead>
       <form className="card card--soft" onSubmit={run} aria-labelledby="ans-h">
         <h2 id="ans-h">Answers</h2>
         <div className="form-grid" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(12rem, 1fr))' }}>
@@ -122,7 +119,7 @@ export function Recommender() {
           </div>
         </div>
         <div className="actions">
-          <button type="submit" className="pill pill--dark" disabled={busy || !a.cityId}>{busy ? 'Running…' : 'Run recommender'}</button>
+          <button type="submit" className="pill pill--dark" disabled={busy || !a.cityId}><span className="pill__label">{busy ? 'Running…' : 'Run recommender'}</span><Badge /></button>
           <button type="button" className="pill pill--light" onClick={() => { setA(DEFAULTS); setRoleId(''); }}>Reset answers</button>
           {busy && <InlineLoading label="Running" />}
         </div>

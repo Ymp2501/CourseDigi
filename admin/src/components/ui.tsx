@@ -1,5 +1,23 @@
 import { createContext, useCallback, useContext, useId, useMemo, useRef, useState, type ReactNode } from 'react';
 import { ApiError } from '../api';
+import { ArrowRight } from './Icons';
+
+/** Page header: orange-dot eyebrow, big title (focused on route change by App), lead text, actions. */
+export function PageHead({ eyebrow, title, children, actions }: { eyebrow: string; title: ReactNode; children?: ReactNode; actions?: ReactNode }) {
+  return (
+    <header className="page-head">
+      <div className="page-head__text">
+        <span className="eyebrow"><span className="eyebrow__dot" aria-hidden="true" />{eyebrow}</span>
+        <h1 tabIndex={-1}>{title}</h1>
+        {children && <p className="page-head__lead">{children}</p>}
+      </div>
+      {actions && <div className="row-actions">{actions}</div>}
+    </header>
+  );
+}
+
+/** White circular arrow badge for the primary (dark) pill, as on the learner site. Decorative. */
+export const Badge = () => <span className="pill__badge" aria-hidden="true"><ArrowRight /></span>;
 
 export function Loading({ label = 'Loading…' }: { label?: string }) {
   return (
@@ -75,7 +93,8 @@ export function ToastProvider({ children }: { children: ReactNode }) {
       <div className="toasts" role="status" aria-live="polite">
         {items.map((t) => (
           <div key={t.id} className={`toast${t.kind === 'error' ? ' toast--error' : ''}`}>
-            <span>{t.text}</span>
+            <span className="toast__dot" aria-hidden="true" />
+            <span className="toast__text">{t.text}</span>
             <button type="button" aria-label="Dismiss" onClick={() => close(t.id)}>×</button>
           </div>
         ))}

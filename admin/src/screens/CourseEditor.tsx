@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { useMeta } from '../App';
 import { api, ApiError } from '../api';
-import { ErrorBox, Field, InlineLoading, Loading, MultiSelect, useToast, when } from '../components/ui';
+import { Badge, ErrorBox, Field, InlineLoading, Loading, MultiSelect, useToast, when } from '../components/ui';
 import { useAsync } from '../hooks';
 import type { CourseDetail, CourseRecord } from '../types';
 
@@ -58,7 +58,10 @@ export function CourseEditor({ id, onClose, onSaved }: { id: string; onClose: ()
   return (
     <aside className="panel" aria-labelledby="edit-title">
       <div className="panel__head">
-        <h2 id="edit-title" ref={headRef} tabIndex={-1}>Edit course</h2>
+        <div>
+          <span className="eyebrow"><span className="eyebrow__dot" aria-hidden="true" />Course record</span>
+          <h2 id="edit-title" ref={headRef} tabIndex={-1}>Edit course</h2>
+        </div>
         <button type="button" className="pill pill--outline pill--sm" onClick={onClose}>Close</button>
       </div>
       {detail.loading && !detail.data && <Loading />}
@@ -240,7 +243,7 @@ function EditorBody({ detail, setDetail, onSaved, reload }: { detail: CourseDeta
           {text('notes', 'Notes', { area: true, span2: true, hint: 'Unverified courses must say what needs checking' })}
         </>)}
         <div className="sticky-actions">
-          <button type="submit" className="pill pill--dark" disabled={!dirty || saving}>{saving ? 'Saving…' : dirty ? `Save ${Object.keys(changes).length} change${Object.keys(changes).length > 1 ? 's' : ''}` : 'No changes'}</button>
+          <button type="submit" className="pill pill--dark" disabled={!dirty || saving}><span className="pill__label">{saving ? 'Saving…' : dirty ? `Save ${Object.keys(changes).length} change${Object.keys(changes).length > 1 ? 's' : ''}` : 'No changes'}</span>{dirty && <Badge />}</button>
           {dirty && <button type="button" className="pill pill--light" onClick={() => { setForm(orig); setErrors({}); setTopError(null); }}>Discard</button>}
           {saving && <InlineLoading label="Saving" />}
         </div>

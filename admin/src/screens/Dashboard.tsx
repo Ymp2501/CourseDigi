@@ -1,5 +1,6 @@
 import { api } from '../api';
-import { Empty, ErrorBox, fmt, Loading, Tile, when } from '../components/ui';
+import { Refresh } from '../components/Icons';
+import { Empty, ErrorBox, fmt, Loading, PageHead, Tile, when } from '../components/ui';
 import { useAsync } from '../hooks';
 import type { Overview } from '../types';
 
@@ -11,13 +12,10 @@ export function Dashboard() {
   const ov = useAsync(() => api.overview(), []);
   return (
     <>
-      <div className="page-head">
-        <div>
-          <h1 tabIndex={-1}>Dashboard</h1>
-          <p className="muted">What is in the database right now, and what needs attention.</p>
-        </div>
-        <button type="button" className="pill pill--outline pill--sm" onClick={ov.reload} disabled={ov.loading}>Refresh</button>
-      </div>
+      <PageHead eyebrow="Overview" title="Dashboard"
+        actions={<button type="button" className="pill pill--outline pill--sm" onClick={ov.reload} disabled={ov.loading}><Refresh className="pill__icon" />Refresh</button>}>
+        What is in the database right now, and what needs attention.
+      </PageHead>
       {ov.loading && !ov.data && <Loading />}
       {ov.error && <ErrorBox error={ov.error} onRetry={ov.reload} />}
       {ov.data && <Body d={ov.data} />}

@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { api } from '../api';
-import { Empty, ErrorBox, Loading, fmt } from '../components/ui';
+import { Empty, ErrorBox, Loading, PageHead, fmt } from '../components/ui';
 import { useAsync } from '../hooks';
 import { setQuery, useLoc } from '../router';
 import type { DemandRole } from '../types';
@@ -37,12 +37,9 @@ export function Demand() {
 
   return (
     <>
-      <div className="page-head">
-        <div>
-          <h1 tabIndex={-1}>Demand</h1>
-          <p className="muted">Job-posting demand per city from the scraper exports: which roles were searched, how many postings, top skills.</p>
-        </div>
-      </div>
+      <PageHead eyebrow="Job market" title="Demand">
+        Job-posting demand per city from the scraper exports: which roles were searched, how many postings, top skills.
+      </PageHead>
       {res.loading && !res.data && <Loading />}
       {res.error && <ErrorBox error={res.error} onRetry={res.reload} />}
       {res.data && cities.length === 0 && <Empty>No demand data loaded. Run <span className="mono">coursedigi-backend load demand</span>.</Empty>}

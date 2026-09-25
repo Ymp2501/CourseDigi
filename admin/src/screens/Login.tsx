@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { api, API_BASE, ApiError } from '../api';
+import { Spark } from '../components/Icons';
+import { Badge } from '../components/ui';
 import type { Me } from '../types';
 
 export function Login({ onSignedIn, notice }: { onSignedIn: (m: Me) => void; notice: string | null }) {
@@ -42,9 +44,12 @@ export function Login({ onSignedIn, notice }: { onSignedIn: (m: Me) => void; not
 
   return (
     <main className="login">
+      <p className="login__mark" aria-hidden="true">CourseDigi</p>
       <div className="login__card">
+        <span className="login__logo" aria-hidden="true"><Spark /></span>
         <span className="eyebrow"><span className="eyebrow__dot" aria-hidden="true" />CourseDigi Admin</span>
         <h1>Sign in</h1>
+        <p className="login__lead">Course records, demand data and the recommender, for the site owner.</p>
         {notice && !error && <p className="alert alert--info" role="status">{notice}</p>}
         {error && <p className="alert alert--error" role="alert" id="login-error">{error}</p>}
         <form onSubmit={submit} noValidate className="stack">
@@ -68,9 +73,11 @@ export function Login({ onSignedIn, notice }: { onSignedIn: (m: Me) => void; not
               </button>
             </div>
           </div>
-          <button type="submit" className="pill pill--dark pill--block" disabled={busy}>{busy ? 'Signing in…' : 'Sign in'}</button>
+          <button type="submit" className="pill pill--dark pill--block" disabled={busy}>
+            <span className="pill__label">{busy ? 'Signing in…' : 'Sign in'}</span><Badge />
+          </button>
         </form>
-        <p className="muted" style={{ fontSize: '0.875rem', marginTop: '1rem' }}>
+        <p className="login__foot">
           API: <span className="mono">{API_BASE}</span>. After 5 wrong passwords the account is locked for 15 minutes.
         </p>
       </div>
