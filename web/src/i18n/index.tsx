@@ -1,20 +1,20 @@
 // Tiny i18n: nested JSON -> flat dotted keys; t(key, vars) with {name} interpolation.
-// Hindi is bundled (default language). Other languages are lazy-loaded on first switch.
+// English is bundled (default language). Other languages (Hindi) are lazy-loaded on first switch.
 // To add a language: add locales/xx.json (same keys), a loader below, and a label in LANG_LABELS.
 import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from 'react';
 import type { Bilingual, Lang } from '../api/types';
-import hi from './locales/hi.json';
+import en from './locales/en.json';
 import { readStore, writeStore } from '../lib/storage';
 
 type Dict = Record<string, string>;
 type Vars = Record<string, string | number>;
 
-export const LANGS: Lang[] = ['hi', 'en'];
+export const LANGS: Lang[] = ['en', 'hi'];
 const STORAGE_KEY = 'cd.lang'; // the ONLY localStorage key the app uses (not personal data)
 
 const loaders: Record<Lang, () => Promise<{ default: unknown }>> = {
-  hi: async () => ({ default: hi }),
-  en: () => import('./locales/en.json'),
+  en: async () => ({ default: en }),
+  hi: () => import('./locales/hi.json'),
 };
 
 function flatten(obj: unknown, prefix = '', out: Dict = {}): Dict {
@@ -26,7 +26,7 @@ function flatten(obj: unknown, prefix = '', out: Dict = {}): Dict {
   return out;
 }
 
-const dicts: Partial<Record<Lang, Dict>> = { hi: flatten(hi) };
+const dicts: Partial<Record<Lang, Dict>> = { en: flatten(en) };
 
 export async function loadLang(lang: Lang): Promise<void> {
   if (!dicts[lang]) dicts[lang] = flatten((await loaders[lang]()).default);
@@ -34,7 +34,7 @@ export async function loadLang(lang: Lang): Promise<void> {
 
 export function initialLang(): Lang {
   const saved = readStore('local', STORAGE_KEY);
-  return saved === 'en' || saved === 'hi' ? saved : 'hi';
+  return saved === 'en' || saved === 'hi' ? saved : 'en'; // no saved choice → English (owner decision)
 }
 
 function interpolate(s: string, vars?: Vars) {

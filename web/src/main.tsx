@@ -15,7 +15,7 @@ async function start() {
   try {
     await loadLang(lang);
   } catch {
-    lang = 'hi'; // English chunk failed (offline) — Hindi is bundled, so fall back to it
+    lang = 'en'; // Hindi chunk failed (offline) — English is bundled, so fall back to it
   }
   document.documentElement.lang = lang;
   createRoot(document.getElementById('root')!).render(

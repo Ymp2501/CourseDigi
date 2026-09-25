@@ -42,7 +42,10 @@
   "footer": {
     "tagline": "Your personal course roadmap, based on the jobs in your city.",
     "education": "Education help",
-    "note": "Most courses are free. No sign-in: your answers stay on your phone."
+    "note": "Most courses are free. No sign-in: your answers stay on your phone.",
+    "cta": "See your\nroadmap today",
+    "colStart": "Start",
+    "colData": "Your data"
   },
   "offline": {
     "title": "You're offline.",
@@ -70,19 +73,99 @@
   "lang": { "hi": "Hindi", "en": "English" },
   "landing": {
     "eyebrow": "For people looking for work",
-    "title": "The right courses for the jobs your city is hiring for — mostly free.",
+    "title": "The right courses\nfor the jobs your\ncity is hiring for —\nmostly free.",
     "lead": "Answer a few simple questions. We'll show which jobs you can realistically get, and which courses to take, in what order.",
     "cta": "Get started",
     "howTitle": "How it works",
-    "step": { "answer": "Answer questions", "roadmap": "Get your roadmap", "learn": "Learn", "job": "Get a job" },
-    "whyTitle": "Why CourseDigi",
-    "stat": {
-      "free": { "big": "₹0", "text": "Free courses first. A paid course only if it's really worth it and fits your budget." },
-      "lang": { "big": "2 languages", "text": "Hindi and English — switch any time." },
-      "phone": { "big": "5 minutes", "text": "Finish the questions on your phone. Works on low data too." }
+    "step": {
+      "answer": "Answer questions",
+      "roadmap": "Get your roadmap",
+      "learn": "Learn",
+      "job": "Get a job"
     },
     "continue": "Continue to my roadmap",
-    "storageBlocked": "Your browser is blocking saving on this phone. You can still see a roadmap, but nothing will be saved."
+    "storageBlocked": "Your browser is blocking saving on this phone. You can still see a roadmap, but nothing will be saved.",
+    "trust": "300+ free courses · 200+ in Hindi",
+    "how": "How it works",
+    "bar": {
+      "cities": "Starting with Jaipur · Lucknow",
+      "lang": "Hindi and English",
+      "scroll": "Scroll down"
+    },
+    "band": {
+      "a": "Questions",
+      "b": "Roadmap",
+      "c": "Job",
+      "sr": "A few answers give you a roadmap, and the roadmap leads to a job."
+    },
+    "howEyebrow": "4 easy steps",
+    "stepDesc": {
+      "answer": "Your studies, city and what you can do — simple questions on your phone.",
+      "roadmap": "The jobs that suit you, and which courses to take in what order.",
+      "learn": "Free courses first. A paid one only if it's really worth it.",
+      "job": "Finish the courses, note your progress and get ready to apply."
+    },
+    "stepTag": {
+      "answer1": "5 minutes",
+      "answer2": "Low data",
+      "roadmap1": "Based on your city",
+      "learn1": "Free first",
+      "job1": "Entry-level jobs"
+    },
+    "fieldsEyebrow": "What kind of work",
+    "fieldsTitle": "Fields we find courses for",
+    "field": {
+      "it": {
+        "name": "IT & tech support",
+        "desc": "Computers, hardware and help-desk work"
+      },
+      "office": {
+        "name": "Data entry & back office",
+        "desc": "Typing, Excel, Tally and office work"
+      },
+      "sales": {
+        "name": "Sales & customer service",
+        "desc": "Retail, e-commerce, BPO and tele-calling"
+      },
+      "trades": {
+        "name": "Skilled trades",
+        "desc": "Electrician, tailoring, mobile repair, plumbing"
+      },
+      "health": {
+        "name": "Healthcare support",
+        "desc": "Hospital, lab and pharmacy assistant roles"
+      },
+      "teach": {
+        "name": "Education & teaching",
+        "desc": "Teaching assistant, tutor, pre-school"
+      }
+    },
+    "fieldsMore": "24 fields in all — these are just a few.",
+    "statsEyebrow": "Our course list",
+    "statsTitle": "By the numbers",
+    "stat": {
+      "courses": "courses in our list",
+      "free": "free courses",
+      "roles": "kinds of entry-level job",
+      "fields": "fields of work"
+    },
+    "card": {
+      "label": "What CourseDigi offers",
+      "prev": "Previous",
+      "next": "Next",
+      "city": {
+        "title": "Jobs in your city",
+        "text": "Courses for the jobs that are in demand."
+      },
+      "free": {
+        "title": "Free courses first",
+        "text": "A paid course only if it's really worth it."
+      },
+      "lang": {
+        "title": "In Hindi",
+        "text": "Hindi and English — switch any time."
+      }
+    }
   },
   "entry": {
     "eyebrow": "First question",

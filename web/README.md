@@ -1,7 +1,7 @@
 # CourseDigi — web front end (v1)
 
 A small React + TypeScript app (Vite) that builds a personalised course roadmap toward entry-level jobs.
-Hindi first, English second. Built for low-end Android phones on patchy mobile data.
+English by default, Hindi one tap away (the choice is remembered). Built for low-end Android phones on patchy mobile data.
 
 - No router, i18n, UI or animation libraries: only `react` and `react-dom` at runtime.
 - **No sign-in.** No OTP, phone number, email or password. "Create my account" saves the learner's data
@@ -29,7 +29,7 @@ static host or sub-folder with no server config.
 
 ```
 web/
-  index.html                 fonts (Onest + Noto Sans Devanagari), <html lang="hi">
+  index.html                 fonts (Onest + Noto Sans Devanagari), <html lang="en">
   scripts/check-i18n.mjs     locale key / placeholder / usage check (exits 1 on problems)
   src/
     main.tsx                 bootstraps i18n, session, flash providers
@@ -44,7 +44,7 @@ web/
     config/
       questions.ts           onboarding questions as data (order, conditions, options)
       skills.config.json     onboarding skills checklist (served via api.getSkillsConfig)
-    i18n/                    tiny i18n provider + locales/hi.json, en.json
+    i18n/                    tiny i18n provider + locales/en.json (default, bundled), hi.json (lazy)
     store/                   session (the profile on this device as React state) + flash messages
     lib/                     hash router, useAsync, useOnline, validation, storage helpers, age
     components/              Header, Menu, Footer, StateView, ProfileGate, ErrorBoundary, Form, CityPicker, …
@@ -77,7 +77,8 @@ Get started otherwise. There is no log out (there is nothing to log out of).
 
 ## Language strings
 
-All UI text lives in `src/i18n/locales/hi.json` and `en.json` (nested objects, dotted keys in code).
+All UI text lives in `src/i18n/locales/en.json` and `hi.json` (nested objects, dotted keys in code).
+`en.json` is the reference file for `check:i18n` (every other locale must have exactly its keys).
 
 **Add a string**
 1. Add the key to **both** files, e.g. `"roadmap": { "hello": "नमस्ते {name}" }` / `"Hello {name}"`.
@@ -97,8 +98,11 @@ arrives from the API as `{ hi, en }` objects and is shown with `pick(value)`.
 3. Widen `Lang` in `src/api/types.ts` and add `mr` to every `Bilingual` in the data (or let `pick`
    fall back), and turn `LangSwitch` into a small list.
 
-Hindi is bundled (it is the default); other languages are separate chunks loaded on first switch.
-The choice is remembered in `localStorage["cd.lang"]` (for everyone, profile or not).
+English is bundled (it is the default when nothing is saved); Hindi and any other language is a
+separate chunk (~10 KB gzip for Hindi) loaded on first switch, or before the first render when a saved
+choice says Hindi. If that chunk can't load (offline), the app starts in English. The Devanagari font
+needs no extra step: Google Fonts serves it by `unicode-range`, so the phone downloads it only when
+Hindi text is on screen. The choice is remembered in `localStorage["cd.lang"]` (for everyone, profile or not).
 
 ## Where the learner's data lives (device-only accounts)
 
@@ -222,7 +226,11 @@ with a matching `preferredTrades` a small boost.
 - Status messages use `role="status"`/`role="alert"`; progress is text ("सवाल 3 / 11" — everyday Hindi instead of the more formal "प्रश्न") + an
   `aria-hidden` bar. The city picker is an ARIA 1.2 combobox.
 - Rem-based sizes (works at 200% system font size with no sideways scrolling); 48px touch targets.
-- Initial JS ≈ 62 KB gzip (React DOM is ~42 KB of that); every other screen is its own small chunk.
+- Initial JS ≈ 63 KB gzip (React DOM is ~42 KB of that; Landing and the English strings are in it);
+  every other screen, the mock engine and the Hindi strings are their own small chunks.
+- Landing motion (line reveal, scroll reveals, count-up, hero drift) is CSS + one IntersectionObserver
+  per section, runs once, and is off under `prefers-reduced-motion`; content never waits on it (no
+  IntersectionObserver → everything is shown at once).
 
 ## Known limitations
 

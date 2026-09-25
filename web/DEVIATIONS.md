@@ -12,11 +12,12 @@ four-pill band, header + full-screen menu) comes from Lumora. These are the plac
    dim phone displays.
 2. **No vw-based root font-size / adaptive grid.** `html { font-size: 100% }` and everything in `rem`.
    *Why:* a vw root size overrides the phone's font-size setting (WCAG 1.4.4 Resize Text). The layout
-   was checked at 200% text size at 375px with no sideways scrolling. (The one `vw` left is the size of
-   the decorative, `aria-hidden` footer watermark.)
+   was checked at 200% text size at 375px with no sideways scrolling. (The only `vw` left is the size of
+   the two decorative, `aria-hidden` "CourseDigi" watermarks, clamped 3.5–13rem.)
 3. **No Lenis smooth scroll, no page loader, no canvas liquid-reveal hero, no remote hero images.**
-   The hero is a CSS gradient panel; motion is limited to short colour/transform transitions and the
-   spinner, all switched off under `prefers-reduced-motion`.
+   The hero's "liquid" look is four layered CSS radial gradients (greys `#ecebe9`/`#d9d8d5`/`#c9c9c9` and a
+   faint accent glow) on one pseudo-element that drifts slowly (transform only, 26s). All motion, including
+   the landing reveals below, is switched off under `prefers-reduced-motion`.
    *Why:* weight and CPU on low-end Android phones and slow data; a loader delays the first useful paint.
 4. **Fonts:** one stack `'Onest','Noto Sans Devanagari',system-ui,sans-serif`; headings line-height
    1.25–1.3 (template .98 clips Devanagari matras), body 1.6. Negative letter-spacing (−0.02em) only on
@@ -33,10 +34,11 @@ four-pill band, header + full-screen menu) comes from Lumora. These are the plac
 
 ## Other deviations
 
-9. **Four-pill band** ("Answer questions → Get roadmap → Learn → Get job"): the gradient pill uses a
-   darkened gradient `#a85a28 → #7a4018` because white text on the template's `#cf8047` is only ~3:1.
-   The template's dark pill in the band became `#e3e2df` with dark text, so no non-button looks like the
-   primary button. On phones the band stacks vertically with downward arrows.
+9. **Four-pill band** ("सवाल / रास्ता / → / नौकरी", "Questions / Roadmap / → / Job", the template's
+   "We / Build / → / Better"): the gradient pill uses `#b15f2c → #8a4719` because white text on the
+   template's `#cf8047` is only ~3:1 (4.6:1 at the lightest end here, and it is large text). The dark tile
+   holds only the arrow, so it cannot be mistaken for a button. The band is `aria-hidden` with a
+   visually hidden sentence saying the same thing. On phones it stacks and the arrow points down.
 10. **Header controls** are bordered light buttons with visible text ("English"/"हिन्दी", "मेन्यू"/"Menu")
     rather than icon-only, for first-time web users. The language button is labelled in the *target*
     language and carries `lang` for correct pronunciation.
@@ -47,11 +49,46 @@ four-pill band, header + full-screen menu) comes from Lumora. These are the plac
     whole card is one big target; the selected card gets a 2px dark border (not colour alone).
 14. **Checked choice rows** show a 2px dark border plus the native radio/checkbox (tinted with
     `accent-color`), so the state is not shown by colour alone.
-15. **Stats panel** content is product facts (₹0 first, 2 languages, 5 minutes), not vanity numbers.
-16. **Footer watermark** uses `--surface-2` on `--surface` (purely decorative, `aria-hidden`).
+15. **Stats panel** ("By the numbers") shows catalogue facts, not vanity numbers: 421 courses, 308 of them
+    free, 75 entry-level roles, 24 fields (from `shared/curated/courses*.yaml` and
+    `shared/taxonomy/roles.yaml`; hardcoded in `Landing.tsx` with a comment, since `shared/` is outside the
+    web bundle). The count-up writes into an `aria-hidden` copy; screen readers get the final value.
+16. **Footer** is full-bleed with rounded top corners on `--surface`; its watermark uses `--surface-2`
+    (decorative, `aria-hidden`). It carries a call to action (hidden on `#/start`, where it would point
+    at the same page).
 17. **Light pills on light panels** get a white fill and a visible border, otherwise they vanish.
 18. **Plain-language copy** replaces the template's marketing tone; terms like guest mode are
     explained where they appear.
+
+## Landing page: template elements reproduced (v2)
+
+| Template element | How it is done here |
+|---|---|
+| Full-bleed hero, rounded bottom corners, liquid background | CSS gradients + one drifting pseudo-element (see 3). Fills the viewport height from 64rem; natural height on phones |
+| Eyebrow, big headline revealed line by line | `LineReveal`: each line in an `overflow:hidden` mask, inner span slides up (900ms, `cubic-bezier(.215,.61,.355,1)`, 120ms stagger). The mask has 0.15em/0.2em padding inside the clip so matras and descenders are never cut; line-height 1.25, not .98 |
+| Rating row | "300+ free courses · 200+ in Hindi" (308 and 201 in the catalogue) with three accent sparks |
+| CTA row | Dark pill + arrow badge (Get started / Continue + Start over, as before) and an outline "How it works" button that scrolls to the section (instant under reduced motion) and moves focus to its heading |
+| Carousel card | `HeroCard` (≥64rem only): translucent card, dark spark tile, 3 items, dots, prev/next. Manual only (no auto-rotate), `aria-live="polite"`, labelled 48px buttons, no focus trap. Hidden on phones, where the same facts appear further down |
+| Giant watermark | "CourseDigi" in `rgba(255,255,255,.55)` behind the hero content, `aria-hidden`, clamped so it never causes sideways scrolling |
+| Hero status bar | Cities / languages / "scroll down". It is decorative and repeats facts found elsewhere, so it is `aria-hidden` and the only text below 1rem (0.875rem) |
+| "We / Build / → / Better" band | See 9. Staggered reveal; hover scale 1.03 only on `(hover:hover) and (pointer:fine)` |
+| Portfolio cards | "How it works": 4 light cards (2rem radius, `#f1f0ee`), step number + round arrow badge that turns 45° on hover, faint spark watermark, title/description/tag chips; lift `translateY(-8px) scale(1.012)` on pointer devices |
+| Services list | "Fields": 6 rows (01–06) from the 24 fields in `roles.yaml`, big title, description (hidden below 48rem), dark round badge that nudges right; the row fills with `#f1f0ee` on hover |
+| By the numbers | See 15. Count-up with requestAnimationFrame, ~1.2s easeOutCubic, once |
+| Footer CTA + watermark | See 16. The CTA headline uses the same line reveal |
+
+**Motion rules.** `useReveal()` (one IntersectionObserver per section, once) adds `.is-in`; items then run a
+short fade/slide-up. When IntersectionObserver is missing, or `prefers-reduced-motion: reduce` is set, the
+sections start revealed and nothing animates, so content never depends on an animation finishing. Focus
+inside a not-yet-revealed section reveals it, so keyboard users never land on invisible content.
+**Phones:** below 40rem the headline lines flow inline (natural wrapping, staggered fade only), because a
+fixed line split in large type leaves orphans at 360–390px; the masked slide-up starts at 40rem.
+
+**Still omitted, and why.** Canvas/WebGL liquid reveal, Lenis smooth scroll, the page loader, photos in the
+carousel and portfolio cards (weight, CPU and data on low-end phones; no images rule). Cards and field rows
+are not links (there is nothing separate to open yet), so their arrow badges are decorative. The header is
+not overlaid on the hero (it stays a plain bar, which keeps the menu and language switch simple and
+readable on every screen). Auto-advancing carousel (WCAG 2.2.2; the owner asked for none).
 
 ## Assumptions in the product flow (not visual, recorded here for review)
 
@@ -119,3 +156,15 @@ here so reviewers can see what was traded away.
   starts storing data for minors or if the DPDP Rules' treatment of such transient processing changes.
 - **Trade-off:** a 16-year-old cannot track progress. Age is by year of birth only, and self-declared
   (as before): someone can type an older year. The notice screens make the consequences clear either way.
+
+### C. English is the default language (Hindi one tap away)
+
+- **Original spec:** Hindi first; Hindi bundled and shown on first visit, English lazy-loaded.
+- **Now (owner decision):** with no saved choice the app opens in **English**; a saved choice
+  (`localStorage["cd.lang"]`) is still respected, so someone who switched to Hindi stays in Hindi.
+  `en.json` is bundled and `hi.json` is the lazy chunk; `<html lang="en">`, an English `<title>`, and the
+  description and `<noscript>` text English first (Hindi second). The header switch still offers "हिन्दी"
+  (labelled in the target language). `check:i18n` now uses `en.json` as the reference.
+- **Trade-off:** a Hindi reader's first visit is in English until they tap "हिन्दी" (one visible button in
+  the header). Returning Hindi users download one extra small chunk (~10 KB gzip) before the first render;
+  if it fails (offline) the app starts in English.
