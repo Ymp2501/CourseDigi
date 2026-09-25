@@ -55,6 +55,26 @@ browser's address bar exactly (https, no trailing slash). Change it under the se
 
 ## Your admin page (on your laptop)
 
+`localhost` means "this computer": the admin page only exists while it is running on your laptop.
+
+### Windows: the easy way
+
+1. Install once: **Python 3.11+** (python.org – tick "Add python.exe to PATH"), **Node.js LTS** (nodejs.org)
+   and **Git** (git-scm.com).
+2. Get the code once: open PowerShell and run
+   `git clone -b claude/trusting-galileo-1o3dgf https://github.com/Ymp2501/CourseDigi.git CourseDigi`
+   (if the repo is private, a GitHub sign-in window pops up – sign in)
+   (later, to get updates: `cd CourseDigi` then `git pull`).
+3. Open the `CourseDigi` folder in File Explorer and **double-click `start-admin.bat`**.
+   - First time: it installs everything (~5–10 minutes), then asks for your admin username (Enter =
+     AdminVardaan) and password (typed twice, invisible while typing).
+   - Every time: your browser opens **http://localhost:8000/admin/**. Keep the black window open while you
+     use the admin page; close it (or Ctrl+C) when done.
+   - If Windows shows "Windows protected your PC", click **More info → Run anyway** (it is the script
+     from this repo).
+
+### Manual steps (Mac/Linux, or if you prefer)
+
 Needs Python 3.11+ and Node 20+ installed. From the repo folder:
 
 **First time only**
