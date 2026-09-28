@@ -405,4 +405,8 @@ exports:
   # Service (ncs), employers' own career pages publishing schema.org JobPosting for search engines
   # (schema_org), and employers' public ATS job APIs (greenhouse, lever, ashby). Add a source only after
   # checking that its terms allow showing and linking individual postings.
-  listable_sources: [ncs, schema_org, greenhouse, lever, ashby]
+  # OWNER DECISION (2026-09-28): show postings from ALL sources, job boards included, accepting the
+  # terms-of-use risk (possible takedown requests). Only short facts + a link to the original are shown;
+  # descriptions and contact details are never stored. To go back, remove the board sources below and set
+  # COURSEDIGI_LISTABLE_SOURCES on the API accordingly.
+  listable_sources: [ncs, schema_org, greenhouse, lever, ashby, parallel_jobs, firecrawl_jobs, naukri, indeed, shine, apna]

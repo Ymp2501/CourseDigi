@@ -46,6 +46,9 @@ def cfg() -> AppConfig:
     c.demand.window_days = None
     # Fixtures treat Mumbai/Bengaluru etc. as "other cities"; keep tests on the original two.
     c.cities = [x for x in c.cities if x.name in ("Jaipur", "Lucknow")]
+    # Tests exercise the listing filter itself, independent of the owner's current choice in config.yaml.
+    from coursedigi_scraper.config import DEFAULT_LISTABLE_SOURCES
+    c.exports.listable_sources = list(DEFAULT_LISTABLE_SOURCES)
     return c
 
 

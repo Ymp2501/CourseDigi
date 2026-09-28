@@ -218,7 +218,7 @@
   "jobs": {
     "eyebrow": "Jobs near you",
     "title": "Recent job posts",
-    "lead": "How many entry-level posts public job sites had in your city in the last 30 days — and quick links to see them on those sites.",
+    "lead": "Entry-level posts we found on public job sites in your city in the last 30 days, with a link to each one.",
     "loading": "Loading job posts…",
     "filters": "Choose which posts to show",
     "city": "City",
@@ -260,11 +260,11 @@
       "employer": "Employer's own site ({domain})",
       "site": "From {domain}"
     },
-    "listedTitle": "Posts from official and employer sites",
-    "listedHelp": "These come straight from a government job portal or the employer, so we can show them in full.",
+    "listedTitle": "Recent posts",
+    "listedHelp": "Short summaries from public job sites and employers. Tap a post to see the full ad and apply on that site. Some links open the site's list of similar jobs.",
     "why": {
-      "title": "Why don't we show every post here?",
-      "body": "Job sites own their ads, so we only count them and link you to them. Tap a site above to see today's posts for this job and city. Apply on that site — and never pay anyone to get a job."
+      "title": "No posts found here yet",
+      "body": "We didn't find posts for this in the last 30 days. Tap a site above to see today's posts for this job and city, and never pay anyone to get a job."
     }
   },
   "entry": {

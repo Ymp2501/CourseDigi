@@ -19,6 +19,8 @@ COPY shared/reference /app/shared/reference
 COPY scraper/exports /app/scraper/exports
 COPY deploy/start.sh /app/start.sh
 
+# Owner decision 2026-09-28: list postings from every source (see scraper/config.yaml exports).
+ENV COURSEDIGI_LISTABLE_SOURCES=ncs,schema_org,greenhouse,lever,ashby,parallel_jobs,firecrawl_jobs,naukri,indeed,shine,apna
 ENV COURSEDIGI_SKILLS_YAML=/app/shared/taxonomy/skills.yaml \
     COURSEDIGI_ROLES_YAML=/app/shared/taxonomy/roles.yaml \
     COURSEDIGI_CITIES_JSON=/app/shared/reference/cities.json \

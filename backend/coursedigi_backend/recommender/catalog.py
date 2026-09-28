@@ -161,6 +161,9 @@ SOURCE_KINDS: dict[str, tuple[str, str | None]] = {
     "ncs": ("official", "National Career Service"),
     "schema_org": ("employer", None), "greenhouse": ("employer", None), "lever": ("employer", None),
     "ashby": ("employer", None),
+    # job boards (listed only when COURSEDIGI_LISTABLE_SOURCES includes them); sourceName = the employer
+    "parallel_jobs": ("board", None), "firecrawl_jobs": ("board", None), "naukri": ("board", None),
+    "indeed": ("board", None), "shine": ("board", None), "apna": ("board", None),
 }
 
 

@@ -259,6 +259,13 @@ from job boards (including everything imported via `firecrawl_jobs` / `parallel_
 only feed the counts (`role_demand.csv`, `skill_demand.csv`, `job_post_counts.csv`). Add a source to the list only
 after checking that its terms allow showing and linking individual postings.
 
+**Owner decision, 2026-09-28:** the owner chose to list postings from **all** sources, job boards included,
+accepting the terms-of-use risk (e.g. takedown requests). `listable_sources` in `config.yaml` and
+`COURSEDIGI_LISTABLE_SOURCES` in `deploy/Dockerfile` therefore include the board sources. Still only short facts
+(title, employer, area, salary text, experience, date) plus a link to the original are shown; descriptions,
+phone numbers, e-mails and names are never stored. Many board links open a listing page rather than a single ad.
+To revert: drop the board sources from both lists and re-export.
+
 The adapter never uses stealth proxies, browser actions, logins or cookies. It checks the target's robots.txt
 and stops a domain on the first block.
 

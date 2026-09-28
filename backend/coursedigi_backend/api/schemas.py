@@ -103,7 +103,7 @@ class JobListing(Camel):
     source_domain: str
     role_id: str
     role_title: Bilingual
-    source_kind: Optional[Literal["official", "employer", "board"]] = None  # never "board" (not listed)
+    source_kind: Optional[Literal["official", "employer", "board"]] = None  # "board" when job-board sources are listable
     source_name: Optional[str] = None  # "National Career Service", else the employer
 
 
