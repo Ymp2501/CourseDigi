@@ -14,6 +14,7 @@ roles:
   - id: data_entry
     field: office
     title: {en: "Data entry operator", hi: "डेटा एंट्री ऑपरेटर"}
+    search_phrase: "data entry & typist"
     summary: {en: "Types records into computer systems.", hi: "कंप्यूटर में रिकॉर्ड चढ़ाने का काम।"}
     min_qualification: class12
     english_min: low
@@ -26,6 +27,7 @@ roles:
   - id: customer_support
     field: office
     title: {en: "Customer support executive", hi: "कस्टमर सपोर्ट एग्ज़ीक्यूटिव"}
+    search_phrase: "ग्राहक सेवा"
     summary: {en: "Answers customer calls and chats.", hi: "ग्राहकों के कॉल और चैट का जवाब देना।"}
     min_qualification: class12
     english_min: medium

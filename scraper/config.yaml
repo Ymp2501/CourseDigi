@@ -396,3 +396,13 @@ tagging:
 
 demand:
   window_days: 90               # null = all canonical postings; e.g. 60 = last 60 days only
+
+exports:
+  # job_listings.csv (individual postings the app shows and links to) takes ONLY these sources.
+  # Why: job boards' terms (Naukri, Indeed, Shine, Apna, and the boards behind firecrawl_jobs / parallel_jobs)
+  # restrict automated collection and republishing, so their postings are used only as aggregate counts
+  # (role_demand.csv, skill_demand.csv, job_post_counts.csv). Listed here: the government National Career
+  # Service (ncs), employers' own career pages publishing schema.org JobPosting for search engines
+  # (schema_org), and employers' public ATS job APIs (greenhouse, lever, ashby). Add a source only after
+  # checking that its terms allow showing and linking individual postings.
+  listable_sources: [ncs, schema_org, greenhouse, lever, ashby]

@@ -1,8 +1,9 @@
 """FastAPI app: the recommender part of the web contract (CONTRACT §5) + /health + 501 stubs + /admin/api."""
 from __future__ import annotations
 
+import datetime as dt
 import logging
-from typing import Any
+from typing import Any, Callable, Literal, Optional
 
 from fastapi import FastAPI, Query, Request
 from sqlalchemy import select, text
@@ -13,6 +14,7 @@ from .. import models as m
 from ..config import AdminSettings, cors_origins
 from ..db import make_engine, make_sessionmaker
 from ..recommender import RecConfig, Snapshot, SnapshotCache, recommend, search_cities
+from ..recommender import catalog
 from ..recommender.engine import Answers
 from ..recommender.snapshot import Bi, CityDef, snapshot_stats
 from . import schemas as S
@@ -33,7 +35,9 @@ def create_app(
     rec_config: RecConfig | None = None,
     origins: list[str] | None = None,
     admin_settings: AdminSettings | None = None,
+    today: Callable[[], dt.date] | None = None,
 ) -> FastAPI:
+    """`today` returns the date the 30-day job window counts from (default: the server's date; tests freeze it)."""
     # imported here: admin.api imports api.schemas, so a module-level import would be circular
     from ..admin.api import AdminGuardMiddleware, AdminState, SplitCORSMiddleware
     from ..admin.api import router as admin_router
@@ -51,6 +55,7 @@ def create_app(
     app.state.cache = cache
     app.state.session_factory = session_factory
     app.state.rec_config = cfg
+    app.state.today = today or dt.date.today
     admin = admin_settings or AdminSettings()
     app.state.admin = AdminState(admin)
     # innermost first: the admin guard (CSRF header + security headers) runs inside CORS, so CORS
@@ -121,7 +126,50 @@ def create_app(
     @app.post("/roadmap/preview", response_model=S.Roadmap, tags=["roadmap"], **RESPONSE_OPTS)
     def roadmap_preview(request: Request, body: S.RoadmapPreviewIn) -> dict[str, Any]:
         answers = Answers.from_web(body.answers.model_dump(by_alias=True, exclude_none=True))
-        return recommend(snap(request), answers, body.role_id, cfg)
+        return recommend(snap(request), answers, body.role_id, cfg, today=request.app.state.today())
+
+    # ---- courses by field (fields = roles.yaml `fields`; see recommender/catalog.py)
+
+    @app.get("/fields", response_model=list[S.FieldSummary], tags=["reference"], **RESPONSE_OPTS)
+    def fields(request: Request) -> list[dict[str, Any]]:
+        return catalog.fields_json(snap(request))
+
+    @app.get("/fields/{field_id}/courses", response_model=S.FieldCourses, tags=["reference"], **RESPONSE_OPTS)
+    def field_courses(
+        request: Request,
+        field_id: str,
+        free: Optional[bool] = Query(None, description="true = free courses only, false = paid only"),
+        lang: Optional[Literal["hi", "en"]] = Query(None, description="course available in this language"),
+        device: Optional[Literal["phone"]] = Query(None, description="phone = can be done on a phone"),
+        limit: int = Query(50, ge=1, le=200),
+        offset: int = Query(0, ge=0),
+    ) -> dict[str, Any]:
+        s = snap(request)
+        if field_id not in s.fields or not catalog.field_roles(s, field_id):
+            raise ApiError(404, "not_found", f"unknown field {field_id!r}")
+        return catalog.field_courses_json(s, field_id, free=free, lang=lang, device=device, limit=limit, offset=offset)
+
+    # ---- recent job postings (exports/job_listings.csv), last 30 days
+
+    @app.get("/jobs", response_model=S.JobsPage, tags=["jobs"], **RESPONSE_OPTS)
+    def jobs(
+        request: Request,
+        city: Optional[str] = Query(None, max_length=64),
+        role: Optional[str] = Query(None, max_length=64),
+        field: Optional[str] = Query(None, max_length=64),
+        limit: int = Query(20, ge=1, le=100),
+        offset: int = Query(0, ge=0),
+    ) -> dict[str, Any]:
+        s = snap(request)
+        for value, known, what in ((city, s.cities, "city"), (role, s.roles, "role"), (field, s.fields, "field")):
+            if value and value not in known:
+                raise ApiError(404, "not_found", f"unknown {what} {value!r}")
+        return catalog.jobs_page_json(s, request.app.state.today(), city or None, role or None, field or None, limit, offset,
+                                      cfg.job_search_links)
+
+    @app.get("/jobs/cities", response_model=list[S.JobCity], tags=["jobs"], **RESPONSE_OPTS)
+    def job_cities(request: Request) -> list[dict[str, Any]]:
+        return catalog.job_cities_json(snap(request), request.app.state.today())
 
     app.include_router(stub_router)
     from ..config import admin_enabled

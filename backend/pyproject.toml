@@ -30,7 +30,7 @@ coursedigi-backend = "coursedigi_backend.cli:app"
 include = ["coursedigi_backend*"]
 
 [tool.setuptools.package-data]
-coursedigi_backend = ["migrations/*.py", "migrations/*.mako", "migrations/versions/*.py", "recommender/implied_skills.yaml"]
+coursedigi_backend = ["migrations/*.py", "migrations/*.mako", "migrations/versions/*.py", "recommender/implied_skills.yaml", "recommender/job_search_links.yaml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

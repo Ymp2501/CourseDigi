@@ -145,3 +145,19 @@ def test_cors_origins_tolerate_trailing_slash(monkeypatch):
     assert cors_origins() == ["https://coursedigi.vercel.app", "http://localhost:5173"]
     monkeypatch.setenv("CORS_ORIGINS", '"https://CourseDigi.vercel.app/start"\n')
     assert cors_origins() == ["https://coursedigi.vercel.app"]
+
+
+def test_job_listings_export_ships_in_the_container():
+    """deploy/Dockerfile copies scraper/exports (so job_listings.csv + job_post_counts.csv) and points the loader at it; the file is
+    not git-ignored (Render builds from the repo)."""
+    import shutil
+    import subprocess
+
+    root = Path(__file__).resolve().parents[2]
+    docker = (root / "deploy/Dockerfile").read_text(encoding="utf-8")
+    assert "COPY scraper/exports /app/scraper/exports" in docker
+    assert "COURSEDIGI_EXPORTS_DIR=/app/scraper/exports" in docker
+    if shutil.which("git") and (root / ".git").exists():
+        for name in ("job_listings.csv", "job_post_counts.csv"):
+            r = subprocess.run(["git", "check-ignore", "-q", f"scraper/exports/{name}"], cwd=root)
+            assert r.returncode == 1, f"scraper/exports/{name} is git-ignored"

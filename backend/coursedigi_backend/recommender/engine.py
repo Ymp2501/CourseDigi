@@ -14,6 +14,7 @@ from dataclasses import dataclass, field
 from typing import Any, Iterable, Mapping
 
 from . import text as T
+from .catalog import recent_jobs, role_search_phrase, roadmap_jobs, search_links
 from .config import DEVICE_RANK, ENGLISH_RANK, QUAL_RANK, RECOGNITION_RANK, TRADES_BY_QUALIFICATION, RecConfig
 from .snapshot import Bi, CityDef, CourseDef, RoleDef, Snapshot
 
@@ -955,11 +956,13 @@ def course_json(c: CourseDef, why_paid: Bi | None = None, free_alt_id: str | Non
 
 def recommend(
     snap: Snapshot, answers: Answers | Mapping[str, Any], role_id: str | None = None, config: RecConfig | None = None,
-    debug: dict[str, Any] | None = None,
+    debug: dict[str, Any] | None = None, today: dt.date | None = None,
 ) -> dict[str, Any]:
     """Roadmap JSON. `debug` (admin recommender tester only): pass a dict to receive the internals
-    (answers, held skills, area, every evaluated role, excluded roles); the returned Roadmap is unchanged."""
+    (answers, held skills, area, every evaluated role, excluded roles); the returned Roadmap is unchanged.
+    `today` (default: the server's date) sets the 30-day window of each role's `recentJobs`."""
     cfg = config or RecConfig()
+    today = today or dt.date.today()
     a = answers if isinstance(answers, Answers) else Answers.from_web(answers)
     validate(snap, a, cfg)
     held = held_skills(snap, a, cfg)
@@ -979,16 +982,20 @@ def recommend(
             shown = shown + [extra]
     if debug is not None:
         debug.update(answers=a, held=held, area=area, evals=evals, shown=[e.role.id for e in shown], weekly_hours=weekly)
-    roles_json = [
-        {
+    recent = recent_jobs(snap, today)
+    roles_json = []
+    for e in shown:
+        jobs, jobs_count = roadmap_jobs(snap, area.home.id, a.relocation, e.role.id, today, recent)
+        roles_json.append({
             "roleId": e.role.id,
             "title": e.role.title.json(),
             "reason": role_reason(snap, e, a, held, cfg).json(),
             "demand": demand_text(snap, area, e.info, cfg).json(),
             "fit": e.fit,
-        }
-        for e in shown
-    ]
+            "recentJobs": jobs,
+            "jobsCount": jobs_count,
+            "searchLinks": search_links(cfg.job_search_links, role_search_phrase(e.role), area.home.name.en),
+        })
     notes: list[Bi] = []
     if not area.has_data:
         notes.append(T.note_no_local_data(area.label if area.widened else area.home.name))

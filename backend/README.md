@@ -9,7 +9,8 @@ scraper/exports/courses.jsonl, skill_demand.csv, role_demand.csv              (s
         ▼
       MySQL 8 ──► in-memory Snapshot (reloaded when data_loads changes) ──► rule-based recommender
         ▼
-FastAPI: GET /config/skills · GET /cities?q= · GET /cities/{id} · GET /roles · POST /roadmap/preview · GET /health
+FastAPI: GET /config/skills · GET /cities?q= · GET /cities/{id} · GET /roles · POST /roadmap/preview · GET /fields ·
+GET /fields/{id}/courses · GET /jobs · GET /jobs/cities · GET /health
 ```
 
 The JSON shapes are exactly those in `web/src/api/types.ts` (camelCase, bilingual `{hi, en}`); formats of
@@ -53,7 +54,7 @@ Keep `?charset=utf8mb4` in `DATABASE_URL`. (The mysql CLI shows `????` for Hindi
 .venv/bin/coursedigi-backend db downgrade base # drops everything
 ```
 
-Migrations live in `coursedigi_backend/migrations/versions/` (`0001` initial schema, `0002` `courses.mode`, `0003` `roles.preferred_subjects` + `roles.min_training_hours`, `0004` `roles.preferred_trades`, `0005` `role_coverage` table, `0006` `roles.max_training_hours` + `courses.schedule_hours_per_week`, `0007` admin area: `admin_users`, `admin_sessions`, `admin_audit`, `course_overrides`). After changing `models.py`:
+Migrations live in `coursedigi_backend/migrations/versions/` (`0001` initial schema, `0002` `courses.mode`, `0003` `roles.preferred_subjects` + `roles.min_training_hours`, `0004` `roles.preferred_trades`, `0005` `role_coverage` table, `0006` `roles.max_training_hours` + `courses.schedule_hours_per_week`, `0007` admin area: `admin_users`, `admin_sessions`, `admin_audit`, `course_overrides`, `0008` jobs: `job_listings`, `job_post_counts`, `roles.search_phrase`). After changing `models.py`:
 `DATABASE_URL=… .venv/bin/alembic revision --autogenerate -m "…"` (from `backend/`), then review the file —
 keep `server_default=sa.func.now()` (not `text('now()')`) so it also runs on SQLite.
 
@@ -67,6 +68,8 @@ keep `server_default=sa.func.now()` (not `text('now()')`) so it also runs on SQL
 | `cities` | cities.json (`aliases` JSON) |
 | `skill_demand`, `role_demand` | scraper exports (one row per city+role(+skill), latest window) |
 | `role_coverage` | which roles were searched in each city (`sampled`, `postings_found`; migration `0005`). Absent file = every role in a city with data counts as searched |
+| `job_post_counts` | posts per city, role and day from every source (`scraper/exports/job_post_counts.csv`; numbers only) |
+| `job_listings` | individual postings from `scraper/exports/job_listings.csv` (CONTRACT §4b; migration `0008`), **only** from listable sources (NCS, employer career pages / ATS APIs; never job boards): title, employer, locality, salary/experience text, posted/seen dates, http(s) link, source. No descriptions or contacts |
 | `data_loads` | audit of every file loaded: kind, path, sha256, rows read/loaded/skipped, warnings |
 | `admin_users`, `admin_sessions`, `admin_audit`, `course_overrides` | admin area (migration `0007`): scrypt password hashes, sha256 of session tokens, audit trail, admin course edits re-applied by every `load courses` |
 | `users`, `user_answers`, `course_progress`, `outcomes` | **placeholders** matching the web types; nothing reads or writes them in v1 (auth is out of scope) |
@@ -78,11 +81,12 @@ new export are deleted (`--no-prune` keeps them).
 ## Loading data
 
 ```bash
-.venv/bin/coursedigi-backend load all          # taxonomy -> cities -> courses -> demand, one transaction
+.venv/bin/coursedigi-backend load all          # taxonomy -> cities -> courses -> demand -> job counts + listings, one transaction
 .venv/bin/coursedigi-backend load taxonomy     # skills.yaml + roles.yaml
 .venv/bin/coursedigi-backend load cities
 .venv/bin/coursedigi-backend load courses      # shared/curated/*.yaml + scraper/exports/courses.jsonl (if present)
 .venv/bin/coursedigi-backend load demand       # skill_demand.csv + role_demand.csv + role_coverage.csv (each if present)
+.venv/bin/coursedigi-backend load jobs         # job_post_counts.csv + job_listings.csv (missing file = 0 rows)
 .venv/bin/coursedigi-backend -v load all       # log every skipped row / warning
 ```
 
@@ -116,7 +120,7 @@ warning. A course is
 least one known skill — e.g. web-found courses with non-INR prices (`cost_inr: null`) are stored but never
 recommended.
 
-Typical refresh after a scraper run: `load courses && load demand` (the API picks up the change on the next
+Typical refresh after a scraper run: `load courses && load demand && load jobs` (the API picks up the change on the next
 request; no restart).
 
 ## Running the API
@@ -132,6 +136,34 @@ curl -X POST localhost:8000/roadmap/preview -H 'Content-Type: application/json' 
 
 `GET /courses?ids=a,b` (≤ 100 ids) returns `[{id, title}]` for any stored course, including ones no longer
 recommendable — a small addition used by the web hybrid mode to title courses in progress data.
+
+### Courses by field and jobs (back-end additions)
+
+Fields are the `fields` of roles.yaml. A course is in a field when it teaches ≥ 1 skill that a role of that
+field **requires**; only recommendable courses count (the same set the roadmap uses). `relevance` = how many
+distinct field skills it teaches. Order: relevance ↓, free first, Hindi available first, English title.
+
+Jobs use a "safe mix": **counts** come from `job_post_counts` (all sources, numbers only); **listed postings**
+come from `job_listings`, which only holds reuse-friendly sources (government NCS, employer career pages /
+ATS APIs) — job-board ads are never shown, only counted. Instead, `searchLinks` point to job-search pages
+(NCS, Indeed, Naukri, Google jobs) for the role + city, from `coursedigi_backend/recommender/job_search_links.yaml`.
+
+| Endpoint | Response (camelCase) |
+|---|---|
+| `GET /fields` | `[{id, title: Bilingual, courseCount, freeCount, roleCount}]` in roles.yaml order |
+| `GET /fields/{fieldId}/courses?free=true\|false&lang=hi\|en&device=phone&limit=50&offset=0` | `{field: {id, title}, total, courses: [Course & {relevance: int, skills: Bilingual[]}]}` — a roadmap `Course`, except `skills` = names of the field skills it teaches (most-wanted first, ≤ 5). `free=false` = paid only. Unknown field → 404 `not_found` |
+| `GET /jobs?city=&role=&field=&limit=20&offset=0` | `{total, windowDays: 30, asOf: "YYYY-MM-DD", jobs: [JobListing], searchLinks: [SearchLink]}`. `total` = posts in the window (counts); `jobs` = listable postings, newest first (limit/offset page these); `searchLinks` only when `city` and `role` or `field` are given, else `[]`. All filters optional; unknown id → 404 |
+| `GET /jobs/cities` | `[{cityId, name: Bilingual, count}]`, cities with ≥ 1 post (counts) in the window, most first |
+
+`JobListing` = `{id, title, company|null, locality|null, cityId, cityName: Bilingual, salaryText|null,
+experienceText|null, employmentType|null, date: "YYYY-MM-DD", dateKind: "posted"|"seen", daysAgo, url,
+sourceDomain, roleId, roleTitle: Bilingual, sourceKind: "official"|"employer", sourceName|null}`.
+`SearchLink` = `{site, label: Bilingual, url}`. A date = posted date, else the date the scraper first saw the
+post; only dates ≥ today − 30 days (server date) count. Roadmap `roles[]` items also carry `jobsCount` (posts
+for the role in the learner's city; if 0 and `relocation` is `state`/`india`, the same state; then, for
+`india`, anywhere), `recentJobs` (≤ 3 listable postings from that same area) and `searchLinks` (learner's city).
+The search phrase is the role's `search_phrase` in roles.yaml, else its English title without brackets and
+before " / " (a field: its English name before "(", "," or " / ").
 
 Interactive docs: `http://localhost:8000/docs`. Errors are always `{"code": ApiErrorCode, "message"}`:
 `validation` (422: bad/missing answers, unknown `cityId`), `not_found` (404), `server` (500/503). Every other
@@ -151,6 +183,10 @@ One-off roadmap from the command line: `coursedigi-backend recommend answers.jso
 | `COURSEDIGI_CITIES_JSON` | `shared/reference/cities.json` | loaders |
 | `COURSEDIGI_CURATED_DIR` | `shared/curated` (dir of `*.yaml`, or one file) | loaders |
 | `COURSEDIGI_EXPORTS_DIR` | `scraper/exports` | loaders |
+| `COURSEDIGI_JOB_LISTINGS_CSV` | `<exports dir>/job_listings.csv` | `load jobs` / `load all` |
+| `COURSEDIGI_JOB_POST_COUNTS_CSV` | `<exports dir>/job_post_counts.csv` | `load jobs` / `load all` |
+| `COURSEDIGI_LISTABLE_SOURCES` | `ncs,schema_org,greenhouse,lever,ashby` | sources whose postings `load jobs` accepts into `job_listings` |
+| `COURSEDIGI_JOB_SEARCH_LINKS` | `coursedigi_backend/recommender/job_search_links.yaml` | external job-search link templates |
 | `COURSEDIGI_IMPLIED_SKILLS` | `coursedigi_backend/recommender/implied_skills.yaml` | rules for skills implied by answers |
 | `COURSEDIGI_RECS_CONFIG` | – | JSON overrides for recommender knobs ([RECOMMENDER.md](RECOMMENDER.md#configuration)) |
 | `ADMIN_ALLOWED_ORIGINS` | `http://localhost:5174,http://127.0.0.1:5174` | origins allowed to call `/admin/api` with credentials |

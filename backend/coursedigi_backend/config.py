@@ -28,6 +28,10 @@ class DataPaths:
     # Directory with curated course files (all *.yaml are loaded, courses.yaml wins), or one file.
     curated: Path = field(default_factory=lambda: _path("COURSEDIGI_CURATED_DIR", REPO_ROOT / "shared/curated"))
     exports_dir: Path = field(default_factory=lambda: _path("COURSEDIGI_EXPORTS_DIR", REPO_ROOT / "scraper/exports"))
+    # job_listings.csv; None = <exports_dir>/job_listings.csv. Env: COURSEDIGI_JOB_LISTINGS_CSV.
+    job_listings_csv: Path | None = field(default_factory=lambda: _path("COURSEDIGI_JOB_LISTINGS_CSV", None))  # type: ignore[arg-type]
+    # job_post_counts.csv; None = <exports_dir>/job_post_counts.csv. Env: COURSEDIGI_JOB_POST_COUNTS_CSV.
+    job_post_counts_csv: Path | None = field(default_factory=lambda: _path("COURSEDIGI_JOB_POST_COUNTS_CSV", None))  # type: ignore[arg-type]
 
     @property
     def scraped_courses(self) -> Path:
@@ -44,6 +48,28 @@ class DataPaths:
     @property
     def role_coverage(self) -> Path:
         return self.exports_dir / "role_coverage.csv"
+
+    @property
+    def job_listings(self) -> Path:
+        return self.job_listings_csv or self.exports_dir / "job_listings.csv"
+
+    @property
+    def job_post_counts(self) -> Path:
+        return self.job_post_counts_csv or self.exports_dir / "job_post_counts.csv"
+
+
+# Scraper sources whose individual postings may be shown (job_listings). Job boards (naukri, indeed, shine, apna,
+# firecrawl_jobs, parallel_jobs ...) restrict republishing, so their postings only feed counts. The scraper has
+# the same list (scraper/config.yaml exports.listable_sources); the loader re-applies it as a second guard.
+DEFAULT_LISTABLE_SOURCES = ("ncs", "schema_org", "greenhouse", "lever", "ashby")
+
+
+def listable_sources() -> frozenset[str]:
+    """COURSEDIGI_LISTABLE_SOURCES (comma-separated) or the default list."""
+    raw = os.environ.get("COURSEDIGI_LISTABLE_SOURCES")
+    if raw is None:
+        return frozenset(DEFAULT_LISTABLE_SOURCES)
+    return frozenset(x.strip() for x in raw.split(",") if x.strip())
 
 
 PRIMARY_CURATED = "courses.yaml"

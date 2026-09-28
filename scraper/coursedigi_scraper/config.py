@@ -108,6 +108,18 @@ class DemandConfig(BaseModel):
     window_days: int | None = None
 
 
+#: Sources whose individual postings may be re-shown (job_listings.csv): the government portal and
+#: employers' own public job feeds. Job boards (naukri, indeed, shine, apna, firecrawl_jobs, parallel_jobs, ...)
+#: are never listed; their postings only feed the aggregate counts.
+DEFAULT_LISTABLE_SOURCES = ["ncs", "schema_org", "greenhouse", "lever", "ashby"]
+
+
+class ExportsConfig(BaseModel):
+    """`exports:` section - rules for the CONTRACT.md exports."""
+
+    listable_sources: list[str] = Field(default_factory=lambda: list(DEFAULT_LISTABLE_SOURCES))
+
+
 class AppConfig(BaseModel):
     db_path: str = "data/coursedigi.duckdb"
     export_dir: str = "data/exports"
@@ -127,6 +139,7 @@ class AppConfig(BaseModel):
     courses: CoursesConfig = Field(default_factory=CoursesConfig)
     tagging: TaggingConfig = Field(default_factory=TaggingConfig)
     demand: DemandConfig = Field(default_factory=DemandConfig)
+    exports: ExportsConfig = Field(default_factory=ExportsConfig)
 
     def resolve_path(self, value: str | Path) -> Path:
         """Relative paths are taken relative to the config file's directory (else the CWD)."""

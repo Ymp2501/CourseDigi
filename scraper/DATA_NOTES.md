@@ -253,6 +253,12 @@ enabling the adapter, is **the project owner's choice and responsibility**. Keep
 default to 220 calls and 35 scrapes per domain per run). Use the data only in aggregate (skill/role demand
 counts). Do not republish individual postings.
 
+Individual postings: `exports/job_listings.csv` (CONTRACT §4b) contains **only** sources listed in
+`config.yaml` `exports.listable_sources` (government NCS, employers' own career pages / public ATS APIs). Postings
+from job boards (including everything imported via `firecrawl_jobs` / `parallel_jobs`) never go into it; they
+only feed the counts (`role_demand.csv`, `skill_demand.csv`, `job_post_counts.csv`). Add a source to the list only
+after checking that its terms allow showing and linking individual postings.
+
 The adapter never uses stealth proxies, browser actions, logins or cookies. It checks the target's robots.txt
 and stops a domain on the first block.
 

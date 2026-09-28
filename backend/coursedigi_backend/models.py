@@ -116,6 +116,8 @@ class Role(Base):
     salary_max_inr: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
     sort_order: Mapped[int] = mapped_column(Integer, default=0)
     active: Mapped[bool] = mapped_column(Boolean, default=True)
+    # short English job-search words for external job-search links (NULL = derived from title; migration 0008)
+    search_phrase: Mapped[Optional[str]] = mapped_column(String(64), nullable=True)
 
 
 class RoleSkill(Base):
@@ -276,6 +278,49 @@ class RoleCoverage(Base):
     window_end: Mapped[Optional[dt.date]] = mapped_column(Date, nullable=True)
 
 
+class JobListing(Base):
+    """Recent individual job postings (scraper exports/job_listings.csv, CONTRACT §4b; migration 0008).
+    ONLY from reuse-friendly sources (government NCS, employer career pages / ATS APIs) - never job boards.
+    Text is copied verbatim from the source (PII-scrubbed by the scraper, re-checked by the loader).
+    `listed_on` = posted_on, else seen_on: the date the 30-day window of /jobs is applied to."""
+
+    __tablename__ = "job_listings"
+    __table_args__ = _args(
+        Index("ix_job_listings_city_role", "city_id", "role_id", "listed_on"),
+        Index("ix_job_listings_role", "role_id", "listed_on"),
+        Index("ix_job_listings_listed_on", "listed_on"),
+    )
+
+    id: Mapped[str] = mapped_column(ID, primary_key=True)
+    city_id: Mapped[str] = mapped_column(ID, ForeignKey("cities.id", ondelete="CASCADE"))
+    role_id: Mapped[str] = mapped_column(ID, ForeignKey("roles.id", ondelete="CASCADE"))
+    title: Mapped[str] = mapped_column(String(512))
+    company: Mapped[Optional[str]] = mapped_column(NAME, nullable=True)
+    locality: Mapped[Optional[str]] = mapped_column(NAME, nullable=True)
+    salary_text: Mapped[Optional[str]] = mapped_column(NAME, nullable=True)
+    experience_text: Mapped[Optional[str]] = mapped_column(NAME, nullable=True)
+    employment_type: Mapped[Optional[str]] = mapped_column(NAME, nullable=True)
+    posted_on: Mapped[Optional[dt.date]] = mapped_column(Date, nullable=True)
+    seen_on: Mapped[dt.date] = mapped_column(Date)
+    listed_on: Mapped[dt.date] = mapped_column(Date)
+    url: Mapped[str] = mapped_column(Text)
+    source_domain: Mapped[str] = mapped_column(NAME)
+    source: Mapped[str] = mapped_column(ID)  # scraper source name (ncs | schema_org | greenhouse | lever | ashby)
+
+
+class JobPostCount(Base):
+    """Postings per city, role and day from ALL sources (scraper exports/job_post_counts.csv; migration 0008).
+    Counts only - no titles, employers or links. `day` = posted date, else the date first seen."""
+
+    __tablename__ = "job_post_counts"
+    __table_args__ = _args(Index("ix_job_post_counts_role", "role_id", "day"))
+
+    city_id: Mapped[str] = mapped_column(ID, ForeignKey("cities.id", ondelete="CASCADE"), primary_key=True)
+    role_id: Mapped[str] = mapped_column(ID, ForeignKey("roles.id", ondelete="CASCADE"), primary_key=True)
+    day: Mapped[dt.date] = mapped_column(Date, primary_key=True)
+    count: Mapped[int] = mapped_column(Integer)
+
+
 class DataLoad(Base):
     """Audit row for every file a loader reads. The recommender cache keys on max(id)."""
 
@@ -283,7 +328,7 @@ class DataLoad(Base):
     __table_args__ = _args(Index("ix_data_loads_kind", "kind", "loaded_at"))
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    kind: Mapped[str] = mapped_column(String(32))  # skills | roles | cities | courses_curated | courses_scraped | skill_demand | role_demand
+    kind: Mapped[str] = mapped_column(String(32))  # skills | roles | cities | courses_curated | courses_scraped | skill_demand | role_demand | job_listings | job_post_counts
     source_file: Mapped[str] = mapped_column(String(1024))
     sha256: Mapped[str] = mapped_column(String(64))
     rows_read: Mapped[int] = mapped_column(Integer, default=0)

@@ -65,6 +65,7 @@ class RoleDef:
     preferred_trades: tuple[str, ...] = ()
     min_training_hours: int | None = None
     max_training_hours: int | None = None
+    search_phrase: str | None = None  # external job-search words (None = derived from the title)
 
 
 @dataclass(frozen=True)
@@ -103,6 +104,34 @@ class CityDef:
 
 
 @dataclass(frozen=True)
+class FieldDef:
+    id: str
+    name: Bi
+    sort_order: int = 0
+
+
+@dataclass(frozen=True)
+class JobDef:
+    """One row of job_listings (scraper exports/job_listings.csv). `listed_on` = posted_on, else seen_on."""
+
+    id: str
+    city_id: str
+    role_id: str
+    title: str
+    url: str
+    source_domain: str
+    listed_on: dt.date
+    posted_on: dt.date | None = None
+    seen_on: dt.date | None = None
+    company: str | None = None
+    locality: str | None = None
+    salary_text: str | None = None
+    experience_text: str | None = None
+    employment_type: str | None = None
+    source: str = ""
+
+
+@dataclass(frozen=True)
 class RoleDemandRow:
     postings_total: int
     window_start: dt.date
@@ -132,6 +161,13 @@ class Snapshot:
     role_coverage: dict[tuple[str, str], bool] = field(default_factory=dict)
     skills_version: int = 1
     data_version: int = 0  # max(data_loads.id) this snapshot was built from
+    # active fields (roles.yaml `fields`), in file order. Empty -> derived from the roles' field ids.
+    fields: dict[str, FieldDef] = field(default_factory=dict)
+    # listable job postings (exports/job_listings.csv; never job boards), newest first; the 30-day filter is
+    # applied per request
+    jobs: tuple[JobDef, ...] = ()
+    # posting counts from ALL sources (exports/job_post_counts.csv): (city_id, role_id) -> ((day, count), ...)
+    job_counts: dict[tuple[str, str], tuple[tuple[dt.date, int], ...]] = field(default_factory=dict)
 
     def __post_init__(self) -> None:
         self.courses_by_skill: dict[str, list[CourseDef]] = defaultdict(list)
@@ -143,6 +179,10 @@ class Snapshot:
         self.cities_by_state: dict[str, list[str]] = defaultdict(list)
         for c in sorted(self.cities.values(), key=lambda c: c.id):
             self.cities_by_state[c.state.en].append(c.id)
+        if not self.fields:
+            self.fields = {r.field: FieldDef(r.field, Bi(r.field, r.field), i) for i, r in enumerate(self.roles.values())
+                           if r.field}
+        self.jobs = tuple(sorted(self.jobs, key=lambda j: (-j.listed_on.toordinal(), j.posted_on is None, j.id)))
 
 
 def load_snapshot(session: Session, cfg: "RecConfig | None" = None) -> Snapshot:
@@ -181,6 +221,7 @@ def load_snapshot(session: Session, cfg: "RecConfig | None" = None) -> Snapshot:
             preferred_subjects=tuple(r.preferred_subjects or ()), min_training_hours=r.min_training_hours,
             max_training_hours=r.max_training_hours,
             preferred_trades=tuple(r.preferred_trades or ()),
+            search_phrase=r.search_phrase or None,
         )
 
     links: dict[str, dict[str, list[str]]] = defaultdict(lambda: {"skills": [], "prereq": [], "fields": []})
@@ -223,6 +264,25 @@ def load_snapshot(session: Session, cfg: "RecConfig | None" = None) -> Snapshot:
     for r in session.scalars(select(m.SkillDemand)):
         skill_demand[(r.city_id, r.role_id)][r.skill_id] = SkillDemandRow(r.postings_with_skill, r.postings_total, r.window_start, r.window_end)
 
+    fields = {
+        f.id: FieldDef(id=f.id, name=Bi.of(f.name_en, f.name_hi, f.id), sort_order=f.sort_order)
+        for f in session.scalars(select(m.Field).where(m.Field.active.is_(True)).order_by(m.Field.sort_order, m.Field.id))
+    }
+    jobs = tuple(
+        JobDef(
+            id=j.id, city_id=j.city_id, role_id=j.role_id, title=j.title, url=j.url, source_domain=j.source_domain,
+            listed_on=j.listed_on, posted_on=j.posted_on, seen_on=j.seen_on, company=j.company, locality=j.locality,
+            salary_text=j.salary_text, experience_text=j.experience_text, employment_type=j.employment_type,
+            source=j.source,
+        )
+        for j in session.scalars(select(m.JobListing))
+        if j.role_id in roles and j.city_id in cities
+    )
+    counts: dict[tuple[str, str], list[tuple[dt.date, int]]] = defaultdict(list)
+    for c in session.scalars(select(m.JobPostCount).order_by(m.JobPostCount.city_id, m.JobPostCount.role_id, m.JobPostCount.day)):
+        if c.role_id in roles and c.city_id in cities:
+            counts[(c.city_id, c.role_id)].append((c.day, c.count))
+
     last_skills = session.scalars(
         select(m.DataLoad).where(m.DataLoad.kind == "skills").order_by(m.DataLoad.id.desc()).limit(1)
     ).first()
@@ -233,6 +293,7 @@ def load_snapshot(session: Session, cfg: "RecConfig | None" = None) -> Snapshot:
         skills=skills, roles=roles, courses=courses, cities=cities, role_demand=role_demand,
         skill_demand=dict(skill_demand), skills_version=version, data_version=data_version,
         role_coverage={(r.city_id, r.role_id): bool(r.sampled) for r in session.scalars(select(m.RoleCoverage))},
+        fields=fields, jobs=jobs, job_counts={k: tuple(v) for k, v in counts.items()},
     )
 
 
@@ -262,5 +323,5 @@ class SnapshotCache:
 def snapshot_stats(s: Snapshot) -> dict[str, Any]:
     return {
         "skills": len(s.skills), "roles": len(s.roles), "courses": len(s.courses), "cities": len(s.cities),
-        "roleDemandRows": len(s.role_demand), "roleCoverageRows": len(s.role_coverage), "dataVersion": s.data_version,
+        "roleDemandRows": len(s.role_demand), "roleCoverageRows": len(s.role_coverage), "jobListings": len(s.jobs), "jobCountCityRoles": len(s.job_counts), "dataVersion": s.data_version,
     }

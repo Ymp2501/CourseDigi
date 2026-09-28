@@ -1,6 +1,7 @@
 """Load shared/taxonomy/skills.yaml and roles.yaml (CONTRACT §1, §2)."""
 from __future__ import annotations
 
+import re
 from pathlib import Path
 from typing import Any
 
@@ -19,6 +20,7 @@ TEACHING_QUALS = {"bed", "deled", "ctet", "stet"}
 ENGLISH = {"low", "medium", "high"}
 DEVICES = {"phone", "shared_computer", "own_computer"}
 INTERESTS = {"computers", "people", "numbers", "teaching", "field"}
+SEARCH_PHRASE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 .&+-]{1,39}$")  # same rule as shared/validate.py
 # accepted_subjects must use the web app's Subject values. Common degree names are mapped
 # onto them (lossy: the onboarding question only has these six options).
 SUBJECT_SYNONYMS = {
@@ -213,6 +215,12 @@ def load_roles(session: Session, path: Path) -> LoadReport:
             nice = [s for s in _known(report, where, "nice_skills", str_list(raw.get("nice_skills"), "nice_skills"), known_skills) if s not in required]
             sal = raw.get("typical_salary_inr_month") or [None, None]
             sal_min, sal_max = (int(sal[0]) if sal[0] else None, int(sal[1]) if len(sal) > 1 and sal[1] else None)
+            phrase = raw.get("search_phrase")
+            if phrase is not None:
+                phrase = str(phrase).strip()
+                if not SEARCH_PHRASE_RE.match(phrase):
+                    report.warn(f"{where}: search_phrase {phrase!r} ignored (2-40 plain ASCII characters); the title is used")
+                    phrase = None
             kw = raw.get("job_keywords") or {}
             keywords = {lang: str_list(kw.get(lang), f"job_keywords.{lang}") for lang in ("en", "hi")} if isinstance(kw, dict) else {}
         except (RowError, ValueError, TypeError) as e:
@@ -230,6 +238,7 @@ def load_roles(session: Session, path: Path) -> LoadReport:
                 min_training_hours=int(mth) if mth is not None else None,
                 max_training_hours=int(xth) if xth is not None else None, requires_teaching_qual=tq, english_min=eng,
                 device_min=dev, interests=interests, salary_min_inr=sal_min, salary_max_inr=sal_max, sort_order=i, active=True,
+                search_phrase=phrase or None,
             )
         )
         skill_rows += [dict(role_id=rid, skill_id=s, importance="required", sort_order=j) for j, s in enumerate(required)]

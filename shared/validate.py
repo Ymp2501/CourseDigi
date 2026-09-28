@@ -235,6 +235,15 @@ def validate_skills(doc):
 
 
 # ---------------------------------------------------------------- roles
+SEARCH_PHRASE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 .&+-]{1,39}$")
+
+
+def derived_search_phrase(title_en):
+    """Default job-search phrase (same rule as the back end): title without (...) parts, first part before ' / '."""
+    t = re.sub(r"\s*\([^)]*\)", "", title_en or "")
+    return t.split(" / ")[0].strip()
+
+
 def validate_roles(doc, skills):
     fields, roles = {}, {}
     if not doc or not check_version("roles.yaml", doc):
@@ -317,6 +326,12 @@ def validate_roles(doc, skills):
                 if nk in job_kw_owner and job_kw_owner[nk] != rid:
                     warn(f"{where}: job keyword {k!r} also used by role {job_kw_owner[nk]}")
                 job_kw_owner[nk] = rid
+        sp = r.get("search_phrase")
+        if sp is not None:
+            if not isinstance(sp, str) or not SEARCH_PHRASE_RE.match(sp):
+                err(f"{where}: search_phrase must be 2-40 plain ASCII characters (letters, digits, space, - & . +), got {sp!r}")
+        elif isinstance(r.get("title"), dict) and len(derived_search_phrase(r["title"].get("en") or "")) > 40:
+            warn(f"{where}: title is long for job-search links; add a short search_phrase")
         sal = r.get("typical_salary_inr_month")
         if sal is not None:
             if (not isinstance(sal, list) or len(sal) != 2 or not all(isinstance(x, int) for x in sal)

@@ -10,8 +10,10 @@ import yaml
 from typer.testing import CliRunner
 
 from coursedigi_scraper.cli import app
-from coursedigi_scraper.contract_exports import (COURSE_KEYS, CityIndex, course_export_records, export_demand,
-                                                 export_role_coverage, seed_succeeded)
+from coursedigi_scraper.contract_exports import (COURSE_KEYS, JOB_LISTINGS_HEADER, JOB_POST_COUNTS_HEADER, CityIndex,
+                                                 course_export_records, export_demand, export_job_listings,
+                                                 export_job_post_counts, export_role_coverage,
+                                                 safe_job_url, seed_succeeded)
 from coursedigi_scraper.firecrawl_seed import seed_to_raw
 from coursedigi_scraper.courses.pipeline import RAW_TABLE, parse_courses
 from coursedigi_scraper.db import Database
@@ -202,7 +204,7 @@ def test_end_to_end_offline_smoke(tcfg, tmp_path):
     out = run_cli(runner, cfg_path, "tag")
     assert "with a role" in out
     out = run_cli(runner, cfg_path, "export")
-    assert "skill_demand.csv" in out and "courses.jsonl" in out
+    assert "skill_demand.csv" in out and "courses.jsonl" in out and "job_listings.csv" in out
     stats = run_cli(runner, cfg_path, "courses", "stats")
     assert "microsoft_learn" in stats
 
@@ -229,6 +231,15 @@ def test_end_to_end_offline_smoke(tcfg, tmp_path):
     cov_by = {(r["city_id"], r["role_id"]): r for r in cov}
     for (cid, rid), total in totals.items():  # every role with postings is sampled, with the same count
         assert cov_by[(cid, rid)]["sampled"] == "1" and int(cov_by[(cid, rid)]["postings_found"]) == total
+
+    assert (exports / "job_listings.csv").read_text(encoding="utf-8").splitlines()[0] == ",".join(JOB_LISTINGS_HEADER)
+    jobs = read_csv(exports / "job_listings.csv")
+    counts = read_csv(exports / "job_post_counts.csv")
+    assert sum(int(r["count"]) for r in counts) == sum(totals.values())
+    for r in jobs:
+        assert r["source"] in tcfg.exports.listable_sources
+        assert r["city_id"] in city_ids and r["role_id"] in role_ids and r["url"].startswith(("http://", "https://"))
+        assert sum(1 for x in jobs if (x["city_id"], x["role_id"]) == (r["city_id"], r["role_id"])) <= totals[(r["city_id"], r["role_id"])]
 
     lines = (exports / "courses.jsonl").read_text(encoding="utf-8").splitlines()
     records = [json.loads(line) for line in lines]
@@ -311,3 +322,120 @@ def test_role_coverage_no_data(tcfg, db, tmp_path):
     _, _, d = export_demand(tcfg, db, tmp_path, cities)
     path, n = export_role_coverage(db, tmp_path, cities, ["it_helpdesk"], d)
     assert n == 0 and read_csv(path) == []
+
+
+# ------------------------------------------------------------------ job_listings.csv
+
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z]{2,}")
+MOBILE_RE = re.compile(r"(?<!\d)(?:\+?91[\s.-]?)?[6-9]\d{4}[\s.-]?\d{5}(?!\d)")
+
+
+def job(pid, title, city="Jaipur", url=None, posted=None, first_seen=T0, canonical=None, source="ncs", **kw):
+    p = posting(pid, title, "MS Excel and typing required. Call 9876543210 or mail hr@x.in", city, posted=posted,
+                canonical=canonical, first_seen=first_seen)
+    return p.model_copy(update={"source_url": url, "source": source, **kw})
+
+
+BOARD_SOURCES = ("naukri", "indeed", "shine", "apna", "firecrawl_jobs", "parallel_jobs")
+
+
+@pytest.fixture
+def jobs_db(tcfg, db):
+    db.upsert_postings([
+        job("j1", "Data Entry Operator", url="https://www.ncs.gov.in/job-deo-1", posted=datetime(2026, 9, 20),
+            company="Acme Pvt Ltd", locality="Malviya Nagar", salary_raw="₹12,000 - 15,000 a month",
+            experience_raw="0-1 Yrs", employment_type="Full Time"),
+        job("j2", "Data Entry Executive", url="https://careers.acme.in/jobs/data-entry#3", source="schema_org"),  # fragment
+        job("j3", "Data Entry Operator", url="javascript:alert(1)"),                                      # unsafe
+        job("j4", "Data Entry Operator", url="mailto:hr@x.in"),                                           # unsafe
+        job("j5", "Data Entry Operator", url="https://x.in/a", company="[redacted]"),                     # phone as company
+        job("j6", "Data Entry Operator", url="https://x.in/b", company="Call 9876543210"),                # phone in company
+        job("j7", "Data Entry Operator", url="https://x.in/c", canonical="j1"),                           # duplicate
+        job("j8", "Data Entry Operator", url="https://x.in/old", posted=datetime(2026, 1, 1)),           # outside window
+        job("j9", "Data Entry Operator", url="https://x.in/d#apply", locality="near 9876543210 chowk"),  # other fragment kept
+        job("j10", "Telecaller", city="Lucknow", url="http://jobs.example.org/t/10", source="greenhouse"),
+        job("j11", "Office Boy", url="https://x.in/e"),                                                   # no role
+        job("j12", "Data entry operator", city="Kanpur", url="https://x.in/f"),                           # unmapped city
+        job("j13", "Data Entry Operator", url=None),                                                     # no url
+    ] + [  # perfectly valid postings from job boards: counted, never listed
+        job(f"b_{src}", "Data Entry Operator", url=f"https://www.{src}.com/job/1", posted=datetime(2026, 9, 21),
+            company="Board Co", source=src) for src in BOARD_SOURCES
+    ])
+    run_tagging(tcfg, db, load_taxonomy(TAXONOMY_DIR))
+    return db
+
+
+def test_safe_job_url():
+    assert safe_job_url("https://a.in/x#12") == "https://a.in/x"
+    assert safe_job_url("https://a.in/x#top") == "https://a.in/x#top"
+    assert safe_job_url("HTTP://a.in/x") == "http://a.in/x"
+    for bad in (None, "", "ftp://a.in/x", "javascript:alert(1)", "mailto:a@b.in", "//a.in/x", "https://u:p@a.in/",
+                "https://a.in/x y", "https://localhost/x", "https://a.in/call-9876543210", "https://a.in/?m=a@b.in"):
+        assert safe_job_url(bad) is None, bad
+
+
+def test_job_listings_export(tcfg, jobs_db, tmp_path):
+    tcfg.demand.window_days = 90
+    cities = CityIndex.load(REFERENCE_DIR / "cities.json")
+    _, _, d = export_demand(tcfg, jobs_db, tmp_path, cities)
+    path, s = export_job_listings(tcfg, jobs_db, tmp_path, cities, window_start=d.window_start)
+    rows = read_csv(path)
+    assert list(rows[0]) == JOB_LISTINGS_HEADER
+    by = {r["listing_id"]: r for r in rows}
+    assert set(by) == {"j1", "j2", "j9", "j10"}  # no b_* (job-board) posting, however valid
+    assert s.dropped_source == len(BOARD_SOURCES)
+    assert {r["source"] for r in rows} <= set(tcfg.exports.listable_sources)
+    assert by["j1"] == {
+        "listing_id": "j1", "city_id": "jaipur", "role_id": "data_entry_operator", "title": "Data Entry Operator",
+        "company": "Acme Pvt Ltd", "locality": "Malviya Nagar", "salary_text": "₹12,000 - 15,000 a month",
+        "experience_text": "0-1 Yrs", "employment_type": "Full Time", "posted_at": "2026-09-20", "seen_at": "2026-09-24",
+        "url": "https://www.ncs.gov.in/job-deo-1", "source_domain": "ncs.gov.in", "source": "ncs"}
+    assert by["j2"]["url"] == "https://careers.acme.in/jobs/data-entry" and by["j2"]["posted_at"] == ""
+    assert by["j9"]["url"] == "https://x.in/d#apply" and by["j9"]["locality"] == ""  # PII field blanked
+    assert by["j10"]["city_id"] == "lucknow" and by["j10"]["source_domain"] == "jobs.example.org"
+    assert (s.dropped_url, s.dropped_pii, s.blanked_pii) == (3, 2, 1)
+    # newest first within (city, role); description / contact text is never exported
+    assert [r["listing_id"] for r in rows if r["city_id"] == "jaipur"][0] in ("j2", "j9")
+    for r in rows:
+        text = " ".join(v for k, v in r.items() if k != "listing_id")
+        assert not EMAIL_RE.search(text) and not MOBILE_RE.search(text) and "redacted" not in text
+        assert "typing required" not in text
+
+
+def test_job_listings_cap_and_window(tcfg, db, tmp_path):
+    db.upsert_postings([job(f"k{i:02d}", "Data Entry Operator", url=f"https://x.in/{i}", posted=datetime(2026, 9, 1 + i))
+                        for i in range(28)] + [job("old", "Data Entry Operator", url="https://x.in/old", posted=datetime(2026, 5, 1))])
+    run_tagging(tcfg, db, load_taxonomy(TAXONOMY_DIR))
+    tcfg.demand.window_days = 90
+    path, s = export_job_listings(tcfg, db, tmp_path, CityIndex.load(REFERENCE_DIR / "cities.json"), per_city_role=25)
+    rows = read_csv(path)
+    assert len(rows) == 25 and s.dropped_cap == 3 and s.dropped_outside_window == 1
+    assert rows[0]["listing_id"] == "k27" and rows[-1]["listing_id"] == "k03"  # 25 newest, newest first
+
+
+def test_listable_sources_config(tcfg, jobs_db, tmp_path):
+    assert set(tcfg.exports.listable_sources) == {"ncs", "schema_org", "greenhouse", "lever", "ashby"}
+    tcfg.exports.listable_sources = []  # nothing listable -> header only
+    path, s = export_job_listings(tcfg, jobs_db, tmp_path, CityIndex.load(REFERENCE_DIR / "cities.json"))
+    assert path.read_text(encoding="utf-8").splitlines() == [",".join(JOB_LISTINGS_HEADER)] and s.rows == 0
+
+
+def test_job_post_counts(tcfg, jobs_db, tmp_path):
+    tcfg.demand.window_days = 90
+    _, role_path, d = export_demand(tcfg, jobs_db, tmp_path, CityIndex.load(REFERENCE_DIR / "cities.json"))
+    path, n = export_job_post_counts(tmp_path, d)
+    rows = read_csv(path)
+    assert list(rows[0]) == JOB_POST_COUNTS_HEADER == ["city_id", "role_id", "date", "count"]
+    got = {(r["city_id"], r["role_id"], r["date"]): int(r["count"]) for r in rows}
+    # same population as role_demand.csv: per (city, role) the daily counts add up to postings_total
+    totals = {(r["city_id"], r["role_id"]): int(r["postings_total"]) for r in read_csv(role_path)}
+    summed: dict = {}
+    for (c, r, _), k in got.items():
+        summed[(c, r)] = summed.get((c, r), 0) + k
+    assert summed == totals
+    # job-board postings are counted (b_* on 2026-09-21), duplicates / no-role / outside-window are not
+    assert got[("jaipur", "data_entry_operator", "2026-09-21")] == len(BOARD_SOURCES)
+    assert got[("jaipur", "data_entry_operator", "2026-09-20")] == 1  # j1 (j7 is its duplicate)
+    assert not any(dte < d.window_start for _, _, dte in got)
+    text = path.read_text(encoding="utf-8")
+    assert "http" not in text and "Board Co" not in text and "Data Entry" not in text

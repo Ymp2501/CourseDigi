@@ -8,7 +8,8 @@ from typing import List, Optional
 import typer
 
 from .config import AppConfig, load_config
-from .contract_exports import CityIndex, export_courses_jsonl, export_demand, export_portal_counts, export_role_coverage
+from .contract_exports import (CityIndex, export_courses_jsonl, export_demand, export_job_listings,
+                               export_job_post_counts, export_portal_counts, export_role_coverage)
 from .courses.pipeline import RAW_TABLE as COURSE_RAW_TABLE, collect_courses, parse_courses
 from .courses.registry import COURSE_REGISTRY
 from .db import Database
@@ -161,7 +162,7 @@ def export(
     out_dir: Optional[Path] = typer.Option(None, "--out", help="Output directory for everything "
                                            "(default: export_dir for postings, contract_export_dir for the rest)."),
     contract: bool = typer.Option(True, "--contract/--no-contract",
-                                  help="Also write skill_demand.csv, role_demand.csv and courses.jsonl (CONTRACT.md)."),
+                                  help="Also write skill_demand.csv, role_demand.csv, role_coverage.csv, portal_counts.csv, job_post_counts.csv, job_listings.csv and courses.jsonl (CONTRACT.md)."),
     courses_all: Optional[bool] = typer.Option(None, "--courses-all/--courses-tagged-only",
                                                help="courses.jsonl: all courses, or only those with >= 1 skill "
                                                     "(default: courses.export_only_tagged)."),
@@ -199,6 +200,11 @@ def _contract_exports(cfg: AppConfig, db: Database, out: Path, courses_all: Opti
         typer.echo(f"wrote {n_cov} rows to {cov_path}")
         pc_path, n_pc = export_portal_counts(db, out, CityIndex.load(cities_path))
         typer.echo(f"wrote {n_pc} rows to {pc_path} (portal counts; not used in demand)")
+        jc_path, n_jc = export_job_post_counts(out, d)
+        typer.echo(f"wrote {n_jc} rows to {jc_path} (post counts per city/role/day)")
+        jl_path, jl = export_job_listings(cfg, db, out, CityIndex.load(cities_path), window_start=d.window_start)
+        typer.echo(f"wrote {jl.rows} rows to {jl_path} (only {', '.join(cfg.exports.listable_sources)}; dropped: board source {jl.dropped_source}, bad url {jl.dropped_url}, pii {jl.dropped_pii}, "
+                   f"no title {jl.dropped_title}, over cap {jl.dropped_cap}; blanked pii fields {jl.blanked_pii})")
     else:
         typer.echo(f"warning: {cities_path} not found - skill_demand.csv / role_demand.csv not written", err=True)
     only_tagged = cfg.courses.export_only_tagged if courses_all is None else not courses_all

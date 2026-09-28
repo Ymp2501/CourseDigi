@@ -83,12 +83,48 @@ class RoleSummary(Camel):
     title: Bilingual
 
 
+class JobListing(Camel):
+    """A recent posting from a reuse-friendly source (GET /jobs, roadmap `roles[].recentJobs`): government NCS or
+    an employer's own career page / ATS. Free text is verbatim (not translated); null = unknown."""
+
+    id: str
+    title: str
+    company: Optional[str]
+    locality: Optional[str]
+    city_id: str
+    city_name: Bilingual
+    salary_text: Optional[str]
+    experience_text: Optional[str]
+    employment_type: Optional[str]
+    date: str  # ISO date: posted, else first seen by the scraper
+    date_kind: Literal["posted", "seen"]
+    days_ago: int
+    url: str
+    source_domain: str
+    role_id: str
+    role_title: Bilingual
+    source_kind: Optional[Literal["official", "employer", "board"]] = None  # never "board" (not listed)
+    source_name: Optional[str] = None  # "National Career Service", else the employer
+
+
+class SearchLink(Camel):
+    """A link to an external job-search page for a role/field + city (nothing is copied from the site)."""
+
+    site: str
+    label: Bilingual
+    url: str
+
+
 class RoleMatch(Camel):
     role_id: str
     title: Bilingual
     reason: Bilingual
     demand: Bilingual
     fit: Literal["good", "stretch"]
+    # up to 3 recent postings for this role near the learner (last 30 days) + how many there are there
+    recent_jobs: Optional[list[JobListing]] = None
+    jobs_count: Optional[int] = None
+    search_links: Optional[list[SearchLink]] = None
 
 
 class SkillRef(Camel):
@@ -112,6 +148,49 @@ class Course(Camel):
     skills: list[str]
     why_paid: Optional[Bilingual] = None
     free_alternative_id: Optional[str] = None
+
+
+class FieldSummary(Camel):
+    """GET /fields item."""
+
+    id: str
+    title: Bilingual
+    course_count: int
+    free_count: int
+    role_count: int
+
+
+class FieldRef(Camel):
+    id: str
+    title: Bilingual
+
+
+class FieldCourse(Course):
+    """A course in a field list: the roadmap Course, but `skills` = names of the field skills it teaches
+    (most-wanted first, max 5) and `relevance` = how many distinct field skills it teaches."""
+
+    skills: list[Bilingual]  # type: ignore[assignment]
+    relevance: int
+
+
+class FieldCourses(Camel):
+    field: FieldRef
+    total: int
+    courses: list[FieldCourse]
+
+
+class JobsPage(Camel):
+    total: int  # all posts in the window (counts from every source)
+    window_days: int
+    as_of: str
+    jobs: list[JobListing]  # listable postings only (government / employer sources; never job boards)
+    search_links: list[SearchLink]
+
+
+class JobCity(Camel):
+    city_id: str
+    name: Bilingual
+    count: int
 
 
 class CourseTitle(Camel):

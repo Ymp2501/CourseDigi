@@ -14,6 +14,8 @@ shared/validate.py              checks every cross-reference below; must pass in
 
 scraper  --export-->  scraper/exports/courses.jsonl        scraped course catalog (normalised)
 scraper  --export-->  scraper/exports/skill_demand.csv     job-posting skill demand per city+role
+scraper  --export-->  scraper/exports/job_post_counts.csv  posting counts per city+role+day (all sources) §4b
+scraper  --export-->  scraper/exports/job_listings.csv     individual postings, reuse-friendly sources only  §4b
 backend  --load---->  MySQL (reads all of the above)
 ```
 
@@ -68,6 +70,9 @@ roles:
       en: ["it support", "helpdesk", "desktop support"]
       hi: []
     typical_salary_inr_month: [12000, 20000]   # optional, indicative only
+    search_phrase: "IT support executive"     # optional: short English job-search words (2-40 plain ASCII chars)
+                                               # for external job-search links; default = English title without
+                                               # (...) parts, before " / "
 ```
 Qualification order for eligibility: `other`/`class12` = 0, `iti` = 1, `diploma` = 1,
 `graduate` = 2, `engineering` = 2, `postgraduate` = 3.
@@ -149,9 +154,52 @@ per-role query record (the non-seed adapters) only use (b). `postings_found` = t
 `postings_total` in role_demand.csv, or 0. `sampled=1, postings_found=0` means "searched, found none";
 `sampled=0` means "not searched yet". Consumers must tolerate the file being absent (older exports).
 
+## 4b. Jobs: `exports/job_post_counts.csv` and `exports/job_listings.csv` ("safe mix")
+
+Job boards (Naukri, Indeed, Shine, Apna, and the boards behind `firecrawl_jobs` / `parallel_jobs`) restrict
+automated collection and republishing. So their postings are used **only as numbers**; individual postings
+are exported only from reuse-friendly sources.
+
+**`job_post_counts.csv`** — counts only, every source:
+```
+city_id,role_id,date,count
+jaipur,data_entry_operator,2026-09-24,5
+```
+* Exactly the `role_demand.csv` population (canonical, role assigned, `cities.json` city, inside the
+  demand window), grouped by `date` = `posted_at`, else the date first seen. Per (city_id, role_id) the counts
+  add up to `postings_total` in role_demand.csv. No titles, employers or links.
+
+**`job_listings.csv`** — individual postings the app may show and link to:
+```
+listing_id,city_id,role_id,title,company,locality,salary_text,experience_text,employment_type,posted_at,seen_at,url,source_domain,source
+3d4b2748b57271c242aeb4c5,jaipur,data_entry_operator,Data Entry Operator,Acme Pvt Ltd,Malviya Nagar,"₹12,000 - 15,000 a month",0-1 Yrs,Full Time,2026-09-20,2026-09-24,https://www.ncs.gov.in/...,ncs.gov.in,ncs
+```
+* **Only** postings whose scraper `source` is in `scraper/config.yaml` `exports.listable_sources`
+  (default `ncs` = National Career Service (government), `schema_org` = employers' own career pages publishing
+  JobPosting JSON-LD for search engines, `greenhouse` / `lever` / `ashby` = employers' public ATS job APIs).
+  Job-board postings are never written. The file may have 0 rows (header only); consumers must accept that.
+* Otherwise the same population as the counts, limited to rows with a title and a safe URL.
+* `listing_id` = the scraper's stable posting id. `posted_at` = ISO date or empty (unknown);
+  `seen_at` = ISO date the posting was first seen (always set). Consumers use `posted_at`, else `seen_at`.
+* `url`: `http`/`https` only, with a host; no credentials, whitespace, e-mail addresses or phone numbers.
+  A `#<n>` fragment the importers add to a listing-page URL is removed; any other URL is kept unchanged.
+  Rows without a safe URL are dropped. `source_domain` = URL host without `www.`.
+* Never exported: description text, phone numbers, e-mails, contact-person names. Every text column is
+  PII-scrubbed; a row whose `title` or `company` contained a phone/e-mail (or `[redacted]`) is dropped,
+  any other column that did is written empty.
+* At most 25 newest rows per (city_id, role_id), newest first. Text is copied verbatim (not translated).
+* The back end re-applies the allow-list (`COURSEDIGI_LISTABLE_SOURCES`), ignores a file without the
+  `source` column, and shows only the last 30 days at request time. Both files may be absent.
+
 ## 5. Backend HTTP API
 
 Paths and JSON shapes are exactly those in `web/src/api/http-api.ts` and
 `web/src/api/types.ts` (camelCase JSON). The recommender part is:
 `GET /config/skills`, `GET /cities?q=`, `GET /cities/{id}`, `GET /roles`,
 `POST /roadmap/preview {answers, roleId?}` -> `Roadmap`.
+
+Back-end additions (courses by field, recent jobs; see `backend/README.md` for full shapes):
+`GET /fields`, `GET /fields/{fieldId}/courses?free=&lang=&device=&limit=&offset=`,
+`GET /jobs?city=&role=&field=&limit=&offset=`, `GET /jobs/cities`. Roadmap `roles[]` items also carry
+`recentJobs` (≤ 3 `JobListing`, listable sources only), `jobsCount` (from the counts) and `searchLinks`
+(links to external job-search pages for the role in the learner's city).

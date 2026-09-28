@@ -1,0 +1,30 @@
+# External job-search pages shown next to a role ("Search for <role> jobs in <city>") on the roadmap and the
+# Jobs page. We only LINK to these sites; nothing is fetched or copied from them.
+# Override the whole file with COURSEDIGI_JOB_SEARCH_LINKS=/path/to/file.yaml.
+#
+# url placeholders (all URL-encoded by the back end):
+#   {q}          search phrase, query-string encoded ("data entry operator" -> data+entry+operator)
+#   {city}       English city name, query-string encoded ("New Delhi" -> New+Delhi)
+#   {q_slug}     search phrase as a path slug ("data-entry-operator")
+#   {city_slug}  city name as a path slug ("new-delhi")
+# Search phrase = the role's `search_phrase` in shared/taxonomy/roles.yaml, else its English title without
+# brackets and before " / ". For a field: its English name before "(", "," or " / ".
+#
+# NOTE: these URL patterns were written from the sites' public search pages and could not be tested from the
+# build sandbox. Check them in a browser after changing this file.
+version: 1
+links:
+  - site: ncs
+    label: {en: "National Career Service (govt.)", hi: "नेशनल करियर सर्विस (सरकारी)"}
+    # NCS search results use an encrypted query parameter, so the search cannot be pre-filled: this opens the
+    # NCS job search page, where the learner types the job and city.
+    url: "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+  - site: indeed
+    label: {en: "Indeed India", hi: "Indeed इंडिया"}
+    url: "https://in.indeed.com/jobs?q={q}&l={city}"
+  - site: naukri
+    label: {en: "Naukri.com", hi: "Naukri.com"}
+    url: "https://www.naukri.com/{q_slug}-jobs-in-{city_slug}"
+  - site: google
+    label: {en: "Google job search", hi: "Google पर नौकरी खोजें"}
+    url: "https://www.google.com/search?q={q}+jobs+in+{city}&ibp=htl;jobs"

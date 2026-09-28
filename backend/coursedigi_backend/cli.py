@@ -135,13 +135,29 @@ def load_demand_cmd(exports: Optional[Path] = ExportsOpt, prune: bool = typer.Op
         _print(load_demand(s, p.skill_demand, p.role_demand, prune=prune, coverage_path=p.role_coverage))
 
 
+@load_app.command("jobs")
+def load_jobs_cmd(
+    exports: Optional[Path] = ExportsOpt,
+    counts: Optional[Path] = typer.Option(None, "--counts", help="job_post_counts.csv (default: COURSEDIGI_JOB_POST_COUNTS_CSV or <exports>/job_post_counts.csv)"),
+    listings: Optional[Path] = typer.Option(None, "--listings", help="job_listings.csv (default: COURSEDIGI_JOB_LISTINGS_CSV or <exports>/job_listings.csv)"),
+    prune: bool = typer.Option(True, help="Delete rows missing from the export."),
+) -> None:
+    """Load job_post_counts.csv (counts, all sources) + job_listings.csv (listable sources only). Missing files load 0 rows."""
+    from .loader import load_job_listings, load_job_post_counts
+
+    p = _paths(exports=exports)
+    with session_scope(_factory()) as s:
+        _print([load_job_post_counts(s, counts or p.job_post_counts, prune=prune),
+                load_job_listings(s, listings or p.job_listings, prune=prune)])
+
+
 @load_app.command("all")
 def load_all_cmd(
     skills: Optional[Path] = SkillsOpt, roles: Optional[Path] = RolesOpt, cities: Optional[Path] = CitiesOpt,
     curated: Optional[Path] = CuratedOpt, exports: Optional[Path] = ExportsOpt,
     prune: bool = typer.Option(True, help="Delete demand rows missing from the export."),
 ) -> None:
-    """taxonomy -> cities -> courses -> demand, in one transaction."""
+    """taxonomy -> cities -> courses -> demand -> job counts + listings, in one transaction."""
     from .loader import load_all
 
     with session_scope(_factory()) as s:

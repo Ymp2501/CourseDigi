@@ -56,8 +56,8 @@ def test_load_is_idempotent(loaded):
     with factory() as s:
         assert counts(s) == before
         assert {c.id: (c.title_en, c.is_complete, c.active, c.source) for c in s.scalars(select(m.Course))} == snapshot_rows
-        # one audit row per file per run: 9 files x 2 runs
-        assert s.scalar(select(func.count()).select_from(m.DataLoad)) == 18
+        # one audit row per file per run: 11 files x 2 runs
+        assert s.scalar(select(func.count()).select_from(m.DataLoad)) == 22
         load = s.scalars(select(m.DataLoad).where(m.DataLoad.kind == "skills")).first()
         assert len(load.sha256) == 64 and load.rows_loaded == 19
 

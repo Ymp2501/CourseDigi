@@ -25,6 +25,20 @@ role_coverage.csv  (which roles were actually LOOKED FOR in each city; CONTRACT 
   * A city "has data" when it has >= 1 counted posting or >= 1 successful seed file.
   * window_start/window_end = the demand window (empty when no posting was counted).
   So sampled=1, postings_found=0 means "searched, found nothing"; sampled=0 means "never searched".
+job_post_counts.csv  (CONTRACT §4b)
+  * city_id, role_id, date, count: the role_demand.csv population per posting date (posted_at, else first
+    seen). Counts only - from every source, job boards included.
+job_listings.csv  (recent individual postings for the "jobs" UI; CONTRACT §4b)
+  * ONLY sources in config `exports.listable_sources` (government NCS, employer career pages / ATS APIs).
+    Job-board postings (naukri, indeed, shine, apna, firecrawl_jobs, parallel_jobs, ...) are never written.
+  * Same posting set as role_demand.csv (canonical, role assigned, city mapped, inside the demand window),
+    further limited to rows with a title and a safe http(s) URL. The `#<n>` fragment the Firecrawl/Parallel
+    importers append to listing-page URLs is removed; any other URL is kept as-is, and non-http(s) URLs,
+    URLs with credentials/whitespace/e-mails/phone numbers are dropped (the row too).
+  * Never exported: description text, contact details, person names. Every text column is PII-scrubbed
+    (`scrub_pii`); a row whose title or company contained an e-mail/phone number is dropped, other columns
+    that contained one are blanked.
+  * At most `JOB_LISTINGS_PER_CITY_ROLE` (25) newest rows per (city, role); newest = posted_at, else first seen.
 courses.jsonl
   * One CONTRACT §3 record per course; `skills` = tagged skills with confidence >=
     tagging.min_confidence (highest confidence first), `fields` from course_fields.
@@ -41,13 +55,15 @@ import re
 import unicodedata
 from collections import defaultdict
 from dataclasses import dataclass, field
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit, urlunsplit
 
 from .config import AppConfig
 from .db import Database
 from .logging_setup import get_logger
+from .sources.firecrawl_jobs import REDACTED, scrub_pii
 
 log = get_logger(__name__)
 
@@ -56,6 +72,10 @@ SKILL_DEMAND_HEADER = ["city_id", "role_id", "skill_id", "postings_with_skill", 
 ROLE_DEMAND_HEADER = ["city_id", "role_id", "postings_total", "window_start", "window_end"]
 PORTAL_COUNTS_HEADER = ["city_id", "role_id", "domain", "count", "text", "fetched_at"]
 ROLE_COVERAGE_HEADER = ["city_id", "role_id", "sampled", "postings_found", "window_start", "window_end"]
+JOB_LISTINGS_HEADER = ["listing_id", "city_id", "role_id", "title", "company", "locality", "salary_text",
+                       "experience_text", "employment_type", "posted_at", "seen_at", "url", "source_domain", "source"]
+JOB_POST_COUNTS_HEADER = ["city_id", "role_id", "date", "count"]
+JOB_LISTINGS_PER_CITY_ROLE = 25
 SEED_SOURCE = "firecrawl_jobs"
 SEED_SOURCES = ("firecrawl_jobs", "parallel_jobs")
 COURSE_KEYS = ["id", "title", "provider", "url", "cost_inr", "cost_note", "total_hours", "languages", "device",
@@ -112,6 +132,7 @@ class DemandSummary:
     skill_rows: int = 0
     role_rows: int = 0
     role_totals: dict[tuple[str, str], int] = field(default_factory=dict)  # (city_id, role_id) -> postings
+    daily: dict[tuple[str, str, date], int] = field(default_factory=dict)  # (city_id, role_id, date) -> postings
 
 
 def export_demand(cfg: AppConfig, db: Database, out_dir: str | Path, cities: CityIndex) -> tuple[Path, Path, DemandSummary]:
@@ -158,12 +179,15 @@ def export_demand(cfg: AppConfig, db: Database, out_dir: str | Path, cities: Cit
 
     totals: dict[tuple[str, str], int] = defaultdict(int)
     with_skill: dict[tuple[str, str, str], int] = defaultdict(int)
-    for pid, cid, _, role in kept:
+    daily: dict[tuple[str, str, date], int] = defaultdict(int)
+    for pid, cid, d, role in kept:
         totals[(cid, role)] += 1
+        daily[(cid, role, d)] += 1
         for sid in skills_by_posting.get(pid, ()):
             with_skill[(cid, role, sid)] += 1
 
     s.role_totals = dict(totals)
+    s.daily = dict(daily)
     skill_path, role_path = out / "skill_demand.csv", out / "role_demand.csv"
     with skill_path.open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
@@ -180,7 +204,7 @@ def export_demand(cfg: AppConfig, db: Database, out_dir: str | Path, cities: Cit
             s.role_rows += 1
     if s.skipped_unmapped_city:
         log.warning("demand_unmapped_cities", extra={"cities": s.skipped_unmapped_city})
-    log.info("demand_exported", extra={k: v for k, v in s.__dict__.items() if k != "role_totals"})
+    log.info("demand_exported", extra={k: v for k, v in s.__dict__.items() if k not in ("role_totals", "daily")})
     return skill_path, role_path, s
 
 
@@ -296,6 +320,162 @@ def export_portal_counts(db: Database, out_dir: str | Path, cities: CityIndex) -
             n += 1
     log.info("portal_counts_exported", extra={"path": str(path), "rows": n})
     return path, n
+
+
+_IMPORTER_FRAGMENT = re.compile(r"#\d+$")  # "<listing page>#<n>" added by the firecrawl/parallel importers
+# Stricter than scrub_pii's mobile pattern (no word-boundary look-behind): used to reject URLs and as the
+# final grep over every exported text value.
+_MOBILE_ANY = re.compile(r"(?<!\d)(?:\+?91[\s.-]?)?[6-9]\d{4}[\s.-]?\d{5}(?!\d)")
+_EMAIL_ANY = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z]{2,}")
+
+
+def safe_job_url(url: str | None) -> str | None:
+    """A clean http(s) URL for a posting, or None when it must not be shown/linked."""
+    if not url or not isinstance(url, str):
+        return None
+    url = _IMPORTER_FRAGMENT.sub("", url.strip())
+    if not url or len(url) > 2048 or any(ch.isspace() or ord(ch) < 32 for ch in url):
+        return None
+    try:
+        parts = urlsplit(url)
+        host = parts.hostname
+    except ValueError:
+        return None
+    if parts.scheme.lower() not in ("http", "https") or not host or "." not in host:
+        return None
+    if "@" in parts.netloc or parts.username or parts.password:
+        return None
+    if _EMAIL_ANY.search(url) or _MOBILE_ANY.search(url) or "redacted" in url.lower():
+        return None
+    return urlunsplit((parts.scheme.lower(), parts.netloc, parts.path, parts.query, parts.fragment))
+
+
+def _clean_text(value: str | None, limit: int = 255) -> tuple[str, bool]:
+    """(PII-scrubbed single-line text, had_pii). Text that contained PII is returned empty."""
+    if value is None:
+        return "", False
+    text = re.sub(r"\s+", " ", str(value)).strip()
+    if not text:
+        return "", False
+    scrubbed = scrub_pii(text) or ""
+    if scrubbed != text or REDACTED in text or _EMAIL_ANY.search(text) or _MOBILE_ANY.search(text):
+        return "", True
+    return text[:limit], False
+
+
+def _as_date(v: Any) -> date | None:
+    if v is None:
+        return None
+    if isinstance(v, datetime):
+        return v.date()
+    if isinstance(v, date):
+        return v
+    try:
+        return date.fromisoformat(str(v)[:10])
+    except ValueError:
+        return None
+
+
+def export_job_post_counts(out_dir: str | Path, demand: DemandSummary) -> tuple[Path, int]:
+    """Write job_post_counts.csv: postings per (city, role, date) - exactly the role_demand.csv population
+    (`demand` = export_demand's summary of the same run). Counts only: no titles, employers or links."""
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    path = out / "job_post_counts.csv"
+    with path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(JOB_POST_COUNTS_HEADER)
+        for (cid, role, d), n in sorted(demand.daily.items()):
+            w.writerow([cid, role, d.isoformat(), n])
+    log.info("job_post_counts_exported", extra={"path": str(path), "rows": len(demand.daily)})
+    return path, len(demand.daily)
+
+
+@dataclass
+class JobListingsSummary:
+    rows: int = 0
+    candidates: int = 0
+    dropped_source: int = 0
+    dropped_url: int = 0
+    dropped_title: int = 0
+    dropped_pii: int = 0
+    dropped_outside_window: int = 0
+    dropped_cap: int = 0
+    blanked_pii: int = 0
+
+
+def export_job_listings(cfg: AppConfig, db: Database, out_dir: str | Path, cities: CityIndex,
+                        window_start: str | None = None,
+                        per_city_role: int = JOB_LISTINGS_PER_CITY_ROLE) -> tuple[Path, JobListingsSummary]:
+    """Write job_listings.csv (see module docstring). `window_start` = the demand export's window_start
+    (same run); when None it is computed with the same rule as export_demand. Only postings from
+    `cfg.exports.listable_sources` are written (job boards never are)."""
+    listable = set(cfg.exports.listable_sources)
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    s = JobListingsSummary()
+    rows = db.con.execute(
+        """
+        SELECT p.id, p.city, r.role_id, p.title_raw, p.company, p.locality, p.salary_raw, p.experience_raw,
+               p.employment_type, p.posted_at, COALESCE(p.first_seen_at, p.fetched_at) AS seen, p.source_url, p.source
+        FROM postings p JOIN posting_roles r ON r.posting_id = p.id
+        WHERE p.id = p.canonical_id
+        ORDER BY p.id
+        """
+    ).fetchall()
+    mapped = []
+    for pid, city, role, *rest in rows:
+        cid = cities.city_id(city) if city else None
+        if cid and role:
+            mapped.append((pid, cid, role, *rest))
+    start: date | None = _as_date(window_start) if window_start else None
+    if start is None and mapped and cfg.demand.window_days is not None:
+        end = max(_as_date(m[9]) or _as_date(m[10]) for m in mapped)
+        start = end - timedelta(days=cfg.demand.window_days)
+    groups: dict[tuple[str, str], list[tuple]] = defaultdict(list)
+    for pid, cid, role, title, company, locality, salary, exp, emp, posted, seen, url, source in mapped:
+        s.candidates += 1
+        if source not in listable:
+            s.dropped_source += 1
+            continue
+        posted_d, seen_d = _as_date(posted), _as_date(seen)
+        d = posted_d or seen_d
+        if d is None or (start is not None and d < start):
+            s.dropped_outside_window += 1
+            continue
+        link = safe_job_url(url)
+        if link is None:
+            s.dropped_url += 1
+            continue
+        title_t, title_pii = _clean_text(title)
+        company_t, company_pii = _clean_text(company)
+        if title_pii or company_pii:
+            s.dropped_pii += 1
+            continue
+        if not title_t:
+            s.dropped_title += 1
+            continue
+        other = []
+        for v in (locality, salary, exp, emp):
+            t, had = _clean_text(v, 120)
+            s.blanked_pii += int(had)
+            other.append(t)
+        host = (urlsplit(link).hostname or "").lower().removeprefix("www.")
+        row = [pid, cid, role, title_t, company_t, *other,
+               posted_d.isoformat() if posted_d else "", seen_d.isoformat() if seen_d else d.isoformat(), link, host, source]
+        groups[(cid, role)].append((d, row))
+    path = out / "job_listings.csv"
+    with path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(JOB_LISTINGS_HEADER)
+        for key in sorted(groups):
+            items = sorted(groups[key], key=lambda x: (-x[0].toordinal(), x[1][0]))
+            s.dropped_cap += max(0, len(items) - per_city_role)
+            for _, row in items[:per_city_role]:
+                w.writerow(row)
+                s.rows += 1
+    log.info("job_listings_exported", extra={"path": str(path), **s.__dict__})
+    return path, s
 
 
 def course_export_records(cfg: AppConfig, db: Database, only_tagged: bool = True) -> list[dict[str, Any]]:

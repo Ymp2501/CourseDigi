@@ -78,6 +78,44 @@ def load_implied_rules(path: str | None = None) -> tuple[ImpliedRule, ...]:
     return _load_rules_file(path or os.environ.get("COURSEDIGI_IMPLIED_SKILLS") or str(IMPLIED_FILE))
 
 
+SEARCH_LINKS_FILE = Path(__file__).resolve().parent / "job_search_links.yaml"
+SEARCH_LINK_PLACEHOLDERS = {"q", "city", "q_slug", "city_slug"}
+
+
+@dataclass(frozen=True)
+class SearchLinkTemplate:
+    site: str
+    label_en: str
+    label_hi: str
+    url: str  # https URL with {q} {city} {q_slug} {city_slug} placeholders
+
+
+def parse_search_links(data: dict[str, Any]) -> tuple[SearchLinkTemplate, ...]:
+    import string
+
+    out = []
+    for i, r in enumerate(data.get("links") or []):
+        site, url, label = str(r.get("site") or ""), str(r.get("url") or ""), r.get("label") or {}
+        if not site or not url.startswith("https://"):
+            raise ValueError(f"job search link {i}: needs a site and an https url")
+        names = {f for _, f, _, _ in string.Formatter().parse(url) if f}
+        if names - SEARCH_LINK_PLACEHOLDERS:
+            raise ValueError(f"job search link {site}: unknown placeholders {sorted(names - SEARCH_LINK_PLACEHOLDERS)}")
+        en = str(label.get("en") or site) if isinstance(label, dict) else str(label)
+        hi = str(label.get("hi") or en) if isinstance(label, dict) else en
+        out.append(SearchLinkTemplate(site=site, label_en=en, label_hi=hi, url=url))
+    return tuple(out)
+
+
+@lru_cache(maxsize=4)
+def _load_links_file(path: str) -> tuple[SearchLinkTemplate, ...]:
+    return parse_search_links(yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {})
+
+
+def load_search_links(path: str | None = None) -> tuple[SearchLinkTemplate, ...]:
+    return _load_links_file(path or os.environ.get("COURSEDIGI_JOB_SEARCH_LINKS") or str(SEARCH_LINKS_FILE))
+
+
 @dataclass(frozen=True)
 class RecConfig:
     max_roles: int = 8
@@ -114,6 +152,8 @@ class RecConfig:
     budget_cap_inr: dict[str, float] = field(default_factory=lambda: {"0": 0, "1000": 1000, "5000": 5000, "more": math.inf})
     # Skills implied by answers: rules in implied_skills.yaml (or COURSEDIGI_IMPLIED_SKILLS). See RECOMMENDER.md.
     implied_rules: tuple = field(default_factory=lambda: load_implied_rules())
+    # External job-search links per role + city: job_search_links.yaml (or COURSEDIGI_JOB_SEARCH_LINKS).
+    job_search_links: tuple = field(default_factory=lambda: load_search_links())
     # ---- role scoring: subject affinity
     w_subject: float = 0.15
     # A role "uses the degree" when the user's subject is in its preferred_subjects/accepted_subjects;
@@ -202,6 +242,8 @@ class RecConfig:
             overrides["budget_cap_inr"] = {k: (math.inf if v is None else v) for k, v in overrides["budget_cap_inr"].items()}
         if "implied_rules" in overrides:  # inline rules: {"implied_rules": {"rules": [...]}}
             overrides["implied_rules"] = parse_implied_rules(overrides["implied_rules"])
+        if "job_search_links" in overrides:  # inline: {"job_search_links": {"links": [...]}}
+            overrides["job_search_links"] = parse_search_links(overrides["job_search_links"])
         for k in ("engineering_subjects", "engineering_preferred_subjects", "fulltime_modes", "fulltime_blocked_bands"):
             if k in overrides:
                 overrides[k] = tuple(overrides[k])
