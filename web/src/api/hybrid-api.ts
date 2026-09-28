@@ -11,12 +11,17 @@
 // as a `validation` error (the normal "check your answers" state).
 import type { RecsImpl } from './index';
 import { requestTo } from './http';
-import { ApiError, type Bilingual, type City, type Roadmap } from './types';
+import { ApiError, type Bilingual, type City, type FieldCourses, type JobsPage, type Roadmap } from './types';
 import { isComplete, sanitizeAnswers } from '../config/questions';
 
 const BASE = (import.meta.env.VITE_RECS_API_BASE_URL ?? '').replace(/\/$/, '');
 const enc = encodeURIComponent;
 const recs = <T>(method: string, path: string, body?: unknown) => requestTo<T>(BASE, method, path, body);
+/** "?a=1&b=x" from the set values only (false / undefined / '' are left out). */
+const qs = (o: Record<string, string | number | boolean | undefined>) => {
+  const p = Object.entries(o).filter(([, v]) => v !== undefined && v !== false && v !== '').map(([k, v]) => `${k}=${enc(String(v))}`);
+  return p.length ? `?${p.join('&')}` : '';
+};
 
 export const hybridRecs: RecsImpl = {
   getSkillsConfig: () => recs('GET', '/config/skills'),
@@ -37,4 +42,9 @@ export const hybridRecs: RecsImpl = {
     const rows = await recs<Array<{ id: string; title: Bilingual }>>('GET', `/courses?ids=${enc(ids.join(','))}`);
     return Object.fromEntries(rows.map((r) => [r.id, r.title]));
   },
+  getFields: () => recs('GET', '/fields'),
+  getFieldCourses: (fieldId, f = {}) =>
+    recs<FieldCourses>('GET', `/fields/${enc(fieldId)}/courses${qs({ free: f.free, lang: f.lang, device: f.device, limit: f.limit ?? 20, offset: f.offset ?? 0 })}`),
+  getJobs: (q) => recs<JobsPage>('GET', `/jobs${qs({ city: q.city, role: q.role, field: q.field, limit: q.limit ?? 20, offset: q.offset ?? 0 })}`),
+  getJobCities: () => recs('GET', '/jobs/cities'),
 };

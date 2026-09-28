@@ -5,6 +5,7 @@ import type { RecsImpl } from '../index';
 import { ApiError, type Bilingual } from '../types';
 import { mock } from './latency';
 import { buildRoadmap, COURSES, findCity, listRoleSummaries, searchCityList } from './engine';
+import { coursesForField, jobCities, jobsForRole, listFields, listJobs } from './catalog';
 import { isComplete, sanitizeAnswers } from '../../config/questions';
 import skillsConfig from '../../config/skills.config.json';
 
@@ -20,7 +21,9 @@ export const mockRecs: RecsImpl = {
   getRoadmap: (answers, roleId) =>
     mock(() => {
       if (!isComplete(answers)) throw new ApiError('validation');
-      return buildRoadmap(sanitizeAnswers(answers), roleId);
+      const r = buildRoadmap(sanitizeAnswers(answers), roleId);
+      r.roles = r.roles.map((role) => ({ ...role, ...jobsForRole(role.roleId, answers.cityId) }));
+      return r;
     }),
   getCourseTitles: (ids) =>
     mock(() => {
@@ -28,4 +31,8 @@ export const mockRecs: RecsImpl = {
       for (const c of COURSES) if (ids.includes(c.id)) out[c.id] = c.title;
       return out;
     }),
+  getFields: () => mock(listFields),
+  getFieldCourses: (fieldId, filters) => mock(() => coursesForField(fieldId, filters)),
+  getJobs: (q) => mock(() => listJobs(q)),
+  getJobCities: () => mock(jobCities),
 };

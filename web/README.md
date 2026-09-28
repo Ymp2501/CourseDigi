@@ -69,11 +69,23 @@ web/
 | `#/progress` | Per-course status, weekly check-in, stop reasons, certificate link (adults; guests see an explainer) |
 | `#/outcome` | Interview / job / role / optional salary (adults; guests see an explainer) |
 | `#/settings` | "Your data on this phone": every stored value, edit answers, download JSON, delete (adults) |
+| `#/fields` | Every field of work with course / free / job counts; each row opens its course list (no profile needed) |
+| `#/fields/:fieldId` | "Courses for <field>": filters Free / Hindi / Works on a phone (kept in the URL: `?free=1&hi=1&phone=1`), course cards linking out, "Show more", roadmap call to action. Unknown id → not-found state |
+| `#/jobs` | Job posts in the last 30 days: city / field / job pickers (`?city=&field=&role=`), the count, "Search on <site>" links, official/employer listings when there are any, safety warning |
 
 Screens that need a profile are wrapped in `ProfileGate`: with no profile you get "Let's start first" +
 "Get started"; `adultOnly` screens show guests a plain explainer with a link back to the roadmap.
 The menu shows Roadmap / Progress / My data for adults, Roadmap / Start over for guests, and Home /
-Get started otherwise. There is no log out (there is nothing to log out of).
+Get started otherwise — plus "Courses by field" and "Recent job posts" for everyone (also inline in the header
+from 48rem, and in the footer). There is no log out (there is nothing to log out of).
+
+**Jobs, honestly.** We don't republish job-board ads. The roadmap (under each suggested job) and `#/jobs` show
+how many posts were found in the learner's city in the last 30 days ("a sample from public job sites — not
+every job"), ready-made searches on National Career Service / Indeed / Naukri / Google, and in full only
+listings from official or employer sources. The safety warning ("We don't check these employers. Never pay
+money to get a job. Never share OTPs or bank details.") is always visible next to them; every outside link
+opens in a new tab with `rel="noopener noreferrer"`, `referrerpolicy="no-referrer"` and says it leaves CourseDigi.
+No phone numbers or emails are ever shown.
 
 ## Language strings
 
@@ -171,9 +183,14 @@ cd web && VITE_RECS_API_BASE_URL=http://127.0.0.1:8000 npm run dev
 | listRoles | `GET /roles` | → `RoleSummary[]` |
 | getRoadmap | `POST /roadmap/preview` | `{answers, roleId?}` → `Roadmap` |
 | getCourseTitles | `GET /courses?ids=a,b` | → `[{id, title}]` (Settings only; on failure the ids are shown) |
+| getFields | `GET /fields` | → `FieldSummary[]` (also fetched on the landing page in hybrid mode for course counts) |
+| getFieldCourses | `GET /fields/:id/courses?free=true&lang=hi&device=phone&limit=20&offset=0` | → `{field, total, courses}` (404 → not_found) |
+| getJobs | `GET /jobs?city=&role=&field=&limit=50&offset=0` | → `{total, windowDays, asOf, jobs, searchLinks}` |
+| getJobCities | `GET /jobs/cities` | → `[{cityId, name, count}]` |
 
 **What is sent:** only `answers` (passed through `sanitizeAnswers`, so only the onboarding question
-fields) and the chosen role id. Never the year of birth, progress, outcome, a device id or any contact
+fields) and the chosen role id. The browse pages send only their filters in the query string (a city id, a
+field or role id, free/lang/device). Never the year of birth, progress, outcome, a device id or any contact
 detail. Requests have no `Authorization` header and use `credentials: 'omit'` (no cookies). Errors must be
 JSON `{ "code": ApiErrorCode, "message"?: string }`, otherwise the HTTP status is mapped (404 → not_found,
 400/422 → validation, else server). Requests time out after 15 s. The back end must allow the web origin
@@ -218,19 +235,24 @@ with a matching `preferredTrades` a small boost.
 - Storage blocked: open the app in a browser profile that blocks site data; the privacy screen offers
   "Continue as guest".
 - Fixture courses/providers are **illustrative**: real platforms, approximate titles/hours/fees.
+- Mock fields/jobs (`fixtures/fields.json`, `fixtures/jobs.json`): 9 fields, job counts for **Jaipur** and
+  **Lucknow** only (other cities show the honest "no posts found" line plus search links), and three made-up
+  official/employer listings that link to example.org/example.com.
 
 ## Accessibility and performance notes
 
 - Real `button`/`input`/`label`/`select`; every question is a `fieldset` whose `legend` holds the `h1`.
-- Focus moves to the new screen's `h1` on every route change; skip link; visible 2px focus ring.
+- Focus moves to the new screen's `h1` on every route change; skip link; visible 3px focus ring (blue on
+  light, cyan with a midnight gap on dark bands). "Show more" moves focus to the first new card.
 - Status messages use `role="status"`/`role="alert"`; progress is text ("सवाल 3 / 11" — everyday Hindi instead of the more formal "प्रश्न") + an
   `aria-hidden` bar. The city picker is an ARIA 1.2 combobox.
 - Rem-based sizes (works at 200% system font size with no sideways scrolling); 48px touch targets.
-- Initial JS ≈ 63 KB gzip (React DOM is ~42 KB of that; Landing and the English strings are in it);
+- Initial JS ≈ 71 KB gzip (React DOM is ~42 KB of that; Landing and the English strings are in it);
   every other screen, the mock engine and the Hindi strings are their own small chunks.
-- Landing motion (line reveal, scroll reveals, count-up, hero drift) is CSS + one IntersectionObserver
-  per section, runs once, and is off under `prefers-reduced-motion`; content never waits on it (no
-  IntersectionObserver → everything is shown at once).
+- Motion (see DEVIATIONS.md "Theme v3"): one shared scroll engine (`lib/scrub.ts`) for scrubbed reveals,
+  word-by-word headings and parallax on every page; the aurora, rays and grain are CSS layers that pause off
+  screen; the journey band is unchanged apart from colour. All of it is off under `prefers-reduced-motion`,
+  and content never waits on it (no JS / no rAF → everything is simply shown).
 
 ## Known limitations
 

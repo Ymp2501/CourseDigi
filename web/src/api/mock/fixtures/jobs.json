@@ -1,0 +1,12 @@
+{
+  "_comment": "ILLUSTRATIVE mock job data for 2 cities. counts = posts found per role in the last 30 days (a sample; we don't republish job-board ads). listings = the few posts we may show in full: official / employer sources only. Employers are made up and links go to example.org. Never add phone numbers or emails here.",
+  "counts": {
+    "jaipur": { "data_entry": 46, "customer_support": 38, "bpo_associate": 27, "back_office": 19, "field_sales": 33, "it_support": 14, "teacher_tutor": 11, "qa_tester": 4 },
+    "lucknow": { "data_entry": 31, "customer_support": 29, "bpo_associate": 22, "back_office": 9, "field_sales": 24, "it_support": 7, "teacher_tutor": 16 }
+  },
+  "listings": [
+    { "id": "m-j1", "roleId": "data_entry", "cityId": "jaipur", "title": "Data Entry Operator (Hindi + English typing)", "company": "Rajasthan Skill Mission (demo)", "locality": "Jhalana Doongri", "salaryText": "₹10,500 a month", "experienceText": "Freshers can apply", "employmentType": "Contract, 11 months", "daysAgo": 3, "dateKind": "posted", "sourceDomain": "example.org", "sourceKind": "official", "sourceName": "National Career Service (demo)" },
+    { "id": "m-j2", "roleId": "customer_support", "cityId": "jaipur", "title": "Customer Care Associate – Hindi voice", "company": "Pink City Telecom (demo)", "locality": "Sitapura", "salaryText": "₹12,000 – ₹15,000 a month", "experienceText": "0–1 year", "employmentType": "Full time", "daysAgo": 6, "dateKind": "posted", "sourceDomain": "example.com", "sourceKind": "employer", "sourceName": null },
+    { "id": "m-j3", "roleId": "teacher_tutor", "cityId": "lucknow", "title": "Primary Teacher (contract)", "company": "District education office (demo)", "locality": "Aliganj", "salaryText": null, "experienceText": "D.El.Ed / B.Ed", "employmentType": "Contract", "daysAgo": 9, "dateKind": "seen", "sourceDomain": "example.org", "sourceKind": "official", "sourceName": "National Career Service (demo)" }
+  ]
+}

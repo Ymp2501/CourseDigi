@@ -1,17 +1,28 @@
-// Template motion, kept small: line-by-line headline reveal and a count-up number.
-// Both show their final state without JS animation (see useReveal) and under reduced motion.
+// Template motion, kept small: word-by-word headline reveal, a count-up number and the band's kinetic words.
+// All show their final state without JS animation (see lib/scrub.ts, useReveal) and under reduced motion.
 import { useEffect, useRef, type CSSProperties } from 'react';
 import { reducedMotion } from '../lib/useReveal';
 
-/** Each line slides up inside its own mask (120ms stagger). Put it inside a heading; `shown` starts it. */
-export function LineReveal({ text }: { text: string }) {
+/**
+ * Headline that unmasks word by word (driven by the shared scroll engine, lib/scrub.ts: put it inside an element
+ * with data-rv="words"). Whole words only — Devanagari is never split into letters, so conjuncts and matras stay
+ * intact. "\n" marks a line break used from 40rem up; on phones the words simply wrap.
+ */
+export function WordReveal({ text }: { text: string }) {
+  let i = 0;
+  const lines = text.split('\n').map((l) => l.split(/\s+/).filter(Boolean));
+  const n = lines.reduce((a, l) => a + l.length, 0);
   return (
     <>
-      {text.split('\n').map((line, i) => (
-        <span key={i} className="lr">
-          <span className="lr__in" style={{ transitionDelay: `${i * 120}ms` }}>{line}</span>
-          {/* a real space, so textContent (document.title, screen readers) doesn't run lines together */}
-          {' '}
+      {lines.map((words, li) => (
+        <span key={li} className="wl" style={{ '--n': n } as CSSProperties}>
+          {words.map((w, wi) => (
+            <span key={wi}>
+              <span className="wr"><span className="wr__in" style={{ '--i': i++ } as CSSProperties}>{w}</span></span>
+              {/* real spaces, so textContent (document.title, screen readers) keeps the words apart */}
+              {' '}
+            </span>
+          ))}
         </span>
       ))}
     </>

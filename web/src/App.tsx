@@ -7,6 +7,7 @@ import { Footer } from './components/Footer';
 import { FlashBanner, GuestBanner, OfflineBanner } from './components/Banners';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { StateView } from './components/StateView';
+import { useScrub } from './lib/scrub';
 import Landing from './screens/Landing';
 
 // Every screen except Landing is its own chunk, so first load stays small on slow data.
@@ -25,6 +26,9 @@ const ROUTES: Array<[string, Screen, { footer?: boolean }?]> = [
   ['/progress', lazy(() => import('./screens/Progress'))],
   ['/outcome', lazy(() => import('./screens/Outcome'))],
   ['/settings', lazy(() => import('./screens/Settings'))],
+  ['/fields', lazy(() => import('./screens/Fields')), { footer: true }],
+  ['/fields/:fieldId', lazy(() => import('./screens/FieldCourses')), { footer: true }],
+  ['/jobs', lazy(() => import('./screens/Jobs')), { footer: true }],
 ];
 const NotFound = lazy(() => import('./screens/NotFound'));
 
@@ -37,6 +41,7 @@ export default function App() {
   const { path } = useLocation();
   const { onRouteChange } = useFlash();
   const { t } = useI18n();
+  useScrub(); // one scroll engine for reveals + parallax on every page
 
   let match: { Screen: Screen; params: Record<string, string>; footer?: boolean } = { Screen: NotFound, params: {}, footer: true };
   for (const [pattern, Screen, opts] of ROUTES) {
@@ -62,9 +67,11 @@ export default function App() {
         {t('common.skipToContent')}
       </a>
       <Header />
-      <FlashBanner />
-      <OfflineBanner />
-      <GuestBanner />
+      <div className="banners">
+        <FlashBanner />
+        <OfflineBanner />
+        <GuestBanner />
+      </div>
       <main id="main" tabIndex={-1} className="main">
         {/* key=path: a fresh boundary + fresh screen state on every route. */}
         <ErrorBoundary key={path}>

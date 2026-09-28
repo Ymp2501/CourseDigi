@@ -63,7 +63,7 @@ const scenes: Record<Step, ReactNode> = {
     <>
       <rect className="w" x="42" y="16" width="116" height="78" rx="7" />
       <rect className="g n" x="50" y="24" width="100" height="50" rx="4" />
-      <circle className="sa-ring" cx="100" cy="49" r="13" stroke="#b15f2c" />
+      <circle className="sa-ring" cx="100" cy="49" r="13" stroke="#2F6BFF" />
       <circle className="o n" cx="100" cy="49" r="13" />
       <path className="w n" d="M96 43v12l10-6Z" />
       <rect className="g n" x="50" y="82" width="100" height="5" rx="2.5" />
@@ -80,7 +80,7 @@ const scenes: Record<Step, ReactNode> = {
   ),
   job: (
     <>
-      <path stroke="#b15f2c" strokeWidth="2.5" d="M82 0l14 18M118 0l-14 18" />
+      <path stroke="#2F6BFF" strokeWidth="2.5" d="M82 0l14 18M118 0l-14 18" />
       <rect className="w" x="18" y="98" width="40" height="28" rx="5" />
       <path d="M31 98v-5a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v5M18 110h40" />
       <rect className="w" x="64" y="22" width="72" height="104" rx="10" />
@@ -107,7 +107,7 @@ export function StepArt({ step }: { step: Step }) {
   return (
     <svg
       className="sa" viewBox="0 0 200 140" aria-hidden="true" focusable="false"
-      fill="none" stroke="#0b0b0b" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round"
+      fill="none" stroke="#0B1220" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round"
     >
       <circle className="g n" cx="100" cy="72" r="60" />
       {scenes[step]}

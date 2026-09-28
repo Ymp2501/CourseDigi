@@ -10,7 +10,10 @@
 //        Only the answers (no name, phone, email or any id of the person) are sent, to POST /roadmap/preview.
 //      - not set: the in-browser mock engine (./mock), nothing leaves the phone.
 import * as store from './local-store';
-import type { Answers, Bilingual, CheckinAnswer, City, CourseStatus, Outcome, ProgressData, Roadmap, RoleSummary, SkillsConfig, StopReason } from './types';
+import type {
+  Answers, Bilingual, CheckinAnswer, City, CourseStatus, FieldCourseFilters, FieldCourses, FieldSummary, JobCity, JobQuery, JobsPage,
+  Outcome, ProgressData, Roadmap, RoleSummary, SkillsConfig, StopReason,
+} from './types';
 
 export interface RecsImpl {
   getSkillsConfig(): Promise<SkillsConfig>;
@@ -21,6 +24,14 @@ export interface RecsImpl {
   getRoadmap(answers: Answers, roleId?: string): Promise<Roadmap>;
   /** Course names for the "your data" page. Unknown ids are left out. */
   getCourseTitles(ids: string[]): Promise<Record<string, Bilingual>>;
+  /** Every field of work with course / role counts. */
+  getFields(): Promise<FieldSummary[]>;
+  /** Courses for one field, best match first. Throws ApiError('not_found') for an unknown field id. */
+  getFieldCourses(fieldId: string, filters?: FieldCourseFilters): Promise<FieldCourses>;
+  /** Public job posts from the last 30 days (a sample, not every job). */
+  getJobs(query: JobQuery): Promise<JobsPage>;
+  /** Cities we have job posts for, with how many. */
+  getJobCities(): Promise<JobCity[]>;
 }
 
 export const apiMode: 'mock' | 'hybrid' = import.meta.env.VITE_RECS_API_BASE_URL ? 'hybrid' : 'mock';
@@ -48,6 +59,10 @@ export const getCity = call('getCity');
 export const listRoles = call('listRoles');
 export const getRoadmap = call('getRoadmap');
 export const getCourseTitles = call('getCourseTitles');
+export const getFields = call('getFields');
+export const getFieldCourses = call('getFieldCourses');
+export const getJobs = call('getJobs');
+export const getJobCities = call('getJobCities');
 
 // ---------- the learner's data, on this device ----------
 // Synchronous: used by the session store on start-up (no loading flash on the landing page).

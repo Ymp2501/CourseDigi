@@ -37,7 +37,14 @@
     "roadmap": "My roadmap",
     "progress": "My progress",
     "settings": "My data",
-    "privacy": "How we look after your data"
+    "privacy": "How we look after your data",
+    "courses": "Courses by field",
+    "jobs": "Recent job posts"
+  },
+  "nav": {
+    "label": "Browse",
+    "courses": "Courses",
+    "jobs": "Jobs"
   },
   "footer": {
     "tagline": "Your personal course roadmap, based on the jobs in your city.",
@@ -45,7 +52,8 @@
     "note": "Most courses are free. No sign-in: your answers stay on your phone.",
     "cta": "See your\nroadmap today",
     "colStart": "Start",
-    "colData": "Your data"
+    "colData": "Your data",
+    "colExplore": "Explore"
   },
   "offline": {
     "title": "You're offline.",
@@ -141,7 +149,7 @@
         "desc": "Teaching assistant, tutor, pre-school"
       }
     },
-    "fieldsMore": "24 fields in all — these are just a few.",
+    "fieldsMore": "See all 24 fields",
     "statsEyebrow": "Our course list",
     "statsTitle": "By the numbers",
     "stat": {
@@ -166,6 +174,97 @@
         "title": "In Hindi",
         "text": "Hindi and English — switch any time."
       }
+    }
+  },
+  "fields": {
+    "eyebrow": "Courses by field",
+    "title": "Pick a field of work",
+    "lead": "Every field we find courses for. Open one to see its courses — most of them are free.",
+    "loading": "Loading the fields…",
+    "empty": {
+      "title": "No fields yet",
+      "body": "Please check again in a little while."
+    },
+    "counts": "{n} courses · {free} free · {roles} kinds of job",
+    "courseCount": "{n} courses",
+    "back": "All fields",
+    "seeAll": "See all fields",
+    "notFound": "We don't have a field like this. Choose one from the list of fields.",
+    "coursesEyebrow": "Courses",
+    "coursesTitle": "Courses for {field}",
+    "coursesLead": "Best match first. Each course opens on the provider's own website.",
+    "loadingCourses": "Loading courses…",
+    "filter": {
+      "legend": "Show only",
+      "free": "Free courses",
+      "hindi": "Available in Hindi",
+      "phone": "Works on a phone"
+    },
+    "shown": "Showing {shown} of {total} courses",
+    "more": "Show more courses ({n} more)",
+    "none": {
+      "title": "No courses match these filters",
+      "body": "Try turning off one of the filters above."
+    },
+    "clear": "Show all courses",
+    "hours": "{n} hours",
+    "skills": "You'll learn:"
+  },
+  "cta": {
+    "title": "Not sure where to start?",
+    "body": "Answer a few simple questions and get your own roadmap: which jobs suit you, and which courses to take in what order.",
+    "start": "Get my personal roadmap"
+  },
+  "jobs": {
+    "eyebrow": "Jobs near you",
+    "title": "Recent job posts",
+    "lead": "How many entry-level posts public job sites had in your city in the last 30 days — and quick links to see them on those sites.",
+    "loading": "Loading job posts…",
+    "filters": "Choose which posts to show",
+    "city": "City",
+    "field": "Field of work",
+    "allFields": "All fields",
+    "asOf": "As of {date} · posts from the last {days} days · a sample from public job sites — not every job.",
+    "none": {
+      "title": "No posts found",
+      "body": "We found no posts for this choice in {city} in the last 30 days in our sample. The job sites below may still have some."
+    },
+    "noCities": "We don't have any job posts right now. Please check again later.",
+    "safety": {
+      "title": "Stay safe:",
+      "body": "We don't check these employers. Never pay money to get a job. Never share OTPs or bank details."
+    },
+    "facts": "About this job",
+    "employerHidden": "Employer not shown",
+    "salaryHidden": "Salary not shown",
+    "postedToday": "Posted today",
+    "postedOne": "Posted 1 day ago",
+    "postedMany": "Posted {n} days ago",
+    "seenToday": "Seen today",
+    "seenOne": "Seen 1 day ago",
+    "seenMany": "Seen {n} days ago",
+    "view": "View the post on {domain} (leaves CourseDigi)",
+    "roadmapTitle": "Recent job posts in {city}",
+    "roadmapNone": "No posts found in our sample for {city} in the last 30 days.",
+    "roleLabel": "Job",
+    "allRoles": "All jobs",
+    "found": "{n} job posts found in {city} in the last {days} days",
+    "sample": "A sample from public job sites — not every job.",
+    "openPage": "More on the Jobs page",
+    "pickForLinks": "Choose a field of work or a job above to get quick links for searching the job sites.",
+    "searchHead": "See the posts on these job sites:",
+    "searchOn": "Search on {site}",
+    "leaves": "(leaves CourseDigi)",
+    "source": {
+      "official": "Official: {name}",
+      "employer": "Employer's own site ({domain})",
+      "site": "From {domain}"
+    },
+    "listedTitle": "Posts from official and employer sites",
+    "listedHelp": "These come straight from a government job portal or the employer, so we can show them in full.",
+    "why": {
+      "title": "Why don't we show every post here?",
+      "body": "Job sites own their ads, so we only count them and link you to them. Tap a site above to see today's posts for this job and city. Apply on that site — and never pay anyone to get a job."
     }
   },
   "entry": {

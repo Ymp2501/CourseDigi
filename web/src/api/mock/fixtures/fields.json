@@ -1,0 +1,35 @@
+{
+  "_comment": "ILLUSTRATIVE mock fields (ids match shared/taxonomy/roles.yaml). courses = ids from courses.json, best match first; extraCourses = demo-only courses for fields the mock roadmap engine doesn't use. roles = mock role ids (roles.json) in this field, used to file mock job posts under a field.",
+  "fields": [
+    { "id": "it_support", "title": { "hi": "आईटी और टेक सपोर्ट", "en": "IT & tech support" }, "roles": ["it_support"],
+      "courses": ["ibm-it-fundamentals", "hardware-nsdc", "helpdesk-nsdc", "google-it-support", "nptel-networks", "cyber-isea", "pmgdisha", "ms-digital-literacy", "nielit-ccc"] },
+    { "id": "software_testing", "title": { "hi": "सॉफ़्टवेयर टेस्टिंग / QA", "en": "Software testing / QA" }, "roles": ["qa_tester"],
+      "courses": ["testing-gl", "nptel-testing", "sql-gl", "excel-gl", "tcs-career-edge"] },
+    { "id": "data_entry_backoffice", "title": { "hi": "डाटा एंट्री, बैक ऑफ़िस और MIS", "en": "Data entry, back office & MIS" }, "roles": ["data_entry", "back_office"],
+      "courses": ["deo-nsdc", "typing-tutor", "excel-hindi", "excel-gl", "excel-coursera", "ms-digital-literacy", "nielit-ccc", "pmgdisha", "tally-edu"] },
+    { "id": "customer_service_bpo", "title": { "hi": "कस्टमर सर्विस, BPO और टेलीकॉलिंग", "en": "Customer service, BPO & tele-calling" }, "roles": ["customer_support", "bpo_associate"],
+      "courses": ["customer-care-nsdc", "english-hindi-medium", "swayam-english", "tcs-career-edge", "typing-tutor"] },
+    { "id": "sales_retail_ecommerce", "title": { "hi": "सेल्स, रिटेल और ई-कॉमर्स", "en": "Sales, retail & e-commerce" }, "roles": ["field_sales"],
+      "courses": ["sales-nsdc", "customer-care-nsdc", "english-hindi-medium", "pmgdisha"] },
+    { "id": "bfsi_accounts", "title": { "hi": "बैंकिंग, फ़ाइनेंस, बीमा और अकाउंट्स", "en": "Banking, finance, insurance & accounts" }, "roles": [],
+      "courses": ["swayam-accounting", "accounts-nsdc", "tally-edu", "excel-hindi"] },
+    { "id": "healthcare_support", "title": { "hi": "हेल्थकेयर सपोर्ट (अस्पताल, लैब, फ़ार्मेसी)", "en": "Healthcare support" }, "roles": [], "courses": [],
+      "extraCourses": [
+        { "id": "mock-gda", "title": { "hi": "जनरल ड्यूटी असिस्टेंट (मरीज़ की देखभाल)", "en": "General duty assistant (patient care)" }, "provider": "Skill India Digital Hub", "url": "https://www.skillindiadigital.gov.in/", "costInr": 0, "totalHours": 60, "languages": ["hi", "en"], "device": "phone", "credential": { "hi": "जाँच के बाद स्किल इंडिया सर्टिफ़िकेट", "en": "Skill India certificate after assessment" }, "recognition": "government", "prerequisites": [], "skills": [],
+          "skillNames": [{ "hi": "मरीज़ की देखभाल", "en": "Patient care" }, { "hi": "साफ़-सफ़ाई और संक्रमण से बचाव", "en": "Hygiene and infection control" }] },
+        { "id": "mock-first-aid", "title": { "hi": "प्राथमिक चिकित्सा (फ़र्स्ट एड) की बुनियादी बातें", "en": "First aid basics" }, "provider": "SWAYAM", "url": "https://swayam.gov.in/", "costInr": 0, "totalHours": 8, "languages": ["hi", "en"], "device": "phone", "credential": { "hi": "कोर्स पूरा करने का सर्टिफ़िकेट", "en": "Certificate of completion" }, "recognition": "completion", "prerequisites": [], "skills": [],
+          "skillNames": [{ "hi": "फ़र्स्ट एड", "en": "First aid" }] }
+      ] },
+    { "id": "education_teaching", "title": { "hi": "शिक्षा और पढ़ाना", "en": "Education & teaching" }, "roles": ["teacher_tutor"],
+      "courses": ["fln-diksha", "cdp-swayam", "english-hindi-medium", "pmgdisha"] },
+    { "id": "electrical_electronics", "title": { "hi": "बिजली और इलेक्ट्रॉनिक्स", "en": "Electrical & electronics" }, "roles": [], "courses": [],
+      "extraCourses": [
+        { "id": "mock-electrician", "title": { "hi": "घरेलू इलेक्ट्रीशियन", "en": "Electrician – domestic solutions" }, "provider": "Skill India Digital Hub", "url": "https://www.skillindiadigital.gov.in/", "costInr": 0, "totalHours": 90, "languages": ["hi", "en"], "device": "phone", "credential": { "hi": "जाँच के बाद स्किल इंडिया सर्टिफ़िकेट (NSQF लेवल 3)", "en": "Skill India certificate after assessment (NSQF level 3)" }, "recognition": "government", "prerequisites": [], "skills": [],
+          "skillNames": [{ "hi": "घर की वायरिंग", "en": "House wiring" }, { "hi": "बिजली से सुरक्षा", "en": "Electrical safety" }] },
+        { "id": "mock-solar", "title": { "hi": "सोलर पैनल लगाने वाला टेक्नीशियन", "en": "Solar PV installer (technician)" }, "provider": "Skill India Digital Hub", "url": "https://www.skillindiadigital.gov.in/", "costInr": 0, "totalHours": 60, "languages": ["hi", "en"], "device": "phone", "credential": { "hi": "जाँच के बाद स्किल इंडिया सर्टिफ़िकेट", "en": "Skill India certificate after assessment" }, "recognition": "government", "prerequisites": [], "skills": [],
+          "skillNames": [{ "hi": "सोलर पैनल लगाना", "en": "Solar panel installation" }] },
+        { "id": "mock-mobile-repair", "title": { "hi": "मोबाइल फ़ोन रिपेयर", "en": "Mobile phone repair technician" }, "provider": "NIELIT", "url": "https://www.nielit.gov.in/", "costInr": 2500, "totalHours": 120, "languages": ["hi"], "device": "phone", "credential": { "hi": "NIELIT सर्टिफ़िकेट", "en": "NIELIT certificate" }, "recognition": "government", "prerequisites": [], "skills": [],
+          "skillNames": [{ "hi": "मोबाइल के पुर्ज़े बदलना", "en": "Replacing phone parts" }, { "hi": "सोल्डरिंग", "en": "Soldering" }] }
+      ] }
+  ]
+}

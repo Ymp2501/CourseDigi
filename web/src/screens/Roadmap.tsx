@@ -3,13 +3,15 @@ import { useI18n } from '../i18n';
 import { useSession } from '../store/session';
 import { useAsync } from '../lib/useAsync';
 import * as api from '../api';
-import type { Roadmap, RoadmapStep } from '../api';
+import type { City, Roadmap, RoadmapStep, RoleMatch } from '../api';
 import { firstUnanswered } from '../config/questions';
 import { ProfileGate } from '../components/ProfileGate';
-import { PageTitle } from '../components/PageTitle';
+import { PageHero } from '../components/PageHero';
+import { JobCard, SafetyNote, SearchLinks } from '../components/Jobs';
+import { Link } from '../lib/router';
 import { Pill, PillLink } from '../components/PillButton';
-import { Chip, Eyebrow, Spinner } from '../components/Bits';
-import { ArrowUpRight, Check, CircleDot } from '../components/Icons';
+import { Chip, Spinner } from '../components/Bits';
+import { ArrowRight, ArrowUpRight, Check, CircleDot } from '../components/Icons';
 import { CourseMeta } from '../components/CourseMeta';
 import { AnswerSummary } from '../components/AnswerSummary';
 import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
@@ -37,6 +39,8 @@ function RoadmapView() {
     () => (missing ? Promise.resolve(null) : api.getRoadmap(answers, roleId)),
     [roleId, JSON.stringify(answers)],
   );
+  // City name for the job blocks (also when there are no posts to take it from).
+  const city = useAsync<City | null>(() => (answers.cityId ? api.getCity(answers.cityId) : Promise.resolve(null)), [answers.cityId]);
 
   if (missing)
     return (
@@ -69,15 +73,16 @@ function RoadmapView() {
   };
 
   return (
+    <>
+    <PageHero
+      eyebrow={t('roadmap.eyebrow')}
+      title={t('roadmap.title')}
+      lead={r.steps.length
+        ? t('roadmap.summary', { role: pick(selected.title), n: r.steps.length, weeks: r.totalWeeks, hours: r.weeklyHours, cost: num(r.totalCostInr) })
+        : t('roadmap.summaryNoCourses', { role: pick(selected.title) })}
+    />
     <div className="shell page">
       <header className="page-head">
-        <Eyebrow>{t('roadmap.eyebrow')}</Eyebrow>
-        <PageTitle>{t('roadmap.title')}</PageTitle>
-        <p className="lead">
-          {r.steps.length
-            ? t('roadmap.summary', { role: pick(selected.title), n: r.steps.length, weeks: r.totalWeeks, hours: r.weeklyHours, cost: num(r.totalCostInr) })
-            : t('roadmap.summaryNoCourses', { role: pick(selected.title) })}
-        </p>
         <p role="status" className="muted">
           {rm.status === 'loading' && <><Spinner /> {t('roadmap.updating')}</>}
         </p>
@@ -91,15 +96,18 @@ function RoadmapView() {
             <legend className="field__hint">{t('roadmap.rolesHelp')}</legend>
             <div className="role-list">
               {r.roles.filter((role, i) => showAllRoles || i < ROLES_SHOWN || role.roleId === r.selectedRoleId).map((role) => (
-                <label key={role.roleId} className={`role-card ${role.roleId === r.selectedRoleId ? 'is-checked' : ''}`}>
-                  <input type="radio" name="role" value={role.roleId} checked={role.roleId === r.selectedRoleId} onChange={() => choose(role.roleId)} />
-                  <span className="role-card__body">
-                    <span className="role-card__title">{pick(role.title)}</span>
-                    <span className="role-card__reason">{pick(role.reason)}</span>
-                    <span className="role-card__demand">{pick(role.demand)}</span>
-                    {role.fit === 'stretch' && <Chip tone="warn">{t('roadmap.stretch')}</Chip>}
-                  </span>
-                </label>
+                <div key={role.roleId} className="role-item">
+                  <label className={`role-card ${role.roleId === r.selectedRoleId ? 'is-checked' : ''}`}>
+                    <input type="radio" name="role" value={role.roleId} checked={role.roleId === r.selectedRoleId} onChange={() => choose(role.roleId)} />
+                    <span className="role-card__body">
+                      <span className="role-card__title">{pick(role.title)}</span>
+                      <span className="role-card__reason">{pick(role.reason)}</span>
+                      <span className="role-card__demand">{pick(role.demand)}</span>
+                      {role.fit === 'stretch' && <Chip tone="warn">{t('roadmap.stretch')}</Chip>}
+                    </span>
+                  </label>
+                  <RoleJobs role={role} city={city.data ?? null} cityId={answers.cityId} open={role.roleId === r.selectedRoleId} />
+                </div>
               ))}
             </div>
           </fieldset>
@@ -184,6 +192,41 @@ function RoadmapView() {
         </div>
       </div>
     </div>
+    </>
+  );
+}
+
+/**
+ * Under each suggested role: how many posts we found for it in the learner's city in the last 30 days, any
+ * official/employer listings, and "Search on <site>" buttons (we link to the posts; we don't copy them).
+ */
+function RoleJobs({ role, city, cityId, open }: { role: RoleMatch; city: City | null; cityId?: string; open: boolean }) {
+  const { t, pick, num } = useI18n();
+  if (role.jobsCount === undefined || !cityId) return null; // the API didn't send job data
+  const jobs = role.recentJobs ?? [];
+  const n = role.jobsCount;
+  const name = city ? pick(city.name) : jobs[0] ? pick(jobs[0].cityName) : '';
+  return (
+    <details className="role-jobs" open={open}>
+      <summary>
+        <span>{t('jobs.roadmapTitle', { city: name })}</span>
+        <span className="role-jobs__n">{num(n)}</span>
+      </summary>
+      <p className="role-jobs__count">
+        {n ? t('jobs.found', { n: num(n), city: name, days: 30 }) : t('jobs.roadmapNone', { city: name })}
+        {n > 0 && <span className="muted"> {t('jobs.sample')}</span>}
+      </p>
+      <SafetyNote compact />
+      {jobs.length > 0 && (
+        <ul className="role-jobs__list">
+          {jobs.slice(0, 3).map((j) => <li key={j.id}><JobCard job={j} /></li>)}
+        </ul>
+      )}
+      <SearchLinks links={role.searchLinks ?? []} compact />
+      <Link className="text-link" to={`/jobs?city=${encodeURIComponent(cityId)}&role=${encodeURIComponent(role.roleId)}`}>
+        {t('jobs.openPage')} <ArrowRight />
+      </Link>
+    </details>
   );
 }
 

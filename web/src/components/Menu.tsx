@@ -1,10 +1,11 @@
-// Full-screen LIGHT menu overlay (template's nav overlay, recoloured). Modal dialog:
+// Full-screen midnight menu overlay (template's nav overlay) with the static aurora. Modal dialog:
 // focus moves in, Tab is trapped, Esc closes, focus returns to the menu button.
 import { useEffect, useRef } from 'react';
 import { useI18n } from '../i18n';
 import { useSession } from '../store/session';
 import { ArrowUpRight, X } from './Icons';
 import { LangSwitch } from './LangSwitch';
+import { Aurora } from './Aurora';
 
 export function Menu({ onClose }: { onClose(): void }) {
   const { t } = useI18n();
@@ -41,15 +42,18 @@ export function Menu({ onClose }: { onClose(): void }) {
   }, [onClose]);
 
   // No sign-in, so no log out. Adults: their pages. Guests: roadmap + start over. Nobody: get started.
+  // Everyone also gets the two browse pages (courses by field, recent jobs).
+  const browse: Array<[string, string]> = [['/fields', 'menu.courses'], ['/jobs', 'menu.jobs']];
   const links: Array<[string, string]> =
     session.status === 'adult'
-      ? [['/roadmap', 'menu.roadmap'], ['/progress', 'menu.progress'], ['/settings', 'menu.settings'], ['/privacy', 'menu.privacy']]
+      ? [['/roadmap', 'menu.roadmap'], ['/progress', 'menu.progress'], ...browse, ['/settings', 'menu.settings'], ['/privacy', 'menu.privacy']]
       : session.status === 'guest'
-        ? [['/roadmap', 'menu.roadmap'], ['/start-over', 'startOver.cta'], ['/privacy', 'menu.privacy']]
-        : [['/', 'menu.home'], ['/start', 'menu.getStarted'], ['/privacy', 'menu.privacy']];
+        ? [['/roadmap', 'menu.roadmap'], ...browse, ['/start-over', 'startOver.cta'], ['/privacy', 'menu.privacy']]
+        : [['/', 'menu.home'], ['/start', 'menu.getStarted'], ...browse, ['/privacy', 'menu.privacy']];
 
   return (
-    <div id="site-menu" className="menu" role="dialog" aria-modal="true" aria-labelledby="menu-title" ref={ref}>
+    <div id="site-menu" className="menu dark" role="dialog" aria-modal="true" aria-labelledby="menu-title" ref={ref}>
+      <Aurora kind="band" follow={false} />
       <div className="shell menu__top">
         <h2 id="menu-title" className="menu__title">
           {t('header.menu')}

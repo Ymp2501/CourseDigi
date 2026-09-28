@@ -82,7 +82,11 @@ export function I18nProvider({ initial, children }: { initial: Lang; children: R
       t: (key, vars) => translate(lang, key, vars),
       pick: (b) => b[lang] ?? b.hi,
       num: (n) => nf.format(n),
-      date: (iso) => new Date(iso).toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN'),
+      date: (iso) => {
+        // A plain "YYYY-MM-DD" is a calendar day: read it as local time, not UTC midnight.
+        const d = /^\d{4}-\d{2}-\d{2}$/.test(iso) ? new Date(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8)) : new Date(iso);
+        return d.toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN');
+      },
     };
   }, [lang, setLang]);
 

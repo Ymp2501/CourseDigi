@@ -36,7 +36,7 @@ interface CityDef extends City {
 const ROLES = rolesData.roles as RoleDef[];
 export const COURSES = coursesData.courses as Course[];
 const COURSE_BY_ID = new Map(COURSES.map((c) => [c.id, c]));
-const SKILL_NAME = new Map(skillsData.skills.map((s) => [s.id, s.name as Bilingual]));
+export const SKILL_NAME = new Map(skillsData.skills.map((s) => [s.id, s.name as Bilingual]));
 export const CITIES = citiesData.cities as CityDef[];
 
 const QUAL_RANK: Record<Qualification, number> = {

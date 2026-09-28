@@ -8,9 +8,9 @@ import * as api from '../api';
 import type { CheckinAnswer, CourseProgress, CourseStatus, ProgressData, RoadmapStep, StopReason } from '../api';
 import { firstUnanswered } from '../config/questions';
 import { ProfileGate } from '../components/ProfileGate';
-import { PageTitle } from '../components/PageTitle';
+import { PageHero } from '../components/PageHero';
 import { Pill, PillLink } from '../components/PillButton';
-import { Chip, Eyebrow } from '../components/Bits';
+import { Chip } from '../components/Bits';
 import { ChoiceGroup, FieldError, TextField } from '../components/Form';
 import { CourseMeta } from '../components/CourseMeta';
 import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
@@ -58,10 +58,9 @@ function ProgressView() {
   const update = (p: ProgressData) => data.setData([roadmap, p]);
 
   return (
+    <>
+    <PageHero narrow eyebrow={t('progress.eyebrow')} title={t('progress.title')} lead={t('progress.summary', { done: finished, total: steps.length })} />
     <section className="shell narrow page">
-      <Eyebrow>{t('progress.eyebrow')}</Eyebrow>
-      <PageTitle>{t('progress.title')}</PageTitle>
-      <p className="lead">{t('progress.summary', { done: finished, total: steps.length })}</p>
       <div className="progress__bar" aria-hidden="true">
         <span style={{ width: `${(finished / steps.length) * 100}%` }} />
       </div>
@@ -85,6 +84,7 @@ function ProgressView() {
         <PillLink to="/outcome" variant="light">{t('progress.outcomeCta')}</PillLink>
       </div>
     </section>
+    </>
   );
 }
 

@@ -1,14 +1,18 @@
-import { useRef, useState, type CSSProperties } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { useI18n } from '../i18n';
 import { useSession } from '../store/session';
 import { PageTitle } from '../components/PageTitle';
 import { Pill, PillLink } from '../components/PillButton';
 import { Chip, Eyebrow } from '../components/Bits';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Spark } from '../components/Icons';
-import { CountUp, LineReveal, SplitWord } from '../components/Motion';
+import { CountUp, SplitWord, WordReveal } from '../components/Motion';
 import { StepArt } from '../components/StepArt';
+import { Aurora } from '../components/Aurora';
+import { useHeroFlag } from '../components/PageHero';
+import { Link } from '../lib/router';
 import { reducedMotion, useReveal } from '../lib/useReveal';
 import { useJourney, useLive } from '../lib/useJourney';
+import { getFields, isMockApi, type FieldSummary } from '../api';
 
 // Catalogue facts shown in the stats panel. Not imported at build time (the catalogue lives in shared/,
 // outside the web bundle); keep in sync with: shared/curated/courses*.yaml (421 courses, 308 with
@@ -16,7 +20,11 @@ import { useJourney, useLive } from '../lib/useJourney';
 const STATS = [['courses', 421], ['free', 308], ['roles', 75], ['fields', 24]] as const;
 const STEPS = ['answer', 'roadmap', 'learn', 'job'] as const;
 const STEP_TAGS = { answer: 2, roadmap: 1, learn: 1, job: 1 } as const;
-const FIELDS = ['it', 'office', 'sales', 'trades', 'health', 'teach'] as const;
+// Six featured rows → real field ids (shared/taxonomy/roles.yaml; the mock data uses the same ids).
+const FIELDS = [
+  ['it', 'it_support'], ['office', 'data_entry_backoffice'], ['sales', 'sales_retail_ecommerce'],
+  ['trades', 'electrical_electronics'], ['health', 'healthcare_support'], ['teach', 'education_teaching'],
+] as const;
 const CARD = ['city', 'free', 'lang'] as const;
 // Job finale sparks: direction (unit x/y from the pill's outline), distance and spin. Shapes/colours are CSS.
 const BURST = Array.from({ length: 12 }, (_, i) => {
@@ -31,19 +39,29 @@ const BURST = Array.from({ length: 12 }, (_, i) => {
 export default function Landing() {
   const { t, num, lang } = useI18n();
   const { status, storageBlocked } = useSession();
-  const [heroRef, heroIn] = useReveal<HTMLDivElement>();
   const sceneRef = useRef<HTMLDivElement>(null);
   const bandRef = useRef<HTMLDivElement>(null);
   const [stepsRef, stepsIn] = useReveal<HTMLOListElement>();
-  const [fieldsRef, fieldsIn] = useReveal<HTMLOListElement>();
   const [statsRef, statsIn] = useReveal<HTMLUListElement>();
   const howRef = useRef<HTMLHeadingElement>(null);
   useJourney(sceneRef, bandRef, lang);
+  useHeroFlag();
+  // Hybrid mode: real course counts per field, and a row whose id the back end doesn't know links to the index.
+  // (Mock mode skips this so the landing page never downloads the mock engine.)
+  const [fields, setFields] = useState<Map<string, FieldSummary> | null>(null);
+  useEffect(() => {
+    if (isMockApi) return;
+    let alive = true;
+    getFields().then((fs) => alive && setFields(new Map(fs.map((f) => [f.id, f]))), () => undefined);
+    return () => {
+      alive = false;
+    };
+  }, []);
   const whole = lang === 'hi'; // Devanagari: animate whole words, never split letters
   const roles = t('landing.band.roles').split(/\s*·\s*/);
   const half = Math.ceil(roles.length / 2);
   useLive(stepsRef);
-  const on = (shown: boolean) => (shown ? ' rvp is-in' : ' rvp');
+  const on = (shown: boolean) => (shown ? ' is-in' : '');
 
   const toHow = () => {
     const h = howRef.current;
@@ -54,20 +72,23 @@ export default function Landing() {
 
   return (
     <>
-      <section className="lhero">
-        <p className="lhero__mark" aria-hidden="true">CourseDigi</p>
+      <section className="lhero dark">
+        <Aurora kind="hero" />
+        <p className="lhero__mark" aria-hidden="true" data-px="">CourseDigi</p>
         <div className="shell lhero__grid">
-          <div ref={heroRef} className={`lhero__main${on(heroIn)}`}>
-            <Eyebrow>{t('landing.eyebrow')}</Eyebrow>
-            <PageTitle className="lhero__title">
-              <LineReveal text={t('landing.title')} />
-            </PageTitle>
-            <p className="lead rv">{t('landing.lead')}</p>
-            <p className="trust rv">
+          <div className="lhero__main">
+            <div data-rv=""><Eyebrow>{t('landing.eyebrow')}</Eyebrow></div>
+            <div data-rv="words">
+              <PageTitle className="lhero__title">
+                <WordReveal text={t('landing.title')} />
+              </PageTitle>
+            </div>
+            <p className="lead" data-rv="">{t('landing.lead')}</p>
+            <p className="trust" data-rv="">
               <span className="trust__stars" aria-hidden="true"><Spark /><Spark /><Spark /></span>
               {t('landing.trust')}
             </p>
-            <div className="actions rv">
+            <div className="actions" data-rv="">
               {status === 'none' ? (
                 <PillLink to="/start" arrow>{t('landing.cta')}</PillLink>
               ) : (
@@ -128,11 +149,13 @@ export default function Landing() {
       </div>
 
       <section className="shell section" aria-labelledby="how">
-        <Eyebrow>{t('landing.howEyebrow')}</Eyebrow>
-        <h2 id="how" ref={howRef} tabIndex={-1} className="sec-title">{t('landing.howTitle')}</h2>
+        <div data-rv=""><Eyebrow>{t('landing.howEyebrow')}</Eyebrow></div>
+        <div data-rv="words">
+          <h2 id="how" ref={howRef} tabIndex={-1} className="sec-title"><WordReveal text={t('landing.howTitle')} /></h2>
+        </div>
         <ol ref={stepsRef} className={`steps${on(stepsIn)}`}>
           {STEPS.map((s, i) => (
-            <li key={s} className="scard rv" style={{ '--i': i } as CSSProperties}>
+            <li key={s} className="scard" data-rv="" style={{ '--i': i } as CSSProperties}>
               <div className="scard__meta" aria-hidden="true">
                 <span>0{i + 1}</span>
                 <span className="scard__badge"><ArrowUpRight /></span>
@@ -153,28 +176,44 @@ export default function Landing() {
       </section>
 
       <section className="shell section" aria-labelledby="fields-title">
-        <Eyebrow>{t('landing.fieldsEyebrow')}</Eyebrow>
-        <h2 id="fields-title" className="sec-title">{t('landing.fieldsTitle')}</h2>
-        <ol ref={fieldsRef} className={`frows${on(fieldsIn)}`}>
-          {FIELDS.map((f, i) => (
-            <li key={f} className="frow rv" style={{ animationDelay: `${i * 80}ms` }}>
-              <span className="frow__num" aria-hidden="true">0{i + 1}</span>
-              <span className="frow__title">{t(`landing.field.${f}.name`)}</span>
-              <span className="frow__desc">{t(`landing.field.${f}.desc`)}</span>
-              <span className="frow__badge" aria-hidden="true"><ArrowRight /></span>
-            </li>
-          ))}
+        <div data-rv=""><Eyebrow>{t('landing.fieldsEyebrow')}</Eyebrow></div>
+        <div data-rv="words">
+          <h2 id="fields-title" className="sec-title"><WordReveal text={t('landing.fieldsTitle')} /></h2>
+        </div>
+        <ol className="frows">
+          {FIELDS.map(([f, id], i) => {
+            const known = !fields || fields.has(id);
+            const count = fields?.get(id)?.courseCount;
+            return (
+              <li key={f} data-rv="">
+                <Link to={known ? `/fields/${id}` : '/fields'} className="frow">
+                  <span className="frow__num" aria-hidden="true">0{i + 1}</span>
+                  <span className="frow__title">{t(`landing.field.${f}.name`)}</span>
+                  <span className="frow__desc">
+                    {t(`landing.field.${f}.desc`)}
+                    {count !== undefined && <span className="frow__count">{t('fields.courseCount', { n: num(count) })}</span>}
+                  </span>
+                  <span className="frow__badge" aria-hidden="true"><ArrowRight /></span>
+                </Link>
+              </li>
+            );
+          })}
         </ol>
-        <p className="muted">{t('landing.fieldsMore')}</p>
+        <p data-rv="">
+          <Link to="/fields" className="text-link">{t('landing.fieldsMore')} <ArrowRight /></Link>
+        </p>
       </section>
 
       <section className="shell section" aria-labelledby="stats-title">
-        <div className="npanel">
+        <div className="npanel dark" data-rv="">
+          <Aurora kind="panel" follow={false} />
           <Eyebrow>{t('landing.statsEyebrow')}</Eyebrow>
-          <h2 id="stats-title" className="sec-title">{t('landing.statsTitle')}</h2>
+          <div data-rv="words">
+            <h2 id="stats-title" className="sec-title"><WordReveal text={t('landing.statsTitle')} /></h2>
+          </div>
           <ul ref={statsRef} className={`nums${on(statsIn)}`}>
             {STATS.map(([k, v]) => (
-              <li key={k} className="nums__item rv">
+              <li key={k} className="nums__item" data-rv="">
                 <span className="nums__big">
                   <CountUp value={v} shown={statsIn} format={num} />
                 </span>

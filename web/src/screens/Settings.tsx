@@ -7,9 +7,9 @@ import { navigate } from '../lib/router';
 import * as api from '../api';
 import type { Bilingual, LocalData } from '../api';
 import { ProfileGate } from '../components/ProfileGate';
-import { PageTitle } from '../components/PageTitle';
+import { PageHero } from '../components/PageHero';
 import { Pill, PillLink } from '../components/PillButton';
-import { Eyebrow } from '../components/Bits';
+
 import { FieldError } from '../components/Form';
 import { AnswerSummary } from '../components/AnswerSummary';
 import { ErrorState, errorMessageKey } from '../components/StateView';
@@ -94,10 +94,9 @@ function SettingsView() {
   const yn = (b: boolean) => t(b ? 'common.yes' : 'common.no');
 
   return (
+    <>
+    <PageHero narrow eyebrow={t('settings.eyebrow')} title={t('settings.title')} lead={t('settings.lead')} />
     <section className="shell narrow page">
-      <Eyebrow>{t('settings.eyebrow')}</Eyebrow>
-      <PageTitle>{t('settings.title')}</PageTitle>
-      <p className="lead">{t('settings.lead')}</p>
 
       <section className="card card--soft" aria-labelledby="s-details">
         <h2 id="s-details" className="h3">{t('settings.details')}</h2>
@@ -181,5 +180,6 @@ function SettingsView() {
 
       <p><PillLink to="/privacy" variant="light">{t('menu.privacy')}</PillLink></p>
     </section>
+    </>
   );
 }

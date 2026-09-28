@@ -4,9 +4,9 @@ import { useLocation } from '../lib/router';
 import { useAsync } from '../lib/useAsync';
 import * as api from '../api';
 import { ProfileGate } from '../components/ProfileGate';
-import { PageTitle } from '../components/PageTitle';
+import { PageHero } from '../components/PageHero';
 import { Pill, PillLink } from '../components/PillButton';
-import { Eyebrow } from '../components/Bits';
+
 import { ChoiceGroup, FieldError, TextField } from '../components/Form';
 import { StateView, errorMessageKey } from '../components/StateView';
 
@@ -85,10 +85,9 @@ function OutcomeView() {
   };
 
   return (
+    <>
+    <PageHero narrow eyebrow={t('outcome.eyebrow')} title={t('outcome.title')} lead={t('outcome.lead')} />
     <section className="shell narrow page">
-      <Eyebrow>{t('outcome.eyebrow')}</Eyebrow>
-      <PageTitle>{t('outcome.title')}</PageTitle>
-      <p className="lead">{t('outcome.lead')}</p>
       <form noValidate onSubmit={submit} className="stack">
         <ChoiceGroup legend={<span className="h3">{t('outcome.interview')}</span>} type="radio" name="interview" className="choices--segmented" value={interview} onChange={(v) => setInterview(v as YesNo)} options={yesNo} error={errors.interview} />
         <ChoiceGroup legend={<span className="h3">{t('outcome.job')}</span>} type="radio" name="job" className="choices--segmented" value={job} onChange={(v) => setJob(v as YesNo)} options={yesNo} error={errors.job} />
@@ -127,5 +126,6 @@ function OutcomeView() {
         </Pill>
       </form>
     </section>
+    </>
   );
 }

@@ -99,6 +99,12 @@ export interface RoleMatch {
   demand: Bilingual;
   /** good = meets the requirements now; stretch = one level short on English. */
   fit: 'good' | 'stretch';
+  /** Posts found for this role in the learner's area in the last 30 days (a sample of public job sites). */
+  jobsCount?: number;
+  /** Listings we may show in full — only from official / employer sources, so usually empty. */
+  recentJobs?: JobListing[];
+  /** Ready-made searches for this role + city on job sites (NCS, Indeed, Naukri, Google …). */
+  searchLinks?: SearchLink[];
 }
 
 export interface SkillRef {
@@ -144,6 +150,95 @@ export interface Roadmap {
   totalCostInr: number;
   weeklyHours: number;
   notes: Bilingual[];
+}
+
+// ---------- Fields & their courses (GET /fields, GET /fields/{id}/courses) ----------
+
+export interface FieldSummary {
+  id: string;
+  title: Bilingual;
+  courseCount: number;
+  freeCount: number;
+  roleCount: number;
+}
+
+/** A course in a field's list: the roadmap Course plus a relevance score and readable skill names. */
+export type FieldCourse = Omit<Course, 'skills'> & { relevance: number; skills: Bilingual[] };
+
+export interface FieldCourseFilters {
+  free?: boolean;
+  /** 'hi' = Hindi available */
+  lang?: Lang;
+  device?: 'phone';
+  limit?: number;
+  offset?: number;
+}
+
+export interface FieldCourses {
+  field: { id: string; title: Bilingual };
+  total: number;
+  courses: FieldCourse[];
+}
+
+// ---------- Jobs (GET /jobs, GET /jobs/cities) — public posts, last 30 days ----------
+
+/** A search for a role/field + city on an outside job site (we link to it; we don't copy its ads). */
+export interface SearchLink {
+  site: string;
+  label: Bilingual;
+  url: string;
+}
+
+/**
+ * A job post we can show in full. Only official (e.g. National Career Service) or employer sources — we don't
+ * republish job-board ads. sourceKind/sourceName are optional (older API versions don't send them).
+ */
+export interface JobListing {
+  id: string;
+  title: string;
+  company: string | null;
+  locality: string | null;
+  cityId: string;
+  cityName: Bilingual;
+  salaryText: string | null;
+  experienceText: string | null;
+  employmentType: string | null;
+  /** ISO date the post was published ('posted') or first seen by our scraper ('seen'). */
+  date: string;
+  dateKind: 'posted' | 'seen';
+  daysAgo: number;
+  url: string;
+  sourceDomain: string;
+  roleId: string;
+  roleTitle: Bilingual;
+  sourceKind?: 'official' | 'employer' | 'board';
+  /** e.g. "National Career Service" */
+  sourceName?: string | null;
+}
+
+export interface JobQuery {
+  city?: string;
+  role?: string;
+  field?: string;
+  limit?: number;
+  offset?: number;
+}
+
+export interface JobsPage {
+  /** Posts found (a count from our sample; the posts themselves stay on the job sites). */
+  total: number;
+  windowDays: number;
+  /** ISO date the sample was taken. */
+  asOf: string;
+  /** Official / employer listings only — usually empty. */
+  jobs: JobListing[];
+  searchLinks: SearchLink[];
+}
+
+export interface JobCity {
+  cityId: string;
+  name: Bilingual;
+  count: number;
 }
 
 // ---------- Progress & outcome ----------

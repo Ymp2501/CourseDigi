@@ -3,9 +3,65 @@
 The visual language (tokens, pills, eyebrow, rows, rounded cards, stats panel, footer watermark, the
 four-pill band, header + full-screen menu) comes from Lumora. These are the places we changed it, and why.
 
+## Theme v3 — "Midnight & marigold" (owner's choice; supersedes the light scheme below)
+
+The owner picked a mix of "midnight + electric blue" and "indigo night + marigold". Where the numbered items
+below talk about the light-only scheme, orange accent, `LineReveal` or the light footer, this section wins.
+
+- **Tokens** (`styles/global.css :root`): midnight `#070b1a` / `#0b1026` for the header, heroes, stats panel,
+  menu and footer; ice-white content (`#f5f8ff` page, `#ffffff` cards, `#eef3ff` surfaces); text `#0b1220`;
+  electric blue `#2f6bff` → cyan `#22d3ee` for glows, structure, the path line and progress bars; `#1d4ed8`
+  for links and the focus ring on light (6.7:1 on white). **One warm spark:** marigold `#ffb020` — primary
+  pills (always dark text, 10.2:1), the brand spark, the Job finale and its sparks, step-art sparkles, the
+  safety note's edge. Every orange/brown/warm-grey value was replaced (screens, components, StepArt, band,
+  favicon, `theme-color`). A `.dark` class re-tokens components for dark bands (text `#e6ecff`, muted
+  `#b4c0e6`, or `#d6def7` over the moving aurora; links `#9cc0ff`; focus = cyan ring with a 2px midnight gap).
+- **The signature, on every page:** the header is a midnight band with a faint aurora corner and rounded
+  bottom; pages with a `PageHero` (Landing, Roadmap, Progress, Outcome, Settings, Fields, Courses, Jobs) join it
+  into one taller rounded band (`html[data-hero]`), with the same cyan-dot eyebrow, word-by-word h1 and lead.
+  Same pills (marigold primary with a midnight arrow badge), same card radius and blue-tinted shadow, the
+  midnight footer with the giant gradient "CourseDigi" watermark.
+- **(a) Aurora hero** (`components/Aurora.tsx`): 2–3 layers of radial gradients drifting 26–33s (transform
+  only), a glow that follows the pointer or a finger (pointermove/pointerdown, eased in rAF, only while
+  moving), a top mask so the hero joins the header without a seam. Lighter version (`kind="band"`) on page
+  heroes, footer and menu (menu: no follow). Paused off screen via IntersectionObserver `[data-live]`.
+- **(b) Scroll-scrubbed reveals** (`lib/scrub.ts`, one engine for the whole app, started in `App`): items with
+  `data-rv` (and, automatically, `.card`, `.step__card`, `.summary`, `.state` inside `main`) slide/fade in as
+  they rise from the bottom edge and reverse when scrolled back; `data-rv="words"` + `<WordReveal>` unmasks
+  headings **whole word by whole word** (Devanagari is never split into letters); side-by-side items get a
+  stagger; `data-px` layers (aurora mesh, both watermarks) drift slightly with scroll. Positions are measured
+  once (offsetTop chain) and on resize/content change; each frame only reads `scrollY` and writes one custom
+  property when it changed; the loop stops when nothing moves. Items already on screen play in on load.
+  Keyboard focus inside an item shows it at once. Counters still count up once (`CountUp`). `useReveal` is kept
+  for the step-art entrances and the counters; `LineReveal` was replaced by `WordReveal`.
+- **(c) Grain + light rays** on every dark band: an inline-SVG `feTurbulence` tile jittered in 8 steps/s and
+  a faint `repeating-conic-gradient` fan swaying ±7° over 38s — both CSS only, a still picture under
+  reduced motion.
+- **Journey band** unchanged in behaviour: Questions (white/blue-tint), Roadmap liquid in electric blue
+  (`#2b5ff0 → #1a3fc4`, white text ≥5.3:1), midnight arrow with a cyan charge glow and speed lines, Job
+  flipping to a marigold face (ink text ≥8.7:1) with marigold/cyan/blue sparks; comet and path in blue/cyan.
+- **Contrast** (WCAG AA, computed): body text 17.6:1 on page; muted `#465170` ≥7.0:1 on page/white/surface;
+  links `#1d4ed8` ≥5.6:1 on every light surface incl. `#e3ebff`; chips (free 5.8, blue 8.7, warn/salary 8.0);
+  control borders `#6f7b99` ≥3.9:1. On the *moving* dark bands the worst case was **measured**: text hidden,
+  every animation scrubbed to several times, the pointer glow parked on the text, brightest background pixel
+  (99.5th percentile) behind each text box → lowest ratio 5.2:1 (hero eyebrow), leads ≥7.9:1, titles ≥8.3:1.
+- **Weight:** no new dependencies, no images (the grain and waves are inline data-URI SVG), no WebGL/canvas.
+
+## Fields, courses and jobs pages (v3)
+
+- `#/fields`, `#/fields/:fieldId`, `#/jobs` are lazy chunks; the landing "Fields" rows are now whole-row links
+  (six featured rows mapped to real field ids; in hybrid mode `GET /fields` adds course counts and any row
+  whose id the back end doesn't know links to `#/fields`). Course cards link out exactly like roadmap steps.
+- **Jobs (owner/legal decision): we don't republish job-board ads.** We show the *count* of posts found in the
+  last 30 days ("a sample from public job sites — not every job"), searches on job sites, and in full only
+  official/employer listings (usually none) with their source labelled. When there are no listings the page
+  explains why and points to the search buttons, so the empty state is intentional, not broken.
+- The safety warning is visible wherever job data appears (roadmap blocks, Jobs page), in both languages.
+- The roadmap roles column is no longer `position: sticky` (its job blocks can make it taller than the screen).
+
 ## Required by the product rules
 
-1. **Light scheme everywhere.** Lumora's black surfaces (loader, nav overlay, portfolio cards, stats
+1. **Light scheme everywhere.** *(Superseded by Theme v3: midnight bands + ice-white content.)* Lumora's black surfaces (loader, nav overlay, portfolio cards, stats
    panel, footer) are light: white or `#f1f0ee` with dark text and, for cards, a 1px `#e6e5e2` border.
    The only dark element is the primary pill button, so "tap here" stays the one strong cue on a screen.
    *Why:* the user asked for a light colour scheme; bright screens are also easier to read outdoors on
@@ -27,14 +83,14 @@ four-pill band, header + full-screen menu) comes from Lumora. These are the plac
    Form controls use a `#8a8986` border (≥3:1 non-text contrast) instead of the `#e6e5e2` hairline.
 6. **Sizes.** Nothing meaningful below 16px (template uses 12–14px labels). Every button, link-as-button,
    radio/checkbox row (the whole row is the `<label>`), menu row and city option is at least 48px tall.
-7. **"Free" badge is green** (`#1d6b3f` on `#e5f1e9`), not accent orange, so free is unmistakable and
+7. **"Free" badge is green** *(still true; paid prices now use the blue tint, not orange)* (`#1d6b3f` on `#e5f1e9`), not accent orange, so free is unmistakable and
    never reads like a warning. Paid prices use the accent tint.
 8. **Mobile first at 360–390px**, then centred content with a reading max-width (40rem for forms/text)
    and grids at 40rem/48rem/64rem (roadmap becomes two columns on desktop).
 
 ## Other deviations
 
-9. **Four-pill band** ("सवाल / रास्ता / → / नौकरी", "Questions / Roadmap / → / Job", the template's
+9. **Four-pill band** *(v3 colours: see Theme v3)* ("सवाल / रास्ता / → / नौकरी", "Questions / Roadmap / → / Job", the template's
    "We / Build / → / Better"): the gradient pill uses `#b15f2c → #8a4719` because white text on the
    template's `#cf8047` is only ~3:1 (4.6:1 at the lightest end here, and it is large text). The dark tile
    holds only the arrow, so it cannot be mistaken for a button. The band is `aria-hidden` with a
@@ -53,7 +109,7 @@ four-pill band, header + full-screen menu) comes from Lumora. These are the plac
     free, 75 entry-level roles, 24 fields (from `shared/curated/courses*.yaml` and
     `shared/taxonomy/roles.yaml`; hardcoded in `Landing.tsx` with a comment, since `shared/` is outside the
     web bundle). The count-up writes into an `aria-hidden` copy; screen readers get the final value.
-16. **Footer** is full-bleed with rounded top corners on `--surface`; its watermark uses `--surface-2`
+16. **Footer** *(v3: midnight with aurora; watermark in a faint blue→cyan gradient)* is full-bleed with rounded top corners on `--surface`; its watermark uses `--surface-2`
     (decorative, `aria-hidden`). It carries a call to action (hidden on `#/start`, where it would point
     at the same page).
 17. **Light pills on light panels** get a white fill and a visible border, otherwise they vanish.

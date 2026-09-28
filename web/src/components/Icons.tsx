@@ -40,3 +40,6 @@ export const CircleDot = (p: P) => (
 export const Check = (p: P) => (
   <svg viewBox="0 0 24 24" {...base} {...stroke} strokeWidth={2.5} {...p}><path d="M5 12.5l4.5 4.5L19 7" /></svg>
 );
+export const Shield = (p: P) => (
+  <svg viewBox="0 0 24 24" {...base} {...stroke} {...p}><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6L12 3Z" /><path d="M12 8v4.5M12 16v.1" /></svg>
+);

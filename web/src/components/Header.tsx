@@ -1,12 +1,17 @@
 import { useCallback, useRef, useState } from 'react';
 import { useI18n } from '../i18n';
-import { Link } from '../lib/router';
+import { Link, useLocation } from '../lib/router';
 import { Menu as MenuIcon, Spark } from './Icons';
 import { Menu } from './Menu';
 import { LangSwitch } from './LangSwitch';
 
+/** Short links shown in the header from 48rem up (on phones they are in the menu). */
+const NAV: Array<[string, string]> = [['/fields', 'nav.courses'], ['/jobs', 'nav.jobs']];
+
+/** Dark midnight band with a faint aurora glow — the one element every page shares. */
 export function Header() {
   const { t } = useI18n();
+  const { path } = useLocation();
   const [open, setOpen] = useState(false);
   const menuBtn = useRef<HTMLButtonElement>(null);
   const close = useCallback(() => {
@@ -14,12 +19,19 @@ export function Header() {
     menuBtn.current?.focus();
   }, []);
   return (
-    <header className="header">
+    <header className="header dark">
       <div className="shell header__row">
         <Link to="/" className="brand" aria-label={t('header.home')}>
           <Spark className="brand__mark" />
           <span className="brand__name">CourseDigi</span>
         </Link>
+        <nav className="header__nav" aria-label={t('nav.label')}>
+          {NAV.map(([to, key]) => (
+            <Link key={to} to={to} className="header__link" aria-current={path === to || path.startsWith(`${to}/`) ? 'page' : undefined}>
+              {t(key)}
+            </Link>
+          ))}
+        </nav>
         <div className="header__tools">
           <LangSwitch />
           <button
@@ -35,9 +47,7 @@ export function Header() {
           </button>
         </div>
       </div>
-      {open && (
-<Menu onClose={close} />
-      )}
+      {open && <Menu onClose={close} />}
     </header>
   );
 }
