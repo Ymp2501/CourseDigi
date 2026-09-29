@@ -6,7 +6,8 @@ import * as api from '../api';
 import type { Answers } from '../api';
 import { visibleQuestions, type Question } from '../config/questions';
 
-export function AnswerSummary({ answers, returnTo }: { answers: Answers; returnTo: 'roadmap' | 'settings' }) {
+/** returnTo 'plan': edits that job plan (planId) and comes back to #/plans/:planId; 'settings': "my job plan". */
+export function AnswerSummary({ answers, returnTo, planId }: { answers: Answers; returnTo: 'plan' | 'settings'; planId?: string }) {
   const { t, pick } = useI18n();
   // Names for skill ids and the city id. If these fail we still show something readable.
   const extra = useAsync(
@@ -41,7 +42,7 @@ export function AnswerSummary({ answers, returnTo }: { answers: Answers; returnT
           <dt>{t(`q.${q.id}.short`)}</dt>
           <dd>
             <span>{format(q)}</span>
-            <a className="summary__edit" href={`#/onboarding/${q.id}?return=${returnTo}`} aria-label={t('common.editThis', { what: t(`q.${q.id}.short`) })}>
+            <a className="summary__edit" href={`#/onboarding/${q.id}?return=${returnTo}${planId ? `&plan=${encodeURIComponent(planId)}` : ''}`} aria-label={t('common.editThis', { what: t(`q.${q.id}.short`) })}>
               {t('common.edit')}
             </a>
           </dd>

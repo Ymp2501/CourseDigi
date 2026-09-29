@@ -1,0 +1,777 @@
+{
+ "_comment": "Mock stand-in for GET /skills/catalog and POST /skill-roadmap/preview (see ../skills.ts). Each skill lists candidate course ids per depth (basic / intermediate / advanced), an optional prerequisite course added for beginners, what the learner can do after each depth, and the job role ids where it is used. Order = popular first. Course ids come from courses.json, the extraCourses in fields.json, or the extra courses below.",
+ "courses": [
+  {
+   "id": "mock-sheets-phone",
+   "title": {
+    "en": "Spreadsheets on your phone (Google Sheets)",
+    "hi": "फ़ोन पर स्प्रेडशीट (Google Sheets)"
+   },
+   "provider": "Skill India Digital Hub",
+   "url": "https://www.skillindiadigital.gov.in/",
+   "costInr": 0,
+   "totalHours": 5,
+   "languages": [
+    "hi",
+    "en"
+   ],
+   "device": "phone",
+   "credential": {
+    "en": "Certificate of completion",
+    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट"
+   },
+   "recognition": "completion",
+   "prerequisites": [],
+   "skills": []
+  },
+  {
+   "id": "mock-excel-formulas",
+   "title": {
+    "en": "Excel formulas, tables and charts",
+    "hi": "Excel फ़ॉर्मूले, टेबल और चार्ट"
+   },
+   "provider": "Skill India Digital Hub",
+   "url": "https://www.skillindiadigital.gov.in/",
+   "costInr": 0,
+   "totalHours": 15,
+   "languages": [
+    "hi",
+    "en"
+   ],
+   "device": "computer",
+   "credential": {
+    "en": "Certificate of completion",
+    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट"
+   },
+   "recognition": "completion",
+   "prerequisites": [],
+   "skills": []
+  },
+  {
+   "id": "mock-excel-nielit",
+   "title": {
+    "en": "Spreadsheet skills with a NIELIT certificate",
+    "hi": "NIELIT सर्टिफ़िकेट के साथ स्प्रेडशीट कोर्स"
+   },
+   "provider": "NIELIT",
+   "url": "https://www.nielit.gov.in/",
+   "costInr": 1500,
+   "totalHours": 30,
+   "languages": [
+    "hi",
+    "en"
+   ],
+   "device": "computer",
+   "credential": {
+    "en": "NIELIT certificate after an exam",
+    "hi": "परीक्षा के बाद NIELIT सर्टिफ़िकेट"
+   },
+   "recognition": "government",
+   "prerequisites": [],
+   "skills": [],
+   "costType": "per_exam",
+   "costEstimate": true,
+   "whyPaid": {
+    "en": "A government certificate that many offices ask for.",
+    "hi": "सरकारी सर्टिफ़िकेट, जो कई दफ़्तर माँगते हैं।"
+   },
+   "freeAlternativeId": "excel-coursera"
+  },
+  {
+   "id": "mock-english-daily",
+   "title": {
+    "en": "English for everyday conversations",
+    "hi": "रोज़ की बातचीत के लिए अंग्रेज़ी"
+   },
+   "provider": "SWAYAM",
+   "url": "https://swayam.gov.in/",
+   "costInr": 0,
+   "totalHours": 25,
+   "languages": [
+    "hi",
+    "en"
+   ],
+   "device": "phone",
+   "credential": {
+    "en": "Certificate of completion",
+    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट"
+   },
+   "recognition": "completion",
+   "prerequisites": [],
+   "skills": []
+  },
+  {
+   "id": "mock-english-interview",
+   "title": {
+    "en": "Speaking English at work and in interviews",
+    "hi": "काम और इंटरव्यू में अंग्रेज़ी बोलना"
+   },
+   "provider": "Skill India Digital Hub",
+   "url": "https://www.skillindiadigital.gov.in/",
+   "costInr": 0,
+   "totalHours": 20,
+   "languages": [
+    "hi",
+    "en"
+   ],
+   "device": "phone",
+   "credential": {
+    "en": "Skill India certificate after assessment",
+    "hi": "जाँच के बाद स्किल इंडिया सर्टिफ़िकेट"
+   },
+   "recognition": "government",
+   "prerequisites": [],
+   "skills": []
+  },
+  {
+   "id": "mock-upi-safety",
+   "title": {
+    "en": "Using UPI and online banking safely",
+    "hi": "UPI और ऑनलाइन बैंकिंग सुरक्षित तरीके से"
+   },
+   "provider": "SWAYAM",
+   "url": "https://swayam.gov.in/",
+   "costInr": 0,
+   "totalHours": 6,
+   "languages": [
+    "hi",
+    "en"
+   ],
+   "device": "phone",
+   "credential": {
+    "en": "Certificate of completion",
+    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट"
+   },
+   "recognition": "completion",
+   "prerequisites": [],
+   "skills": []
+  },
+  {
+   "id": "mock-digital-finance",
+   "title": {
+    "en": "Digital finance literacy (with certificate)",
+    "hi": "डिजिटल वित्तीय साक्षरता (सर्टिफ़िकेट के साथ)"
+   },
+   "provider": "Skill India Digital Hub",
+   "url": "https://www.skillindiadigital.gov.in/",
+   "costInr": 0,
+   "totalHours": 15,
+   "languages": [
+    "hi",
+    "en"
+   ],
+   "device": "phone",
+   "credential": {
+    "en": "Government certificate after an online test",
+    "hi": "ऑनलाइन टेस्ट के बाद सरकारी सर्टिफ़िकेट"
+   },
+   "recognition": "government",
+   "prerequisites": [],
+   "skills": []
+  },
+  {
+   "id": "mock-electric-safety",
+   "title": {
+    "en": "Electrical safety and basic tools",
+    "hi": "बिजली से सुरक्षा और बुनियादी औज़ार"
+   },
+   "provider": "Skill India Digital Hub",
+   "url": "https://www.skillindiadigital.gov.in/",
+   "costInr": 0,
+   "totalHours": 10,
+   "languages": [
+    "hi"
+   ],
+   "device": "phone",
+   "credential": {
+    "en": "Certificate of completion",
+    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट"
+   },
+   "recognition": "completion",
+   "prerequisites": [],
+   "skills": []
+  },
+  {
+   "id": "mock-house-wiring",
+   "title": {
+    "en": "House wiring step by step",
+    "hi": "घर की वायरिंग, कदम-दर-कदम"
+   },
+   "provider": "Skill India Digital Hub",
+   "url": "https://www.skillindiadigital.gov.in/",
+   "costInr": 0,
+   "totalHours": 40,
+   "languages": [
+    "hi",
+    "en"
+   ],
+   "device": "phone",
+   "credential": {
+    "en": "Certificate of completion",
+    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट"
+   },
+   "recognition": "completion",
+   "prerequisites": [],
+   "skills": []
+  },
+  {
+   "id": "mock-mobile-basics",
+   "title": {
+    "en": "How a mobile phone works (repair basics)",
+    "hi": "मोबाइल फ़ोन कैसे काम करता है (रिपेयर की शुरुआत)"
+   },
+   "provider": "Skill India Digital Hub",
+   "url": "https://www.skillindiadigital.gov.in/",
+   "costInr": 0,
+   "totalHours": 12,
+   "languages": [
+    "hi"
+   ],
+   "device": "phone",
+   "credential": {
+    "en": "Certificate of completion",
+    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट"
+   },
+   "recognition": "completion",
+   "prerequisites": [],
+   "skills": []
+  }
+ ],
+ "groups": [
+  {
+   "id": "everyday_digital",
+   "title": {
+    "en": "Everyday digital skills",
+    "hi": "रोज़ के डिजिटल काम"
+   },
+   "skills": [
+    {
+     "id": "digital_payments_safety",
+     "label": {
+      "en": "Digital payments & online safety",
+      "hi": "डिजिटल पेमेंट और ऑनलाइन सुरक्षा"
+     },
+     "basic": [
+      "pmgdisha",
+      "cyber-isea"
+     ],
+     "intermediate": [
+      "mock-upi-safety"
+     ],
+     "advanced": [
+      "mock-digital-finance"
+     ],
+     "canDo": {
+      "basic": [
+       {
+        "en": "Pay and receive money with UPI",
+        "hi": "UPI से पैसे भेजना और लेना"
+       },
+       {
+        "en": "Spot common fraud calls and messages",
+        "hi": "धोखे वाले कॉल और मैसेज पहचानना"
+       }
+      ],
+      "intermediate": [
+       {
+        "en": "Use online banking safely",
+        "hi": "ऑनलाइन बैंकिंग सुरक्षित तरीके से चलाना"
+       },
+       {
+        "en": "Know what to do if money is taken by fraud",
+        "hi": "धोखे से पैसा कटे तो क्या करें, यह जानना"
+       }
+      ],
+      "advanced": [
+       {
+        "en": "Show a government certificate in digital finance",
+        "hi": "डिजिटल वित्त का सरकारी सर्टिफ़िकेट दिखाना"
+       }
+      ]
+     },
+     "roles": [
+      "field_sales"
+     ]
+    },
+    {
+     "id": "computer_basics",
+     "label": {
+      "en": "Using a computer",
+      "hi": "कंप्यूटर चलाना"
+     },
+     "basic": [
+      "pmgdisha",
+      "ms-digital-literacy"
+     ],
+     "intermediate": [
+      "nielit-ccc"
+     ],
+     "advanced": [
+      "nielit-ccc"
+     ],
+     "canDo": {
+      "basic": [
+       {
+        "en": "Use a mouse, keyboard and files",
+        "hi": "माउस, कीबोर्ड और फ़ाइलें चलाना"
+       },
+       {
+        "en": "Send an email with an attachment",
+        "hi": "अटैचमेंट के साथ ईमेल भेजना"
+       }
+      ],
+      "intermediate": [
+       {
+        "en": "Write letters and simple sheets",
+        "hi": "चिट्ठी और आसान शीट बनाना"
+       }
+      ],
+      "advanced": [
+       {
+        "en": "Pass the CCC exam",
+        "hi": "CCC परीक्षा पास करना"
+       }
+      ]
+     },
+     "roles": [
+      "data_entry",
+      "back_office",
+      "it_support"
+     ]
+    },
+    {
+     "id": "cyber_safety",
+     "label": {
+      "en": "Staying safe online",
+      "hi": "ऑनलाइन सुरक्षित रहना"
+     },
+     "basic": [
+      "cyber-isea"
+     ],
+     "intermediate": [
+      "mock-upi-safety"
+     ],
+     "advanced": [],
+     "canDo": {
+      "basic": [
+       {
+        "en": "Make strong passwords and spot fake links",
+        "hi": "मज़बूत पासवर्ड बनाना और नकली लिंक पहचानना"
+       }
+      ],
+      "intermediate": [
+       {
+        "en": "Keep your bank account safe online",
+        "hi": "ऑनलाइन बैंक खाता सुरक्षित रखना"
+       }
+      ],
+      "advanced": []
+     },
+     "roles": [
+      "it_support"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data_entry_backoffice",
+   "title": {
+    "en": "Office & computer work",
+    "hi": "दफ़्तर और कंप्यूटर का काम"
+   },
+   "skills": [
+    {
+     "id": "excel",
+     "label": {
+      "en": "Excel & spreadsheets",
+      "hi": "Excel और स्प्रेडशीट"
+     },
+     "basic": [
+      "excel-hindi",
+      "excel-gl",
+      "mock-sheets-phone"
+     ],
+     "intermediate": [
+      "mock-excel-formulas"
+     ],
+     "advanced": [
+      "excel-coursera",
+      "mock-excel-nielit"
+     ],
+     "canDo": {
+      "basic": [
+       {
+        "en": "Enter data in rows and columns",
+        "hi": "पंक्तियों और कॉलम में डेटा भरना"
+       },
+       {
+        "en": "Add up a column with SUM",
+        "hi": "SUM से कॉलम जोड़ना"
+       }
+      ],
+      "intermediate": [
+       {
+        "en": "Use formulas like IF and VLOOKUP",
+        "hi": "IF और VLOOKUP जैसे फ़ॉर्मूले लगाना"
+       },
+       {
+        "en": "Make a simple chart",
+        "hi": "आसान चार्ट बनाना"
+       }
+      ],
+      "advanced": [
+       {
+        "en": "Build reports with pivot tables",
+        "hi": "पिवट टेबल से रिपोर्ट बनाना"
+       },
+       {
+        "en": "Show a certificate to employers",
+        "hi": "नौकरी देने वालों को सर्टिफ़िकेट दिखाना"
+       }
+      ]
+     },
+     "roles": [
+      "data_entry",
+      "back_office",
+      "qa_tester"
+     ],
+     "prereq": "ms-digital-literacy"
+    },
+    {
+     "id": "typing",
+     "label": {
+      "en": "Fast typing (English & Hindi)",
+      "hi": "तेज़ टाइपिंग (अंग्रेज़ी और हिन्दी)"
+     },
+     "basic": [
+      "typing-tutor"
+     ],
+     "intermediate": [
+      "deo-nsdc"
+     ],
+     "advanced": [
+      "deo-nsdc"
+     ],
+     "canDo": {
+      "basic": [
+       {
+        "en": "Type without looking at the keys",
+        "hi": "बिना कीबोर्ड देखे टाइप करना"
+       }
+      ],
+      "intermediate": [
+       {
+        "en": "Type 30+ words a minute",
+        "hi": "एक मिनट में 30 से ज़्यादा शब्द टाइप करना"
+       }
+      ],
+      "advanced": [
+       {
+        "en": "Show a data entry certificate",
+        "hi": "डेटा एंट्री का सर्टिफ़िकेट दिखाना"
+       }
+      ]
+     },
+     "roles": [
+      "data_entry",
+      "customer_support"
+     ],
+     "prereq": "ms-digital-literacy"
+    },
+    {
+     "id": "tally",
+     "label": {
+      "en": "Tally & GST accounts",
+      "hi": "Tally और GST हिसाब-किताब"
+     },
+     "basic": [
+      "swayam-accounting"
+     ],
+     "intermediate": [
+      "accounts-nsdc"
+     ],
+     "advanced": [
+      "tally-edu"
+     ],
+     "canDo": {
+      "basic": [
+       {
+        "en": "Understand debit, credit and a ledger",
+        "hi": "डेबिट, क्रेडिट और खाता-बही समझना"
+       }
+      ],
+      "intermediate": [
+       {
+        "en": "Make vouchers and bills in Tally",
+        "hi": "Tally में वाउचर और बिल बनाना"
+       }
+      ],
+      "advanced": [
+       {
+        "en": "File GST entries with a Tally certificate",
+        "hi": "Tally सर्टिफ़िकेट के साथ GST एंट्री करना"
+       }
+      ]
+     },
+     "roles": [
+      "back_office"
+     ],
+     "prereq": "ms-digital-literacy"
+    }
+   ]
+  },
+  {
+   "id": "customer_service_bpo",
+   "title": {
+    "en": "Speaking & customers",
+    "hi": "बोलचाल और ग्राहक"
+   },
+   "skills": [
+    {
+     "id": "spoken_english",
+     "label": {
+      "en": "Spoken English",
+      "hi": "बोलचाल की अंग्रेज़ी"
+     },
+     "basic": [
+      "english-hindi-medium"
+     ],
+     "intermediate": [
+      "mock-english-daily",
+      "swayam-english"
+     ],
+     "advanced": [
+      "mock-english-interview",
+      "tcs-career-edge"
+     ],
+     "canDo": {
+      "basic": [
+       {
+        "en": "Introduce yourself in English",
+        "hi": "अंग्रेज़ी में अपना परिचय देना"
+       },
+       {
+        "en": "Understand simple questions",
+        "hi": "आसान सवाल समझना"
+       }
+      ],
+      "intermediate": [
+       {
+        "en": "Talk to customers on the phone",
+        "hi": "फ़ोन पर ग्राहकों से बात करना"
+       }
+      ],
+      "advanced": [
+       {
+        "en": "Answer interview questions in English",
+        "hi": "इंटरव्यू के सवालों का अंग्रेज़ी में जवाब देना"
+       }
+      ]
+     },
+     "roles": [
+      "customer_support",
+      "bpo_associate"
+     ]
+    },
+    {
+     "id": "customer_handling",
+     "label": {
+      "en": "Talking to customers",
+      "hi": "ग्राहकों से बात करना"
+     },
+     "basic": [
+      "customer-care-nsdc"
+     ],
+     "intermediate": [
+      "sales-nsdc"
+     ],
+     "advanced": [],
+     "canDo": {
+      "basic": [
+       {
+        "en": "Greet customers and solve simple problems",
+        "hi": "ग्राहकों का स्वागत करना और छोटी समस्याएँ सुलझाना"
+       }
+      ],
+      "intermediate": [
+       {
+        "en": "Handle an angry customer calmly",
+        "hi": "नाराज़ ग्राहक को शांति से सँभालना"
+       }
+      ],
+      "advanced": []
+     },
+     "roles": [
+      "customer_support",
+      "field_sales"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "electrical_electronics",
+   "title": {
+    "en": "Skilled trades",
+    "hi": "हुनर वाले काम"
+   },
+   "skills": [
+    {
+     "id": "wiring",
+     "label": {
+      "en": "House wiring",
+      "hi": "घर की वायरिंग"
+     },
+     "basic": [
+      "mock-electric-safety"
+     ],
+     "intermediate": [
+      "mock-house-wiring"
+     ],
+     "advanced": [
+      "mock-electrician"
+     ],
+     "canDo": {
+      "basic": [
+       {
+        "en": "Work safely with electricity",
+        "hi": "बिजली के साथ सुरक्षित काम करना"
+       },
+       {
+        "en": "Use a tester, pliers and a multimeter",
+        "hi": "टेस्टर, प्लास और मल्टीमीटर चलाना"
+       }
+      ],
+      "intermediate": [
+       {
+        "en": "Wire a switchboard and a light point",
+        "hi": "स्विचबोर्ड और लाइट पॉइंट की वायरिंग करना"
+       }
+      ],
+      "advanced": [
+       {
+        "en": "Get a Skill India electrician certificate",
+        "hi": "स्किल इंडिया का इलेक्ट्रीशियन सर्टिफ़िकेट पाना"
+       }
+      ]
+     },
+     "roles": []
+    },
+    {
+     "id": "mobile_repair",
+     "label": {
+      "en": "Mobile phone repair",
+      "hi": "मोबाइल फ़ोन रिपेयर"
+     },
+     "basic": [
+      "mock-mobile-basics"
+     ],
+     "intermediate": [
+      "mock-mobile-repair"
+     ],
+     "advanced": [
+      "mock-mobile-repair"
+     ],
+     "canDo": {
+      "basic": [
+       {
+        "en": "Know the parts of a phone",
+        "hi": "फ़ोन के पुर्ज़े पहचानना"
+       }
+      ],
+      "intermediate": [
+       {
+        "en": "Replace a screen or battery",
+        "hi": "स्क्रीन या बैटरी बदलना"
+       }
+      ],
+      "advanced": [
+       {
+        "en": "Solder small parts",
+        "hi": "छोटे पुर्ज़ों की सोल्डरिंग करना"
+       }
+      ]
+     },
+     "roles": []
+    },
+    {
+     "id": "solar",
+     "label": {
+      "en": "Solar panel installation",
+      "hi": "सोलर पैनल लगाना"
+     },
+     "basic": [
+      "mock-electric-safety"
+     ],
+     "intermediate": [
+      "mock-solar"
+     ],
+     "advanced": [
+      "mock-solar"
+     ],
+     "canDo": {
+      "basic": [
+       {
+        "en": "Work safely with electricity",
+        "hi": "बिजली के साथ सुरक्षित काम करना"
+       }
+      ],
+      "intermediate": [
+       {
+        "en": "Fit a rooftop solar panel",
+        "hi": "छत पर सोलर पैनल लगाना"
+       }
+      ],
+      "advanced": [
+       {
+        "en": "Show a Skill India certificate",
+        "hi": "स्किल इंडिया सर्टिफ़िकेट दिखाना"
+       }
+      ]
+     },
+     "roles": []
+    }
+   ]
+  },
+  {
+   "id": "healthcare_support",
+   "title": {
+    "en": "Health & care",
+    "hi": "सेहत और देखभाल"
+   },
+   "skills": [
+    {
+     "id": "first_aid",
+     "label": {
+      "en": "First aid",
+      "hi": "प्राथमिक चिकित्सा (फ़र्स्ट एड)"
+     },
+     "basic": [
+      "mock-first-aid"
+     ],
+     "intermediate": [
+      "mock-first-aid"
+     ],
+     "advanced": [
+      "mock-gda"
+     ],
+     "canDo": {
+      "basic": [
+       {
+        "en": "Help with cuts, burns and fainting",
+        "hi": "कटने, जलने और बेहोशी में मदद करना"
+       }
+      ],
+      "intermediate": [],
+      "advanced": [
+       {
+        "en": "Care for patients (general duty assistant)",
+        "hi": "मरीज़ों की देखभाल करना (जनरल ड्यूटी असिस्टेंट)"
+       }
+      ]
+     },
+     "roles": []
+    }
+   ]
+  }
+ ]
+}

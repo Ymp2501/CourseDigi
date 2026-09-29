@@ -4,14 +4,18 @@ import { Link, useLocation } from '../lib/router';
 import { Menu as MenuIcon, Spark } from './Icons';
 import { Menu } from './Menu';
 import { LangSwitch } from './LangSwitch';
+import { useSession } from '../store/session';
 
-/** Short links shown in the header from 48rem up (on phones they are in the menu). */
+/** Short links shown in the header from 48rem up (on phones they are in the menu). "My plans" once there is a profile. */
 const NAV: Array<[string, string]> = [['/fields', 'nav.courses'], ['/jobs', 'nav.jobs']];
+const NAV_PLANS: [string, string] = ['/plans', 'nav.plans'];
 
 /** Dark midnight band with a faint aurora glow — the one element every page shares. */
 export function Header() {
   const { t } = useI18n();
   const { path } = useLocation();
+  const { status } = useSession();
+  const nav = status === 'none' ? NAV : [NAV_PLANS, ...NAV];
   const [open, setOpen] = useState(false);
   const menuBtn = useRef<HTMLButtonElement>(null);
   const close = useCallback(() => {
@@ -26,7 +30,7 @@ export function Header() {
           <span className="brand__name">CourseDigi</span>
         </Link>
         <nav className="header__nav" aria-label={t('nav.label')}>
-          {NAV.map(([to, key]) => (
+          {nav.map(([to, key]) => (
             <Link key={to} to={to} className="header__link" aria-current={path === to || path.startsWith(`${to}/`) ? 'page' : undefined}>
               {t(key)}
             </Link>

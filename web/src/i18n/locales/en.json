@@ -39,12 +39,15 @@
     "settings": "My data",
     "privacy": "How we look after your data",
     "courses": "Courses by field",
-    "jobs": "Recent job posts"
+    "jobs": "Recent job posts",
+    "plans": "My plans",
+    "skills": "Learn a skill"
   },
   "nav": {
     "label": "Browse",
     "courses": "Courses",
-    "jobs": "Jobs"
+    "jobs": "Jobs",
+    "plans": "My plans"
   },
   "footer": {
     "tagline": "Your personal course roadmap, based on the jobs in your city.",
@@ -64,11 +67,26 @@
     "body": "nothing is saved. It disappears when you close this tab."
   },
   "state": {
-    "loading": { "title": "Loading…", "body": "Just a few seconds. It can take a little longer on a slow network." },
-    "empty": { "title": "Nothing here yet", "body": "Use the button below to continue." },
-    "error": { "title": "Something went wrong", "body": "The problem is on our side. Please try again in a little while." },
-    "offline": { "title": "Couldn't connect to the internet", "body": "Check your mobile data or Wi-Fi and try again." },
-    "crash": { "title": "This page couldn't open", "body": "The network may have been slow. Try reloading the page." }
+    "loading": {
+      "title": "Loading…",
+      "body": "Just a few seconds. It can take a little longer on a slow network."
+    },
+    "empty": {
+      "title": "Nothing here yet",
+      "body": "Use the button below to continue."
+    },
+    "error": {
+      "title": "Something went wrong",
+      "body": "The problem is on our side. Please try again in a little while."
+    },
+    "offline": {
+      "title": "Couldn't connect to the internet",
+      "body": "Check your mobile data or Wi-Fi and try again."
+    },
+    "crash": {
+      "title": "This page couldn't open",
+      "body": "The network may have been slow. Try reloading the page."
+    }
   },
   "errors": {
     "offline": "No internet. Check your network and try again.",
@@ -78,7 +96,10 @@
     "validation": "Some information doesn't look right. Please check it once more.",
     "storage": "Your browser isn't letting us save on this phone (private mode, blocked site data, or storage full)."
   },
-  "lang": { "hi": "Hindi", "en": "English" },
+  "lang": {
+    "hi": "Hindi",
+    "en": "English"
+  },
   "landing": {
     "eyebrow": "For people looking for work",
     "title": "The right courses\nfor the jobs your\ncity is hiring for —\nmostly free.",
@@ -176,7 +197,8 @@
         "title": "In Hindi",
         "text": "Hindi and English — switch any time."
       }
-    }
+    },
+    "learnSkill": "Learn a skill"
   },
   "fields": {
     "eyebrow": "Courses by field",
@@ -281,10 +303,22 @@
     "lead": "Right now CourseDigi is for people looking for work. We'll add study guidance later. Until then, these government websites may help:",
     "linksTitle": "Useful websites",
     "link": {
-      "swayam": { "name": "SWAYAM", "desc": "Free online courses from college and university teachers." },
-      "ncs": { "name": "National Career Service (NCS)", "desc": "The government job portal — jobs and career advice." },
-      "sid": { "name": "Skill India Digital", "desc": "Skill courses and government certificates." },
-      "nsp": { "name": "National Scholarship Portal", "desc": "Apply for government scholarships." }
+      "swayam": {
+        "name": "SWAYAM",
+        "desc": "Free online courses from college and university teachers."
+      },
+      "ncs": {
+        "name": "National Career Service (NCS)",
+        "desc": "The government job portal — jobs and career advice."
+      },
+      "sid": {
+        "name": "Skill India Digital",
+        "desc": "Skill courses and government certificates."
+      },
+      "nsp": {
+        "name": "National Scholarship Portal",
+        "desc": "Apply for government scholarships."
+      }
     },
     "changedMind": "If you're also looking for work, you can make your roadmap now.",
     "startAnyway": "Make my job roadmap"
@@ -305,7 +339,15 @@
       "title": "What is the highest level you have studied to?",
       "help": "Choose the one you have completed.",
       "short": "Studies",
-      "opt": { "class12": "Class 12 pass", "iti": "ITI", "diploma": "Diploma", "graduate": "Graduate (BA, BCom, BSc etc.)", "engineering": "Engineering (BTech/BE)", "postgraduate": "Postgraduate (MA, MCom, MSc etc.)", "other": "Other / below Class 12" }
+      "opt": {
+        "class12": "Class 12 pass",
+        "iti": "ITI",
+        "diploma": "Diploma",
+        "graduate": "Graduate (BA, BCom, BSc etc.)",
+        "engineering": "Engineering (BTech/BE)",
+        "postgraduate": "Postgraduate (MA, MCom, MSc etc.)",
+        "other": "Other / below Class 12"
+      }
     },
     "trade": {
       "title_iti": "Which ITI trade did you do?",
@@ -361,13 +403,26 @@
       "title": "What subject is your degree in?",
       "help": "Choose the main subject.",
       "short": "Degree subject",
-      "opt": { "commerce": "Commerce", "arts": "Arts", "science": "Science", "computer": "Computer-related (BCA etc.)", "education": "Education", "other": "Other" }
+      "opt": {
+        "commerce": "Commerce",
+        "arts": "Arts",
+        "science": "Science",
+        "computer": "Computer-related (BCA etc.)",
+        "education": "Education",
+        "other": "Other"
+      }
     },
     "teachingQuals": {
       "title": "Which teaching qualifications do you already have?",
       "help": "Choose all that you have.",
       "short": "Teaching qualifications",
-      "opt": { "bed": "B.Ed", "deled": "D.El.Ed", "ctet": "CTET passed", "stet": "State TET passed", "none": "None of these" }
+      "opt": {
+        "bed": "B.Ed",
+        "deled": "D.El.Ed",
+        "ctet": "CTET passed",
+        "stet": "State TET passed",
+        "none": "None of these"
+      }
     },
     "skills": {
       "title": "Which of these can you already do?",
@@ -378,7 +433,11 @@
       "title": "How comfortable are you with English?",
       "help": "Be honest — this helps us pick courses in the right language.",
       "short": "English",
-      "opt": { "low": "A little", "medium": "Okay", "high": "Good" },
+      "opt": {
+        "low": "A little",
+        "medium": "Okay",
+        "high": "Good"
+      },
       "desc": {
         "low": "I can read some, but speaking is hard.",
         "medium": "I can have a simple conversation and write short messages.",
@@ -389,7 +448,11 @@
       "title": "What do you have for studying?",
       "help": "This helps us pick courses you can actually do.",
       "short": "Device",
-      "opt": { "phone": "Smartphone only", "shared_computer": "A computer sometimes (shared at home / cyber café)", "own_computer": "My own computer or laptop" }
+      "opt": {
+        "phone": "Smartphone only",
+        "shared_computer": "A computer sometimes (shared at home / cyber café)",
+        "own_computer": "My own computer or laptop"
+      }
     },
     "cityId": {
       "title": "Which city do you live in?",
@@ -400,25 +463,45 @@
       "title": "How far would you move for a job?",
       "help": "There's no right answer — choose what works for you.",
       "short": "Willing to move",
-      "opt": { "city": "Only my city", "state": "Anywhere in my state", "india": "Anywhere in India" }
+      "opt": {
+        "city": "Only my city",
+        "state": "Anywhere in my state",
+        "india": "Anywhere in India"
+      }
     },
     "hours": {
       "title": "How many hours a week can you give to studying?",
       "help": "Less time is fine too — courses will just take more weeks.",
       "short": "Time per week",
-      "opt": { "lt5": "Under 5 hours", "5to10": "5 to 10 hours", "10to20": "10 to 20 hours", "20plus": "More than 20 hours" }
+      "opt": {
+        "lt5": "Under 5 hours",
+        "5to10": "5 to 10 hours",
+        "10to20": "10 to 20 hours",
+        "20plus": "More than 20 hours"
+      }
     },
     "budget": {
       "title": "How much can you spend on courses in total over the next 6 months?",
       "help": "₹0 is completely fine — most good courses are free.",
       "short": "Budget (6 months)",
-      "opt": { "0": "₹0 — free courses only", "1000": "Up to ₹1,000", "5000": "Up to ₹5,000", "more": "More than ₹5,000" }
+      "opt": {
+        "0": "₹0 — free courses only",
+        "1000": "Up to ₹1,000",
+        "5000": "Up to ₹5,000",
+        "more": "More than ₹5,000"
+      }
     },
     "interests": {
       "title": "What kind of work do you like?",
       "help": "Choose as many as you like. Not sure? Press \"Skip\".",
       "short": "Work you like",
-      "opt": { "computers": "Working on computers", "people": "Talking to people", "numbers": "Accounts / numbers", "teaching": "Teaching", "field": "Moving around (field work)" }
+      "opt": {
+        "computers": "Working on computers",
+        "people": "Talking to people",
+        "numbers": "Accounts / numbers",
+        "teaching": "Teaching",
+        "field": "Moving around (field work)"
+      }
     }
   },
   "city": {
@@ -452,7 +535,11 @@
     "needNone": "You have everything! You can start applying now.",
     "pathTitle": "Your path",
     "tabsLabel": "Parts of your roadmap",
-    "tab": { "path": "Path", "jobs": "Jobs", "answers": "My answers" },
+    "tab": {
+      "path": "Path",
+      "jobs": "Jobs",
+      "answers": "My answers"
+    },
     "editMine": "Edit my answers",
     "pathHelp": "Times are based on your {hours} hours a week. Do the top course first.",
     "stepN": "Step {n}",
@@ -460,16 +547,33 @@
     "free": "FREE",
     "weeksOne": "{n} week",
     "weeksMany": "{n} weeks",
-    "device": { "phone": "Works on a phone", "computer": "Needs a computer" },
+    "device": {
+      "phone": "Works on a phone",
+      "computer": "Needs a computer"
+    },
     "certificate": "Certificate",
-    "recognition": { "government": "Government recognised", "industry": "Known to employers", "university": "University", "completion": "Proof of completion" },
+    "recognition": {
+      "government": "Government recognised",
+      "industry": "Known to employers",
+      "university": "University",
+      "completion": "Proof of completion"
+    },
     "costNote": "About the cost",
     "after": "Do this after",
     "whyPaid": "Why this paid course?",
     "freeOption": "Free option:",
-    "noCourses": { "title": "No courses needed", "body": "You have the skills this job needs. Start applying!" },
-    "noRoles": { "title": "No job matched yet", "body": "We couldn't match a job to your answers yet. Check your studies or English answer — or come back after finishing Class 12." },
-    "incomplete": { "title": "A few questions are left", "body": "Answer the remaining questions to see your roadmap." },
+    "noCourses": {
+      "title": "No courses needed",
+      "body": "You have the skills this job needs. Start applying!"
+    },
+    "noRoles": {
+      "title": "No job matched yet",
+      "body": "We couldn't match a job to your answers yet. Check your studies or English answer — or come back after finishing Class 12."
+    },
+    "incomplete": {
+      "title": "A few questions are left",
+      "body": "Answer the remaining questions to see your roadmap."
+    },
     "editAnswers": "Change answers",
     "trackTitle": "Started a course?",
     "trackBody": "Note your progress on each course. It is saved only on this phone.",
@@ -483,11 +587,22 @@
     "title": "Your courses",
     "summary": "{done} of {total} courses finished.",
     "statusLabel": "Status of this course",
-    "status": { "not_started": "Not started", "in_progress": "In progress", "finished": "Finished", "stopped": "Stopped" },
+    "status": {
+      "not_started": "Not started",
+      "in_progress": "In progress",
+      "finished": "Finished",
+      "stopped": "Stopped"
+    },
     "stoppedBecause": "Stopped because: {reason}",
     "whyStop": "Why did you stop this course?",
     "whyStopRequired": "Please tell us why you stopped.",
-    "reason": { "too_hard": "Too hard", "no_time": "No time", "no_device": "No phone/computer", "lost_interest": "Lost interest", "got_job": "Got a job!" },
+    "reason": {
+      "too_hard": "Too hard",
+      "no_time": "No time",
+      "no_device": "No phone/computer",
+      "lost_interest": "Lost interest",
+      "got_job": "Got a job!"
+    },
     "checkin": {
       "legend": "This week: how is this course going?",
       "last": "Last update: {date}",
@@ -506,10 +621,22 @@
       "saved": "Certificate link saved.",
       "have": "Certificate:"
     },
-    "allDone": { "title": "Great work! All courses finished.", "body": "Now tell us — how is the job search going?" },
+    "allDone": {
+      "title": "Great work! All courses finished.",
+      "body": "Now tell us — how is the job search going?"
+    },
     "outcomeCta": "Tell us about your job search",
     "gotJobAlready": "Got an interview or a job? Please tell us.",
-    "empty": { "title": "No courses in your path", "body": "You already have the skills needed. Try choosing another job on your roadmap." }
+    "empty": {
+      "title": "No courses in your path",
+      "body": "You already have the skills needed. Try choosing another job on your roadmap."
+    },
+    "noPlans": {
+      "title": "No plans yet",
+      "body": "Make a plan first — then you can note your progress on each course here."
+    },
+    "shared": "A course that is in more than one plan shows in each of them; its progress is the same everywhere.",
+    "openPlan": "Open this plan"
   },
   "outcome": {
     "eyebrow": "Job search",
@@ -527,7 +654,11 @@
     "salaryHint": "You can leave this empty. It is only kept on this phone.",
     "salaryBad": "Write the salary in numbers only, like 12000 — or leave it empty.",
     "submit": "Send",
-    "thanks": { "title": "Thank you!", "body": "Your answer is saved on this phone. Keep going — you're on the right path.", "job": "Congratulations! Your answer is saved on this phone." }
+    "thanks": {
+      "title": "Thank you!",
+      "body": "Your answer is saved on this phone. Keep going — you're on the right path.",
+      "job": "Congratulations! Your answer is saved on this phone."
+    }
   },
   "notFound": {
     "title": "Page not found",
@@ -587,7 +718,10 @@
     "title": "Your information — in plain words",
     "lead": "Please read this before creating your account. There's no sign-in: your account is saved only on this phone.",
     "leadReadOnly": "How CourseDigi looks after your information.",
-    "what": { "title": "What is saved", "body": "Your year of birth, your answers (studies, skills, city and so on), the job you choose, how far you've got in each course, and your job-search answers. We never ask for your name, phone number, email, address or Aadhaar." },
+    "what": {
+      "title": "What is saved",
+      "body": "Your year of birth, your answers (studies, skills, city and so on), the job you choose, how far you've got in each course, and your job-search answers. We never ask for your name, phone number, email, address or Aadhaar."
+    },
     "where": {
       "title": "Where it is saved",
       "body": "Only on this phone, in this browser. We (CourseDigi) do not keep a copy."
@@ -600,8 +734,14 @@
       "title": "What is sent over the internet",
       "body": "Nothing. Right now your recommendations are worked out on this phone."
     },
-    "who": { "title": "Who can see it", "body": "Anyone who uses this phone and this browser. If you share a phone, it's better to use your own." },
-    "delete": { "title": "How to delete it", "body": "Open \"My data\" from the menu and press Delete. Clearing the browser's data also deletes it." },
+    "who": {
+      "title": "Who can see it",
+      "body": "Anyone who uses this phone and this browser. If you share a phone, it's better to use your own."
+    },
+    "delete": {
+      "title": "How to delete it",
+      "body": "Open \"My data\" from the menu and press Delete. Clearing the browser's data also deletes it."
+    },
     "lost": {
       "title": "When it is lost",
       "body": "If the browser's data is cleared, or you change phones, your data is gone. It can't be brought back on another phone, because there is no copy anywhere else."
@@ -637,7 +777,9 @@
       "mustTick": "Tick the box above to continue.",
       "confirm": "Delete for good",
       "done": "All your data has been deleted from this phone."
-    }
+    },
+    "plans": "Saved plans",
+    "noJobPlan": "You haven't made a job plan yet."
   },
   "cost": {
     "total": "₹{amount} total",
@@ -658,5 +800,176 @@
     "estimate": "This is our estimate — check the current price on the website before paying.",
     "aid": "Free with financial aid — apply first.",
     "audit": "You can also watch for free without a certificate."
+  },
+  "want": {
+    "newEyebrow": "New plan",
+    "title": "What do you want?",
+    "help": "You can make the other kind of plan later too.",
+    "opt": {
+      "job": "Get a job",
+      "skill": "Learn a skill"
+    },
+    "desc": {
+      "job": "We'll suggest jobs that suit you and the courses to get there.",
+      "skill": "Pick one skill, like Excel or spoken English, and get a short learning path."
+    }
+  },
+  "switch": {
+    "job": "Looking for a job instead?",
+    "openJob": "Open my job plan",
+    "makeJob": "Make a job plan",
+    "skill": "Just want to learn one skill?",
+    "pickSkill": "Pick a skill"
+  },
+  "skills": {
+    "eyebrow": "Learn a skill",
+    "title": "Which skill do you want to learn?",
+    "lead": "Pick one skill. We'll make a short learning path for you — free courses first.",
+    "loading": "Loading the skills…",
+    "search": "Search skills",
+    "searchHint": "Type in Hindi or English, like Excel or अंग्रेज़ी",
+    "found": "{n} skills found",
+    "onlyArea": "Showing skills for {area}.",
+    "showAll": "Show all skills",
+    "counts": "{n} courses · {free} free",
+    "hindi": "Hindi",
+    "none": {
+      "title": "No skill matches “{q}”",
+      "body": "Try a shorter word, or clear the search to see every skill."
+    },
+    "clear": "Clear the search",
+    "pickAnother": "Pick a skill",
+    "fromField": "Make a learning path for one skill"
+  },
+  "skillStart": {
+    "gate": {
+      "title": "First, your year of birth",
+      "body": "Before we make your learning path, we need your year of birth. It takes a minute, and then you'll come straight back to this skill."
+    },
+    "prefilled": "We filled this in from your job answers — change it if you like.",
+    "timeTitle": "Time and money",
+    "timeHelp": "Less time or ₹0 is fine — the path will just use free courses and take more weeks.",
+    "for": "Learning path: {skill}",
+    "seePath": "Show my learning path",
+    "existing": "You already have a plan for this skill.",
+    "openExisting": "Open it"
+  },
+  "skillQ": {
+    "level": {
+      "title": "How much do you already know about {skill}?",
+      "help": "Be honest — we'll start at the right place.",
+      "short": "What you know",
+      "opt": {
+        "none": "Never tried",
+        "some": "A little",
+        "confident": "Fairly confident"
+      },
+      "desc": {
+        "none": "I'm starting from zero.",
+        "some": "I've tried it, but I'm not sure of myself.",
+        "confident": "I use it, and want to get better."
+      }
+    },
+    "goal": {
+      "title": "How far do you want to go?",
+      "help": "A bigger goal means more courses.",
+      "short": "Goal",
+      "opt": {
+        "basics": "Just the basics",
+        "confident": "Confident for daily use",
+        "certificate": "Get a certificate"
+      },
+      "desc": {
+        "basics": "Enough to get started.",
+        "confident": "Use it easily at home or at work.",
+        "certificate": "A certificate you can show an employer."
+      }
+    },
+    "language": {
+      "title": "Which language do you want to learn in?",
+      "help": "We'll pick courses in that language where we can.",
+      "short": "Language",
+      "opt": {
+        "hi": "Hindi",
+        "en": "English",
+        "any": "Either is fine"
+      }
+    }
+  },
+  "skillPath": {
+    "eyebrow": "Your learning path",
+    "title": "Learn {skill}",
+    "summary": "{n} courses — about {weeks} weeks at {hours} hours a week.",
+    "summaryOne": "1 course — about {weeks} weeks at {hours} hours a week.",
+    "loading": "Preparing your learning path…",
+    "incomplete": "Answer the remaining questions to see your learning path.",
+    "unknown": {
+      "title": "We don't have this skill",
+      "body": "It may have been removed from our list. Pick a skill from the list."
+    },
+    "prereqsTitle": "Added first because you need it:",
+    "noCourses": {
+      "title": "No courses fit your answers yet",
+      "body": "Try a different goal, budget or device."
+    },
+    "changeGoal": "Change my goal",
+    "notReached": "This path may not take you all the way to your goal: we couldn't find every course within your budget and device. You can change your answers any time.",
+    "trackBody": "Note your progress on each course. It is saved only on this phone, and counts in all your plans.",
+    "tabsLabel": "Parts of your learning path",
+    "tab": {
+      "about": "About this skill"
+    },
+    "aboutTitle": "About {skill}",
+    "canDo": "What you'll be able to do",
+    "canDoNone": "We'll add this soon.",
+    "usedTitle": "Where this skill is used",
+    "usedHelp": "People use this skill in jobs like these. See recent job posts:",
+    "usedNone": "This skill is used in work in {area}.",
+    "noPromise": "A course helps, but no course can promise a job.",
+    "openJobPlan": "Open my job plan",
+    "makeJobPlan": "Make a job plan",
+    "depth": {
+      "basic": "Basic",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    }
+  },
+  "plans": {
+    "eyebrow": "My plans",
+    "title": "Your plans",
+    "lead": "Each plan is a path of courses. A course you finish counts in every plan that has it.",
+    "new": "+ New plan",
+    "empty": {
+      "title": "No plans yet",
+      "body": "Make a plan for a job, or for one skill you want to learn."
+    },
+    "notFound": {
+      "title": "We couldn't find this plan",
+      "body": "It may have been deleted. Your other plans are on the My plans page."
+    },
+    "defaultJob": "My job plan",
+    "defaultSkill": "Learn {skill}",
+    "kind": {
+      "job": "Job plan",
+      "skill": "Skill plan"
+    },
+    "current": "Opened last",
+    "aimJob": "For the job: {role}",
+    "aimSkill": "Skill: {skill}",
+    "incomplete": "A few questions are left.",
+    "noCourses": "No courses needed in this plan.",
+    "courses": "Courses: {n}",
+    "done": "Courses finished: {done} of {total} ({pct}%)",
+    "made": "Made on {date}",
+    "open": "Open",
+    "rename": "Rename",
+    "delete": "Delete",
+    "nameLabel": "Name of this plan",
+    "nameHint": "Leave it empty to use the automatic name.",
+    "renamed": "The name is saved.",
+    "deleteQ": "Delete “{name}”?",
+    "deleteKeeps": "Your course progress stays saved.",
+    "deleteYes": "Yes, delete this plan",
+    "deleted": "“{name}” was deleted."
   }
 }

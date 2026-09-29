@@ -2,6 +2,7 @@ import { useI18n } from '../i18n';
 import { PageTitle } from '../components/PageTitle';
 import { PillLink } from '../components/PillButton';
 import { Eyebrow } from '../components/Bits';
+import { SkillSwitch } from '../components/FlowSwitch';
 
 /** First question: job-seeker or not. "No" needs no profile. */
 export default function Entry() {
@@ -15,6 +16,7 @@ export default function Entry() {
         <PillLink to="/birth-year" arrow block>{t('entry.yes')}</PillLink>
         <PillLink to="/education" variant="light" block>{t('entry.no')}</PillLink>
       </div>
+      <SkillSwitch />
     </section>
   );
 }

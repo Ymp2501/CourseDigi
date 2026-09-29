@@ -482,3 +482,10 @@ Goal: fill `cost_inr`, `total_hours`, `languages`, `device` for the 98 curated r
 | 79 | firecrawl_search | Indian Red Cross Society first aid training course fee duration site:indianredcross.org | 2026-09-24 | ok |
 | 80 | firecrawl_search | Wadhwani Foundation "21st Century Employability Skills" course duration hours languages Hindi | 2026-09-24 | ok - no official hours/languages |
 | 81 | firecrawl_scrape | https://www.indianredcross.org/ircs/program/firstaid/ (query) | 2026-09-24 | ok - no fee shown |
+
+## 2026-09-29 data-quality changes (life-skill / "Learn a skill" data pass)
+
+- Removed `web_mslearn_intro_office_home_business_2024` (0.35 h): the Microsoft Learn page (re-read 2026-09-29)
+  is a product overview of Office Home & Business 2024 (what's included, when to buy it vs Microsoft 365), not
+  a course that teaches Word/Excel/PowerPoint, so it was wrongly tagged `ms_word`/`excel_basic`/`ms_powerpoint`.
+- Every record now carries `skill_depth` (see CONTRACT.md §3).

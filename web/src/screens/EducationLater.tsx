@@ -2,6 +2,7 @@ import { useI18n } from '../i18n';
 import { PageTitle } from '../components/PageTitle';
 import { PillLink } from '../components/PillButton';
 import { ArrowUpRight } from '../components/Icons';
+import { SkillSwitch } from '../components/FlowSwitch';
 
 const LINKS = [
   ['swayam', 'https://swayam.gov.in/'],
@@ -32,6 +33,7 @@ export default function EducationLater() {
           </li>
         ))}
       </ul>
+      <SkillSwitch />
       <p>{t('education.changedMind')}</p>
       <PillLink to="/birth-year" variant="light" arrow>{t('education.startAnyway')}</PillLink>
     </section>

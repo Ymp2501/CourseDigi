@@ -3,7 +3,7 @@ import { useI18n } from '../i18n';
 import { useSession } from '../store/session';
 import { useFlash } from '../store/flash';
 import { useAsync } from '../lib/useAsync';
-import { navigate } from '../lib/router';
+import { Link, navigate } from '../lib/router';
 import * as api from '../api';
 import type { Bilingual, LocalData } from '../api';
 import { ProfileGate } from '../components/ProfileGate';
@@ -103,13 +103,19 @@ function SettingsView() {
         <dl className="summary">
           <div className="summary__row"><dt>{t('settings.yob')}</dt><dd>{profile.yearOfBirth}</dd></div>
           <div className="summary__row"><dt>{t('settings.created')}</dt><dd>{date(profile.createdAt)}</dd></div>
-          <div className="summary__row"><dt>{t('settings.role')}</dt><dd>{roleName(profile.selectedRoleId)}</dd></div>
+          <div className="summary__row"><dt>{t('settings.role')}</dt><dd>{roleName(session.jobPlan?.selectedRoleId)}</dd></div>
+          <div className="summary__row">
+            <dt>{t('settings.plans')}</dt>
+            <dd><span>{num(profile.plans.length)}</span><Link className="summary__edit" to="/plans">{t('menu.plans')}</Link></dd>
+          </div>
         </dl>
       </section>
 
       <section aria-labelledby="s-answers">
         <h2 id="s-answers">{t('settings.answers')}</h2>
-        <AnswerSummary answers={profile.answers} returnTo="settings" />
+        {session.jobPlan
+          ? <AnswerSummary answers={session.jobPlan.answers} returnTo="settings" />
+          : <p className="muted">{t('settings.noJobPlan')}</p>}
       </section>
 
       <section aria-labelledby="s-progress">

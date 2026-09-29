@@ -2,11 +2,11 @@ import { useState, type FormEvent } from 'react';
 import { useI18n } from '../i18n';
 import { useSession } from '../store/session';
 import { useAsync } from '../lib/useAsync';
-import { navigate } from '../lib/router';
+import { Link, navigate } from '../lib/router';
+import { usePlanPaths, usePlanTitle, type PlanPath } from '../lib/plans';
 import { isHttpUrl } from '../lib/validate';
 import * as api from '../api';
 import type { CheckinAnswer, CourseProgress, CourseStatus, ProgressData, RoadmapStep, StopReason } from '../api';
-import { firstUnanswered } from '../config/questions';
 import { ProfileGate } from '../components/ProfileGate';
 import { PageHero } from '../components/PageHero';
 import { Pill, PillLink } from '../components/PillButton';
@@ -15,6 +15,7 @@ import { ChoiceGroup, FieldError, TextField } from '../components/Form';
 import { CourseChips, CourseMore } from '../components/CourseMeta';
 import { Skeleton } from '../components/Skeleton';
 import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
+import { ArrowRight } from '../components/Icons';
 
 const STATUSES: CourseStatus[] = ['not_started', 'in_progress', 'finished', 'stopped'];
 const STOP_REASONS: StopReason[] = ['too_hard', 'no_time', 'no_device', 'lost_interest', 'got_job'];
@@ -31,42 +32,45 @@ export default function ProgressScreen() {
 function ProgressView() {
   const { t } = useI18n();
   const session = useSession();
-  const missing = firstUnanswered(session.answers);
-  const data = useAsync(
-    () => (missing ? Promise.resolve(null) : Promise.all([api.getRoadmap(session.answers, session.selectedRoleId), api.getProgress()])),
-    [!!missing],
-  );
-  if (missing)
+  const titleOf = usePlanTitle();
+  const paths = usePlanPaths(session.plans);
+  const prog = useAsync(() => api.getProgress(), []);
+
+  if (!session.plans.length)
     return (
       <div className="shell narrow page">
-        <StateView kind="empty" title={t('roadmap.incomplete.title')} body={t('roadmap.incomplete.body')} showHome={false} actions={<PillLink to={`/onboarding/${missing.id}`} arrow>{t('common.continue')}</PillLink>} />
+        <StateView kind="empty" title={t('progress.noPlans.title')} body={t('progress.noPlans.body')} showHome={false} actions={<PillLink to="/onboarding/want" arrow>{t('common.continue')}</PillLink>} />
       </div>
     );
-  if (data.status === 'error') return <div className="shell narrow page"><ErrorState error={data.error} onRetry={data.retry} /></div>;
-  if (!data.data) return <div className="shell narrow page"><Skeleton label={t('state.loading.title')} kind="steps" /></div>;
+  if (prog.status === 'error' && !prog.data) return <div className="shell narrow page"><ErrorState error={prog.error} onRetry={prog.retry} /></div>;
+  if (!paths.data || !prog.data) return <div className="shell narrow page"><Skeleton label={t('state.loading.title')} kind="steps" /></div>;
 
-  const [roadmap, progress] = data.data;
-  const steps = roadmap.steps;
-  if (!steps.length)
+  const progress = prog.data;
+  // Every course once, whichever plans it is in (progress is shared by all plans).
+  const unique = new Set(paths.data.flatMap((p) => p.steps.map((s) => s.course.id)));
+  if (!unique.size && paths.data.every((p) => p.status !== 'error'))
     return (
       <div className="shell narrow page">
-        <StateView kind="empty" title={t('progress.empty.title')} body={t('progress.empty.body')} actions={<PillLink to="/roadmap" arrow>{t('menu.roadmap')}</PillLink>} />
+        <StateView kind="empty" title={t('progress.empty.title')} body={t('progress.empty.body')} actions={<PillLink to="/plans" arrow>{t('menu.plans')}</PillLink>} />
       </div>
     );
 
   const byId = new Map(progress.courses.map((c) => [c.courseId, c]));
-  const finished = steps.filter((s) => byId.get(s.course.id)?.status === 'finished').length;
-  const update = (p: ProgressData) => data.setData([roadmap, p]);
+  const finished = [...unique].filter((id) => byId.get(id)?.status === 'finished').length;
+  const update = (p: ProgressData) => prog.setData(p);
+  const recent = (x: PlanPath) => x.plan.id === session.profile?.lastPlanId ? 0 : 1;
+  const groups = [...paths.data].sort((a, b) => recent(a) - recent(b));
 
   return (
     <>
-    <PageHero narrow eyebrow={t('progress.eyebrow')} title={t('progress.title')} lead={t('progress.summary', { done: finished, total: steps.length })} />
+    <PageHero narrow eyebrow={t('progress.eyebrow')} title={t('progress.title')} lead={t('progress.summary', { done: finished, total: unique.size })} />
     <section className="shell narrow page">
       <div className="progress__bar" aria-hidden="true">
-        <span style={{ width: `${(finished / steps.length) * 100}%` }} />
+        <span style={{ width: `${unique.size ? (finished / unique.size) * 100 : 0}%` }} />
       </div>
+      {paths.data.length > 1 && <p className="muted pgroup__help">{t('progress.shared')}</p>}
 
-      {finished === steps.length && (
+      {unique.size > 0 && finished === unique.size && (
         <div className="card card--accent stack">
           <h2 className="h3">{t('progress.allDone.title')}</h2>
           <p>{t('progress.allDone.body')}</p>
@@ -74,11 +78,35 @@ function ProgressView() {
         </div>
       )}
 
-      <ol className="plain-list stack">
-        {steps.map((s, i) => (
-          <CourseProgressCard key={s.course.id} n={i + 1} step={s} progress={byId.get(s.course.id) ?? { courseId: s.course.id, status: 'not_started' }} onUpdate={update} />
-        ))}
-      </ol>
+      {groups.map((g) => {
+        const gid = `pg-${g.plan.id}`;
+        const open = `/plans/${encodeURIComponent(g.plan.id)}`;
+        return (
+          <section key={g.plan.id} className="pgroup" aria-labelledby={gid}>
+            <h2 id={gid} className="pgroup__title">{titleOf(g.plan)}</h2>
+            <p className="pgroup__meta">
+              <span className="muted">{t(`plans.kind.${g.plan.kind}`)}</span>{' '}
+              <Link className="text-link" to={open}>{t('progress.openPlan')} <ArrowRight /></Link>
+            </p>
+            {g.status === 'incomplete' ? (
+              <p className="muted">{t('plans.incomplete')}</p>
+            ) : g.status === 'error' ? (
+              <p>
+                <span className="danger-text">{t(errorMessageKey(g.error))}</span>{' '}
+                <button type="button" className="text-link" onClick={paths.retry}>{t('common.retry')}</button>
+              </p>
+            ) : !g.steps.length ? (
+              <p className="muted">{t('plans.noCourses')}</p>
+            ) : (
+              <ol className="plain-list stack">
+                {g.steps.map((s, i) => (
+                  <CourseProgressCard key={s.course.id} idPrefix={g.plan.id} n={i + 1} step={s} progress={byId.get(s.course.id) ?? { courseId: s.course.id, status: 'not_started' }} onUpdate={update} />
+                ))}
+              </ol>
+            )}
+          </section>
+        );
+      })}
 
       <div className="card card--soft stack">
         <p>{t('progress.gotJobAlready')}</p>
@@ -89,7 +117,7 @@ function ProgressView() {
   );
 }
 
-function CourseProgressCard({ n, step, progress, onUpdate }: { n: number; step: RoadmapStep; progress: CourseProgress; onUpdate(p: ProgressData): void }) {
+function CourseProgressCard({ idPrefix, n, step, progress, onUpdate }: { idPrefix: string; n: number; step: RoadmapStep; progress: CourseProgress; onUpdate(p: ProgressData): void }) {
   const { t, pick, date } = useI18n();
   const c = step.course;
   const [pendingStop, setPendingStop] = useState(false);
@@ -101,7 +129,7 @@ function CourseProgressCard({ n, step, progress, onUpdate }: { n: number; step: 
   const [fieldErr, setFieldErr] = useState<string>();
   const [busy, setBusy] = useState(false);
   const [saved, setSaved] = useState('');
-  const idp = `c-${c.id}`;
+  const idp = `c-${idPrefix}-${c.id}`; // a course can be in several plans on this page
 
   const run = async (fn: () => Promise<ProgressData>, doneMsg: string) => {
     setBusy(true);

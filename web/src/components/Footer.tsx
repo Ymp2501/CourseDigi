@@ -16,6 +16,7 @@ export function Footer({ full }: { full?: boolean }) {
         <div className="shell footer__slim">
           <ul className="footer__row">
             <li><Link to="/start">{t('menu.getStarted')}</Link></li>
+            <li><Link to="/skills">{t('menu.skills')}</Link></li>
             <li><Link to="/education">{t('footer.education')}</Link></li>
             <li><Link to="/fields">{t('menu.courses')}</Link></li>
             <li><Link to="/jobs">{t('menu.jobs')}</Link></li>
@@ -45,7 +46,8 @@ export function Footer({ full }: { full?: boolean }) {
             <p className="footer__head">{t('footer.colStart')}</p>
             <ul className="footer__links">
               <li><Link to="/start">{t('menu.getStarted')}</Link></li>
-              <li><Link to="/education">{t('footer.education')}</Link></li>
+              <li><Link to="/skills">{t('menu.skills')}</Link></li>
+            <li><Link to="/education">{t('footer.education')}</Link></li>
             </ul>
           </div>
           <div>

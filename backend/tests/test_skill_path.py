@@ -182,18 +182,18 @@ def test_excel_from_nothing_on_phone_free_only(sp_snap):
     r = skill_roadmap(sp_snap, "excel_basic", ans(goal="confident", language="hi"))
     assert set(r) == ROADMAP_KEYS and r["kind"] == "skill"
     # prerequisites first: smartphone (depth 2) then computer basics (depth 1), then Excel basic
-    assert ids(r) == ["phone_basics", "cb_pmgdisha", "ex_basic_hi_phone"]
-    assert depths(r) == ["basic", "basic", "basic"]
+    # the only intermediate phone course costs 800 > budget 0, so (like the job roadmap) a free computer course
+    # fills that step, with a note on where to find a computer
+    assert ids(r) == ["phone_basics", "cb_pmgdisha", "ex_basic_hi_phone", "ex_inter_pc_en"]
+    assert depths(r) == ["basic", "basic", "basic", "intermediate"]
     assert [p["en"] for p in r["prereqsAdded"]] == ["Using a smartphone", "Computer basics"]
-    # the only intermediate phone course costs 800 > budget 0; computer-only courses exist
-    assert r["goalReached"] is False
+    assert r["goalReached"] is True
     n = notes_en(r)
-    assert "₹800, but it is above your budget" in n
-    assert "need a computer" in n
+    assert "CSC centre" in n
     assert r["steps"][1]["after"] == [{"hi": "स्मार्टफ़ोन की बुनियाद", "en": "Smartphone basics"}]
     assert r["steps"][2]["after"] == [{"hi": "डिजिटल साक्षरता (PMGDISHA)", "en": "Digital literacy (PMGDISHA)"}]
     assert r["totalCostInr"] == 0 and r["weeklyHours"] == 7
-    assert r["totalWeeks"] == sum(s["weeks"] for s in r["steps"]) == 1 + 3 + 2
+    assert r["totalWeeks"] == sum(s["weeks"] for s in r["steps"])
     assert r["skill"] == {"id": "excel_basic", "label": {"hi": "एक्सेल", "en": "Excel"},
                           "group": {"id": "computer", "title": {"hi": "कंप्यूटर और ऑफ़िस", "en": "Computer & office"}}}
     assert len(r["canDo"]) == 2
@@ -300,8 +300,9 @@ def test_prerequisite_from_trade_chain(sp_snap):
 
 def test_device_filter(sp_snap):
     phone = skill_roadmap(sp_snap, "excel_basic", ans(level="confident", goal="confident"))
-    assert phone["steps"] == [] and phone["goalReached"] is False  # both advanced courses need a computer
-    assert "need a computer" in notes_en(phone)
+    # both advanced courses need a computer: phone learners still get one, with the CSC-centre note
+    assert ids(phone) == ["ex_adv_nptel"] and phone["goalReached"] is True
+    assert "CSC centre" in notes_en(phone)
     pc = skill_roadmap(sp_snap, "excel_basic", ans(level="confident", goal="confident", device="shared_computer"))
     assert ids(pc) == ["ex_adv_nptel"]
 

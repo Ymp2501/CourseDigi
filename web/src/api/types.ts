@@ -22,11 +22,37 @@ export interface Profile {
   /** true = under 18: nothing is saved beyond this tab. */
   isGuest: boolean;
   yearOfBirth: number;
-  answers: Answers;
-  selectedRoleId?: string;
+  /** Saved plans, oldest first. A v1 profile's answers + chosen job became plan #1. */
+  plans: Plan[];
+  /** The plan opened last (what #/roadmap opens). */
+  lastPlanId?: string;
   /** ISO date-time the profile was created on this device. */
   createdAt: string;
 }
+
+// ---------- Plans (several per profile) ----------
+
+interface PlanBase {
+  id: string;
+  /** The learner's own name for the plan; '' = automatic ("My job plan" / the skill's name). */
+  title: string;
+  createdAt: string;
+  updatedAt?: string;
+}
+export interface JobPlan extends PlanBase {
+  kind: 'job';
+  answers: Answers;
+  selectedRoleId?: string;
+}
+export interface SkillPlan extends PlanBase {
+  kind: 'skill';
+  skillId: string;
+  /** The skill's name when the plan was made (for the automatic title, in both languages). */
+  skillLabel?: Bilingual;
+  answers: SkillAnswers;
+}
+export type Plan = JobPlan | SkillPlan;
+export type PlanKind = Plan['kind'];
 
 // ---------- Onboarding answers ----------
 
@@ -65,6 +91,28 @@ export interface Answers {
   hours?: Hours;
   budget?: Budget;
   interests?: Interest[];
+}
+
+// ---------- "Learn a skill" answers ----------
+
+export type SkillLevel = 'none' | 'some' | 'confident';
+export type SkillGoal = 'basics' | 'confident' | 'certificate';
+export type SkillLanguage = 'hi' | 'en' | 'any';
+
+export interface SkillAnswers {
+  level?: SkillLevel;
+  goal?: SkillGoal;
+  device?: Device;
+  language?: SkillLanguage;
+  hours?: Hours;
+  budget?: Budget;
+}
+
+/** Body of POST /skill-roadmap/preview. level, goal and device are required (422 otherwise); the back end
+ *  defaults language "any", hours "5to10", budget "0" — the app always sends all six. */
+export interface SkillRoadmapRequest {
+  skillId: string;
+  answers: Required<Pick<SkillAnswers, 'level' | 'goal' | 'device'>> & Pick<SkillAnswers, 'language' | 'hours' | 'budget'>;
 }
 
 // ---------- Config & reference data ----------
@@ -169,6 +217,48 @@ export interface Roadmap {
   totalCostInr: number;
   weeklyHours: number;
   notes: Bilingual[];
+}
+
+// ---------- Skills: catalogue (GET /skills/catalog) and a path for one skill (POST /skill-roadmap/preview) ----------
+
+export interface SkillCatalogItem {
+  id: string;
+  label: Bilingual;
+  courseCount: number;
+  freeCount: number;
+  /** Courses available in Hindi. */
+  hindiCount: number;
+}
+export interface SkillGroup {
+  id: string;
+  title: Bilingual;
+  /** Most popular first. */
+  skills: SkillCatalogItem[];
+}
+export interface SkillCatalog {
+  groups: SkillGroup[];
+}
+
+export type SkillDepth = 'basic' | 'intermediate' | 'advanced';
+export interface SkillRoadmapStep extends RoadmapStep {
+  depth: SkillDepth;
+}
+export interface SkillRoadmap {
+  kind: 'skill';
+  skill: { id: string; label: Bilingual; group: { id: string; title: Bilingual } };
+  steps: SkillRoadmapStep[];
+  totalWeeks: number;
+  totalCostInr: number;
+  weeklyHours: number;
+  notes: Bilingual[];
+  /** "What you'll be able to do" at the end of the path. */
+  canDo: Bilingual[];
+  /** Courses put first because the skill needs them (e.g. computer basics before Excel). */
+  prereqsAdded: Bilingual[];
+  /** Jobs where people use this skill (links only — never a promise of a job). */
+  usedInRoles: Array<{ roleId: string; title: Bilingual }>;
+  /** false = no course we know takes the learner all the way to their goal. */
+  goalReached: boolean;
 }
 
 // ---------- Fields & their courses (GET /fields, GET /fields/{id}/courses) ----------

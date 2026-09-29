@@ -1,86 +1,181 @@
 # CourseDigi skill taxonomy — hand-maintained. Format: shared/CONTRACT.md §1.
+# group: one of skill_groups below ("Learn a skill" browsing); can_do: optional 2-4 bilingual outcomes
 # category: foundation | digital | language | domain | soft | trade ; level 1..3
 # keywords are matched case-insensitively on word boundaries (phrases allowed) against job ads
 # and course text — keep them specific and unique across skills (validate.py checks duplicates).
 # Run: python3 shared/validate.py
 
 version: 1
+skill_groups:
+  - id: "computer_office"
+    title: {en: "Computer and office work", hi: "कंप्यूटर और ऑफ़िस का काम"}
+  - id: "it_software"
+    title: {en: "Coding, data and IT support", hi: "कोडिंग, डेटा और आईटी सपोर्ट"}
+  - id: "communication_language"
+    title: {en: "Communication, English and soft skills", hi: "बातचीत, अंग्रेज़ी और व्यवहार कौशल"}
+  - id: "money_safety"
+    title: {en: "Money, accounts and staying safe online", hi: "पैसा, हिसाब-किताब और ऑनलाइन सुरक्षा"}
+  - id: "trades_repair"
+    title: {en: "Trades, repair and factory work", hi: "हुनर, मरम्मत और फ़ैक्टरी का काम"}
+  - id: "health_care"
+    title: {en: "Health, first aid and care work", hi: "सेहत, प्राथमिक उपचार और देखभाल"}
+  - id: "teaching_childcare"
+    title: {en: "Teaching and childcare", hi: "पढ़ाना और बच्चों की देखभाल"}
+  - id: "sales_business"
+    title: {en: "Sales, shop and your own business", hi: "बिक्री, दुकान और अपना कारोबार"}
+  - id: "creative_media"
+    title: {en: "Design, media, fashion and beauty", hi: "डिज़ाइन, मीडिया, फ़ैशन और ब्यूटी"}
+  - id: "farming_food"
+    title: {en: "Farming, food and hotels", hi: "खेती, खाना और होटल"}
+  - id: "logistics_security"
+    title: {en: "Delivery, warehouse and security", hi: "डिलीवरी, गोदाम और सुरक्षा"}
+  - id: "everyday_life"
+    title: {en: "Everyday life skills", hi: "रोज़मर्रा की ज़िंदगी के कौशल"}
+
 skills:
   - id: "computer_basics"
     name: {en: "Using a computer (mouse, keyboard, files)", hi: "कंप्यूटर चलाना (माउस, कीबोर्ड, फ़ाइलें)"}
     category: "foundation"
+    group: "computer_office"
     level: 1
     prerequisites: []
     onboarding: true
     keywords:
       en: ["computer knowledge", "basic computer", "computer literate", "computer operation", "knowledge of computers", "basic computer knowledge"]
       hi: ["कंप्यूटर ज्ञान", "बेसिक कंप्यूटर", "कंप्यूटर की जानकारी", "कंप्यूटर चलाना"]
+    can_do:
+      - {en: "Switch on a computer and use the mouse and keyboard", hi: "कंप्यूटर चालू करके माउस और कीबोर्ड चलाना"}
+      - {en: "Make folders and save, copy and find files", hi: "फ़ोल्डर बनाना और फ़ाइलें सेव, कॉपी करना और ढूँढना"}
+      - {en: "Print a document and use a pen drive", hi: "डॉक्यूमेंट प्रिंट करना और पेन ड्राइव इस्तेमाल करना"}
   - id: "smartphone_internet"
     name: {en: "Using a smartphone and apps (WhatsApp, search, forms)", hi: "स्मार्टफ़ोन और ऐप चलाना (व्हाट्सऐप, सर्च, फ़ॉर्म)"}
     category: "foundation"
+    group: "everyday_life"
     level: 1
     prerequisites: []
     onboarding: true
     keywords:
       en: ["smartphone", "android phone", "android mobile", "mobile apps", "whatsapp"]
       hi: ["स्मार्टफोन", "स्मार्टफ़ोन", "एंड्रॉइड फोन", "व्हाट्सएप"]
+    can_do:
+      - {en: "Install apps and change phone settings safely", hi: "ऐप इंस्टॉल करना और फ़ोन की सेटिंग सुरक्षित तरीके से बदलना"}
+      - {en: "Search the internet and fill an online form", hi: "इंटरनेट पर खोजना और ऑनलाइन फ़ॉर्म भरना"}
+      - {en: "Send photos, documents and voice notes on WhatsApp", hi: "व्हाट्सऐप पर फ़ोटो, डॉक्यूमेंट और वॉइस मैसेज भेजना"}
   - id: "internet_email"
     name: {en: "Internet and email", hi: "इंटरनेट और ईमेल"}
     category: "foundation"
+    group: "computer_office"
     level: 1
     prerequisites: ["computer_basics"]
     onboarding: true
     keywords:
       en: ["email", "e-mail", "gmail", "internet browsing", "internet surfing", "outlook"]
       hi: ["ईमेल", "ई-मेल", "इंटरनेट चलाना"]
+    can_do:
+      - {en: "Make an email ID and send a mail with an attachment", hi: "ईमेल आईडी बनाना और अटैचमेंट के साथ मेल भेजना"}
+      - {en: "Search websites and download forms", hi: "वेबसाइट पर खोजना और फ़ॉर्म डाउनलोड करना"}
+      - {en: "Spot and avoid fake links and spam", hi: "नकली लिंक और स्पैम पहचानकर बचना"}
   - id: "typing_english"
     name: {en: "English typing", hi: "अंग्रेज़ी टाइपिंग"}
     category: "digital"
+    group: "computer_office"
     level: 1
     prerequisites: ["computer_basics"]
     onboarding: true
     keywords:
       en: ["typing speed", "english typing", "typing skills", "fast typing", "wpm", "touch typing"]
       hi: ["अंग्रेजी टाइपिंग", "इंग्लिश टाइपिंग", "टाइपिंग स्पीड"]
+    can_do:
+      - {en: "Type in English without looking at the keys", hi: "बिना कीबोर्ड देखे अंग्रेज़ी में टाइप करना"}
+      - {en: "Reach 25-35 words per minute with few mistakes", hi: "कम ग़लतियों के साथ 25-35 शब्द प्रति मिनट की स्पीड"}
   - id: "typing_hindi"
     name: {en: "Hindi typing (Unicode / Kruti Dev)", hi: "हिंदी टाइपिंग (यूनिकोड / कृतिदेव)"}
     category: "digital"
+    group: "computer_office"
     level: 1
     prerequisites: ["computer_basics"]
     onboarding: true
     keywords:
       en: ["hindi typing", "krutidev", "kruti dev", "mangal font", "hindi unicode", "inscript"]
       hi: ["हिंदी टाइपिंग", "हिन्दी टाइपिंग", "कृतिदेव", "मंगल फॉन्ट"]
+    can_do:
+      - {en: "Type Hindi in Unicode (Inscript or phonetic)", hi: "यूनिकोड (इनस्क्रिप्ट या फ़ोनेटिक) में हिंदी टाइप करना"}
+      - {en: "Type a Hindi letter or application neatly", hi: "हिंदी में पत्र या आवेदन साफ़-सुथरा टाइप करना"}
   - id: "basic_maths"
     name: {en: "Basic maths (percent, profit-loss, measurement)", hi: "बुनियादी गणित (प्रतिशत, नफ़ा-नुकसान, नाप-तौल)"}
     category: "foundation"
+    group: "everyday_life"
     level: 1
     prerequisites: []
     onboarding: true
     keywords:
       en: ["numerical ability", "basic mathematics", "arithmetic", "numeracy", "basic calculation", "good with numbers"]
       hi: ["गणित", "हिसाब लगाना", "जोड़ घटाना"]
+    can_do:
+      - {en: "Work out percentages, discounts and profit-loss", hi: "प्रतिशत, छूट और नफ़ा-नुकसान निकालना"}
+      - {en: "Measure length, weight and volume and convert units", hi: "लंबाई, वज़न, मात्रा नापना और इकाई बदलना"}
+      - {en: "Check bills and change quickly", hi: "बिल और खुले पैसे जल्दी जाँचना"}
   - id: "digital_payments"
     name: {en: "UPI and digital payments", hi: "UPI और डिजिटल पेमेंट"}
     category: "foundation"
+    group: "money_safety"
     level: 1
     prerequisites: ["smartphone_internet"]
     onboarding: true
     keywords:
       en: ["upi", "digital payments", "paytm", "phonepe", "google pay", "online payment", "bhim"]
       hi: ["यूपीआई", "डिजिटल पेमेंट", "ऑनलाइन पेमेंट", "फोनपे"]
+    can_do:
+      - {en: "Pay and receive money with UPI and QR codes", hi: "UPI और QR कोड से पैसे भेजना और लेना"}
+      - {en: "Check your bank balance and payment history", hi: "बैंक बैलेंस और पेमेंट हिस्ट्री देखना"}
+      - {en: "Keep your UPI PIN safe and know what to do if a payment fails", hi: "UPI पिन सुरक्षित रखना और पेमेंट फँसने पर क्या करें, जानना"}
   - id: "cyber_safety"
     name: {en: "Staying safe online (fraud, passwords, phishing)", hi: "ऑनलाइन सुरक्षा (फ्रॉड, पासवर्ड, फ़िशिंग)"}
     category: "foundation"
+    group: "money_safety"
     level: 1
     prerequisites: ["smartphone_internet"]
     onboarding: false
     keywords:
       en: ["cyber safety", "phishing", "online fraud", "cyber hygiene", "cyber security awareness", "password security"]
       hi: ["साइबर सुरक्षा", "ऑनलाइन धोखाधड़ी", "साइबर फ्रॉड"]
+    can_do:
+      - {en: "Spot fake calls, messages and links", hi: "नकली कॉल, मैसेज और लिंक पहचानना"}
+      - {en: "Make strong passwords and never share OTPs", hi: "मज़बूत पासवर्ड बनाना और OTP कभी न बताना"}
+      - {en: "Report fraud on 1930 or cybercrime.gov.in", hi: "धोखाधड़ी की शिकायत 1930 या cybercrime.gov.in पर करना"}
+  - id: "personal_finance"
+    name: {en: "Managing your money (budget, savings, insurance, loans)", hi: "अपने पैसे सँभालना (बजट, बचत, बीमा, लोन)"}
+    category: "foundation"
+    group: "money_safety"
+    level: 1
+    prerequisites: ["basic_maths"]
+    onboarding: false
+    keywords:
+      en: ["financial literacy", "personal finance", "money management", "household budget", "financial planning basics"]
+      hi: ["वित्तीय साक्षरता", "पैसों का प्रबंधन", "घर का बजट"]
+    can_do:
+      - {en: "Make a monthly household budget", hi: "घर का महीने का बजट बनाना"}
+      - {en: "Choose a safe way to save (bank RD, post office, SIP)", hi: "बचत का सुरक्षित तरीका चुनना (बैंक RD, डाकघर, SIP)"}
+      - {en: "Understand insurance, loans, interest and EMIs", hi: "बीमा, लोन, ब्याज और EMI समझना"}
+      - {en: "Avoid money scams and chit-fund traps", hi: "पैसों के घोटालों और चिट-फ़ंड के जाल से बचना"}
+  - id: "government_eservices"
+    name: {en: "Using government services online (DigiLocker, Aadhaar, e-Shram, CSC)", hi: "सरकारी सेवाएँ ऑनलाइन इस्तेमाल करना (डिजिलॉकर, आधार, ई-श्रम, CSC)"}
+    category: "foundation"
+    group: "everyday_life"
+    level: 1
+    prerequisites: ["smartphone_internet"]
+    onboarding: false
+    keywords:
+      en: ["digilocker", "umang app", "e-shram", "e-governance services", "common service centre", "online government services"]
+      hi: ["डिजिलॉकर", "ई-श्रम", "उमंग ऐप", "जन सेवा केंद्र"]
+    can_do:
+      - {en: "Keep your documents in DigiLocker", hi: "अपने दस्तावेज़ डिजिलॉकर में रखना"}
+      - {en: "Download e-Aadhaar and update details online", hi: "ई-आधार डाउनलोड करना और जानकारी ऑनलाइन अपडेट करना"}
+      - {en: "Register on e-Shram and apply for schemes online or at a CSC", hi: "ई-श्रम पर रजिस्टर करना और योजनाओं के लिए ऑनलाइन या CSC पर आवेदन करना"}
   - id: "driving_two_wheeler"
     name: {en: "Riding a two-wheeler (with driving licence)", hi: "बाइक/स्कूटी चलाना (ड्राइविंग लाइसेंस के साथ)"}
     category: "foundation"
+    group: "logistics_security"
     level: 1
     prerequisites: []
     onboarding: true
@@ -90,6 +185,7 @@ skills:
   - id: "map_navigation"
     name: {en: "Finding addresses with Google Maps", hi: "गूगल मैप से पता ढूँढना"}
     category: "foundation"
+    group: "everyday_life"
     level: 1
     prerequisites: ["smartphone_internet"]
     onboarding: true
@@ -99,6 +195,7 @@ skills:
   - id: "ai_tools_basics"
     name: {en: "Using AI tools (ChatGPT, Gemini) for work", hi: "काम में AI टूल (ChatGPT, Gemini) इस्तेमाल करना"}
     category: "digital"
+    group: "computer_office"
     level: 1
     prerequisites: ["smartphone_internet"]
     onboarding: false
@@ -108,24 +205,34 @@ skills:
   - id: "english_basic"
     name: {en: "Basic English (read and understand simple English)", hi: "थोड़ी अंग्रेज़ी (आसान अंग्रेज़ी पढ़ना-समझना)"}
     category: "language"
+    group: "communication_language"
     level: 1
     prerequisites: []
     onboarding: true
     keywords:
       en: ["basic english", "english reading", "read english", "understand english", "elementary english"]
       hi: ["बेसिक इंग्लिश", "थोड़ी अंग्रेजी", "अंग्रेजी पढ़ना"]
+    can_do:
+      - {en: "Read and understand simple English signs, forms and messages", hi: "आसान अंग्रेज़ी बोर्ड, फ़ॉर्म और मैसेज पढ़कर समझना"}
+      - {en: "Write your name, address and short answers in English", hi: "अंग्रेज़ी में नाम, पता और छोटे जवाब लिखना"}
   - id: "spoken_english"
     name: {en: "Speaking English at work", hi: "काम पर अंग्रेज़ी बोलना"}
     category: "language"
+    group: "communication_language"
     level: 2
     prerequisites: ["english_basic"]
     onboarding: true
     keywords:
       en: ["spoken english", "english speaking", "communication in english", "good english", "conversational english", "english communication"]
       hi: ["अंग्रेजी बोलना", "इंग्लिश बोलना", "इंग्लिश स्पीकिंग"]
+    can_do:
+      - {en: "Introduce yourself in English", hi: "अंग्रेज़ी में अपना परिचय देना"}
+      - {en: "Greet and help a customer in simple English", hi: "आसान अंग्रेज़ी में ग्राहक का स्वागत और मदद करना"}
+      - {en: "Answer common interview questions in English", hi: "इंटरव्यू के आम सवालों के जवाब अंग्रेज़ी में देना"}
   - id: "english_fluent"
     name: {en: "Fluent English (international calls, neutral accent)", hi: "धाराप्रवाह अंग्रेज़ी (इंटरनेशनल कॉल, साफ़ उच्चारण)"}
     category: "language"
+    group: "communication_language"
     level: 3
     prerequisites: ["spoken_english"]
     onboarding: false
@@ -135,6 +242,7 @@ skills:
   - id: "english_writing"
     name: {en: "Writing English (emails, messages, reports)", hi: "अंग्रेज़ी में लिखना (ईमेल, मैसेज, रिपोर्ट)"}
     category: "language"
+    group: "communication_language"
     level: 2
     prerequisites: ["english_basic"]
     onboarding: true
@@ -144,6 +252,7 @@ skills:
   - id: "hindi_communication"
     name: {en: "Clear spoken and written Hindi", hi: "साफ़ हिंदी बोलना और लिखना"}
     category: "language"
+    group: "communication_language"
     level: 1
     prerequisites: []
     onboarding: true
@@ -153,24 +262,34 @@ skills:
   - id: "workplace_communication"
     name: {en: "Talking clearly and politely at work", hi: "काम पर साफ़ और विनम्र बातचीत"}
     category: "soft"
+    group: "communication_language"
     level: 1
     prerequisites: []
     onboarding: true
     keywords:
       en: ["communication skills", "good communication", "verbal communication", "interpersonal skills", "convincing skills"]
       hi: ["कम्युनिकेशन स्किल", "बातचीत का तरीका", "बात करने का तरीका"]
+    can_do:
+      - {en: "Listen carefully and explain things clearly", hi: "ध्यान से सुनना और बात साफ़ समझाना"}
+      - {en: "Talk politely with seniors, co-workers and customers", hi: "सीनियर, साथियों और ग्राहकों से विनम्रता से बात करना"}
   - id: "customer_handling"
     name: {en: "Talking to and helping customers", hi: "ग्राहकों से बात करना और मदद करना"}
     category: "soft"
+    group: "communication_language"
     level: 1
     prerequisites: ["workplace_communication"]
     onboarding: true
     keywords:
       en: ["customer handling", "customer service", "customer interaction", "customer query", "client handling", "customer satisfaction", "customer queries"]
       hi: ["ग्राहक सेवा", "ग्राहक से बात", "कस्टमर हैंडलिंग", "कस्टमर सर्विस"]
+    can_do:
+      - {en: "Greet customers and understand what they need", hi: "ग्राहक का स्वागत करना और उसकी ज़रूरत समझना"}
+      - {en: "Handle an angry customer calmly", hi: "नाराज़ ग्राहक को शांति से सँभालना"}
+      - {en: "Solve or pass on a complaint and follow up", hi: "शिकायत सुलझाना या आगे भेजना और फ़ॉलो-अप करना"}
   - id: "telephone_etiquette"
     name: {en: "Phone manners (greeting, hold, transfer, follow-up)", hi: "फ़ोन पर बात करने का सलीका"}
     category: "soft"
+    group: "communication_language"
     level: 1
     prerequisites: ["workplace_communication"]
     onboarding: false
@@ -180,6 +299,7 @@ skills:
   - id: "email_etiquette"
     name: {en: "Writing proper work emails", hi: "ऑफ़िस वाले ईमेल सही तरीके से लिखना"}
     category: "soft"
+    group: "communication_language"
     level: 2
     prerequisites: ["internet_email", "english_writing"]
     onboarding: false
@@ -189,6 +309,7 @@ skills:
   - id: "teamwork"
     name: {en: "Working in a team", hi: "टीम में मिलकर काम करना"}
     category: "soft"
+    group: "communication_language"
     level: 1
     prerequisites: []
     onboarding: false
@@ -198,6 +319,7 @@ skills:
   - id: "time_management"
     name: {en: "Time management and punctuality", hi: "समय का ध्यान और पाबंदी"}
     category: "soft"
+    group: "communication_language"
     level: 1
     prerequisites: []
     onboarding: false
@@ -207,24 +329,34 @@ skills:
   - id: "problem_solving"
     name: {en: "Problem solving", hi: "समस्या सुलझाना"}
     category: "soft"
+    group: "communication_language"
     level: 2
     prerequisites: []
     onboarding: false
     keywords:
       en: ["problem solving", "problem-solving", "troubleshooting mindset", "analytical thinking", "critical thinking", "decision making"]
       hi: ["समस्या सुलझाना", "समस्या का हल"]
+    can_do:
+      - {en: "Break a problem into small steps", hi: "समस्या को छोटे क़दमों में बाँटना"}
+      - {en: "Compare options and pick a sensible one", hi: "विकल्पों की तुलना करके सही चुनना"}
   - id: "interview_skills"
     name: {en: "Resume writing and interview preparation", hi: "बायोडाटा बनाना और इंटरव्यू की तैयारी"}
     category: "soft"
+    group: "communication_language"
     level: 1
     prerequisites: []
     onboarding: false
     keywords:
       en: ["resume writing", "cv writing", "interview preparation", "interview skills", "job readiness", "group discussion"]
       hi: ["बायोडाटा", "इंटरव्यू की तैयारी"]
+    can_do:
+      - {en: "Write a one-page resume", hi: "एक पेज का रिज़्यूमे लिखना"}
+      - {en: "Answer common interview questions with confidence", hi: "इंटरव्यू के आम सवालों के जवाब भरोसे से देना"}
+      - {en: "Search and apply for jobs online", hi: "ऑनलाइन नौकरी ढूँढना और अप्लाई करना"}
   - id: "grooming_etiquette"
     name: {en: "Grooming and professional behaviour", hi: "साफ़-सुथरा पहनावा और प्रोफ़ेशनल व्यवहार"}
     category: "soft"
+    group: "communication_language"
     level: 1
     prerequisites: []
     onboarding: false
@@ -234,6 +366,7 @@ skills:
   - id: "team_supervision"
     name: {en: "Supervising a small team", hi: "छोटी टीम को संभालना"}
     category: "soft"
+    group: "communication_language"
     level: 3
     prerequisites: ["teamwork", "workplace_communication"]
     onboarding: false
@@ -243,15 +376,21 @@ skills:
   - id: "ms_word"
     name: {en: "MS Word (letters, documents)", hi: "MS Word (पत्र, डॉक्यूमेंट बनाना)"}
     category: "digital"
+    group: "computer_office"
     level: 1
     prerequisites: ["computer_basics"]
     onboarding: true
     keywords:
       en: ["ms word", "microsoft word", "word processing", "ms office", "microsoft office", "libreoffice writer"]
       hi: ["एमएस वर्ड", "एमएस ऑफिस"]
+    can_do:
+      - {en: "Type and format a letter or application", hi: "पत्र या आवेदन टाइप करके फ़ॉर्मेट करना"}
+      - {en: "Make a simple resume with a table", hi: "टेबल के साथ सादा रिज़्यूमे बनाना"}
+      - {en: "Print and save documents as PDF", hi: "डॉक्यूमेंट प्रिंट करना और PDF में सेव करना"}
   - id: "ms_powerpoint"
     name: {en: "PowerPoint presentations", hi: "पावरपॉइंट प्रेजेंटेशन"}
     category: "digital"
+    group: "computer_office"
     level: 2
     prerequisites: ["computer_basics"]
     onboarding: false
@@ -261,15 +400,21 @@ skills:
   - id: "excel_basic"
     name: {en: "Basic Excel / spreadsheets", hi: "बेसिक एक्सेल / स्प्रेडशीट"}
     category: "digital"
+    group: "computer_office"
     level: 1
     prerequisites: ["computer_basics"]
     onboarding: true
     keywords:
       en: ["excel", "ms excel", "microsoft excel", "spreadsheet", "spreadsheets", "libreoffice calc"]
       hi: ["एक्सेल", "एक्सल"]
+    can_do:
+      - {en: "Make a budget sheet with totals", hi: "टोटल के साथ बजट शीट बनाना"}
+      - {en: "Use SUM and IF formulas", hi: "SUM और IF फ़ॉर्मूला इस्तेमाल करना"}
+      - {en: "Sort, filter and make a simple chart", hi: "सॉर्ट, फ़िल्टर करना और सादा चार्ट बनाना"}
   - id: "excel_advanced"
     name: {en: "Advanced Excel (VLOOKUP, pivot tables)", hi: "एडवांस एक्सेल (VLOOKUP, पिवट टेबल)"}
     category: "digital"
+    group: "computer_office"
     level: 2
     prerequisites: ["excel_basic"]
     onboarding: false
@@ -279,6 +424,7 @@ skills:
   - id: "google_workspace"
     name: {en: "Google Sheets, Docs and Forms", hi: "गूगल शीट, डॉक्स और फ़ॉर्म"}
     category: "digital"
+    group: "computer_office"
     level: 1
     prerequisites: ["internet_email"]
     onboarding: false
@@ -288,15 +434,20 @@ skills:
   - id: "data_entry"
     name: {en: "Fast and accurate data entry", hi: "तेज़ और सही डाटा एंट्री"}
     category: "digital"
+    group: "computer_office"
     level: 1
     prerequisites: ["typing_english"]
     onboarding: true
     keywords:
       en: ["data entry", "data punching", "form filling", "data feeding", "online data entry", "offline data entry"]
       hi: ["डाटा एंट्री", "डेटा एंट्री", "डाटा फीडिंग"]
+    can_do:
+      - {en: "Enter data from forms into a computer quickly and correctly", hi: "फ़ॉर्म का डेटा जल्दी और सही-सही कंप्यूटर में भरना"}
+      - {en: "Check your own entries for mistakes", hi: "अपनी एंट्री में ग़लतियाँ जाँचना"}
   - id: "records_management"
     name: {en: "Filing and record keeping (paper and digital)", hi: "फ़ाइलिंग और रिकॉर्ड रखना"}
     category: "digital"
+    group: "computer_office"
     level: 1
     prerequisites: ["computer_basics"]
     onboarding: false
@@ -306,6 +457,7 @@ skills:
   - id: "mis_reporting"
     name: {en: "MIS reports and daily reporting", hi: "MIS रिपोर्ट और रोज़ की रिपोर्टिंग"}
     category: "digital"
+    group: "computer_office"
     level: 2
     prerequisites: ["excel_advanced"]
     onboarding: false
@@ -315,33 +467,47 @@ skills:
   - id: "power_bi"
     name: {en: "Dashboards with Power BI / Tableau", hi: "Power BI / Tableau से डैशबोर्ड"}
     category: "digital"
+    group: "it_software"
     level: 3
     prerequisites: ["excel_advanced"]
     onboarding: false
     keywords:
       en: ["power bi", "powerbi", "tableau", "data visualization", "data visualisation", "looker studio"]
       hi: ["पावर बीआई"]
+    can_do:
+      - {en: "Load an Excel sheet into Power BI", hi: "Excel शीट को Power BI में लाना"}
+      - {en: "Build a dashboard with charts and filters", hi: "चार्ट और फ़िल्टर वाला डैशबोर्ड बनाना"}
   - id: "sql_basics"
     name: {en: "SQL database basics", hi: "SQL डेटाबेस की बुनियादी बातें"}
     category: "digital"
+    group: "it_software"
     level: 2
     prerequisites: ["computer_basics"]
     onboarding: false
     keywords:
       en: ["sql", "mysql", "postgresql", "database queries", "oracle sql", "sql server", "rdbms"]
       hi: ["एसक्यूएल"]
+    can_do:
+      - {en: "Write SELECT queries with WHERE and ORDER BY", hi: "WHERE और ORDER BY के साथ SELECT क्वेरी लिखना"}
+      - {en: "Join two tables and count or total data", hi: "दो टेबल जोड़ना और डेटा गिनना या जोड़ना"}
   - id: "data_analysis"
     name: {en: "Data analysis basics (cleaning, summarising)", hi: "डेटा एनालिसिस की शुरुआत (डेटा साफ़ करना, सार निकालना)"}
     category: "digital"
+    group: "it_software"
     level: 2
     prerequisites: ["excel_advanced", "basic_maths"]
     onboarding: false
     keywords:
       en: ["data analysis", "data analyst", "data cleaning", "data analytics", "pandas", "exploratory data analysis"]
       hi: ["डेटा एनालिसिस", "डाटा विश्लेषण"]
+    can_do:
+      - {en: "Clean a messy data sheet", hi: "गड़बड़ डेटा शीट साफ़ करना"}
+      - {en: "Summarise data with pivot tables and charts", hi: "पिवट टेबल और चार्ट से डेटा का सार निकालना"}
+      - {en: "Explain what the numbers show in a short report", hi: "छोटी रिपोर्ट में बताना कि आँकड़े क्या कहते हैं"}
   - id: "statistics_basics"
     name: {en: "Basic statistics", hi: "बेसिक सांख्यिकी (स्टैटिस्टिक्स)"}
     category: "digital"
+    group: "it_software"
     level: 2
     prerequisites: ["basic_maths"]
     onboarding: false
@@ -351,15 +517,20 @@ skills:
   - id: "python_basics"
     name: {en: "Python programming basics", hi: "Python प्रोग्रामिंग की शुरुआत"}
     category: "digital"
+    group: "it_software"
     level: 2
     prerequisites: ["computer_basics"]
     onboarding: false
     keywords:
       en: ["python", "python programming", "python developer", "python scripting", "core python"]
       hi: ["पायथन"]
+    can_do:
+      - {en: "Write small Python programs with loops and conditions", hi: "लूप और कंडीशन वाले छोटे Python प्रोग्राम लिखना"}
+      - {en: "Read and write files and lists of data", hi: "फ़ाइलें और डेटा की लिस्ट पढ़ना-लिखना"}
   - id: "java_basics"
     name: {en: "Java programming basics", hi: "Java प्रोग्रामिंग की शुरुआत"}
     category: "digital"
+    group: "it_software"
     level: 2
     prerequisites: ["computer_basics"]
     onboarding: false
@@ -369,15 +540,20 @@ skills:
   - id: "html_css"
     name: {en: "HTML and CSS (web pages)", hi: "HTML और CSS (वेब पेज बनाना)"}
     category: "digital"
+    group: "it_software"
     level: 2
     prerequisites: ["computer_basics"]
     onboarding: false
     keywords:
       en: ["html", "css", "html5", "css3", "bootstrap", "responsive design", "tailwind"]
       hi: ["एचटीएमएल"]
+    can_do:
+      - {en: "Build a simple web page with text, images and links", hi: "टेक्स्ट, फ़ोटो और लिंक वाला सादा वेब पेज बनाना"}
+      - {en: "Style a page with CSS so it works on a phone", hi: "CSS से पेज सजाना ताकि वह फ़ोन पर भी ठीक दिखे"}
   - id: "javascript_basics"
     name: {en: "JavaScript basics", hi: "JavaScript की शुरुआत"}
     category: "digital"
+    group: "it_software"
     level: 2
     prerequisites: ["html_css"]
     onboarding: false
@@ -387,6 +563,7 @@ skills:
   - id: "react_basics"
     name: {en: "React front-end basics", hi: "React फ़्रंट-एंड की शुरुआत"}
     category: "digital"
+    group: "it_software"
     level: 3
     prerequisites: ["javascript_basics"]
     onboarding: false
@@ -396,6 +573,7 @@ skills:
   - id: "php_wordpress"
     name: {en: "PHP and WordPress websites", hi: "PHP और WordPress वेबसाइट"}
     category: "digital"
+    group: "it_software"
     level: 2
     prerequisites: ["html_css"]
     onboarding: false
@@ -405,6 +583,7 @@ skills:
   - id: "git_basics"
     name: {en: "Git and GitHub basics", hi: "Git और GitHub की बुनियादी बातें"}
     category: "digital"
+    group: "it_software"
     level: 2
     prerequisites: ["computer_basics"]
     onboarding: false
@@ -414,15 +593,20 @@ skills:
   - id: "manual_testing"
     name: {en: "Manual software testing (test cases, bug reports)", hi: "मैनुअल सॉफ़्टवेयर टेस्टिंग (टेस्ट केस, बग रिपोर्ट)"}
     category: "digital"
+    group: "it_software"
     level: 2
     prerequisites: ["computer_basics"]
     onboarding: false
     keywords:
       en: ["manual testing", "test cases", "test case", "bug reporting", "stlc", "functional testing", "regression testing", "sdlc", "black box testing"]
       hi: ["मैनुअल टेस्टिंग", "सॉफ्टवेयर टेस्टिंग"]
+    can_do:
+      - {en: "Write test cases from a requirement", hi: "ज़रूरत (रिक्वायरमेंट) से टेस्ट केस लिखना"}
+      - {en: "Find and report a bug clearly", hi: "बग ढूँढकर साफ़ रिपोर्ट करना"}
   - id: "bug_tracking"
     name: {en: "Bug tracking tools (Jira)", hi: "बग ट्रैकिंग टूल (Jira)"}
     category: "digital"
+    group: "it_software"
     level: 2
     prerequisites: ["manual_testing"]
     onboarding: false
@@ -432,6 +616,7 @@ skills:
   - id: "automation_testing"
     name: {en: "Test automation (Selenium)", hi: "टेस्ट ऑटोमेशन (Selenium)"}
     category: "digital"
+    group: "it_software"
     level: 3
     prerequisites: ["manual_testing", "java_basics"]
     onboarding: false
@@ -441,6 +626,7 @@ skills:
   - id: "api_testing"
     name: {en: "API testing (Postman)", hi: "API टेस्टिंग (Postman)"}
     category: "digital"
+    group: "it_software"
     level: 3
     prerequisites: ["manual_testing"]
     onboarding: false
@@ -450,24 +636,33 @@ skills:
   - id: "hardware_basics"
     name: {en: "Computer hardware (parts, assembling, printers)", hi: "कंप्यूटर हार्डवेयर (पुर्ज़े, असेंबल करना, प्रिंटर)"}
     category: "digital"
+    group: "it_software"
     level: 1
     prerequisites: ["computer_basics"]
     onboarding: true
     keywords:
       en: ["computer hardware", "hardware troubleshooting", "desktop assembly", "assembling computers", "printer installation", "hardware maintenance", "laptop repair"]
       hi: ["हार्डवेयर", "कंप्यूटर रिपेयर", "कंप्यूटर हार्डवेयर"]
+    can_do:
+      - {en: "Name computer parts and what they do", hi: "कंप्यूटर के पुर्ज़े और उनका काम बताना"}
+      - {en: "Assemble a desktop and connect a printer", hi: "डेस्कटॉप जोड़ना और प्रिंटर लगाना"}
   - id: "it_troubleshooting"
     name: {en: "IT troubleshooting (Windows, software installation)", hi: "IT समस्या सुलझाना (Windows, सॉफ़्टवेयर इंस्टॉल)"}
     category: "digital"
+    group: "it_software"
     level: 2
     prerequisites: ["hardware_basics"]
     onboarding: false
     keywords:
       en: ["desktop support", "os installation", "windows installation", "software installation", "technical support", "l1 support", "computer troubleshooting", "system troubleshooting", "windows 10", "windows 11"]
       hi: ["विंडोज इंस्टॉल", "सॉफ्टवेयर इंस्टॉल"]
+    can_do:
+      - {en: "Install Windows and common software", hi: "Windows और आम सॉफ़्टवेयर इंस्टॉल करना"}
+      - {en: "Fix common problems like no internet or a slow PC", hi: "इंटरनेट न चलना, धीमा PC जैसी आम समस्याएँ ठीक करना"}
   - id: "networking_basics"
     name: {en: "Computer networking basics (LAN, IP, router)", hi: "नेटवर्किंग की बुनियादी बातें (LAN, IP, राउटर)"}
     category: "digital"
+    group: "it_software"
     level: 2
     prerequisites: ["computer_basics"]
     onboarding: false
@@ -477,6 +672,7 @@ skills:
   - id: "linux_basics"
     name: {en: "Linux basics", hi: "Linux की बुनियादी बातें"}
     category: "digital"
+    group: "it_software"
     level: 2
     prerequisites: ["computer_basics"]
     onboarding: false
@@ -486,6 +682,7 @@ skills:
   - id: "cloud_basics"
     name: {en: "Cloud basics (AWS / Azure)", hi: "क्लाउड की शुरुआत (AWS / Azure)"}
     category: "digital"
+    group: "it_software"
     level: 3
     prerequisites: ["networking_basics"]
     onboarding: false
@@ -495,24 +692,34 @@ skills:
   - id: "tally_prime"
     name: {en: "Tally Prime (vouchers, ledgers, reports)", hi: "टैली प्राइम (वाउचर, लेजर, रिपोर्ट)"}
     category: "digital"
+    group: "money_safety"
     level: 2
     prerequisites: ["accounting_basics", "computer_basics"]
     onboarding: true
     keywords:
       en: ["tally", "tally prime", "tallyprime", "tally erp", "tally erp 9", "busy accounting", "marg erp"]
       hi: ["टैली", "टैली प्राइम"]
+    can_do:
+      - {en: "Create a company and ledgers in Tally", hi: "Tally में कंपनी और लेजर बनाना"}
+      - {en: "Enter sales, purchase and payment vouchers", hi: "सेल, परचेज़ और पेमेंट वाउचर डालना"}
+      - {en: "Print a GST invoice and basic reports", hi: "GST बिल और बुनियादी रिपोर्ट प्रिंट करना"}
   - id: "gst_basics"
     name: {en: "GST basics (invoices, returns, e-way bill)", hi: "GST की बुनियादी बातें (बिल, रिटर्न, ई-वे बिल)"}
     category: "domain"
+    group: "money_safety"
     level: 2
     prerequisites: ["accounting_basics"]
     onboarding: false
     keywords:
       en: ["gst", "gst return", "gstr", "gst filing", "e-way bill", "eway bill", "e-invoice", "gstr-1", "gstr-3b", "input tax credit"]
       hi: ["जीएसटी", "जीएसटी रिटर्न"]
+    can_do:
+      - {en: "Make a correct GST invoice", hi: "सही GST बिल बनाना"}
+      - {en: "Understand GSTR-1 and GSTR-3B returns", hi: "GSTR-1 और GSTR-3B रिटर्न समझना"}
   - id: "tds_payroll"
     name: {en: "Payroll, PF/ESI and TDS basics", hi: "सैलरी, PF/ESI और TDS की बुनियादी बातें"}
     category: "domain"
+    group: "money_safety"
     level: 3
     prerequisites: ["accounting_basics", "excel_basic"]
     onboarding: false
@@ -522,6 +729,7 @@ skills:
   - id: "crm_basics"
     name: {en: "CRM and ticketing tools", hi: "CRM और टिकटिंग टूल"}
     category: "digital"
+    group: "sales_business"
     level: 2
     prerequisites: ["computer_basics"]
     onboarding: false
@@ -531,24 +739,33 @@ skills:
   - id: "social_media_marketing"
     name: {en: "Social media marketing (Instagram, Facebook, YouTube)", hi: "सोशल मीडिया मार्केटिंग (इंस्टाग्राम, फ़ेसबुक, यूट्यूब)"}
     category: "digital"
+    group: "sales_business"
     level: 2
     prerequisites: ["smartphone_internet"]
     onboarding: true
     keywords:
       en: ["social media marketing", "smm", "instagram marketing", "facebook marketing", "social media management", "content calendar", "social media handling", "social media manager"]
       hi: ["सोशल मीडिया मार्केटिंग", "सोशल मीडिया"]
+    can_do:
+      - {en: "Make and schedule posts for Instagram and Facebook", hi: "इंस्टाग्राम और फ़ेसबुक के लिए पोस्ट बनाना और शेड्यूल करना"}
+      - {en: "Read likes, reach and followers to see what works", hi: "लाइक, रीच और फ़ॉलोअर देखकर समझना कि क्या चल रहा है"}
   - id: "digital_marketing_basics"
     name: {en: "Digital marketing basics (online presence, email, analytics)", hi: "डिजिटल मार्केटिंग की शुरुआत"}
     category: "digital"
+    group: "sales_business"
     level: 2
     prerequisites: ["internet_email"]
     onboarding: false
     keywords:
       en: ["digital marketing", "online marketing", "email marketing", "google analytics", "whatsapp marketing", "internet marketing"]
       hi: ["डिजिटल मार्केटिंग", "ऑनलाइन मार्केटिंग"]
+    can_do:
+      - {en: "Set up a Google Business Profile for a shop", hi: "दुकान के लिए Google Business Profile बनाना"}
+      - {en: "Plan simple posts, emails and offers online", hi: "ऑनलाइन सादे पोस्ट, ईमेल और ऑफ़र की योजना बनाना"}
   - id: "seo_basics"
     name: {en: "SEO basics (search ranking)", hi: "SEO की बुनियादी बातें (गूगल में ऊपर लाना)"}
     category: "digital"
+    group: "sales_business"
     level: 2
     prerequisites: ["digital_marketing_basics"]
     onboarding: false
@@ -558,6 +775,7 @@ skills:
   - id: "paid_ads"
     name: {en: "Online ads (Google Ads, Meta Ads)", hi: "ऑनलाइन विज्ञापन (Google Ads, Meta Ads)"}
     category: "digital"
+    group: "sales_business"
     level: 3
     prerequisites: ["digital_marketing_basics"]
     onboarding: false
@@ -567,6 +785,7 @@ skills:
   - id: "content_writing"
     name: {en: "Content writing (English/Hindi)", hi: "कंटेंट राइटिंग (अंग्रेज़ी/हिंदी)"}
     category: "digital"
+    group: "creative_media"
     level: 2
     prerequisites: []
     onboarding: false
@@ -576,6 +795,7 @@ skills:
   - id: "canva_design"
     name: {en: "Designing posts and posters in Canva", hi: "Canva में पोस्ट और पोस्टर बनाना"}
     category: "digital"
+    group: "creative_media"
     level: 1
     prerequisites: ["smartphone_internet"]
     onboarding: true
@@ -585,15 +805,20 @@ skills:
   - id: "graphic_design"
     name: {en: "Graphic design (Photoshop, CorelDRAW, Illustrator)", hi: "ग्राफ़िक डिज़ाइन (Photoshop, CorelDRAW, Illustrator)"}
     category: "digital"
+    group: "creative_media"
     level: 2
     prerequisites: ["computer_basics"]
     onboarding: false
     keywords:
       en: ["photoshop", "adobe photoshop", "illustrator", "coreldraw", "corel draw", "graphic design", "logo design", "gimp", "inkscape", "figma"]
       hi: ["फोटोशॉप", "कोरल ड्रॉ", "ग्राफिक डिजाइन"]
+    can_do:
+      - {en: "Design a poster or banner with layers and text", hi: "लेयर और टेक्स्ट के साथ पोस्टर या बैनर डिज़ाइन करना"}
+      - {en: "Edit and export photos for print and social media", hi: "प्रिंट और सोशल मीडिया के लिए फ़ोटो एडिट करके एक्सपोर्ट करना"}
   - id: "dtp_publishing"
     name: {en: "DTP and print design (flex, visiting cards)", hi: "DTP और प्रिंट डिज़ाइन (फ़्लेक्स, विज़िटिंग कार्ड)"}
     category: "digital"
+    group: "creative_media"
     level: 2
     prerequisites: ["typing_hindi", "graphic_design"]
     onboarding: false
@@ -603,6 +828,7 @@ skills:
   - id: "video_editing"
     name: {en: "Video editing (reels, YouTube)", hi: "वीडियो एडिटिंग (रील्स, यूट्यूब)"}
     category: "digital"
+    group: "creative_media"
     level: 2
     prerequisites: ["computer_basics"]
     onboarding: true
@@ -612,6 +838,7 @@ skills:
   - id: "motion_graphics"
     name: {en: "Motion graphics (After Effects)", hi: "मोशन ग्राफ़िक्स (After Effects)"}
     category: "digital"
+    group: "creative_media"
     level: 3
     prerequisites: ["video_editing", "graphic_design"]
     onboarding: false
@@ -621,6 +848,7 @@ skills:
   - id: "ecommerce_catalog"
     name: {en: "E-commerce listing and seller-panel work", hi: "ई-कॉमर्स लिस्टिंग और सेलर पैनल का काम"}
     category: "digital"
+    group: "sales_business"
     level: 2
     prerequisites: ["excel_basic", "internet_email"]
     onboarding: false
@@ -630,6 +858,7 @@ skills:
   - id: "autocad"
     name: {en: "AutoCAD drafting", hi: "AutoCAD ड्राफ़्टिंग"}
     category: "digital"
+    group: "trades_repair"
     level: 2
     prerequisites: ["computer_basics", "engineering_drawing"]
     onboarding: false
@@ -639,24 +868,44 @@ skills:
   - id: "sales_talk"
     name: {en: "Selling and sales conversations", hi: "सामान/सेवा बेचना — सेल्स की बातचीत"}
     category: "domain"
+    group: "sales_business"
     level: 1
     prerequisites: ["workplace_communication"]
     onboarding: true
     keywords:
       en: ["sales", "selling skills", "sales target", "target achievement", "product demonstration", "closing sales", "b2c sales", "b2b sales"]
       hi: ["सेल्स", "बिक्री", "टारगेट"]
+    can_do:
+      - {en: "Explain a product's benefits simply", hi: "प्रोडक्ट के फ़ायदे आसान भाषा में समझाना"}
+      - {en: "Answer doubts and close a sale", hi: "शंका दूर करके बिक्री पूरी करना"}
   - id: "lead_generation"
     name: {en: "Finding and following up leads", hi: "नए ग्राहक (लीड) ढूँढना और फ़ॉलो-अप"}
     category: "domain"
+    group: "sales_business"
     level: 2
     prerequisites: ["sales_talk"]
     onboarding: false
     keywords:
       en: ["lead generation", "lead follow up", "prospecting", "cold calling", "lead conversion", "client acquisition"]
       hi: ["लीड", "फॉलो अप"]
+  - id: "entrepreneurship_basics"
+    name: {en: "Starting and running a small business", hi: "छोटा कारोबार शुरू करना और चलाना"}
+    category: "domain"
+    group: "sales_business"
+    level: 2
+    prerequisites: ["basic_maths"]
+    onboarding: false
+    keywords:
+      en: ["entrepreneurship", "entrepreneur", "start your own business", "small business management", "business plan", "self employment"]
+      hi: ["उद्यमिता", "अपना व्यवसाय", "स्वरोज़गार", "बिज़नेस प्लान"]
+    can_do:
+      - {en: "Write a simple business plan and cost sheet", hi: "सादा बिज़नेस प्लान और लागत शीट बनाना"}
+      - {en: "Price your product and keep daily accounts", hi: "अपने सामान का दाम तय करना और रोज़ का हिसाब रखना"}
+      - {en: "Register on Udyam and know about Mudra loans", hi: "उद्यम पर रजिस्टर करना और मुद्रा लोन के बारे में जानना"}
   - id: "telecalling"
     name: {en: "Tele-calling (inbound / outbound calls)", hi: "टेलीकॉलिंग (कॉल करना और सुनना)"}
     category: "domain"
+    group: "sales_business"
     level: 1
     prerequisites: ["workplace_communication"]
     onboarding: true
@@ -666,6 +915,7 @@ skills:
   - id: "retail_store_ops"
     name: {en: "Store operations and visual merchandising", hi: "दुकान/स्टोर चलाना और सामान सजाना"}
     category: "domain"
+    group: "sales_business"
     level: 1
     prerequisites: []
     onboarding: false
@@ -675,6 +925,7 @@ skills:
   - id: "pos_billing"
     name: {en: "Billing counter and POS software", hi: "बिलिंग काउंटर और POS सॉफ़्टवेयर"}
     category: "domain"
+    group: "sales_business"
     level: 1
     prerequisites: ["basic_maths", "computer_basics"]
     onboarding: false
@@ -684,6 +935,7 @@ skills:
   - id: "cash_handling"
     name: {en: "Handling cash accurately", hi: "कैश (नकद) सही तरीके से संभालना"}
     category: "domain"
+    group: "sales_business"
     level: 1
     prerequisites: ["basic_maths"]
     onboarding: true
@@ -693,24 +945,33 @@ skills:
   - id: "inventory_management"
     name: {en: "Stock and inventory management", hi: "स्टॉक और इन्वेंटरी संभालना"}
     category: "domain"
+    group: "sales_business"
     level: 2
     prerequisites: ["basic_maths", "excel_basic"]
     onboarding: false
     keywords:
       en: ["inventory", "inventory management", "stock management", "stock keeping", "stock register", "grn", "inventory control", "stock audit"]
       hi: ["स्टॉक", "इन्वेंटरी", "माल का हिसाब"]
+    can_do:
+      - {en: "Count stock and keep a stock register", hi: "स्टॉक गिनना और स्टॉक रजिस्टर रखना"}
+      - {en: "Know when to reorder and avoid waste", hi: "कब दोबारा मँगाना है, जानना और बर्बादी रोकना"}
   - id: "accounting_basics"
     name: {en: "Accounting and bookkeeping basics", hi: "हिसाब-किताब (अकाउंटिंग) की बुनियादी बातें"}
     category: "domain"
+    group: "money_safety"
     level: 1
     prerequisites: ["basic_maths"]
     onboarding: true
     keywords:
       en: ["bookkeeping", "book keeping", "accounting", "journal entries", "ledger", "balance sheet", "bank reconciliation", "accounts payable"]
       hi: ["हिसाब किताब", "बहीखाता", "लेखा", "अकाउंटिंग"]
+    can_do:
+      - {en: "Write a cash book and simple ledger", hi: "कैश बुक और सादा खाता (लेजर) लिखना"}
+      - {en: "Understand debit, credit and a trial balance", hi: "डेबिट, क्रेडिट और ट्रायल बैलेंस समझना"}
   - id: "banking_operations"
     name: {en: "Banking operations and KYC", hi: "बैंकिंग काम और KYC"}
     category: "domain"
+    group: "money_safety"
     level: 2
     prerequisites: ["basic_maths"]
     onboarding: false
@@ -720,6 +981,7 @@ skills:
   - id: "insurance_basics"
     name: {en: "Insurance products and selling", hi: "बीमा (इंश्योरेंस) प्रोडक्ट और बिक्री"}
     category: "domain"
+    group: "money_safety"
     level: 2
     prerequisites: ["sales_talk"]
     onboarding: false
@@ -729,6 +991,7 @@ skills:
   - id: "mutual_fund_basics"
     name: {en: "Mutual funds and investment products", hi: "म्यूचुअल फंड और निवेश के प्रोडक्ट"}
     category: "domain"
+    group: "money_safety"
     level: 2
     prerequisites: ["basic_maths"]
     onboarding: false
@@ -738,6 +1001,7 @@ skills:
   - id: "loan_products"
     name: {en: "Loan and credit products (incl. microfinance)", hi: "लोन और क्रेडिट प्रोडक्ट (माइक्रोफ़ाइनेंस सहित)"}
     category: "domain"
+    group: "money_safety"
     level: 2
     prerequisites: ["basic_maths"]
     onboarding: false
@@ -747,6 +1011,7 @@ skills:
   - id: "warehouse_ops"
     name: {en: "Warehouse work (picking, packing, dispatch)", hi: "गोदाम का काम (पिकिंग, पैकिंग, डिस्पैच)"}
     category: "domain"
+    group: "logistics_security"
     level: 1
     prerequisites: []
     onboarding: false
@@ -756,6 +1021,7 @@ skills:
   - id: "forklift_safety"
     name: {en: "Forklift / pallet truck operation and safety", hi: "फोर्कलिफ्ट / पैलेट ट्रक चलाना और सुरक्षा"}
     category: "trade"
+    group: "logistics_security"
     level: 2
     prerequisites: ["warehouse_ops", "workplace_safety"]
     onboarding: false
@@ -765,6 +1031,7 @@ skills:
   - id: "delivery_ops"
     name: {en: "Last-mile delivery (COD, app, proof of delivery)", hi: "लास्ट-माइल डिलीवरी (COD, ऐप, डिलीवरी प्रूफ़)"}
     category: "domain"
+    group: "logistics_security"
     level: 1
     prerequisites: ["smartphone_internet"]
     onboarding: false
@@ -774,6 +1041,7 @@ skills:
   - id: "supply_chain_basics"
     name: {en: "Supply chain and purchase basics", hi: "सप्लाई चेन और ख़रीद की बुनियादी बातें"}
     category: "domain"
+    group: "logistics_security"
     level: 2
     prerequisites: ["inventory_management"]
     onboarding: false
@@ -783,33 +1051,47 @@ skills:
   - id: "first_aid"
     name: {en: "First aid and CPR", hi: "प्राथमिक चिकित्सा (फ़र्स्ट एड) और CPR"}
     category: "domain"
+    group: "health_care"
     level: 1
     prerequisites: []
     onboarding: true
     keywords:
       en: ["first aid", "cpr", "basic life support", "bls", "first-aid"]
       hi: ["प्राथमिक चिकित्सा", "फर्स्ट एड"]
+    can_do:
+      - {en: "Give first aid for cuts, burns and fractures", hi: "कटने, जलने और हड्डी टूटने पर प्राथमिक उपचार देना"}
+      - {en: "Do CPR on an adult", hi: "किसी वयस्क को CPR देना"}
+      - {en: "Know when and how to call 108/112 for help", hi: "कब और कैसे 108/112 पर मदद बुलानी है, जानना"}
   - id: "patient_care"
     name: {en: "Basic patient care (bed, hygiene, vitals)", hi: "मरीज़ की बुनियादी देखभाल (बिस्तर, सफ़ाई, BP-पल्स)"}
     category: "domain"
+    group: "health_care"
     level: 2
     prerequisites: ["first_aid"]
     onboarding: false
     keywords:
       en: ["patient care", "bedside care", "patient handling", "vital signs", "ward assistant", "bed making", "patient hygiene", "general duty assistant"]
       hi: ["मरीज की देखभाल", "वार्ड बॉय", "वार्ड आया"]
+    can_do:
+      - {en: "Help a patient with bathing, feeding and moving", hi: "मरीज़ को नहलाने, खिलाने और उठाने-बैठाने में मदद करना"}
+      - {en: "Check temperature, pulse and BP", hi: "तापमान, नब्ज़ और BP जाँचना"}
   - id: "infection_control"
     name: {en: "Infection control and biomedical waste", hi: "संक्रमण से बचाव और बायोमेडिकल कचरा"}
     category: "domain"
+    group: "health_care"
     level: 1
     prerequisites: []
     onboarding: false
     keywords:
       en: ["infection control", "biomedical waste", "sterilization", "sterilisation", "hand hygiene", "bmw management", "infection prevention"]
       hi: ["संक्रमण नियंत्रण", "बायोमेडिकल वेस्ट"]
+    can_do:
+      - {en: "Wash hands and wear gloves and masks correctly", hi: "सही तरीके से हाथ धोना और दस्ताने, मास्क पहनना"}
+      - {en: "Sort biomedical waste into the right colour bins", hi: "बायोमेडिकल कचरे को सही रंग के डिब्बों में अलग करना"}
   - id: "elderly_care"
     name: {en: "Home care for elderly and bedridden people", hi: "बुज़ुर्गों और बीमार लोगों की घर पर देखभाल"}
     category: "domain"
+    group: "health_care"
     level: 2
     prerequisites: ["patient_care"]
     onboarding: false
@@ -819,6 +1101,7 @@ skills:
   - id: "phlebotomy"
     name: {en: "Blood sample collection (phlebotomy)", hi: "खून का सैंपल लेना (फ़्लेबोटॉमी)"}
     category: "domain"
+    group: "health_care"
     level: 2
     prerequisites: ["infection_control"]
     onboarding: false
@@ -828,6 +1111,7 @@ skills:
   - id: "lab_basics"
     name: {en: "Medical lab basics (sample handling, equipment)", hi: "मेडिकल लैब की बुनियादी बातें (सैंपल, उपकरण)"}
     category: "domain"
+    group: "health_care"
     level: 2
     prerequisites: ["infection_control"]
     onboarding: false
@@ -837,6 +1121,7 @@ skills:
   - id: "pharmacy_dispensing"
     name: {en: "Medicine store work (storage, billing, names)", hi: "मेडिकल स्टोर का काम (दवा रखना, बिल, नाम)"}
     category: "domain"
+    group: "health_care"
     level: 2
     prerequisites: ["basic_maths"]
     onboarding: false
@@ -846,15 +1131,20 @@ skills:
   - id: "medical_terminology"
     name: {en: "Medical terms and basic anatomy", hi: "मेडिकल शब्द और शरीर-रचना की बुनियादी बातें"}
     category: "domain"
+    group: "health_care"
     level: 2
     prerequisites: ["english_basic"]
     onboarding: false
     keywords:
       en: ["medical terminology", "anatomy", "physiology", "medical terms", "human anatomy"]
       hi: ["मेडिकल शब्दावली", "शरीर रचना"]
+    can_do:
+      - {en: "Understand common medical words and abbreviations", hi: "आम मेडिकल शब्द और शॉर्ट फ़ॉर्म समझना"}
+      - {en: "Name the main body systems and organs", hi: "शरीर के मुख्य तंत्र और अंगों के नाम बताना"}
   - id: "medical_coding"
     name: {en: "Medical coding and billing (ICD-10, CPT)", hi: "मेडिकल कोडिंग और बिलिंग (ICD-10, CPT)"}
     category: "domain"
+    group: "health_care"
     level: 3
     prerequisites: ["medical_terminology", "english_writing"]
     onboarding: false
@@ -864,33 +1154,60 @@ skills:
   - id: "nutrition_basics"
     name: {en: "Nutrition and healthy food basics", hi: "पोषण और सेहतमंद खाने की बुनियादी बातें"}
     category: "domain"
+    group: "health_care"
     level: 1
     prerequisites: []
     onboarding: false
     keywords:
       en: ["nutrition", "diet planning", "healthy eating", "nutrition counselling", "mother and child nutrition"]
       hi: ["पोषण", "पौष्टिक आहार"]
+    can_do:
+      - {en: "Plan a balanced plate with local foods", hi: "स्थानीय खाने से संतुलित थाली बनाना"}
+      - {en: "Know the food needs of children, pregnant women and elders", hi: "बच्चों, गर्भवती महिलाओं और बुज़ुर्गों की खाने की ज़रूरतें जानना"}
+  - id: "health_hygiene"
+    name: {en: "Health and hygiene at home (clean water, hand-washing, common illness)", hi: "घर में सेहत और साफ़-सफ़ाई (साफ़ पानी, हाथ धोना, आम बीमारियाँ)"}
+    category: "foundation"
+    group: "health_care"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["personal hygiene", "health awareness", "menstrual hygiene", "sanitation awareness", "community health"]
+      hi: ["व्यक्तिगत स्वच्छता", "स्वास्थ्य जागरूकता", "मासिक धर्म स्वच्छता"]
+    can_do:
+      - {en: "Wash hands the right way and keep drinking water safe", hi: "सही तरीके से हाथ धोना और पीने का पानी सुरक्षित रखना"}
+      - {en: "Spot early signs of common illnesses and dehydration", hi: "आम बीमारियों और पानी की कमी के शुरुआती लक्षण पहचानना"}
+      - {en: "Know about vaccines and government health schemes", hi: "टीकों और सरकारी स्वास्थ्य योजनाओं के बारे में जानना"}
   - id: "teaching_kids"
     name: {en: "Teaching children", hi: "बच्चों को पढ़ाना"}
     category: "domain"
+    group: "teaching_childcare"
     level: 1
     prerequisites: ["workplace_communication"]
     onboarding: true
     keywords:
       en: ["teaching", "teaching children", "classroom teaching", "teaching skills", "pedagogy", "student engagement"]
       hi: ["पढ़ाना", "बच्चों को पढ़ाना", "शिक्षण"]
+    can_do:
+      - {en: "Plan a short, fun lesson for young children", hi: "छोटे बच्चों के लिए छोटा, मज़ेदार पाठ तैयार करना"}
+      - {en: "Use games and stories to teach reading and numbers", hi: "खेल और कहानियों से पढ़ना और गिनती सिखाना"}
   - id: "child_development"
     name: {en: "Child development and psychology", hi: "बाल विकास और मनोविज्ञान"}
     category: "domain"
+    group: "teaching_childcare"
     level: 2
     prerequisites: []
     onboarding: false
     keywords:
       en: ["child development", "child psychology", "cdp", "child care", "developmental psychology"]
       hi: ["बाल विकास", "बाल मनोविज्ञान"]
+    can_do:
+      - {en: "Know the stages of a child's growth", hi: "बच्चे के विकास के चरण जानना"}
+      - {en: "Spot when a child needs extra help", hi: "पहचानना कि बच्चे को कब अतिरिक्त मदद चाहिए"}
   - id: "ecce_methods"
     name: {en: "Pre-school / early childhood teaching (play-way)", hi: "प्री-स्कूल / छोटे बच्चों को खेल-खेल में पढ़ाना"}
     category: "domain"
+    group: "teaching_childcare"
     level: 2
     prerequisites: ["child_development"]
     onboarding: false
@@ -900,6 +1217,7 @@ skills:
   - id: "lesson_planning"
     name: {en: "Lesson planning and classroom management", hi: "पाठ योजना और कक्षा संभालना"}
     category: "domain"
+    group: "teaching_childcare"
     level: 2
     prerequisites: ["teaching_kids"]
     onboarding: false
@@ -909,6 +1227,7 @@ skills:
   - id: "subject_tutoring"
     name: {en: "Tutoring school subjects (tuition)", hi: "स्कूल के विषयों की ट्यूशन पढ़ाना"}
     category: "domain"
+    group: "teaching_childcare"
     level: 1
     prerequisites: ["teaching_kids"]
     onboarding: true
@@ -918,6 +1237,7 @@ skills:
   - id: "digital_teaching"
     name: {en: "Teaching online / with smart classes", hi: "ऑनलाइन और स्मार्ट क्लास में पढ़ाना"}
     category: "domain"
+    group: "teaching_childcare"
     level: 2
     prerequisites: ["teaching_kids", "smartphone_internet"]
     onboarding: false
@@ -927,6 +1247,7 @@ skills:
   - id: "hotel_front_office"
     name: {en: "Hotel front office (check-in, reservations)", hi: "होटल फ़्रंट ऑफ़िस (चेक-इन, बुकिंग)"}
     category: "domain"
+    group: "farming_food"
     level: 2
     prerequisites: ["customer_handling"]
     onboarding: false
@@ -936,6 +1257,7 @@ skills:
   - id: "food_beverage_service"
     name: {en: "Food and beverage service (waiter / steward)", hi: "खाना परोसना (वेटर / स्टीवर्ड)"}
     category: "domain"
+    group: "farming_food"
     level: 1
     prerequisites: ["customer_handling"]
     onboarding: false
@@ -945,6 +1267,7 @@ skills:
   - id: "food_production"
     name: {en: "Cooking and kitchen work", hi: "खाना बनाना और रसोई का काम"}
     category: "trade"
+    group: "farming_food"
     level: 1
     prerequisites: ["food_safety"]
     onboarding: true
@@ -954,15 +1277,20 @@ skills:
   - id: "food_safety"
     name: {en: "Food safety and hygiene (FSSAI)", hi: "खाने की सुरक्षा और साफ़-सफ़ाई (FSSAI)"}
     category: "domain"
+    group: "farming_food"
     level: 1
     prerequisites: []
     onboarding: false
     keywords:
       en: ["fssai", "food safety", "haccp", "fostac", "food hygiene", "kitchen hygiene"]
       hi: ["खाद्य सुरक्षा", "एफएसएसएआई"]
+    can_do:
+      - {en: "Store and cook food safely", hi: "खाना सुरक्षित तरीके से रखना और पकाना"}
+      - {en: "Keep a kitchen clean to FSSAI rules", hi: "FSSAI नियमों के हिसाब से रसोई साफ़ रखना"}
   - id: "housekeeping"
     name: {en: "Housekeeping and cleaning", hi: "हाउसकीपिंग और सफ़ाई"}
     category: "domain"
+    group: "farming_food"
     level: 1
     prerequisites: []
     onboarding: true
@@ -972,6 +1300,7 @@ skills:
   - id: "tourism_guiding"
     name: {en: "Tourism, guiding and travel desk", hi: "पर्यटन, गाइड और ट्रैवल डेस्क"}
     category: "domain"
+    group: "farming_food"
     level: 2
     prerequisites: ["customer_handling"]
     onboarding: false
@@ -981,24 +1310,35 @@ skills:
   - id: "electrical_wiring"
     name: {en: "House and building electrical wiring", hi: "घर और बिल्डिंग की बिजली वायरिंग"}
     category: "trade"
+    group: "trades_repair"
     level: 1
     prerequisites: ["electrical_safety"]
     onboarding: true
     keywords:
       en: ["house wiring", "electrical wiring", "electrician", "panel wiring", "mcb", "db wiring", "conduit wiring", "wireman"]
       hi: ["वायरिंग", "बिजली का काम", "इलेक्ट्रीशियन", "बिजली मिस्त्री"]
+    can_do:
+      - {en: "Wire a switch board, light and socket", hi: "स्विच बोर्ड, लाइट और सॉकेट की वायरिंग करना"}
+      - {en: "Choose the right wire size, MCB and fuse", hi: "सही तार, MCB और फ़्यूज़ चुनना"}
+      - {en: "Test a circuit with a tester and multimeter", hi: "टेस्टर और मल्टीमीटर से सर्किट जाँचना"}
   - id: "electrical_safety"
     name: {en: "Electrical safety and earthing", hi: "बिजली की सुरक्षा और अर्थिंग"}
     category: "trade"
+    group: "trades_repair"
     level: 1
     prerequisites: []
     onboarding: false
     keywords:
       en: ["electrical safety", "earthing", "lockout tagout", "loto", "shock safety", "insulation testing"]
       hi: ["अर्थिंग", "बिजली सुरक्षा"]
+    can_do:
+      - {en: "Work safely with power switched off and locked", hi: "बिजली बंद और लॉक करके सुरक्षित काम करना"}
+      - {en: "Check earthing and use insulated tools and PPE", hi: "अर्थिंग जाँचना और इंसुलेटेड औज़ार और PPE इस्तेमाल करना"}
+      - {en: "Help someone who got an electric shock", hi: "करंट लगे व्यक्ति की मदद करना"}
   - id: "motor_industrial_electrical"
     name: {en: "Motors, starters and industrial electrical work", hi: "मोटर, स्टार्टर और फ़ैक्टरी का बिजली काम"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["electrical_wiring"]
     onboarding: false
@@ -1008,6 +1348,7 @@ skills:
   - id: "plc_basics"
     name: {en: "PLC and industrial automation basics", hi: "PLC और इंडस्ट्रियल ऑटोमेशन की शुरुआत"}
     category: "trade"
+    group: "trades_repair"
     level: 3
     prerequisites: ["motor_industrial_electrical"]
     onboarding: false
@@ -1017,24 +1358,33 @@ skills:
   - id: "solar_installation"
     name: {en: "Solar PV installation and maintenance", hi: "सोलर पैनल लगाना और रखरखाव"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["electrical_wiring"]
     onboarding: false
     keywords:
       en: ["solar pv", "solar installation", "solar panel", "rooftop solar", "solar inverter", "suryamitra", "solar technician", "solar plant"]
       hi: ["सोलर", "सोलर पैनल", "सोलर प्लांट"]
+    can_do:
+      - {en: "Mount and connect solar panels, inverter and battery", hi: "सोलर पैनल, इन्वर्टर और बैटरी लगाना और जोड़ना"}
+      - {en: "Clean panels and find common faults", hi: "पैनल साफ़ करना और आम ख़राबियाँ ढूँढना"}
   - id: "electronics_basics"
     name: {en: "Electronics basics (components, multimeter)", hi: "इलेक्ट्रॉनिक्स की बुनियादी बातें (पुर्ज़े, मल्टीमीटर)"}
     category: "trade"
+    group: "trades_repair"
     level: 1
     prerequisites: []
     onboarding: false
     keywords:
       en: ["electronics", "electronic components", "multimeter", "circuit diagram", "resistor", "capacitor", "electronics basics"]
       hi: ["इलेक्ट्रॉनिक्स", "मल्टीमीटर"]
+    can_do:
+      - {en: "Identify resistors, capacitors, diodes and transistors", hi: "रेज़िस्टर, कैपेसिटर, डायोड और ट्रांज़िस्टर पहचानना"}
+      - {en: "Measure voltage, current and resistance with a multimeter", hi: "मल्टीमीटर से वोल्टेज, करंट और रेज़िस्टेंस नापना"}
   - id: "electronics_repair"
     name: {en: "Electronics repair and soldering", hi: "इलेक्ट्रॉनिक सामान की मरम्मत और सोल्डरिंग"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["electronics_basics"]
     onboarding: false
@@ -1044,6 +1394,7 @@ skills:
   - id: "ac_refrigeration"
     name: {en: "AC and refrigerator repair", hi: "AC और फ़्रिज की मरम्मत"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["electrical_wiring"]
     onboarding: false
@@ -1053,6 +1404,7 @@ skills:
   - id: "home_appliance_repair"
     name: {en: "Home appliance repair (washing machine, RO, mixer)", hi: "घरेलू उपकरण की मरम्मत (वॉशिंग मशीन, RO, मिक्सर)"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["electrical_wiring", "electronics_basics"]
     onboarding: false
@@ -1062,6 +1414,7 @@ skills:
   - id: "cctv_installation"
     name: {en: "CCTV installation (DVR/NVR, IP cameras)", hi: "CCTV कैमरा लगाना (DVR/NVR, IP कैमरा)"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["electronics_basics", "networking_basics"]
     onboarding: false
@@ -1071,15 +1424,21 @@ skills:
   - id: "workplace_safety"
     name: {en: "Factory and site safety (PPE, fire)", hi: "फ़ैक्टरी/साइट पर सुरक्षा (PPE, आग)"}
     category: "trade"
+    group: "trades_repair"
     level: 1
     prerequisites: []
     onboarding: false
     keywords:
       en: ["ppe", "ehs", "safety norms", "workplace safety", "safety procedures", "hse", "safety shoes", "work at height"]
       hi: ["सुरक्षा नियम", "सेफ्टी"]
+    can_do:
+      - {en: "Wear the right PPE for the job", hi: "काम के हिसाब से सही PPE पहनना"}
+      - {en: "Spot hazards and report them", hi: "ख़तरे पहचानना और बताना"}
+      - {en: "Use a fire extinguisher and follow evacuation steps", hi: "आग बुझाने का यंत्र चलाना और बाहर निकलने के नियम मानना"}
   - id: "fire_safety"
     name: {en: "Fire safety and emergency response", hi: "आग से बचाव और आपात स्थिति में क्या करें"}
     category: "trade"
+    group: "trades_repair"
     level: 1
     prerequisites: []
     onboarding: false
@@ -1089,24 +1448,33 @@ skills:
   - id: "engineering_drawing"
     name: {en: "Reading engineering drawings", hi: "इंजीनियरिंग ड्राइंग पढ़ना"}
     category: "trade"
+    group: "trades_repair"
     level: 1
     prerequisites: ["basic_maths"]
     onboarding: false
     keywords:
       en: ["engineering drawing", "blueprint reading", "drawing reading", "technical drawing", "gd&t", "machine drawing"]
       hi: ["ड्राइंग पढ़ना", "इंजीनियरिंग ड्राइंग"]
+    can_do:
+      - {en: "Read the views and dimensions on a drawing", hi: "ड्रॉइंग के व्यू और माप पढ़ना"}
+      - {en: "Understand common symbols and tolerances", hi: "आम चिह्न और टॉलरेंस समझना"}
   - id: "measuring_instruments"
     name: {en: "Measuring instruments (vernier, micrometer)", hi: "नापने के औज़ार (वर्नियर, माइक्रोमीटर)"}
     category: "trade"
+    group: "trades_repair"
     level: 1
     prerequisites: ["basic_maths"]
     onboarding: false
     keywords:
       en: ["vernier caliper", "vernier", "micrometer", "measuring instruments", "height gauge", "dial gauge", "bore gauge"]
       hi: ["वर्नियर", "माइक्रोमीटर"]
+    can_do:
+      - {en: "Measure with a vernier caliper and micrometer", hi: "वर्नियर कैलिपर और माइक्रोमीटर से नापना"}
+      - {en: "Check if a part is within size limits", hi: "जाँचना कि पुर्ज़ा तय माप के अंदर है या नहीं"}
   - id: "fitting_benchwork"
     name: {en: "Fitting and bench work", hi: "फ़िटिंग और बेंच का काम"}
     category: "trade"
+    group: "trades_repair"
     level: 1
     prerequisites: ["measuring_instruments"]
     onboarding: false
@@ -1116,6 +1484,7 @@ skills:
   - id: "machining"
     name: {en: "Lathe, milling and grinding", hi: "लेथ (खराद), मिलिंग और ग्राइंडिंग"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["measuring_instruments", "engineering_drawing"]
     onboarding: false
@@ -1125,6 +1494,7 @@ skills:
   - id: "cnc_operation"
     name: {en: "CNC / VMC machine operation", hi: "CNC / VMC मशीन चलाना"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["machining"]
     onboarding: false
@@ -1134,6 +1504,7 @@ skills:
   - id: "cnc_programming"
     name: {en: "CNC programming (G-code)", hi: "CNC प्रोग्रामिंग (G-code)"}
     category: "trade"
+    group: "trades_repair"
     level: 3
     prerequisites: ["cnc_operation"]
     onboarding: false
@@ -1143,15 +1514,20 @@ skills:
   - id: "welding"
     name: {en: "Welding (arc, MIG, TIG, gas)", hi: "वेल्डिंग (आर्क, MIG, TIG, गैस)"}
     category: "trade"
+    group: "trades_repair"
     level: 1
     prerequisites: ["workplace_safety"]
     onboarding: false
     keywords:
       en: ["welding", "welder", "arc welding", "mig welding", "tig welding", "gas welding", "smaw", "fabrication", "co2 welding"]
       hi: ["वेल्डिंग", "वेल्डर", "फैब्रिकेशन"]
+    can_do:
+      - {en: "Set up an arc welding machine safely", hi: "आर्क वेल्डिंग मशीन सुरक्षित तरीके से लगाना"}
+      - {en: "Make a basic butt and fillet weld", hi: "बुनियादी बट और फ़िलेट वेल्ड करना"}
   - id: "quality_inspection"
     name: {en: "Quality inspection and QC checks", hi: "क्वालिटी जाँच (QC)"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["measuring_instruments", "engineering_drawing"]
     onboarding: false
@@ -1161,6 +1537,7 @@ skills:
   - id: "lean_5s"
     name: {en: "5S, kaizen and lean basics", hi: "5S, काइज़ेन और लीन की बुनियादी बातें"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: []
     onboarding: false
@@ -1170,6 +1547,7 @@ skills:
   - id: "machine_operation"
     name: {en: "Production machine operation (assembly line, press)", hi: "प्रोडक्शन मशीन चलाना (असेंबली लाइन, प्रेस)"}
     category: "trade"
+    group: "trades_repair"
     level: 1
     prerequisites: ["workplace_safety"]
     onboarding: false
@@ -1179,6 +1557,7 @@ skills:
   - id: "two_wheeler_service"
     name: {en: "Two-wheeler servicing and repair", hi: "बाइक/स्कूटर की सर्विस और मरम्मत"}
     category: "trade"
+    group: "trades_repair"
     level: 1
     prerequisites: []
     onboarding: true
@@ -1188,6 +1567,7 @@ skills:
   - id: "four_wheeler_service"
     name: {en: "Car servicing and repair", hi: "कार की सर्विस और मरम्मत"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: []
     onboarding: false
@@ -1197,15 +1577,20 @@ skills:
   - id: "auto_electrical"
     name: {en: "Vehicle electrical systems", hi: "गाड़ी की बिजली (ऑटो इलेक्ट्रिकल)"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["electronics_basics"]
     onboarding: false
     keywords:
       en: ["auto electrician", "vehicle wiring", "automobile electrical", "auto electrical", "vehicle diagnostics", "obd scanner"]
       hi: ["ऑटो इलेक्ट्रीशियन", "गाड़ी की वायरिंग"]
+    can_do:
+      - {en: "Test a battery, starter and charging system", hi: "बैटरी, स्टार्टर और चार्जिंग सिस्टम जाँचना"}
+      - {en: "Trace and fix a vehicle wiring fault", hi: "गाड़ी की वायरिंग की ख़राबी ढूँढकर ठीक करना"}
   - id: "ev_basics"
     name: {en: "Electric vehicle and battery basics", hi: "इलेक्ट्रिक वाहन (EV) और बैटरी की बुनियादी बातें"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["electronics_basics"]
     onboarding: false
@@ -1215,6 +1600,7 @@ skills:
   - id: "plumbing"
     name: {en: "Plumbing and pipe fitting", hi: "प्लंबिंग और पाइप फ़िटिंग"}
     category: "trade"
+    group: "trades_repair"
     level: 1
     prerequisites: []
     onboarding: false
@@ -1224,6 +1610,7 @@ skills:
   - id: "construction_basics"
     name: {en: "Construction trades (masonry, bar-bending, shuttering)", hi: "निर्माण का काम (चिनाई, सरिया, सेंटरिंग)"}
     category: "trade"
+    group: "trades_repair"
     level: 1
     prerequisites: ["workplace_safety"]
     onboarding: false
@@ -1233,6 +1620,7 @@ skills:
   - id: "site_supervision"
     name: {en: "Construction site supervision", hi: "कंस्ट्रक्शन साइट की देखरेख"}
     category: "trade"
+    group: "trades_repair"
     level: 3
     prerequisites: ["construction_basics", "engineering_drawing"]
     onboarding: false
@@ -1242,6 +1630,7 @@ skills:
   - id: "quantity_estimation"
     name: {en: "Estimation and quantity surveying (BOQ)", hi: "अनुमान और मात्रा निकालना (BOQ)"}
     category: "trade"
+    group: "trades_repair"
     level: 3
     prerequisites: ["engineering_drawing", "excel_basic"]
     onboarding: false
@@ -1251,15 +1640,20 @@ skills:
   - id: "mobile_repair"
     name: {en: "Mobile phone hardware repair", hi: "मोबाइल फ़ोन हार्डवेयर रिपेयर"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["electronics_basics"]
     onboarding: true
     keywords:
       en: ["mobile repair", "mobile repairing", "smartphone repair", "screen replacement", "mobile technician", "mobile phone repair", "handset repair"]
       hi: ["मोबाइल रिपेयरिंग", "मोबाइल रिपेयर", "मोबाइल मैकेनिक"]
+    can_do:
+      - {en: "Open a phone and replace a screen or battery", hi: "फ़ोन खोलकर स्क्रीन या बैटरी बदलना"}
+      - {en: "Find charging and speaker faults with a multimeter", hi: "मल्टीमीटर से चार्जिंग और स्पीकर की ख़राबी ढूँढना"}
   - id: "mobile_software"
     name: {en: "Mobile software repair (flashing, updates)", hi: "मोबाइल सॉफ़्टवेयर रिपेयर (फ़्लैशिंग, अपडेट)"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["smartphone_internet"]
     onboarding: false
@@ -1269,6 +1663,7 @@ skills:
   - id: "fibre_splicing"
     name: {en: "Optical fibre splicing and FTTH", hi: "ऑप्टिकल फ़ाइबर जोड़ना (स्प्लाइसिंग) और FTTH"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: []
     onboarding: false
@@ -1278,6 +1673,7 @@ skills:
   - id: "telecom_field"
     name: {en: "Telecom tower and field work", hi: "टेलीकॉम टावर और फ़ील्ड का काम"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["electrical_safety"]
     onboarding: false
@@ -1287,6 +1683,7 @@ skills:
   - id: "broadband_installation"
     name: {en: "Broadband and Wi-Fi installation", hi: "ब्रॉडबैंड और वाई-फ़ाई लगाना"}
     category: "trade"
+    group: "trades_repair"
     level: 2
     prerequisites: ["networking_basics"]
     onboarding: false
@@ -1296,15 +1693,20 @@ skills:
   - id: "beauty_basics"
     name: {en: "Beauty services (facial, waxing, threading, mani-pedi)", hi: "ब्यूटी का काम (फ़ेशियल, वैक्सिंग, थ्रेडिंग, मैनीक्योर)"}
     category: "trade"
+    group: "creative_media"
     level: 1
     prerequisites: []
     onboarding: true
     keywords:
       en: ["beautician", "facial", "waxing", "threading", "manicure", "pedicure", "bleach", "cleanup", "beauty therapist"]
       hi: ["ब्यूटीशियन", "फेशियल", "वैक्सिंग", "थ्रेडिंग", "पार्लर"]
+    can_do:
+      - {en: "Do a clean-up and facial hygienically", hi: "साफ़-सफ़ाई के साथ क्लीन-अप और फ़ेशियल करना"}
+      - {en: "Do threading, waxing and manicure-pedicure", hi: "थ्रेडिंग, वैक्सिंग और मैनीक्योर-पेडीक्योर करना"}
   - id: "makeup"
     name: {en: "Make-up (party and bridal)", hi: "मेकअप (पार्टी और दुल्हन)"}
     category: "trade"
+    group: "creative_media"
     level: 2
     prerequisites: ["beauty_basics"]
     onboarding: false
@@ -1314,15 +1716,20 @@ skills:
   - id: "hair_styling"
     name: {en: "Haircut, hair styling and colour", hi: "बाल काटना, हेयर स्टाइल और कलर"}
     category: "trade"
+    group: "creative_media"
     level: 1
     prerequisites: []
     onboarding: false
     keywords:
       en: ["haircut", "hair cut", "hair styling", "hair colour", "hair color", "hair spa", "hair stylist", "keratin", "barber"]
       hi: ["हेयर कट", "बाल काटना", "सैलून", "हेयर स्टाइल"]
+    can_do:
+      - {en: "Give basic haircuts", hi: "बुनियादी हेयरकट देना"}
+      - {en: "Blow-dry, style and apply hair colour safely", hi: "ब्लो-ड्राई, स्टाइलिंग और सुरक्षित तरीके से हेयर कलर करना"}
   - id: "mehndi"
     name: {en: "Mehndi design", hi: "मेहंदी डिज़ाइन"}
     category: "trade"
+    group: "creative_media"
     level: 1
     prerequisites: []
     onboarding: false
@@ -1332,15 +1739,21 @@ skills:
   - id: "tailoring"
     name: {en: "Tailoring (measurement, cutting, stitching)", hi: "सिलाई (नाप, कटिंग, सिलना)"}
     category: "trade"
+    group: "creative_media"
     level: 1
     prerequisites: []
     onboarding: true
     keywords:
       en: ["tailoring", "stitching", "tailor", "ladies tailor", "blouse stitching", "cutting and tailoring", "alteration", "dress making"]
       hi: ["सिलाई", "कटिंग", "दर्जी", "टेलर", "ब्लाउज सिलाई"]
+    can_do:
+      - {en: "Take body measurements correctly", hi: "शरीर का सही नाप लेना"}
+      - {en: "Cut and stitch a simple kurta, blouse or shirt", hi: "सादा कुर्ता, ब्लाउज़ या शर्ट काटकर सिलना"}
+      - {en: "Do alterations and finishing", hi: "कपड़ों की ऑल्टरेशन और फ़िनिशिंग करना"}
   - id: "sewing_machine_operation"
     name: {en: "Industrial sewing machine operation", hi: "फ़ैक्टरी वाली सिलाई मशीन चलाना"}
     category: "trade"
+    group: "creative_media"
     level: 1
     prerequisites: ["tailoring"]
     onboarding: false
@@ -1350,15 +1763,20 @@ skills:
   - id: "pattern_making"
     name: {en: "Pattern making and garment design", hi: "पैटर्न बनाना और कपड़ों का डिज़ाइन"}
     category: "trade"
+    group: "creative_media"
     level: 2
     prerequisites: ["tailoring"]
     onboarding: false
     keywords:
       en: ["pattern making", "pattern cutting", "draping", "garment construction", "fashion design", "pattern master"]
       hi: ["पैटर्न", "पैटर्न मास्टर", "फैशन डिजाइन"]
+    can_do:
+      - {en: "Draft a basic pattern from measurements", hi: "नाप से बुनियादी पैटर्न बनाना"}
+      - {en: "Grade a pattern into different sizes", hi: "पैटर्न को अलग-अलग साइज़ में बदलना"}
   - id: "embroidery"
     name: {en: "Embroidery (hand, zari, aari)", hi: "कढ़ाई (हाथ, ज़री, आरी)"}
     category: "trade"
+    group: "creative_media"
     level: 1
     prerequisites: []
     onboarding: false
@@ -1368,6 +1786,7 @@ skills:
   - id: "garment_quality"
     name: {en: "Garment checking and finishing", hi: "कपड़ों की जाँच (चेकिंग) और फ़िनिशिंग"}
     category: "trade"
+    group: "creative_media"
     level: 1
     prerequisites: ["sewing_machine_operation"]
     onboarding: false
@@ -1377,6 +1796,7 @@ skills:
   - id: "dairy_management"
     name: {en: "Dairy and cattle management", hi: "डेयरी और पशुपालन"}
     category: "domain"
+    group: "farming_food"
     level: 1
     prerequisites: []
     onboarding: false
@@ -1386,6 +1806,7 @@ skills:
   - id: "poultry"
     name: {en: "Poultry farming", hi: "मुर्गी पालन"}
     category: "domain"
+    group: "farming_food"
     level: 1
     prerequisites: []
     onboarding: false
@@ -1395,6 +1816,7 @@ skills:
   - id: "agri_inputs"
     name: {en: "Seeds, fertiliser and pesticide knowledge", hi: "बीज, खाद और दवा (कीटनाशक) की जानकारी"}
     category: "domain"
+    group: "farming_food"
     level: 2
     prerequisites: []
     onboarding: false
@@ -1404,15 +1826,20 @@ skills:
   - id: "crop_advisory"
     name: {en: "Crop and soil advice to farmers", hi: "किसानों को फ़सल और मिट्टी की सलाह"}
     category: "domain"
+    group: "farming_food"
     level: 2
     prerequisites: ["agri_inputs"]
     onboarding: false
     keywords:
       en: ["crop management", "agronomy", "soil testing", "drip irrigation", "farmer meeting", "crop advisory", "organic farming", "agriculture extension"]
       hi: ["खेती", "फसल", "मिट्टी जांच", "जैविक खेती"]
+    can_do:
+      - {en: "Read a soil health card", hi: "मृदा स्वास्थ्य कार्ड पढ़ना"}
+      - {en: "Advise farmers on seeds, fertiliser and pests", hi: "किसानों को बीज, खाद और कीटों पर सलाह देना"}
   - id: "security_guarding"
     name: {en: "Security guarding (access control, patrolling)", hi: "सिक्योरिटी गार्ड का काम (गेट, गश्त)"}
     category: "domain"
+    group: "logistics_security"
     level: 1
     prerequisites: []
     onboarding: false
@@ -1422,6 +1849,7 @@ skills:
   - id: "reception_skills"
     name: {en: "Reception and front desk", hi: "रिसेप्शन और फ़्रंट डेस्क"}
     category: "domain"
+    group: "computer_office"
     level: 1
     prerequisites: ["customer_handling", "telephone_etiquette"]
     onboarding: false
@@ -1431,6 +1859,7 @@ skills:
   - id: "office_admin"
     name: {en: "Office administration (supplies, vendors, petty cash)", hi: "ऑफ़िस एडमिन (सामान, वेंडर, पेटी कैश)"}
     category: "domain"
+    group: "computer_office"
     level: 2
     prerequisites: ["computer_basics"]
     onboarding: false
@@ -1440,6 +1869,7 @@ skills:
   - id: "recruitment_basics"
     name: {en: "Recruitment basics (sourcing, screening)", hi: "भर्ती (रिक्रूटमेंट) की बुनियादी बातें"}
     category: "domain"
+    group: "computer_office"
     level: 2
     prerequisites: ["workplace_communication"]
     onboarding: false

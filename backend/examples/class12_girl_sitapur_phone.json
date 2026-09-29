@@ -34,10 +34,46 @@
           "en": "Boutiques and tailoring shops hire tailors; many work from home for local customers. You already have 1 of the 3 skills it needs. Matches your interest in working with people."
         },
         "demand": {
-          "hi": "लखनऊ: पिछले 90 दिनों में 10 नौकरियाँ",
-          "en": "Lucknow: 10 job posts in the last 90 days"
+          "hi": "कानपुर: 1, लखनऊ: 10 - पिछले 90 दिनों में नौकरियाँ",
+          "en": "Kanpur: 1, Lucknow: 10 job posts in the last 90 days"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 10,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=tailor&l=Sitapur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/tailor-jobs-in-sitapur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=tailor+jobs+in+Sitapur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "home_tutor",
@@ -50,10 +86,46 @@
           "en": "Parents and coaching centres pay tutors to teach school subjects and clear doubts. You will learn all 3 skills it needs on this path. Matches your interest in working with people."
         },
         "demand": {
-          "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
-          "en": "Lucknow: we haven't collected job posts for this role yet"
+          "hi": "कानपुर और लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Kanpur and Lucknow: we haven't collected job posts for this role yet"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 0,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=home+tutor&l=Sitapur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/home-tutor-jobs-in-sitapur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=home+tutor+jobs+in+Sitapur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "fnb_steward",
@@ -66,10 +138,46 @@
           "en": "Hotels, restaurants, cafés and banquet halls hire trained service staff. You will learn all 4 skills it needs on this path. Matches your interest in working with people."
         },
         "demand": {
-          "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
-          "en": "Lucknow: we haven't collected job posts for this role yet"
+          "hi": "कानपुर और लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Kanpur and Lucknow: we haven't collected job posts for this role yet"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 0,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=steward+waiter&l=Sitapur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/steward-waiter-jobs-in-sitapur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=steward+waiter+jobs+in+Sitapur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "social_media_executive",
@@ -82,10 +190,46 @@
           "en": "Local businesses, coaching centres and agencies hire people to run Instagram, Facebook and YouTube pages. You already have 1 of the 4 skills it needs. Matches your interest in working with people. It needs a little more English than you have now."
         },
         "demand": {
-          "hi": "लखनऊ: पिछले 90 दिनों में सिर्फ़ 1 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Lucknow: only 1 job post in the last 90 days - not enough data to be sure"
+          "hi": "लखनऊ: पिछले 90 दिनों की 1 नौकरियाँ मिलीं - हमारा सैंपल छोटा है, इसलिए पक्का नहीं कह सकते",
+          "en": "Lucknow: we found 1 job post from the last 90 days - a small sample, so not enough to be sure"
         },
-        "fit": "stretch"
+        "fit": "stretch",
+        "recentJobs": [],
+        "jobsCount": 0,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=Social+media+executive&l=Sitapur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/social-media-executive-jobs-in-sitapur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=Social+media+executive+jobs+in+Sitapur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "solar_technician",
@@ -98,10 +242,46 @@
           "en": "Rooftop solar schemes and solar companies need trained installers and maintenance technicians. You will learn all 4 skills it needs on this path."
         },
         "demand": {
-          "hi": "लखनऊ: पिछले 90 दिनों में सिर्फ़ 9 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Lucknow: only 9 job posts in the last 90 days - not enough data to be sure"
+          "hi": "लखनऊ: पिछले 90 दिनों की 9 नौकरियाँ मिलीं - हमारा सैंपल छोटा है, इसलिए पक्का नहीं कह सकते",
+          "en": "Lucknow: we found 9 job posts from the last 90 days - a small sample, so not enough to be sure"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 9,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=solar+technician&l=Sitapur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/solar-technician-jobs-in-sitapur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=solar+technician+jobs+in+Sitapur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "plumber",
@@ -114,10 +294,46 @@
           "en": "Builders, hotels and households need trained plumbers for pipelines and bathroom fittings. You already have 1 of the 3 skills it needs."
         },
         "demand": {
-          "hi": "लखनऊ: पिछले 90 दिनों में सिर्फ़ 1 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Lucknow: only 1 job post in the last 90 days - not enough data to be sure"
+          "hi": "लखनऊ: पिछले 90 दिनों की 1 नौकरियाँ मिलीं - हमारा सैंपल छोटा है, इसलिए पक्का नहीं कह सकते",
+          "en": "Lucknow: we found 1 job post from the last 90 days - a small sample, so not enough to be sure"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 1,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=Plumber&l=Sitapur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/plumber-jobs-in-sitapur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=Plumber+jobs+in+Sitapur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "welder",
@@ -130,10 +346,46 @@
           "en": "Fabrication shops, construction and factories hire skilled welders (arc, MIG, TIG). You will learn all 4 skills it needs on this path."
         },
         "demand": {
-          "hi": "लखनऊ: पिछले 90 दिनों में सिर्फ़ 2 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Lucknow: only 2 job posts in the last 90 days - not enough data to be sure"
+          "hi": "कानपुर और लखनऊ: पिछले 90 दिनों की 3 नौकरियाँ मिलीं - हमारा सैंपल छोटा है, इसलिए पक्का नहीं कह सकते",
+          "en": "Kanpur and Lucknow: we found 3 job posts from the last 90 days - a small sample, so not enough to be sure"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 3,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=welder&l=Sitapur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/welder-jobs-in-sitapur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=welder+jobs+in+Sitapur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "housekeeping_attendant",
@@ -146,10 +398,46 @@
           "en": "Hotels, hospitals, malls and offices hire trained housekeeping staff. You will learn all 3 skills it needs on this path."
         },
         "demand": {
-          "hi": "लखनऊ: पिछले 90 दिनों में सिर्फ़ 2 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Lucknow: only 2 job posts in the last 90 days - not enough data to be sure"
+          "hi": "लखनऊ: पिछले 90 दिनों की 2 नौकरियाँ मिलीं - हमारा सैंपल छोटा है, इसलिए पक्का नहीं कह सकते",
+          "en": "Lucknow: we found 2 job posts from the last 90 days - a small sample, so not enough to be sure"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 2,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=housekeeping+attendant&l=Sitapur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/housekeeping-attendant-jobs-in-sitapur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=housekeeping+attendant+jobs+in+Sitapur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "telecaller",
@@ -162,10 +450,46 @@
           "en": "Loan, insurance, education and real-estate firms hire tele-callers who speak clear Hindi on the phone. You already have 1 of the 4 skills it needs. Matches your interest in working with people. Training for this is usually full-time at a centre - possible if you can give about 25 hours a week."
         },
         "demand": {
-          "hi": "लखनऊ: पिछले 90 दिनों में 29 नौकरियाँ",
-          "en": "Lucknow: 29 job posts in the last 90 days"
+          "hi": "कानपुर: 12, लखनऊ: 29 - पिछले 90 दिनों में नौकरियाँ",
+          "en": "Kanpur: 12, Lucknow: 29 job posts in the last 90 days"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 35,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=telecaller&l=Sitapur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/telecaller-jobs-in-sitapur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=telecaller+jobs+in+Sitapur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "retail_sales_associate",
@@ -178,10 +502,46 @@
           "en": "Showrooms, malls and brand stores hire staff to help customers choose and buy products. You will learn all 4 skills it needs on this path. Matches your interest in working with people. Training for this is usually full-time at a centre - possible if you can give about 25 hours a week."
         },
         "demand": {
-          "hi": "लखनऊ: पिछले 90 दिनों में सिर्फ़ 2 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Lucknow: only 2 job posts in the last 90 days - not enough data to be sure"
+          "hi": "लखनऊ: पिछले 90 दिनों की 2 नौकरियाँ मिलीं - हमारा सैंपल छोटा है, इसलिए पक्का नहीं कह सकते",
+          "en": "Lucknow: we found 2 job posts from the last 90 days - a small sample, so not enough to be sure"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 0,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=Retail+sales+associate&l=Sitapur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/retail-sales-associate-jobs-in-sitapur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=Retail+sales+associate+jobs+in+Sitapur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "hair_stylist",
@@ -194,10 +554,46 @@
           "en": "Unisex salons and barber chains hire trained hair stylists. You will learn all 3 skills it needs on this path. Matches your interest in working with people. Training for this is usually full-time at a centre - possible if you can give about 25 hours a week."
         },
         "demand": {
-          "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
-          "en": "Lucknow: we haven't collected job posts for this role yet"
+          "hi": "कानपुर और लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Kanpur and Lucknow: we haven't collected job posts for this role yet"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 0,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=hair+stylist&l=Sitapur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/hair-stylist-jobs-in-sitapur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=hair+stylist+jobs+in+Sitapur&ibp=htl;jobs"
+          }
+        ]
       }
     ],
     "selectedRoleId": "tailor",
@@ -343,8 +739,8 @@
     "weeklyHours": 7,
     "notes": [
       {
-        "hi": "आप दूसरी जगह जाने को तैयार हैं, इसलिए नौकरियों की गिनती में लखनऊ भी शामिल है।",
-        "en": "You are willing to move, so job numbers include Lucknow."
+        "hi": "आप दूसरी जगह जाने को तैयार हैं, इसलिए नौकरियों की गिनती में कानपुर और लखनऊ भी शामिल है।",
+        "en": "You are willing to move, so job numbers include Kanpur and Lucknow."
       },
       {
         "hi": "उषा सिलाई स्कूल – सिलाई ट्रेनिंग (गाँव/मोहल्ले के स्कूल) की कक्षाएँ पास के ट्रेनिंग सेंटर में होती हैं, आम तौर पर फ़ुल-टाइम (हफ़्ते में लगभग 25 घंटे) - अपने ज़िले में उपलब्धता पता कर लें।",

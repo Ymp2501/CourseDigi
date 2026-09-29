@@ -1,14 +1,15 @@
-// The roadmap: hero (title, one-line summary, total cost) → "Your path" first, drawn as a lit road whose finished
+// A plan's page. #/plans/:planId opens that plan; #/roadmap opens the plan used last (my job plan for most people).
+// Job plans: hero (title, one-line summary, total cost) → "Your path" first, drawn as a lit road whose finished
 // part glows marigold (progress saved on this phone). Phones (<48rem): three tabs — Path · Jobs · My answers.
 // Wider screens: the path as the main column, suggested jobs + the job box in a slim side column, answers folded
-// away under "Edit my answers".
-import { useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
+// away under "Edit my answers". Skill plans render ./SkillRoadmap (its own chunk) with the same road.
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { useI18n } from '../i18n';
 import { useSession } from '../store/session';
 import { useAsync } from '../lib/useAsync';
 import { useMedia } from '../lib/useMedia';
 import * as api from '../api';
-import type { City, CourseStatus, ProgressData, Roadmap, RoadmapStep, RoleMatch } from '../api';
+import type { City, JobPlan, ProgressData, Roadmap, RoleMatch } from '../api';
 import { firstUnanswered } from '../config/questions';
 import { ProfileGate } from '../components/ProfileGate';
 import { PageHero } from '../components/PageHero';
@@ -17,29 +18,59 @@ import { Link } from '../lib/router';
 import { PillLink } from '../components/PillButton';
 import { Chip, Spinner } from '../components/Bits';
 import { ArrowRight, Check, CircleDot } from '../components/Icons';
-import { CourseChips, CourseMore, OpenCourse } from '../components/CourseMeta';
 import { AnswerSummary } from '../components/AnswerSummary';
 import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
 import { Skeleton } from '../components/Skeleton';
 import { FieldError } from '../components/Form';
+import { Road, Tabs, totalCostText } from '../components/RoadParts';
 
-const TABS = ['path', 'jobs', 'answers'] as const;
-type Tab = (typeof TABS)[number];
+const SkillRoadmap = lazy(() => import('./SkillRoadmap'));
 const NO_PROGRESS: ProgressData = { courses: [] };
 
-export default function RoadmapScreen() {
+export default function RoadmapScreen({ params }: { params: Record<string, string> }) {
   return (
     <ProfileGate>
-      <RoadmapView />
+      <PlanSwitch planId={params.planId} />
     </ProfileGate>
   );
 }
 
-function RoadmapView() {
+function PlanSwitch({ planId }: { planId?: string }) {
+  const { t } = useI18n();
+  const session = useSession();
+  const plan = planId ? session.plans.find((p) => p.id === planId) : api.latestPlan(session.profile);
+  const { openPlan } = session;
+  const id = plan?.id;
+  useEffect(() => {
+    if (id) openPlan(id);
+  }, [id, openPlan]);
+
+  if (!plan)
+    return (
+      <div className="shell narrow page">
+        {planId ? (
+          <StateView kind="empty" art="lost" title={t('plans.notFound.title')} body={t('plans.notFound.body')} showHome={false} actions={<PillLink to="/plans" arrow>{t('menu.plans')}</PillLink>} />
+        ) : (
+          <StateView kind="empty" title={t('roadmap.incomplete.title')} body={t('roadmap.incomplete.body')} showHome={false} actions={<PillLink to="/onboarding/want" arrow>{t('common.continue')}</PillLink>} />
+        )}
+      </div>
+    );
+  if (plan.kind === 'skill')
+    return (
+      <Suspense fallback={<div className="shell narrow page"><Skeleton label={t('skillPath.loading')} kind="steps" /></div>}>
+        <SkillRoadmap key={plan.id} plan={plan} />
+      </Suspense>
+    );
+  return <RoadmapView key={plan.id} plan={plan} />;
+}
+
+function RoadmapView({ plan }: { plan: JobPlan }) {
   const { t, pick, num } = useI18n();
   const session = useSession();
-  const { answers, isGuest } = session;
-  const [roleId, setRoleId] = useState(session.selectedRoleId);
+  const { isGuest } = session;
+  const { answers } = plan;
+  const [roleId, setRoleId] = useState(plan.selectedRoleId);
+  const planQuery = `plan=${encodeURIComponent(plan.id)}`;
   const wide = useMedia('(min-width: 48rem)');
   const missing = firstUnanswered(answers);
   const rm = useAsync<Roadmap | null>(
@@ -54,7 +85,7 @@ function RoadmapView() {
   if (missing)
     return (
       <div className="shell narrow page">
-        <StateView kind="empty" title={t('roadmap.incomplete.title')} body={t('roadmap.incomplete.body')} showHome={false} actions={<PillLink to={`/onboarding/${missing.id}`} arrow>{t('common.continue')}</PillLink>} />
+        <StateView kind="empty" title={t('roadmap.incomplete.title')} body={t('roadmap.incomplete.body')} showHome={false} actions={<PillLink to={`/onboarding/${missing.id}?${planQuery}`} arrow>{t('common.continue')}</PillLink>} />
       </div>
     );
   if (!rm.data) {
@@ -70,7 +101,7 @@ function RoadmapView() {
           kind="empty"
           title={t('roadmap.noRoles.title')}
           body={t('roadmap.noRoles.body')}
-          actions={<PillLink to="/onboarding/qualification?return=roadmap" arrow>{t('roadmap.editAnswers')}</PillLink>}
+          actions={<PillLink to={`/onboarding/qualification?return=plan&${planQuery}`} arrow>{t('roadmap.editAnswers')}</PillLink>}
         />
       </div>
     );
@@ -79,15 +110,11 @@ function RoadmapView() {
   const currentId = roleId && r.roles.some((x) => x.roleId === roleId) ? roleId : r.selectedRoleId;
   const selected = r.roles.find((x) => x.roleId === currentId)!;
   const pathRole = r.roles.find((x) => x.roleId === r.selectedRoleId) ?? selected;
-  // "Total cost": the paid courses added up; "about … (estimate)" when any of them is our estimate
-  const anyEstimate = r.steps.some((s) => s.course.costInr > 0 && s.course.costEstimate);
-  const totalCost = r.totalCostInr === 0
-    ? t('roadmap.totalFree')
-    : t(anyEstimate ? 'roadmap.totalAbout' : 'roadmap.total', { cost: num(r.totalCostInr) });
   const choose = (id: string) => {
     setRoleId(id);
-    session.selectRole(id).catch(() => undefined); // remembering the choice is nice-to-have
+    session.selectRole(id, plan.id).catch(() => undefined); // remembering the choice is nice-to-have
   };
+  const totalCost = totalCostText(t, num, r.steps, r.totalCostInr);
   const status = new Map((progress.data ?? NO_PROGRESS).courses.map((c) => [c.courseId, c.status]));
   const hasJobs = selected.jobsCount !== undefined && !!answers.cityId;
 
@@ -178,14 +205,14 @@ function RoadmapView() {
     <>
       <h2 id="answers-title" className="visually-hidden">{t('roadmap.answersTitle')}</h2>
       <p className="muted">{t('roadmap.answersHelp')}</p>
-      <AnswerSummary answers={answers} returnTo="roadmap" />
+      <AnswerSummary answers={answers} returnTo="plan" planId={plan.id} />
     </>
   );
 
   return (
     <>
       <PageHero
-        eyebrow={t('roadmap.eyebrow')}
+        eyebrow={plan.title || t('roadmap.eyebrow')}
         title={t('roadmap.title')}
         lead={
           <>
@@ -213,46 +240,10 @@ function RoadmapView() {
             </details>
           </div>
         ) : (
-          <Tabs panels={{ path, jobs, answers: answersPanel }} />
+          <Tabs label={t('roadmap.tabsLabel')} tabs={[['path', t('roadmap.tab.path')], ['jobs', t('roadmap.tab.jobs')], ['answers', t('roadmap.tab.answers')]]} panels={{ path, jobs, answers: answersPanel }} />
         )}
       </div>
     </>
-  );
-}
-
-/** Phone tabs: role=tablist, arrow keys / Home / End move between tabs (automatic activation). */
-function Tabs({ panels }: { panels: Record<Tab, ReactNode> }) {
-  const { t } = useI18n();
-  const [tab, setTab] = useState<Tab>('path');
-  const refs = useRef<Partial<Record<Tab, HTMLButtonElement | null>>>({});
-  const onKey = (e: KeyboardEvent) => {
-    const i = TABS.indexOf(tab);
-    const to = e.key === 'ArrowRight' ? (i + 1) % TABS.length : e.key === 'ArrowLeft' ? (i + TABS.length - 1) % TABS.length
-      : e.key === 'Home' ? 0 : e.key === 'End' ? TABS.length - 1 : -1;
-    if (to < 0) return;
-    e.preventDefault();
-    setTab(TABS[to]);
-    refs.current[TABS[to]]?.focus();
-  };
-  return (
-    <div className="rm rm--tabs">
-      <div className="tabs" role="tablist" aria-label={t('roadmap.tabsLabel')}>
-        {TABS.map((k) => (
-          <button
-            key={k} ref={(el) => (refs.current[k] = el)} type="button" role="tab" id={`tab-${k}`}
-            aria-selected={tab === k} aria-controls={`panel-${k}`} tabIndex={tab === k ? 0 : -1}
-            className="tabs__tab" onClick={() => setTab(k)} onKeyDown={onKey}
-          >
-            {t(`roadmap.tab.${k}`)}
-          </button>
-        ))}
-      </div>
-      {TABS.map((k) => (
-        <section key={k} role="tabpanel" id={`panel-${k}`} aria-labelledby={`tab-${k}`} tabIndex={0} hidden={tab !== k} className="tabs__panel">
-          {panels[k]}
-        </section>
-      ))}
-    </div>
   );
 }
 
@@ -276,56 +267,5 @@ function RoleJobs({ role, city, cityId }: { role: RoleMatch; city: City | null; 
         {t('jobs.openPage')} <ArrowRight />
       </Link>
     </>
-  );
-}
-
-type StepState = 'done' | 'started' | 'todo';
-const stateOf = (s?: CourseStatus): StepState => (s === 'finished' ? 'done' : s === 'in_progress' ? 'started' : 'todo');
-
-/**
- * The course steps as a lit road: each step is a small glowing gate; the road between gates is blue with marigold
- * dashes, and fills marigold up to the learner's progress (finished steps light their stretch, a started one half).
- */
-function Road({ steps, status }: { steps: RoadmapStep[]; status: Map<string, CourseStatus> }) {
-  const states = steps.map((s) => stateOf(status.get(s.course.id)));
-  const next = states.findIndex((s) => s !== 'done');
-  return (
-    <ol className="road">
-      {steps.map((s, i) => <StepCard key={s.course.id} step={s} n={i + 1} state={states[i]} next={i === next} />)}
-    </ol>
-  );
-}
-
-function StepCard({ step, n, state, next }: { step: RoadmapStep; n: number; state: StepState; next: boolean }) {
-  const { t, pick } = useI18n();
-  const c = step.course;
-  return (
-    <li className={`road__step is-${state}${next ? ' is-next' : ''}`}>
-      <span className="gate" aria-hidden="true">{state === 'done' ? <Check /> : n}</span>
-      <article className="step__card">
-        <p className="visually-hidden">{t('roadmap.stepN', { n })}</p>
-        <h3 className="step__title">{pick(c.title)}</h3>
-        <p className="step__provider">
-          {c.provider}
-          {state !== 'todo' && <span className={`state-tag state-tag--${state}`}>{t(`progress.status.${state === 'done' ? 'finished' : 'in_progress'}`)}</span>}
-        </p>
-        <CourseChips course={c} duration={t(step.weeks === 1 ? 'roadmap.weeksOne' : 'roadmap.weeksMany', { n: step.weeks })} />
-        <div className="cfoot">
-        <CourseMore course={c}>
-          {step.after.length > 0 && <div><dt>{t('roadmap.after')}</dt><dd>{step.after.map(pick).join(', ')}</dd></div>}
-          {c.costInr > 0 && c.whyPaid && (
-            <div>
-              <dt>{t('roadmap.whyPaid')}</dt>
-              <dd>
-                {pick(c.whyPaid)}
-                {step.freeAlternative && <> <strong>{t('roadmap.freeOption')}</strong> {pick(step.freeAlternative.title)}</>}
-              </dd>
-            </div>
-          )}
-        </CourseMore>
-        <OpenCourse url={c.url} provider={c.provider} />
-        </div>
-      </article>
-    </li>
   );
 }

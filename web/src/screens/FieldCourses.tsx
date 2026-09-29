@@ -9,7 +9,7 @@ import { ApiError, type FieldCourseFilters, type FieldCourses as Page } from '..
 import { PageHero } from '../components/PageHero';
 import { Pill, PillLink } from '../components/PillButton';
 import { Spinner } from '../components/Bits';
-import { ArrowLeft } from '../components/Icons';
+import { ArrowLeft, ArrowRight } from '../components/Icons';
 import { CourseCard } from '../components/CourseCard';
 import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
 import { FieldError } from '../components/Form';
@@ -117,6 +117,9 @@ export default function FieldCourses({ params }: { params: Record<string, string
             ))}
           </div>
         </fieldset>
+        <p className="skill-link" data-rv="">
+          <Link className="text-link" to={`/skills?group=${encodeURIComponent(fieldId)}`}>{t('skills.fromField')} <ArrowRight /></Link>
+        </p>
         {body}
       </div>
     </>

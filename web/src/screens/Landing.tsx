@@ -77,11 +77,10 @@ export default function Landing() {
               {status === 'none' ? (
                 <PillLink to="/start" arrow>{t('landing.cta')}</PillLink>
               ) : (
-                <>
-                  <PillLink to="/roadmap" arrow>{t('landing.continue')}</PillLink>
-                  <PillLink to="/start-over" variant="light">{t('startOver.cta')}</PillLink>
-                </>
+                <PillLink to="/roadmap" arrow>{t('landing.continue')}</PillLink>
               )}
+              <PillLink to="/skills" variant="light">{t('landing.learnSkill')}</PillLink>
+              {status !== 'none' && <PillLink to="/start-over" variant="outline">{t('startOver.cta')}</PillLink>}
               <Pill variant="outline" onClick={toHow}>{t('landing.how')}</Pill>
             </div>
             {status === 'none' && storageBlocked && <p>{t('landing.storageBlocked')}</p>}

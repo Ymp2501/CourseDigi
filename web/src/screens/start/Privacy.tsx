@@ -28,16 +28,22 @@ export default function Privacy() {
     setError(undefined);
     try {
       session.createAccount(year!);
-      navigate('/onboarding/qualification', { replace: true });
+      goOn();
     } catch (e) {
       if (e instanceof api.ApiError && e.code === 'storage') setBlocked(true);
       else setError(t(errorMessageKey(e)));
     }
   };
 
+  // Next: back to what they picked before "Get started" (e.g. a skill), else the first question (job or skill).
+  const goOn = () => {
+    navigate(session.intent ?? '/onboarding/want', { replace: true });
+    session.setIntent(undefined);
+  };
+
   const asGuest = () => {
     session.startGuest(year!);
-    navigate('/onboarding/qualification', { replace: true });
+    goOn();
   };
 
   if (creating && blocked)

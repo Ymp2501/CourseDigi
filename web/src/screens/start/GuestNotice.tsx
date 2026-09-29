@@ -1,7 +1,6 @@
 import { useI18n } from '../../i18n';
 import { useSession } from '../../store/session';
 import { navigate } from '../../lib/router';
-import { firstUnanswered } from '../../config/questions';
 import { PageTitle } from '../../components/PageTitle';
 import { Pill, PillLink } from '../../components/PillButton';
 import { BackButton, Eyebrow } from '../../components/Bits';
@@ -22,8 +21,10 @@ export default function GuestNotice() {
 
   const go = () => {
     if (year) session.startGuest(year);
-    const q = firstUnanswered(year ? {} : session.answers);
-    navigate(q ? `/onboarding/${q.id}` : '/roadmap', { replace: true });
+    // New guest: back to what they picked before (e.g. a skill), else the first question (job or skill).
+    const to = year ? session.intent ?? '/onboarding/want' : session.plans.length ? '/roadmap' : '/onboarding/want';
+    session.setIntent(undefined);
+    navigate(to, { replace: true });
   };
 
   return (

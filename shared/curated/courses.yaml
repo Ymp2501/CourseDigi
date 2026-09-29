@@ -19,6 +19,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["smartphone_internet", "internet_email", "digital_payments", "cyber_safety"]
+    skill_depth: {smartphone_internet: basic, internet_email: basic, digital_payments: basic, cyber_safety: basic}
     fields: ["customer_service_bpo", "sales_retail_ecommerce", "logistics_warehouse", "bfsi_accounts"]
     free_alternative_id: null
     why_paid: null
@@ -44,6 +45,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["computer_basics", "internet_email", "ms_word", "excel_basic", "ms_powerpoint", "digital_payments", "cyber_safety"]
+    skill_depth: {computer_basics: intermediate, internet_email: basic, ms_word: intermediate, excel_basic: intermediate, ms_powerpoint: intermediate, digital_payments: basic, cyber_safety: basic}
     fields: ["data_entry_backoffice", "office_admin_hr", "it_support", "education_teaching"]
     free_alternative_id: "spoken_libreoffice_writer"
     why_paid: {en: "A government certificate that many job ads (and all government computer-operator jobs) ask for by name.", hi: "सरकारी सर्टिफ़िकेट जो कई नौकरी विज्ञापनों (और सभी सरकारी कंप्यूटर ऑपरेटर नौकरियों) में नाम लेकर माँगा जाता है।"}
@@ -69,6 +71,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["computer_basics", "internet_email", "smartphone_internet"]
+    skill_depth: {computer_basics: basic, internet_email: basic, smartphone_internet: basic}
     fields: ["data_entry_backoffice", "office_admin_hr"]
     free_alternative_id: "spoken_libreoffice_writer"
     why_paid: {en: "Short NIELIT government certificate for absolute beginners.", hi: "बिल्कुल नए लोगों के लिए NIELIT का छोटा सरकारी सर्टिफ़िकेट।"}
@@ -94,6 +97,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["computer_basics", "excel_basic", "ms_word", "internet_email", "html_css", "python_basics"]
+    skill_depth: {computer_basics: intermediate, excel_basic: intermediate, ms_word: intermediate, internet_email: basic, html_css: intermediate, python_basics: intermediate}
     fields: ["it_support", "web_app_dev", "education_teaching", "data_entry_backoffice"]
     free_alternative_id: "cisco_python_essentials_1"
     why_paid: {en: "One-year government IT qualification valued for computer instructor and government IT jobs.", hi: "एक साल की सरकारी IT योग्यता — कंप्यूटर इंस्ट्रक्टर और सरकारी IT नौकरियों में मानी जाती है।"}
@@ -117,6 +121,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["smartphone_internet", "internet_email", "digital_payments", "cyber_safety"]
+    skill_depth: {smartphone_internet: basic, internet_email: basic, digital_payments: basic, cyber_safety: basic}
     fields: ["customer_service_bpo", "logistics_warehouse", "sales_retail_ecommerce", "bfsi_accounts"]
     free_alternative_id: null
     why_paid: null
@@ -140,6 +145,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["cyber_safety", "smartphone_internet"]
+    skill_depth: {cyber_safety: basic, smartphone_internet: basic}
     fields: ["bfsi_accounts", "customer_service_bpo", "it_support"]
     free_alternative_id: null
     why_paid: null
@@ -163,6 +169,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["ai_tools_basics"]
+    skill_depth: {ai_tools_basics: basic}
     fields: ["customer_service_bpo", "digital_marketing", "data_entry_backoffice"]
     free_alternative_id: null
     why_paid: null
@@ -186,6 +193,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["english_basic", "spoken_english"]
+    skill_depth: {english_basic: intermediate, spoken_english: intermediate}
     fields: ["customer_service_bpo", "hospitality_food", "sales_retail_ecommerce", "office_admin_hr"]
     free_alternative_id: null
     why_paid: null
@@ -209,6 +217,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["english_basic", "spoken_english", "english_writing"]
+    skill_depth: {english_basic: intermediate, spoken_english: intermediate, english_writing: intermediate}
     fields: ["customer_service_bpo", "office_admin_hr", "hospitality_food"]
     free_alternative_id: null
     why_paid: null
@@ -232,6 +241,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["workplace_communication", "english_writing", "spoken_english"]
+    skill_depth: {workplace_communication: intermediate, english_writing: intermediate, spoken_english: intermediate}
     fields: ["customer_service_bpo", "office_admin_hr", "education_teaching"]
     free_alternative_id: null
     why_paid: null
@@ -255,6 +265,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["workplace_communication", "telephone_etiquette", "teamwork", "time_management", "interview_skills"]
+    skill_depth: {workplace_communication: intermediate, telephone_etiquette: basic, teamwork: basic, time_management: basic, interview_skills: intermediate}
     fields: ["customer_service_bpo", "office_admin_hr", "software_testing", "web_app_dev"]
     free_alternative_id: null
     why_paid: null
@@ -278,6 +289,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["workplace_communication", "email_etiquette", "interview_skills", "grooming_etiquette", "time_management"]
+    skill_depth: {workplace_communication: basic, email_etiquette: basic, interview_skills: basic, grooming_etiquette: basic, time_management: basic}
     fields: ["customer_service_bpo", "office_admin_hr", "data_entry_backoffice", "sales_retail_ecommerce"]
     free_alternative_id: null
     why_paid: null
@@ -301,6 +313,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["workplace_communication", "interview_skills", "teamwork", "problem_solving"]
+    skill_depth: {workplace_communication: basic, interview_skills: basic, teamwork: basic, problem_solving: basic}
     fields: ["customer_service_bpo", "sales_retail_ecommerce", "office_admin_hr", "logistics_warehouse"]
     free_alternative_id: null
     why_paid: null
@@ -324,6 +337,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["workplace_communication", "email_etiquette", "english_writing"]
+    skill_depth: {workplace_communication: basic, email_etiquette: basic, english_writing: basic}
     fields: ["customer_service_bpo", "office_admin_hr", "web_app_dev"]
     free_alternative_id: null
     why_paid: null
@@ -347,6 +361,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["basic_maths"]
+    skill_depth: {basic_maths: intermediate}
     fields: ["sales_retail_ecommerce", "bfsi_accounts", "logistics_warehouse", "education_teaching"]
     free_alternative_id: null
     why_paid: null
@@ -370,6 +385,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["statistics_basics", "basic_maths"]
+    skill_depth: {statistics_basics: intermediate, basic_maths: basic}
     fields: ["data_analytics"]
     free_alternative_id: null
     why_paid: null
@@ -393,6 +409,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["sql_basics"]
+    skill_depth: {sql_basics: basic}
     fields: ["data_analytics", "software_testing", "web_app_dev"]
     free_alternative_id: null
     why_paid: null
@@ -418,6 +435,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["driving_two_wheeler"]
+    skill_depth: {driving_two_wheeler: basic}
     fields: ["logistics_warehouse", "sales_retail_ecommerce", "bfsi_accounts", "agriculture_allied"]
     free_alternative_id: null
     why_paid: {en: "A valid driving licence is required for delivery, field-sales and field-officer jobs.", hi: "डिलीवरी, फ़ील्ड सेल्स और फ़ील्ड ऑफ़िसर की नौकरी के लिए ड्राइविंग लाइसेंस ज़रूरी है।"}
@@ -441,6 +459,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["ms_word", "computer_basics"]
+    skill_depth: {ms_word: basic, computer_basics: basic}
     fields: ["data_entry_backoffice", "office_admin_hr"]
     free_alternative_id: null
     why_paid: null
@@ -464,6 +483,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["excel_basic", "computer_basics"]
+    skill_depth: {excel_basic: basic, computer_basics: basic}
     fields: ["data_entry_backoffice", "office_admin_hr", "bfsi_accounts"]
     free_alternative_id: null
     why_paid: null
@@ -487,6 +507,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["ms_powerpoint"]
+    skill_depth: {ms_powerpoint: basic}
     fields: ["office_admin_hr", "education_teaching"]
     free_alternative_id: null
     why_paid: null
@@ -510,6 +531,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["excel_basic"]
+    skill_depth: {excel_basic: basic}
     fields: ["data_entry_backoffice", "office_admin_hr", "bfsi_accounts", "sales_retail_ecommerce"]
     free_alternative_id: null
     why_paid: null
@@ -533,6 +555,7 @@ courses:
     recognition: "completion"
     prerequisites: ["gl_excel_beginners"]
     skills: ["excel_advanced", "mis_reporting"]
+    skill_depth: {excel_advanced: basic, mis_reporting: basic}
     fields: ["data_entry_backoffice", "data_analytics", "bfsi_accounts"]
     free_alternative_id: null
     why_paid: null
@@ -556,6 +579,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["power_bi", "data_analysis"]
+    skill_depth: {power_bi: basic, data_analysis: basic}
     fields: ["data_analytics", "data_entry_backoffice"]
     free_alternative_id: null
     why_paid: null
@@ -579,6 +603,7 @@ courses:
     recognition: "industry"
     prerequisites: ["ms_learn_data_analytics_intro"]
     skills: ["power_bi", "data_analysis", "mis_reporting"]
+    skill_depth: {power_bi: intermediate, data_analysis: intermediate, mis_reporting: intermediate}
     fields: ["data_analytics"]
     free_alternative_id: null
     why_paid: null
@@ -602,6 +627,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["google_workspace", "excel_basic"]
+    skill_depth: {google_workspace: basic, excel_basic: basic}
     fields: ["data_entry_backoffice", "office_admin_hr", "education_teaching"]
     free_alternative_id: null
     why_paid: null
@@ -625,6 +651,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["hardware_basics", "it_troubleshooting"]
+    skill_depth: {hardware_basics: basic, it_troubleshooting: basic}
     fields: ["it_support"]
     free_alternative_id: null
     why_paid: null
@@ -648,6 +675,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["networking_basics", "broadband_installation"]
+    skill_depth: {networking_basics: basic, broadband_installation: basic}
     fields: ["it_support", "mobile_telecom", "security_services"]
     free_alternative_id: null
     why_paid: null
@@ -671,6 +699,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["cyber_safety"]
+    skill_depth: {cyber_safety: basic}
     fields: ["it_support", "bfsi_accounts"]
     free_alternative_id: null
     why_paid: null
@@ -694,6 +723,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["linux_basics"]
+    skill_depth: {linux_basics: basic}
     fields: ["it_support", "web_app_dev"]
     free_alternative_id: null
     why_paid: null
@@ -724,6 +754,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["hardware_basics", "it_troubleshooting", "networking_basics", "linux_basics", "customer_handling", "cyber_safety"]
+    skill_depth: {hardware_basics: advanced, it_troubleshooting: advanced, networking_basics: intermediate, linux_basics: intermediate, customer_handling: intermediate, cyber_safety: intermediate}
     fields: ["it_support"]
     free_alternative_id: "cisco_networking_basics"
     why_paid: {en: "Well-known employer brand, full job-ready path with labs; apply for Coursera financial aid first — it is often approved.", hi: "जाना-माना नाम, लैब के साथ पूरा जॉब-रेडी कोर्स; पहले Coursera फ़ाइनेंशियल एड माँगें — अक्सर मिल जाती है।"}
@@ -747,6 +778,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["hardware_basics", "it_troubleshooting", "networking_basics", "customer_handling"]
+    skill_depth: {hardware_basics: intermediate, it_troubleshooting: intermediate, networking_basics: intermediate, customer_handling: basic}
     fields: ["it_support"]
     free_alternative_id: null
     why_paid: null
@@ -770,6 +802,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["cloud_basics"]
+    skill_depth: {cloud_basics: basic}
     fields: ["it_support", "web_app_dev"]
     free_alternative_id: null
     why_paid: null
@@ -793,6 +826,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["cloud_basics"]
+    skill_depth: {cloud_basics: basic}
     fields: ["it_support", "web_app_dev"]
     free_alternative_id: null
     why_paid: null
@@ -820,6 +854,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["computer_basics", "ms_word", "excel_basic", "internet_email", "html_css", "hardware_basics"]
+    skill_depth: {computer_basics: advanced, ms_word: advanced, excel_basic: advanced, internet_email: intermediate, html_css: intermediate, hardware_basics: intermediate}
     fields: ["data_entry_backoffice", "it_support", "office_admin_hr"]
     free_alternative_id: "bharatskills_copa_content"
     why_paid: {en: "Full-time practical training with a nationally recognised trade certificate and apprenticeship route.", hi: "पूरे साल की प्रैक्टिकल ट्रेनिंग, राष्ट्रीय ट्रेड सर्टिफ़िकेट और अप्रेंटिसशिप का रास्ता।"}
@@ -843,6 +878,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["computer_basics", "ms_word", "excel_basic", "internet_email"]
+    skill_depth: {computer_basics: intermediate, ms_word: intermediate, excel_basic: intermediate, internet_email: basic}
     fields: ["data_entry_backoffice", "it_support"]
     free_alternative_id: null
     why_paid: null
@@ -866,6 +902,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["manual_testing", "problem_solving"]
+    skill_depth: {manual_testing: intermediate, problem_solving: basic}
     fields: ["software_testing"]
     free_alternative_id: null
     why_paid: null
@@ -889,6 +926,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["manual_testing", "bug_tracking"]
+    skill_depth: {manual_testing: basic, bug_tracking: basic}
     fields: ["software_testing"]
     free_alternative_id: null
     why_paid: null
@@ -912,6 +950,7 @@ courses:
     recognition: "industry"
     prerequisites: ["nptel_programming_java"]
     skills: ["automation_testing"]
+    skill_depth: {automation_testing: basic}
     fields: ["software_testing"]
     free_alternative_id: null
     why_paid: null
@@ -935,6 +974,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["api_testing"]
+    skill_depth: {api_testing: basic}
     fields: ["software_testing"]
     free_alternative_id: null
     why_paid: null
@@ -958,6 +998,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["manual_testing", "bug_tracking"]
+    skill_depth: {manual_testing: intermediate, bug_tracking: basic}
     fields: ["software_testing"]
     free_alternative_id: "nptel_software_testing"
     why_paid: {en: "The best-known testing certificate; some companies prefer it for QA freshers.", hi: "टेस्टिंग का सबसे जाना-माना सर्टिफ़िकेट; कुछ कंपनियाँ QA फ़्रेशर्स में इसे पसंद करती हैं।"}
@@ -975,12 +1016,13 @@ courses:
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
-    device: "phone"
+    device: "computer"
     mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
     skills: ["data_entry", "typing_english", "excel_basic", "computer_basics", "records_management"]
+    skill_depth: {data_entry: intermediate, typing_english: intermediate, excel_basic: intermediate, computer_basics: basic, records_management: basic}
     fields: ["data_entry_backoffice"]
     free_alternative_id: null
     why_paid: null
@@ -989,7 +1031,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-09-29: device set to computer - centre course whose training is computer work (practice on a computer is needed; the centre provides one in class)."
   - id: "pmkvy_crm_domestic_voice"
     title: {en: "Customer care executive – domestic voice (CRM) (Skill India job-role course)", hi: "कस्टमर केयर एग्ज़ीक्यूटिव – डोमेस्टिक वॉइस (CRM) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
@@ -1004,6 +1046,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["customer_handling", "telephone_etiquette", "crm_basics", "hindi_communication", "telecalling", "computer_basics"]
+    skill_depth: {customer_handling: intermediate, telephone_etiquette: intermediate, crm_basics: intermediate, hindi_communication: basic, telecalling: intermediate, computer_basics: basic}
     fields: ["customer_service_bpo"]
     free_alternative_id: null
     why_paid: null
@@ -1021,12 +1064,13 @@ courses:
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
-    device: "phone"
+    device: "computer"
     mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
     skills: ["email_etiquette", "typing_english", "crm_basics", "customer_handling", "english_writing"]
+    skill_depth: {email_etiquette: intermediate, typing_english: basic, crm_basics: intermediate, customer_handling: intermediate, english_writing: intermediate}
     fields: ["customer_service_bpo"]
     free_alternative_id: null
     why_paid: null
@@ -1035,7 +1079,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-09-29: device set to computer - centre course whose training is computer work (practice on a computer is needed; the centre provides one in class)."
   - id: "coursera_customer_service_fundamentals"
     title: {en: "Customer Service Fundamentals", hi: "कस्टमर सर्विस की बुनियादी बातें"}
     provider: "Knowledge Accelerators (via Coursera)"
@@ -1050,6 +1094,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["customer_handling", "telephone_etiquette", "problem_solving"]
+    skill_depth: {customer_handling: basic, telephone_etiquette: basic, problem_solving: basic}
     fields: ["customer_service_bpo", "sales_retail_ecommerce"]
     free_alternative_id: null
     why_paid: null
@@ -1073,6 +1118,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["crm_basics", "lead_generation"]
+    skill_depth: {crm_basics: basic, lead_generation: basic}
     fields: ["customer_service_bpo", "sales_retail_ecommerce", "bfsi_accounts"]
     free_alternative_id: null
     why_paid: null
@@ -1096,6 +1142,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["crm_basics", "customer_handling"]
+    skill_depth: {crm_basics: basic, customer_handling: basic}
     fields: ["customer_service_bpo"]
     free_alternative_id: null
     why_paid: null
@@ -1119,6 +1166,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["sales_talk", "customer_handling", "retail_store_ops", "pos_billing", "cash_handling", "grooming_etiquette", "digital_payments"]
+    skill_depth: {sales_talk: intermediate, customer_handling: intermediate, retail_store_ops: intermediate, pos_billing: intermediate, cash_handling: intermediate, grooming_etiquette: basic, digital_payments: basic}
     fields: ["sales_retail_ecommerce"]
     free_alternative_id: null
     why_paid: null
@@ -1142,6 +1190,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["retail_store_ops", "inventory_management", "pos_billing", "customer_handling"]
+    skill_depth: {retail_store_ops: intermediate, inventory_management: intermediate, pos_billing: intermediate, customer_handling: intermediate}
     fields: ["sales_retail_ecommerce", "logistics_warehouse"]
     free_alternative_id: null
     why_paid: null
@@ -1165,6 +1214,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["sales_talk", "lead_generation", "customer_handling", "smartphone_internet"]
+    skill_depth: {sales_talk: intermediate, lead_generation: intermediate, customer_handling: intermediate, smartphone_internet: basic}
     fields: ["sales_retail_ecommerce"]
     free_alternative_id: null
     why_paid: null
@@ -1188,6 +1238,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["sales_talk", "lead_generation"]
+    skill_depth: {sales_talk: basic, lead_generation: basic}
     fields: ["sales_retail_ecommerce", "bfsi_accounts", "customer_service_bpo"]
     free_alternative_id: null
     why_paid: null
@@ -1211,6 +1262,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["ecommerce_catalog", "inventory_management", "digital_marketing_basics"]
+    skill_depth: {ecommerce_catalog: intermediate, inventory_management: intermediate, digital_marketing_basics: intermediate}
     fields: ["sales_retail_ecommerce", "digital_marketing"]
     free_alternative_id: null
     why_paid: null
@@ -1234,6 +1286,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["ecommerce_catalog", "inventory_management"]
+    skill_depth: {ecommerce_catalog: basic, inventory_management: basic}
     fields: ["sales_retail_ecommerce"]
     free_alternative_id: null
     why_paid: null
@@ -1257,6 +1310,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["tally_prime", "accounting_basics", "gst_basics"]
+    skill_depth: {tally_prime: intermediate, accounting_basics: intermediate, gst_basics: intermediate}
     fields: ["bfsi_accounts"]
     free_alternative_id: null
     why_paid: null
@@ -1282,6 +1336,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["tally_prime", "accounting_basics", "gst_basics"]
+    skill_depth: {tally_prime: intermediate, accounting_basics: intermediate, gst_basics: intermediate}
     fields: ["bfsi_accounts"]
     free_alternative_id: "learnvern_tally_prime_hindi"
     why_paid: {en: "Official certificate from the makers of Tally; recognised by CA firms and traders.", hi: "Tally बनाने वाली कंपनी का अपना सर्टिफ़िकेट; CA फ़र्म और व्यापारी पहचानते हैं।"}
@@ -1299,12 +1354,13 @@ courses:
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
     languages: ["hi", "en"]
-    device: "phone"
+    device: "computer"
     mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
     skills: ["accounting_basics", "tally_prime", "gst_basics", "excel_basic"]
+    skill_depth: {accounting_basics: intermediate, tally_prime: intermediate, gst_basics: intermediate, excel_basic: intermediate}
     fields: ["bfsi_accounts"]
     free_alternative_id: null
     why_paid: null
@@ -1313,7 +1369,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-09-29: device set to computer - centre course whose training is computer work (practice on a computer is needed; the centre provides one in class)."
   - id: "gl_gst_fundamentals"
     title: {en: "GST Fundamentals", hi: "GST की बुनियादी बातें"}
     provider: "Great Learning Academy"
@@ -1328,6 +1384,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["gst_basics"]
+    skill_depth: {gst_basics: basic}
     fields: ["bfsi_accounts"]
     free_alternative_id: null
     why_paid: null
@@ -1351,6 +1408,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["gst_basics", "accounting_basics"]
+    skill_depth: {gst_basics: intermediate, accounting_basics: intermediate}
     fields: ["bfsi_accounts"]
     free_alternative_id: null
     why_paid: null
@@ -1376,6 +1434,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["mutual_fund_basics", "basic_maths"]
+    skill_depth: {mutual_fund_basics: intermediate, basic_maths: basic}
     fields: ["bfsi_accounts"]
     free_alternative_id: null
     why_paid: {en: "Mandatory to sell mutual funds (needed for an ARN code).", hi: "म्यूचुअल फंड बेचने के लिए ज़रूरी (ARN कोड के लिए)।"}
@@ -1401,6 +1460,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["insurance_basics", "sales_talk"]
+    skill_depth: {insurance_basics: intermediate, sales_talk: intermediate}
     fields: ["bfsi_accounts"]
     free_alternative_id: "pmkvy_life_insurance_agent"
     why_paid: {en: "Required by law to sell insurance as an agent.", hi: "एजेंट के रूप में बीमा बेचने के लिए कानूनन ज़रूरी।"}
@@ -1426,6 +1486,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["banking_operations", "cash_handling", "digital_payments", "customer_handling"]
+    skill_depth: {banking_operations: intermediate, cash_handling: intermediate, digital_payments: basic, customer_handling: intermediate}
     fields: ["bfsi_accounts"]
     free_alternative_id: "pmkvy_bc_bf"
     why_paid: {en: "Banks require this certificate for business correspondent agents.", hi: "बैंक मित्र/BC एजेंट के लिए बैंक यह सर्टिफ़िकेट माँगते हैं।"}
@@ -1449,6 +1510,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["banking_operations", "cash_handling", "digital_payments", "customer_handling"]
+    skill_depth: {banking_operations: intermediate, cash_handling: intermediate, digital_payments: basic, customer_handling: intermediate}
     fields: ["bfsi_accounts"]
     free_alternative_id: null
     why_paid: null
@@ -1472,6 +1534,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["insurance_basics", "sales_talk", "customer_handling"]
+    skill_depth: {insurance_basics: intermediate, sales_talk: intermediate, customer_handling: intermediate}
     fields: ["bfsi_accounts"]
     free_alternative_id: null
     why_paid: null
@@ -1495,6 +1558,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["loan_products", "customer_handling", "basic_maths", "digital_payments", "sales_talk"]
+    skill_depth: {loan_products: intermediate, customer_handling: intermediate, basic_maths: basic, digital_payments: basic, sales_talk: intermediate}
     fields: ["bfsi_accounts"]
     free_alternative_id: null
     why_paid: null
@@ -1518,6 +1582,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["patient_care", "first_aid", "infection_control", "workplace_communication"]
+    skill_depth: {patient_care: intermediate, first_aid: basic, infection_control: intermediate, workplace_communication: basic}
     fields: ["healthcare_support"]
     free_alternative_id: null
     why_paid: null
@@ -1541,6 +1606,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["elderly_care", "patient_care", "first_aid", "infection_control", "nutrition_basics"]
+    skill_depth: {elderly_care: intermediate, patient_care: intermediate, first_aid: basic, infection_control: intermediate, nutrition_basics: intermediate}
     fields: ["healthcare_support"]
     free_alternative_id: null
     why_paid: null
@@ -1564,6 +1630,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["phlebotomy", "lab_basics", "infection_control", "customer_handling"]
+    skill_depth: {phlebotomy: intermediate, lab_basics: intermediate, infection_control: intermediate, customer_handling: basic}
     fields: ["healthcare_support"]
     free_alternative_id: null
     why_paid: null
@@ -1587,6 +1654,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["pharmacy_dispensing", "inventory_management", "pos_billing", "customer_handling", "medical_terminology"]
+    skill_depth: {pharmacy_dispensing: intermediate, inventory_management: intermediate, pos_billing: intermediate, customer_handling: basic, medical_terminology: intermediate}
     fields: ["healthcare_support"]
     free_alternative_id: null
     why_paid: null
@@ -1612,6 +1680,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["patient_care", "first_aid", "infection_control", "elderly_care"]
+    skill_depth: {patient_care: intermediate, first_aid: basic, infection_control: intermediate, elderly_care: intermediate}
     fields: ["healthcare_support"]
     free_alternative_id: "pmkvy_gda"
     why_paid: {en: "University certificate with hospital practicals; useful if no free PMKVY batch is running near you.", hi: "अस्पताल में प्रैक्टिकल के साथ यूनिवर्सिटी सर्टिफ़िकेट; पास में मुफ़्त PMKVY बैच न हो तो काम का।"}
@@ -1637,6 +1706,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["phlebotomy", "lab_basics", "infection_control"]
+    skill_depth: {phlebotomy: intermediate, lab_basics: intermediate, infection_control: intermediate}
     fields: ["healthcare_support"]
     free_alternative_id: "pmkvy_phlebotomy"
     why_paid: {en: "University certificate with lab practicals.", hi: "लैब प्रैक्टिकल के साथ यूनिवर्सिटी सर्टिफ़िकेट।"}
@@ -1659,7 +1729,8 @@ courses:
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "industry"
     prerequisites: []
-    skills: ["infection_control"]
+    skills: ["infection_control", "health_hygiene"]
+    skill_depth: {infection_control: basic, health_hygiene: basic}
     fields: ["healthcare_support", "hospitality_food", "beauty_wellness"]
     free_alternative_id: null
     why_paid: null
@@ -1683,6 +1754,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["first_aid"]
+    skill_depth: {first_aid: basic}
     fields: ["healthcare_support", "security_services", "education_teaching", "hospitality_food"]
     free_alternative_id: null
     why_paid: null
@@ -1708,6 +1780,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["medical_coding", "medical_terminology"]
+    skill_depth: {medical_coding: advanced, medical_terminology: advanced}
     fields: ["healthcare_support"]
     free_alternative_id: null
     why_paid: {en: "The certificate most medical-coding employers ask for; there is no free equivalent.", hi: "मेडिकल कोडिंग कंपनियाँ अक्सर यही सर्टिफ़िकेट माँगती हैं; इसका कोई मुफ़्त विकल्प नहीं।"}
@@ -1730,7 +1803,8 @@ courses:
     credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
     recognition: "university"
     prerequisites: []
-    skills: ["nutrition_basics"]
+    skills: ["nutrition_basics", "health_hygiene"]
+    skill_depth: {nutrition_basics: basic, health_hygiene: basic}
     fields: ["healthcare_support", "education_teaching"]
     free_alternative_id: null
     why_paid: null
@@ -1756,6 +1830,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["nutrition_basics", "food_safety"]
+    skill_depth: {nutrition_basics: intermediate, food_safety: intermediate}
     fields: ["healthcare_support", "education_teaching", "hospitality_food"]
     free_alternative_id: "spoken_health_nutrition"
     why_paid: {en: "A university certificate in Hindi medium that anganwadi, NGO and nutrition jobs recognise.", hi: "हिंदी माध्यम में यूनिवर्सिटी सर्टिफ़िकेट जिसे आंगनवाड़ी, NGO और पोषण से जुड़ी नौकरियाँ मानती हैं।"}
@@ -1779,6 +1854,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["ecce_methods", "child_development", "teaching_kids"]
+    skill_depth: {ecce_methods: intermediate, child_development: intermediate, teaching_kids: intermediate}
     fields: ["education_teaching"]
     free_alternative_id: null
     why_paid: null
@@ -1802,6 +1878,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["teaching_kids", "lesson_planning", "basic_maths"]
+    skill_depth: {teaching_kids: intermediate, lesson_planning: intermediate, basic_maths: basic}
     fields: ["education_teaching"]
     free_alternative_id: null
     why_paid: null
@@ -1827,6 +1904,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["ecce_methods", "child_development", "lesson_planning", "nutrition_basics"]
+    skill_depth: {ecce_methods: advanced, child_development: advanced, lesson_planning: intermediate, nutrition_basics: intermediate}
     fields: ["education_teaching"]
     free_alternative_id: "diksha_nishtha_ecce"
     why_paid: {en: "One-year university diploma that play schools and ECCE centres value.", hi: "एक साल का यूनिवर्सिटी डिप्लोमा जिसे प्ले स्कूल और ECCE सेंटर महत्व देते हैं।"}
@@ -1852,6 +1930,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["ecce_methods", "child_development"]
+    skill_depth: {ecce_methods: intermediate, child_development: intermediate}
     fields: ["education_teaching"]
     free_alternative_id: "diksha_nishtha_ecce"
     why_paid: {en: "Recognised certificate for pre-school work.", hi: "प्री-स्कूल के काम के लिए मान्य सर्टिफ़िकेट।"}
@@ -1875,6 +1954,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["teaching_kids", "lesson_planning"]
+    skill_depth: {teaching_kids: basic, lesson_planning: basic}
     fields: ["education_teaching"]
     free_alternative_id: null
     why_paid: null
@@ -1898,6 +1978,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["digital_teaching", "google_workspace"]
+    skill_depth: {digital_teaching: basic, google_workspace: basic}
     fields: ["education_teaching"]
     free_alternative_id: null
     why_paid: null
@@ -1921,6 +2002,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["subject_tutoring", "basic_maths"]
+    skill_depth: {subject_tutoring: intermediate, basic_maths: basic}
     fields: ["education_teaching"]
     free_alternative_id: null
     why_paid: null
@@ -1944,6 +2026,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["food_beverage_service", "housekeeping", "customer_handling", "grooming_etiquette", "food_safety"]
+    skill_depth: {food_beverage_service: intermediate, housekeeping: intermediate, customer_handling: intermediate, grooming_etiquette: basic, food_safety: basic}
     fields: ["hospitality_food"]
     free_alternative_id: null
     why_paid: null
@@ -1967,6 +2050,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["food_production", "food_safety", "workplace_safety"]
+    skill_depth: {food_production: intermediate, food_safety: intermediate, workplace_safety: basic}
     fields: ["hospitality_food"]
     free_alternative_id: null
     why_paid: null
@@ -1990,6 +2074,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["food_beverage_service", "customer_handling", "food_safety", "grooming_etiquette"]
+    skill_depth: {food_beverage_service: intermediate, customer_handling: intermediate, food_safety: basic, grooming_etiquette: basic}
     fields: ["hospitality_food"]
     free_alternative_id: null
     why_paid: null
@@ -2013,6 +2098,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["food_production", "food_safety", "workplace_safety"]
+    skill_depth: {food_production: intermediate, food_safety: intermediate, workplace_safety: basic}
     fields: ["hospitality_food"]
     free_alternative_id: null
     why_paid: null
@@ -2036,6 +2122,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["housekeeping", "workplace_safety", "grooming_etiquette", "infection_control"]
+    skill_depth: {housekeeping: intermediate, workplace_safety: basic, grooming_etiquette: basic, infection_control: basic}
     fields: ["hospitality_food"]
     free_alternative_id: null
     why_paid: null
@@ -2059,6 +2146,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["hotel_front_office", "customer_handling", "telephone_etiquette", "computer_basics", "spoken_english"]
+    skill_depth: {hotel_front_office: intermediate, customer_handling: intermediate, telephone_etiquette: intermediate, computer_basics: basic, spoken_english: intermediate}
     fields: ["hospitality_food", "office_admin_hr"]
     free_alternative_id: null
     why_paid: null
@@ -2084,6 +2172,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["food_safety"]
+    skill_depth: {food_safety: basic}
     fields: ["hospitality_food"]
     free_alternative_id: "hsrt_food_production"
     why_paid: {en: "FSSAI's own food-safety certificate; food businesses must have trained supervisors.", hi: "FSSAI का अपना खाद्य-सुरक्षा सर्टिफ़िकेट; खाने के व्यवसायों में ट्रेन्ड सुपरवाइज़र ज़रूरी।"}
@@ -2109,6 +2198,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["tourism_guiding", "customer_handling"]
+    skill_depth: {tourism_guiding: intermediate, customer_handling: intermediate}
     fields: ["hospitality_food"]
     free_alternative_id: null
     why_paid: {en: "Ministry of Tourism certificate that lets you work as a certified tourist facilitator.", hi: "पर्यटन मंत्रालय का सर्टिफ़िकेट जिससे प्रमाणित टूरिस्ट फ़ैसिलिटेटर बन सकते हैं।"}
@@ -2134,6 +2224,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["tourism_guiding", "customer_handling"]
+    skill_depth: {tourism_guiding: intermediate, customer_handling: intermediate}
     fields: ["hospitality_food"]
     free_alternative_id: null
     why_paid: {en: "University certificate in Hindi medium for travel-desk and tourism jobs.", hi: "ट्रैवल डेस्क और पर्यटन नौकरियों के लिए हिंदी माध्यम में यूनिवर्सिटी सर्टिफ़िकेट।"}
@@ -2159,6 +2250,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["food_production", "food_safety"]
+    skill_depth: {food_production: intermediate, food_safety: intermediate}
     fields: ["hospitality_food"]
     free_alternative_id: "hsrt_food_production"
     why_paid: {en: "Recognised certificate, useful for starting a small bakery.", hi: "मान्य सर्टिफ़िकेट, छोटी बेकरी शुरू करने में काम का।"}
@@ -2182,6 +2274,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["warehouse_ops", "workplace_safety", "smartphone_internet"]
+    skill_depth: {warehouse_ops: intermediate, workplace_safety: intermediate, smartphone_internet: basic}
     fields: ["logistics_warehouse"]
     free_alternative_id: null
     why_paid: null
@@ -2205,6 +2298,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["forklift_safety", "warehouse_ops", "workplace_safety"]
+    skill_depth: {forklift_safety: intermediate, warehouse_ops: intermediate, workplace_safety: intermediate}
     fields: ["logistics_warehouse"]
     free_alternative_id: null
     why_paid: null
@@ -2228,6 +2322,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["delivery_ops", "customer_handling", "map_navigation", "digital_payments", "smartphone_internet"]
+    skill_depth: {delivery_ops: intermediate, customer_handling: basic, map_navigation: basic, digital_payments: basic, smartphone_internet: basic}
     fields: ["logistics_warehouse"]
     free_alternative_id: null
     why_paid: null
@@ -2251,6 +2346,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["inventory_management", "records_management", "excel_basic", "basic_maths"]
+    skill_depth: {inventory_management: intermediate, records_management: basic, excel_basic: intermediate, basic_maths: basic}
     fields: ["logistics_warehouse", "sales_retail_ecommerce"]
     free_alternative_id: null
     why_paid: null
@@ -2274,6 +2370,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["supply_chain_basics", "inventory_management"]
+    skill_depth: {supply_chain_basics: basic, inventory_management: basic}
     fields: ["logistics_warehouse"]
     free_alternative_id: null
     why_paid: null
@@ -2301,6 +2398,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["electrical_wiring", "electrical_safety", "motor_industrial_electrical", "electronics_basics", "engineering_drawing", "basic_maths"]
+    skill_depth: {electrical_wiring: advanced, electrical_safety: advanced, motor_industrial_electrical: intermediate, electronics_basics: intermediate, engineering_drawing: intermediate, basic_maths: intermediate}
     fields: ["electrical_electronics"]
     free_alternative_id: "bharatskills_electrician_content"
     why_paid: {en: "Two years of hands-on training; the ITI certificate is the standard requirement for electrician jobs and apprenticeships.", hi: "दो साल की प्रैक्टिकल ट्रेनिंग; इलेक्ट्रीशियन नौकरी और अप्रेंटिसशिप में ITI सर्टिफ़िकेट आम शर्त है।"}
@@ -2324,6 +2422,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["electrical_wiring", "electrical_safety", "electronics_basics"]
+    skill_depth: {electrical_wiring: intermediate, electrical_safety: intermediate, electronics_basics: intermediate}
     fields: ["electrical_electronics"]
     free_alternative_id: null
     why_paid: null
@@ -2347,6 +2446,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["electrical_wiring", "electrical_safety", "workplace_safety"]
+    skill_depth: {electrical_wiring: intermediate, electrical_safety: intermediate, workplace_safety: basic}
     fields: ["electrical_electronics", "construction_plumbing"]
     free_alternative_id: null
     why_paid: null
@@ -2372,6 +2472,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["electrical_wiring", "electrical_safety", "home_appliance_repair"]
+    skill_depth: {electrical_wiring: intermediate, electrical_safety: intermediate, home_appliance_repair: intermediate}
     fields: ["electrical_electronics"]
     free_alternative_id: "bharatskills_electrician_content"
     why_paid: {en: "Recognised certificate for people who cannot attend a full-time ITI.", hi: "जो पूरे समय ITI नहीं जा सकते उनके लिए मान्य सर्टिफ़िकेट।"}
@@ -2397,6 +2498,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["motor_industrial_electrical", "electrical_safety"]
+    skill_depth: {motor_industrial_electrical: intermediate, electrical_safety: intermediate}
     fields: ["electrical_electronics"]
     free_alternative_id: "bharatskills_electrician_content"
     why_paid: {en: "Recognised certificate for motor-winding work.", hi: "मोटर वाइंडिंग के काम के लिए मान्य सर्टिफ़िकेट।"}
@@ -2420,6 +2522,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["electrical_wiring", "electrical_safety", "workplace_safety"]
+    skill_depth: {electrical_wiring: intermediate, electrical_safety: intermediate, workplace_safety: basic}
     fields: ["electrical_electronics", "construction_plumbing"]
     free_alternative_id: null
     why_paid: null
@@ -2443,6 +2546,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["solar_installation", "electrical_wiring", "electrical_safety", "workplace_safety"]
+    skill_depth: {solar_installation: advanced, electrical_wiring: intermediate, electrical_safety: intermediate, workplace_safety: intermediate}
     fields: ["electrical_electronics"]
     free_alternative_id: null
     why_paid: null
@@ -2468,6 +2572,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["solar_installation", "electrical_safety"]
+    skill_depth: {solar_installation: intermediate, electrical_safety: intermediate}
     fields: ["electrical_electronics"]
     free_alternative_id: "nise_suryamitra"
     why_paid: {en: "Non-residential option at NIELIT centres if you cannot stay away for 90 days.", hi: "90 दिन बाहर न रह सकें तो NIELIT सेंटर पर बिना रहने वाला विकल्प।"}
@@ -2491,6 +2596,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["solar_installation"]
+    skill_depth: {solar_installation: intermediate}
     fields: ["electrical_electronics"]
     free_alternative_id: null
     why_paid: null
@@ -2514,6 +2620,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["ac_refrigeration", "electrical_wiring", "electrical_safety", "customer_handling"]
+    skill_depth: {ac_refrigeration: intermediate, electrical_wiring: basic, electrical_safety: intermediate, customer_handling: basic}
     fields: ["electrical_electronics"]
     free_alternative_id: null
     why_paid: null
@@ -2541,6 +2648,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["ac_refrigeration", "electrical_wiring", "electrical_safety"]
+    skill_depth: {ac_refrigeration: advanced, electrical_wiring: intermediate, electrical_safety: intermediate}
     fields: ["electrical_electronics"]
     free_alternative_id: "pmkvy_ac_technician"
     why_paid: {en: "Full trade training with a national certificate.", hi: "राष्ट्रीय सर्टिफ़िकेट के साथ पूरी ट्रेड ट्रेनिंग।"}
@@ -2566,6 +2674,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["ac_refrigeration", "electrical_safety"]
+    skill_depth: {ac_refrigeration: intermediate, electrical_safety: intermediate}
     fields: ["electrical_electronics"]
     free_alternative_id: "pmkvy_ac_technician"
     why_paid: {en: "Recognised part-time certificate.", hi: "मान्य पार्ट-टाइम सर्टिफ़िकेट।"}
@@ -2589,6 +2698,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["home_appliance_repair", "electronics_basics", "electronics_repair", "customer_handling", "electrical_safety"]
+    skill_depth: {home_appliance_repair: intermediate, electronics_basics: intermediate, electronics_repair: intermediate, customer_handling: basic, electrical_safety: intermediate}
     fields: ["electrical_electronics"]
     free_alternative_id: null
     why_paid: null
@@ -2616,6 +2726,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["electronics_basics", "electronics_repair", "home_appliance_repair"]
+    skill_depth: {electronics_basics: advanced, electronics_repair: advanced, home_appliance_repair: intermediate}
     fields: ["electrical_electronics", "mobile_telecom"]
     free_alternative_id: "pmkvy_home_appliance_technician"
     why_paid: {en: "Full trade training in electronics with a national certificate.", hi: "राष्ट्रीय सर्टिफ़िकेट के साथ इलेक्ट्रॉनिक्स की पूरी ट्रेनिंग।"}
@@ -2641,6 +2752,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["cctv_installation", "electronics_basics", "networking_basics"]
+    skill_depth: {cctv_installation: intermediate, electronics_basics: intermediate, networking_basics: intermediate}
     fields: ["security_services", "electrical_electronics"]
     free_alternative_id: "pmkvy_cctv_technician"
     why_paid: {en: "Government institute with ESSCI certificate.", hi: "ESSCI सर्टिफ़िकेट के साथ सरकारी संस्थान।"}
@@ -2664,6 +2776,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["cctv_installation", "electronics_basics", "networking_basics", "electrical_safety"]
+    skill_depth: {cctv_installation: intermediate, electronics_basics: intermediate, networking_basics: intermediate, electrical_safety: basic}
     fields: ["security_services", "electrical_electronics"]
     free_alternative_id: null
     why_paid: null
@@ -2691,6 +2804,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["fitting_benchwork", "measuring_instruments", "engineering_drawing", "workplace_safety", "basic_maths"]
+    skill_depth: {fitting_benchwork: advanced, measuring_instruments: advanced, engineering_drawing: intermediate, workplace_safety: intermediate, basic_maths: intermediate}
     fields: ["mechanical_manufacturing"]
     free_alternative_id: "bharatskills_fitter_content"
     why_paid: {en: "The standard qualification for fitter jobs and apprenticeships.", hi: "फ़िटर नौकरी और अप्रेंटिसशिप की आम योग्यता।"}
@@ -2714,6 +2828,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["fitting_benchwork", "measuring_instruments", "engineering_drawing"]
+    skill_depth: {fitting_benchwork: intermediate, measuring_instruments: intermediate, engineering_drawing: intermediate}
     fields: ["mechanical_manufacturing"]
     free_alternative_id: null
     why_paid: null
@@ -2741,6 +2856,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["welding", "workplace_safety", "engineering_drawing", "fire_safety"]
+    skill_depth: {welding: advanced, workplace_safety: advanced, engineering_drawing: intermediate, fire_safety: intermediate}
     fields: ["mechanical_manufacturing", "construction_plumbing"]
     free_alternative_id: "bharatskills_welder_content"
     why_paid: {en: "Recognised welding trade certificate with lots of practice time.", hi: "बहुत सारे अभ्यास के साथ मान्य वेल्डिंग ट्रेड सर्टिफ़िकेट।"}
@@ -2764,6 +2880,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["welding", "workplace_safety"]
+    skill_depth: {welding: intermediate, workplace_safety: intermediate}
     fields: ["mechanical_manufacturing"]
     free_alternative_id: null
     why_paid: null
@@ -2791,6 +2908,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["machining", "cnc_operation", "measuring_instruments", "engineering_drawing"]
+    skill_depth: {machining: advanced, cnc_operation: advanced, measuring_instruments: intermediate, engineering_drawing: intermediate}
     fields: ["mechanical_manufacturing"]
     free_alternative_id: "pmkvy_cnc_operator"
     why_paid: {en: "Full machining trade including CNC basics.", hi: "CNC की शुरुआत सहित पूरी मशीनिंग ट्रेड।"}
@@ -2814,6 +2932,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["fitting_benchwork", "measuring_instruments", "engineering_drawing", "workplace_safety"]
+    skill_depth: {fitting_benchwork: intermediate, measuring_instruments: intermediate, engineering_drawing: intermediate, workplace_safety: basic}
     fields: ["mechanical_manufacturing"]
     free_alternative_id: null
     why_paid: null
@@ -2837,6 +2956,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["cnc_operation", "machining", "measuring_instruments", "engineering_drawing"]
+    skill_depth: {cnc_operation: intermediate, machining: intermediate, measuring_instruments: intermediate, engineering_drawing: intermediate}
     fields: ["mechanical_manufacturing"]
     free_alternative_id: null
     why_paid: null
@@ -2860,6 +2980,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["welding", "workplace_safety", "measuring_instruments"]
+    skill_depth: {welding: intermediate, workplace_safety: intermediate, measuring_instruments: intermediate}
     fields: ["mechanical_manufacturing"]
     free_alternative_id: null
     why_paid: null
@@ -2883,6 +3004,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["machine_operation", "lean_5s", "workplace_safety", "quality_inspection"]
+    skill_depth: {machine_operation: intermediate, lean_5s: intermediate, workplace_safety: basic, quality_inspection: intermediate}
     fields: ["mechanical_manufacturing"]
     free_alternative_id: null
     why_paid: null
@@ -2908,6 +3030,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["cnc_operation", "cnc_programming", "machining"]
+    skill_depth: {cnc_operation: advanced, cnc_programming: advanced, machining: intermediate}
     fields: ["mechanical_manufacturing"]
     free_alternative_id: "pmkvy_cnc_operator"
     why_paid: {en: "Hands-on CNC training at a government tool room with industry machines.", hi: "सरकारी टूल रूम में असली मशीनों पर CNC ट्रेनिंग।"}
@@ -2931,6 +3054,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["quality_inspection", "measuring_instruments", "lean_5s"]
+    skill_depth: {quality_inspection: intermediate, measuring_instruments: intermediate, lean_5s: intermediate}
     fields: ["mechanical_manufacturing"]
     free_alternative_id: null
     why_paid: null
@@ -2956,6 +3080,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["welding", "workplace_safety"]
+    skill_depth: {welding: intermediate, workplace_safety: intermediate}
     fields: ["mechanical_manufacturing"]
     free_alternative_id: "bharatskills_welder_content"
     why_paid: {en: "Recognised part-time certificate.", hi: "मान्य पार्ट-टाइम सर्टिफ़िकेट।"}
@@ -2979,6 +3104,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["quality_inspection", "lean_5s", "statistics_basics"]
+    skill_depth: {quality_inspection: intermediate, lean_5s: intermediate, statistics_basics: intermediate}
     fields: ["mechanical_manufacturing"]
     free_alternative_id: null
     why_paid: null
@@ -3006,6 +3132,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["four_wheeler_service", "auto_electrical", "workplace_safety", "measuring_instruments"]
+    skill_depth: {four_wheeler_service: advanced, auto_electrical: advanced, workplace_safety: intermediate, measuring_instruments: intermediate}
     fields: ["automotive"]
     free_alternative_id: "pmkvy_4w_technician"
     why_paid: {en: "Standard qualification for car dealer workshops.", hi: "कार डीलर वर्कशॉप की आम योग्यता।"}
@@ -3033,6 +3160,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["ev_basics", "auto_electrical", "electronics_basics", "electrical_safety"]
+    skill_depth: {ev_basics: advanced, auto_electrical: advanced, electronics_basics: intermediate, electrical_safety: intermediate}
     fields: ["automotive"]
     free_alternative_id: "pmkvy_ev_technician"
     why_paid: {en: "New EV trade with a national certificate.", hi: "राष्ट्रीय सर्टिफ़िकेट वाली नई EV ट्रेड।"}
@@ -3060,6 +3188,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["auto_electrical", "electronics_basics", "electrical_safety"]
+    skill_depth: {auto_electrical: advanced, electronics_basics: advanced, electrical_safety: intermediate}
     fields: ["automotive"]
     free_alternative_id: "pmkvy_4w_technician"
     why_paid: {en: "Specialised vehicle-electrical trade.", hi: "गाड़ी की बिजली की ख़ास ट्रेड।"}
@@ -3087,6 +3216,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["two_wheeler_service", "auto_electrical", "workplace_safety"]
+    skill_depth: {two_wheeler_service: advanced, auto_electrical: advanced, workplace_safety: intermediate}
     fields: ["automotive"]
     free_alternative_id: "rseti_two_wheeler"
     why_paid: {en: "Recognised trade certificate for showroom workshops.", hi: "शोरूम वर्कशॉप के लिए मान्य ट्रेड सर्टिफ़िकेट।"}
@@ -3110,6 +3240,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["two_wheeler_service", "customer_handling"]
+    skill_depth: {two_wheeler_service: intermediate, customer_handling: basic}
     fields: ["automotive"]
     free_alternative_id: null
     why_paid: null
@@ -3133,6 +3264,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["two_wheeler_service", "auto_electrical", "workplace_safety", "customer_handling"]
+    skill_depth: {two_wheeler_service: intermediate, auto_electrical: intermediate, workplace_safety: basic, customer_handling: basic}
     fields: ["automotive"]
     free_alternative_id: null
     why_paid: null
@@ -3156,6 +3288,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["four_wheeler_service", "auto_electrical", "workplace_safety"]
+    skill_depth: {four_wheeler_service: intermediate, auto_electrical: intermediate, workplace_safety: basic}
     fields: ["automotive"]
     free_alternative_id: null
     why_paid: null
@@ -3179,6 +3312,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["ev_basics", "auto_electrical", "electronics_basics", "electrical_safety"]
+    skill_depth: {ev_basics: intermediate, auto_electrical: intermediate, electronics_basics: intermediate, electrical_safety: intermediate}
     fields: ["automotive"]
     free_alternative_id: null
     why_paid: null
@@ -3202,6 +3336,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["ev_basics"]
+    skill_depth: {ev_basics: intermediate}
     fields: ["automotive"]
     free_alternative_id: null
     why_paid: null
@@ -3227,6 +3362,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["four_wheeler_service", "workplace_safety"]
+    skill_depth: {four_wheeler_service: intermediate, workplace_safety: basic}
     fields: ["automotive"]
     free_alternative_id: "pmkvy_4w_technician"
     why_paid: {en: "Recognised part-time certificate.", hi: "मान्य पार्ट-टाइम सर्टिफ़िकेट।"}
@@ -3250,6 +3386,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["construction_basics", "workplace_safety", "engineering_drawing"]
+    skill_depth: {construction_basics: intermediate, workplace_safety: intermediate, engineering_drawing: intermediate}
     fields: ["construction_plumbing"]
     free_alternative_id: null
     why_paid: null
@@ -3273,6 +3410,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["plumbing", "workplace_safety"]
+    skill_depth: {plumbing: intermediate, workplace_safety: basic}
     fields: ["construction_plumbing"]
     free_alternative_id: null
     why_paid: null
@@ -3300,6 +3438,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["plumbing", "workplace_safety", "basic_maths", "engineering_drawing"]
+    skill_depth: {plumbing: advanced, workplace_safety: intermediate, basic_maths: intermediate, engineering_drawing: intermediate}
     fields: ["construction_plumbing"]
     free_alternative_id: "lnt_csti_plumbing"
     why_paid: {en: "Recognised trade certificate for building projects and hotels.", hi: "बिल्डिंग प्रोजेक्ट और होटल के लिए मान्य ट्रेड सर्टिफ़िकेट।"}
@@ -3323,6 +3462,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["plumbing", "workplace_safety"]
+    skill_depth: {plumbing: intermediate, workplace_safety: basic}
     fields: ["construction_plumbing"]
     free_alternative_id: null
     why_paid: null
@@ -3346,6 +3486,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["construction_basics", "workplace_safety"]
+    skill_depth: {construction_basics: intermediate, workplace_safety: intermediate}
     fields: ["construction_plumbing"]
     free_alternative_id: null
     why_paid: null
@@ -3371,6 +3512,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["plumbing"]
+    skill_depth: {plumbing: intermediate}
     fields: ["construction_plumbing"]
     free_alternative_id: "lnt_csti_plumbing"
     why_paid: {en: "Recognised part-time certificate.", hi: "मान्य पार्ट-टाइम सर्टिफ़िकेट।"}
@@ -3396,6 +3538,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["site_supervision", "quantity_estimation", "construction_basics", "engineering_drawing"]
+    skill_depth: {site_supervision: intermediate, quantity_estimation: intermediate, construction_basics: intermediate, engineering_drawing: intermediate}
     fields: ["construction_plumbing"]
     free_alternative_id: null
     why_paid: {en: "Recognised certificate for supervision roles.", hi: "सुपरवाइज़र वाले काम के लिए मान्य सर्टिफ़िकेट।"}
@@ -3426,6 +3569,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["site_supervision", "construction_basics", "quantity_estimation"]
+    skill_depth: {site_supervision: advanced, construction_basics: advanced, quantity_estimation: intermediate}
     fields: ["construction_plumbing"]
     free_alternative_id: null
     why_paid: {en: "Industry content from L&T for civil diploma holders aiming at site supervisor jobs.", hi: "सिविल डिप्लोमा वालों के लिए L&T का इंडस्ट्री कंटेंट, साइट सुपरवाइज़र नौकरी के लिए।"}
@@ -3453,6 +3597,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["autocad", "engineering_drawing", "quantity_estimation"]
+    skill_depth: {autocad: advanced, engineering_drawing: advanced, quantity_estimation: intermediate}
     fields: ["construction_plumbing"]
     free_alternative_id: "autodesk_autocad_learning"
     why_paid: {en: "Full drafting training including AutoCAD with a national certificate.", hi: "AutoCAD सहित ड्राफ़्टिंग की पूरी ट्रेनिंग, राष्ट्रीय सर्टिफ़िकेट।"}
@@ -3476,6 +3621,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["autocad"]
+    skill_depth: {autocad: intermediate}
     fields: ["construction_plumbing", "mechanical_manufacturing"]
     free_alternative_id: null
     why_paid: null
@@ -3499,6 +3645,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["mobile_repair", "mobile_software", "electronics_basics", "customer_handling"]
+    skill_depth: {mobile_repair: intermediate, mobile_software: intermediate, electronics_basics: intermediate, customer_handling: basic}
     fields: ["mobile_telecom"]
     free_alternative_id: null
     why_paid: null
@@ -3522,6 +3669,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["mobile_repair", "mobile_software", "electronics_basics", "electronics_repair", "customer_handling"]
+    skill_depth: {mobile_repair: intermediate, mobile_software: intermediate, electronics_basics: intermediate, electronics_repair: intermediate, customer_handling: basic}
     fields: ["mobile_telecom"]
     free_alternative_id: null
     why_paid: null
@@ -3547,6 +3695,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["mobile_repair", "electronics_basics", "electronics_repair"]
+    skill_depth: {mobile_repair: intermediate, electronics_basics: intermediate, electronics_repair: intermediate}
     fields: ["mobile_telecom"]
     free_alternative_id: "rseti_mobile_repair"
     why_paid: {en: "Government institute with ESSCI certificate, non-residential.", hi: "ESSCI सर्टिफ़िकेट वाला सरकारी संस्थान, बिना रहने वाला।"}
@@ -3570,6 +3719,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["fibre_splicing", "broadband_installation", "workplace_safety"]
+    skill_depth: {fibre_splicing: intermediate, broadband_installation: intermediate, workplace_safety: basic}
     fields: ["mobile_telecom"]
     free_alternative_id: null
     why_paid: null
@@ -3593,6 +3743,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["telecom_field", "electrical_safety", "workplace_safety", "electronics_basics"]
+    skill_depth: {telecom_field: intermediate, electrical_safety: intermediate, workplace_safety: basic, electronics_basics: intermediate}
     fields: ["mobile_telecom"]
     free_alternative_id: null
     why_paid: null
@@ -3616,6 +3767,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["fibre_splicing", "telecom_field", "broadband_installation"]
+    skill_depth: {fibre_splicing: intermediate, telecom_field: intermediate, broadband_installation: intermediate}
     fields: ["mobile_telecom"]
     free_alternative_id: null
     why_paid: null
@@ -3639,6 +3791,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["beauty_basics", "makeup", "hair_styling", "customer_handling", "infection_control"]
+    skill_depth: {beauty_basics: intermediate, makeup: intermediate, hair_styling: intermediate, customer_handling: basic, infection_control: basic}
     fields: ["beauty_wellness"]
     free_alternative_id: null
     why_paid: null
@@ -3662,6 +3815,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["beauty_basics", "mehndi", "infection_control"]
+    skill_depth: {beauty_basics: intermediate, mehndi: intermediate, infection_control: basic}
     fields: ["beauty_wellness"]
     free_alternative_id: null
     why_paid: null
@@ -3685,6 +3839,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["beauty_basics", "infection_control", "customer_handling", "makeup"]
+    skill_depth: {beauty_basics: intermediate, infection_control: basic, customer_handling: basic, makeup: intermediate}
     fields: ["beauty_wellness"]
     free_alternative_id: null
     why_paid: null
@@ -3708,6 +3863,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["hair_styling", "infection_control", "customer_handling"]
+    skill_depth: {hair_styling: intermediate, infection_control: basic, customer_handling: basic}
     fields: ["beauty_wellness"]
     free_alternative_id: null
     why_paid: null
@@ -3731,6 +3887,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["makeup", "beauty_basics", "customer_handling"]
+    skill_depth: {makeup: intermediate, beauty_basics: intermediate, customer_handling: basic}
     fields: ["beauty_wellness"]
     free_alternative_id: null
     why_paid: null
@@ -3756,6 +3913,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["beauty_basics", "hair_styling"]
+    skill_depth: {beauty_basics: intermediate, hair_styling: intermediate}
     fields: ["beauty_wellness"]
     free_alternative_id: "rseti_beauty_parlour"
     why_paid: {en: "Recognised 6-month certificate.", hi: "6 महीने का मान्य सर्टिफ़िकेट।"}
@@ -3779,6 +3937,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["tailoring", "pattern_making"]
+    skill_depth: {tailoring: intermediate, pattern_making: intermediate}
     fields: ["apparel_tailoring"]
     free_alternative_id: null
     why_paid: null
@@ -3802,6 +3961,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["tailoring", "pattern_making", "embroidery"]
+    skill_depth: {tailoring: intermediate, pattern_making: intermediate, embroidery: intermediate}
     fields: ["apparel_tailoring"]
     free_alternative_id: null
     why_paid: null
@@ -3825,6 +3985,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["tailoring", "pattern_making", "customer_handling"]
+    skill_depth: {tailoring: intermediate, pattern_making: intermediate, customer_handling: basic}
     fields: ["apparel_tailoring"]
     free_alternative_id: null
     why_paid: null
@@ -3850,6 +4011,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["tailoring", "pattern_making"]
+    skill_depth: {tailoring: intermediate, pattern_making: intermediate}
     fields: ["apparel_tailoring"]
     free_alternative_id: "jss_tailoring"
     why_paid: {en: "Recognised certificate from a national board.", hi: "राष्ट्रीय बोर्ड का मान्य सर्टिफ़िकेट।"}
@@ -3875,6 +4037,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["tailoring", "pattern_making", "embroidery"]
+    skill_depth: {tailoring: intermediate, pattern_making: intermediate, embroidery: intermediate}
     fields: ["apparel_tailoring"]
     free_alternative_id: "jss_tailoring"
     why_paid: {en: "Recognised certificate from a national board.", hi: "राष्ट्रीय बोर्ड का मान्य सर्टिफ़िकेट।"}
@@ -3898,6 +4061,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["sewing_machine_operation", "tailoring", "garment_quality", "workplace_safety"]
+    skill_depth: {sewing_machine_operation: intermediate, tailoring: intermediate, garment_quality: intermediate, workplace_safety: basic}
     fields: ["apparel_tailoring"]
     free_alternative_id: null
     why_paid: null
@@ -3921,6 +4085,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["tailoring", "pattern_making", "customer_handling"]
+    skill_depth: {tailoring: intermediate, pattern_making: intermediate, customer_handling: basic}
     fields: ["apparel_tailoring"]
     free_alternative_id: null
     why_paid: null
@@ -3944,6 +4109,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["sewing_machine_operation", "garment_quality", "tailoring"]
+    skill_depth: {sewing_machine_operation: intermediate, garment_quality: intermediate, tailoring: intermediate}
     fields: ["apparel_tailoring"]
     free_alternative_id: "pmkvy_sewing_machine_operator"
     why_paid: {en: "Apparel-industry institute with factory placement links.", hi: "कपड़ा उद्योग का संस्थान, फ़ैक्टरी में नौकरी से जुड़ाव।"}
@@ -3971,6 +4137,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["tailoring", "sewing_machine_operation", "pattern_making"]
+    skill_depth: {tailoring: advanced, sewing_machine_operation: advanced, pattern_making: intermediate}
     fields: ["apparel_tailoring"]
     free_alternative_id: "jss_tailoring"
     why_paid: {en: "Full-year trade training with national certificate.", hi: "राष्ट्रीय सर्टिफ़िकेट के साथ पूरे साल की ट्रेनिंग।"}
@@ -3994,6 +4161,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["digital_marketing_basics", "seo_basics", "social_media_marketing", "paid_ads"]
+    skill_depth: {digital_marketing_basics: intermediate, seo_basics: basic, social_media_marketing: basic, paid_ads: basic}
     fields: ["digital_marketing", "sales_retail_ecommerce"]
     free_alternative_id: null
     why_paid: null
@@ -4024,6 +4192,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["digital_marketing_basics", "seo_basics", "paid_ads", "social_media_marketing", "ecommerce_catalog"]
+    skill_depth: {digital_marketing_basics: advanced, seo_basics: advanced, paid_ads: intermediate, social_media_marketing: intermediate, ecommerce_catalog: intermediate}
     fields: ["digital_marketing", "sales_retail_ecommerce"]
     free_alternative_id: "google_dg_fundamentals"
     why_paid: {en: "Full job-ready path with a strong employer brand; apply for financial aid first.", hi: "मज़बूत नाम वाला पूरा जॉब-रेडी कोर्स; पहले फ़ाइनेंशियल एड माँगें।"}
@@ -4047,6 +4216,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["social_media_marketing", "content_writing"]
+    skill_depth: {social_media_marketing: basic, content_writing: basic}
     fields: ["digital_marketing"]
     free_alternative_id: null
     why_paid: null
@@ -4070,6 +4240,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["content_writing", "digital_marketing_basics"]
+    skill_depth: {content_writing: basic, digital_marketing_basics: basic}
     fields: ["digital_marketing"]
     free_alternative_id: null
     why_paid: null
@@ -4093,6 +4264,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["paid_ads", "social_media_marketing"]
+    skill_depth: {paid_ads: basic, social_media_marketing: basic}
     fields: ["digital_marketing"]
     free_alternative_id: null
     why_paid: null
@@ -4116,6 +4288,7 @@ courses:
     recognition: "industry"
     prerequisites: ["google_dg_fundamentals"]
     skills: ["paid_ads"]
+    skill_depth: {paid_ads: basic}
     fields: ["digital_marketing"]
     free_alternative_id: null
     why_paid: null
@@ -4139,6 +4312,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["seo_basics"]
+    skill_depth: {seo_basics: basic}
     fields: ["digital_marketing"]
     free_alternative_id: null
     why_paid: null
@@ -4162,6 +4336,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["canva_design", "graphic_design"]
+    skill_depth: {canva_design: basic, graphic_design: basic}
     fields: ["design_video", "digital_marketing"]
     free_alternative_id: null
     why_paid: null
@@ -4185,6 +4360,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["canva_design"]
+    skill_depth: {canva_design: basic}
     fields: ["design_video", "digital_marketing"]
     free_alternative_id: null
     why_paid: null
@@ -4208,6 +4384,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["graphic_design"]
+    skill_depth: {graphic_design: basic}
     fields: ["design_video"]
     free_alternative_id: null
     why_paid: null
@@ -4231,6 +4408,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["graphic_design", "dtp_publishing"]
+    skill_depth: {graphic_design: basic, dtp_publishing: basic}
     fields: ["design_video", "data_entry_backoffice"]
     free_alternative_id: null
     why_paid: null
@@ -4254,6 +4432,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["video_editing"]
+    skill_depth: {video_editing: basic}
     fields: ["design_video", "digital_marketing"]
     free_alternative_id: null
     why_paid: null
@@ -4277,6 +4456,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["video_editing", "canva_design"]
+    skill_depth: {video_editing: basic, canva_design: basic}
     fields: ["design_video", "digital_marketing"]
     free_alternative_id: null
     why_paid: null
@@ -4307,6 +4487,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["graphic_design"]
+    skill_depth: {graphic_design: advanced}
     fields: ["design_video"]
     free_alternative_id: "canva_design_school"
     why_paid: {en: "Deeper design theory and a portfolio project; audit is free if you do not need the certificate.", hi: "डिज़ाइन की गहरी समझ और पोर्टफ़ोलियो प्रोजेक्ट; सर्टिफ़िकेट न चाहिए तो ऑडिट मुफ़्त।"}
@@ -4334,6 +4515,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["dtp_publishing", "graphic_design", "typing_hindi", "typing_english"]
+    skill_depth: {dtp_publishing: advanced, graphic_design: advanced, typing_hindi: intermediate, typing_english: intermediate}
     fields: ["design_video", "data_entry_backoffice"]
     free_alternative_id: "spoken_inkscape"
     why_paid: {en: "Full-year practical training for printing presses and DTP shops.", hi: "प्रिंटिंग प्रेस और DTP दुकानों के लिए पूरे साल की प्रैक्टिकल ट्रेनिंग।"}
@@ -4357,6 +4539,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["typing_english", "typing_hindi"]
+    skill_depth: {typing_english: intermediate, typing_hindi: intermediate}
     fields: ["data_entry_backoffice", "office_admin_hr"]
     free_alternative_id: null
     why_paid: null
@@ -4380,6 +4563,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["html_css"]
+    skill_depth: {html_css: advanced}
     fields: ["web_app_dev", "design_video"]
     free_alternative_id: null
     why_paid: null
@@ -4403,6 +4587,7 @@ courses:
     recognition: "completion"
     prerequisites: ["fcc_responsive_web_design"]
     skills: ["javascript_basics"]
+    skill_depth: {javascript_basics: advanced}
     fields: ["web_app_dev"]
     free_alternative_id: null
     why_paid: null
@@ -4426,6 +4611,7 @@ courses:
     recognition: "completion"
     prerequisites: ["fcc_javascript"]
     skills: ["react_basics"]
+    skill_depth: {react_basics: advanced}
     fields: ["web_app_dev"]
     free_alternative_id: null
     why_paid: null
@@ -4449,6 +4635,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["problem_solving", "python_basics", "sql_basics", "html_css"]
+    skill_depth: {problem_solving: intermediate, python_basics: intermediate, sql_basics: intermediate, html_css: intermediate}
     fields: ["web_app_dev", "data_analytics", "software_testing"]
     free_alternative_id: null
     why_paid: null
@@ -4472,6 +4659,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["html_css"]
+    skill_depth: {html_css: basic}
     fields: ["web_app_dev"]
     free_alternative_id: null
     why_paid: null
@@ -4495,6 +4683,7 @@ courses:
     recognition: "university"
     prerequisites: ["spoken_html"]
     skills: ["php_wordpress", "sql_basics"]
+    skill_depth: {php_wordpress: intermediate, sql_basics: intermediate}
     fields: ["web_app_dev"]
     free_alternative_id: null
     why_paid: null
@@ -4518,6 +4707,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["python_basics"]
+    skill_depth: {python_basics: intermediate}
     fields: ["web_app_dev", "data_analytics"]
     free_alternative_id: null
     why_paid: null
@@ -4541,6 +4731,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["java_basics"]
+    skill_depth: {java_basics: intermediate}
     fields: ["web_app_dev", "software_testing"]
     free_alternative_id: null
     why_paid: null
@@ -4564,6 +4755,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["linux_basics"]
+    skill_depth: {linux_basics: basic}
     fields: ["it_support", "web_app_dev"]
     free_alternative_id: null
     why_paid: null
@@ -4587,6 +4779,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["php_wordpress"]
+    skill_depth: {php_wordpress: intermediate}
     fields: ["web_app_dev", "digital_marketing"]
     free_alternative_id: null
     why_paid: null
@@ -4610,6 +4803,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["git_basics"]
+    skill_depth: {git_basics: basic}
     fields: ["web_app_dev", "software_testing"]
     free_alternative_id: null
     why_paid: null
@@ -4633,6 +4827,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["html_css", "javascript_basics", "git_basics"]
+    skill_depth: {html_css: intermediate, javascript_basics: intermediate, git_basics: intermediate}
     fields: ["web_app_dev"]
     free_alternative_id: null
     why_paid: null
@@ -4663,6 +4858,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["html_css", "javascript_basics", "react_basics", "git_basics"]
+    skill_depth: {html_css: advanced, javascript_basics: advanced, react_basics: intermediate, git_basics: intermediate}
     fields: ["web_app_dev"]
     free_alternative_id: "fcc_responsive_web_design"
     why_paid: {en: "Structured path with graded projects and a known brand; apply for financial aid first.", hi: "ग्रेड वाले प्रोजेक्ट और जाने-माने नाम के साथ पूरा कोर्स; पहले फ़ाइनेंशियल एड माँगें।"}
@@ -4686,6 +4882,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["java_basics", "problem_solving"]
+    skill_depth: {java_basics: intermediate, problem_solving: basic}
     fields: ["web_app_dev", "software_testing"]
     free_alternative_id: null
     why_paid: null
@@ -4709,6 +4906,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["python_basics", "problem_solving"]
+    skill_depth: {python_basics: intermediate, problem_solving: basic}
     fields: ["web_app_dev", "data_analytics"]
     free_alternative_id: null
     why_paid: null
@@ -4732,6 +4930,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["python_basics"]
+    skill_depth: {python_basics: intermediate}
     fields: ["web_app_dev", "data_analytics", "it_support"]
     free_alternative_id: null
     why_paid: null
@@ -4762,6 +4961,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["excel_advanced", "sql_basics", "data_analysis", "power_bi", "statistics_basics"]
+    skill_depth: {excel_advanced: advanced, sql_basics: advanced, data_analysis: advanced, power_bi: intermediate, statistics_basics: intermediate}
     fields: ["data_analytics", "data_entry_backoffice"]
     free_alternative_id: "ibm_skillsbuild_data_analyst"
     why_paid: {en: "Complete job-ready path with a strong brand; apply for financial aid first.", hi: "मज़बूत नाम वाला पूरा जॉब-रेडी कोर्स; पहले फ़ाइनेंशियल एड माँगें।"}
@@ -4785,6 +4985,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["data_analysis", "excel_advanced", "sql_basics", "power_bi"]
+    skill_depth: {data_analysis: intermediate, excel_advanced: intermediate, sql_basics: intermediate, power_bi: intermediate}
     fields: ["data_analytics"]
     free_alternative_id: null
     why_paid: null
@@ -4808,6 +5009,7 @@ courses:
     recognition: "industry"
     prerequisites: []
     skills: ["python_basics"]
+    skill_depth: {python_basics: basic}
     fields: ["data_analytics"]
     free_alternative_id: null
     why_paid: null
@@ -4831,6 +5033,7 @@ courses:
     recognition: "industry"
     prerequisites: ["kaggle_python"]
     skills: ["data_analysis", "sql_basics"]
+    skill_depth: {data_analysis: basic, sql_basics: basic}
     fields: ["data_analytics"]
     free_alternative_id: null
     why_paid: null
@@ -4854,6 +5057,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["python_basics", "data_analysis"]
+    skill_depth: {python_basics: intermediate, data_analysis: intermediate}
     fields: ["data_analytics"]
     free_alternative_id: null
     why_paid: null
@@ -4877,6 +5081,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["data_analysis", "ai_tools_basics", "cloud_basics"]
+    skill_depth: {data_analysis: intermediate, ai_tools_basics: intermediate, cloud_basics: intermediate}
     fields: ["data_analytics", "it_support", "web_app_dev"]
     free_alternative_id: null
     why_paid: null
@@ -4902,6 +5107,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["agri_inputs", "crop_advisory"]
+    skill_depth: {agri_inputs: intermediate, crop_advisory: intermediate}
     fields: ["agriculture_allied"]
     free_alternative_id: "pmkvy_agri_extension"
     why_paid: {en: "Government diploma used for agri-input dealer licensing and valued by seed/fertiliser companies.", hi: "सरकारी डिप्लोमा — कृषि इनपुट डीलर लाइसेंस में काम आता है, बीज/खाद कंपनियाँ महत्व देती हैं।"}
@@ -4927,6 +5133,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["crop_advisory", "agri_inputs"]
+    skill_depth: {crop_advisory: intermediate, agri_inputs: intermediate}
     fields: ["agriculture_allied"]
     free_alternative_id: "pmkvy_agri_extension"
     why_paid: {en: "University certificate in Hindi medium for organic-farming and agri-advisory work.", hi: "जैविक खेती और कृषि सलाह के काम के लिए हिंदी माध्यम में यूनिवर्सिटी सर्टिफ़िकेट।"}
@@ -4950,6 +5157,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["dairy_management"]
+    skill_depth: {dairy_management: intermediate}
     fields: ["agriculture_allied"]
     free_alternative_id: null
     why_paid: null
@@ -4973,6 +5181,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["poultry"]
+    skill_depth: {poultry: intermediate}
     fields: ["agriculture_allied"]
     free_alternative_id: null
     why_paid: null
@@ -4996,6 +5205,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["dairy_management", "records_management", "team_supervision"]
+    skill_depth: {dairy_management: intermediate, records_management: basic, team_supervision: intermediate}
     fields: ["agriculture_allied"]
     free_alternative_id: null
     why_paid: null
@@ -5019,6 +5229,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["crop_advisory", "agri_inputs", "sales_talk", "hindi_communication"]
+    skill_depth: {crop_advisory: intermediate, agri_inputs: intermediate, sales_talk: intermediate, hindi_communication: basic}
     fields: ["agriculture_allied"]
     free_alternative_id: null
     why_paid: null
@@ -5042,6 +5253,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["crop_advisory", "dairy_management", "poultry", "agri_inputs"]
+    skill_depth: {crop_advisory: intermediate, dairy_management: intermediate, poultry: intermediate, agri_inputs: intermediate}
     fields: ["agriculture_allied"]
     free_alternative_id: null
     why_paid: null
@@ -5065,6 +5277,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["security_guarding", "fire_safety", "first_aid", "hindi_communication", "workplace_safety"]
+    skill_depth: {security_guarding: intermediate, fire_safety: basic, first_aid: basic, hindi_communication: basic, workplace_safety: basic}
     fields: ["security_services"]
     free_alternative_id: null
     why_paid: null
@@ -5088,6 +5301,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["security_guarding", "fire_safety", "first_aid", "english_basic"]
+    skill_depth: {security_guarding: intermediate, fire_safety: basic, first_aid: basic, english_basic: basic}
     fields: ["security_services"]
     free_alternative_id: "pmkvy_security_guard"
     why_paid: {en: "Legally required training for private security guards; many agencies arrange it when hiring.", hi: "प्राइवेट सिक्योरिटी गार्ड के लिए कानूनन ज़रूरी ट्रेनिंग; कई एजेंसियाँ भर्ती पर ख़ुद करवाती हैं।"}
@@ -5111,6 +5325,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["reception_skills", "telephone_etiquette", "customer_handling", "grooming_etiquette"]
+    skill_depth: {reception_skills: intermediate, telephone_etiquette: intermediate, customer_handling: intermediate, grooming_etiquette: basic}
     fields: ["office_admin_hr", "hospitality_food", "healthcare_support"]
     free_alternative_id: null
     why_paid: null
@@ -5134,6 +5349,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["office_admin", "records_management", "email_etiquette"]
+    skill_depth: {office_admin: intermediate, records_management: basic, email_etiquette: basic}
     fields: ["office_admin_hr"]
     free_alternative_id: null
     why_paid: null
@@ -5157,6 +5373,7 @@ courses:
     recognition: "university"
     prerequisites: []
     skills: ["recruitment_basics"]
+    skill_depth: {recruitment_basics: intermediate}
     fields: ["office_admin_hr"]
     free_alternative_id: null
     why_paid: null
@@ -5180,6 +5397,7 @@ courses:
     recognition: "completion"
     prerequisites: []
     skills: ["tds_payroll", "recruitment_basics"]
+    skill_depth: {tds_payroll: basic, recruitment_basics: basic}
     fields: ["office_admin_hr", "bfsi_accounts"]
     free_alternative_id: null
     why_paid: null
@@ -5203,6 +5421,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["workplace_communication", "interview_skills", "computer_basics", "english_basic"]
+    skill_depth: {workplace_communication: intermediate, interview_skills: intermediate, computer_basics: basic, english_basic: basic}
     fields: ["sales_retail_ecommerce", "hospitality_food", "healthcare_support", "customer_service_bpo", "logistics_warehouse"]
     free_alternative_id: null
     why_paid: null
@@ -5220,12 +5439,13 @@ courses:
     cost_note: {en: "Free or nominal fee at the district JSS", hi: "ज़िले के JSS में मुफ़्त या नाममात्र फ़ीस"}
     total_hours: 120
     languages: ["hi"]
-    device: "phone"
+    device: "computer"
     mode: "in_person"
     credential: {en: "Skill India (Sector Skill Council) NSQF certificate after assessment", hi: "असेसमेंट के बाद स्किल इंडिया (सेक्टर स्किल काउंसिल) का NSQF सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
     skills: ["computer_basics", "typing_hindi", "internet_email"]
+    skill_depth: {computer_basics: intermediate, typing_hindi: basic, internet_email: basic}
     fields: ["data_entry_backoffice", "office_admin_hr"]
     free_alternative_id: null
     why_paid: null
@@ -5234,7 +5454,7 @@ courses:
     source_url: "https://jss.gov.in/"
     verified: false
     verified_at: null
-    notes: "JSS verified as offering free NSQF-aligned courses; computer course at a given JSS not confirmed. Hours estimated."
+    notes: "JSS verified as offering free NSQF-aligned courses; computer course at a given JSS not confirmed. Hours estimated. 2026-09-29: device set to computer - centre course whose training is computer work (practice on a computer is needed; the centre provides one in class)."
   - id: "rseti_computer_hardware"
     title: {en: "Computer hardware & DTP (RSETI, free)", hi: "कंप्यूटर हार्डवेयर और DTP (RSETI, मुफ़्त)"}
     provider: "RSETI (bank-sponsored, MoRD)"
@@ -5243,12 +5463,13 @@ courses:
     cost_note: {en: "Free, including food and stay at the institute (for rural candidates, usually 18–45 years)", hi: "मुफ़्त — संस्थान में खाना और रहना भी मुफ़्त (ग्रामीण उम्मीदवार, आमतौर पर 18–45 साल)"}
     total_hours: 240
     languages: ["hi"]
-    device: "phone"
+    device: "computer"
     mode: "in_person"
     credential: {en: "RSETI certificate; help with bank loan to start your own work", hi: "RSETI सर्टिफ़िकेट; अपना काम शुरू करने के लिए बैंक लोन में मदद"}
     recognition: "government"
     prerequisites: []
     skills: ["hardware_basics", "computer_basics", "dtp_publishing"]
+    skill_depth: {hardware_basics: intermediate, computer_basics: basic, dtp_publishing: intermediate}
     fields: ["it_support", "design_video"]
     free_alternative_id: null
     why_paid: null
@@ -5257,7 +5478,7 @@ courses:
     source_url: "http://www.nacer.in/training_programs.html"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: computer hardware is among RSETI courses. DTP inclusion from prior knowledge; hours estimated."
+    notes: "Verified via search: computer hardware is among RSETI courses. DTP inclusion from prior knowledge; hours estimated. 2026-09-29: device set to computer - centre course whose training is computer work (practice on a computer is needed; the centre provides one in class)."
   - id: "nios_computer_applications"
     title: {en: "NIOS vocational: Certificate in computer applications", hi: "NIOS वोकेशनल: कंप्यूटर एप्लिकेशन सर्टिफ़िकेट"}
     provider: "NIOS"
@@ -5274,6 +5495,7 @@ courses:
     recognition: "government"
     prerequisites: []
     skills: ["computer_basics", "ms_word", "excel_basic", "internet_email"]
+    skill_depth: {computer_basics: intermediate, ms_word: intermediate, excel_basic: intermediate, internet_email: basic}
     fields: ["data_entry_backoffice", "office_admin_hr"]
     free_alternative_id: "spoken_libreoffice_calc"
     why_paid: {en: "Recognised national-board certificate.", hi: "राष्ट्रीय बोर्ड का मान्य सर्टिफ़िकेट।"}

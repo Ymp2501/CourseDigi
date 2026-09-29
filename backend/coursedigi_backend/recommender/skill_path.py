@@ -143,6 +143,8 @@ def skill_roadmap(snap: Snapshot, skill_id: str, answers: SkillAnswers | Mapping
     # job-mode course filters: device (phone -> phone courses) + full-time centre courses vs weekly hours.
     # english="high" switches off the job mode's Hindi-only rule: language is a preference here.
     ea = Answers(device=a.device, hours=a.hours, budget=a.budget, english="high")
+    ea_computer = Answers(device="shared_computer", hours=a.hours, budget=a.budget, english="high")
+    computer_fallback: list[CourseDef] = []  # phone learners: computer courses used where no phone course fits
     weekly = cfg.weekly_hours[a.hours]
     budget_left = cfg.budget_cap_inr[a.budget]
     want_lang = "en" if a.language == "en" else "hi"
@@ -217,6 +219,19 @@ def skill_roadmap(snap: Snapshot, skill_id: str, answers: SkillAnswers | Mapping
             over = over or over2
             if pick is not None and pick.cost_inr > 0:
                 why = ("no_free", None)
+        if pick is None and a.device == "phone":
+            # like the job roadmap: rather than an empty step, offer a computer course (CSC centre / cyber café)
+            computer_pool = [c for c in at_depth if usable(c, ea_computer, cfg)]
+            if last and want_cert:
+                pick, _ = choose([c for c in computer_pool if has_certificate(c)], cert_step=True)
+                if pick is not None:
+                    cert_found = pick
+            if pick is None:
+                pick, _ = choose(computer_pool)
+            if pick is not None:
+                computer_fallback.append(pick)
+                if pick.cost_inr > 0:
+                    why = ("no_free", None)
         if pick is None:
             missing_depths.append(depth)
             sched = [c for c in at_depth if course_allowed(c, ea) and schedule_blocked(c, ea, cfg)]
@@ -334,7 +349,9 @@ def skill_roadmap(snap: Snapshot, skill_id: str, answers: SkillAnswers | Mapping
         elif d not in fulltime_blocked:
             exists = any(c.depth(skill_id) == d for c in snap.courses_by_skill.get(skill_id, []))
             notes.append(T.skill_note_no_depth(name, d, exists))
-    if device_limited:
+    if computer_fallback:
+        notes.append(T.skill_note_computer_fallback(T.join_bi([c.title for c in computer_fallback])))
+    elif device_limited:
         notes.append(T.skill_note_device(name))
     if strict_lang:
         off = [pk.course for pk in ordered if lang_miss(pk.course)]

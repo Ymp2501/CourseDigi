@@ -36,10 +36,46 @@
           "en": "Factories hire ITI fitters for assembly and machine maintenance. You already have 1 of the 4 skills it needs. It uses your mechanical diploma. Matches your interest in field work."
         },
         "demand": {
-          "hi": "लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
-          "en": "Lucknow: we haven't collected job posts for this role yet"
+          "hi": "लखनऊ और कानपुर: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "Lucknow and Kanpur: we haven't collected job posts for this role yet"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 0,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=fitter&l=Lucknow"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/fitter-jobs-in-lucknow"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=fitter+jobs+in+Lucknow&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "cnc_operator",
@@ -52,10 +88,46 @@
           "en": "Auto-part and engineering units hire trained CNC/VMC operators; programmers earn more. You already have 1 of the 4 skills it needs. It uses your mechanical diploma. Matches your interest in field work."
         },
         "demand": {
-          "hi": "लखनऊ: पिछले 90 दिनों में सिर्फ़ 2 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Lucknow: only 2 job posts in the last 90 days - not enough data to be sure"
+          "hi": "लखनऊ: पिछले 90 दिनों की 2 नौकरियाँ मिलीं - हमारा सैंपल छोटा है, इसलिए पक्का नहीं कह सकते",
+          "en": "Lucknow: we found 2 job posts from the last 90 days - a small sample, so not enough to be sure"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 2,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=CNC+operator&l=Lucknow"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/cnc-operator-jobs-in-lucknow"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=CNC+operator+jobs+in+Lucknow&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "production_operator",
@@ -68,10 +140,46 @@
           "en": "Factories in industrial areas hire operators for assembly lines, presses and moulding machines. You will learn all 3 skills it needs on this path. It uses your mechanical diploma. Matches your interest in field work."
         },
         "demand": {
-          "hi": "लखनऊ: पिछले 90 दिनों में सिर्फ़ 2 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Lucknow: only 2 job posts in the last 90 days - not enough data to be sure"
+          "hi": "लखनऊ: पिछले 90 दिनों की 2 नौकरियाँ मिलीं - हमारा सैंपल छोटा है, इसलिए पक्का नहीं कह सकते",
+          "en": "Lucknow: we found 2 job posts from the last 90 days - a small sample, so not enough to be sure"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 2,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=machine+operator&l=Lucknow"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/machine-operator-jobs-in-lucknow"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=machine+operator+jobs+in+Lucknow&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "quality_inspector",
@@ -84,10 +192,46 @@
           "en": "Manufacturing units hire diploma/ITI holders to check parts with gauges and keep QC records. You already have 1 of the 4 skills it needs. It uses your mechanical diploma. Matches your interest in field work."
         },
         "demand": {
-          "hi": "लखनऊ: पिछले 90 दिनों में सिर्फ़ 1 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Lucknow: only 1 job post in the last 90 days - not enough data to be sure"
+          "hi": "लखनऊ: पिछले 90 दिनों की 1 नौकरियाँ मिलीं - हमारा सैंपल छोटा है, इसलिए पक्का नहीं कह सकते",
+          "en": "Lucknow: we found 1 job post from the last 90 days - a small sample, so not enough to be sure"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 1,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=quality+inspector&l=Lucknow"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/quality-inspector-jobs-in-lucknow"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=quality+inspector+jobs+in+Lucknow&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "bpo_voice_domestic",
@@ -100,10 +244,46 @@
           "en": "Call centres for telecom, banks and e-commerce hire Hindi/English speakers to solve customer problems. You already have 2 of the 5 skills it needs. Matches your interest in computers."
         },
         "demand": {
-          "hi": "लखनऊ: पिछले 90 दिनों में 23 नौकरियाँ",
-          "en": "Lucknow: 23 job posts in the last 90 days"
+          "hi": "लखनऊ: 23, कानपुर: 1 - पिछले 90 दिनों में नौकरियाँ",
+          "en": "Lucknow: 23, Kanpur: 1 job posts in the last 90 days"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 13,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=customer+care+executive&l=Lucknow"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/customer-care-executive-jobs-in-lucknow"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=customer+care+executive+jobs+in+Lucknow&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "field_sales_executive",
@@ -116,10 +296,46 @@
           "en": "FMCG, telecom and fintech firms hire field staff to visit shops and customers and grow sales. You already have 1 of the 5 skills it needs. Matches your interest in field work."
         },
         "demand": {
-          "hi": "लखनऊ: पिछले 90 दिनों में 27 नौकरियाँ",
-          "en": "Lucknow: 27 job posts in the last 90 days"
+          "hi": "लखनऊ: 27, कानपुर: 2 - पिछले 90 दिनों में नौकरियाँ",
+          "en": "Lucknow: 27, Kanpur: 2 job posts in the last 90 days"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 15,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=Field+sales+executive&l=Lucknow"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/field-sales-executive-jobs-in-lucknow"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=Field+sales+executive+jobs+in+Lucknow&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "delivery_executive",
@@ -135,7 +351,43 @@
           "hi": "लखनऊ: पिछले 90 दिनों में 19 नौकरियाँ",
           "en": "Lucknow: 19 job posts in the last 90 days"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 19,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=delivery+boy&l=Lucknow"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/delivery-boy-jobs-in-lucknow"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=delivery+boy+jobs+in+Lucknow&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "electrician",
@@ -148,10 +400,46 @@
           "en": "Builders, contractors, factories and households always need safe, trained electricians. You already have 1 of the 4 skills it needs. Matches your interest in field work."
         },
         "demand": {
-          "hi": "लखनऊ: पिछले 90 दिनों में सिर्फ़ 3 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Lucknow: only 3 job posts in the last 90 days - not enough data to be sure"
+          "hi": "लखनऊ और कानपुर: पिछले 90 दिनों की 5 नौकरियाँ मिलीं - हमारा सैंपल छोटा है, इसलिए पक्का नहीं कह सकते",
+          "en": "Lucknow and Kanpur: we found 5 job posts from the last 90 days - a small sample, so not enough to be sure"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 3,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=electrician&l=Lucknow"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/electrician-jobs-in-lucknow"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=electrician+jobs+in+Lucknow&ibp=htl;jobs"
+          }
+        ]
       }
     ],
     "selectedRoleId": "fitter",
@@ -267,8 +555,12 @@
     "weeklyHours": 14,
     "notes": [
       {
-        "hi": "लखनऊ में \"फ़िटर (प्रोडक्शन / मेंटेनेंस)\" के नौकरी विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं, इसलिए सूची में इसकी जगह स्थानीय नौकरियों की गिनती पर आधारित नहीं है।",
-        "en": "We haven't collected job posts for \"Fitter (production / maintenance)\" in Lucknow yet, so its place in the list doesn't use local job numbers."
+        "hi": "लखनऊ और कानपुर में \"फ़िटर (प्रोडक्शन / मेंटेनेंस)\" के नौकरी विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं, इसलिए सूची में इसकी जगह स्थानीय नौकरियों की गिनती पर आधारित नहीं है।",
+        "en": "We haven't collected job posts for \"Fitter (production / maintenance)\" in Lucknow and Kanpur yet, so its place in the list doesn't use local job numbers."
+      },
+      {
+        "hi": "आप दूसरी जगह जाने को तैयार हैं, इसलिए नौकरियों की गिनती में कानपुर भी शामिल है।",
+        "en": "You are willing to move, so job numbers include Kanpur."
       },
       {
         "hi": "आपके रास्ते के सभी कोर्स मुफ़्त हैं।",

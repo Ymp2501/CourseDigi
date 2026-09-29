@@ -35,10 +35,46 @@
           "en": "Computer shops and service centres hire technicians to assemble and repair PCs, laptops and printers. You already have 1 of the 4 skills it needs. It uses your engineering degree. Matches your interest in computers."
         },
         "demand": {
-          "hi": "जयपुर: 10, लखनऊ: 1 - पिछले 90 दिनों में नौकरियाँ",
-          "en": "Jaipur: 10, Lucknow: 1 job posts in the last 90 days"
+          "hi": "जयपुर: 10, पूरे भारत: पिछले 90 दिनों में 11 नौकरियाँ",
+          "en": "Jaipur: 10, all of India: 11 job posts in the last 90 days"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 4,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=computer+hardware+technician&l=Jaipur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/computer-hardware-technician-jobs-in-jaipur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=computer+hardware+technician+jobs+in+Jaipur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "it_helpdesk",
@@ -51,10 +87,46 @@
           "en": "Offices, hospitals and colleges need people who fix computer, printer and internet problems. You already have 1 of the 5 skills it needs. It uses your engineering degree. Matches your interest in computers."
         },
         "demand": {
-          "hi": "जयपुर: 9, लखनऊ: 1 - पिछले 90 दिनों में नौकरियाँ",
-          "en": "Jaipur: 9, Lucknow: 1 job posts in the last 90 days"
+          "hi": "जयपुर: 9, पूरे भारत: पिछले 90 दिनों में 10 नौकरियाँ",
+          "en": "Jaipur: 9, all of India: 10 job posts in the last 90 days"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 8,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=IT+support+executive&l=Jaipur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/it-support-executive-jobs-in-jaipur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=IT+support+executive+jobs+in+Jaipur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "back_office_executive",
@@ -67,26 +139,46 @@
           "en": "Companies need back-office staff to maintain records, prepare documents and coordinate by email. You already have 2 of the 5 skills it needs. Matches your interest in computers."
         },
         "demand": {
-          "hi": "जयपुर: 26, लखनऊ: 15 - पिछले 90 दिनों में नौकरियाँ",
-          "en": "Jaipur: 26, Lucknow: 15 job posts in the last 90 days"
+          "hi": "जयपुर: 26, पूरे भारत: पिछले 90 दिनों में 43 नौकरियाँ",
+          "en": "Jaipur: 26, all of India: 43 job posts in the last 90 days"
         },
-        "fit": "good"
-      },
-      {
-        "roleId": "junior_software_developer",
-        "title": {
-          "hi": "जूनियर सॉफ़्टवेयर डेवलपर / ट्रेनी",
-          "en": "Junior software developer / trainee"
-        },
-        "reason": {
-          "hi": "IT सर्विस कंपनियाँ इंजीनियरिंग और कंप्यूटर ग्रेजुएट को Java/Python ट्रेनी के तौर पर रखती हैं। इसके लिए सभी 5 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी इंजीनियरिंग की पढ़ाई काम आएगी। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
-          "en": "IT services firms hire engineering and computer graduates as trainees in Java/Python. You will learn all 5 skills it needs on this path. It uses your engineering degree. Matches your interest in computers."
-        },
-        "demand": {
-          "hi": "जयपुर: पिछले 90 दिनों में सिर्फ़ 5 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Jaipur: only 5 job posts in the last 90 days - not enough data to be sure"
-        },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 11,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=Back+office+executive&l=Jaipur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/back-office-executive-jobs-in-jaipur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=Back+office+executive+jobs+in+Jaipur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "junior_data_analyst",
@@ -99,10 +191,46 @@
           "en": "Companies hire graduates who can clean data and make reports in Excel, SQL and Power BI. You will learn all 4 skills it needs on this path. It uses your engineering degree. Matches your interest in computers."
         },
         "demand": {
-          "hi": "जयपुर और लखनऊ: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
-          "en": "Jaipur and Lucknow: we haven't collected job posts for this role yet"
+          "hi": "पूरे भारत: इस नौकरी के विज्ञापन हमने अभी तक इकट्ठा नहीं किए हैं",
+          "en": "all of India: we haven't collected job posts for this role yet"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 0,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=Junior+data+analyst&l=Jaipur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/junior-data-analyst-jobs-in-jaipur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=Junior+data+analyst+jobs+in+Jaipur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "manual_tester",
@@ -115,26 +243,98 @@
           "en": "Software companies hire freshers to test apps and websites, write test cases and report bugs. You already have 2 of the 4 skills it needs. It uses your engineering degree. Matches your interest in computers."
         },
         "demand": {
-          "hi": "जयपुर और लखनऊ: पिछले 90 दिनों में सिर्फ़ 1 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Jaipur and Lucknow: only 1 job post in the last 90 days - not enough data to be sure"
+          "hi": "पूरे भारत: पिछले 90 दिनों की 1 नौकरियाँ मिलीं - हमारा सैंपल छोटा है, इसलिए पक्का नहीं कह सकते",
+          "en": "all of India: we found 1 job post from the last 90 days - a small sample, so not enough to be sure"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 1,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=manual+tester&l=Jaipur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/manual-tester-jobs-in-jaipur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=manual+tester+jobs+in+Jaipur&ibp=htl;jobs"
+          }
+        ]
       },
       {
-        "roleId": "hr_recruiter",
+        "roleId": "junior_software_developer",
         "title": {
-          "hi": "HR रिक्रूटर / HR एग्ज़ीक्यूटिव (फ़्रेशर)",
-          "en": "HR recruiter / HR executive (fresher)"
+          "hi": "जूनियर सॉफ़्टवेयर डेवलपर / ट्रेनी",
+          "en": "Junior software developer / trainee"
         },
         "reason": {
-          "hi": "प्लेसमेंट एजेंसियाँ और कंपनियाँ उम्मीदवार ढूँढने, छाँटने और इंटरव्यू तय करने के लिए ग्रेजुएट रखती हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
-          "en": "Placement agencies and companies hire graduates to source, screen and schedule job candidates. You already have 1 of the 4 skills it needs. Matches your interest in computers."
+          "hi": "IT सर्विस कंपनियाँ इंजीनियरिंग और कंप्यूटर ग्रेजुएट को Java/Python ट्रेनी के तौर पर रखती हैं। इसके लिए सभी 5 ज़रूरी हुनर आप इस रास्ते में सीखेंगे। इसमें आपकी इंजीनियरिंग की पढ़ाई काम आएगी। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
+          "en": "IT services firms hire engineering and computer graduates as trainees in Java/Python. You will learn all 5 skills it needs on this path. It uses your engineering degree. Matches your interest in computers."
         },
         "demand": {
-          "hi": "जयपुर: 6, लखनऊ: 11 - पिछले 90 दिनों में नौकरियाँ",
-          "en": "Jaipur: 6, Lucknow: 11 job posts in the last 90 days"
+          "hi": "पूरे भारत: पिछले 90 दिनों की 5 नौकरियाँ मिलीं - हमारा सैंपल छोटा है, इसलिए पक्का नहीं कह सकते",
+          "en": "all of India: we found 5 job posts from the last 90 days - a small sample, so not enough to be sure"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 5,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=software+developer+fresher&l=Jaipur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/software-developer-fresher-jobs-in-jaipur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=software+developer+fresher+jobs+in+Jaipur&ibp=htl;jobs"
+          }
+        ]
       },
       {
         "roleId": "network_support",
@@ -147,10 +347,98 @@
           "en": "ISPs and IT firms need people to set up and fix office networks, routers and Wi-Fi. You will learn all 4 skills it needs on this path. It uses your engineering degree. Matches your interest in computers."
         },
         "demand": {
-          "hi": "जयपुर: पिछले 90 दिनों में सिर्फ़ 3 नौकरियाँ - पक्का कहने के लिए डेटा कम है",
-          "en": "Jaipur: only 3 job posts in the last 90 days - not enough data to be sure"
+          "hi": "पूरे भारत: पिछले 90 दिनों की 3 नौकरियाँ मिलीं - हमारा सैंपल छोटा है, इसलिए पक्का नहीं कह सकते",
+          "en": "all of India: we found 3 job posts from the last 90 days - a small sample, so not enough to be sure"
         },
-        "fit": "good"
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 2,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=network+support+engineer&l=Jaipur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/network-support-engineer-jobs-in-jaipur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=network+support+engineer+jobs+in+Jaipur&ibp=htl;jobs"
+          }
+        ]
+      },
+      {
+        "roleId": "hr_recruiter",
+        "title": {
+          "hi": "HR रिक्रूटर / HR एग्ज़ीक्यूटिव (फ़्रेशर)",
+          "en": "HR recruiter / HR executive (fresher)"
+        },
+        "reason": {
+          "hi": "प्लेसमेंट एजेंसियाँ और कंपनियाँ उम्मीदवार ढूँढने, छाँटने और इंटरव्यू तय करने के लिए ग्रेजुएट रखती हैं। इसके लिए ज़रूरी 4 में से 1 हुनर आपके पास पहले से हैं। यह कंप्यूटर में आपकी रुचि से मेल खाता है।",
+          "en": "Placement agencies and companies hire graduates to source, screen and schedule job candidates. You already have 1 of the 4 skills it needs. Matches your interest in computers."
+        },
+        "demand": {
+          "hi": "जयपुर: 6, पूरे भारत: पिछले 90 दिनों में 17 नौकरियाँ",
+          "en": "Jaipur: 6, all of India: 17 job posts in the last 90 days"
+        },
+        "fit": "good",
+        "recentJobs": [],
+        "jobsCount": 4,
+        "searchLinks": [
+          {
+            "site": "ncs",
+            "label": {
+              "hi": "नेशनल करियर सर्विस (सरकारी)",
+              "en": "National Career Service (govt.)"
+            },
+            "url": "https://www.ncs.gov.in/job-seeker/Pages/Search.aspx"
+          },
+          {
+            "site": "indeed",
+            "label": {
+              "hi": "Indeed इंडिया",
+              "en": "Indeed India"
+            },
+            "url": "https://in.indeed.com/jobs?q=HR+recruiter&l=Jaipur"
+          },
+          {
+            "site": "naukri",
+            "label": {
+              "hi": "Naukri.com",
+              "en": "Naukri.com"
+            },
+            "url": "https://www.naukri.com/hr-recruiter-jobs-in-jaipur"
+          },
+          {
+            "site": "google",
+            "label": {
+              "hi": "Google पर नौकरी खोजें",
+              "en": "Google job search"
+            },
+            "url": "https://www.google.com/search?q=HR+recruiter+jobs+in+Jaipur&ibp=htl;jobs"
+          }
+        ]
       }
     ],
     "selectedRoleId": "hardware_technician",
@@ -292,8 +580,8 @@
     "weeklyHours": 20,
     "notes": [
       {
-        "hi": "आप दूसरी जगह जाने को तैयार हैं, इसलिए नौकरियों की गिनती में लखनऊ भी शामिल है।",
-        "en": "You are willing to move, so job numbers include Lucknow."
+        "hi": "आप दूसरी जगह जाने को तैयार हैं, इसलिए नौकरियों की गिनती में पूरे भारत भी शामिल है।",
+        "en": "You are willing to move, so job numbers include all of India."
       },
       {
         "hi": "इस नौकरी के लिए कंपनियाँ आम तौर पर लगभग 40 घंटे की ट्रेनिंग चाहती हैं, इसलिए गहराई से सीखने के लिए IT सपोर्ट लर्निंग प्लान भी जोड़ा है।",

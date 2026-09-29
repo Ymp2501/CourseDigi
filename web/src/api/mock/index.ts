@@ -4,9 +4,12 @@
 import type { RecsImpl } from '../index';
 import { ApiError, type Bilingual } from '../types';
 import { mock } from './latency';
-import { buildRoadmap, COURSES, findCity, listRoleSummaries, searchCityList } from './engine';
+import { buildRoadmap, findCity, listRoleSummaries, searchCityList } from './engine';
 import { coursesForField, jobCities, jobsForRole, listFields, listJobs } from './catalog';
 import { isComplete, sanitizeAnswers } from '../../config/questions';
+import { isSkillComplete, sanitizeSkillAnswers } from '../../config/skill-questions';
+import { ALL_COURSES, buildSkillRoadmap, skillCatalog } from './skills';
+import type { SkillAnswers } from '../types';
 import skillsConfig from '../../config/skills.config.json';
 
 export const mockRecs: RecsImpl = {
@@ -28,11 +31,17 @@ export const mockRecs: RecsImpl = {
   getCourseTitles: (ids) =>
     mock(() => {
       const out: Record<string, Bilingual> = {};
-      for (const c of COURSES) if (ids.includes(c.id)) out[c.id] = c.title;
+      for (const c of ALL_COURSES) if (ids.includes(c.id)) out[c.id] = c.title;
       return out;
     }),
   getFields: () => mock(listFields),
   getFieldCourses: (fieldId, filters) => mock(() => coursesForField(fieldId, filters)),
   getJobs: (q) => mock(() => listJobs(q)),
   getJobCities: () => mock(jobCities),
+  getSkillCatalog: () => mock(skillCatalog),
+  getSkillRoadmap: (skillId, answers) =>
+    mock(() => {
+      if (!isSkillComplete(answers)) throw new ApiError('validation');
+      return buildSkillRoadmap(skillId, sanitizeSkillAnswers(answers) as Required<SkillAnswers>);
+    }),
 };

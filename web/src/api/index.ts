@@ -7,12 +7,13 @@
 //  2. Recommendations and reference data (skills checklist, cities, roles, roadmaps), chosen at build time
 //     and loaded lazily so the landing page doesn't download them:
 //      - VITE_RECS_API_BASE_URL set: HYBRID (./hybrid-api.ts) — the recommendation back end (backend/).
-//        Only the answers (no name, phone, email or any id of the person) are sent, to POST /roadmap/preview.
+//        Only the answers (no name, phone, email or any id of the person) are sent, to POST /roadmap/preview
+//        and POST /skill-roadmap/preview.
 //      - not set: the in-browser mock engine (./mock), nothing leaves the phone.
 import * as store from './local-store';
 import type {
   Answers, Bilingual, CheckinAnswer, City, CourseStatus, FieldCourseFilters, FieldCourses, FieldSummary, JobCity, JobQuery, JobsPage,
-  Outcome, ProgressData, Roadmap, RoleSummary, SkillsConfig, StopReason,
+  Outcome, ProgressData, Roadmap, RoleSummary, SkillAnswers, SkillCatalog, SkillRoadmap, SkillsConfig, StopReason,
 } from './types';
 
 export interface RecsImpl {
@@ -32,6 +33,10 @@ export interface RecsImpl {
   getJobs(query: JobQuery): Promise<JobsPage>;
   /** Cities we have job posts for, with how many. */
   getJobCities(): Promise<JobCity[]>;
+  /** Every skill we can make a learning path for, grouped by area, popular first. */
+  getSkillCatalog(): Promise<SkillCatalog>;
+  /** A learning path for one skill. Throws ApiError('validation') if the answers are incomplete, 'not_found' for an unknown skill. */
+  getSkillRoadmap(skillId: string, answers: SkillAnswers): Promise<SkillRoadmap>;
 }
 
 export const apiMode: 'mock' | 'hybrid' = import.meta.env.VITE_RECS_API_BASE_URL ? 'hybrid' : 'mock';
@@ -63,11 +68,14 @@ export const getFields = call('getFields');
 export const getFieldCourses = call('getFieldCourses');
 export const getJobs = call('getJobs');
 export const getJobCities = call('getJobCities');
+export const getSkillCatalog = call('getSkillCatalog');
+export const getSkillRoadmap = call('getSkillRoadmap');
 
 // ---------- the learner's data, on this device ----------
 // Synchronous: used by the session store on start-up (no loading flash on the landing page).
 export { loadActive, canSaveLocally, createProfile, startGuest, getMyData, eraseAll, PROFILE_KEY } from './local-store';
-export type { Active } from './local-store';
+export type { Active, NewPlan } from './local-store';
+export { currentJobPlan, latestPlan } from './plan-utils';
 
 // Promise-returning, so screens handle a failed save (e.g. storage full) like any other error.
 const promised =
@@ -77,6 +85,12 @@ const promised =
 
 export const saveAnswers = promised(store.saveAnswers);
 export const selectRole = promised(store.selectRole);
+export const createPlan = promised(store.createPlan);
+export const saveSkillAnswers = promised(store.saveSkillAnswers);
+export const renamePlan = promised(store.renamePlan);
+export const deletePlan = promised(store.deletePlan);
+/** Synchronous (used inside a state update); throws like the store does. */
+export const openPlanSync = store.openPlan;
 export const getProgress: () => Promise<ProgressData> = promised(store.getProgress);
 export const updateCourseStatus: (courseId: string, status: CourseStatus, stopReason?: StopReason) => Promise<ProgressData> = promised(store.updateCourseStatus);
 export const submitWeeklyCheckin: (courseId: string, answer: CheckinAnswer, stopReason?: StopReason) => Promise<ProgressData> = promised(store.submitWeeklyCheckin);

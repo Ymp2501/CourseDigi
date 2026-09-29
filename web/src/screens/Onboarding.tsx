@@ -1,5 +1,8 @@
-// One question per screen, driven by config/questions.ts.
-// ?return=roadmap|settings = editing a single answer; after saving we go back there
+// One question per screen, driven by config/questions.ts. #/onboarding/want is the first question, "What do you
+// want?" (a job → these questions; a skill → the skill picker).
+// ?plan=<id> = the answers of that job plan (default: my job plan); ?new=1 = start a NEW job plan (the answers of
+// my job plan are filled in to save typing; the plan is created on the first save, then ?plan=<id> is used).
+// ?return=plan|roadmap|settings = editing a single answer; after saving we go back there
 // (or first to any newly-required question, e.g. subject after switching to Graduate).
 import { useState, type FormEvent } from 'react';
 import { useI18n } from '../i18n';
@@ -7,12 +10,13 @@ import { useSession } from '../store/session';
 import { navigate, useLocation } from '../lib/router';
 import { useAsync } from '../lib/useAsync';
 import * as api from '../api';
-import type { Answers } from '../api';
+import type { Answers, JobPlan } from '../api';
 import { QUESTIONS, firstUnanswered, questionOptions, sanitizeAnswers, visibleQuestions, type Question } from '../config/questions';
 import { ProfileGate } from '../components/ProfileGate';
 import { PageTitle } from '../components/PageTitle';
 import { Pill } from '../components/PillButton';
-import { BackButton } from '../components/Bits';
+import { BackButton, Eyebrow } from '../components/Bits';
+import { SkillSwitch } from '../components/FlowSwitch';
 import { ChoiceGroup, FieldError, type ChoiceOption } from '../components/Form';
 import { CityPicker } from '../components/CityPicker';
 import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
@@ -22,7 +26,7 @@ type Value = string | string[] | undefined;
 export default function Onboarding({ params }: { params: Record<string, string> }) {
   return (
     <ProfileGate>
-      <QuestionScreen qid={params.qid} />
+      {params.qid === 'want' ? <WantQuestion /> : <QuestionScreen qid={params.qid} />}
     </ProfileGate>
   );
 }
@@ -31,35 +35,41 @@ function QuestionScreen({ qid }: { qid: string }) {
   const { t } = useI18n();
   const session = useSession();
   const { query } = useLocation();
-  const ret = query.get('return'); // 'roadmap' | 'settings' | null
+  const ret = query.get('return'); // 'plan' | 'roadmap' | 'settings' | null
+  const isNew = query.get('new') === '1';
+  const plan = session.plans.find((p): p is JobPlan => p.id === query.get('plan') && p.kind === 'job');
+  const saved: Answers = plan ? plan.answers : session.answers;
+  const ctx = plan ? `plan=${encodeURIComponent(plan.id)}` : isNew ? 'new=1' : '';
+  const qs = (...parts: string[]) => (parts.filter(Boolean).length ? `?${parts.filter(Boolean).join('&')}` : '');
+  const dest = (r: string, planId?: string) => (r === 'plan' && planId ? `/plans/${encodeURIComponent(planId)}` : r === 'settings' ? '/settings' : '/roadmap');
   const q = QUESTIONS.find((x) => x.id === qid);
-  const [value, setValue] = useState<Value>(q ? (session.answers[q.id] as Value) : undefined);
+  const [value, setValue] = useState<Value>(q ? (saved[q.id] as Value) : undefined);
   const [error, setError] = useState<string>();
   const [saveError, setSaveError] = useState<string>();
   const [busy, setBusy] = useState(false);
 
   if (!q) {
-    const first = firstUnanswered(session.answers) ?? QUESTIONS[0];
+    const first = firstUnanswered(saved) ?? QUESTIONS[0];
     return (
       <div className="shell narrow page">
-        <StateView kind="empty" title={t('notFound.title')} body={t('onboarding.unknown')} actions={<Pill onClick={() => navigate(`/onboarding/${first.id}`)}>{t('common.continue')}</Pill>} />
+        <StateView kind="empty" title={t('notFound.title')} body={t('onboarding.unknown')} actions={<Pill onClick={() => navigate(`/onboarding/${first.id}${qs(ctx)}`)}>{t('common.continue')}</Pill>} />
       </div>
     );
   }
 
   // Live answers including the unsaved choice, so the "question X of Y" total updates
   // immediately (e.g. choosing Graduate adds the subject question).
-  const live: Answers = { ...session.answers, [q.id]: value };
+  const live: Answers = { ...saved, [q.id]: value };
   const visible = visibleQuestions(live);
   const idx = visible.findIndex((x) => x.id === q.id);
-  const retQuery = ret ? `?return=${ret}` : '';
+  const retQuery = qs(ret ? `return=${ret}` : '', ctx);
 
   if (idx === -1) {
     // e.g. opened "subject" directly while the qualification is Class 12.
-    const next = firstUnanswered(session.answers);
+    const next = firstUnanswered(saved);
     return (
       <div className="shell narrow page">
-        <StateView kind="empty" title={t('onboarding.notApplicable')} body={t('onboarding.notApplicableBody')} actions={<Pill onClick={() => navigate(next ? `/onboarding/${next.id}${retQuery}` : `/${ret ?? 'roadmap'}`)}>{t('common.continue')}</Pill>} />
+        <StateView kind="empty" title={t('onboarding.notApplicable')} body={t('onboarding.notApplicableBody')} actions={<Pill onClick={() => navigate(next ? `/onboarding/${next.id}${retQuery}` : dest(ret ?? '', plan?.id))}>{t('common.continue')}</Pill>} />
       </div>
     );
   }
@@ -71,23 +81,25 @@ function QuestionScreen({ qid }: { qid: string }) {
   };
 
   const save = async (v: Value) => {
-    const merged = sanitizeAnswers({ ...session.answers, [q.id]: v ?? [] });
+    const merged = sanitizeAnswers({ ...saved, [q.id]: v ?? [] });
     setBusy(true);
     setSaveError(undefined);
+    let id: string;
     try {
-      await session.saveAnswers(merged);
+      id = isNew && !plan ? (await session.createPlan({ kind: 'job', answers: merged })).id : await session.saveAnswers(merged, plan?.id);
     } catch (e) {
       setSaveError(t(errorMessageKey(e)));
       setBusy(false);
       return;
     }
+    const planQ = plan || isNew ? `plan=${encodeURIComponent(id)}` : '';
     if (ret) {
       const missing = firstUnanswered(merged);
-      navigate(missing ? `/onboarding/${missing.id}${retQuery}` : `/${ret}`);
+      navigate(missing ? `/onboarding/${missing.id}${qs(`return=${ret}`, planQ)}` : dest(ret, id));
     } else {
       const vis = visibleQuestions(merged);
       const next = vis[vis.findIndex((x) => x.id === q.id) + 1];
-      navigate(next ? `/onboarding/${next.id}` : '/roadmap');
+      navigate(next ? `/onboarding/${next.id}${qs(planQ)}` : planQ ? `/plans/${encodeURIComponent(id)}` : '/roadmap');
     }
   };
 
@@ -104,8 +116,9 @@ function QuestionScreen({ qid }: { qid: string }) {
   };
 
   const back = () => {
-    if (ret) navigate(`/${ret}`);
-    else if (idx > 0) navigate(`/onboarding/${visible[idx - 1].id}`);
+    if (ret) navigate(dest(ret, plan?.id));
+    else if (idx > 0) navigate(`/onboarding/${visible[idx - 1].id}${qs(ctx)}`);
+    else navigate(`/onboarding/want${plan || isNew ? '?new=1' : ''}`); // the first question: job or skill
   };
 
   // e.g. the trade question is worded for ITI or for Diploma
@@ -115,7 +128,7 @@ function QuestionScreen({ qid }: { qid: string }) {
 
   return (
     <section className="shell narrow page">
-      {(ret || idx > 0) && <BackButton onClick={back} label={ret ? t('common.cancel') : undefined} />}
+      <BackButton onClick={back} label={ret ? t('common.cancel') : undefined} />
       <div className="progress">
         <p className="progress__text">{t('onboarding.progress', { n: idx + 1, total: visible.length })}</p>
         <div className="progress__bar" aria-hidden="true">
@@ -133,6 +146,50 @@ function QuestionScreen({ qid }: { qid: string }) {
             {t('common.skip')}
           </Pill>
         )}
+      </form>
+      {idx === 0 && !ret && <SkillSwitch />}
+      {session.isGuest && <p className="muted">{t('onboarding.guestNote')}</p>}
+    </section>
+  );
+}
+
+/** The first question: a job (→ the job questions) or one skill (→ the skill picker). ?new=1 from "+ New plan". */
+function WantQuestion() {
+  const { t } = useI18n();
+  const session = useSession();
+  const { query } = useLocation();
+  const isNew = query.get('new') === '1';
+  const [value, setValue] = useState<string>();
+  const [error, setError] = useState<string>();
+
+  const submit = (e: FormEvent) => {
+    e.preventDefault();
+    if (!value) {
+      setError(t('onboarding.pickOne'));
+      (document.querySelector('.question input') as HTMLElement | null)?.focus();
+      return;
+    }
+    if (value === 'skill') navigate(`/skills?from=want${isNew ? '&new=1' : ''}`);
+    else if (isNew && session.jobPlan) navigate(`/onboarding/${QUESTIONS[0].id}?new=1`);
+    else navigate(`/onboarding/${(firstUnanswered(session.answers) ?? QUESTIONS[0]).id}`);
+  };
+
+  return (
+    <section className="shell narrow page">
+      {isNew && <BackButton onClick={() => navigate('/plans')} />}
+      <Eyebrow>{t(isNew ? 'want.newEyebrow' : 'entry.eyebrow')}</Eyebrow>
+      <form noValidate onSubmit={submit} className="stack question panel">
+        <ChoiceGroup
+          legend={<PageTitle className="question__title">{t('want.title')}</PageTitle>}
+          hint={t('want.help')}
+          type="radio"
+          name="want"
+          options={(['job', 'skill'] as const).map((o) => ({ value: o, label: t(`want.opt.${o}`), desc: t(`want.desc.${o}`) }))}
+          value={value}
+          onChange={(v) => { setValue(v); setError(undefined); }}
+          error={error}
+        />
+        <Pill type="submit" arrow block>{t('common.next')}</Pill>
       </form>
       {session.isGuest && <p className="muted">{t('onboarding.guestNote')}</p>}
     </section>

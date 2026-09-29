@@ -3,16 +3,18 @@
 // lives only on the device (./local-store.ts).
 //
 // Privacy: the ONLY learner data sent is the onboarding answers (+ the chosen role id) in
-// POST /roadmap/preview — no name, phone, email, year of birth, device id or account id. Requests
-// carry no Authorization header or cookies (plain CORS fetch).
+// POST /roadmap/preview, and a skill plan's answers (+ the skill id) in POST /skill-roadmap/preview —
+// no name, phone, email, year of birth, device id or account id. Requests carry no Authorization
+// header or cookies (plain CORS fetch).
 //
 // Ids for skills, cities and roles all come from the back end. Answers saved earlier with mock ids
 // are handled gracefully: the back end ignores unknown skill ids, and an unknown city id comes back
 // as a `validation` error (the normal "check your answers" state).
 import type { RecsImpl } from './index';
 import { requestTo } from './http';
-import { ApiError, type Bilingual, type City, type FieldCourses, type JobsPage, type Roadmap } from './types';
+import { ApiError, type Bilingual, type City, type FieldCourses, type JobsPage, type Roadmap, type SkillCatalog, type SkillRoadmap, type SkillRoadmapRequest } from './types';
 import { isComplete, sanitizeAnswers } from '../config/questions';
+import { isSkillComplete, sanitizeSkillAnswers } from '../config/skill-questions';
 
 const BASE = (import.meta.env.VITE_RECS_API_BASE_URL ?? '').replace(/\/$/, '');
 const enc = encodeURIComponent;
@@ -47,4 +49,11 @@ export const hybridRecs: RecsImpl = {
     recs<FieldCourses>('GET', `/fields/${enc(fieldId)}/courses${qs({ free: f.free, lang: f.lang, device: f.device, limit: f.limit ?? 20, offset: f.offset ?? 0 })}`),
   getJobs: (q) => recs<JobsPage>('GET', `/jobs${qs({ city: q.city, role: q.role, field: q.field, limit: q.limit ?? 20, offset: q.offset ?? 0 })}`),
   getJobCities: () => recs('GET', '/jobs/cities'),
+  getSkillCatalog: () => recs<SkillCatalog>('GET', '/skills/catalog'),
+  getSkillRoadmap: async (skillId, answers) => {
+    if (!isSkillComplete(answers)) throw new ApiError('validation');
+    // isSkillComplete guarantees all six answers (level, goal and device are required by the back end).
+    const body: SkillRoadmapRequest = { skillId, answers: sanitizeSkillAnswers(answers) as SkillRoadmapRequest['answers'] };
+    return recs<SkillRoadmap>('POST', '/skill-roadmap/preview', body);
+  },
 };

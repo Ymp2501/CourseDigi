@@ -390,6 +390,13 @@ def skill_note_budget(skill: Bi, depth: str, cost: int) -> Bi:
     )
 
 
+def skill_note_computer_fallback(titles: Bi) -> Bi:
+    return Bi(
+        f"No phone course was found for every step, so {titles.en} needs a computer. You can use one at a nearby CSC centre, cyber café or library.",
+        f"हर कदम के लिए फ़ोन वाला कोर्स नहीं मिला, इसलिए {titles.hi} के लिए कंप्यूटर चाहिए। आप पास के CSC केंद्र, साइबर कैफ़े या लाइब्रेरी में कंप्यूटर इस्तेमाल कर सकते हैं।",
+    )
+
+
 def skill_note_device(skill: Bi) -> Bi:
     return Bi(
         f"Some {skill.en} courses need a computer. We picked only ones you can do on a phone - with a computer you would have more choice.",

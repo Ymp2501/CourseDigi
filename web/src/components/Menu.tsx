@@ -41,14 +41,14 @@ export function Menu({ onClose }: { onClose(): void }) {
     };
   }, [onClose]);
 
-  // No sign-in, so no log out. Adults: their pages. Guests: roadmap + start over. Nobody: get started.
-  // Everyone also gets the two browse pages (courses by field, recent jobs).
-  const browse: Array<[string, string]> = [['/fields', 'menu.courses'], ['/jobs', 'menu.jobs']];
+  // No sign-in, so no log out. Adults: their pages. Guests: plans + start over. Nobody: get started.
+  // Everyone also gets the browse pages (learn a skill, courses by field, recent jobs).
+  const browse: Array<[string, string]> = [['/skills', 'menu.skills'], ['/fields', 'menu.courses'], ['/jobs', 'menu.jobs']];
   const links: Array<[string, string]> =
     session.status === 'adult'
-      ? [['/roadmap', 'menu.roadmap'], ['/progress', 'menu.progress'], ...browse, ['/settings', 'menu.settings'], ['/privacy', 'menu.privacy']]
+      ? [['/plans', 'menu.plans'], ['/progress', 'menu.progress'], ...browse, ['/settings', 'menu.settings'], ['/privacy', 'menu.privacy']]
       : session.status === 'guest'
-        ? [['/roadmap', 'menu.roadmap'], ...browse, ['/start-over', 'startOver.cta'], ['/privacy', 'menu.privacy']]
+        ? [['/plans', 'menu.plans'], ...browse, ['/start-over', 'startOver.cta'], ['/privacy', 'menu.privacy']]
         : [['/', 'menu.home'], ['/start', 'menu.getStarted'], ...browse, ['/privacy', 'menu.privacy']];
 
   return (

@@ -9,6 +9,7 @@ shared/taxonomy/skills.yaml     skill taxonomy          (hand-maintained)
 shared/taxonomy/roles.yaml      fields + target roles   (hand-maintained)
 shared/curated/courses.yaml     hand-verified courses   (hand-maintained)
 shared/curated/courses_web.yaml courses found/verified via Firecrawl + Parallel Search (same format)
+shared/curated/courses_life.yaml life-skill courses (money, digital life, govt services, English, health, small business; same format)
 shared/reference/cities.json    cities                  (ids identical to web/src/api/mock/fixtures/cities.json)
 shared/validate.py              checks every cross-reference below; must pass in CI/tests
 
@@ -26,17 +27,28 @@ bilingual: `{en: "...", hi: "..."}` (Hindi in Devanagari, simple spoken Hindi).
 
 ```yaml
 version: 1
+skill_groups:                # "Learn a skill" browsing groups, shown in this order
+  - id: computer_office
+    title: {en: "Computer and office work", hi: "कंप्यूटर और ऑफ़िस का काम"}
 skills:
   - id: excel_basic
     name: {en: "Basic Excel / spreadsheets", hi: "बेसिक एक्सेल / स्प्रेडशीट"}
     category: digital        # foundation | digital | language | domain | soft | trade
+    group: computer_office   # required: one skill_groups id
     level: 1                 # 1 = foundation/entry, 2 = intermediate, 3 = advanced
     prerequisites: [computer_basics]      # skill ids; must not form cycles
     onboarding: true         # true -> offered in the onboarding "current skills" checklist
     keywords:                # used by the tagger on job postings AND course text
       en: ["excel", "ms excel", "spreadsheet", "vlookup"]
       hi: ["एक्सेल"]
+    can_do:                  # optional: 2-4 short, concrete "you'll be able to..." outcomes
+      - {en: "Make a budget sheet with totals", hi: "टोटल के साथ बजट शीट बनाना"}
+      - {en: "Use SUM and IF formulas", hi: "SUM और IF फ़ॉर्मूला इस्तेमाल करना"}
 ```
+**Skill groups** (ids): `computer_office`, `it_software`, `communication_language`, `money_safety`,
+`trades_repair`, `health_care`, `teaching_childcare`, `sales_business`, `creative_media`, `farming_food`,
+`logistics_security`, `everyday_life`. Every skill has exactly one `group`; `validate.py` checks that each
+group exists, each skill's group is known, and `can_do` (when present) is a list of 2-4 bilingual items.
 Keywords are matched case-insensitively on word boundaries after whitespace
 normalisation. Multi-word keywords match as phrases. Keep them specific enough to avoid
 false positives (e.g. not "office" alone).
@@ -113,7 +125,7 @@ courses:
     # audit_free: true               # optional: can be watched free without the certificate
     total_hours: 20                  # null = unknown
     languages: [en, hi]              # subset of en|hi ; null = unknown
-    device: phone                    # phone | computer ; null = unknown
+    device: phone                    # phone | computer ; null = unknown (see "Device" below)
     mode: online                     # online | in_person | blended (training centre / study-centre practicals); null = treat as online
     schedule_hours_per_week: 30      # optional, in_person/blended only: the centre's timetable (hours a week).
                                      # Absent = back-end default (in_person 25, blended 12). Weeks = total_hours / this.
@@ -121,7 +133,8 @@ courses:
     recognition: government          # government | industry | university | completion ; null = unknown
     prerequisites: []                # course ids
     skills: [excel_basic]            # skill ids taught
-    fields: [it_support]             # field ids it is relevant to
+    skill_depth: {excel_basic: basic}   # optional: how deeply the course teaches each of its skills
+    fields: [it_support]             # field ids it is relevant to (>= 1; only courses_life.yaml may use [])
     free_alternative_id: null        # for paid courses: id of the closest free course
     why_paid: null                   # bilingual; required when cost_inr > 0 and free_alternative_id set
     level: 1                         # 1..3
@@ -132,6 +145,26 @@ courses:
     verified_at: "2026-09-24"
     notes: ""
 ```
+**Skill depth.** `skill_depth` maps each skill the course teaches (keys must be in `skills`) to
+`basic` | `intermediate` | `advanced`, and drives the "Learn a skill" path (basics / confident / certificate):
+
+| depth | meaning | typical course |
+|---|---|---|
+| `basic` | first steps / awareness: you know what it is and can do simple tasks with help | intro, basics, beginner, awareness; roughly ≤ 10-25 h |
+| `intermediate` | can do everyday work in the skill on your own (entry-job level) | 25-500 h job-role / certificate courses (PMKVY, NIOS, IGNOU certificates, most 30-60 h online courses) |
+| `advanced` | in-depth or professional: long trade/diploma training or a professional certificate | ITI 1-2 year trades, diplomas, professional certificates, ≥ 500 h (≥ 1,000 h for level-1 courses) |
+
+A skill that a long course teaches only on the side (e.g. `workplace_safety` in a cook course, `basic_maths`
+in an ITI trade) gets one step less than the course's main skill. `validate.py` requires `skill_depth` for
+every course that teaches one of the 20 skills with the most recommendable courses; today every curated
+course carries it. The loader drops entries for skills the course doesn't teach.
+
+**Device.** `device` is what the learner must have to follow the course. For online courses: `phone` = can be
+done on a smartphone, `computer` = needs a computer. For `in_person` / `blended` courses the centre provides
+tools and equipment: `phone` = no computer involved (trades, care, beauty, sales ... - a learner with only a
+phone can join), `computer` = the training is computer work (data entry, accounts/Tally, computer basics,
+DTP, non-voice CRM), so the learner practises on a computer at the centre and should have access to one.
+
 **Cost detail.** `cost_inr` is always the learner's **total** cost for the whole course. For every paid
 course (`cost_inr > 0`) the curated files also say how that total is made up:
 
@@ -153,7 +186,8 @@ facts for the learner. Free courses (`cost_inr: 0`) and unknown-cost courses (`c
 
 Scraped records may also carry `description`, `fetched_at`, `raw_hash`,
 `skills_confidence` (0..1 from the tagger). Merge rule in the loader: every `shared/curated/*.yaml` file is loaded (courses.yaml wins over
-courses_web.yaml on conflicts), and any curated record overrides a scraped record with the same
+courses_web.yaml / courses_life.yaml on conflicts; `validate.py` validates all of them together and rejects
+duplicate ids across files), and any curated record overrides a scraped record with the same
 `id` or the same normalised `url`.
 The recommender only recommends courses with non-null `cost_inr`, `total_hours`,
 `languages`, `device` and at least one skill; others are stored but marked incomplete.

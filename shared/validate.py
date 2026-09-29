@@ -10,6 +10,11 @@ Checks (errors -> exit code 1):
   * unique ids, lowercase snake_case ASCII ids
   * every referenced skill / field / course id exists
   * skill prerequisite graph and course prerequisite graph are acyclic
+  * skill_groups (id + bilingual title); every skill has a known `group`; optional `can_do` is a list of
+    2-4 bilingual outcomes
+  * optional course `skill_depth` {skill_id: basic|intermediate|advanced}: keys are skills the course teaches
+  * every shared/curated/*.yaml is validated (ids unique across files); `fields: []` is allowed only in
+    courses_life.yaml (life-skill courses that belong to no job field)
   * bilingual texts have non-empty en + hi, and hi contains Devanagari
     (course titles may repeat the English title, as the contract allows -> warning only)
   * paid courses that name a free alternative carry why_paid; the alternative exists
@@ -37,7 +42,8 @@ REPO = os.path.dirname(HERE)
 P_SKILLS = os.path.join(HERE, "taxonomy", "skills.yaml")
 P_ROLES = os.path.join(HERE, "taxonomy", "roles.yaml")
 P_COURSES = os.path.join(HERE, "curated", "courses.yaml")
-P_COURSES_WEB = os.path.join(HERE, "curated", "courses_web.yaml")  # optional (Firecrawl/Parallel)
+P_CURATED_DIR = os.path.join(HERE, "curated")  # every *.yaml here is a course file (courses.yaml first)
+LIFE_FILE = "courses_life.yaml"  # life-skill courses: may have fields: []
 P_ADMIN_OVERRIDES = os.path.join(HERE, "curated", "admin_overrides.yaml")  # optional (published admin edits)
 P_CITIES = os.path.join(HERE, "reference", "cities.json")
 P_FIXTURE = os.path.join(REPO, "web", "src", "api", "mock", "fixtures", "cities.json")
@@ -66,6 +72,8 @@ DIPLOMA_BRANCHES = {"mechanical", "civil", "electrical", "electronics", "compute
 TRADES = ITI_TRADES | DIPLOMA_BRANCHES
 RECOGNITION = {"government", "industry", "university", "completion"}
 COST_TYPES = {"one_time", "subscription", "per_exam", "per_year"}
+DEPTHS = ("basic", "intermediate", "advanced")
+TOP_DEPTH_SKILLS = 20  # courses teaching the N skills with most recommendable courses must carry skill_depth
 COST_DETAIL_KEYS = ("cost_type", "cost_estimate", "monthly_inr", "months", "yearly_inr", "years",
                     "free_trial_days", "financial_aid", "audit_free")
 
@@ -184,10 +192,30 @@ def check_version(where, doc):
 
 
 # ---------------------------------------------------------------- skills
+def validate_skill_groups(doc):
+    groups = {}
+    raw = doc.get("skill_groups")
+    if not isinstance(raw, list) or not raw:
+        err("skills.yaml: skill_groups must be a non-empty list")
+        return groups
+    for i, g in enumerate(raw):
+        where = f"skill_groups[{i}]"
+        if not isinstance(g, dict) or not check_id(where, g.get("id")):
+            continue
+        if set(g) - {"id", "title"}:
+            err(f"skill group {g['id']}: unexpected keys {sorted(set(g) - {'id', 'title'})}")
+        if g["id"] in groups:
+            err(f"skill group {g['id']}: duplicate id")
+        groups[g["id"]] = g
+        check_bilingual(f"skill group {g['id']}.title", g.get("title"))
+    return groups
+
+
 def validate_skills(doc):
     skills = {}
     if not doc or not check_version("skills.yaml", doc):
         return skills
+    groups = validate_skill_groups(doc)
     kw_owner = {}
     for i, s in enumerate(doc.get("skills") or []):
         where = f"skills[{i}]"
@@ -213,6 +241,15 @@ def validate_skills(doc):
             err(f"{where}: onboarding must be true/false")
         if not isinstance(s.get("prerequisites"), list):
             err(f"{where}: prerequisites must be a list")
+        if s.get("group") not in groups:
+            err(f"{where}: group {s.get('group')!r} must be one of skill_groups {sorted(groups)}")
+        cd = s.get("can_do")
+        if cd is not None:
+            if not isinstance(cd, list) or not 2 <= len(cd) <= 4:
+                err(f"{where}: can_do must be a list of 2-4 bilingual outcomes")
+            else:
+                for j, item in enumerate(cd):
+                    check_bilingual(f"{where}.can_do[{j}]", item)
         kws = check_keywords(f"{where}.keywords", s.get("keywords"))
         if not kws["en"]:
             warn(f"{where}: no English keywords")
@@ -231,6 +268,9 @@ def validate_skills(doc):
     cyc = find_cycle({sid: (s.get("prerequisites") or []) for sid, s in skills.items()})
     if cyc:
         err("skill prerequisite cycle: " + " -> ".join(cyc))
+    for gid in groups:
+        if not any(s.get("group") == gid for s in skills.values()):
+            warn(f"skill group {gid}: has no skills")
     n_onb = sum(1 for s in skills.values() if s.get("onboarding") is True)
     if not 25 <= n_onb <= 40:
         warn(f"{n_onb} onboarding skills (target 25-40)")
@@ -402,7 +442,8 @@ def is_recommendable(c):
             and c.get("languages") and c.get("device") is not None and c.get("skills"))
 
 
-def validate_courses(doc, skills, fields):
+def validate_courses(doc, skills, fields, empty_fields_ok=frozenset()):
+    """empty_fields_ok: ids of courses (from courses_life.yaml) that may have fields: []."""
     courses = {}
     if not doc or not check_version("courses.yaml", doc):
         return courses
@@ -466,9 +507,22 @@ def validate_courses(doc, skills, fields):
         for s in sk:
             if s not in skills:
                 err(f"{where}: unknown skill {s!r}")
-        fl = c.get("fields") or []
-        if not fl:
-            err(f"{where}: needs at least one field")
+        sd = c.get("skill_depth")
+        if sd is not None:
+            if not isinstance(sd, dict):
+                err(f"{where}: skill_depth must be a mapping {{skill_id: {'|'.join(DEPTHS)}}}")
+            else:
+                for k, v in sd.items():
+                    if k not in sk:
+                        err(f"{where}: skill_depth has {k!r}, which the course does not teach (skills)")
+                    if v not in DEPTHS:
+                        err(f"{where}: skill_depth.{k} must be one of {list(DEPTHS)}, got {v!r}")
+        fl = c.get("fields")
+        if not isinstance(fl, list):
+            err(f"{where}: fields must be a list")
+            fl = []
+        if not fl and cid not in empty_fields_ok:
+            err(f"{where}: needs at least one field (only {LIFE_FILE} courses may have fields: [])")
         for f in fl:
             if f not in fields:
                 err(f"{where}: unknown field {f!r}")
@@ -595,11 +649,22 @@ def main():
     skills = validate_skills(load_yaml(P_SKILLS))
     fields, roles = validate_roles(load_yaml(P_ROLES), skills)
     courses_doc = load_yaml(P_COURSES)
-    # courses_web.yaml is optional; validated together with courses.yaml so cross-file
-    # prerequisites / free alternatives resolve and duplicate ids are caught.
-    if courses_doc and os.path.exists(P_COURSES_WEB):
-        web_doc = load_yaml(P_COURSES_WEB) or {}
-        courses_doc = {**courses_doc, "courses": (courses_doc.get("courses") or []) + (web_doc.get("courses") or [])}
+    # Every other shared/curated/*.yaml (courses_web.yaml, courses_life.yaml, ...) is validated together with
+    # courses.yaml, like the loader reads them, so cross-file prerequisites / free alternatives resolve and
+    # duplicate ids across files are caught. admin_overrides.yaml is applied separately below.
+    empty_fields_ok = set()
+    extra = sorted(f for f in os.listdir(P_CURATED_DIR)
+                   if f.endswith(".yaml") and f not in (os.path.basename(P_COURSES), os.path.basename(P_ADMIN_OVERRIDES)))
+    for fname in extra if courses_doc else []:
+        path = os.path.join(P_CURATED_DIR, fname)
+        doc = load_yaml(path) or {}
+        if not isinstance(doc, dict) or doc.get("version") != 1:
+            err(f"{fname}: version must be 1")
+            continue
+        more = doc.get("courses") or []
+        if fname == LIFE_FILE:
+            empty_fields_ok |= {c.get("id") for c in more if isinstance(c, dict)}
+        courses_doc = {**courses_doc, "courses": (courses_doc.get("courses") or []) + more}
     # admin_overrides.yaml replaces records with the same id (that is how the loader applies it),
     # so the catalogue is validated as it will actually be served.
     if courses_doc and os.path.exists(P_ADMIN_OVERRIDES):
@@ -607,9 +672,14 @@ def main():
         by_id = {c.get("id"): c for c in over}
         merged = [by_id.pop(c.get("id"), c) if isinstance(c, dict) else c for c in courses_doc.get("courses") or []]
         courses_doc = {**courses_doc, "courses": merged + list(by_id.values())}
-    courses = validate_courses(courses_doc, skills, fields)
+    courses = validate_courses(courses_doc, skills, fields, frozenset(empty_fields_ok))
     cities = validate_cities()
-    rows, _ = coverage(fields, roles, courses, skills)
+    rows, teachers = coverage(fields, roles, courses, skills)
+    top = sorted(teachers, key=lambda s: (-len(teachers[s]), s))[:TOP_DEPTH_SKILLS]
+    for cid, c in courses.items():
+        missing = [s for s in c.get("skills") or [] if s in top and s not in (c.get("skill_depth") or {})]
+        if missing:
+            err(f"course {cid}: needs skill_depth for top-{TOP_DEPTH_SKILLS} skill(s) {missing}")
 
     if not quiet:
         print("Coverage by field (courses counted if tagged with the field; rec = recommendable)")
@@ -625,6 +695,11 @@ def main():
     hindi = sum(1 for c in courses.values() if "hi" in (c.get("languages") or []))
     ver = sum(1 for c in courses.values() if c.get("verified"))
     onb = sum(1 for s in skills.values() if s.get("onboarding") is True)
+    with_depth = sum(1 for c in courses.values() if c.get("skill_depth"))
+    if not quiet:
+        print(f"top {TOP_DEPTH_SKILLS} skills by recommendable courses (need skill_depth): "
+              + ", ".join(f"{s}({len(teachers[s])})" for s in top))
+        print(f"courses with skill_depth: {with_depth}/{len(courses)}")
     print(f"fields={len(fields)} roles={len(roles)} skills={len(skills)} onboarding_skills={onb} "
           f"courses={total} recommendable={rec} free={free} hindi={hindi} verified={ver} "
           f"({(100 * ver // total) if total else 0}%) cities={len(cities)}")

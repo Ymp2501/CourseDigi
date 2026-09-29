@@ -13,6 +13,8 @@ import Landing from './screens/Landing';
 // Every screen except Landing is its own chunk, so first load stays small on slow data.
 type Screen = LazyExoticComponent<ComponentType<{ params: Record<string, string> }>> | ComponentType<{ params: Record<string, string> }>;
 
+const Roadmap = lazy(() => import('./screens/Roadmap')); // #/roadmap (the plan used last) and #/plans/:planId
+
 const ROUTES: Array<[string, Screen, { footer?: boolean }?]> = [
   ['/', Landing, { footer: true }],
   ['/start', lazy(() => import('./screens/Entry')), { footer: true }],
@@ -22,7 +24,11 @@ const ROUTES: Array<[string, Screen, { footer?: boolean }?]> = [
   ['/guest', lazy(() => import('./screens/start/GuestNotice'))],
   ['/start-over', lazy(() => import('./screens/start/StartOver'))],
   ['/onboarding/:qid', lazy(() => import('./screens/Onboarding'))],
-  ['/roadmap', lazy(() => import('./screens/Roadmap'))],
+  ['/roadmap', Roadmap],
+  ['/plans', lazy(() => import('./screens/Plans'))],
+  ['/plans/:planId', Roadmap],
+  ['/skills', lazy(() => import('./screens/Skills')), { footer: true }],
+  ['/skills/:skillId/start', lazy(() => import('./screens/SkillStart'))],
   ['/progress', lazy(() => import('./screens/Progress'))],
   ['/outcome', lazy(() => import('./screens/Outcome'))],
   ['/settings', lazy(() => import('./screens/Settings'))],

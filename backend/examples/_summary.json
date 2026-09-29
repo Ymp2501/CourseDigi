@@ -1,15 +1,18 @@
 {
   "dataSource": "shared",
   "loads": [
-    "skills           read=160 loaded=160 skipped=0 warnings=0, prerequisite_edges=143, onboarding=37  <- /home/user/CourseDigi/shared/taxonomy/skills.yaml",
+    "skills           read=164 loaded=164 skipped=0 warnings=0, skill_groups=12, prerequisite_edges=146, onboarding=37  <- /home/user/CourseDigi/shared/taxonomy/skills.yaml",
     "roles            read=75 loaded=75 skipped=0 warnings=0, fields=24, role_skills=504  <- /home/user/CourseDigi/shared/taxonomy/roles.yaml",
     "cities           read=246 loaded=246 skipped=0 warnings=0  <- /home/user/CourseDigi/shared/reference/cities.json",
     "courses_curated  read=222 loaded=222 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=214  <- /home/user/CourseDigi/shared/curated/courses.yaml",
-    "courses_curated  read=199 loaded=199 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=162  <- /home/user/CourseDigi/shared/curated/courses_web.yaml",
+    "courses_curated  read=20 loaded=20 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=14  <- /home/user/CourseDigi/shared/curated/courses_life.yaml",
+    "courses_curated  read=198 loaded=198 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=161  <- /home/user/CourseDigi/shared/curated/courses_web.yaml",
     "courses_scraped  read=0 loaded=0 skipped=0 warnings=0, overridden_by_higher_precedence=0, complete=0  <- /home/user/CourseDigi/scraper/exports/courses.jsonl",
-    "skill_demand     read=414 loaded=414 skipped=0 warnings=0, pruned=0  <- /home/user/CourseDigi/scraper/exports/skill_demand.csv",
-    "role_demand      read=104 loaded=104 skipped=0 warnings=0, pruned=0  <- /home/user/CourseDigi/scraper/exports/role_demand.csv",
-    "role_coverage    read=150 loaded=150 skipped=0 warnings=0, pruned=0, sampled=119  <- /home/user/CourseDigi/scraper/exports/role_coverage.csv"
+    "skill_demand     read=529 loaded=529 skipped=0 warnings=0, pruned=0  <- /home/user/CourseDigi/scraper/exports/skill_demand.csv",
+    "role_demand      read=171 loaded=171 skipped=0 warnings=0, pruned=0  <- /home/user/CourseDigi/scraper/exports/role_demand.csv",
+    "role_coverage    read=750 loaded=750 skipped=0 warnings=0, pruned=0, sampled=187  <- /home/user/CourseDigi/scraper/exports/role_coverage.csv",
+    "job_post_counts  read=360 loaded=360 skipped=0 warnings=0, pruned=0, postings=945  <- /home/user/CourseDigi/scraper/exports/job_post_counts.csv",
+    "job_listings     read=929 loaded=0 skipped=929 warnings=929, pruned=0  <- /home/user/CourseDigi/scraper/exports/job_listings.csv"
   ],
   "personas": {
     "class12_hindi_phone_lucknow": {
@@ -69,11 +72,10 @@
         "hr_recruiter"
       ],
       "selectedRoleId": "back_office_executive",
-      "steps": 6,
-      "totalWeeks": 8,
+      "steps": 5,
+      "totalWeeks": 6,
       "totalCostInr": 0,
       "notes": [
-        "Employers usually expect about 40 hours of training for this job, so we added Career Edge – Young Professional to go deeper.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]
@@ -107,18 +109,18 @@
         "hardware_technician",
         "it_helpdesk",
         "back_office_executive",
-        "junior_software_developer",
         "junior_data_analyst",
         "manual_tester",
-        "hr_recruiter",
-        "network_support"
+        "junior_software_developer",
+        "network_support",
+        "hr_recruiter"
       ],
       "selectedRoleId": "hardware_technician",
       "steps": 3,
       "totalWeeks": 4,
       "totalCostInr": 0,
       "notes": [
-        "You are willing to move, so job numbers include Lucknow.",
+        "You are willing to move, so job numbers include all of India.",
         "Employers usually expect about 40 hours of training for this job, so we added IT Support learning plan to go deeper.",
         "Every course on your path is free."
       ]
@@ -142,7 +144,7 @@
       "totalWeeks": 6,
       "totalCostInr": 0,
       "notes": [
-        "You are willing to move, so job numbers include Lucknow.",
+        "You are willing to move, so job numbers include Kanpur and Lucknow.",
         "Classes for Usha Silai School – tailoring training (community schools) are held at a nearby training centre, usually full-time (about 25 hours a week) - check availability in your district.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
@@ -164,7 +166,8 @@
       "totalWeeks": 12,
       "totalCostInr": 0,
       "notes": [
-        "We haven't collected job posts for \"Fitter (production / maintenance)\" in Lucknow yet, so its place in the list doesn't use local job numbers.",
+        "We haven't collected job posts for \"Fitter (production / maintenance)\" in Lucknow and Kanpur yet, so its place in the list doesn't use local job numbers.",
+        "You are willing to move, so job numbers include Kanpur.",
         "Every course on your path is free.",
         "Where possible, we picked courses taught in Hindi."
       ]

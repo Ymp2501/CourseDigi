@@ -1,0 +1,490 @@
+# CourseDigi life-skill courses (money, digital life and safety, government services, English and
+# communication, jobs, health, small business). Format: shared/CONTRACT.md §3 - same as courses_web.yaml.
+# Courses here may have fields: [] (they belong to no job field). Every course carries skill_depth.
+# verified: true only when the course page itself was read on verified_at and the facts came from it;
+# web-search-only records are verified: false and say in notes what to check. Estimates are flagged in notes.
+
+version: 1
+courses:
+  - id: "life_nism_paisa_aur_aap"
+    title: {en: "Paisa Aur Aap – basic financial education in Hindi", hi: "पैसा और आप – हिंदी में बुनियादी वित्तीय शिक्षा"}
+    provider: "NISM (National Institute of Securities Markets, set up by SEBI)"
+    url: "https://online.nism.ac.in/module/Paisa%20Aur%20Aap%20Basic%20Financial%20Education%20in%20Hindi.html"
+    cost_inr: 0
+    cost_note: {en: "Free; register on the NISM e-learning site. Access for 1 month", hi: "मुफ़्त; NISM ई-लर्निंग साइट पर रजिस्टर करें। 1 महीने तक एक्सेस"}
+    total_hours: 6
+    languages: ["hi"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "NISM completion certificate (after an assessment test)", hi: "NISM पूरा करने का सर्टिफ़िकेट (असेसमेंट टेस्ट के बाद)"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["personal_finance"]
+    skill_depth: {personal_finance: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "parallel:online.nism.ac.in"
+    source_url: "https://online.nism.ac.in/module/Paisa%20Aur%20Aap%20Basic%20Financial%20Education%20in%20Hindi.html"
+    verified: true
+    verified_at: "2026-09-29"
+    notes: "Course page read: free, 6 hours of content, 1 month access, completion certificate, Hindi, assessment test yes. Modules: money and transactions, managing money, financial plans, risk/security/balance, financial landscape. Device phone: NISM's FAQ says its courses are mobile-friendly."
+  - id: "life_nism_financial_literacy_bharat"
+    title: {en: "Financial Literacy Course for Bharat", hi: "भारत के लिए वित्तीय साक्षरता कोर्स"}
+    provider: "NISM (National Institute of Securities Markets, set up by SEBI)"
+    url: "https://online.nism.ac.in/module/Financial%20Literacy%20Course%20for%20Bharat.html"
+    cost_inr: 0
+    cost_note: {en: "Free (₹0); access for 6 months", hi: "मुफ़्त (₹0); 6 महीने तक एक्सेस"}
+    total_hours: 22
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "NISM completion certificate", hi: "NISM पूरा करने का सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["personal_finance", "digital_payments", "cyber_safety"]
+    skill_depth: {personal_finance: intermediate, digital_payments: basic, cyber_safety: basic}
+    fields: ["bfsi_accounts"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "parallel:online.nism.ac.in"
+    source_url: "https://online.nism.ac.in/module/Financial%20Literacy%20Course%20for%20Bharat.html"
+    verified: true
+    verified_at: "2026-09-29"
+    notes: "Course page read: ₹0, 22 hours, 6 months access, completion certificate, English. Modules: money and transactions (incl. digital payments), budgeting/saving/credit/debt, financial planning and retirement, risk and insurance, markets, scams and frauds, consumer protection. Page FAQ: courses work on smartphones."
+  - id: "life_nism_investor_education_basic"
+    title: {en: "Investor Education (Basic)", hi: "निवेशक शिक्षा (बेसिक)"}
+    provider: "NISM (National Institute of Securities Markets, set up by SEBI)"
+    url: "https://online.nism.ac.in/module/Investor%20Education%20(Basic).html"
+    cost_inr: 0
+    cost_note: {en: "Free; access for 1 month", hi: "मुफ़्त; 1 महीने तक एक्सेस"}
+    total_hours: 2
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "NISM completion certificate", hi: "NISM पूरा करने का सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["personal_finance", "mutual_fund_basics"]
+    skill_depth: {personal_finance: basic, mutual_fund_basics: basic}
+    fields: ["bfsi_accounts"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "parallel:online.nism.ac.in"
+    source_url: "https://online.nism.ac.in/module/Investor%20Education%20(Basic).html"
+    verified: true
+    verified_at: "2026-09-29"
+    notes: "Course page read: free, 2 hours, 1 month access, completion certificate, English. Budgeting, SMART goals, saving vs investing, risk-return, inflation, compounding, investment options in India, investor rights, opening mutual fund and demat accounts."
+  - id: "life_ncfe_elms_financial_education"
+    title: {en: "Basic financial education e-learning course (NCFE)", hi: "बुनियादी वित्तीय शिक्षा ई-लर्निंग कोर्स (NCFE)"}
+    provider: "NCFE (National Centre for Financial Education)"
+    url: "https://ncfe.org.in/e-lms"
+    cost_inr: 0
+    cost_note: {en: "Free for registered users (register with email and mobile number)", hi: "रजिस्टर्ड लोगों के लिए मुफ़्त (ईमेल और मोबाइल नंबर से रजिस्टर करें)"}
+    total_hours: 5
+    languages: null
+    device: "phone"
+    mode: "online"
+    credential: {en: "Certificate not stated on the course page", hi: "कोर्स पेज पर सर्टिफ़िकेट की जानकारी नहीं है"}
+    recognition: null
+    prerequisites: []
+    skills: ["personal_finance", "cyber_safety"]
+    skill_depth: {personal_finance: basic, cyber_safety: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "parallel:ncfe.org.in"
+    source_url: "https://ncfe.org.in/e-lms"
+    verified: true
+    verified_at: "2026-09-29"
+    notes: "Course page read: free for registered users, 5 hours, 20 modules of 15-20 min (money and transactions, managing income and expenditure, long-term planning, insurance, scams and frauds, banking, securities, pension). Works on smartphone or PC (Moodle app). Course language NOT stated -> languages null (not recommendable until checked)."
+  - id: "life_swayam_personal_finance_management"
+    title: {en: "Personal Finance Management (SWAYAM)", hi: "पर्सनल फ़ाइनेंस मैनेजमेंट (स्वयं)"}
+    provider: "SWAYAM"
+    url: "https://onlinecourses.swayam2.ac.in/imb26_mg149/preview"
+    cost_inr: 0
+    cost_note: {en: "Free to learn; the certificate needs a paid proctored exam at a centre", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए सेंटर पर फ़ीस वाली परीक्षा देनी होगी"}
+    total_hours: 30
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "SWAYAM certificate after the proctored exam (3 credits)", hi: "प्रॉक्टर्ड परीक्षा के बाद स्वयं सर्टिफ़िकेट (3 क्रेडिट)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["personal_finance", "mutual_fund_basics", "insurance_basics"]
+    skill_depth: {personal_finance: advanced, mutual_fund_basics: intermediate, insurance_basics: basic}
+    fields: ["bfsi_accounts"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "parallel:onlinecourses.swayam2.ac.in"
+    source_url: "https://onlinecourses.swayam2.ac.in/imb26_mg149/preview"
+    verified: true
+    verified_at: "2026-09-29"
+    notes: "Course page read: 8 weeks, English, 3 credits, UG/PG level; budgeting, insurance, stocks/mutual funds, tax saving, loans, retirement (NPS) and estate planning. total_hours 30 is our estimate (8 weeks x ~4 h). The Jan-Apr 2026 run is over; a later run may use a new URL. Exam fee not stated."
+  - id: "life_spoken_tutorial_digital_india_hi"
+    title: {en: "Digital India video tutorials: bank account, PM insurance schemes, SBI Pay", hi: "डिजिटल इंडिया वीडियो ट्यूटोरियल: बैंक खाता, प्रधानमंत्री बीमा योजनाएँ, SBI Pay"}
+    provider: "Spoken Tutorial, IIT Bombay"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Digital+India&search_language=Hindi"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 1
+    languages: ["hi", "en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["personal_finance", "digital_payments", "government_eservices"]
+    skill_depth: {personal_finance: basic, digital_payments: basic, government_eservices: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "parallel:spoken-tutorial.org"
+    source_url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Digital+India&search_language=Hindi"
+    verified: true
+    verified_at: "2026-09-29"
+    notes: "Tutorial list read: 'Digital India' series (4 Hindi, 5 English videos, level Basic): opening a savings bank account (Form 60, ID documents), PMJJBY and PMSBY insurance schemes (premium, claim, auto-debit), registering on and using the SBI Pay UPI app. total_hours 1 is our estimate (~10-15 min per video). Videos are free; certificates only through Spoken Tutorial workshops."
+  - id: "life_spoken_tutorial_digital_divide_hi"
+    title: {en: "Digital Divide video series: first steps on a computer and online services", hi: "डिजिटल डिवाइड वीडियो सीरीज़: कंप्यूटर और ऑनलाइन सेवाओं के पहले क़दम"}
+    provider: "Spoken Tutorial, IIT Bombay"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Digital+Divide&search_language=Hindi"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 2.5
+    languages: ["hi", "en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["computer_basics", "internet_email"]
+    skill_depth: {computer_basics: basic, internet_email: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "parallel:spoken-tutorial.org"
+    source_url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Digital+Divide&search_language=Hindi"
+    verified: true
+    verified_at: "2026-09-29"
+    notes: "Tutorial list read: 13 Hindi tutorials (17 in English), level Basic, e.g. registering an account for online train ticket booking and using a FOSSEE netbook desktop. Only 2 titles were visible, so the skill tags are conservative. total_hours 2.5 is our estimate (13 x ~10 min)."
+  - id: "life_sidh_digital_india_services"
+    title: {en: "Digital India: Aadhaar, UMANG, DigiLocker, BHIM UPI and other services", hi: "डिजिटल इंडिया: आधार, उमंग, डिजिलॉकर, भीम UPI और दूसरी सेवाएँ"}
+    provider: "Skill India Digital Hub"
+    url: "https://www.skillindiadigital.gov.in/courses/detail/5aa6d06f-8afc-43a3-80cf-321eb757b946"
+    cost_inr: 0
+    cost_note: {en: "Free on Skill India Digital Hub (free registration)", hi: "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)"}
+    total_hours: null
+    languages: null
+    device: "phone"
+    mode: "online"
+    credential: {en: "Certificate type not confirmed", hi: "सर्टिफ़िकेट का प्रकार पक्का नहीं"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["government_eservices", "digital_payments"]
+    skill_depth: {government_eservices: basic, digital_payments: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "web_search:www.skillindiadigital.gov.in"
+    source_url: "https://www.skillindiadigital.gov.in/courses/detail/5aa6d06f-8afc-43a3-80cf-321eb757b946"
+    verified: false
+    verified_at: null
+    notes: "Found via web search only (search summary: course covers Aadhaar, BHIM UPI, e-Hospital, UMANG, DigiLocker, MyGov, SWAYAM so learners can use government services). The page is a JavaScript app that did not render for us - title, hours, language and certificate need checking. Not recommendable until hours/language are filled."
+  - id: "life_sidh_microsoft_digital_literacy_hi"
+    title: {en: "Microsoft Digital Literacy – Hindi", hi: "माइक्रोसॉफ्ट डिजिटल साक्षरता – हिंदी"}
+    provider: "Skill India Digital Hub (Microsoft)"
+    url: "https://www.skillindiadigital.gov.in/courses/detail/870bb14b-f8b7-4227-bd9e-fdc8748949e6"
+    cost_inr: 0
+    cost_note: {en: "Free on Skill India Digital Hub (free registration)", hi: "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)"}
+    total_hours: null
+    languages: ["hi"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Certificate of Participation (Skill India Digital Hub)", hi: "भागीदारी प्रमाणपत्र (स्किल इंडिया डिजिटल हब)"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["computer_basics", "internet_email", "cyber_safety"]
+    skill_depth: {computer_basics: basic, internet_email: basic, cyber_safety: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "web_search:www.skillindiadigital.gov.in"
+    source_url: "https://www.skillindiadigital.gov.in/courses/detail/870bb14b-f8b7-4227-bd9e-fdc8748949e6"
+    verified: false
+    verified_at: null
+    notes: "Found via web search only: Hindi, Certificate of Participation, self-paced assessment; teaches using devices, software and the internet. Hours not found (null). Skill tags follow Microsoft's Digital Literacy curriculum (computers, internet, online safety) - check on the page."
+  - id: "life_isea_cyber_hygiene"
+    title: {en: "Cyber Hygiene Practices – self-learning course (ISEA, MeitY)", hi: "साइबर हाइजीन प्रैक्टिस – स्व-अध्ययन कोर्स (ISEA, MeitY)"}
+    provider: "ISEA – MeitY / C-DAC"
+    url: "https://www.infosecawareness.in/cybhyg"
+    cost_inr: 0
+    cost_note: {en: "Free (login on the ISEA portal)", hi: "मुफ़्त (ISEA पोर्टल पर लॉग-इन)"}
+    total_hours: null
+    languages: null
+    device: null
+    mode: "online"
+    credential: {en: "Certificate not stated on the course page", hi: "कोर्स पेज पर सर्टिफ़िकेट की जानकारी नहीं है"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["cyber_safety", "smartphone_internet"]
+    skill_depth: {cyber_safety: basic, smartphone_internet: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "parallel:www.infosecawareness.in"
+    source_url: "https://www.infosecawareness.in/cybhyg"
+    verified: true
+    verified_at: "2026-09-29"
+    notes: "Course page read: MeitY 'Generic Online Training Course in Cyber Security', web-based self-learning, 3 modules (personal digital devices, home, remote working and learning), best practices to avoid cyber fraud. Hours, language and certificate not stated -> null (not recommendable until checked)."
+  - id: "life_sidh_niit_cyber_security"
+    title: {en: "Program in Cyber Security (NIIT Foundation)", hi: "साइबर सिक्योरिटी प्रोग्राम (NIIT फ़ाउंडेशन)"}
+    provider: "Skill India Digital Hub (NIIT Foundation)"
+    url: "https://www.skillindiadigital.gov.in/courses/detail/bda1f8dd-26d2-4911-8131-2fff1d3e0c88"
+    cost_inr: 0
+    cost_note: {en: "Free on Skill India Digital Hub (free registration)", hi: "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)"}
+    total_hours: 13
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Certificate of Participation (Skill India Digital Hub)", hi: "भागीदारी प्रमाणपत्र (स्किल इंडिया डिजिटल हब)"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["cyber_safety"]
+    skill_depth: {cyber_safety: intermediate}
+    fields: ["it_support"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "parallel:www.skillindiadigital.gov.in"
+    source_url: "https://www.skillindiadigital.gov.in/courses/detail/bda1f8dd-26d2-4911-8131-2fff1d3e0c88"
+    verified: true
+    verified_at: "2026-09-29"
+    notes: "Course page read: free, 13 hours, English, Certificate of Participation, self-paced assessment, not NSQF-aligned. Identifying and reducing cyber risks, security tools, protecting data. Device phone: SIDH has Android/iOS apps."
+  - id: "life_sidh_techm_cybersecurity"
+    title: {en: "Cybersecurity awareness (Tech Mahindra Foundation)", hi: "साइबर सुरक्षा जागरूकता (टेक महिंद्रा फ़ाउंडेशन)"}
+    provider: "Skill India Digital Hub (Tech Mahindra Foundation)"
+    url: "https://www.skillindiadigital.gov.in/courses/detail/9390e20a-9cac-48f7-9fb4-35eddca4aeae"
+    cost_inr: 0
+    cost_note: {en: "Free on Skill India Digital Hub (free registration)", hi: "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)"}
+    total_hours: 10
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Certificate of Participation (Skill India Digital Hub)", hi: "भागीदारी प्रमाणपत्र (स्किल इंडिया डिजिटल हब)"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["cyber_safety"]
+    skill_depth: {cyber_safety: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "parallel:www.skillindiadigital.gov.in"
+    source_url: "https://www.skillindiadigital.gov.in/courses/detail/9390e20a-9cac-48f7-9fb4-35eddca4aeae"
+    verified: true
+    verified_at: "2026-09-29"
+    notes: "Course page read: 'Cybersecurity', free, 10 hours, English, Certificate of Participation. Explains cyber threats in India and how cybercrime affects people financially and psychologically. Device phone: SIDH app."
+  - id: "life_bbc_easy_english"
+    title: {en: "BBC Learning English – Easy English courses", hi: "बीबीसी लर्निंग इंग्लिश – आसान अंग्रेज़ी कोर्स"}
+    provider: "BBC Learning English"
+    url: "https://www.bbc.co.uk/learningenglish/easy_course"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 30
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["english_basic", "spoken_english"]
+    skill_depth: {english_basic: basic, spoken_english: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "parallel:www.bbc.co.uk"
+    source_url: "https://www.bbc.co.uk/learningenglish/easy_course"
+    verified: true
+    verified_at: "2026-09-29"
+    notes: "Course list page read: free easy-level programmes for beginner/elementary learners (Easy English level 1-2, easy conversations, easy grammar and vocabulary, pronunciation). Taught in English only. total_hours 30 is our estimate for the easy courses. Device phone: short videos/podcasts on a responsive site (also on YouTube)."
+  - id: "life_sidh_intro_communication_skills"
+    title: {en: "Introduction to Communication Skills", hi: "संवाद कौशल का परिचय"}
+    provider: "Skill India Digital Hub"
+    url: "https://www.skillindiadigital.gov.in/courses/detail/c64b3a91-0048-4de4-94f2-1f2d128cce3e"
+    cost_inr: 0
+    cost_note: {en: "Free on Skill India Digital Hub (free registration)", hi: "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)"}
+    total_hours: 10
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Certificate of Participation (Skill India Digital Hub)", hi: "भागीदारी प्रमाणपत्र (स्किल इंडिया डिजिटल हब)"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["workplace_communication"]
+    skill_depth: {workplace_communication: basic}
+    fields: ["customer_service_bpo", "office_admin_hr"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "parallel:www.skillindiadigital.gov.in"
+    source_url: "https://www.skillindiadigital.gov.in/courses/detail/c64b3a91-0048-4de4-94f2-1f2d128cce3e"
+    verified: true
+    verified_at: "2026-09-29"
+    notes: "Course page read: free, 10 hours, English, Certificate of Participation. Why communication matters, verbal and non-verbal communication (posture, body language, eye contact) at work."
+  - id: "life_wadhwani_speaking_listening"
+    title: {en: "Effective Speaking and Listening Skills (Wadhwani Foundation)", hi: "असरदार बोलना और सुनना (वाधवानी फ़ाउंडेशन)"}
+    provider: "Wadhwani Foundation (on FutureSkills Prime / SWAYAM Plus)"
+    url: "https://www.futureskillsprime.in/course/effective-speaking-and-listening-skills-by-wadhwani-foundati/"
+    cost_inr: 0
+    cost_note: {en: "Free", hi: "मुफ़्त"}
+    total_hours: 9.75
+    languages: ["hi", "en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Certificate on completing all modules and assessments", hi: "सभी मॉड्यूल और असेसमेंट पूरे करने पर सर्टिफ़िकेट"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["workplace_communication", "spoken_english", "telephone_etiquette"]
+    skill_depth: {workplace_communication: basic, spoken_english: basic, telephone_etiquette: basic}
+    fields: ["customer_service_bpo", "sales_retail_ecommerce"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.futureskillsprime.in"
+    source_url: "https://www.futureskillsprime.in/course/effective-speaking-and-listening-skills-by-wadhwani-foundati/"
+    verified: false
+    verified_at: null
+    notes: "Course page read for the description only (greetings and introductions, reading English aloud, active listening, phone conversations, requests and polite refusals, buyer-seller talk, workplace conversations). Free, 9.75 h and Hindi/English/Kannada come from a careers360 listing, not the official page -> verified false. Device phone assumed from Wadhwani's mobile video delivery - check."
+  - id: "life_sidh_bano_naukri_ke_liye_taiyar"
+    title: {en: "Bano Naukri Ke Liye Taiyaar – get job-ready (UNICEF YuWaah)", hi: "बनो नौकरी के लिए तैयार (यूनिसेफ़ युवाह)"}
+    provider: "Skill India Digital Hub (UNICEF YuWaah)"
+    url: "https://www.skillindiadigital.gov.in/courses/detail/a11e3aae-9ad3-44d3-b192-b1279b52de27"
+    cost_inr: 0
+    cost_note: {en: "Free on Skill India Digital Hub (free registration)", hi: "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)"}
+    total_hours: 10
+    languages: ["hi"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Certificate type not confirmed", hi: "सर्टिफ़िकेट का प्रकार पक्का नहीं"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["interview_skills"]
+    skill_depth: {interview_skills: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "web_search:www.skillindiadigital.gov.in"
+    source_url: "https://www.skillindiadigital.gov.in/courses/detail/a11e3aae-9ad3-44d3-b192-b1279b52de27"
+    verified: false
+    verified_at: null
+    notes: "Free / Hindi / 10 hours seen on a Skill India Digital Hub course-list card (2026-09-29); topic (making a good resume and applying for jobs online) from a web-search summary. The course page itself did not render for us - check before relying on it."
+  - id: "life_sidh_job_interview_tips"
+    title: {en: "Job Interviews – Tips to Get Selected", hi: "जॉब इंटरव्यू – चुने जाने के टिप्स"}
+    provider: "Skill India Digital Hub (G O BPO Services)"
+    url: "https://www.skillindiadigital.gov.in/courses/detail/95938943-e1df-4462-be00-3dc28013c60f"
+    cost_inr: 0
+    cost_note: {en: "Free on Skill India Digital Hub (free registration)", hi: "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)"}
+    total_hours: 0.92
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Certificate type not confirmed", hi: "सर्टिफ़िकेट का प्रकार पक्का नहीं"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["interview_skills"]
+    skill_depth: {interview_skills: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "web_search:www.skillindiadigital.gov.in"
+    source_url: "https://www.skillindiadigital.gov.in/courses/detail/95938943-e1df-4462-be00-3dc28013c60f"
+    verified: false
+    verified_at: null
+    notes: "Free / English / 55 minutes seen on a Skill India Digital Hub course-list card (2026-09-29); URL from web search. The course page did not render for us."
+  - id: "life_ignou_cfaid"
+    title: {en: "Certificate in First Aid (CFAID)", hi: "प्राथमिक चिकित्सा में सर्टिफ़िकेट (CFAID)"}
+    provider: "IGNOU (School of Health Sciences)"
+    url: "https://www.ignou.ac.in/viewFile/SOHS/programmeguide/Programme-Guide-CFAID.pdf"
+    cost_inr: 3700
+    cost_note: {en: "About ₹3,700 programme fee plus registration fee (check IGNOU admission page)", hi: "लगभग ₹3,700 प्रोग्राम फ़ीस और रजिस्ट्रेशन फ़ीस अलग (IGNOU एडमिशन पेज पर देखें)"}
+    cost_type: "one_time"
+    cost_estimate: true
+    total_hours: 600
+    languages: ["en"]
+    device: "phone"
+    mode: "blended"
+    credential: {en: "IGNOU university certificate", hi: "IGNOU यूनिवर्सिटी सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["first_aid"]
+    skill_depth: {first_aid: advanced}
+    fields: ["healthcare_support", "security_services"]
+    free_alternative_id: "web_alison_cpr_aed_first_aid"
+    why_paid: {en: "A 6-month university certificate with practical training at a study centre; the free course is a short online introduction", hi: "6 महीने का यूनिवर्सिटी सर्टिफ़िकेट, स्टडी सेंटर पर प्रैक्टिकल के साथ; मुफ़्त कोर्स सिर्फ़ छोटा ऑनलाइन परिचय है"}
+    level: 2
+    source: "web_search:www.ignou.ac.in"
+    source_url: "https://www.ignou.ac.in/viewFile/SOHS/programmeguide/Programme-Guide-CFAID.pdf"
+    verified: false
+    verified_at: null
+    notes: "From web search (programme guide + IGNOU admission listing): 6 months (up to 2 years), 20 credits (2 theory + 1 practical), open after class 10, fee ~₹3,700 + registration, medium English (Hindi 'under translation'). total_hours 600 = 20 credits x 30 h. Not read on the official page - verify fee and hours."
+  - id: "life_startup_india_learning_program"
+    title: {en: "Startup India Learning Program", hi: "स्टार्टअप इंडिया लर्निंग प्रोग्राम"}
+    provider: "Startup India / Invest India (with upGrad)"
+    url: "https://www.startupindia.gov.in/content/sih/en/learning-and-development_v2.html"
+    cost_inr: 0
+    cost_note: {en: "Free", hi: "मुफ़्त"}
+    total_hours: 20
+    languages: ["hi", "en"]
+    device: null
+    mode: "online"
+    credential: {en: "Startup India and Invest India certificate (emailed in 3-4 working days)", hi: "स्टार्टअप इंडिया और इन्वेस्ट इंडिया का सर्टिफ़िकेट (3-4 कामकाजी दिनों में ईमेल पर)"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["entrepreneurship_basics"]
+    skill_depth: {entrepreneurship_basics: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "parallel:www.startupindia.gov.in"
+    source_url: "https://www.startupindia.gov.in/content/sih/en/learning-and-development_v2.html"
+    verified: true
+    verified_at: "2026-09-29"
+    notes: "Program page read: free online entrepreneurship program, 4 weeks, lessons from 40+ Indian founders, Hindi or English medium, official certificate. total_hours 20 is our estimate for 4 weeks. Device not stated -> null (not recommendable until checked)."
+  - id: "life_swayam_entrepreneurship_startups"
+    title: {en: "Entrepreneurship and Start-ups (NITTTR, SWAYAM)", hi: "उद्यमिता और स्टार्ट-अप (NITTTR, स्वयं)"}
+    provider: "SWAYAM (NITTTR)"
+    url: "https://onlinecourses.swayam2.ac.in/ntr25_ed103/preview"
+    cost_inr: 0
+    cost_note: {en: "Free to learn; a certificate needs the paid SWAYAM exam", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए स्वयं की फ़ीस वाली परीक्षा"}
+    total_hours: 30
+    languages: null
+    device: "phone"
+    mode: "online"
+    credential: {en: "SWAYAM certificate after the proctored exam", hi: "प्रॉक्टर्ड परीक्षा के बाद स्वयं सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["entrepreneurship_basics"]
+    skill_depth: {entrepreneurship_basics: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "web_search:onlinecourses.swayam2.ac.in"
+    source_url: "https://onlinecourses.swayam2.ac.in/ntr25_ed103/preview"
+    verified: false
+    verified_at: null
+    notes: "From web search only: 8-week course on entrepreneurship and the start-up ecosystem (2025 run URL; later runs get new codes). total_hours 30 is our estimate; language not confirmed -> null."

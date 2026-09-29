@@ -70,7 +70,7 @@
 /* Light context: cards, notes, banners, form panels — and the controls themselves (white fields on any band).
    Controls take the light text tokens but keep the focus colour of where they sit (their ring is drawn outside). */
 .lt, .card, .scard, .ccard, .jcard, .step__card, .panel, .jobbox, .filters--jobs, .why-links,
-.notes li, .safety, .banner, .combo__list,
+.notes li, .safety, .banner, .combo__list, .callout, .stile,
 .choice, .toggle, .input {
   --fg: #0b1220;
   --ink: #0b1220;
@@ -84,7 +84,7 @@
   color: var(--fg);
 }
 .lt, .card, .scard, .ccard, .jcard, .step__card, .panel, .jobbox, .filters--jobs, .why-links,
-.notes li, .safety, .banner, .combo__list { --focus: var(--blue-deep); --focus-gap: #fff; }
+.notes li, .safety, .banner, .combo__list, .callout { --focus: var(--blue-deep); --focus-gap: #fff; }
 /* Dark contexts inside anything (header, heroes, menu, footer, stats panel, CTA card). */
 .dark {
   --fg: #e6ecff;
@@ -851,14 +851,14 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
 }
 
 /* Glass cards: frosted light panels with a 1px blue → cyan edge (a masked ::before) and a blue-tinted shadow. */
-.card, .panel, .ccard, .jcard, .step__card, .jobbox, .filters--jobs, .scard {
+.card, .panel, .ccard, .jcard, .step__card, .jobbox, .filters--jobs, .scard, .stile {
   position: relative; border: 0; background: var(--glass); box-shadow: var(--shadow-glass);
   -webkit-backdrop-filter: blur(12px) saturate(1.2); backdrop-filter: blur(12px) saturate(1.2);
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .card, .panel, .ccard, .jcard, .step__card, .jobbox, .filters--jobs, .scard { background: var(--glass-solid); }
+  .card, .panel, .ccard, .jcard, .step__card, .jobbox, .filters--jobs, .scard, .stile { background: var(--glass-solid); }
 }
-.card::before, .panel::before, .ccard::before, .jcard::before, .step__card::before, .jobbox::before, .filters--jobs::before, .scard::before {
+.card::before, .panel::before, .ccard::before, .jcard::before, .step__card::before, .jobbox::before, .filters--jobs::before, .scard::before, .stile::before {
   content: ''; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
   background: var(--glow-edge); opacity: 0.7; transition: opacity 0.3s ease;
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
@@ -1124,4 +1124,72 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
   .gate::after, .skel__item::after, .na-tw, .route { animation: none !important; }
   .ccard, .jcard, .step__card { transform: none !important; }
   *, *::before, *::after { transition: none !important; animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}
+
+/* ---------- Learn a skill + My plans ---------- */
+.switch { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s1); margin: var(--s4) 0 0; color: var(--muted); }
+.danger-text { color: var(--danger-text); font-weight: 600; }
+.text-link--danger { color: var(--danger-text); }
+.skill-link { margin: 0 0 var(--s2); }
+/* skill picker: search panel, groups, skill tiles (a glass card that is one link) */
+.searchbox { margin-bottom: var(--s1); }
+.searchbox .field { margin: 0; }
+.skills-area { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s2); margin: 0 0 var(--s2); }
+.sgroup { margin: var(--s4) 0 0; }
+.sgroup__title { margin: 0 0 var(--s2); font-size: 1.25rem; }
+.stiles { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s2); }
+.stiles > li { display: flex; min-width: 0; }
+.stile {
+  flex: 1; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0.125rem var(--s2);
+  padding: var(--s3); border-radius: var(--r-card-sm); color: var(--ink); text-decoration: none; transition: transform 0.3s var(--ease);
+}
+.stile:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; box-shadow: none; }
+.stile__title { font-size: 1.125rem; font-weight: 600; line-height: 1.35; }
+.stile__meta { grid-column: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem var(--s1); color: var(--muted); }
+.stile__hi { font-size: 0.875rem; line-height: 1.5; padding: 0 0.6rem; }
+.stile__go { grid-row: 1 / span 2; grid-column: 2; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--blue-soft); color: var(--blue-deep); transition: transform 0.3s var(--ease); }
+@media (hover: hover) and (pointer: fine) {
+  .stile:hover { transform: translateY(-2px); }
+  .stile:hover::before { opacity: 1; }
+  .stile:hover .stile__go { transform: translateX(0.25rem); }
+}
+/* skill path: level chip per step, callouts, "about" column */
+.depth { display: inline-block; margin: 0 0 var(--s1); padding: 0 0.6rem; border-radius: var(--r-pill); font-size: 0.875rem; font-weight: 600; line-height: 1.6; }
+.depth--basic { background: var(--free-bg); color: var(--free-fg); }
+.depth--intermediate { background: var(--blue-soft); color: var(--blue-ink); }
+.depth--advanced { background: var(--warn-bg); color: var(--warn-fg); }
+.callout { margin: 0 0 var(--s3); padding: var(--s2) var(--s3); border-radius: var(--r-control); background: var(--blue-soft); }
+.callout--warn { background: var(--warn-bg); color: var(--warn-fg); margin-top: var(--s3); }
+.about .h4 { margin: var(--s4) 0 var(--s1); }
+.about .h4:first-child { margin-top: 0; }
+.linklist { list-style: none; padding: 0; margin: 0 0 var(--s1); }
+.linklist .text-link { min-height: 2.75rem; }
+/* My plans */
+.plans { display: grid; gap: var(--s3); }
+.plan { margin: 0; }
+.plan__top { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s2); margin: 0 0 var(--s1); }
+.plan__current { font-size: 0.9375rem; }
+.plan__title { margin: 0 0 0.25rem; }
+.plan__title a { color: var(--ink); text-decoration-thickness: 1px; }
+.plan__aim { margin: 0 0 var(--s1); }
+.plan__progress p { margin: 0 0 0.375rem; font-weight: 500; }
+.plan__progress .progress__bar { margin: 0; }
+.plan__date { margin: var(--s1) 0 0; font-size: 0.9375rem; }
+.plan__actions { display: flex; flex-wrap: wrap; gap: 0 var(--s4); margin-top: var(--s1); }
+.plan__form, .plan__confirm { margin: var(--s2) 0 0; }
+.plan__confirm p:focus { outline: none; }
+.plan__confirm .actions, .plan__form .actions { margin-bottom: 0; }
+/* My progress: one group per plan */
+.pgroup { margin: var(--s5) 0 0; }
+.pgroup__title { margin: 0; }
+.pgroup__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s2); margin: 0 0 var(--s1); }
+.pgroup__help { margin: var(--s2) 0 0; }
+@media (min-width: 48rem) {
+  .stiles { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 64rem) {
+  .stiles { grid-template-columns: repeat(3, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stile, .stile__go { transition: none; transform: none !important; }
 }
