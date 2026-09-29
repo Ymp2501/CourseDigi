@@ -112,7 +112,6 @@
       "pause": "Pause the animation",
       "play": "Play the animation"
     },
-    "howEyebrow": "4 easy steps",
     "stepDesc": {
       "answer": "Your studies, city and what you can do — simple questions on your phone.",
       "roadmap": "The jobs that suit you, and which courses to take in what order.",
@@ -126,7 +125,6 @@
       "learn1": "Free first",
       "job1": "Entry-level jobs"
     },
-    "fieldsEyebrow": "What kind of work",
     "fieldsTitle": "Fields we find courses for",
     "field": {
       "it": {
@@ -155,7 +153,6 @@
       }
     },
     "fieldsMore": "See all 24 fields",
-    "statsEyebrow": "Our course list",
     "statsTitle": "By the numbers",
     "stat": {
       "courses": "courses in our list",
@@ -213,11 +210,14 @@
     },
     "clear": "Show all courses",
     "hours": "{n} hours",
-    "skills": "You'll learn:"
+    "skills": "You'll learn"
+  },
+  "course": {
+    "more": "More details",
+    "open": "Open course",
+    "openSr": "on the {provider} website (leaves CourseDigi)"
   },
   "cta": {
-    "title": "Not sure where to start?",
-    "body": "Answer a few simple questions and get your own roadmap: which jobs suit you, and which courses to take in what order.",
     "start": "Get my personal roadmap"
   },
   "jobs": {
@@ -239,7 +239,6 @@
       "title": "Stay safe:",
       "body": "We don't check these employers. Never pay money to get a job. Never share OTPs or bank details."
     },
-    "facts": "About this job",
     "employerHidden": "Employer not shown",
     "salaryHidden": "Salary not shown",
     "postedToday": "Posted today",
@@ -248,17 +247,15 @@
     "seenToday": "Seen today",
     "seenOne": "Seen 1 day ago",
     "seenMany": "Seen {n} days ago",
-    "view": "View the post on {domain} (leaves CourseDigi)",
-    "roadmapTitle": "Recent job posts in {city}",
-    "roadmapNone": "No posts found in our sample for {city} in the last 30 days.",
+    "view": "View post",
+    "viewSr": "on {domain} (leaves CourseDigi)",
     "roleLabel": "Job",
     "allRoles": "All jobs",
     "found": "{n} job posts found in {city} in the last {days} days",
     "sample": "A sample from public job sites — not every job.",
     "openPage": "More on the Jobs page",
     "pickForLinks": "Choose a field of work or a job above to get quick links for searching the job sites.",
-    "searchHead": "See the posts on these job sites:",
-    "searchOn": "Search on {site}",
+    "searchHead": "Search:",
     "leaves": "(leaves CourseDigi)",
     "source": {
       "official": "Official: {name}",
@@ -446,15 +443,17 @@
     "totalAbout": "Total cost: about ₹{cost} (estimate — the paid courses added up).",
     "summaryNoCourses": "You already have the skills needed for {role}.",
     "rolesTitle": "Jobs you can aim for",
-    "rolesHelp": "Tap a job to see its path below.",
-    "moreRoles": "Show {n} more jobs",
+    "rolesHelp": "Choose a job to see its courses and job posts.",
     "stretch": "Needs a bit more English",
     "gapTitle": "{role}: your skills",
     "have": "You already have",
     "haveNone": "None yet — that's fine, everything can be learned.",
     "need": "To learn",
     "needNone": "You have everything! You can start applying now.",
-    "pathTitle": "Take the courses in this order",
+    "pathTitle": "Your path",
+    "tabsLabel": "Parts of your roadmap",
+    "tab": { "path": "Path", "jobs": "Jobs", "answers": "My answers" },
+    "editMine": "Edit my answers",
     "pathHelp": "Times are based on your {hours} hours a week. Do the top course first.",
     "stepN": "Step {n}",
     "courseFacts": "Course facts",
@@ -468,7 +467,6 @@
     "after": "Do this after",
     "whyPaid": "Why this paid course?",
     "freeOption": "Free option:",
-    "open": "Open {provider} website",
     "noCourses": { "title": "No courses needed", "body": "You have the skills this job needs. Start applying!" },
     "noRoles": { "title": "No job matched yet", "body": "We couldn't match a job to your answers yet. Check your studies or English answer — or come back after finishing Class 12." },
     "incomplete": { "title": "A few questions are left", "body": "Answer the remaining questions to see your roadmap." },

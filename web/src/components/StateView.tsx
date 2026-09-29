@@ -6,6 +6,7 @@ import { ApiError } from '../api/types';
 import { PageTitle } from './PageTitle';
 import { Pill, PillLink } from './PillButton';
 import { Spinner } from './Bits';
+import { NightArt, type Motif } from './NightArt';
 
 export type StateKind = 'loading' | 'empty' | 'error' | 'offline';
 
@@ -19,9 +20,11 @@ interface Props {
   /** true when this is the whole screen (renders an h1 that receives focus). */
   page?: boolean;
   showHome?: boolean;
+  /** Night-city picture above the heading (empty states: a moon over the skyline). */
+  art?: Motif;
 }
 
-export function StateView({ kind, title, body, onRetry, actions, page = true, showHome = true }: Props) {
+export function StateView({ kind, title, body, onRetry, actions, page = true, showHome = true, art = kind === 'empty' ? 'moon' : undefined }: Props) {
   const { t } = useI18n();
   const heading = title ?? t(`state.${kind}.title`);
   const text = body ?? t(`state.${kind}.body`);
@@ -29,6 +32,7 @@ export function StateView({ kind, title, body, onRetry, actions, page = true, sh
   return (
     <section className={`state state--${kind}`} role={kind === 'error' || kind === 'offline' ? 'alert' : kind === 'loading' ? 'status' : undefined} aria-busy={kind === 'loading' || undefined}>
       {kind === 'loading' && <Spinner />}
+      {art && <NightArt motif={art} className="state__art" />}
       <H>{heading}</H>
       <p className="state__body">{text}</p>
       {kind !== 'loading' && (

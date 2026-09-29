@@ -1,5 +1,5 @@
-import { lazy, Suspense, useEffect, type ComponentType, type LazyExoticComponent } from 'react';
-import { useLocation, matchPath } from './lib/router';
+import { lazy, Suspense, useEffect, useRef, type ComponentType, type LazyExoticComponent } from 'react';
+import { useLocation, matchPath, hasViewTransitions } from './lib/router';
 import { useFlash } from './store/flash';
 import { useI18n } from './i18n';
 import { Header } from './components/Header';
@@ -42,6 +42,11 @@ export default function App() {
   const { onRouteChange } = useFlash();
   const { t } = useI18n();
   useScrub(); // one scroll engine for reveals + parallax on every page
+  // After the first page: new screens fade in (CSS) unless the browser cross-fades them itself (View Transitions).
+  const first = useRef(path);
+  const moved = useRef(false);
+  if (path !== first.current) moved.current = true;
+  const fade = moved.current && !hasViewTransitions;
 
   let match: { Screen: Screen; params: Record<string, string>; footer?: boolean } = { Screen: NotFound, params: {}, footer: true };
   for (const [pattern, Screen, opts] of ROUTES) {
@@ -75,12 +80,14 @@ export default function App() {
       <main id="main" tabIndex={-1} className="main">
         {/* key=path: a fresh boundary + fresh screen state on every route. */}
         <ErrorBoundary key={path}>
-          <Suspense fallback={<Loading />}>
-            <Screen params={params} />
-          </Suspense>
+          <div className={fade ? 'route' : undefined}>
+            <Suspense fallback={<Loading />}>
+              <Screen params={params} />
+            </Suspense>
+          </div>
         </ErrorBoundary>
       </main>
-      {match.footer && <Footer />}
+      {match.footer && <Footer full={path === '/'} />}
     </>
   );
 }

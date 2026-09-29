@@ -3,6 +3,41 @@
 The visual language (tokens, pills, eyebrow, rows, rounded cards, stats panel, footer watermark, the
 four-pill band, header + full-screen menu) comes from Lumora. These are the places we changed it, and why.
 
+## Theme v5 — calmer pages, glass cards, the lit road (owner's choice; supersedes v4 where they differ)
+
+- **Roadmap: courses first.** Hero (title, one-line summary, total cost) → "Your path". Phones (<48rem): a tab bar
+  (`role=tablist`, ←/→/Home/End, automatic activation) with Path · Jobs · My answers. Wider: the path is the main
+  column, jobs a slim side column, answers folded under "Edit my answers". Suggested jobs are radio chips (all
+  shown; the chosen one is light with a tick and follows a tap at once); only the chosen job shows its reason and
+  the ONE job box: count headline (the number appears once, drawn large inside the translated sentence), any
+  listings, one line of search links ("Search: NCS ↗ · Indeed ↗ …", dots are CSS and a dot that would start a
+  wrapped line is clipped), "More on the Jobs page". One compact safety note per page. The skills gap is a
+  disclosure under the path. Phone page height 5914 → ~1770px (en), 5324 → ~1555px (hi).
+- **The lit road.** Steps hang off a road (blue edges, cyan edge, marigold dashes) with a small arch "gate" per step.
+  Progress saved on this phone lights it: a finished step's gate is marigold with a tick and its stretch of road
+  is solid marigold, a started step lights half its stretch; the next step's gate has a soft pulse (transform/opacity,
+  none under reduced motion). Status is also text ("Finished" / "In progress" tags), not colour alone.
+- **One main call to action per page.** The "Not sure where to start?" panel is gone; Fields, Courses and Jobs carry
+  one primary pill in the hero. The big footer (CTA headline, columns, watermark) is only on the landing; other pages
+  get a slim link row.
+- **Calmer cards.** Course cards: at most three chips (price · duration · language), the device as a small icon with
+  a spoken label, certificate / skills / how the cost is worked out under one "More details" disclosure that shares
+  a row with "Open course ↗" (the spoken name still says whose site and that it leaves CourseDigi). Job cards: title,
+  employer · area, salary chip, when · source, "View post ↗". Section eyebrows on the landing were removed (heroes
+  and the start steps keep theirs). Card borders, the safety/notes side bars are gone; spacing tokens `--s1…--s6`
+  (8/12/16/24/40/64px).
+- **Glass cards.** `rgba(250,252,255,.94)` + `backdrop-filter: blur(12px) saturate(1.2)` (solid `#eceff5` without
+  support), a 1px blue→cyan edge (masked `::before`), blue-tinted shadow; list cards lift 2px with a cyan glow on
+  hover (fine pointers) or focus-within. Worst case (glass over `#070b1a`, = `#ebeef1`): ink 16.1:1, muted 6.7:1,
+  links 5.7:1, danger 5.6:1. Frame check (375px, DPR 2, 4× CPU throttle, scroll down/up): roadmap and a course list
+  hold 16.7ms mean / p95 16.7ms, so lists keep the blur.
+- **Night details.** Faint static star tile over every page (`.main::after`) and a horizon glow at the page foot
+  (body); heroes, the landing hero, the header and footer have a glowing curved edge. `components/NightArt.tsx`:
+  shared skyline + one motif per field group (pole, sewing machine, computer, first aid, blackboard, shop; moon for
+  empty states, signpost for 404), each well under 1.5KB. Route changes cross-fade (View Transitions when the
+  browser has them, else a 0.22s fade-in; neither under reduced motion; query-only changes such as filters never
+  animate). Lists load with shimmer skeletons (label read once via `role=status`).
+
 ## Theme v4 — "Dark with light cards" + night-city journey (owner's choice; supersedes v3 where they differ)
 
 - **Dark everywhere.** Every page is midnight/navy: `--bg` `#0b1026` with a still grain (`--grain-s`, ≤10% white

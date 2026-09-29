@@ -12,7 +12,8 @@ import { PageHero } from '../components/PageHero';
 import { Pill, PillLink } from '../components/PillButton';
 import { Chip } from '../components/Bits';
 import { ChoiceGroup, FieldError, TextField } from '../components/Form';
-import { CourseMeta } from '../components/CourseMeta';
+import { CourseChips, CourseMore } from '../components/CourseMeta';
+import { Skeleton } from '../components/Skeleton';
 import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
 
 const STATUSES: CourseStatus[] = ['not_started', 'in_progress', 'finished', 'stopped'];
@@ -42,7 +43,7 @@ function ProgressView() {
       </div>
     );
   if (data.status === 'error') return <div className="shell narrow page"><ErrorState error={data.error} onRetry={data.retry} /></div>;
-  if (!data.data) return <div className="shell narrow page"><StateView kind="loading" /></div>;
+  if (!data.data) return <div className="shell narrow page"><Skeleton label={t('state.loading.title')} kind="steps" /></div>;
 
   const [roadmap, progress] = data.data;
   const steps = roadmap.steps;
@@ -174,7 +175,8 @@ function CourseProgressCard({ n, step, progress, onUpdate }: { n: number; step: 
         <p className="muted">{t('roadmap.stepN', { n })}</p>
         <h2 className="h3">{pick(c.title)}</h2>
         <p className="step__provider">{c.provider}</p>
-        <CourseMeta course={c} weeks={step.weeks} />
+        <CourseChips course={c} duration={t(step.weeks === 1 ? 'roadmap.weeksOne' : 'roadmap.weeksMany', { n: step.weeks })} />
+        <CourseMore course={c} />
       </div>
 
       <div className="field">

@@ -1,32 +1,21 @@
 import { useI18n } from '../i18n';
 import type { FieldCourse } from '../api';
-import { Chip } from './Bits';
-import { CostHow, PriceChip } from './CoursePrice';
-import { ArrowUpRight } from './Icons';
+import { CourseChips, CourseMore, OpenCourse } from './CourseMeta';
 
-/** A course in a field's list. Links out to the course, like the roadmap's course steps. */
+/** A course in a field's list: title, provider, three chips, "More details", and "Open course ↗". */
 export function CourseCard({ course: c, headingRef }: { course: FieldCourse; headingRef?: (el: HTMLHeadingElement | null) => void }) {
   const { t, pick, num } = useI18n();
   return (
     <article className="ccard">
       <h3 className="ccard__title" tabIndex={-1} ref={headingRef}>{pick(c.title)}</h3>
       <p className="ccard__provider">{c.provider}</p>
-      <ul className="chips" aria-label={t('roadmap.courseFacts')}>
-        <li><PriceChip course={c} /></li>
-        <li><Chip>{t('fields.hours', { n: num(c.totalHours) })}</Chip></li>
-        <li><Chip>{c.languages.map((l) => t(`lang.${l}`)).join(' / ')}</Chip></li>
-        <li><Chip>{t(`roadmap.device.${c.device}`)}</Chip></li>
-      </ul>
-      <CostHow course={c} />
-      {c.skills.length > 0 && (
-        <p className="ccard__skills">
-          <span className="ccard__label">{t('fields.skills')}</span> {c.skills.slice(0, 4).map(pick).join(' · ')}
-        </p>
-      )}
-      <a className="text-link ccard__link" href={c.url} target="_blank" rel="noopener noreferrer">
-        {t('roadmap.open', { provider: c.provider })} <ArrowUpRight />
-        <span className="visually-hidden">{t('common.newTab')}</span>
-      </a>
+      <CourseChips course={c} duration={t('fields.hours', { n: num(c.totalHours) })} />
+      <div className="cfoot">
+      <CourseMore course={c}>
+        {c.skills.length > 0 && <div><dt>{t('fields.skills')}</dt><dd>{c.skills.slice(0, 4).map(pick).join(' · ')}</dd></div>}
+      </CourseMore>
+      <OpenCourse url={c.url} provider={c.provider} className="ccard__link" />
+      </div>
     </article>
   );
 }

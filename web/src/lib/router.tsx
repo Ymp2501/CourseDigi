@@ -1,17 +1,47 @@
 // Minimal hash router: "#/path?query". Hash routing works on any static host with no
 // server config, and keeps the whole app one small HTML file + chunks.
 import { useSyncExternalStore, type AnchorHTMLAttributes } from 'react';
+import { reducedMotion } from './useReveal';
 
 export interface Location {
   path: string;
   query: URLSearchParams;
 }
 
+// One hashchange listener for the whole app. When the *path* changes (not just the query), the switch is wrapped in
+// a View Transition (a short cross-fade) where the browser has one; App adds a CSS fade elsewhere. Neither happens
+// under reduced motion.
+const listeners = new Set<() => void>();
+let hash = typeof location === 'undefined' ? '' : location.hash;
+type VTDoc = Document & { startViewTransition?: (cb: () => Promise<void>) => unknown };
+export const hasViewTransitions = typeof document !== 'undefined' && !!(document as VTDoc).startViewTransition;
+
+function onHash() {
+  const next = window.location.hash;
+  if (next === hash) return;
+  const pathChanged = parseHash(next).path !== parseHash(hash).path;
+  const commit = () => {
+    hash = next;
+    listeners.forEach((l) => l());
+  };
+  const d = document as VTDoc;
+  if (pathChanged && d.startViewTransition && !reducedMotion() && document.visibilityState === 'visible') {
+    // resolve after React has rendered the new screen (sync store update → microtask render)
+    d.startViewTransition(() => {
+      commit();
+      return new Promise((r) => setTimeout(r, 30));
+    });
+  } else commit();
+}
+if (typeof window !== 'undefined') window.addEventListener('hashchange', onHash);
+
 const subscribe = (cb: () => void) => {
-  window.addEventListener('hashchange', cb);
-  return () => window.removeEventListener('hashchange', cb);
+  listeners.add(cb);
+  return () => {
+    listeners.delete(cb);
+  };
 };
-const getHash = () => window.location.hash;
+const getHash = () => hash;
 
 export function parseHash(hash: string): Location {
   const raw = hash.replace(/^#/, '') || '/';

@@ -58,13 +58,20 @@
   --gutter: 1rem;
   --font: 'Onest', 'Noto Sans Devanagari', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --ease: cubic-bezier(0.215, 0.61, 0.355, 1);
+  /* spacing scale: 8 / 12 / 16 / 24 / 40 / 64 px */
+  --s1: 0.5rem; --s2: 0.75rem; --s3: 1rem; --s4: 1.5rem; --s5: 2.5rem; --s6: 4rem;
+  /* frosted light glass for cards (≥92% opaque, so dark text keeps ≥4.5:1 whatever shows through) + its glow edge */
+  --glass: rgba(250, 252, 255, 0.94);
+  --glass-solid: #eceff5;   /* = the glass over the darkest page shade, for browsers without backdrop-filter */
+  --glow-edge: linear-gradient(135deg, rgba(47, 107, 255, 0.95), rgba(34, 211, 238, 0.8) 55%, rgba(143, 180, 255, 0.35));
+  --shadow-glass: 0 1px 2px rgba(0, 0, 0, 0.3), 0 18px 40px -20px rgba(47, 107, 255, 0.6);
 }
 
 /* Light context: cards, notes, banners, form panels — and the controls themselves (white fields on any band).
    Controls take the light text tokens but keep the focus colour of where they sit (their ring is drawn outside). */
-.lt, .card, .scard, .ccard, .jcard, .step__card, .panel, .role-jobs, .jobs-count, .filters--jobs, .why-links,
+.lt, .card, .scard, .ccard, .jcard, .step__card, .panel, .jobbox, .filters--jobs, .why-links,
 .notes li, .safety, .banner, .combo__list,
-.choice, .role-card, .toggle, .input {
+.choice, .toggle, .input {
   --fg: #0b1220;
   --ink: #0b1220;
   --muted: #465170;         /* ≥6.9:1 on white, ≥6.3:1 on #eef3ff, ≥5.9:1 on #e3ebff */
@@ -76,7 +83,7 @@
   --danger-text: var(--danger);
   color: var(--fg);
 }
-.lt, .card, .scard, .ccard, .jcard, .step__card, .panel, .role-jobs, .jobs-count, .filters--jobs, .why-links,
+.lt, .card, .scard, .ccard, .jcard, .step__card, .panel, .jobbox, .filters--jobs, .why-links,
 .notes li, .safety, .banner, .combo__list { --focus: var(--blue-deep); --focus-gap: #fff; }
 /* Dark contexts inside anything (header, heroes, menu, footer, stats panel, CTA card). */
 .dark {
@@ -102,7 +109,8 @@ html { font-size: 100%; -webkit-text-size-adjust: 100%; } /* respect the user's 
 body {
   margin: 0;
   /* a still grain over the navy page (the bands and cards paint over it) */
-  background: var(--grain-s), var(--bg);
+  background: radial-gradient(ellipse 70% 16rem at 50% 100%, rgba(47, 107, 255, 0.22), rgba(34, 211, 238, 0.05) 60%, transparent 75%), var(--grain-s), var(--bg);
+  min-height: 100vh;
   color: var(--fg);
   font-family: var(--font);
   font-size: 1rem;
@@ -140,13 +148,14 @@ h1:focus, h2:focus, h3:focus { outline: none; box-shadow: none !important; } /* 
 
 .shell { width: 100%; max-width: var(--shell); margin-inline: auto; padding-inline: var(--gutter); }
 .narrow { max-width: calc(40rem + 2 * var(--gutter)); }
-.page { padding-top: 1.5rem; padding-bottom: 3rem; }
+.page { padding-top: var(--s4); padding-bottom: var(--s5); }
 .main { position: relative; isolation: isolate; min-height: 60vh; outline: none; }
 /* Soft blue glows down every page (a 90rem tile: electric blue on the right, a cyan hint lower left). */
 .main::before {
   content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background: radial-gradient(40rem 26rem at 100% 20rem, rgba(47, 107, 255, 0.16), transparent 70%) 0 0 / 100% 90rem,
     radial-gradient(36rem 26rem at 0% 52rem, rgba(34, 211, 238, 0.07), transparent 70%) 0 0 / 100% 90rem;
+  -webkit-mask-image: linear-gradient(#000 calc(100% - 8rem), transparent); mask-image: linear-gradient(#000 calc(100% - 8rem), transparent);
 }
 /* Landing bands: alternating navy shades with their own glow + grain. */
 .zone { position: relative; padding-block: 4rem; background: radial-gradient(48rem 30rem at 88% 0%, rgba(47, 107, 255, 0.16), transparent 70%), var(--grain-s), var(--night-2); }
@@ -335,7 +344,9 @@ html[data-hero] .banners .banner { margin-top: 0.5rem; }
 @media (min-width: 40rem) { .lhero__title .wl, .footer__title .wl { display: block; } }
 
 /* ---------- Page hero band (components/PageHero.tsx) ---------- */
-.phero { position: relative; isolation: isolate; overflow: hidden; padding: 1.25rem 0 2.25rem; border-radius: 0 0 var(--r-card) var(--r-card); background: var(--night); }
+.phero { position: relative; isolation: isolate; overflow: hidden; padding: 1.25rem 0 2.5rem; border-radius: 0 0 var(--r-card) var(--r-card); background: var(--night); }
+/* curved, glowing lower edge (heroes, landing hero, header on pages without a hero): the night-city horizon */
+.phero, .lhero, html:not([data-hero]) .header { box-shadow: 0 1px 0 rgba(34, 211, 238, 0.35), 0 18px 40px -24px rgba(47, 107, 255, 0.85); }
 .phero__title { font-size: 2rem; line-height: 1.25; margin-bottom: 0.75rem; max-width: 22ch; }
 .phero__lead { max-width: 44rem; color: var(--fg); margin: 0; }
 .phero .back { color: var(--ink); }
@@ -659,7 +670,8 @@ html[data-hero] .banners .banner { margin-top: 0.5rem; }
 }
 
 /* ---------- Footer (midnight, rounded top, aurora + rays + grain, CTA, watermark) ---------- */
-.footer { position: relative; isolation: isolate; overflow: hidden; margin-top: 4rem; padding-top: 3rem; border-radius: var(--r-card) var(--r-card) 0 0; background: var(--night); }
+.footer { position: relative; isolation: isolate; overflow: hidden; margin-top: var(--s6); padding-top: 3rem; border-radius: var(--r-card) var(--r-card) 0 0; background: var(--night);
+  box-shadow: 0 -1px 0 rgba(34, 211, 238, 0.3), 0 -18px 40px -24px rgba(47, 107, 255, 0.7); }
 .footer__cta { padding-bottom: 2.5rem; border-bottom: 1px solid var(--line); }
 .footer__title { font-size: 2.25rem; line-height: 1.25; max-width: 16ch; margin: 0 0 1rem; }
 .footer__tagline { font-size: 1.125rem; max-width: 36ch; }
@@ -672,89 +684,36 @@ html[data-hero] .banners .banner { margin-top: 0.5rem; }
 
 /* ---------- Cards ---------- */
 .cards { display: grid; gap: 1rem; margin: 1.5rem 0; }
-.card { padding: 1.25rem; border-radius: var(--r-card-sm); background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow); margin-bottom: 1.5rem; }
+.card { padding: var(--s3); border-radius: var(--r-card-sm); margin-bottom: var(--s4); }
 .card > :last-child { margin-bottom: 0; }
 .card > h2:first-child, .card > .h3:first-child { margin-top: 0; }
-.card--soft { background: var(--surface); border-color: transparent; }
-.card--accent { background: var(--blue-soft); border-color: transparent; }
 /* A form (question, year of birth, outcome) as one light panel */
-.panel { padding: 1.25rem; border-radius: var(--r-card-sm); background: var(--card); box-shadow: var(--shadow); }
-@media (min-width: 40rem) { .panel { padding: 1.75rem; } }
-.card--danger { border-color: var(--danger); }
+.panel { padding: var(--s3); border-radius: var(--r-card-sm); }
+@media (min-width: 40rem) { .panel, .card { padding: var(--s4); } }
 .card--soft .pill--light, .card--accent .pill--light { background: var(--card); border-color: var(--line-strong); }
 
 /* Course / job cards in lists (Fields, Jobs, roadmap job blocks). The link is stretched over the card. */
 .card-grid { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 1rem; }
 .card-grid > li { display: flex; }
-.ccard, .jcard {
-  position: relative; flex: 1; display: flex; flex-direction: column; min-width: 0; padding: 1.25rem;
-  border-radius: var(--r-card-sm); background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow);
-  transition: box-shadow 0.3s ease, border-color 0.3s ease;
-}
-.ccard:hover, .jcard:hover { box-shadow: var(--shadow-hi); border-color: #b9c9f2; }
-.ccard:focus-within, .jcard:focus-within { outline: 3px solid var(--cyan); outline-offset: 2px; }
-.role-jobs .jcard:focus-within { outline-color: var(--blue-deep); }
 .ccard :focus-visible, .jcard :focus-visible { outline: none; }
 .ccard__title, .jcard__title { font-size: 1.125rem; line-height: 1.35; margin: 0 0 0.25rem; }
 .ccard__provider, .jcard__co { margin: 0; color: var(--muted); }
 .jcard__co { color: var(--ink); font-weight: 500; }
 .jcard__place { color: var(--muted); font-weight: 400; }
-.ccard__skills { margin: 0 0 0.25rem; }
-.ccard__label { font-weight: 600; }
 .jcard__when { margin: 0; color: var(--muted); }
-.ccard__link, .jcard__link { display: block; min-height: 0; margin-top: auto; padding-top: 0.5rem; }
-.ccard__link svg, .jcard__link svg { vertical-align: -0.125em; }
+.jcard__link { display: block; min-height: 0; margin-top: auto; padding-top: var(--s1); }
+/* "More details" and "Open course ↗" share one row; an open disclosure takes the row and the link moves below it */
+.cfoot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--s1); margin-top: auto; }
+.cfoot > .more { margin: 0; }
+.cfoot > .more[open] { flex-basis: 100%; }
+.cfoot > .text-link { min-height: 3rem; gap: 0; }
 .ccard__link::after, .jcard__link::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
 
-/* Safety note on job posts (required, always visible) */
-.safety {
-  display: flex; gap: 0.75rem; align-items: flex-start; margin: 0 0 1.25rem; padding: 0.875rem 1rem;
-  border-radius: var(--r-card-sm); background: var(--warn-bg); color: var(--warn-fg); border-left: 4px solid var(--marigold);
-}
-.safety strong { color: var(--ink); }
-.safety__icon { flex: none; font-size: 1.5rem; margin-top: 0.05rem; color: var(--warn-fg); }
-.safety--compact { padding: 0.625rem 0.75rem; margin: 0.5rem 0 0.75rem; }
-
-/* Job counts + search links (we link to job-site posts rather than copying them) */
-.jcard__src { align-self: flex-start; margin: 0 0 0.5rem; padding: 0.1rem 0.625rem; border-radius: 0.75rem; background: var(--surface); color: var(--muted); font-size: 1rem; font-weight: 600; }
-.jcard__src.is-official { background: var(--free-bg); color: var(--free-fg); }
-.search-links { margin: 1rem 0 0; }
-.search-links__head { margin: 0 0 0.5rem; font-weight: 600; }
-.search-links__row { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.search-links__a { gap: 0.4rem; padding-inline: 1.125rem; }
-.search-links__a svg { flex: none; color: var(--link); }
-.search-links--compact { margin: 0.25rem 0 0.25rem; }
-.search-links--compact .search-links__a { min-height: 3rem; padding-inline: 0.875rem; }
-.jobs-count {
-  position: relative; display: grid; gap: 0.25rem 1.25rem; align-items: center; margin: 0.5rem 0 1.5rem; padding: 1.25rem;
-  border-radius: var(--r-card-sm); background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow);
-}
-.jobs-count__big {
-  margin: 0; font-size: 3rem; font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--blue-deep);
-}
-@supports ((-webkit-background-clip: text) or (background-clip: text)) {
-  .jobs-count__big { background: linear-gradient(100deg, var(--blue-deep), var(--blue) 60%, #0891b2); color: transparent; -webkit-background-clip: text; background-clip: text; }
-}
-.jobs-count__head { margin: 0 0 0.25rem; font-size: 1.25rem; }
-.jobs-count > div > p { margin: 0; }
-.jobs-count .search-links, .jobs-count__hint { grid-column: 1 / -1; margin: 0; padding-top: 1rem; border-top: 1px solid var(--line); }
-.jobs-count__hint { font-weight: 600; }
 .why-links { display: flex; gap: 1rem; align-items: flex-start; margin: 0 0 1rem; padding: 1.25rem; border-radius: var(--r-card-sm); background: var(--blue-soft); color: var(--ink); }
 .why-links__icon { flex: none; font-size: 2rem; color: var(--blue-deep); }
 .why-links h2 { margin: 0 0 0.25rem; }
 .why-links p { margin: 0; }
-.role-jobs__count { margin: 0.25rem 0 0; }
-.role-jobs__count .muted { display: block; }
 
-/* "Get my personal roadmap" card: a small midnight panel with a marigold spark */
-.cta-card {
-  position: relative; isolation: isolate; overflow: hidden; margin: 2.5rem 0 0; padding: 1.75rem 1.25rem;
-  border-radius: var(--r-card); background: radial-gradient(28rem 14rem at 100% 0%, rgba(47, 107, 255, 0.45), transparent 70%), radial-gradient(20rem 10rem at 0% 100%, rgba(34, 211, 238, 0.18), transparent 70%), var(--night);
-  box-shadow: 0 0 0 1px rgba(143, 180, 255, 0.22), 0 30px 60px -30px rgba(47, 107, 255, 0.6);
-}
-.cta-card__title { margin: 0 0 0.5rem; font-size: 1.5rem; max-width: 24ch; }
-.cta-card p { max-width: 44rem; }
-.cta-card__spark { position: absolute; right: 1.25rem; top: 1.25rem; font-size: 2rem; color: var(--marigold); filter: drop-shadow(0 0 0.75rem rgba(255, 176, 32, 0.6)); }
 
 /* List filters (Fields → courses, Jobs) */
 .filters { border: 0; padding: 0; margin: 0 0 1rem; min-width: 0; }
@@ -843,73 +802,227 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
 /* ---------- Roadmap ---------- */
 .page-head { max-width: 48rem; }
 .page-head:has(> [role='status']:empty):not(:has([role='alert'])) { display: none; }
-.role-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem; margin-top: 0.5rem; }
-.role-item { display: flex; flex-direction: column; gap: 0.375rem; min-width: 0; }
-.role-card {
-  display: flex; gap: 0.75rem; padding: 1rem; border-radius: var(--r-card-sm);
-  border: 1px solid var(--line-strong); background: var(--card); cursor: pointer; transition: background-color 0.15s ease, box-shadow 0.2s ease;
-}
-.role-card:hover { background: var(--surface); }
-.role-card.is-checked { border: 2px solid var(--blue-deep); background: var(--blue-soft); padding: calc(1rem - 1px); box-shadow: 0 10px 26px -16px rgba(47, 107, 255, 0.7); }
-.role-card input { flex: none; width: 1.25rem; height: 1.25rem; margin-top: 0.25rem; accent-color: var(--blue-deep); }
-.role-card__body { display: flex; flex-direction: column; gap: 0.375rem; align-items: flex-start; min-width: 0; overflow-wrap: anywhere; }
-.role-card__title { font-weight: 600; font-size: 1.125rem; line-height: 1.35; }
-.role-card__demand { color: var(--muted); }
-/* "How is this worked out?" under a paid course's chips: closed by default, one small muted line */
-.cost-how { position: relative; z-index: 1; margin: -0.25rem 0 0.75rem; font-size: 0.9375rem; color: var(--muted); }
-.cost-how > summary {
-  display: inline-flex; align-items: center; gap: 0.375rem; min-height: 2.25rem; cursor: pointer; list-style: none;
-  font-weight: 600; color: var(--blue-deep); text-decoration: underline; text-underline-offset: 0.2em;
-}
-.cost-how > summary::-webkit-details-marker { display: none; }
-.cost-how > summary::after { content: ''; width: 0.45rem; height: 0.45rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-0.15rem) rotate(45deg); transition: transform 0.2s ease; }
-.cost-how[open] > summary::after { transform: translateY(0.1rem) rotate(-135deg); }
-.cost-how > summary:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; border-radius: 4px; }
-.cost-how > p { margin: 0.25rem 0 0; line-height: 1.5; }
-.role-jobs { border-radius: var(--r-card-sm); background: var(--card); border: 1px solid var(--line); }
-.role-jobs > summary {
-  display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 3rem; padding: 0.5rem 1rem;
-  cursor: pointer; font-weight: 600; color: var(--blue-deep); list-style: none; border-radius: inherit;
-}
-.role-jobs > summary::-webkit-details-marker { display: none; }
-.role-jobs > summary::after { content: ''; flex: none; width: 0.55rem; height: 0.55rem; margin-right: 0.25rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform 0.2s ease; }
-.role-jobs[open] > summary::after { transform: rotate(-135deg); }
-.role-jobs > summary > :first-child { flex: 1; }
-.role-jobs__n { flex: none; min-width: 2rem; padding: 0 0.5rem; border-radius: var(--r-pill); background: var(--night); color: #fff; text-align: center; }
-.role-jobs > :not(summary) { margin-inline: 0.75rem; }
-.role-jobs > .text-link { margin-bottom: 0.25rem; }
-.role-jobs__list { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
-.role-jobs .jcard { padding: 1rem; box-shadow: none; background: var(--paper); }
-.role-jobs .jcard__title { font-size: 1rem; }
-.role-jobs .chips { margin: 0.5rem 0; }
-.role-jobs__none { margin: 0 0.25rem; color: var(--muted); }
 .gap { display: grid; gap: 1rem; }
 .ticks { list-style: none; padding: 0; margin: 0; }
 .ticks li { display: flex; gap: 0.5rem; align-items: flex-start; padding: 0.25rem 0; }
 .tick { flex: none; margin-top: 0.3em; font-size: 1.125rem; }
 .tick--yes { color: var(--free-fg); }
 .tick--todo { color: var(--blue-deep); }
-.notes { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: 0.5rem; }
-.notes li { padding: 0.75rem 1rem; border-left: 4px solid var(--blue); background: var(--blue-soft); border-radius: 0 var(--r-control) var(--r-control) 0; }
-.path { list-style: none; padding: 0; margin: 1rem 0 2rem; }
-/* Phones: number sits on top of the card so the card gets the full width (matters at 200% text).
-   Wider screens: number in a side column joined by a blue → cyan line. */
-.step { position: relative; padding-bottom: 1rem; }
-.step .step__num { margin-bottom: -1.25rem; margin-left: 1rem; position: relative; z-index: 1; }
-.step__num { display: inline-flex; align-items: center; justify-content: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--night); color: #fff; font-weight: 600; box-shadow: 0 0 0 3px var(--bg), 0 0 16px rgba(47, 107, 255, 0.45); }
-.step__card { min-width: 0; padding: 1.75rem 1rem 1rem; border-radius: var(--r-card-sm); border: 1px solid var(--line); background: var(--card); box-shadow: var(--shadow); }
+.notes { list-style: none; padding: 0; margin: var(--s4) 0; display: grid; gap: var(--s1); }
+.notes li { padding: var(--s2) var(--s3); background: var(--blue-soft); border-radius: var(--r-control); }
 .step__title { margin: 0 0 0.25rem; font-size: 1.125rem; }
 .step__provider { margin: 0; color: var(--muted); }
-.facts { margin: 0 0 0.75rem; }
-.facts > div { padding: 0.25rem 0; }
-.facts dt { display: inline; font-weight: 600; }
-.facts dt::after { content: ': '; }
-.facts dd { display: inline; margin: 0; }
-.why-paid { margin: 0.75rem 0; padding: 1rem; border-radius: var(--r-control); background: var(--blue-soft); }
-.why-paid p:last-child { margin-bottom: 0; }
-.why-paid__title { font-weight: 600; color: var(--blue-ink); margin-bottom: 0.25rem; }
+.facts { margin: 0 0 var(--s2); }
+.facts > div + div { margin-top: var(--s1); }
+.facts dt { font-weight: 600; }
+.facts dd { margin: 0; }
 .course-progress .h3 { margin-bottom: 0.25rem; }
 .checkin { padding-top: 1rem; border-top: 1px solid var(--line); }
+
+/* ---------- Theme v5: night details, glass cards, the lit road ---------- */
+/* Faint stars over every page (one static tile); the horizon glow at the foot of the page is on body. */
+.main::after {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(1px 1px at 24px 36px, rgba(255, 255, 255, 0.35), transparent),
+    radial-gradient(1.5px 1.5px at 150px 90px, rgba(219, 231, 255, 0.3), transparent),
+    radial-gradient(1px 1px at 214px 22px, rgba(255, 255, 255, 0.3), transparent),
+    radial-gradient(1px 1px at 88px 150px, rgba(207, 224, 255, 0.25), transparent),
+    radial-gradient(1px 1px at 250px 170px, rgba(255, 255, 255, 0.28), transparent) 0 0 / 280px 200px;
+}
+
+/* Glass cards: frosted light panels with a 1px blue → cyan edge (a masked ::before) and a blue-tinted shadow. */
+.card, .panel, .ccard, .jcard, .step__card, .jobbox, .filters--jobs, .scard {
+  position: relative; border: 0; background: var(--glass); box-shadow: var(--shadow-glass);
+  -webkit-backdrop-filter: blur(12px) saturate(1.2); backdrop-filter: blur(12px) saturate(1.2);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .card, .panel, .ccard, .jcard, .step__card, .jobbox, .filters--jobs, .scard { background: var(--glass-solid); }
+}
+.card::before, .panel::before, .ccard::before, .jcard::before, .step__card::before, .jobbox::before, .filters--jobs::before, .scard::before {
+  content: ''; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: var(--glow-edge); opacity: 0.7; transition: opacity 0.3s ease;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+.card--soft { background: var(--surface); }
+.card--accent { background: var(--blue-soft); }
+.card--danger::before { background: var(--danger); opacity: 1; }
+/* glow + 2px lift: on hover (fine pointers) and while something inside has focus. Transform/opacity only. */
+.ccard::after, .jcard::after, .step__card::after {
+  content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0;
+  box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.55), 0 14px 36px -10px rgba(34, 211, 238, 0.5); transition: opacity 0.3s ease;
+}
+.ccard, .jcard, .step__card { transition: transform 0.3s var(--ease); }
+.ccard:focus-within, .jcard:focus-within, .step__card:focus-within { transform: translateY(-2px); }
+:is(.ccard, .jcard, .step__card):focus-within::after, :is(.ccard, .jcard, .step__card):focus-within::before { opacity: 1; }
+@media (hover: hover) and (pointer: fine) {
+  .ccard:hover, .jcard:hover, .step__card:hover { transform: translateY(-2px); }
+  :is(.ccard, .jcard, .step__card):hover::after, :is(.ccard, .jcard, .step__card):hover::before { opacity: 1; }
+}
+/* the card's own focus ring = its stretched link (drawn outside, on the dark band) */
+.ccard:has(> .ccard__link:focus-visible), .jcard:has(> .jcard__link:focus-visible) { outline: 3px solid var(--cyan); outline-offset: 2px; }
+.jobbox .jcard:has(> .jcard__link:focus-visible) { outline-color: var(--blue-deep); }
+@supports not selector(:has(*)) { .ccard:focus-within, .jcard:focus-within { outline: 3px solid var(--cyan); outline-offset: 2px; } }
+.ccard, .jcard { flex: 1; display: flex; flex-direction: column; min-width: 0; padding: var(--s3); border-radius: var(--r-card-sm); }
+.ccard__provider { margin-bottom: 0; }
+.jcard__facts { margin: var(--s1) 0; }
+.jcard__src.is-official { color: var(--free-fg); font-weight: 600; }
+.ext { display: inline-block; margin-left: 0.25em; text-decoration: none; }
+.chips { margin: var(--s2) 0 var(--s1); }
+.chips .dev { display: inline-flex; align-items: center; padding: 0 0.25rem; color: var(--muted); font-size: 1.375rem; }
+
+/* "More details" (course cards) and the folded sections (skills, my answers): one closed disclosure each */
+.more { position: relative; z-index: 1; margin: 0 0 var(--s1); }
+.more > summary {
+  display: inline-flex; align-items: center; gap: 0.375rem; min-height: 3rem; cursor: pointer; list-style: none;
+  font-weight: 600; color: var(--link);
+}
+.more > summary::-webkit-details-marker { display: none; }
+.more > summary::after {
+  content: ''; flex: none; width: 0.5rem; height: 0.5rem; border: solid currentColor; border-width: 0 2px 2px 0;
+  transform: translateY(-0.15rem) rotate(45deg); transition: transform 0.2s ease;
+}
+.more[open] > summary::after { transform: translateY(0.1rem) rotate(-135deg); }
+.more > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 4px; box-shadow: none; }
+.ccard .more > summary:focus-visible, .step__card .more > summary:focus-visible { outline-color: var(--blue-deep); }
+.more--block { margin: var(--s4) 0; padding: 0 var(--s3); border-radius: var(--r-card-sm); background: rgba(255, 255, 255, 0.05); box-shadow: inset 0 0 0 1px rgba(143, 180, 255, 0.22); }
+.more--block > summary { display: flex; justify-content: space-between; color: var(--fg); }
+.more--block[open] { padding-bottom: var(--s3); }
+.more--block .gap { margin-top: var(--s1); }
+
+/* Safety note: one compact line with a shield (required wherever jobs appear, once per page) */
+.safety {
+  display: flex; gap: var(--s1); align-items: flex-start; margin: 0 0 var(--s3); padding: var(--s1) var(--s2);
+  border-radius: var(--r-control); background: var(--warn-bg); color: var(--warn-fg); line-height: 1.5;
+}
+.safety strong { color: var(--ink); }
+.safety__icon { flex: none; font-size: 1.25rem; margin-top: 0.1rem; }
+
+/* The job box: the count as a headline (number once, drawn large), listings, one line of search links */
+.jobbox { padding: var(--s3); border-radius: var(--r-card-sm); margin: 0 0 var(--s3); }
+.jobbox > :last-child { margin-bottom: 0; }
+.jobbox__why { margin: 0 0 var(--s2); }
+.jobbox__flag { margin: 0 0 var(--s2); }
+.jobbox__head { font-size: 1.125rem; line-height: 1.4; margin: var(--s3) 0 0.25rem; padding-top: var(--s3); border-top: 1px solid var(--line); }
+.jobbox--page .jobbox__head { border: 0; padding-top: 0; margin-top: 0; font-size: 1.25rem; }
+.jobbox__n { font-size: 1.75em; font-weight: 700; line-height: 1; color: var(--blue-deep); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.jobbox__sample { margin: 0 0 var(--s1); }
+.jobbox__hint { margin: var(--s2) 0 0; font-weight: 600; }
+.jobbox__list { list-style: none; padding: 0; margin: var(--s2) 0; display: grid; gap: var(--s1); }
+.jobbox .jcard { padding: var(--s2) var(--s3); background: #fff; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.jobbox .jcard__title { font-size: 1rem; }
+.search-line { display: flex; flex-wrap: wrap; align-items: flex-start; column-gap: var(--s1); margin: var(--s1) 0 0; }
+.search-line__head { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
+.search-line a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
+.search-line__links { flex: 1 1 12rem; display: flex; flex-wrap: wrap; overflow: hidden; padding: 6px; margin: -6px; }
+/* each link carries its dot in front; a negative left margin pushes the dot of a line's first link outside (clipped) */
+.search-line__item { display: inline-flex; margin: 0 1.25rem 0 -1.25rem; }
+.search-line__item::before { content: '·'; flex: none; width: 1.25rem; align-self: center; text-align: center; color: var(--muted); font-weight: 700; }
+
+/* Roadmap: phone tabs; path main column + slim jobs column on wider screens */
+.tabs { display: flex; gap: 0.25rem; padding: 0.25rem; margin: 0 0 var(--s4); border-radius: var(--r-pill); background: rgba(255, 255, 255, 0.06); box-shadow: inset 0 0 0 1px rgba(143, 180, 255, 0.28); }
+.tabs__tab { flex: 1 1 0; min-width: 0; min-height: 3rem; padding: 0.375rem 0.25rem; border: 0; border-radius: var(--r-pill); background: transparent; color: var(--fg); font-weight: 600; line-height: 1.3; cursor: pointer; transition: background-color 0.2s ease; }
+.tabs__tab:hover { background: rgba(255, 255, 255, 0.08); }
+.tabs__tab[aria-selected='true'] { background: var(--paper); color: #0b1220; box-shadow: 0 0 18px rgba(34, 211, 238, 0.45); }
+.tabs__panel:focus-visible { outline-offset: 4px; border-radius: var(--r-card-sm); }
+.rm--tabs .rm-h { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.rm-h { margin-top: 0; }
+.rm-help { margin: 0 0 var(--s2); }
+.rm-next { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s2); margin: var(--s4) 0 0; }
+.rm-next p { margin: 0; }
+.phero__cost { display: block; margin-top: var(--s1); font-weight: 600; color: #ffd27a; } /* ≥4.9:1 at the aurora's brightest */
+.phero__cta { margin-top: var(--s4); }
+
+/* Suggested jobs: a row of radio chips; the chosen one is light with a cyan glow and a tick (not colour alone) */
+.jchips { border: 0; padding: 0; margin: 0 0 var(--s3); min-width: 0; }
+.jchips > legend { padding: 0; margin-bottom: var(--s1); }
+.jchips__row { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.jchip {
+  position: relative; display: inline-flex; align-items: center; gap: 0.375rem; min-height: 3rem; max-width: 100%; padding: 0.5rem 1rem;
+  border-radius: var(--r-pill); border: 1px solid rgba(143, 180, 255, 0.5); background: rgba(255, 255, 255, 0.06);
+  color: var(--fg); font-weight: 500; line-height: 1.35; cursor: pointer; transition: background-color 0.2s ease;
+}
+.jchip input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.jchip:hover { background: rgba(255, 255, 255, 0.12); }
+.jchip.is-checked { background: var(--paper); color: #0b1220; font-weight: 600; border: 2px solid var(--cyan); padding: calc(0.5rem - 1px) calc(1rem - 1px); box-shadow: 0 0 16px rgba(34, 211, 238, 0.45); }
+.jchip__tick { flex: none; color: var(--blue-deep); }
+.jchip:focus-within { outline: 3px solid var(--focus); outline-offset: 2px; box-shadow: 0 0 0 2px var(--focus-gap); }
+
+/* The lit road: gates joined by a blue road with marigold dashes; the finished part glows marigold */
+.road { list-style: none; padding: 0; margin: var(--s3) 0 var(--s4); }
+.road__step { position: relative; display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); gap: var(--s1); padding-bottom: var(--s3); }
+.road__step:not(:last-child)::before {
+  content: ''; position: absolute; left: calc(1.25rem - 5px); top: 2.5rem; bottom: 0; width: 10px; border-radius: 5px;
+  background: repeating-linear-gradient(var(--marigold) 0 7px, transparent 7px 16px) 50% 6px / 2px calc(100% - 12px) no-repeat, #0a1033;
+  box-shadow: inset 1.5px 0 0 var(--blue), inset -1.5px 0 0 var(--cyan), 0 0 14px rgba(47, 107, 255, 0.5);
+}
+.road__step.is-started:not(:last-child)::before {
+  background: linear-gradient(var(--marigold) 0 50%, transparent 50%),
+    repeating-linear-gradient(var(--marigold) 0 7px, transparent 7px 16px) 50% 6px / 2px calc(100% - 12px) no-repeat, #0a1033;
+}
+.road__step.is-done:not(:last-child)::before { background: linear-gradient(var(--marigold-hi), var(--marigold)); box-shadow: 0 0 16px rgba(255, 176, 32, 0.55); }
+.gate {
+  position: relative; z-index: 1; display: grid; place-items: center; width: 2.5rem; height: 2.5rem;
+  border: 2px solid var(--cyan); border-radius: 1.25rem 1.25rem 0.5rem 0.5rem; background: linear-gradient(#13225e, var(--night));
+  color: #fff; font-weight: 700; box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.14), 0 0 14px rgba(34, 211, 238, 0.5);
+}
+.is-started .gate { border-color: var(--marigold); box-shadow: 0 0 0 3px rgba(255, 176, 32, 0.2), 0 0 16px rgba(255, 176, 32, 0.6); }
+.is-done .gate { border-color: var(--marigold-hi); background: var(--marigold); color: var(--on-marigold); font-size: 1.25rem; box-shadow: 0 0 16px rgba(255, 176, 32, 0.7); }
+.is-next .gate::after {
+  content: ''; position: absolute; inset: -6px; border-radius: inherit; border: 2px solid rgba(34, 211, 238, 0.6);
+  animation: gate-pulse 2.4s ease-out infinite;
+}
+.is-next.is-started .gate::after { border-color: rgba(255, 176, 32, 0.7); }
+@keyframes gate-pulse { from { opacity: 0.9; transform: scale(0.92); } to { opacity: 0; transform: scale(1.35); } }
+.step__card { min-width: 0; padding: var(--s3) var(--s2) var(--s2) var(--s3); border-radius: var(--r-card-sm); }
+.ccard .cfoot, .step__card .cfoot { margin-bottom: -0.25rem; }
+.state-tag { display: inline-block; margin-left: var(--s1); padding: 0 0.5rem; border-radius: var(--r-pill); font-weight: 600; background: var(--blue-soft); color: var(--blue-ink); }
+.state-tag--done { background: var(--warn-bg); color: var(--warn-fg); }
+
+/* Night-city pictures (components/NightArt.tsx): one palette */
+.na { display: block; width: 100%; height: auto; overflow: visible; }
+.na-sky { fill: #16225a; }
+.na-sky--r { fill: #111b4d; }
+.na-win { fill: #ffd27a; opacity: 0.85; }
+.na-edge { stroke: var(--cyan); stroke-width: 1.5; opacity: 0.8; }
+.na-l { fill: none; stroke: #9fdcff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.na-c { fill: none; stroke: var(--cyan); stroke-width: 1.5; stroke-linecap: round; opacity: 0.85; }
+.na-f { fill: #0e1a4a; }
+.na-m { fill: var(--marigold); }
+.na-moon { fill: #fdf1cf; }
+.na-q { fill: var(--marigold); font: 700 11px var(--font); text-anchor: middle; }
+.na-tw { animation: na-tw 3s ease-in-out infinite alternate; }
+@keyframes na-tw { to { opacity: 0.4; } }
+.phero__in--art { position: relative; }
+.phero__art { position: absolute; top: 0; right: var(--gutter); width: 5rem; pointer-events: none; filter: drop-shadow(0 0 10px rgba(34, 211, 238, 0.3)); }
+.state__art { width: 9rem; margin: 0 0 var(--s3); filter: drop-shadow(0 0 10px rgba(34, 211, 238, 0.3)); }
+
+/* Shimmer skeletons while lists load (a transform-only sweep) */
+.skel { display: grid; gap: var(--s3); margin: var(--s3) 0; }
+.skel__item { position: relative; overflow: hidden; display: grid; gap: 0.625rem; padding: var(--s3); border-radius: var(--r-card-sm); background: rgba(255, 255, 255, 0.06); box-shadow: inset 0 0 0 1px rgba(143, 180, 255, 0.16); }
+.skel__line { display: block; height: 0.875rem; border-radius: var(--r-pill); background: rgba(180, 192, 230, 0.16); }
+.skel__line--title { height: 1.25rem; width: 70%; }
+.skel__line--short { width: 40%; }
+.skel__item::after {
+  content: ''; position: absolute; inset: 0; transform: translateX(-100%);
+  background: linear-gradient(100deg, transparent 30%, rgba(143, 180, 255, 0.14) 50%, transparent 70%);
+  animation: skel 1.4s ease-in-out infinite;
+}
+@keyframes skel { to { transform: translateX(100%); } }
+.skel--rows { gap: 0; }
+.skel--rows .skel__item { border-radius: 0; background: transparent; box-shadow: inset 0 -1px 0 var(--line); padding: 1.25rem 0.75rem; }
+.skel--steps .skel__item { margin-left: 3rem; }
+
+/* Slim footer on inner pages */
+.footer--slim { padding: var(--s4) 0 var(--s5); }
+.footer__row { list-style: none; padding: 0; margin: 0 0 var(--s1); display: flex; flex-wrap: wrap; gap: 0 var(--s4); }
+.footer__row a { display: inline-flex; align-items: center; min-height: 3rem; color: var(--ink); }
+
+/* Page changes: a short cross-fade (View Transitions where supported, else this fade-in); none under reduced motion */
+.route { animation: route-in 0.22s ease-out; }
+@keyframes route-in { from { opacity: 0; } }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.2s; }
 
 /* ---------- Larger screens ---------- */
 @media (min-width: 40rem) {
@@ -925,12 +1038,9 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
   .gap { grid-template-columns: 1fr 1fr; }
   .cards, .card-grid { grid-template-columns: 1fr 1fr; }
   .filters--jobs { grid-template-columns: 1fr 1fr; align-items: end; }
-  .jobs-count { grid-template-columns: auto minmax(0, 1fr); }
-  .cta-card { padding: 2.5rem; }
-  .step { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); gap: 0.75rem; }
-  .step .step__num { margin: 0; }
-  .step:not(:last-child)::before { content: ''; position: absolute; left: 1.2rem; top: 2.75rem; bottom: 0; width: 2px; background: linear-gradient(var(--blue), rgba(34, 211, 238, 0.25)); }
-  .step__card { padding: 1.25rem; }
+  .ccard, .jcard, .step__card, .jobbox { padding: var(--s4); }
+  .jobbox .jcard { padding: var(--s2) var(--s3); }
+  .skel--cards { grid-template-columns: 1fr 1fr; }
 }
 @media (min-width: 48rem) {
   .sec-title { font-size: 2.75rem; }
@@ -957,6 +1067,10 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
   .footer { padding-top: 4rem; }
   .footer__title { font-size: 3.5rem; }
   .footer__cols { grid-template-columns: 1fr 1fr 1fr 2fr; }
+  .rm { display: grid; grid-template-columns: minmax(0, 1fr) minmax(17rem, 22rem); gap: var(--s4) var(--s5); align-items: start; }
+  .rm__side .jobbox { padding: var(--s3); }
+  .rm__answers { grid-column: 1 / -1; margin-top: 0; }
+  .phero__art { top: 50%; width: 9rem; transform: translateY(-50%); }
 }
 @media (min-width: 64rem) {
   .lhero { display: flex; flex-direction: column; justify-content: flex-end; min-height: calc(100svh - 4.5rem); padding-top: 4rem; }
@@ -975,11 +1089,10 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
   .nums { grid-template-columns: repeat(4, 1fr); }
   .nums__big { font-size: 4.5rem; }
   .footer__title { font-size: 4.5rem; }
-  .card-grid { grid-template-columns: repeat(3, 1fr); }
+  .card-grid, .skel--cards { grid-template-columns: repeat(3, 1fr); }
+  .rm { grid-template-columns: minmax(0, 1fr) 24rem; gap: var(--s4) var(--s6); }
+  .phero__art { width: 12rem; }
   .filters--jobs { grid-template-columns: repeat(3, 1fr); }
-  .roadmap { display: grid; grid-template-columns: minmax(18rem, 26rem) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
-  .roadmap__roles h2 { margin-top: 0; }
-  .roadmap__main > section:first-child { margin-top: 0; }
 }
 
 /* Motion: none for people who ask for less. Everything above rests on its final state, so this only switches
@@ -989,5 +1102,7 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
   .rv-on, .rv-on .wr__in { opacity: 1 !important; translate: none !important; transform: none !important; }
   .lhero__mark, .footer__mark { translate: none !important; }
   .sa * { animation: none !important; }
+  .gate::after, .skel__item::after, .na-tw, .route { animation: none !important; }
+  .ccard, .jcard, .step__card { transform: none !important; }
   *, *::before, *::after { transition: none !important; animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
 }

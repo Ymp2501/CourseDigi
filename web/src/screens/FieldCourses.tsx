@@ -14,6 +14,8 @@ import { CourseCard } from '../components/CourseCard';
 import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
 import { FieldError } from '../components/Form';
 import { RoadmapCta } from '../components/RoadmapCta';
+import { Skeleton } from '../components/Skeleton';
+import { NightArt, fieldMotif } from '../components/NightArt';
 
 const PAGE = 20;
 const FILTERS = [['free', 'fields.filter.free'], ['hi', 'fields.filter.hindi'], ['phone', 'fields.filter.phone']] as const;
@@ -47,7 +49,7 @@ export default function FieldCourses({ params }: { params: Record<string, string
   if (first.status === 'error' && first.error instanceof ApiError && first.error.code === 'not_found')
     return (
       <>
-        <PageHero top={back} title={t('notFound.title')} lead={t('fields.notFound')} />
+        <PageHero top={back} title={t('notFound.title')} lead={t('fields.notFound')} art={<NightArt motif="lost" />} />
         <div className="shell page">
           <PillLink to="/fields" arrow>{t('fields.seeAll')}</PillLink>
         </div>
@@ -59,7 +61,7 @@ export default function FieldCourses({ params }: { params: Record<string, string
   if (!data) {
     body = first.status === 'error'
       ? <ErrorState error={first.error} onRetry={first.retry} page={false} />
-      : <StateView kind="loading" title={t('fields.loadingCourses')} page={false} />;
+      : <Skeleton label={t('fields.loadingCourses')} kind="cards" />;
   } else {
     body = (
       <>
@@ -99,7 +101,10 @@ export default function FieldCourses({ params }: { params: Record<string, string
         eyebrow={t('fields.coursesEyebrow')}
         title={data ? t('fields.coursesTitle', { field: pick(data.field.title) }) : t('fields.loadingCourses')}
         lead={t('fields.coursesLead')}
-      />
+        art={<NightArt motif={fieldMotif(fieldId)} />}
+      >
+        <RoadmapCta />
+      </PageHero>
       <div className="shell page">
         <fieldset className="filters" data-rv="">
           <legend className="filters__legend">{t('fields.filter.legend')}</legend>
@@ -113,7 +118,6 @@ export default function FieldCourses({ params }: { params: Record<string, string
           </div>
         </fieldset>
         {body}
-        <RoadmapCta />
       </div>
     </>
   );

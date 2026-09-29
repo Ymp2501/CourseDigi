@@ -41,19 +41,10 @@ export function useCostLines(c: Priced): string[] {
   return out;
 }
 
-/**
- * "How is this worked out?" — a small closed disclosure under a paid course's chips, so cards stay short.
- * Renders nothing for free courses.
- */
-export function CostHow({ course }: { course: Priced }) {
-  const { t, lang } = useI18n();
-  const lines = useCostLines(course);
+/** The cost lines as one paragraph (sentences end with "." or "।"). Empty for free courses. */
+export function useCostText(c: Priced): string {
+  const { lang } = useI18n();
+  const lines = useCostLines(c);
   const end = lang === 'hi' ? '।' : '.';
-  if (!lines.length) return null;
-  return (
-    <details className="cost-how">
-      <summary>{t('cost.how')}</summary>
-      <p>{lines.map((l) => (/[.!?।]$/.test(l.trim()) ? l.trim() : `${l.trim()}${end}`)).join(' ')}</p>
-    </details>
-  );
+  return lines.map((l) => (/[.!?।]$/.test(l.trim()) ? l.trim() : `${l.trim()}${end}`)).join(' ');
 }

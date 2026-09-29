@@ -1,23 +1,61 @@
+import type { ReactNode } from 'react';
 import { useI18n } from '../i18n';
 import type { Course } from '../api';
 import { Chip } from './Bits';
-import { CostHow, PriceChip } from './CoursePrice';
+import { PriceChip, useCostText } from './CoursePrice';
+import { Monitor, Phone } from './Icons';
+
+type Facts = Pick<Course, 'costInr' | 'costType' | 'costEstimate' | 'monthlyInr' | 'months' | 'yearlyInr' | 'years' | 'freeTrialDays'
+  | 'financialAid' | 'auditFree' | 'costNote' | 'languages' | 'device' | 'credential' | 'recognition'>;
 
 /**
- * Cost / duration / language / device chips for a course. FREE is green and unmistakable; a paid course shows its
- * TOTAL cost and a small "How is this worked out?" disclosure under the chips.
+ * At most three chips — price (FREE is green; a paid course shows its TOTAL) · duration · language — and the
+ * device as a small icon with a spoken label ("Works on a phone" / "Needs a computer").
  */
-export function CourseMeta({ course, weeks }: { course: Course; weeks: number }) {
+export function CourseChips({ course, duration }: { course: Facts; duration: string }) {
+  const { t } = useI18n();
+  const dev = t(`roadmap.device.${course.device}`);
+  return (
+    <ul className="chips" aria-label={t('roadmap.courseFacts')}>
+      <li><PriceChip course={course} /></li>
+      <li><Chip>{duration}</Chip></li>
+      <li><Chip>{course.languages.map((l) => t(`lang.${l}`)).join(' / ')}</Chip></li>
+      <li className="dev" title={dev}>
+        {course.device === 'phone' ? <Phone /> : <Monitor />}
+        <span className="visually-hidden">{dev}</span>
+      </li>
+    </ul>
+  );
+}
+
+/**
+ * "More details": one closed disclosure holding the certificate, how a paid total is worked out, and any extra
+ * rows the caller adds (skills, "do this after", why a paid course …). Keeps course cards short.
+ */
+export function CourseMore({ course, children }: { course: Facts; children?: ReactNode }) {
+  const { t, pick } = useI18n();
+  const cost = useCostText(course);
+  return (
+    <details className="more">
+      <summary>{t('course.more')}</summary>
+      <dl className="facts">
+        <div><dt>{t('roadmap.certificate')}</dt><dd>{pick(course.credential)} <span className="muted">({t(`roadmap.recognition.${course.recognition}`)})</span></dd></div>
+        {cost && <div><dt>{t('cost.how')}</dt><dd>{cost}</dd></div>}
+        {course.costNote && course.costInr === 0 && <div><dt>{t('roadmap.costNote')}</dt><dd>{pick(course.costNote)}</dd></div>}
+        {children}
+      </dl>
+    </details>
+  );
+}
+
+/** "Open course ↗" — the spoken name says whose site it opens and that it leaves CourseDigi. */
+export function OpenCourse({ url, provider, className }: { url: string; provider: string; className?: string }) {
   const { t } = useI18n();
   return (
-    <>
-      <ul className="chips" aria-label={t('roadmap.courseFacts')}>
-        <li><PriceChip course={course} /></li>
-        <li><Chip>{t(weeks === 1 ? 'roadmap.weeksOne' : 'roadmap.weeksMany', { n: weeks })}</Chip></li>
-        <li><Chip>{course.languages.map((l) => t(`lang.${l}`)).join(' / ')}</Chip></li>
-        <li><Chip>{t(`roadmap.device.${course.device}`)}</Chip></li>
-      </ul>
-      <CostHow course={course} />
-    </>
+    <a className={`text-link${className ? ` ${className}` : ''}`} href={url} target="_blank" rel="noopener noreferrer">
+      {t('course.open')}
+      <span className="visually-hidden"> {t('course.openSr', { provider })} {t('common.newTab')}</span>
+      <span aria-hidden="true" className="ext">↗</span>
+    </a>
   );
 }

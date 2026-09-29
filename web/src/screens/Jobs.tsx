@@ -10,9 +10,10 @@ import * as api from '../api';
 import { PageHero } from '../components/PageHero';
 import { Spinner } from '../components/Bits';
 import { Shield } from '../components/Icons';
-import { JobCard, SafetyNote, SearchLinks } from '../components/Jobs';
+import { JobCard, JobCount, SafetyNote, SearchLinks } from '../components/Jobs';
 import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
 import { FieldError } from '../components/Form';
+import { Skeleton } from '../components/Skeleton';
 import { RoadmapCta } from '../components/RoadmapCta';
 
 const LIMIT = 50; // official / employer listings are few; no paging needed
@@ -21,11 +22,12 @@ export default function Jobs() {
   const { t } = useI18n();
   return (
     <>
-      <PageHero eyebrow={t('jobs.eyebrow')} title={t('jobs.title')} lead={t('jobs.lead')} />
+      <PageHero eyebrow={t('jobs.eyebrow')} title={t('jobs.title')} lead={t('jobs.lead')}>
+        <RoadmapCta />
+      </PageHero>
       <div className="shell page">
         <SafetyNote />
         <JobsBody />
-        <RoadmapCta />
       </div>
     </>
   );
@@ -41,13 +43,13 @@ function JobsBody() {
   if (!cities.data)
     return cities.status === 'error'
       ? <ErrorState error={cities.error} onRetry={cities.retry} page={false} />
-      : <StateView kind="loading" title={t('jobs.loading')} page={false} />;
+      : <Skeleton label={t('jobs.loading')} kind="box" n={2} />;
   if (!cities.data.length) return <StateView kind="empty" page={false} title={t('jobs.none.title')} body={t('jobs.noCities')} />;
   return <JobsList cities={cities.data} fields={fields.data ?? []} roles={roles.data ?? []} myCity={answers.cityId} />;
 }
 
 function JobsList({ cities, fields, roles, myCity }: { cities: api.JobCity[]; fields: api.FieldSummary[]; roles: api.RoleSummary[]; myCity?: string }) {
-  const { t, num, date, pick } = useI18n();
+  const { t, date, pick } = useI18n();
   const { path, query } = useLocation();
   const has = (id?: string | null) => !!id && cities.some((c) => c.cityId === id);
   const city = has(query.get('city')) ? query.get('city')! : has(myCity) ? myCity! : cities[0].cityId;
@@ -102,19 +104,14 @@ function JobsList({ cities, fields, roles, myCity }: { cities: api.JobCity[]; fi
       {!p ? (
         res.status === 'error'
           ? <ErrorState error={res.error} onRetry={res.retry} page={false} />
-          : <StateView kind="loading" title={t('jobs.loading')} page={false} />
+          : <Skeleton label={t('jobs.loading')} kind="box" n={2} />
       ) : (
         <>
           {res.status === 'error' && <div role="alert"><FieldError>{t(errorMessageKey(res.error))}</FieldError></div>}
-          <section className="jobs-count" aria-labelledby="jobs-count" data-rv="">
-            <p className="jobs-count__big" aria-hidden="true">{num(p.total)}</p>
-            <div>
-              <h2 id="jobs-count" className="jobs-count__head">
-                {p.total ? t('jobs.found', { n: num(p.total), city: cityName, days: p.windowDays }) : t('jobs.none.body', { city: cityName })}
-              </h2>
-              <p className="muted">{t('jobs.asOf', { date: date(p.asOf), days: p.windowDays })}</p>
-            </div>
-            {p.searchLinks?.length ? <SearchLinks links={p.searchLinks} /> : <p className="jobs-count__hint">{t('jobs.pickForLinks')}</p>}
+          <section className="jobbox jobbox--page" aria-labelledby="jobs-count" data-rv="">
+            <JobCount id="jobs-count" n={p.total} city={cityName} days={p.windowDays} />
+            <p className="muted jobbox__sample">{t('jobs.asOf', { date: date(p.asOf), days: p.windowDays })}</p>
+            {p.searchLinks?.length ? <SearchLinks links={p.searchLinks} /> : <p className="jobbox__hint">{t('jobs.pickForLinks')}</p>}
           </section>
 
           {p.jobs.length > 0 ? (

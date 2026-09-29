@@ -43,3 +43,12 @@ export const Check = (p: P) => (
 export const Shield = (p: P) => (
   <svg viewBox="0 0 24 24" {...base} {...stroke} {...p}><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6L12 3Z" /><path d="M12 8v4.5M12 16v.1" /></svg>
 );
+export const Phone = (p: P) => (
+  <svg viewBox="0 0 24 24" {...base} {...stroke} {...p}><rect x="7" y="2.75" width="10" height="18.5" rx="2" /><path d="M11 18h2" /></svg>
+);
+export const Monitor = (p: P) => (
+  <svg viewBox="0 0 24 24" {...base} {...stroke} {...p}><rect x="3" y="4" width="18" height="12" rx="1.5" /><path d="M9 20h6M12 16v4" /></svg>
+);
+export const ChevronDown = (p: P) => (
+  <svg viewBox="0 0 24 24" {...base} {...stroke} {...p}><path d="m6 9 6 6 6-6" /></svg>
+);

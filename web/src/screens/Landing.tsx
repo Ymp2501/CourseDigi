@@ -99,7 +99,6 @@ export default function Landing() {
 
       <div className="zone">
       <section className="shell section" aria-labelledby="how">
-        <div data-rv=""><Eyebrow>{t('landing.howEyebrow')}</Eyebrow></div>
         <div data-rv="words">
           <h2 id="how" ref={howRef} tabIndex={-1} className="sec-title"><WordReveal text={t('landing.howTitle')} /></h2>
         </div>
@@ -128,7 +127,6 @@ export default function Landing() {
 
       <div className="zone zone--alt">
       <section className="shell section" aria-labelledby="fields-title">
-        <div data-rv=""><Eyebrow>{t('landing.fieldsEyebrow')}</Eyebrow></div>
         <div data-rv="words">
           <h2 id="fields-title" className="sec-title"><WordReveal text={t('landing.fieldsTitle')} /></h2>
         </div>
@@ -161,7 +159,6 @@ export default function Landing() {
       <section className="shell section" aria-labelledby="stats-title">
         <div className="npanel dark" data-rv="">
           <Aurora kind="panel" follow={false} />
-          <Eyebrow>{t('landing.statsEyebrow')}</Eyebrow>
           <div data-rv="words">
             <h2 id="stats-title" className="sec-title"><WordReveal text={t('landing.statsTitle')} /></h2>
           </div>

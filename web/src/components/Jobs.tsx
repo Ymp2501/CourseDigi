@@ -1,41 +1,61 @@
-// Job pieces shared by the Jobs page and the roadmap: the safety note, the search-links row and the card.
-// We don't republish job-board ads: we say how many posts we found and link to searches on the job sites;
-// only official / employer listings are shown in full. Never phone numbers or emails (the API sends none), and
-// every outside link says plainly that it leaves CourseDigi.
+// Job pieces shared by the Jobs page and the roadmap: the safety note, the one-line search links, the count
+// headline and the card. We don't republish job-board ads: we say how many posts we found and link to searches on
+// the job sites; only official / employer listings are shown in full. Never phone numbers or emails (the API sends
+// none), and every outside link says plainly (to screen readers too) that it leaves CourseDigi.
 import { useI18n } from '../i18n';
 import type { JobListing, SearchLink } from '../api';
-import { ArrowUpRight, Shield } from './Icons';
+import { Shield } from './Icons';
 
-/** Required, visible safety warning wherever job posts are shown. */
-export function SafetyNote({ compact }: { compact?: boolean }) {
+/** Required, visible safety warning wherever job posts are shown — once per page. */
+export function SafetyNote() {
   const { t } = useI18n();
   return (
-    <p className={`safety${compact ? ' safety--compact' : ''}`} role="note">
+    <p className="safety" role="note">
       <Shield className="safety__icon" />
       <span><strong>{t('jobs.safety.title')}</strong> {t('jobs.safety.body')}</span>
     </p>
   );
 }
 
-/** "Search on <site> ↗" pill buttons: the main way to see the posts we counted. */
-export function SearchLinks({ links, compact }: { links: SearchLink[]; compact?: boolean }) {
+/** Short visible names; the full name is still spoken. */
+const SHORT: Record<string, string> = { ncs: 'NCS' };
+
+/** "Search: NCS ↗ · Indeed ↗ · Naukri ↗ · Google ↗" — one compact line of links to searches on job sites.
+ *  The dots are CSS (a dot that would start a wrapped line is clipped away). */
+export function SearchLinks({ links }: { links: SearchLink[] }) {
   const { t, pick } = useI18n();
   if (!links.length) return null;
   return (
-    <div className={`search-links${compact ? ' search-links--compact' : ''}`}>
-      <p className="search-links__head">{t('jobs.searchHead')}</p>
-      <ul className="search-links__row">
-        {links.map((l) => (
-          <li key={l.site + l.url}>
-            <a className="pill pill--light search-links__a" href={l.url} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">
-              <span className="pill__label">{t('jobs.searchOn', { site: pick(l.label) })}</span> <ArrowUpRight />
-              <span className="visually-hidden">{t('jobs.leaves')} {t('common.newTab')}</span>
+    <p className="search-line">
+      <span className="search-line__head">{t('jobs.searchHead')}</span>{' '}
+      <span className="search-line__links">
+      {links.map((l) => {
+        const full = pick(l.label);
+        const short = SHORT[l.site];
+        return (
+          <span key={l.site + l.url} className="search-line__item">
+            <a href={l.url} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">
+              {short ? <><span aria-hidden="true">{short}</span><span className="visually-hidden">{full}</span></> : full}
+              <span aria-hidden="true" className="ext">↗</span>
+              <span className="visually-hidden"> {t('jobs.leaves')} {t('common.newTab')}</span>
             </a>
-          </li>
-        ))}
-      </ul>
-    </div>
+          </span>
+        );
+      })}
+      </span>
+    </p>
   );
+}
+
+/**
+ * "14 job posts found in Jaipur in the last 30 days" with the number drawn large — the number appears once.
+ * (The sentence is translated as a whole; we only wrap the {n} part.)
+ */
+export function JobCount({ n, city, days, as: H = 'h2', id }: { n: number; city: string; days: number; as?: 'h2' | 'h3'; id?: string }) {
+  const { t, num } = useI18n();
+  if (!n) return <H id={id} className="jobbox__head">{t('jobs.none.body', { city })}</H>;
+  const [a, b = ''] = t('jobs.found', { n: '\u0001', city, days }).split('\u0001');
+  return <H id={id} className="jobbox__head">{a}<span className="jobbox__n">{num(n)}</span>{b}</H>;
 }
 
 function source(j: JobListing): [string, Record<string, string>] {
@@ -49,28 +69,31 @@ function when(j: JobListing): [string, { n: number }] {
   return [`jobs.${k}${j.daysAgo <= 0 ? 'Today' : j.daysAgo === 1 ? 'One' : 'Many'}`, { n: j.daysAgo }];
 }
 
+/** Title, employer · area, salary chip, when, source, and "View post ↗" (stretched over the card). */
 export function JobCard({ job, headingRef }: { job: JobListing; headingRef?: (el: HTMLHeadingElement | null) => void }) {
   const { t, pick } = useI18n();
   const [key, vars] = when(job);
   const [srcKey, srcVars] = source(job);
   const place = [job.locality, pick(job.cityName)].filter(Boolean).join(', ');
+  const extra = [job.experienceText, job.employmentType].filter(Boolean).join(' · ');
   return (
     <article className="jcard">
-      <p className={`jcard__src${job.sourceKind === 'official' ? ' is-official' : ''}`}>{t(srcKey, srcVars)}</p>
       <h3 className="jcard__title" tabIndex={-1} ref={headingRef}>{job.title}</h3>
       <p className="jcard__co">
         {job.company ?? <span className="muted">{t('jobs.employerHidden')}</span>}
         {place && <span className="jcard__place"> · {place}</span>}
       </p>
-      <ul className="chips" aria-label={t('jobs.facts')}>
-        <li>{job.salaryText ? <span className="chip chip--pay">{job.salaryText}</span> : <span className="chip">{t('jobs.salaryHidden')}</span>}</li>
-        {job.experienceText && <li><span className="chip">{job.experienceText}</span></li>}
-        {job.employmentType && <li><span className="chip">{job.employmentType}</span></li>}
-      </ul>
-      <p className="jcard__when">{t(key, vars)}</p>
+      <p className="jcard__facts">
+        {job.salaryText ? <span className="chip chip--pay">{job.salaryText}</span> : <span className="chip">{t('jobs.salaryHidden')}</span>}
+        {extra && <span className="muted"> {extra}</span>}
+      </p>
+      <p className="jcard__when">
+        {t(key, vars)} · <span className={job.sourceKind === 'official' ? 'jcard__src is-official' : 'jcard__src'}>{t(srcKey, srcVars)}</span>
+      </p>
       <a className="text-link jcard__link" href={job.url} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">
-        {t('jobs.view', { domain: job.sourceDomain })} <ArrowUpRight />
-        <span className="visually-hidden">{t('common.newTab')}</span>
+        {t('jobs.view')}
+        <span className="visually-hidden"> {t('jobs.viewSr', { domain: job.sourceDomain })} {t('common.newTab')}</span>
+        <span aria-hidden="true" className="ext">↗</span>
       </a>
     </article>
   );

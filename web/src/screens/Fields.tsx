@@ -6,6 +6,7 @@ import * as api from '../api';
 import { PageHero } from '../components/PageHero';
 import { ArrowRight } from '../components/Icons';
 import { ErrorState, StateView } from '../components/StateView';
+import { Skeleton } from '../components/Skeleton';
 import { RoadmapCta } from '../components/RoadmapCta';
 
 export default function Fields() {
@@ -13,12 +14,14 @@ export default function Fields() {
   const fields = useAsync(() => api.getFields(), []);
   return (
     <>
-      <PageHero eyebrow={t('fields.eyebrow')} title={t('fields.title')} lead={t('fields.lead')} />
+      <PageHero eyebrow={t('fields.eyebrow')} title={t('fields.title')} lead={t('fields.lead')}>
+        <RoadmapCta />
+      </PageHero>
       <div className="shell page">
         {fields.status === 'error' && !fields.data ? (
           <ErrorState error={fields.error} onRetry={fields.retry} page={false} />
         ) : !fields.data ? (
-          <StateView kind="loading" title={t('fields.loading')} page={false} />
+          <Skeleton label={t('fields.loading')} kind="rows" n={6} />
         ) : !fields.data.length ? (
           <StateView kind="empty" page={false} title={t('fields.empty.title')} body={t('fields.empty.body')} />
         ) : (
@@ -37,7 +40,6 @@ export default function Fields() {
             ))}
           </ol>
         )}
-        <RoadmapCta />
       </div>
     </>
   );

@@ -23,14 +23,17 @@ interface Props {
   top?: ReactNode;
   children?: ReactNode;
   narrow?: boolean;
+  /** A small decorative night-city picture (NightArt), top right. */
+  art?: ReactNode;
 }
 
-export function PageHero({ eyebrow, title, lead, top, children, narrow }: Props) {
+export function PageHero({ eyebrow, title, lead, top, children, narrow, art }: Props) {
   useHeroFlag();
   return (
     <section className="phero dark">
       <Aurora kind="band" />
-      <div className={`shell${narrow ? ' narrow' : ''} phero__in`}>
+      <div className={`shell${narrow ? ' narrow' : ''} phero__in${art ? ' phero__in--art' : ''}`}>
+        {art && <div className="phero__art">{art}</div>}
         {top}
         {eyebrow && <div data-rv=""><Eyebrow>{eyebrow}</Eyebrow></div>}
         <div data-rv="words">
