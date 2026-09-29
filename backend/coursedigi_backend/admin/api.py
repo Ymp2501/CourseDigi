@@ -320,7 +320,7 @@ def meta(request: Request, _: AdminCtx = Admin) -> dict[str, Any]:
             for k in s.scalars(select(m.Skill).where(m.Skill.active.is_(True)).order_by(m.Skill.sort_order, m.Skill.id))
         ]
     return {
-        "course_enums": {"languages": list(C.LANGS), "device": list(C.DEVICES), "mode": list(C.MODES), "recognition": list(C.RECOGNITION), "level": [1, 2, 3]},
+        "course_enums": {"languages": list(C.LANGS), "device": list(C.DEVICES), "mode": list(C.MODES), "recognition": list(C.RECOGNITION), "level": [1, 2, 3], "cost_type": list(C.COST_TYPES)},
         "editable_fields": list(C.EDITABLE_FIELDS),
         "fields": fields,
         "skills": skills,

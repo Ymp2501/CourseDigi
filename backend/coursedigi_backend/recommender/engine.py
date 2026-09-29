@@ -15,6 +15,7 @@ from typing import Any, Iterable, Mapping
 
 from . import text as T
 from .catalog import recent_jobs, role_search_phrase, roadmap_jobs, search_links
+from ..cost_detail import cost_json
 from .config import DEVICE_RANK, ENGLISH_RANK, QUAL_RANK, RECOGNITION_RANK, TRADES_BY_QUALIFICATION, RecConfig
 from .snapshot import Bi, CityDef, CourseDef, RoleDef, Snapshot
 
@@ -937,6 +938,7 @@ def course_json(c: CourseDef, why_paid: Bi | None = None, free_alt_id: str | Non
         "provider": c.provider,
         "url": c.url,
         "costInr": c.cost_inr,
+        **cost_json(c),
         "totalHours": _num(c.total_hours),
         "languages": list(c.languages),
         "device": c.device,

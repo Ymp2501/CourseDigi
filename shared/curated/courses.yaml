@@ -34,6 +34,8 @@ courses:
     url: "https://www.nielit.in/content/course-computer-concepts-ccc"
     cost_inr: 500
     cost_note: {en: "Exam fee about ₹500 if you self-study (plus small processing charges); coaching at an institute costs ₹2,000–3,500 extra and is optional", hi: "ख़ुद पढ़ें तो परीक्षा फ़ीस लगभग ₹500 (थोड़ा प्रोसेसिंग चार्ज अलग); इंस्टिट्यूट की कोचिंग ₹2,000–3,500 अलग और वैकल्पिक"}
+    cost_type: "per_exam"
+    cost_estimate: true
     total_hours: 80
     languages: ["hi", "en"]
     device: "computer"
@@ -57,6 +59,8 @@ courses:
     url: "https://www.nielit.gov.in/content/short-term-courses"
     cost_inr: 500
     cost_note: {en: "Rounded estimate — confirm the current fee with the provider", hi: "मोटा अंदाज़ा — ताज़ा फ़ीस संस्थान से पक्का करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 40
     languages: ["hi", "en"]
     device: "computer"
@@ -80,6 +84,8 @@ courses:
     url: "https://www.nielit.in/content/o%E2%80%99-level-it"
     cost_inr: 5000
     cost_note: {en: "About ₹4,600–5,000 in exam and registration fees if you register directly with NIELIT; study centres charge ₹10,000–25,000 extra", hi: "सीधे NIELIT से रजिस्टर करें तो परीक्षा और रजिस्ट्रेशन मिलाकर लगभग ₹4,600–5,000; स्टडी सेंटर ₹10,000–25,000 अलग लेते हैं"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 500
     languages: ["hi", "en"]
     device: "computer"
@@ -402,6 +408,8 @@ courses:
     url: "https://sarathi.parivahan.gov.in/"
     cost_inr: 1000
     cost_note: {en: "Rough total of learner's licence, driving test and licence fees; varies by state. Practice riding is extra if you use a driving school", hi: "लर्नर लाइसेंस, ड्राइविंग टेस्ट और लाइसेंस फ़ीस का मोटा जोड़; राज्य के हिसाब से बदलता है। ड्राइविंग स्कूल लें तो अलग खर्च"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 15
     languages: ["hi", "en"]
     device: "phone"
@@ -699,8 +707,15 @@ courses:
     title: {en: "Google IT Support Professional Certificate", hi: "Google IT सपोर्ट प्रोफ़ेशनल सर्टिफ़िकेट"}
     provider: "Google (via Coursera)"
     url: "https://www.coursera.org/professional-certificates/google-it-support"
-    cost_inr: 12000
-    cost_note: {en: "Paid Coursera subscription (₹ price shown at checkout). Financial aid is available per course and can make it free; audit (watch without certificate) is free for many courses", hi: "Coursera की पेड सदस्यता (₹ में कीमत चेकआउट पर)। हर कोर्स के लिए फ़ाइनेंशियल एड माँग सकते हैं जिससे मुफ़्त हो सकता है; बिना सर्टिफ़िकेट ऑडिट अक्सर मुफ़्त"}
+    cost_inr: 16400
+    cost_note: {en: "The ₹ price is shown at Coursera checkout (international list price about $49 a month) and may differ from this estimate", hi: "₹ में असली कीमत Coursera चेकआउट पर दिखती है (विदेश में लगभग $49 महीना) और इस अनुमान से अलग हो सकती है"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [3, 6]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
     total_hours: 150
     languages: ["en"]
     device: "computer"
@@ -717,7 +732,7 @@ courses:
     source_url: "https://www.coursera.org/professional-certificates/google-it-support"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Page and financial-aid option verified via search. cost_inr is a rounded estimate (~3–6 months of subscription); international list price is $49/month. Hours estimated from 3–6 months at ~10 h/week (partly)."
+    notes: "Page and financial-aid option verified via search. Hours estimated from 3–6 months at ~10 h/week (partly). Cost: cost_inr = ₹4,100/month (about $49 at ~₹84 per $; the India price is not verified) × 4 months (total_hours at Coursera's ~10 h/week, rounded up to whole months); range 3–6 months. 'Enroll for free' starts a 7-day free trial, then monthly billing."
   - id: "ibm_skillsbuild_it_support"
     title: {en: "IT Support learning plan", hi: "IT सपोर्ट लर्निंग प्लान"}
     provider: "IBM SkillsBuild"
@@ -793,6 +808,10 @@ courses:
     url: "https://bharatskills.gov.in/home/cts#iti_copa"
     cost_inr: 4000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 1
     total_hours: 1200
     languages: ["hi", "en"]
     device: "computer"
@@ -1253,6 +1272,8 @@ courses:
     url: "https://tallyeducation.com/tepl/offline-courses/tally-essential/"
     cost_inr: 6000
     cost_note: {en: "Rounded estimate — confirm the current fee with the provider", hi: "मोटा अंदाज़ा — ताज़ा फ़ीस संस्थान से पक्का करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 35
     languages: ["hi", "en"]
     device: "computer"
@@ -1345,6 +1366,8 @@ courses:
     url: "https://www.nism.ac.in/mutual-fund-distributors"
     cost_inr: 1770
     cost_note: {en: "₹1,500 + 18% GST per attempt; study material free from NISM", hi: "हर प्रयास ₹1,500 + 18% GST; NISM की पढ़ाई सामग्री मुफ़्त"}
+    cost_type: "per_exam"
+    cost_estimate: false
     total_hours: 30
     languages: ["hi", "en"]
     device: "computer"
@@ -1368,6 +1391,8 @@ courses:
     url: "https://www.insuranceinstituteofindia.com/"
     cost_inr: 1000
     cost_note: {en: "Roughly ₹150–500 for online training plus ₹500–800 exam fee; many insurers pay this for their agents", hi: "ऑनलाइन ट्रेनिंग ₹150–500 और परीक्षा ₹500–800 के आसपास; कई बीमा कंपनियाँ अपने एजेंट का ख़र्च उठाती हैं"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 50
     languages: ["hi", "en"]
     device: "phone"
@@ -1391,6 +1416,8 @@ courses:
     url: "https://www.iibf.org.in/certificate-examination-for-business-correspondents-facilitators"
     cost_inr: 4000
     cost_note: {en: "Older IIBF rules document lists ₹4,000; current fee may differ by exam model — check before paying; banks/BC companies sometimes pay", hi: "IIBF के पुराने नियम-पत्र में ₹4,000 लिखा है; अभी की फ़ीस अलग हो सकती है — पैसे देने से पहले जाँचें; कई बार बैंक/BC कंपनी देती है"}
+    cost_type: "per_exam"
+    cost_estimate: true
     total_hours: 30
     languages: ["hi", "en"]
     device: "phone"
@@ -1575,6 +1602,8 @@ courses:
     url: "https://www.ignou.ac.in/schools/programme/CGDA"
     cost_inr: 6300
     cost_note: {en: "₹6,000 programme fee + ₹300 registration; includes hospital practicals", hi: "₹6,000 प्रोग्राम फ़ीस + ₹300 रजिस्ट्रेशन; अस्पताल में प्रैक्टिकल शामिल"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 480
     languages: ["en"]
     device: "phone"
@@ -1598,6 +1627,8 @@ courses:
     url: "https://www.ignou.ac.in/schools/programme/CPHA"
     cost_inr: 7500
     cost_note: {en: "₹7,500 for the full programme (IGNOU programme page, 2026-09-24)", hi: "पूरे प्रोग्राम के लिए ₹7,500 (IGNOU प्रोग्राम पेज, 24-09-2026)"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 480
     languages: ["en"]
     device: "phone"
@@ -1667,6 +1698,8 @@ courses:
     url: "https://www.aapc.com/education/global/medical-billing-and-coding-training-in-india"
     cost_inr: 60000
     cost_note: {en: "Training ₹20,000–60,000 plus AAPC exam and membership; total often ₹60,000–1,50,000. Expensive — only after confirming job demand in your city", hi: "ट्रेनिंग ₹20,000–60,000 और AAPC परीक्षा/मेंबरशिप अलग; कुल अक्सर ₹60,000–1,50,000। महँगा है — पहले शहर में नौकरी की माँग पक्की करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 400
     languages: ["en"]
     device: "computer"
@@ -1713,6 +1746,8 @@ courses:
     url: "https://www.ignou.ac.in/schools/programme/CFN"
     cost_inr: 2400
     cost_note: {en: "About ₹2,400 for the programme; no minimum education (age 18+)", hi: "प्रोग्राम लगभग ₹2,400; कोई न्यूनतम पढ़ाई ज़रूरी नहीं (उम्र 18+)"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
@@ -1782,6 +1817,8 @@ courses:
     url: "https://www.ignou.ac.in/schools/programme/DECE"
     cost_inr: 3500
     cost_note: {en: "About ₹3,000–3,500 programme fee + ₹300 registration (sources differ)", hi: "प्रोग्राम फ़ीस लगभग ₹3,000–3,500 + ₹300 रजिस्ट्रेशन (अलग-अलग स्रोतों में थोड़ा फ़र्क)"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 960
     languages: ["hi", "en"]
     device: "phone"
@@ -1805,6 +1842,8 @@ courses:
     url: "http://vos.nios.ac.in/vocational/course_details.html#nios_ecce"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
@@ -2035,6 +2074,8 @@ courses:
     url: "https://fostac.fssai.gov.in/basic.jsp"
     cost_inr: 1000
     cost_note: {en: "Rounded estimate — confirm the current fee with the provider", hi: "मोटा अंदाज़ा — ताज़ा फ़ीस संस्थान से पक्का करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 4
     languages: ["hi", "en"]
     device: "phone"
@@ -2058,6 +2099,8 @@ courses:
     url: "https://iitf.gov.in/"
     cost_inr: 2000
     cost_note: {en: "₹2,000 for the basic online course (concessions have been offered for women)", hi: "बेसिक ऑनलाइन कोर्स ₹2,000 (महिलाओं को छूट दी गई है)"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 60
     languages: ["hi", "en"]
     device: "phone"
@@ -2081,6 +2124,8 @@ courses:
     url: "https://www.ignou.ac.in/schools/programme/CTS"
     cost_inr: 2000
     cost_note: {en: "About ₹1,500–2,000 programme fee plus registration (sources differ)", hi: "प्रोग्राम फ़ीस लगभग ₹1,500–2,000 और रजिस्ट्रेशन अलग (स्रोतों में फ़र्क)"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
@@ -2104,6 +2149,8 @@ courses:
     url: "http://vos.nios.ac.in/vocational/course_details.html#nios_bakery"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
@@ -2242,6 +2289,10 @@ courses:
     url: "https://dgt.gov.in/sites/default/files/2024-01/Electrician_CTS2.0_NSQF-4.pdf"
     cost_inr: 8000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 2
     total_hours: 2400
     languages: ["hi", "en"]
     device: "phone"
@@ -2311,6 +2362,8 @@ courses:
     url: "http://vos.nios.ac.in/vocational/course_details.html#nios_electrical_technician"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
@@ -2334,6 +2387,8 @@ courses:
     url: "http://vos.nios.ac.in/vocational/course_details.html#nios_motor_rewinding"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
@@ -2403,6 +2458,8 @@ courses:
     url: "https://www.nielit.gov.in/content/short-term-courses-0#nielit_solar_pv_installer"
     cost_inr: 5000
     cost_note: {en: "Rounded estimate — confirm the current fee with the provider", hi: "मोटा अंदाज़ा — ताज़ा फ़ीस संस्थान से पक्का करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 300
     languages: ["hi", "en"]
     device: "phone"
@@ -2472,6 +2529,10 @@ courses:
     url: "https://bharatskills.gov.in/home/cts#iti_rac"
     cost_inr: 8000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 2
     total_hours: 2400
     languages: ["hi", "en"]
     device: "phone"
@@ -2495,6 +2556,8 @@ courses:
     url: "http://vos.nios.ac.in/vocational/course_details.html#nios_rac"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
@@ -2541,6 +2604,10 @@ courses:
     url: "https://dgt.gov.in/sites/default/files/2024-01/Electronics%20Mechanic_CTS2.0_NSQF-4.pdf"
     cost_inr: 8000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 2
     total_hours: 2400
     languages: ["hi", "en"]
     device: "phone"
@@ -2564,6 +2631,8 @@ courses:
     url: "https://www.nielit.gov.in/content/short-term-courses-0#nielit_cctv_technician"
     cost_inr: 5000
     cost_note: {en: "Rounded estimate — confirm the current fee with the provider", hi: "मोटा अंदाज़ा — ताज़ा फ़ीस संस्थान से पक्का करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 200
     languages: ["hi", "en"]
     device: "phone"
@@ -2610,6 +2679,10 @@ courses:
     url: "https://bharatskills.gov.in/home/cts#iti_fitter"
     cost_inr: 8000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 2
     total_hours: 2400
     languages: ["hi", "en"]
     device: "phone"
@@ -2656,6 +2729,10 @@ courses:
     url: "https://bharatskills.gov.in/home/cts#iti_welder"
     cost_inr: 4000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 1
     total_hours: 1200
     languages: ["hi", "en"]
     device: "phone"
@@ -2702,6 +2779,10 @@ courses:
     url: "https://bharatskills.gov.in/home/cts#iti_machinist"
     cost_inr: 8000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 2
     total_hours: 2400
     languages: ["hi", "en"]
     device: "phone"
@@ -2817,6 +2898,8 @@ courses:
     url: "https://www.msmetcrohtak.org/courses/cccm-2/"
     cost_inr: 25000
     cost_note: {en: "₹25,000 course fee (Rohtak tool room page, 2026-09-24); no tuition fee for SC/ST candidates with a valid caste certificate", hi: "₹25,000 कोर्स फ़ीस (रोहतक टूल रूम पेज, 24-09-2026); SC/ST उम्मीदवारों से वैध जाति प्रमाणपत्र पर ट्यूशन फ़ीस नहीं"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 780
     languages: ["hi", "en"]
     device: "phone"
@@ -2863,6 +2946,8 @@ courses:
     url: "http://vos.nios.ac.in/vocational/course_details.html#nios_welding_technology"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
@@ -2909,6 +2994,10 @@ courses:
     url: "https://dgt.gov.in/sites/default/files/2023-12/Mechanic%20Motor%20Vehicle_CTS2.0_NSQF-4_0.pdf"
     cost_inr: 8000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 2
     total_hours: 2400
     languages: ["hi", "en"]
     device: "phone"
@@ -2932,6 +3021,10 @@ courses:
     url: "https://dgt.gov.in/sites/default/files/2024-01/Mechanic%20Electric%20Vehicle_CTS2.0_NSQF-4.pdf"
     cost_inr: 8000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 2
     total_hours: 2400
     languages: ["hi", "en"]
     device: "phone"
@@ -2955,6 +3048,10 @@ courses:
     url: "https://bharatskills.gov.in/home/cts#iti_mech_auto_electrical"
     cost_inr: 4000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 1
     total_hours: 1200
     languages: ["hi", "en"]
     device: "phone"
@@ -2978,6 +3075,10 @@ courses:
     url: "https://bharatskills.gov.in/home/cts#iti_mech_two_three_wheeler"
     cost_inr: 4000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 1
     total_hours: 1200
     languages: ["hi", "en"]
     device: "phone"
@@ -3116,6 +3217,8 @@ courses:
     url: "http://vos.nios.ac.in/vocational/course_details.html#nios_four_wheeler"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
@@ -3185,6 +3288,10 @@ courses:
     url: "https://bharatskills.gov.in/home/cts#iti_plumber"
     cost_inr: 4000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 1
     total_hours: 1200
     languages: ["hi", "en"]
     device: "phone"
@@ -3254,6 +3361,8 @@ courses:
     url: "http://vos.nios.ac.in/vocational/course_details.html#nios_plumbing"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
@@ -3277,6 +3386,8 @@ courses:
     url: "http://vos.nios.ac.in/vocational/course_details.html#nios_construction_supervisor"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 480
     languages: ["hi", "en"]
     device: "phone"
@@ -3298,8 +3409,15 @@ courses:
     title: {en: "Construction Techniques and Practices specialization", hi: "कंस्ट्रक्शन तकनीक और तरीके (स्पेशलाइज़ेशन)"}
     provider: "L&T EduTech (via Coursera)"
     url: "https://www.coursera.org/specializations/construction-techniques-and-practices"
-    cost_inr: 6000
-    cost_note: {en: "Paid Coursera subscription (₹ price shown at checkout). Financial aid is available per course and can make it free; audit (watch without certificate) is free for many courses", hi: "Coursera की पेड सदस्यता (₹ में कीमत चेकआउट पर)। हर कोर्स के लिए फ़ाइनेंशियल एड माँग सकते हैं जिससे मुफ़्त हो सकता है; बिना सर्टिफ़िकेट ऑडिट अक्सर मुफ़्त"}
+    cost_inr: 8200
+    cost_note: {en: "The ₹ price is shown at Coursera checkout (international list price about $49 a month) and may differ from this estimate", hi: "₹ में असली कीमत Coursera चेकआउट पर दिखती है (विदेश में लगभग $49 महीना) और इस अनुमान से अलग हो सकती है"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [1, 3]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
     total_hours: 60
     languages: ["en"]
     device: "computer"
@@ -3316,13 +3434,17 @@ courses:
     source_url: "https://www.coursera.org/specializations/construction-techniques-and-practices"
     verified: false
     verified_at: null
-    notes: "Page seen in search results; ₹ cost and hours are rough estimates; syllabus not checked."
+    notes: "Page seen in search results; hours are rough estimates; syllabus not checked. Cost: cost_inr = ₹4,100/month (about $49 at ~₹84 per $; the India price is not verified) × 2 months (total_hours at Coursera's ~10 h/week, rounded up to whole months); range 1–3 months. 'Enroll for free' starts a 7-day free trial, then monthly billing."
   - id: "iti_draughtsman_civil"
     title: {en: "ITI – Draughtsman (civil), 2 years", hi: "ITI – ड्राफ़्ट्समैन (सिविल), 2 साल"}
     provider: "DGT / ITIs"
     url: "https://bharatskills.gov.in/home/cts#iti_draughtsman_civil"
     cost_inr: 8000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 2
     total_hours: 2400
     languages: ["hi", "en"]
     device: "computer"
@@ -3415,6 +3537,8 @@ courses:
     url: "https://www.nielit.gov.in/content/short-term-courses-0#nielit_mobile_hardware"
     cost_inr: 5000
     cost_note: {en: "Rounded estimate — confirm the current fee with the provider", hi: "मोटा अंदाज़ा — ताज़ा फ़ीस संस्थान से पक्का करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 200
     languages: ["hi", "en"]
     device: "phone"
@@ -3622,6 +3746,8 @@ courses:
     url: "http://vos.nios.ac.in/vocational/course_details.html#nios_beauty_culture"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
@@ -3714,6 +3840,8 @@ courses:
     url: "http://vos.nios.ac.in/vocational/course_details.html#nios_cutting_tailoring"
     cost_inr: 2000
     cost_note: {en: "₹2,000 (NIOS)", hi: "₹2,000 (NIOS की फ़ीस)"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
@@ -3737,6 +3865,8 @@ courses:
     url: "http://vos.nios.ac.in/vocational/course_details.html#nios_dress_making"
     cost_inr: 2000
     cost_note: {en: "₹2,000 (NIOS)", hi: "₹2,000 (NIOS की फ़ीस)"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
@@ -3829,6 +3959,10 @@ courses:
     url: "https://bharatskills.gov.in/home/cts#iti_sewing_technology"
     cost_inr: 4000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 1
     total_hours: 1200
     languages: ["hi", "en"]
     device: "phone"
@@ -3873,8 +4007,15 @@ courses:
     title: {en: "Google Digital Marketing & E-commerce Professional Certificate", hi: "Google डिजिटल मार्केटिंग और ई-कॉमर्स प्रोफ़ेशनल सर्टिफ़िकेट"}
     provider: "Google (via Coursera)"
     url: "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce"
-    cost_inr: 12000
-    cost_note: {en: "Paid Coursera subscription (₹ price shown at checkout). Financial aid is available per course and can make it free; audit (watch without certificate) is free for many courses", hi: "Coursera की पेड सदस्यता (₹ में कीमत चेकआउट पर)। हर कोर्स के लिए फ़ाइनेंशियल एड माँग सकते हैं जिससे मुफ़्त हो सकता है; बिना सर्टिफ़िकेट ऑडिट अक्सर मुफ़्त"}
+    cost_inr: 12300
+    cost_note: {en: "The ₹ price is shown at Coursera checkout (international list price about $49 a month) and may differ from this estimate", hi: "₹ में असली कीमत Coursera चेकआउट पर दिखती है (विदेश में लगभग $49 महीना) और इस अनुमान से अलग हो सकती है"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [3, 6]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
     total_hours: 113
     languages: ["en"]
     device: "computer"
@@ -3891,7 +4032,7 @@ courses:
     source_url: "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Page and ~113 hours verified via search. cost_inr is a rounded estimate."
+    notes: "Page and ~113 hours verified via search. Cost: cost_inr = ₹4,100/month (about $49 at ~₹84 per $; the India price is not verified) × 3 months (total_hours at Coursera's ~10 h/week, rounded up to whole months); range 3–6 months. 'Enroll for free' starts a 7-day free trial, then monthly billing."
   - id: "hubspot_social_media"
     title: {en: "Social Media Marketing certification", hi: "सोशल मीडिया मार्केटिंग सर्टिफ़िकेशन"}
     provider: "HubSpot Academy"
@@ -4149,8 +4290,15 @@ courses:
     title: {en: "Graphic Design Specialization (CalArts)", hi: "ग्राफ़िक डिज़ाइन स्पेशलाइज़ेशन (CalArts)"}
     provider: "CalArts (via Coursera)"
     url: "https://www.coursera.org/#coursera_calarts_graphic_design"
-    cost_inr: 8000
-    cost_note: {en: "Paid Coursera subscription (₹ price shown at checkout). Financial aid is available per course and can make it free; audit (watch without certificate) is free for many courses", hi: "Coursera की पेड सदस्यता (₹ में कीमत चेकआउट पर)। हर कोर्स के लिए फ़ाइनेंशियल एड माँग सकते हैं जिससे मुफ़्त हो सकता है; बिना सर्टिफ़िकेट ऑडिट अक्सर मुफ़्त"}
+    cost_inr: 12300
+    cost_note: {en: "The ₹ price is shown at Coursera checkout (international list price about $49 a month) and may differ from this estimate", hi: "₹ में असली कीमत Coursera चेकआउट पर दिखती है (विदेश में लगभग $49 महीना) और इस अनुमान से अलग हो सकती है"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [2, 4]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
     total_hours: 100
     languages: ["en"]
     device: "computer"
@@ -4167,13 +4315,17 @@ courses:
     source_url: "https://www.coursera.org/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge; cost and hours rough estimates; not verified. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge; hours rough estimates; not verified. URL is the provider's catalogue/search page; exact course page not confirmed. Cost: cost_inr = ₹4,100/month (about $49 at ~₹84 per $; the India price is not verified) × 3 months (total_hours at Coursera's ~10 h/week, rounded up to whole months); range 2–4 months. 'Enroll for free' starts a 7-day free trial, then monthly billing."
   - id: "iti_dtp_operator"
     title: {en: "ITI – Desktop publishing operator (1 year)", hi: "ITI – डेस्कटॉप पब्लिशिंग ऑपरेटर (1 साल)"}
     provider: "DGT / ITIs"
     url: "https://bharatskills.gov.in/home/cts#iti_dtp_operator"
     cost_inr: 4000
     cost_note: {en: "Rough estimate for a government ITI: fees are low and vary by state (often a few thousand rupees a year or less); private ITIs charge much more", hi: "सरकारी ITI का अंदाज़ा: फ़ीस कम है और राज्य के हिसाब से बदलती है (अक्सर साल के कुछ हज़ार या कम); प्राइवेट ITI बहुत ज़्यादा लेते हैं"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 4000
+    years: 1
     total_hours: 1200
     languages: ["hi", "en"]
     device: "computer"
@@ -4494,8 +4646,15 @@ courses:
     title: {en: "Meta Front-End Developer Professional Certificate", hi: "Meta फ़्रंट-एंड डेवलपर प्रोफ़ेशनल सर्टिफ़िकेट"}
     provider: "Meta (via Coursera)"
     url: "https://www.coursera.org/professional-certificates/meta-front-end-developer"
-    cost_inr: 16000
-    cost_note: {en: "Paid Coursera subscription (₹ price shown at checkout). Financial aid is available per course and can make it free; audit (watch without certificate) is free for many courses", hi: "Coursera की पेड सदस्यता (₹ में कीमत चेकआउट पर)। हर कोर्स के लिए फ़ाइनेंशियल एड माँग सकते हैं जिससे मुफ़्त हो सकता है; बिना सर्टिफ़िकेट ऑडिट अक्सर मुफ़्त"}
+    cost_inr: 16400
+    cost_note: {en: "The ₹ price is shown at Coursera checkout (international list price about $49 a month) and may differ from this estimate", hi: "₹ में असली कीमत Coursera चेकआउट पर दिखती है (विदेश में लगभग $49 महीना) और इस अनुमान से अलग हो सकती है"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [4, 7]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
     total_hours: 160
     languages: ["en"]
     device: "computer"
@@ -4512,7 +4671,7 @@ courses:
     source_url: "https://www.coursera.org/professional-certificates/meta-front-end-developer"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Page, audit and financial-aid options verified via search (~4 months at 10 h/week). cost_inr is a rounded estimate."
+    notes: "Page, audit and financial-aid options verified via search (~4 months at 10 h/week). Cost: cost_inr = ₹4,100/month (about $49 at ~₹84 per $; the India price is not verified) × 4 months (total_hours at Coursera's ~10 h/week, rounded up to whole months); range 4–7 months. 'Enroll for free' starts a 7-day free trial, then monthly billing."
   - id: "nptel_programming_java"
     title: {en: "Programming in Java (NPTEL)", hi: "Java प्रोग्रामिंग (NPTEL)"}
     provider: "NPTEL"
@@ -4586,8 +4745,15 @@ courses:
     title: {en: "Google Data Analytics Professional Certificate", hi: "Google डेटा एनालिटिक्स प्रोफ़ेशनल सर्टिफ़िकेट"}
     provider: "Google (via Coursera)"
     url: "https://www.coursera.org/professional-certificates/google-data-analytics"
-    cost_inr: 16000
-    cost_note: {en: "Paid Coursera subscription (₹ price shown at checkout). Financial aid is available per course and can make it free; audit (watch without certificate) is free for many courses", hi: "Coursera की पेड सदस्यता (₹ में कीमत चेकआउट पर)। हर कोर्स के लिए फ़ाइनेंशियल एड माँग सकते हैं जिससे मुफ़्त हो सकता है; बिना सर्टिफ़िकेट ऑडिट अक्सर मुफ़्त"}
+    cost_inr: 20500
+    cost_note: {en: "The ₹ price is shown at Coursera checkout (international list price about $49 a month) and may differ from this estimate", hi: "₹ में असली कीमत Coursera चेकआउट पर दिखती है (विदेश में लगभग $49 महीना) और इस अनुमान से अलग हो सकती है"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [4, 6]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
     total_hours: 180
     languages: ["en"]
     device: "computer"
@@ -4604,7 +4770,7 @@ courses:
     source_url: "https://www.coursera.org/professional-certificates/google-data-analytics"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Page and 180+ hours verified via search; not available in Hindi. cost_inr is a rounded estimate."
+    notes: "Page and 180+ hours verified via search; not available in Hindi. Cost: cost_inr = ₹4,100/month (about $49 at ~₹84 per $; the India price is not verified) × 5 months (total_hours at Coursera's ~10 h/week, rounded up to whole months); range 4–6 months. 'Enroll for free' starts a 7-day free trial, then monthly billing."
   - id: "ibm_skillsbuild_data_analyst"
     title: {en: "Data Analyst learning plan", hi: "डेटा एनालिस्ट लर्निंग प्लान"}
     provider: "IBM SkillsBuild"
@@ -4726,6 +4892,8 @@ courses:
     url: "https://www.manage.gov.in/daesi/daesi.asp"
     cost_inr: 20000
     cost_note: {en: "₹20,000 course fee; Government subsidises 50% (₹10,000) for input dealers", hi: "₹20,000 फ़ीस; इनपुट डीलरों के लिए सरकार 50% (₹10,000) देती है"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 240
     languages: ["hi", "en"]
     device: "phone"
@@ -4749,6 +4917,8 @@ courses:
     url: "https://www.ignou.ac.in/schools/programme/COF"
     cost_inr: 5100
     cost_note: {en: "₹4,800 + ₹300 registration (exam fee extra)", hi: "₹4,800 + ₹300 रजिस्ट्रेशन (परीक्षा फ़ीस अलग)"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 480
     languages: ["hi", "en"]
     device: "phone"
@@ -5094,6 +5264,8 @@ courses:
     url: "http://vos.nios.ac.in/vocational/course_details.html#nios_computer_applications"
     cost_inr: 2000
     cost_note: {en: "Approximate NIOS vocational fee; check the current fee at the study centre", hi: "NIOS वोकेशनल की अनुमानित फ़ीस; स्टडी सेंटर पर ताज़ा फ़ीस पता करें"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 240
     languages: ["hi", "en"]
     device: "computer"

@@ -161,6 +161,16 @@ class Course(Base):
     cost_inr: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
     cost_note_en: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
     cost_note_hi: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
+    # how cost_inr (always the TOTAL) is made up; paid courses only, NULL otherwise (migration 0009, CONTRACT §3)
+    cost_type: Mapped[Optional[str]] = mapped_column(String(16), nullable=True)  # one_time|subscription|per_exam|per_year
+    cost_estimate: Mapped[Optional[bool]] = mapped_column(Boolean, nullable=True)  # true = our estimate, not a published price
+    monthly_inr: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)  # subscription
+    months: Mapped[Optional[list[Any]]] = mapped_column(JSON, nullable=True)  # subscription: [min, max]
+    yearly_inr: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)  # per_year
+    years: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)  # per_year
+    free_trial_days: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
+    financial_aid: Mapped[Optional[bool]] = mapped_column(Boolean, nullable=True)
+    audit_free: Mapped[Optional[bool]] = mapped_column(Boolean, nullable=True)
     total_hours: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
     languages: Mapped[Optional[list[Any]]] = mapped_column(JSON, nullable=True)
     device: Mapped[Optional[str]] = mapped_column(String(16), nullable=True)

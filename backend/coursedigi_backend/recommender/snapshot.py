@@ -89,6 +89,16 @@ class CourseDef:
     level: int = 1
     mode: str | None = None  # online | in_person | blended ; None = online
     schedule_hours_per_week: float | None = None  # centre timetable (in_person / blended)
+    # how cost_inr (the total) is made up — CONTRACT §3 "Cost detail"; paid courses only
+    cost_type: str | None = None  # one_time | subscription | per_exam | per_year ; None = one_time
+    cost_estimate: bool | None = None
+    monthly_inr: int | None = None
+    months: tuple[int, ...] | None = None
+    yearly_inr: int | None = None
+    years: int | None = None
+    free_trial_days: int | None = None
+    financial_aid: bool | None = None
+    audit_free: bool | None = None
 
     @property
     def in_person(self) -> bool:
@@ -250,6 +260,9 @@ def load_snapshot(session: Session, cfg: "RecConfig | None" = None) -> Snapshot:
             level=c.level,
             mode=c.mode,
             schedule_hours_per_week=c.schedule_hours_per_week,
+            cost_type=c.cost_type, cost_estimate=c.cost_estimate, monthly_inr=c.monthly_inr,
+            months=tuple(c.months) if c.months else None, yearly_inr=c.yearly_inr, years=c.years,
+            free_trial_days=c.free_trial_days, financial_aid=c.financial_aid, audit_free=c.audit_free,
         )
 
     cities = {

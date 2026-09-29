@@ -855,6 +855,17 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
 .role-card__body { display: flex; flex-direction: column; gap: 0.375rem; align-items: flex-start; min-width: 0; overflow-wrap: anywhere; }
 .role-card__title { font-weight: 600; font-size: 1.125rem; line-height: 1.35; }
 .role-card__demand { color: var(--muted); }
+/* "How is this worked out?" under a paid course's chips: closed by default, one small muted line */
+.cost-how { position: relative; z-index: 1; margin: -0.25rem 0 0.75rem; font-size: 0.9375rem; color: var(--muted); }
+.cost-how > summary {
+  display: inline-flex; align-items: center; gap: 0.375rem; min-height: 2.25rem; cursor: pointer; list-style: none;
+  font-weight: 600; color: var(--blue-deep); text-decoration: underline; text-underline-offset: 0.2em;
+}
+.cost-how > summary::-webkit-details-marker { display: none; }
+.cost-how > summary::after { content: ''; width: 0.45rem; height: 0.45rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-0.15rem) rotate(45deg); transition: transform 0.2s ease; }
+.cost-how[open] > summary::after { transform: translateY(0.1rem) rotate(-135deg); }
+.cost-how > summary:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; border-radius: 4px; }
+.cost-how > p { margin: 0.25rem 0 0; line-height: 1.5; }
 .role-jobs { border-radius: var(--r-card-sm); background: var(--card); border: 1px solid var(--line); }
 .role-jobs > summary {
   display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 3rem; padding: 0.5rem 1rem;

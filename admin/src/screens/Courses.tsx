@@ -136,7 +136,10 @@ export function Courses() {
                             <span className="sub">{c.provider} · <span className="mono">{c.id}</span></span>
                             <span className="sub mono">{c.source_file}{c.mode !== 'online' ? ` · ${c.mode}` : ''}</span>
                           </td>
-                          <td className="num">{c.cost_inr === 0 ? <span className="chip chip--free">Free</span> : inr(c.cost_inr)}</td>
+                          <td className="num">
+                            {c.cost_inr === 0 ? <span className="chip chip--free">Free</span> : <>{c.cost_estimate ? '≈ ' : ''}{inr(c.cost_inr)}</>}
+                            {(c.cost_inr ?? 0) > 0 && <span className="sub">{c.cost_type ? c.cost_type.replace('_', ' ') : 'type not set'}{c.cost_estimate ? ' · estimate' : ''}</span>}
+                          </td>
                           <td className="num">{c.total_hours ?? '–'}</td>
                           <td>{c.languages?.join(', ') ?? '–'}</td>
                           <td>{c.device ?? '–'}</td>

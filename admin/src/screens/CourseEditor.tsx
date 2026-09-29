@@ -9,12 +9,14 @@ type FormVal = string | boolean | string[];
 type Form = Record<string, FormVal>;
 
 const TEXT = ['title_en', 'title_hi', 'url', 'cost_note_en', 'cost_note_hi', 'credential_en', 'credential_hi', 'why_paid_en', 'why_paid_hi', 'notes', 'free_alternative_id', 'verified_at'];
-const INT = ['cost_inr', 'level'];
+const INT = ['cost_inr', 'level', 'monthly_inr', 'yearly_inr', 'years', 'free_trial_days'];
 const FLOAT = ['total_hours', 'schedule_hours_per_week'];
-const SELECT = ['device', 'mode', 'recognition'];
+const SELECT = ['device', 'mode', 'recognition', 'cost_type'];
 const BOOL = ['verified', 'active'];
+/** true / false / empty (= not set) */
+const TRI = ['cost_estimate', 'financial_aid', 'audit_free'];
 const LIST = ['languages', 'skills', 'fields'];
-const ALL = [...TEXT, ...INT, ...FLOAT, ...SELECT, ...BOOL, ...LIST, 'prerequisites'];
+const ALL = [...TEXT, ...INT, ...FLOAT, ...SELECT, ...BOOL, ...TRI, ...LIST, 'prerequisites', 'months'];
 
 function toForm(c: CourseRecord): Form {
   const f: Form = {};
@@ -22,7 +24,9 @@ function toForm(c: CourseRecord): Form {
     const v = c[k];
     if (BOOL.includes(k)) f[k] = Boolean(v);
     else if (LIST.includes(k)) f[k] = Array.isArray(v) ? (v as string[]) : [];
+    else if (TRI.includes(k)) f[k] = v == null ? '' : v ? 'yes' : 'no';
     else if (k === 'prerequisites') f[k] = ((v as string[]) || []).join(', ');
+    else if (k === 'months') f[k] = Array.isArray(v) ? v.join('–') : '';
     else f[k] = v == null ? '' : String(v);
   }
   return f;
@@ -36,6 +40,13 @@ function toApi(k: string, v: FormVal): unknown {
   }
   if (LIST.includes(k)) return [...(v as string[])].sort();
   if (k === 'prerequisites') return String(v).split(/[\s,]+/).map((x) => x.trim()).filter(Boolean).sort();
+  if (TRI.includes(k)) return v === '' ? null : v === 'yes';
+  if (k === 'months') {
+    const s = String(v).trim();
+    if (!s) return null;
+    const parts = s.split(/\s*(?:–|-|,|to)\s*/).filter(Boolean);
+    return parts.length === 2 && parts.every((p) => /^\d+$/.test(p)) ? parts.map(Number) : s; // the server explains a bad value
+  }
   const s = String(v).trim();
   if (INT.includes(k) || FLOAT.includes(k)) return s === '' ? null : Number(s);
   return s === '' ? null : s;
@@ -194,12 +205,23 @@ function EditorBody({ detail, setDetail, onSaved, reload }: { detail: CourseDeta
           <label className="check span2"><input type="checkbox" checked={form.active as boolean} onChange={(e) => set('active')(e.target.checked)} /> Active (inactive courses are never recommended){mark('active')}</label>
         </>)}
         {group('Cost', ['cost_inr', 'cost_note_en', 'cost_note_hi', 'free_alternative_id', 'why_paid_en', 'why_paid_hi'], <>
-          {num('cost_inr', 'Cost (₹)', '0 = free, empty = unknown')}
+          {num('cost_inr', 'Total cost (₹)', '0 = free, empty = unknown. Always the TOTAL for the whole course')}
           {text('free_alternative_id', 'Free alternative (course id)', { hint: 'For paid courses: closest free course' })}
           {text('cost_note_en', 'Cost note (English)', { lang: 'en' })}
           {text('cost_note_hi', 'Cost note (Hindi)', { lang: 'hi' })}
           {text('why_paid_en', 'Why paid (English)', { lang: 'en', area: true })}
           {text('why_paid_hi', 'Why paid (Hindi)', { lang: 'hi', area: true })}
+        </>)}
+        {group('How the total is made up (paid courses)', ['cost_type', 'cost_estimate', 'monthly_inr', 'months', 'yearly_inr', 'years', 'free_trial_days', 'financial_aid', 'audit_free'], <>
+          {select('cost_type', 'Cost type', meta.course_enums.cost_type ?? ['one_time', 'subscription', 'per_exam', 'per_year'], 'one_time (default)')}
+          {select('cost_estimate', 'Total is an estimate?', ['yes', 'no'], 'not set')}
+          {num('monthly_inr', 'Monthly price (₹)', 'subscription only')}
+          {text('months', 'Months (min–max)', { hint: 'subscription only, e.g. 3–6. Total ≈ monthly × months' })}
+          {num('yearly_inr', 'Fee per year (₹)', 'per_year only')}
+          {num('years', 'Years', 'per_year only. Total ≈ fee per year × years')}
+          {num('free_trial_days', 'Free trial (days)', '“Enroll for free” trial length, if any')}
+          {select('financial_aid', 'Financial aid can make it free?', ['yes', 'no'], 'not set')}
+          {select('audit_free', 'Free to watch without certificate?', ['yes', 'no'], 'not set')}
         </>)}
         {group('Format', ['total_hours', 'languages', 'device', 'mode', 'schedule_hours_per_week', 'level'], <>
           {num('total_hours', 'Total hours', 'Empty = unknown')}

@@ -65,6 +65,9 @@ DIPLOMA_BRANCHES = {"mechanical", "civil", "electrical", "electronics", "compute
                     "pharmacy", "textile"}
 TRADES = ITI_TRADES | DIPLOMA_BRANCHES
 RECOGNITION = {"government", "industry", "university", "completion"}
+COST_TYPES = {"one_time", "subscription", "per_exam", "per_year"}
+COST_DETAIL_KEYS = ("cost_type", "cost_estimate", "monthly_inr", "months", "yearly_inr", "years",
+                    "free_trial_days", "financial_aid", "audit_free")
 
 errors = []
 warnings = []
@@ -341,6 +344,59 @@ def validate_roles(doc, skills):
 
 
 # ---------------------------------------------------------------- courses
+def _int(v):
+    return isinstance(v, int) and not isinstance(v, bool)
+
+
+def check_cost_detail(where, c):
+    """CONTRACT §3 "How the cost is made up": cost_type & co. Every paid course states them."""
+    cost = c.get("cost_inr")
+    present = [k for k in COST_DETAIL_KEYS if c.get(k) is not None]
+    if not (_int(cost) and cost > 0):
+        if present:
+            err(f"{where}: {', '.join(present)} only apply to paid courses (cost_inr > 0)")
+        return
+    ct = c.get("cost_type")
+    if ct is None:
+        err(f"{where}: paid course needs cost_type ({'|'.join(sorted(COST_TYPES))})")
+    elif ct not in COST_TYPES:
+        err(f"{where}: cost_type must be one of {sorted(COST_TYPES)}")
+    if not isinstance(c.get("cost_estimate"), bool):
+        err(f"{where}: paid course needs cost_estimate true/false (true = our estimate, not a published price)")
+    for k in ("financial_aid", "audit_free"):
+        if c.get(k) is not None and not isinstance(c[k], bool):
+            err(f"{where}: {k} must be true/false or absent")
+    ftd = c.get("free_trial_days")
+    if ftd is not None and not (_int(ftd) and 1 <= ftd <= 90):
+        err(f"{where}: free_trial_days must be a whole number 1..90 or absent")
+    sub = ("monthly_inr", "months")
+    yr = ("yearly_inr", "years")
+    for keys, kind in ((sub, "subscription"), (yr, "per_year")):
+        if ct != kind:
+            extra = [k for k in keys if c.get(k) is not None]
+            if extra:
+                err(f"{where}: {', '.join(extra)} only apply when cost_type is {kind}")
+    if ct == "subscription":
+        m, months = c.get("monthly_inr"), c.get("months")
+        ok_m = _int(m) and m > 0
+        ok_months = (isinstance(months, list) and len(months) == 2 and all(_int(x) for x in months)
+                     and 1 <= months[0] <= months[1] <= 60)
+        if not ok_m:
+            err(f"{where}: subscription needs monthly_inr (positive whole rupees)")
+        if not ok_months:
+            err(f"{where}: subscription needs months: [min, max] (whole months, 1 <= min <= max <= 60)")
+        if ok_m and ok_months and not (m * months[0] * 0.9 <= cost <= m * months[1] * 1.1):
+            err(f"{where}: cost_inr {cost} is not monthly_inr x months ({m} x {months[0]}-{months[1]})")
+    if ct == "per_year":
+        y, years = c.get("yearly_inr"), c.get("years")
+        if not (_int(y) and y > 0):
+            err(f"{where}: per_year needs yearly_inr (positive whole rupees)")
+        elif not (_int(years) and 1 <= years <= 10):
+            err(f"{where}: per_year needs years (whole number 1..10)")
+        elif abs(y * years - cost) > 0.1 * cost:
+            err(f"{where}: cost_inr {cost} is not yearly_inr x years ({y} x {years})")
+
+
 def is_recommendable(c):
     return (c.get("cost_inr") is not None and c.get("total_hours") is not None
             and c.get("languages") and c.get("device") is not None and c.get("skills"))
@@ -401,6 +457,7 @@ def validate_courses(doc, skills, fields):
                 warn(f"{where}: schedule_hours_per_week only matters for in_person / blended courses")
         if c.get("recognition") is not None and c.get("recognition") not in RECOGNITION:
             err(f"{where}: recognition must be one of {sorted(RECOGNITION)} or null")
+        check_cost_detail(where, c)
         if c.get("level") not in (1, 2, 3):
             err(f"{where}: level must be 1..3")
         sk = c.get("skills") or []

@@ -67,6 +67,11 @@ function RoadmapView() {
     );
 
   const selected = r.roles.find((x) => x.roleId === r.selectedRoleId)!;
+  // "Total cost": the paid courses added up; "about … (estimate)" when any of them is our estimate
+  const anyEstimate = r.steps.some((s) => s.course.costInr > 0 && s.course.costEstimate);
+  const totalCost = r.totalCostInr === 0
+    ? t('roadmap.totalFree')
+    : t(anyEstimate ? 'roadmap.totalAbout' : 'roadmap.total', { cost: num(r.totalCostInr) });
   const choose = (id: string) => {
     setRoleId(id);
     session.selectRole(id).catch(() => undefined); // remembering the choice is nice-to-have
@@ -78,7 +83,7 @@ function RoadmapView() {
       eyebrow={t('roadmap.eyebrow')}
       title={t('roadmap.title')}
       lead={r.steps.length
-        ? t('roadmap.summary', { role: pick(selected.title), n: r.steps.length, weeks: r.totalWeeks, hours: r.weeklyHours, cost: num(r.totalCostInr) })
+        ? `${t('roadmap.summary', { role: pick(selected.title), n: r.steps.length, weeks: r.totalWeeks, hours: r.weeklyHours })} ${totalCost}`
         : t('roadmap.summaryNoCourses', { role: pick(selected.title) })}
     />
     <div className="shell page">
@@ -243,7 +248,8 @@ function StepCard({ step, n }: { step: RoadmapStep; n: number }) {
         <CourseMeta course={c} weeks={step.weeks} />
         <dl className="facts">
           <div><dt>{t('roadmap.certificate')}</dt><dd>{pick(c.credential)} <span className="muted">({t(`roadmap.recognition.${c.recognition}`)})</span></dd></div>
-          {c.costNote && <div><dt>{t('roadmap.costNote')}</dt><dd>{pick(c.costNote)}</dd></div>}
+          {/* a paid course's cost note is inside "How is this worked out?" (CourseMeta) */}
+          {c.costNote && c.costInr === 0 && <div><dt>{t('roadmap.costNote')}</dt><dd>{pick(c.costNote)}</dd></div>}
           {step.after.length > 0 && <div><dt>{t('roadmap.after')}</dt><dd>{step.after.map(pick).join(', ')}</dd></div>}
         </dl>
         {c.costInr > 0 && c.whyPaid && (

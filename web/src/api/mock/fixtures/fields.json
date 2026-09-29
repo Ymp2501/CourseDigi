@@ -28,7 +28,7 @@
           "skillNames": [{ "hi": "घर की वायरिंग", "en": "House wiring" }, { "hi": "बिजली से सुरक्षा", "en": "Electrical safety" }] },
         { "id": "mock-solar", "title": { "hi": "सोलर पैनल लगाने वाला टेक्नीशियन", "en": "Solar PV installer (technician)" }, "provider": "Skill India Digital Hub", "url": "https://www.skillindiadigital.gov.in/", "costInr": 0, "totalHours": 60, "languages": ["hi", "en"], "device": "phone", "credential": { "hi": "जाँच के बाद स्किल इंडिया सर्टिफ़िकेट", "en": "Skill India certificate after assessment" }, "recognition": "government", "prerequisites": [], "skills": [],
           "skillNames": [{ "hi": "सोलर पैनल लगाना", "en": "Solar panel installation" }] },
-        { "id": "mock-mobile-repair", "title": { "hi": "मोबाइल फ़ोन रिपेयर", "en": "Mobile phone repair technician" }, "provider": "NIELIT", "url": "https://www.nielit.gov.in/", "costInr": 2500, "totalHours": 120, "languages": ["hi"], "device": "phone", "credential": { "hi": "NIELIT सर्टिफ़िकेट", "en": "NIELIT certificate" }, "recognition": "government", "prerequisites": [], "skills": [],
+        { "id": "mock-mobile-repair", "title": { "hi": "मोबाइल फ़ोन रिपेयर", "en": "Mobile phone repair technician" }, "provider": "NIELIT", "url": "https://www.nielit.gov.in/", "costInr": 2500, "costType": "one_time", "costEstimate": true, "totalHours": 120, "languages": ["hi"], "device": "phone", "credential": { "hi": "NIELIT सर्टिफ़िकेट", "en": "NIELIT certificate" }, "recognition": "government", "prerequisites": [], "skills": [],
           "skillNames": [{ "hi": "मोबाइल के पुर्ज़े बदलना", "en": "Replacing phone parts" }, { "hi": "सोल्डरिंग", "en": "Soldering" }] }
       ] }
   ]

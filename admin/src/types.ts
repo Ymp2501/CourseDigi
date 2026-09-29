@@ -9,7 +9,7 @@ export interface Me {
 
 export interface Named { id: string; name: string }
 export interface Meta {
-  course_enums: { languages: string[]; device: string[]; mode: string[]; recognition: string[]; level: number[] };
+  course_enums: { languages: string[]; device: string[]; mode: string[]; recognition: string[]; level: number[]; cost_type: string[] };
   editable_fields: string[];
   fields: Named[];
   skills: { id: string; name: string; label: string; category: string; onboarding: boolean }[];
@@ -41,6 +41,7 @@ export interface Overview {
 
 export interface CourseRow {
   id: string; title_en: string; title_hi: string; provider: string; url: string; cost_inr: number | null;
+  cost_type: string | null; cost_estimate: boolean | null;
   total_hours: number | null; languages: string[] | null; device: string | null; mode: string; recognition: string | null;
   level: number; verified: boolean; active: boolean; fields: string[]; skills: string[]; missing: string[];
   recommendable: boolean; source_file: string; has_override: boolean;
@@ -50,6 +51,9 @@ export interface CoursePage { total: number; page: number; page_size: number; pa
 export interface CourseRecord {
   id: string; title_en: string; title_hi: string; provider: string; url: string; cost_inr: number | null;
   cost_note_en: string | null; cost_note_hi: string | null; total_hours: number | null; languages: string[] | null;
+  cost_type: string | null; cost_estimate: boolean | null; monthly_inr: number | null; months: number[] | null;
+  yearly_inr: number | null; years: number | null; free_trial_days: number | null; financial_aid: boolean | null;
+  audit_free: boolean | null;
   device: string | null; mode: string | null; schedule_hours_per_week: number | null; credential_en: string | null;
   credential_hi: string | null; recognition: string | null; free_alternative_id: string | null; why_paid_en: string | null;
   why_paid_hi: string | null; level: number; description: string | null; source: string; origin: string;

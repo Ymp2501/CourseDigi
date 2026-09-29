@@ -125,6 +125,8 @@ courses:
     url: "https://example.gov.in/tally-nsdc"
     cost_inr: 3000
     cost_note: {en: "Includes the exam fee", hi: "परीक्षा फ़ीस शामिल"}
+    cost_type: one_time
+    cost_estimate: false
     total_hours: 60
     languages: [hi, en]
     device: computer
@@ -200,6 +202,13 @@ courses:
     provider: "Example Paid"
     url: "https://example.com/testing"
     cost_inr: 2000
+    cost_type: subscription
+    cost_estimate: true
+    monthly_inr: 1000
+    months: [2, 3]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
     total_hours: 40
     languages: [en]
     device: computer

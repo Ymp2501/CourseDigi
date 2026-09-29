@@ -114,13 +114,32 @@ export interface SkillRef {
 
 export type Recognition = 'government' | 'industry' | 'university' | 'completion';
 
+/** one_time = paid once; subscription = billed monthly; per_exam = paid for each exam attempt; per_year = yearly fee. */
+export type CostType = 'one_time' | 'subscription' | 'per_exam' | 'per_year';
+
 export interface Course {
   id: string;
   title: Bilingual;
   provider: string;
   url: string;
-  /** Total cost in rupees. 0 = free. */
+  /** TOTAL cost in rupees for the whole course. 0 = free. */
   costInr: number;
+  /** How the total is made up (paid courses only). Absent = one_time. */
+  costType?: CostType;
+  /** true = costInr is our estimate, not a published price ("about ₹X"). */
+  costEstimate?: boolean;
+  /** subscription: price per month (may be an estimate) and [min, max] months it usually takes. */
+  monthlyInr?: number;
+  months?: number[];
+  /** per_year: fee per year and number of years. */
+  yearlyInr?: number;
+  years?: number;
+  /** "Enroll for free" is a trial of this many days, then it is charged. */
+  freeTrialDays?: number;
+  /** The provider's financial aid can make it free. */
+  financialAid?: boolean;
+  /** Can be watched free, without the certificate. */
+  auditFree?: boolean;
   costNote?: Bilingual;
   totalHours: number;
   languages: Lang[];

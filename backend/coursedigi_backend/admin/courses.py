@@ -13,6 +13,7 @@ import yaml
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from ..cost_detail import COST_TYPES, BOOL_FIELDS as COST_BOOL_FIELDS, COST_FIELDS, INT_FIELDS as COST_INT_FIELDS, coerce as coerce_cost, rule_problems as cost_rule_problems
 from ..loader.overrides import EDITABLE_FIELDS, LINK_FIELDS, apply_fields, links
 from ..models import Course, CourseField, CourseOverride, CoursePrerequisite, CourseSkill, Field, Skill
 
@@ -34,6 +35,7 @@ GROUPS: list[set[str]] = [
     {"why_paid_en", "why_paid_hi", "cost_inr", "free_alternative_id"},
     {"verified", "verified_at", "notes"},
     {"mode", "schedule_hours_per_week"},
+    {"cost_inr", *COST_FIELDS},
 ]
 
 
@@ -111,7 +113,7 @@ def list_courses(
         rec = {"skills": l["skills"], "cost_inr": c.cost_inr, "total_hours": c.total_hours, "languages": c.languages, "device": c.device}
         items.append({
             "id": c.id, "title_en": c.title_en, "title_hi": c.title_hi, "provider": c.provider, "url": c.url,
-            "cost_inr": c.cost_inr, "total_hours": c.total_hours, "languages": c.languages, "device": c.device,
+            "cost_inr": c.cost_inr, "cost_type": c.cost_type, "cost_estimate": c.cost_estimate, "total_hours": c.total_hours, "languages": c.languages, "device": c.device,
             "mode": c.mode or "online", "recognition": c.recognition, "level": c.level, "verified": c.verified,
             "active": c.active, "fields": l["fields"], "skills": l["skills"], "missing": missing_fields(rec),
             "recommendable": bool(c.active and c.is_complete), "source_file": c.origin, "has_override": c.id in overridden,
@@ -170,8 +172,19 @@ def normalize_patch(patch: dict[str, Any]) -> tuple[dict[str, Any], dict[str, li
         if k not in EDITABLE_FIELDS:
             errs[k].append("not an editable field")
             continue
-        if k in ("cost_inr", "level"):
+        if k in ("cost_inr", "level", *COST_INT_FIELDS):
             out[k] = _num(v, k, errs, integer=True)
+        elif k in COST_BOOL_FIELDS:  # true / false / empty (= not known)
+            if v is not None and not isinstance(v, bool):
+                errs[k].append("must be true, false or empty")
+            out[k] = v if isinstance(v, bool) else None
+        elif k == "months":
+            if v is None or v == []:
+                out[k] = None
+            elif not (isinstance(v, list) and len(v) == 2 and all(isinstance(x, int) and not isinstance(x, bool) for x in v)):
+                errs[k].append("must be [min, max] whole months")
+            else:
+                out[k] = [int(v[0]), int(v[1])]
         elif k in ("total_hours", "schedule_hours_per_week"):
             out[k] = _num(v, k, errs)
         elif k in ("verified", "active"):
@@ -225,6 +238,11 @@ def validate_final(session: Session, cid: str, rec: dict[str, Any]) -> tuple[dic
     cost = rec.get("cost_inr")
     if cost is not None and cost < 0:
         errs["cost_inr"].append("must be 0 or more (0 = free, empty = unknown)")
+    cost_values, cost_errs = coerce_cost(rec)
+    for k, msg in {**cost_errs, **cost_rule_problems(cost, cost_values)}.items():
+        errs[k].append(msg)
+    if cost and cost > 0 and (rec.get("cost_type") is None or rec.get("cost_estimate") is None):
+        warns.append("paid course: set cost_type and cost_estimate so learners see how the total is made up")
     hrs = rec.get("total_hours")
     if hrs is not None and hrs <= 0:
         errs["total_hours"].append("must be more than 0 (empty = unknown)")
@@ -321,6 +339,11 @@ def edit_course(session: Session, course: Course, patch: dict[str, Any], usernam
     if errs:
         raise PatchError(errs)
     before = record(session, course)
+    if "cost_inr" in values and not (values["cost_inr"] or 0) > 0:
+        # free / unknown cost: the cost breakdown no longer applies, clear it unless the edit sets it explicitly
+        for k in COST_FIELDS:
+            if k not in values and before.get(k) is not None:
+                values[k] = None
     final = {**before, **values}
     rule_errs, warns = validate_final(session, course.id, final)
     relevant = _expand(set(values))
@@ -371,6 +394,9 @@ def contract_record(rec: dict[str, Any]) -> dict[str, Any]:
     cn = _bi(rec.get("cost_note_en"), rec.get("cost_note_hi"))
     if cn:
         out["cost_note"] = cn
+    for k in COST_FIELDS:  # CONTRACT §3 cost detail (paid courses only)
+        if rec.get(k) is not None:
+            out[k] = list(rec[k]) if k == "months" else rec[k]
     out.update({
         "total_hours": _number(rec.get("total_hours")),
         "languages": rec.get("languages"),

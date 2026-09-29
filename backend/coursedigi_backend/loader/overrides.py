@@ -11,12 +11,13 @@ from typing import Any
 from sqlalchemy import delete, inspect, select
 from sqlalchemy.orm import Session
 
+from ..cost_detail import COST_FIELDS
 from ..models import Course, CourseField, CourseOverride, CoursePrerequisite, CourseSkill, Field, Skill
 from .common import LoadReport, normalize_url, record_load, url_hash
 
 # Everything an admin may edit. Link lists (skills, fields, prerequisites) live in link tables.
 SCALAR_FIELDS = (
-    "title_en", "title_hi", "url", "cost_inr", "cost_note_en", "cost_note_hi", "total_hours", "languages", "device",
+    "title_en", "title_hi", "url", "cost_inr", "cost_note_en", "cost_note_hi", *COST_FIELDS, "total_hours", "languages", "device",
     "mode", "schedule_hours_per_week", "credential_en", "credential_hi", "recognition", "level", "free_alternative_id",
     "why_paid_en", "why_paid_hi", "verified", "verified_at", "notes", "active",
 )

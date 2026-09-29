@@ -440,7 +440,10 @@
     "title": "Your path to a job",
     "loading": "Preparing your roadmap…",
     "updating": "Updating…",
-    "summary": "{n} courses for {role} — about {weeks} weeks at {hours} hours a week. Total cost: ₹{cost}.",
+    "summary": "{n} courses for {role} — about {weeks} weeks at {hours} hours a week.",
+    "totalFree": "Total cost: ₹0 — every course is free.",
+    "total": "Total cost: ₹{cost} (the paid courses added up).",
+    "totalAbout": "Total cost: about ₹{cost} (estimate — the paid courses added up).",
     "summaryNoCourses": "You already have the skills needed for {role}.",
     "rolesTitle": "Jobs you can aim for",
     "rolesHelp": "Tap a job to see its path below.",
@@ -637,5 +640,25 @@
       "confirm": "Delete for good",
       "done": "All your data has been deleted from this phone."
     }
+  },
+  "cost": {
+    "total": "₹{amount} total",
+    "totalAbout": "about ₹{amount} total",
+    "how": "How is this worked out?",
+    "sub": {
+      "rate": "About ₹{monthly}/month × {months} months (estimate).",
+      "rateExact": "₹{monthly}/month × {months} months.",
+      "counted": "The total counts {n} months — less if you finish sooner.",
+      "trial": "'Enroll for free' is a {days}-day trial — you're charged monthly after it unless you cancel.",
+      "monthly": "You're charged every month until you cancel."
+    },
+    "oneTime": "Paid once.",
+    "perExam": "Exam fee, paid each time you sit the exam.",
+    "perYear": "Per year: ₹{yearly} × {years} years.",
+    "perYearOne": "Per year: ₹{yearly} (a 1-year course).",
+    "perYearPlain": "Per year.",
+    "estimate": "This is our estimate — check the current price on the website before paying.",
+    "aid": "Free with financial aid — apply first.",
+    "audit": "You can also watch for free without a certificate."
   }
 }

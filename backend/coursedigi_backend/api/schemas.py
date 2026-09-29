@@ -137,7 +137,17 @@ class Course(Camel):
     title: Bilingual
     provider: str
     url: str
-    cost_inr: int
+    cost_inr: int  # always the TOTAL cost for the whole course
+    # how the total is made up (paid courses only; CONTRACT §3 "Cost detail")
+    cost_type: Optional[Literal["one_time", "subscription", "per_exam", "per_year"]] = None
+    cost_estimate: Optional[bool] = None
+    monthly_inr: Optional[int] = None
+    months: Optional[list[int]] = None
+    yearly_inr: Optional[int] = None
+    years: Optional[int] = None
+    free_trial_days: Optional[int] = None
+    financial_aid: Optional[bool] = None
+    audit_free: Optional[bool] = None
     cost_note: Optional[Bilingual] = None
     total_hours: int | float
     languages: list[Literal["hi", "en"]]

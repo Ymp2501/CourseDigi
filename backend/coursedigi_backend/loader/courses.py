@@ -7,6 +7,9 @@ normalised `url`. Rows already in the DB that are superseded this way, or that v
 from the file they came from (`origin`), are deactivated (never deleted: progress rows
 may reference them).
 
+Cost detail (cost_type, cost_estimate, monthly_inr, ... CONTRACT §3) is kept for paid courses only;
+bad values are dropped with a warning (cost_detail.parse_lenient).
+
 `is_complete` (= recommendable) is computed here: non-null cost_inr, total_hours,
 languages, device and at least one known skill.
 
@@ -24,6 +27,7 @@ from sqlalchemy import select, update
 from sqlalchemy.orm import Session
 
 from ..config import curated_files
+from ..cost_detail import parse_lenient as parse_cost_detail
 from ..models import Course, CourseField, CoursePrerequisite, CourseSkill, Field, Skill
 from .overrides import apply_course_overrides
 from .common import (
@@ -118,6 +122,9 @@ def parse_course(raw: Any, default_source: str) -> ParsedCourse:
         conf = max(conf.values()) if conf else None
     fa = raw.get("free_alternative_id")
     fa = fa.strip() if isinstance(fa, str) and fa.strip() else None
+    cost_inr = opt_int(raw.get("cost_inr"), "cost_inr")
+    cost_detail, cost_warnings = parse_cost_detail(raw, cost_inr)
+    warnings += cost_warnings
 
     row = dict(
         id=cid,
@@ -126,8 +133,9 @@ def parse_course(raw: Any, default_source: str) -> ParsedCourse:
         url=url.strip(),
         url_normalized=normalize_url(url),
         url_hash=url_hash(url),
-        cost_inr=opt_int(raw.get("cost_inr"), "cost_inr"),
+        cost_inr=cost_inr,
         cost_note_en=cn_en, cost_note_hi=cn_hi,
+        **cost_detail,
         total_hours=total_hours,
         languages=languages,
         device=device,

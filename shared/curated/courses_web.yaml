@@ -194,6 +194,8 @@ courses:
     url: "https://www.skillindiadigital.gov.in/courses/detail/59f81c85-efb5-41db-aaeb-f086a6ce9348"
     cost_inr: 199
     cost_note: {en: "₹199 on Skill India Digital Hub (shown as 'Paid 199' on 2026-09-24)", hi: "स्किल इंडिया डिजिटल हब पर ₹199 (24-09-2026 को 'Paid 199' दिखा)"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 1
     languages: ["hi"]
     device: "phone"
@@ -286,6 +288,8 @@ courses:
     url: "https://www.skillindiadigital.gov.in/courses/detail/b4371751-f8dd-4590-a06b-9c9a18a69d32"
     cost_inr: 5999
     cost_note: {en: "₹5,999 listed on Skill India Digital Hub", hi: "स्किल इंडिया डिजिटल हब पर ₹5,999"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 44
     languages: ["en"]
     device: "computer"
@@ -378,6 +382,8 @@ courses:
     url: "https://www.udemy.com/course/tally-prime-basic-to-advance-course-in-hindi/"
     cost_inr: 2959
     cost_note: {en: "Udemy price changes often; was on sale for ₹549 (list ₹2,959) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹549 थी (असली कीमत ₹2,959)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 7.57
     languages: ["hi"]
     device: "computer"
@@ -516,6 +522,8 @@ courses:
     url: "https://www.skillindiadigital.gov.in/courses/detail/50225429-7095-4388-be7e-935c60a4c7c4"
     cost_inr: 199
     cost_note: {en: "₹199 on Skill India Digital Hub (shown as 'Paid 199' on 2026-09-24)", hi: "स्किल इंडिया डिजिटल हब पर ₹199 (24-09-2026 को 'Paid 199' दिखा)"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 1
     languages: ["en"]
     device: "phone"
@@ -1022,6 +1030,8 @@ courses:
     url: "https://www.udemy.com/course/microsoft-excel-beginners-to-advance-level-course-hindi/"
     cost_inr: 3049
     cost_note: {en: "Udemy price changes often; was on sale for ₹589 (list ₹3,049) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹589 थी (असली कीमत ₹3,049)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 11.27
     languages: ["hi"]
     device: "computer"
@@ -1045,6 +1055,8 @@ courses:
     url: "https://www.udemy.com/course/english-speaking-course-beginner-advance-hindi-to-english/"
     cost_inr: 3959
     cost_note: {en: "Udemy price changes often; was on sale for ₹569 (list ₹3,959) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹569 थी (असली कीमत ₹3,959)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 15
     languages: ["hi", "en"]
     device: "phone"
@@ -1068,6 +1080,8 @@ courses:
     url: "https://www.udemy.com/course/mobile-hardware-course/"
     cost_inr: 799
     cost_note: {en: "Udemy price changes often; was on sale for ₹459 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹459 थी (असली कीमत ₹799)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 0.9
     languages: ["hi"]
     device: "phone"
@@ -1091,6 +1105,8 @@ courses:
     url: "https://www.udemy.com/course/computerrepairing/"
     cost_inr: 799
     cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹799)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 1.12
     languages: ["hi"]
     device: "phone"
@@ -1206,6 +1222,8 @@ courses:
     url: "https://www.skillindiadigital.gov.in/courses/detail/47b3ba74-aa48-4e9d-8b63-aa4dcfd6e98f"
     cost_inr: 199
     cost_note: {en: "₹199 on Skill India Digital Hub", hi: "स्किल इंडिया डिजिटल हब पर ₹199"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 3
     languages: ["en"]
     device: "phone"
@@ -1390,6 +1408,8 @@ courses:
     url: "https://www.udemy.com/course/learn-video-editing-beginner-to-advanced-in-hindi/"
     cost_inr: 2479
     cost_note: {en: "Udemy price changes often; was on sale for ₹629 (list ₹2,479) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹629 थी (असली कीमत ₹2,479)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 3.5
     languages: ["hi"]
     device: "computer"
@@ -1436,6 +1456,8 @@ courses:
     url: "https://www.udemy.com/course/complete-autocad-course/"
     cost_inr: 3289
     cost_note: {en: "Udemy price changes often; was on sale for ₹469 (list ₹3,289) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹469 थी (असली कीमत ₹3,289)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 57.43
     languages: ["hi"]
     device: "computer"
@@ -1712,6 +1734,8 @@ courses:
     url: "https://www.skillindiadigital.gov.in/courses/detail/03301d0e-fe9e-4294-abcb-2744c1ce4ba7"
     cost_inr: 350
     cost_note: {en: "₹350 on Skill India Digital Hub", hi: "स्किल इंडिया डिजिटल हब पर ₹350"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 7
     languages: ["en"]
     device: "phone"
@@ -2034,6 +2058,8 @@ courses:
     url: "https://www.udemy.com/course/cctv-installation-course-hindi/"
     cost_inr: 1859
     cost_note: {en: "Udemy price changes often; was on sale for ₹459 (list ₹1,859) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹459 थी (असली कीमत ₹1,859)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 2.97
     languages: ["hi"]
     device: "phone"
@@ -2057,6 +2083,8 @@ courses:
     url: "https://www.udemy.com/course/10kw-ongrid/"
     cost_inr: 799
     cost_note: {en: "Udemy price changes often; was on sale for ₹459 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹459 थी (असली कीमत ₹799)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 10.87
     languages: ["hi"]
     device: "computer"
@@ -2080,6 +2108,8 @@ courses:
     url: "https://www.udemy.com/course/data-entry-course-in-hindi-language/"
     cost_inr: 2779
     cost_note: {en: "Udemy price changes often; was on sale for ₹499 (list ₹2,779) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹499 थी (असली कीमत ₹2,779)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 11.53
     languages: ["hi"]
     device: "computer"
@@ -2126,6 +2156,8 @@ courses:
     url: "https://www.udemy.com/course/basic-to-advance-makeup-course-in-hindi/"
     cost_inr: 1839
     cost_note: {en: "Udemy price changes often; was on sale for ₹519 (list ₹1,839) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹519 थी (असली कीमत ₹1,839)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 2.8
     languages: ["hi"]
     device: "phone"
@@ -2149,6 +2181,8 @@ courses:
     url: "https://www.udemy.com/course/gst-the-complete-goods-and-services-tax-course-in-hindi/"
     cost_inr: 2799
     cost_note: {en: "Udemy price changes often; was on sale for ₹619 (list ₹2,799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹619 थी (असली कीमत ₹2,799)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 4.18
     languages: ["hi"]
     device: "computer"
@@ -2264,6 +2298,8 @@ courses:
     url: "https://www.ignou.ac.in/schools/programme/CCITSK"
     cost_inr: 5900
     cost_note: {en: "₹5,900 for the full programme (IGNOU programme page, 2026-09-24)", hi: "पूरे प्रोग्राम के लिए ₹5,900 (IGNOU प्रोग्राम पेज, 24-09-2026)"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 480
     languages: ["en"]
     device: "computer"
@@ -2287,6 +2323,8 @@ courses:
     url: "https://www.ignou.ac.in/schools/programme/CIT"
     cost_inr: 6200
     cost_note: {en: "₹6,200 for the full programme (IGNOU programme page, 2026-09-24)", hi: "पूरे प्रोग्राम के लिए ₹6,200 (IGNOU प्रोग्राम पेज, 24-09-2026)"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 540
     languages: ["en"]
     device: "computer"
@@ -2310,6 +2348,8 @@ courses:
     url: "https://www.ignou.ac.in/schools/programme/CNCC"
     cost_inr: 2600
     cost_note: {en: "₹2,600 for the full programme; exam fee extra as decided by IGNOU (programme page, 2026-09-24)", hi: "पूरे प्रोग्राम के लिए ₹2,600; परीक्षा फ़ीस अलग, IGNOU तय करता है (प्रोग्राम पेज, 24-09-2026)"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 480
     languages: ["en", "hi"]
     device: "phone"
@@ -2333,6 +2373,8 @@ courses:
     url: "https://www.ignou.ac.in/schools/programme/CHHA"
     cost_inr: 6000
     cost_note: {en: "₹6,000 for the full programme; exam fee extra as decided by IGNOU (programme page, 2026-09-24)", hi: "पूरे प्रोग्राम के लिए ₹6,000; परीक्षा फ़ीस अलग, IGNOU तय करता है (प्रोग्राम पेज, 24-09-2026)"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 540
     languages: ["en"]
     device: "phone"
@@ -2402,6 +2444,8 @@ courses:
     url: "https://www.skillindiadigital.gov.in/courses/detail/699c87c4-c5a4-471b-a888-8464f38c9cf7"
     cost_inr: 399
     cost_note: {en: "₹399 on Skill India Digital Hub", hi: "स्किल इंडिया डिजिटल हब पर ₹399"}
+    cost_type: "one_time"
+    cost_estimate: false
     total_hours: 1
     languages: ["en"]
     device: "phone"
@@ -2563,6 +2607,8 @@ courses:
     url: "https://www.udemy.com/course/manual_testing_for_job/"
     cost_inr: 2309
     cost_note: {en: "Udemy price changes often; was on sale for ₹489 (list ₹2,309) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹489 थी (असली कीमत ₹2,309)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 7.63
     languages: ["hi"]
     device: "computer"
@@ -2586,6 +2632,8 @@ courses:
     url: "https://www.udemy.com/course/powerbi-learn-in-hindi-for-beginners-to-pro/"
     cost_inr: 2939
     cost_note: {en: "Udemy price changes often; was on sale for ₹459 (list ₹2,939) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹459 थी (असली कीमत ₹2,939)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 15.72
     languages: ["hi"]
     device: "computer"
@@ -2609,6 +2657,8 @@ courses:
     url: "https://www.udemy.com/course/beginners-stitching-course-basic-indian-sewing-course/"
     cost_inr: 1909
     cost_note: {en: "Udemy price changes often; was on sale for ₹469 (list ₹1,909) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹469 थी (असली कीमत ₹1,909)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 1.72
     languages: ["en"]
     device: "phone"
@@ -2632,6 +2682,8 @@ courses:
     url: "https://www.udemy.com/course/indian-saree-blouse-stitching-course-for-beginners/"
     cost_inr: 1679
     cost_note: {en: "Udemy price changes often; was on sale for ₹459 (list ₹1,679) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹459 थी (असली कीमत ₹1,679)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 2.93
     languages: ["en"]
     device: "phone"
@@ -3207,6 +3259,8 @@ courses:
     url: "https://www.udemy.com/course/zero-to-advance-in-computers-in-hindi-2023/"
     cost_inr: 809
     cost_note: {en: "Udemy price changes often; was on sale for ₹519 (list ₹809) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹519 थी (असली कीमत ₹809)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 2.67
     languages: ["hi"]
     device: "phone"
@@ -3368,6 +3422,8 @@ courses:
     url: "https://www.udemy.com/course/mobile-repairing-course-online-full-a-to-z-urdu-hindi/"
     cost_inr: 799
     cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹799)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 1.05
     languages: ["hi"]
     device: "phone"
@@ -3391,6 +3447,8 @@ courses:
     url: "https://www.udemy.com/course/laptop-hardware-course/"
     cost_inr: 2319
     cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹2,319) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹2,319)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 4.2
     languages: ["hi"]
     device: "phone"
@@ -3414,6 +3472,8 @@ courses:
     url: "https://www.udemy.com/course/ms-office-complete-training-in-hindi-basic-to-expert-level/"
     cost_inr: 3209
     cost_note: {en: "Udemy price changes often; was on sale for ₹529 (list ₹3,209) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹529 थी (असली कीमत ₹3,209)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 17.07
     languages: ["hi"]
     device: "computer"
@@ -3437,6 +3497,8 @@ courses:
     url: "https://www.udemy.com/course/video-editing-course-for-beginner/"
     cost_inr: 799
     cost_note: {en: "Udemy price changes often; was on sale for ₹459 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹459 थी (असली कीमत ₹799)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 1.93
     languages: ["hi"]
     device: "phone"
@@ -3736,6 +3798,8 @@ courses:
     url: "https://www.udemy.com/course/tally-prime-full-course-in-hindi/"
     cost_inr: 799
     cost_note: {en: "Udemy price changes often; was on sale for ₹459 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹459 थी (असली कीमत ₹799)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 4.57
     languages: ["hi"]
     device: "computer"
@@ -3759,6 +3823,8 @@ courses:
     url: "https://www.udemy.com/course/learn-complete-data-entry-in-one-shot-in-hindi-language/"
     cost_inr: 799
     cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹799)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 4.67
     languages: ["hi"]
     device: "computer"
@@ -3782,6 +3848,8 @@ courses:
     url: "https://www.udemy.com/course/autocad-electrical-in-hindi/"
     cost_inr: 2869
     cost_note: {en: "Udemy price changes often; was on sale for ₹519 (list ₹2,869) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹519 थी (असली कीमत ₹2,869)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 22.57
     languages: ["hi"]
     device: "computer"
@@ -3920,6 +3988,8 @@ courses:
     url: "https://www.udemy.com/course/certificate-in-medical-records-management-g/"
     cost_inr: 799
     cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹799)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 2.58
     languages: ["hi"]
     device: "phone"
@@ -3943,6 +4013,8 @@ courses:
     url: "https://www.udemy.com/course/certificate-course-in-pharmacy/"
     cost_inr: 799
     cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹799)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 2.22
     languages: ["en"]
     device: "phone"
@@ -4196,6 +4268,8 @@ courses:
     url: "https://www.udemy.com/course/excel-practical-training-in-hindi-for-job-and-office-work/"
     cost_inr: 799
     cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹799)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 5.48
     languages: ["hi"]
     device: "computer"
@@ -4219,6 +4293,8 @@ courses:
     url: "https://www.udemy.com/course/learn-software-testing-in-hindi/"
     cost_inr: 1349
     cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹1,349) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹1,349)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 1.85
     languages: ["hi"]
     device: "phone"
@@ -4265,6 +4341,8 @@ courses:
     url: "https://www.udemy.com/course/advance-computer-course-in-hindi-urdu/"
     cost_inr: 1409
     cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹1,409) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹1,409)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 5.35
     languages: ["hi"]
     device: "computer"
@@ -4426,6 +4504,8 @@ courses:
     url: "https://www.udemy.com/course/tallyprime-training-with-gst-2022-updated-in-hindi/"
     cost_inr: 799
     cost_note: {en: "Udemy price changes often; was on sale for ₹449 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹449 थी (असली कीमत ₹799)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 5.03
     languages: ["hi"]
     device: "computer"
@@ -4564,6 +4644,8 @@ courses:
     url: "https://www.udemy.com/course/software-manual-testing-full-course-in-hindi-urdu/"
     cost_inr: 799
     cost_note: {en: "Udemy price changes often; was on sale for ₹519 (list ₹799) on 2026-09-24.", hi: "Udemy की कीमत अक्सर बदलती है; 24-09-2026 को सेल में ₹519 थी (असली कीमत ₹799)।"}
+    cost_type: "one_time"
+    cost_estimate: true
     total_hours: 5.63
     languages: ["hi"]
     device: "computer"

@@ -101,6 +101,16 @@ courses:
     url: "https://..."
     cost_inr: 0                      # total cost for the learner; 0 = free (audit/free cert). null = unknown
     cost_note: {en: "...", hi: "..."}   # optional, e.g. "free to learn, ₹1,000 for exam certificate"
+    # how cost_inr is made up (paid courses only; required by validate.py when cost_inr > 0 — see "Cost detail" below)
+    cost_type: one_time              # one_time | subscription | per_exam | per_year
+    cost_estimate: false             # true = cost_inr is our estimate, not a published price
+    # monthly_inr: 4100              # subscription only: monthly price (may be an estimate)
+    # months: [3, 6]                 # subscription only: [min, max] months it usually takes
+    # yearly_inr: 4000               # per_year only: fee per year
+    # years: 2                       # per_year only: how many years
+    # free_trial_days: 7             # optional: "Enroll for free" is really a trial of this many days
+    # financial_aid: true            # optional: the provider's financial aid can make it free
+    # audit_free: true               # optional: can be watched free without the certificate
     total_hours: 20                  # null = unknown
     languages: [en, hi]              # subset of en|hi ; null = unknown
     device: phone                    # phone | computer ; null = unknown
@@ -122,6 +132,25 @@ courses:
     verified_at: "2026-09-24"
     notes: ""
 ```
+**Cost detail.** `cost_inr` is always the learner's **total** cost for the whole course. For every paid
+course (`cost_inr > 0`) the curated files also say how that total is made up:
+
+| `cost_type` | Meaning | Extra keys (required) | Rule checked by `validate.py` |
+|---|---|---|---|
+| `one_time` | paid once (course / programme fee, or a one-off purchase) | — | — |
+| `subscription` | billed monthly until you stop (e.g. Coursera) | `monthly_inr`, `months: [min, max]` | `monthly_inr × months[0] × 0.9 ≤ cost_inr ≤ monthly_inr × months[1] × 1.1`; say in `notes` which month count was used |
+| `per_exam` | an exam fee, paid again for every attempt | — | — |
+| `per_year` | a yearly fee (e.g. ITI) | `yearly_inr`, `years` | `cost_inr` within 10% of `yearly_inr × years` |
+
+`cost_estimate: true` when `cost_inr` is our estimate (rounded, a list price that changes with sales, a
+foreign price converted to rupees, a guess from similar courses) rather than a published rupee price;
+the web then shows "about ₹X total". `free_trial_days`, `financial_aid` and `audit_free` are optional
+facts for the learner. Free courses (`cost_inr: 0`) and unknown-cost courses (`cost_inr: null`, shown as
+"cost not known — check the website") carry none of these keys. The loader treats a paid course without
+`cost_type` as `one_time` (scraped records) and the course JSON sends them as `costType`,
+`costEstimate`, `monthlyInr`, `months`, `yearlyInr`, `years`, `freeTrialDays`, `financialAid`, `auditFree`
+(paid courses only; `costType`/`costEstimate` always present for them).
+
 Scraped records may also carry `description`, `fetched_at`, `raw_hash`,
 `skills_confidence` (0..1 from the tagger). Merge rule in the loader: every `shared/curated/*.yaml` file is loaded (courses.yaml wins over
 courses_web.yaml on conflicts), and any curated record overrides a scraped record with the same
