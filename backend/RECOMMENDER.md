@@ -311,6 +311,35 @@ training centre, usually full-time (about 25 hours a week) - check availability 
 preferred. With no eligible role at all: empty roadmap, `selectedRoleId: null` and a note suggesting what to
 change.
 
+## Learn a skill (`skill_path.py`, `POST /skill-roadmap/preview`)
+
+A separate, simpler path for ONE skill. Depths: basic < intermediate < advanced. A course's depth for a skill is
+its `skill_depth` entry (courses YAML), else inferred: level ≤ 1 or ≤ 10 h → basic; ≥ 80 h or level 3 →
+advanced; else intermediate.
+
+1. **Range.** Start from `level` (none → basic, some → intermediate, confident → advanced); target from `goal`
+   (basics → basic, confident → intermediate, certificate → at least intermediate). When the learner is already
+   past the goal, one course at their level (note says so).
+2. **One course per depth** in the range, from recommendable courses teaching the skill at that depth that are
+   `usable` (job-mode rule: phone → phone courses; long full-time centre courses need 10+ h/week). Free first; a
+   paid course only when no free course fits that depth and it is within the budget left (`whyPaid` like job
+   mode; `freeAlternative` = the free rival or the curated `free_alternative_id` when usable). Then: language
+   (hi/any → Hindi when available, en → English), device fit (computer learners → computer courses), online
+   before centre, fewer hours (floored at `min_effort_hours`), better recognition, fewer skills (focused courses).
+   For `certificate`, the LAST depth is chosen among courses that carry a certificate (credential present and not
+   "No certificate …"), ranked language, device, mode, recognition, focus, hours; none → a plain course, a note,
+   `goalReached: false`.
+3. **Prerequisites** (level none only): the skill's prerequisite skills plus the skills of the chosen courses'
+   prerequisite courses (depth 1) and their prerequisite skills (depth 2; no deeper). One basic course each
+   (lowest depth available), skipped when the first chosen course already teaches it. Listed in `prereqsAdded`.
+4. **Order**: depth-2 prerequisites, depth-1 prerequisites, then basic → advanced. `after`: each depth after the
+   previous one; the first after the direct prerequisites.
+5. `goalReached` = the target depth got a course (and, for certificate, one with a certificate).
+   `usedInRoles` = ≤ 6 roles requiring the skill, most job posts (all cities) first, else A–Z. `canDo` = the
+   skill's `can_do`. Notes: knows the basics / already past the goal; prerequisites added or not found; a depth
+   with no course (full-time centre course vs hours; over budget; nothing that fits; none at all); phone rules
+   out computer courses; language fallback; certificate found / not found; centre / blended courses; all free.
+
 ## Configuration
 
 `RecConfig` (`config.py`); override any field with `COURSEDIGI_RECS_CONFIG='{"max_roles": 6}'`.

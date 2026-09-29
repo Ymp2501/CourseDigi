@@ -1,0 +1,37 @@
+# Life-skill courses (a second curated file; same record format)
+courses:
+  - id: first_aid_basic
+    title: {en: "First aid at home", hi: "घर पर प्राथमिक चिकित्सा"}
+    provider: "Red Cross"
+    url: "https://example.org/first-aid"
+    cost_inr: 0
+    total_hours: 5
+    languages: [hi, en]
+    device: phone
+    credential: {en: "Certificate of participation", hi: "भागीदारी सर्टिफ़िकेट"}
+    recognition: completion
+    skills: [first_aid]
+    skill_depth: {first_aid: basic, cooking: basic}   # cooking: not taught -> dropped with a warning
+  - id: cooking_basic
+    title: {en: "Cooking basics", hi: "खाना बनाना सीखें"}
+    provider: "Example Hindi"
+    url: "https://example.org/cooking"
+    cost_inr: 0
+    total_hours: 20
+    languages: [hi]
+    device: phone
+    recognition: completion
+    skills: [cooking]
+    skill_depth: {cooking: expert}   # unknown depth -> dropped with a warning (inferred instead)
+    level: 1
+  - id: gardening_basic
+    title: {en: "Kitchen garden", hi: "किचन गार्डन"}
+    provider: "Example Hindi"
+    url: "https://example.org/garden"
+    cost_inr: 0
+    total_hours: 12
+    languages: [hi]
+    device: phone
+    recognition: completion
+    skills: [gardening]
+    level: 1

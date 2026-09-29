@@ -1,4 +1,8 @@
-"""Load shared/taxonomy/skills.yaml and roles.yaml (CONTRACT §1, §2)."""
+"""Load shared/taxonomy/skills.yaml and roles.yaml (CONTRACT §1, §2).
+
+skills.yaml may also carry (all optional, "learn a skill" mode): top-level `skill_groups: [{id, title}]`,
+and per skill `group: <skill_groups id>` and `can_do: [{en, hi}, ...]`. An unknown group is dropped
+with a warning (the skill then shows under "other"); bad can_do items are dropped with a warning."""
 from __future__ import annotations
 
 import re
@@ -9,7 +13,7 @@ import yaml
 from sqlalchemy import select, update
 from sqlalchemy.orm import Session
 
-from ..models import Field, Role, RoleKeyword, RoleSkill, Skill, SkillPrerequisite
+from ..models import Field, Role, RoleKeyword, RoleSkill, Skill, SkillGroup, SkillPrerequisite
 from .common import LoadReport, RowError, bilingual, check_id, file_sha256, record_load, replace_children, str_list, upsert
 from ..recommender.config import TRADES
 
@@ -58,6 +62,7 @@ def load_skills(session: Session, path: Path) -> LoadReport:
     data = _read_yaml(path, report)
     if data is None:
         return report
+    groups = _load_skill_groups(session, data, report)
     items = data.get("skills") or []
     rows: list[dict[str, Any]] = []
     prereqs: dict[str, list[str]] = {}
@@ -86,6 +91,11 @@ def load_skills(session: Session, path: Path) -> LoadReport:
                 raise RowError("keywords must be {en: [...], hi: [...]}")
             keywords = {lang: str_list(kw.get(lang), f"keywords.{lang}") for lang in ("en", "hi")}
             prereqs[sid] = [check_id(p, "prerequisite id") for p in str_list(raw.get("prerequisites"), "prerequisites")]
+            group = raw.get("group")
+            if group is not None and group not in groups:
+                report.warn(f"{where}: unknown group {group!r} dropped (shown under 'other')")
+                group = None
+            can_do = _can_do(report, where, raw.get("can_do"))
         except (RowError, ValueError, TypeError) as e:
             report.skip(where, str(e))
             continue
@@ -94,7 +104,7 @@ def load_skills(session: Session, path: Path) -> LoadReport:
             dict(
                 id=sid, name_en=name_en, name_hi=name_hi, label_en=label_en, label_hi=label_hi, hint_en=hint_en,
                 hint_hi=hint_hi, category=category, level=level, onboarding=bool(raw.get("onboarding", False)),
-                sort_order=i, keywords=keywords, active=True,
+                sort_order=i, keywords=keywords, active=True, group_id=group, can_do=can_do or None,
             )
         )
     upsert(session, Skill, rows)
@@ -122,6 +132,50 @@ def load_skills(session: Session, path: Path) -> LoadReport:
     report.details["onboarding"] = sum(1 for r in rows if r["onboarding"])
     record_load(session, report)
     return report
+
+
+def _load_skill_groups(session: Session, data: dict[str, Any], report: LoadReport) -> set[str]:
+    """Upsert `skill_groups` (file order); groups no longer in the file are deactivated. Returns the ids."""
+    raw_groups = data.get("skill_groups") or []
+    if not isinstance(raw_groups, list):
+        report.warn("skill_groups must be a list; ignored")
+        raw_groups = []
+    rows: list[dict[str, Any]] = []
+    for i, raw in enumerate(raw_groups):
+        try:
+            if not isinstance(raw, dict):
+                raise RowError("not a mapping")
+            gid = check_id(raw.get("id"), "skill group id")
+            en, hi = bilingual(raw.get("title"), "skill group title")
+        except RowError as e:
+            report.skip(f"skill_groups[{i}]", str(e))
+            continue
+        if any(r["id"] == gid for r in rows):
+            report.skip(f"skill group {gid}", "duplicate id")
+            continue
+        rows.append(dict(id=gid, title_en=en, title_hi=hi, sort_order=i, active=True))
+    upsert(session, SkillGroup, rows)
+    ids = {r["id"] for r in rows}
+    session.execute(update(SkillGroup).where(SkillGroup.id.not_in(ids or {""})).values(active=False))
+    report.details["skill_groups"] = len(rows)
+    return ids
+
+
+def _can_do(report: LoadReport, where: str, value: Any) -> list[dict[str, str]]:
+    if value is None:
+        return []
+    if not isinstance(value, list):
+        report.warn(f"{where}: can_do must be a list of {{en, hi}}; ignored")
+        return []
+    out: list[dict[str, str]] = []
+    for j, item in enumerate(value):
+        try:
+            en, hi = bilingual(item, f"can_do[{j}]")
+        except RowError as e:
+            report.warn(f"{where}: {e}; dropped")
+            continue
+        out.append({"en": en or "", "hi": hi or ""})
+    return out
 
 
 def _reaches(graph: dict[str, list[str]], start: str, target: str) -> bool:

@@ -238,6 +238,82 @@ class Roadmap(Camel):
     notes: list[Bilingual]
 
 
+# ---------------------------------------------------------------- "learn a skill" mode (backend addition)
+
+SkillLevel = Literal["none", "some", "confident"]
+SkillGoal = Literal["basics", "confident", "certificate"]
+SkillLanguage = Literal["hi", "en", "any"]
+Depth = Literal["basic", "intermediate", "advanced"]
+
+
+class SkillAnswersIn(Camel):
+    """Answers only - no personal data. language/hours/budget default to any / 5to10 / 0."""
+
+    level: SkillLevel
+    goal: SkillGoal
+    device: Device
+    language: SkillLanguage = "any"
+    hours: Hours = "5to10"
+    budget: Budget = "0"
+
+
+class SkillRoadmapPreviewIn(Camel):
+    skill_id: str = Field(..., min_length=1, max_length=64)
+    answers: SkillAnswersIn
+
+
+class CatalogSkill(Camel):
+    id: str
+    label: Bilingual
+    course_count: int
+    free_count: int
+    hindi_count: int
+
+
+class SkillGroupOut(Camel):
+    id: str
+    title: Bilingual
+    skills: list[CatalogSkill]
+
+
+class SkillsCatalog(Camel):
+    groups: list[SkillGroupOut]
+
+
+class SkillGroupRef(Camel):
+    id: str
+    title: Bilingual
+
+
+class SkillInfo(Camel):
+    id: str
+    label: Bilingual
+    group: SkillGroupRef
+
+
+class SkillRoadmapStep(RoadmapStep):
+    depth: Depth
+
+
+class RoleRef(Camel):
+    role_id: str
+    title: Bilingual
+
+
+class SkillRoadmap(Camel):
+    kind: Literal["skill"]
+    skill: SkillInfo
+    steps: list[SkillRoadmapStep]
+    total_weeks: int
+    total_cost_inr: int
+    weekly_hours: int
+    notes: list[Bilingual]
+    can_do: list[Bilingual]
+    prereqs_added: list[Bilingual]
+    used_in_roles: list[RoleRef]
+    goal_reached: bool
+
+
 class ApiErrorBody(Camel):
     code: Literal["offline", "timeout", "server", "unauthorized", "not_found", "invalid_otp", "otp_expired", "validation", "guest_mode"]
     message: Optional[str] = None

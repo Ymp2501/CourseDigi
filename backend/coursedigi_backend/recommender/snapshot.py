@@ -33,6 +33,27 @@ class Bi:
         return Bi(en=en, hi=hi or en)
 
 
+DEPTHS = ("basic", "intermediate", "advanced")
+OTHER_GROUP = "other"  # skills without a (known) skills.yaml `group`
+
+
+def infer_depth(level: int, total_hours: float) -> str:
+    """Depth of a course without an explicit `skill_depth` entry: level <= 1 or <= 10 h -> basic;
+    >= 80 h or level >= 3 -> advanced; else intermediate."""
+    if level <= 1 or total_hours <= 10:
+        return "basic"
+    if total_hours >= 80 or level >= 3:
+        return "advanced"
+    return "intermediate"
+
+
+@dataclass(frozen=True)
+class SkillGroupDef:
+    id: str
+    title: Bi
+    sort_order: int = 0
+
+
 @dataclass(frozen=True)
 class SkillDef:
     id: str
@@ -44,6 +65,8 @@ class SkillDef:
     sort_order: int = 0
     label: Bi | None = None
     hint: Bi | None = None
+    group: str = OTHER_GROUP  # skill_groups id ("other" when absent / unknown)
+    can_do: tuple[Bi, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -99,10 +122,19 @@ class CourseDef:
     free_trial_days: int | None = None
     financial_aid: bool | None = None
     audit_free: bool | None = None
+    # explicit depth per taught skill (courses `skill_depth`); ((skill_id, depth), ...)
+    skill_depth: tuple[tuple[str, str], ...] = ()
 
     @property
     def in_person(self) -> bool:
         return self.mode in ("in_person", "blended")
+
+    def depth(self, skill_id: str) -> str:
+        """basic | intermediate | advanced for one skill the course teaches (explicit, else inferred)."""
+        for s, d in self.skill_depth:
+            if s == skill_id:
+                return d
+        return infer_depth(self.level, self.total_hours)
 
 
 @dataclass(frozen=True)
@@ -178,6 +210,8 @@ class Snapshot:
     jobs: tuple[JobDef, ...] = ()
     # posting counts from ALL sources (exports/job_post_counts.csv): (city_id, role_id) -> ((day, count), ...)
     job_counts: dict[tuple[str, str], tuple[tuple[dt.date, int], ...]] = field(default_factory=dict)
+    # skills.yaml `skill_groups` (active, file order). "other" is added by skill_groups_ordered() when used.
+    skill_groups: dict[str, SkillGroupDef] = field(default_factory=dict)
 
     def __post_init__(self) -> None:
         self.courses_by_skill: dict[str, list[CourseDef]] = defaultdict(list)
@@ -195,6 +229,16 @@ class Snapshot:
         self.jobs = tuple(sorted(self.jobs, key=lambda j: (-j.listed_on.toordinal(), j.posted_on is None, j.id)))
 
 
+OTHER_GROUP_TITLE = Bi("Other skills", "अन्य स्किल")
+
+
+def skill_group(snap: Snapshot, group_id: str) -> SkillGroupDef:
+    g = snap.skill_groups.get(group_id)
+    if g is not None:
+        return g
+    return SkillGroupDef(OTHER_GROUP, OTHER_GROUP_TITLE, 10**6)
+
+
 def load_snapshot(session: Session, cfg: "RecConfig | None" = None) -> Snapshot:
     cfg = cfg or RecConfig()
     data_version = session.scalar(select(func.max(m.DataLoad.id))) or 0
@@ -202,6 +246,10 @@ def load_snapshot(session: Session, cfg: "RecConfig | None" = None) -> Snapshot:
     for sp in session.scalars(select(m.SkillPrerequisite).order_by(m.SkillPrerequisite.skill_id, m.SkillPrerequisite.prerequisite_id)):
         prereq[sp.skill_id].append(sp.prerequisite_id)
 
+    groups = {
+        g.id: SkillGroupDef(id=g.id, title=Bi.of(g.title_en, g.title_hi, g.id), sort_order=g.sort_order)
+        for g in session.scalars(select(m.SkillGroup).where(m.SkillGroup.active.is_(True)).order_by(m.SkillGroup.sort_order, m.SkillGroup.id))
+    }
     skills: dict[str, SkillDef] = {}
     for s in session.scalars(select(m.Skill).where(m.Skill.active.is_(True)).order_by(m.Skill.sort_order, m.Skill.id)):
         skills[s.id] = SkillDef(
@@ -214,6 +262,10 @@ def load_snapshot(session: Session, cfg: "RecConfig | None" = None) -> Snapshot:
             sort_order=s.sort_order,
             label=Bi.of(s.label_en, s.label_hi) if (s.label_en or s.label_hi) else None,
             hint=Bi.of(s.hint_en, s.hint_hi) if (s.hint_en or s.hint_hi) else None,
+            group=s.group_id if s.group_id in groups else OTHER_GROUP,
+            can_do=tuple(
+                Bi.of(x.get("en"), x.get("hi")) for x in (s.can_do or []) if isinstance(x, dict) and (x.get("en") or x.get("hi"))
+            ),
         )
 
     rs: dict[str, dict[str, list[str]]] = defaultdict(lambda: {"required": [], "nice": []})
@@ -263,6 +315,9 @@ def load_snapshot(session: Session, cfg: "RecConfig | None" = None) -> Snapshot:
             cost_type=c.cost_type, cost_estimate=c.cost_estimate, monthly_inr=c.monthly_inr,
             months=tuple(c.months) if c.months else None, yearly_inr=c.yearly_inr, years=c.years,
             free_trial_days=c.free_trial_days, financial_aid=c.financial_aid, audit_free=c.audit_free,
+            skill_depth=tuple(sorted(
+                (k, v) for k, v in (c.skill_depth or {}).items() if k in cskills and v in DEPTHS
+            )) if isinstance(c.skill_depth, dict) else (),
         )
 
     cities = {
@@ -306,7 +361,7 @@ def load_snapshot(session: Session, cfg: "RecConfig | None" = None) -> Snapshot:
         skills=skills, roles=roles, courses=courses, cities=cities, role_demand=role_demand,
         skill_demand=dict(skill_demand), skills_version=version, data_version=data_version,
         role_coverage={(r.city_id, r.role_id): bool(r.sampled) for r in session.scalars(select(m.RoleCoverage))},
-        fields=fields, jobs=jobs, job_counts={k: tuple(v) for k, v in counts.items()},
+        fields=fields, jobs=jobs, job_counts={k: tuple(v) for k, v in counts.items()}, skill_groups=groups,
     )
 
 

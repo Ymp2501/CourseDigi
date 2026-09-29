@@ -1,0 +1,228 @@
+# "Learn a skill" fixture courses. skill_depth is optional; missing depths are inferred
+# (level <= 1 or <= 10 h -> basic; >= 80 h or level 3 -> advanced; else intermediate).
+courses:
+  # ---- smartphone / computer basics (prerequisites)
+  - id: phone_basics
+    title: {en: "Smartphone basics", hi: "स्मार्टफ़ोन की बुनियाद"}
+    provider: "Example Hindi"
+    url: "https://example.org/phone"
+    cost_inr: 0
+    total_hours: 6
+    languages: [hi]
+    device: phone
+    credential: {en: "No certificate (learning only)", hi: "सर्टिफ़िकेट नहीं"}
+    recognition: completion
+    skills: [smartphone_use]
+    level: 1
+  - id: cb_pmgdisha
+    title: {en: "Digital literacy (PMGDISHA)", hi: "डिजिटल साक्षरता (PMGDISHA)"}
+    provider: "PMGDISHA"
+    url: "https://www.pmgdisha.in/"
+    cost_inr: 0
+    total_hours: 20
+    languages: [hi, en]
+    device: phone
+    credential: {en: "Government certificate", hi: "सरकारी सर्टिफ़िकेट"}
+    recognition: government
+    skills: [computer_basics]
+    level: 1
+  - id: cb_paid
+    title: {en: "Computer course (paid)", hi: "कंप्यूटर कोर्स (पेड)"}
+    provider: "Example Paid"
+    url: "https://example.com/computer"
+    cost_inr: 500
+    cost_type: one_time
+    cost_estimate: false
+    total_hours: 10
+    languages: [en]
+    device: computer
+    credential: {en: "Completion certificate", hi: "पूरा करने का सर्टिफ़िकेट"}
+    recognition: completion
+    skills: [computer_basics]
+    level: 1
+  # ---- Excel at every depth
+  - id: ex_basic_hi_phone
+    title: {en: "Excel in Hindi (mobile)", hi: "मोबाइल पर हिन्दी में एक्सेल"}
+    provider: "Example Hindi"
+    url: "https://example.org/excel-hi"
+    cost_inr: 0
+    total_hours: 12
+    languages: [hi]
+    device: phone
+    credential: {en: "Completion certificate", hi: "पूरा करने का सर्टिफ़िकेट"}
+    recognition: completion
+    skills: [excel_basic]
+    skill_depth: {excel_basic: basic}
+    level: 1
+  - id: ex_basic_en_pc
+    title: {en: "Excel for beginners", hi: "एक्सेल शुरुआत"}
+    provider: "Example Academy"
+    url: "https://example.org/excel-en"
+    cost_inr: 0
+    total_hours: 8
+    languages: [en]
+    device: computer
+    credential: {en: "Completion certificate", hi: "पूरा करने का सर्टिफ़िकेट"}
+    recognition: completion
+    skills: [excel_basic]
+    level: 1
+  - id: ex_inter_pc_en
+    title: {en: "Excel formulas (free)", hi: "एक्सेल फ़ॉर्मूले (मुफ़्त)"}
+    provider: "Example Academy"
+    url: "https://example.org/excel-formulas"
+    cost_inr: 0
+    total_hours: 30
+    languages: [en]
+    device: computer
+    credential: {en: "No certificate (learning only)", hi: "सर्टिफ़िकेट नहीं"}
+    recognition: completion
+    skills: [excel_basic]
+    level: 2
+  - id: ex_inter_phone_paid
+    title: {en: "Excel job course (mobile)", hi: "एक्सेल जॉब कोर्स (मोबाइल)"}
+    provider: "Example Paid"
+    url: "https://example.com/excel-job"
+    cost_inr: 800
+    cost_type: one_time
+    cost_estimate: false
+    total_hours: 25
+    languages: [hi, en]
+    device: phone
+    credential: {en: "Industry certificate", hi: "इंडस्ट्री सर्टिफ़िकेट"}
+    recognition: industry
+    skills: [excel_basic]
+    skill_depth: {excel_basic: intermediate}
+    level: 1
+  - id: ex_adv_nptel
+    title: {en: "Advanced spreadsheets (NPTEL)", hi: "एडवांस स्प्रेडशीट (NPTEL)"}
+    provider: "NPTEL"
+    url: "https://nptel.ac.in/excel-adv"
+    cost_inr: 0
+    total_hours: 40
+    languages: [en]
+    device: computer
+    credential: {en: "University certificate", hi: "यूनिवर्सिटी सर्टिफ़िकेट"}
+    recognition: university
+    skills: [excel_basic]
+    skill_depth: {excel_basic: advanced}
+    level: 2
+  - id: ex_adv_paid_gov
+    title: {en: "Advanced Excel (NIELIT)", hi: "एडवांस एक्सेल (NIELIT)"}
+    provider: "NIELIT"
+    url: "https://example.gov.in/excel-adv"
+    cost_inr: 3000
+    cost_type: per_exam
+    cost_estimate: false
+    total_hours: 60
+    languages: [hi, en]
+    device: computer
+    credential: {en: "Government certificate", hi: "सरकारी सर्टिफ़िकेट"}
+    recognition: government
+    skills: [excel_basic]
+    free_alternative_id: ex_adv_nptel
+    level: 3
+  - id: pivot_basic
+    title: {en: "Pivot tables in 1 hour", hi: "1 घंटे में पिवट टेबल"}
+    provider: "Example Hindi"
+    url: "https://example.org/pivot"
+    cost_inr: 0
+    total_hours: 4
+    languages: [hi]
+    device: phone
+    credential: {en: "Completion certificate", hi: "पूरा करने का सर्टिफ़िकेट"}
+    recognition: completion
+    skills: [excel_pivot]
+    level: 2
+  # ---- spoken English
+  - id: eng_basic_hi
+    title: {en: "Spoken English from Hindi", hi: "हिन्दी से अंग्रेज़ी बोलना"}
+    provider: "Example Hindi"
+    url: "https://example.org/english"
+    cost_inr: 0
+    total_hours: 30
+    languages: [hi, en]
+    device: phone
+    credential: {en: "Completion certificate", hi: "पूरा करने का सर्टिफ़िकेट"}
+    recognition: completion
+    skills: [spoken_english]
+    skill_depth: {spoken_english: basic}
+    level: 1
+  - id: eng_inter
+    title: {en: "Everyday English conversations", hi: "रोज़ की अंग्रेज़ी बातचीत"}
+    provider: "Example Academy"
+    url: "https://example.org/english-2"
+    cost_inr: 0
+    total_hours: 40
+    languages: [en]
+    device: phone
+    credential: {en: "Completion certificate", hi: "पूरा करने का सर्टिफ़िकेट"}
+    recognition: completion
+    skills: [spoken_english]
+    level: 2
+  - id: eng_adv
+    title: {en: "Business English", hi: "बिज़नेस इंग्लिश"}
+    provider: "Example Paid"
+    url: "https://example.com/business-english"
+    cost_inr: 6000
+    cost_type: one_time
+    cost_estimate: true
+    total_hours: 100
+    languages: [en]
+    device: computer
+    credential: {en: "Industry certificate", hi: "इंडस्ट्री सर्टिफ़िकेट"}
+    recognition: industry
+    skills: [spoken_english]
+    level: 2
+  # ---- trade: electrical wiring, solar
+  - id: wiring_basic
+    title: {en: "House wiring basics (videos)", hi: "घर की वायरिंग (वीडियो)"}
+    provider: "Example Hindi"
+    url: "https://example.org/wiring"
+    cost_inr: 0
+    total_hours: 15
+    languages: [hi]
+    device: phone
+    credential: {en: "No certificate (learning only)", hi: "सर्टिफ़िकेट नहीं"}
+    recognition: completion
+    skills: [electrical_wiring]
+    level: 1
+  - id: wiring_iti
+    title: {en: "Electrician short course (ITI)", hi: "इलेक्ट्रीशियन शॉर्ट कोर्स (ITI)"}
+    provider: "DGT"
+    url: "https://example.gov.in/iti-electrician"
+    cost_inr: 0
+    total_hours: 120
+    languages: [hi, en]
+    device: computer
+    mode: in_person
+    credential: {en: "Government certificate (NCVT)", hi: "सरकारी सर्टिफ़िकेट (NCVT)"}
+    recognition: government
+    skills: [electrical_wiring]
+    skill_depth: {electrical_wiring: intermediate}
+    level: 2
+  - id: wiring_online_paid
+    title: {en: "Electrician course online", hi: "ऑनलाइन इलेक्ट्रीशियन कोर्स"}
+    provider: "Example Paid"
+    url: "https://example.com/electrician"
+    cost_inr: 1500
+    cost_type: one_time
+    cost_estimate: false
+    total_hours: 40
+    languages: [hi]
+    device: phone
+    credential: {en: "Udemy certificate of completion", hi: "Udemy सर्टिफ़िकेट"}
+    recognition: completion
+    skills: [electrical_wiring]
+    level: 2
+  - id: solar_basic
+    title: {en: "Solar basics", hi: "सोलर की बुनियाद"}
+    provider: "Example Hindi"
+    url: "https://example.org/solar"
+    cost_inr: 0
+    total_hours: 10
+    languages: [hi]
+    device: phone
+    credential: {en: "Completion certificate", hi: "पूरा करने का सर्टिफ़िकेट"}
+    recognition: completion
+    skills: [solar_install]
+    level: 2

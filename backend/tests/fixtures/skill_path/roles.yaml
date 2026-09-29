@@ -1,0 +1,43 @@
+version: 1
+fields:
+  - id: office
+    name: {en: "Office", hi: "ऑफ़िस"}
+  - id: trades
+    name: {en: "Trades", hi: "तकनीकी काम"}
+roles:
+  - id: data_entry
+    field: office
+    title: {en: "Data entry operator", hi: "डेटा एंट्री ऑपरेटर"}
+    min_qualification: class12
+    english_min: low
+    device_min: shared_computer
+    required_skills: [computer_basics, excel_basic]
+  - id: accounts_assistant
+    field: office
+    title: {en: "Accounts assistant", hi: "अकाउंट्स असिस्टेंट"}
+    min_qualification: class12
+    english_min: low
+    device_min: shared_computer
+    required_skills: [excel_basic]
+  - id: billing_clerk
+    field: office
+    title: {en: "Billing clerk", hi: "बिलिंग क्लर्क"}
+    min_qualification: class12
+    english_min: low
+    device_min: phone
+    required_skills: [excel_basic]
+    nice_skills: [spoken_english]
+  - id: electrician
+    field: trades
+    title: {en: "Electrician", hi: "इलेक्ट्रीशियन"}
+    min_qualification: other
+    english_min: low
+    device_min: phone
+    required_skills: [electrical_wiring]
+  - id: solar_technician
+    field: trades
+    title: {en: "Solar technician", hi: "सोलर टेक्नीशियन"}
+    min_qualification: other
+    english_min: low
+    device_min: phone
+    required_skills: [electrical_wiring, solar_install]

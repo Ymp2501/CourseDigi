@@ -75,6 +75,13 @@ class TsTypes:
             if any(not e for e in errs_per_alt):
                 return []
             return [f"{path}: {value!r} does not match {t}"]
+        m = re.match(r"^Array<(.+)>$", t, flags=re.S)
+        if m:
+            t = m.group(1).strip() + "[]" if not _split_top(m.group(1), "|")[1:] else f"({m.group(1)})[]"
+        if t.startswith("(") and t.endswith(")[]"):
+            if not isinstance(value, list):
+                return [f"{path}: expected array ({t})"]
+            return [e for i, v in enumerate(value) for e in self.check(v, t[1:-3], f"{path}[{i}]")]
         if t.endswith("[]"):
             if not isinstance(value, list):
                 return [f"{path}: expected array ({t})"]

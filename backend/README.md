@@ -10,7 +10,7 @@ scraper/exports/courses.jsonl, skill_demand.csv, role_demand.csv              (s
       MySQL 8 ──► in-memory Snapshot (reloaded when data_loads changes) ──► rule-based recommender
         ▼
 FastAPI: GET /config/skills · GET /cities?q= · GET /cities/{id} · GET /roles · POST /roadmap/preview · GET /fields ·
-GET /fields/{id}/courses · GET /jobs · GET /jobs/cities · GET /health
+GET /fields/{id}/courses · GET /jobs · GET /jobs/cities · GET /skills/catalog · POST /skill-roadmap/preview · GET /health
 ```
 
 The JSON shapes are exactly those in `web/src/api/types.ts` (camelCase, bilingual `{hi, en}`); formats of
@@ -62,9 +62,10 @@ keep `server_default=sa.func.now()` (not `text('now()')`) so it also runs on SQL
 
 | Table | Contents |
 |---|---|
-| `fields`, `skills`, `skill_prerequisites` | skill taxonomy (skills.yaml); `skills.onboarding` feeds `/config/skills` |
+| `fields`, `skills`, `skill_prerequisites` | skill taxonomy (skills.yaml); `skills.onboarding` feeds `/config/skills`; `skills.group_id` + `skills.can_do` (migration `0010`) |
+| `skill_groups` | skills.yaml `skill_groups` (migration `0010`), headings of `/skills/catalog` |
 | `roles`, `role_skills` (required/nice), `role_keywords` | roles.yaml |
-| `courses`, `course_skills`, `course_prerequisites`, `course_fields` | every CONTRACT §3 field (+ `mode`); bilingual text as `*_en`/`*_hi`; `url_normalized` + `url_hash`; `origin` (source file); `is_complete` (= recommendable); `active` |
+| `courses`, `course_skills`, `course_prerequisites`, `course_fields` | every CONTRACT §3 field (+ `mode`, `skill_depth` JSON, migration `0010`); bilingual text as `*_en`/`*_hi`; `url_normalized` + `url_hash`; `origin` (source file); `is_complete` (= recommendable); `active` |
 | `cities` | cities.json (`aliases` JSON) |
 | `skill_demand`, `role_demand` | scraper exports (one row per city+role(+skill), latest window) |
 | `role_coverage` | which roles were searched in each city (`sampled`, `postings_found`; migration `0005`). Absent file = every role in a city with data counts as searched |
@@ -164,6 +165,16 @@ for the role in the learner's city; if 0 and `relocation` is `state`/`india`, th
 `india`, anywhere), `recentJobs` (≤ 3 listable postings from that same area) and `searchLinks` (learner's city).
 The search phrase is the role's `search_phrase` in roles.yaml, else its English title without brackets and
 before " / " (a field: its English name before "(", "," or " / ").
+
+### Learn a skill (back-end addition)
+
+One skill, an ordered course path from the learner's level to a chosen depth. Algorithm: `recommender/skill_path.py`
+and [RECOMMENDER.md](RECOMMENDER.md) "Learn a skill". Answers only — no personal data.
+
+| Endpoint | Response (camelCase) |
+|---|---|
+| `GET /skills/catalog` | `{groups: [{id, title: Bilingual, skills: [{id, label: Bilingual, courseCount, freeCount, hindiCount}]}]}` — only skills with ≥ 1 recommendable course; skills by `courseCount` ↓; groups in skills.yaml `skill_groups` order, empty groups left out; skills without a (known) `group` under `{id: "other", title: "Other skills" / "अन्य स्किल"}` (last) |
+| `POST /skill-roadmap/preview` `{skillId, answers: {level: none\|some\|confident, goal: basics\|confident\|certificate, device: phone\|shared_computer\|own_computer, language?: hi\|en\|any (any), hours?: lt5\|5to10\|10to20\|20plus (5to10), budget?: 0\|1000\|5000\|more (0)}}` | `{kind: "skill", skill: {id, label, group: {id, title}}, steps: [RoadmapStep & {depth: basic\|intermediate\|advanced}], totalWeeks, totalCostInr, weeklyHours, notes: Bilingual[], canDo: Bilingual[], prereqsAdded: Bilingual[], usedInRoles: [{roleId, title}], goalReached: boolean}`. Unknown skill or one without a recommendable course → 404 `not_found`; bad answers → 422 `validation` |
 
 Interactive docs: `http://localhost:8000/docs`. Errors are always `{"code": ApiErrorCode, "message"}`:
 `validation` (422: bad/missing answers, unknown `cityId`), `not_found` (404), `server` (500/503). Every other

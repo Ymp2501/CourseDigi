@@ -13,6 +13,9 @@ bad values are dropped with a warning (cost_detail.parse_lenient).
 `is_complete` (= recommendable) is computed here: non-null cost_inr, total_hours,
 languages, device and at least one known skill.
 
+`skill_depth` ({skill_id: basic|intermediate|advanced}, optional) is kept for skills the course teaches;
+other entries and unknown depths are dropped with a warning. Missing depths are inferred by the recommender.
+
 Admin edits stored in `course_overrides` are re-applied at the end of every load (loader/overrides.py).
 """
 from __future__ import annotations
@@ -51,6 +54,7 @@ LANGS = {"en", "hi"}
 DEVICES = {"phone", "computer"}
 RECOGNITION = {"government", "industry", "university", "completion"}
 MODES = {"online", "in_person", "blended"}
+DEPTHS = ("basic", "intermediate", "advanced")
 COURSE_ID_MAX = 191
 
 
@@ -125,6 +129,16 @@ def parse_course(raw: Any, default_source: str) -> ParsedCourse:
     cost_inr = opt_int(raw.get("cost_inr"), "cost_inr")
     cost_detail, cost_warnings = parse_cost_detail(raw, cost_inr)
     warnings += cost_warnings
+    skill_depth: dict[str, str] = {}
+    sd = raw.get("skill_depth")
+    if isinstance(sd, dict):
+        for k, v in sd.items():
+            if isinstance(k, str) and v in DEPTHS:
+                skill_depth[k] = v
+            else:
+                warnings.append(f"skill_depth {k!r}: {v!r} dropped (must be basic|intermediate|advanced)")
+    elif sd is not None:
+        warnings.append("skill_depth must be a mapping {skill_id: depth}; ignored")
 
     row = dict(
         id=cid,
@@ -146,6 +160,7 @@ def parse_course(raw: Any, default_source: str) -> ParsedCourse:
         free_alternative_id=None,  # set after reference validation
         why_paid_en=wp_en, why_paid_hi=wp_hi,
         level=level,
+        skill_depth=skill_depth or None,
         description=(str(raw["description"]) if raw.get("description") else None),
         skills_confidence=opt_float(conf, "skills_confidence") if not isinstance(conf, (list, dict)) else None,
         source=str(raw.get("source") or default_source)[:64],
@@ -260,6 +275,11 @@ def load_courses(session: Session, curated: Path | Sequence[Path], scraped_path:
         pc.skills = _keep_known(pc.skills, known_skills, rep, pc.where, "skill")
         pc.fields = _keep_known(pc.fields, known_fields, rep, pc.where, "field")
         r = pc.row
+        if r["skill_depth"]:
+            extra = [k for k in r["skill_depth"] if k not in pc.skills]
+            if extra:
+                rep.warn(f"{pc.where}: skill_depth for skills the course doesn't teach {extra} dropped")
+            r["skill_depth"] = {k: v for k, v in r["skill_depth"].items() if k in pc.skills} or None
         r["is_complete"] = bool(
             r["cost_inr"] is not None and r["total_hours"] is not None and r["languages"] and r["device"] and pc.skills
         )

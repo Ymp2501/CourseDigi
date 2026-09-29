@@ -414,6 +414,7 @@ def contract_record(rec: dict[str, Any]) -> dict[str, Any]:
         "free_alternative_id": rec.get("free_alternative_id"),
         "why_paid": _bi(rec.get("why_paid_en"), rec.get("why_paid_hi")),
         "level": rec.get("level") or 1,
+        **({"skill_depth": dict(rec["skill_depth"])} if rec.get("skill_depth") else {}),
         "source": rec.get("source") or "curated",
         "source_url": rec.get("source_url") or rec.get("url"),
         "verified": bool(rec.get("verified")),

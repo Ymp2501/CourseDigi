@@ -16,6 +16,7 @@ from ..db import make_engine, make_sessionmaker
 from ..recommender import RecConfig, Snapshot, SnapshotCache, recommend, search_cities
 from ..recommender import catalog
 from ..recommender.engine import Answers
+from ..recommender.skill_path import SkillAnswers, SkillNotFound, skill_roadmap, skills_catalog
 from ..recommender.snapshot import Bi, CityDef, snapshot_stats
 from . import schemas as S
 from .errors import ApiError, install_error_handlers
@@ -127,6 +128,20 @@ def create_app(
     def roadmap_preview(request: Request, body: S.RoadmapPreviewIn) -> dict[str, Any]:
         answers = Answers.from_web(body.answers.model_dump(by_alias=True, exclude_none=True))
         return recommend(snap(request), answers, body.role_id, cfg, today=request.app.state.today())
+
+    # ---- "learn a skill" mode (recommender/skill_path.py)
+
+    @app.get("/skills/catalog", response_model=S.SkillsCatalog, tags=["skills"], **RESPONSE_OPTS)
+    def skills_catalog_route(request: Request) -> dict[str, Any]:
+        return skills_catalog(snap(request))
+
+    @app.post("/skill-roadmap/preview", response_model=S.SkillRoadmap, tags=["skills"], **RESPONSE_OPTS)
+    def skill_roadmap_preview(request: Request, body: S.SkillRoadmapPreviewIn) -> dict[str, Any]:
+        answers = SkillAnswers.from_web(body.answers.model_dump(by_alias=True))
+        try:
+            return skill_roadmap(snap(request), body.skill_id, answers, cfg)
+        except SkillNotFound:
+            raise ApiError(404, "not_found", f"unknown skill {body.skill_id!r}") from None
 
     # ---- courses by field (fields = roles.yaml `fields`; see recommender/catalog.py)
 

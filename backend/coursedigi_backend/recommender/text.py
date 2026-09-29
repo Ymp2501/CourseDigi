@@ -338,3 +338,117 @@ def why_paid_topup(cost: int, recognition: str | None) -> Bi:
         f"Costs ₹{rupees(cost)}; it adds a {r.en} certificate and deeper practice for this job, and fits your budget.",
         f"इसकी फ़ीस ₹{rupees(cost)} है; इससे {r.hi} सर्टिफ़िकेट और इस नौकरी की गहरी प्रैक्टिस मिलती है, और यह आपके बजट में है।",
     )
+
+
+# ---- "learn a skill" mode (recommender/skill_path.py)
+
+DEPTH = {
+    "basic": Bi("basic", "शुरुआती"),
+    "intermediate": Bi("intermediate", "बीच का (इंटरमीडिएट)"),
+    "advanced": Bi("advanced", "एडवांस"),
+}
+
+
+def _a(word: str) -> str:
+    return ("an " if word[:1].lower() in "aeiou" else "a ") + word
+
+
+def skill_note_knows_basics(skill: Bi, start: str) -> Bi:
+    d = DEPTH[start]
+    return Bi(
+        f"You already know some {skill.en}, so the path skips the basics and starts at the {d.en} level.",
+        f"आपको {skill.hi} पहले से कुछ आता है, इसलिए रास्ता शुरुआती हिस्सा छोड़कर {d.hi} स्तर से शुरू होता है।",
+    )
+
+
+def skill_note_already_there(skill: Bi, start: str) -> Bi:
+    d = DEPTH[start]
+    return Bi(
+        f"You already know more {skill.en} than the goal you chose, so we suggest {_a(d.en)} course to go further.",
+        f"आपको {skill.hi} आपके चुने लक्ष्य से ज़्यादा आता है, इसलिए आगे बढ़ने के लिए एक {d.hi} कोर्स सुझाया है।",
+    )
+
+
+def skill_note_no_depth(skill: Bi, depth: str, constraints: bool) -> Bi:
+    d = DEPTH[depth]
+    if constraints:
+        return Bi(
+            f"We couldn't find {_a(d.en)} course for {skill.en} that fits your device, hours and budget yet.",
+            f"{skill.hi} का {d.hi} कोर्स आपके फ़ोन/कंप्यूटर, समय और बजट के हिसाब से अभी नहीं मिला।",
+        )
+    return Bi(
+        f"We don't have {_a(d.en)} course for {skill.en} yet.",
+        f"{skill.hi} का {d.hi} कोर्स अभी हमारे पास नहीं है।",
+    )
+
+
+def skill_note_budget(skill: Bi, depth: str, cost: int) -> Bi:
+    d = DEPTH[depth]
+    return Bi(
+        f"There is {_a(d.en)} {skill.en} course for ₹{rupees(cost)}, but it is above your budget.",
+        f"{skill.hi} का {d.hi} कोर्स ₹{rupees(cost)} का है, जो आपके बजट से ज़्यादा है।",
+    )
+
+
+def skill_note_device(skill: Bi) -> Bi:
+    return Bi(
+        f"Some {skill.en} courses need a computer. We picked only ones you can do on a phone - with a computer you would have more choice.",
+        f"{skill.hi} के कुछ कोर्स के लिए कंप्यूटर चाहिए। हमने सिर्फ़ फ़ोन पर होने वाले कोर्स चुने हैं - कंप्यूटर हो तो ज़्यादा विकल्प मिलेंगे।",
+    )
+
+
+def skill_note_language(titles: Bi, lang: str) -> Bi:
+    if lang == "hi":
+        return Bi(
+            f"We couldn't find a Hindi course at every level, so {titles.en} is in English.",
+            f"हर स्तर के लिए हिन्दी कोर्स नहीं मिला, इसलिए {titles.hi} अंग्रेज़ी में है।",
+        )
+    return Bi(
+        f"We couldn't find an English course at every level, so {titles.en} is in Hindi.",
+        f"हर स्तर के लिए अंग्रेज़ी कोर्स नहीं मिला, इसलिए {titles.hi} हिन्दी में है।",
+    )
+
+
+def skill_note_no_certificate(skill: Bi) -> Bi:
+    return Bi(
+        f"We couldn't find a course with a certificate for {skill.en} that fits your answers, so this path ends without one.",
+        f"{skill.hi} का सर्टिफ़िकेट वाला कोर्स आपके जवाबों के हिसाब से नहीं मिला, इसलिए इस रास्ते के अंत में सर्टिफ़िकेट नहीं है।",
+    )
+
+
+def skill_note_certificate(course: Bi) -> Bi:
+    return Bi(
+        f"You get a certificate at the end of \"{course.en}\".",
+        f"\"{course.hi}\" पूरा करने पर सर्टिफ़िकेट मिलता है।",
+    )
+
+
+def skill_note_prereqs(skill: Bi, prereqs: Bi, n: int = 1) -> Bi:
+    what = "a basic course for it" if n == 1 else "a basic course for each"
+    return Bi(
+        f"Before {skill.en} you need {prereqs.en}, so we added {what} first.",
+        f"{skill.hi} से पहले {prereqs.hi} आना चाहिए, इसलिए पहले उसका एक शुरुआती कोर्स जोड़ा है।",
+    )
+
+
+def skill_note_prereq_missing(prereqs: Bi) -> Bi:
+    return Bi(
+        f"It helps to know {prereqs.en} first; we couldn't find a course for it that fits your answers.",
+        f"पहले {prereqs.hi} आना अच्छा रहेगा; उसका कोई कोर्स आपके जवाबों के हिसाब से नहीं मिला।",
+    )
+
+
+def why_paid_skill_level(cost: int, skill: Bi, depth: str) -> Bi:
+    d = DEPTH[depth]
+    return Bi(
+        f"No free {d.en} course for {skill.en} fits your device, so this ₹{rupees(cost)} course is the best option within your budget.",
+        f"{skill.hi} का कोई मुफ़्त {d.hi} कोर्स आपके फ़ोन/कंप्यूटर के हिसाब से नहीं मिला, इसलिए ₹{rupees(cost)} वाला यह कोर्स आपके बजट में सबसे अच्छा विकल्प है।",
+    )
+
+
+def why_paid_skill_certificate(cost: int, recognition: str | None) -> Bi:
+    r = RECOGNITION.get(recognition or "completion", RECOGNITION["completion"])
+    return Bi(
+        f"Costs ₹{rupees(cost)}; you wanted a certificate and no free course with one fits your answers. It gives a {r.en} certificate.",
+        f"इसकी फ़ीस ₹{rupees(cost)} है; आपको सर्टिफ़िकेट चाहिए था और सर्टिफ़िकेट वाला कोई मुफ़्त कोर्स आपके जवाबों के हिसाब से नहीं मिला। इससे {r.hi} सर्टिफ़िकेट मिलता है।",
+    )

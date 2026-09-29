@@ -1,0 +1,77 @@
+# "Learn a skill" fixture: skill_groups, group, can_do (see test_skill_path.py)
+version: 7
+skill_groups:
+  - id: computer
+    title: {en: "Computer & office", hi: "कंप्यूटर और ऑफ़िस"}
+  - id: language
+    title: {en: "Language", hi: "भाषा"}
+  - id: trade
+    title: {en: "Trades", hi: "तकनीकी काम"}
+  - id: money
+    title: {en: "Money", hi: "पैसा"}          # only skills without courses -> omitted from the catalogue
+  - id: life
+    title: {en: "Life skills", hi: "जीवन कौशल"}
+  - id: Bad Group
+    title: {en: "Bad", hi: "गलत"}             # invalid id -> skipped
+skills:
+  - id: smartphone_use
+    name: {en: "Using a smartphone", hi: "स्मार्टफ़ोन चलाना"}
+    category: foundation
+    group: computer
+  - id: computer_basics
+    name: {en: "Computer basics", hi: "कंप्यूटर की बुनियादी जानकारी"}
+    category: foundation
+    prerequisites: [smartphone_use]
+    group: computer
+    can_do:
+      - {en: "Open and save files", hi: "फ़ाइल खोलना और सेव करना"}
+  - id: excel_basic
+    name: {en: "Excel", hi: "एक्सेल"}
+    category: digital
+    prerequisites: [computer_basics]
+    group: computer
+    can_do:
+      - {en: "Make a simple sheet with totals", hi: "जोड़ वाली आसान शीट बनाना"}
+      - {en: "Use SUM and filters", hi: "SUM और फ़िल्टर लगाना"}
+      - 42                                    # bad item -> dropped with a warning
+  - id: excel_pivot
+    name: {en: "Pivot tables", hi: "पिवट टेबल"}
+    category: digital
+    level: 2
+    prerequisites: [excel_basic]
+    group: computer
+  - id: empty_skill
+    name: {en: "No courses yet", hi: "अभी कोई कोर्स नहीं"}
+    category: digital
+    group: computer
+  - id: spoken_english
+    name: {en: "Spoken English", hi: "बोलचाल की अंग्रेज़ी"}
+    category: language
+    group: language
+    can_do:
+      - {en: "Introduce yourself in English", hi: "अंग्रेज़ी में अपना परिचय देना"}
+  - id: electrical_wiring
+    name: {en: "Electrical wiring", hi: "बिजली की वायरिंग"}
+    category: trade
+    group: trade
+  - id: solar_install
+    name: {en: "Solar panel installation", hi: "सोलर पैनल लगाना"}
+    category: trade
+    level: 2
+    prerequisites: [electrical_wiring]
+    group: trade
+  - id: savings
+    name: {en: "Saving money", hi: "पैसे बचाना"}
+    category: soft
+    group: money
+  - id: first_aid
+    name: {en: "First aid", hi: "प्राथमिक चिकित्सा"}
+    category: soft
+    group: life
+  - id: cooking
+    name: {en: "Cooking", hi: "खाना बनाना"}
+    category: soft                             # no group -> "other"
+  - id: gardening
+    name: {en: "Gardening", hi: "बागवानी"}
+    category: soft
+    group: garden                              # unknown group -> warning, "other"

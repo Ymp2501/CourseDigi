@@ -60,6 +60,19 @@ class Field(Base):
     active: Mapped[bool] = mapped_column(Boolean, default=True)
 
 
+class SkillGroup(Base):
+    """skills.yaml `skill_groups` (migration 0010): headings for the "learn a skill" catalogue, in file order."""
+
+    __tablename__ = "skill_groups"
+    __table_args__ = _args()
+
+    id: Mapped[str] = mapped_column(ID, primary_key=True)
+    title_en: Mapped[str] = mapped_column(NAME)
+    title_hi: Mapped[str] = mapped_column(NAME)
+    sort_order: Mapped[int] = mapped_column(Integer, default=0)
+    active: Mapped[bool] = mapped_column(Boolean, default=True)
+
+
 class Skill(Base):
     __tablename__ = "skills"
     __table_args__ = _args(Index("ix_skills_onboarding", "onboarding", "sort_order"))
@@ -78,6 +91,10 @@ class Skill(Base):
     sort_order: Mapped[int] = mapped_column(Integer, default=0)
     keywords: Mapped[Optional[dict[str, Any]]] = mapped_column(JSON, nullable=True)
     active: Mapped[bool] = mapped_column(Boolean, default=True)
+    # "learn a skill" mode (migration 0010): skill_groups id (NULL / unknown = "other") and
+    # "after this you can ..." lines [{en, hi}, ...] (NULL = none)
+    group_id: Mapped[Optional[str]] = mapped_column(ID, nullable=True)
+    can_do: Mapped[Optional[list[Any]]] = mapped_column(JSON, nullable=True)
 
 
 class SkillPrerequisite(Base):
@@ -185,6 +202,9 @@ class Course(Base):
     why_paid_en: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
     why_paid_hi: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
     level: Mapped[int] = mapped_column(Integer, default=1)
+    # how deep the course teaches each of its skills: {skill_id: basic|intermediate|advanced} (migration 0010).
+    # NULL / missing skill = inferred from level + total_hours (recommender/snapshot.py infer_depth)
+    skill_depth: Mapped[Optional[dict[str, Any]]] = mapped_column(JSON, nullable=True)
     description: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
     skills_confidence: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
     # provenance
