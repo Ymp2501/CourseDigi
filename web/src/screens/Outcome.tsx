@@ -88,7 +88,7 @@ function OutcomeView() {
     <>
     <PageHero narrow eyebrow={t('outcome.eyebrow')} title={t('outcome.title')} lead={t('outcome.lead')} />
     <section className="shell narrow page">
-      <form noValidate onSubmit={submit} className="stack">
+      <form noValidate onSubmit={submit} className="stack panel">
         <ChoiceGroup legend={<span className="h3">{t('outcome.interview')}</span>} type="radio" name="interview" className="choices--segmented" value={interview} onChange={(v) => setInterview(v as YesNo)} options={yesNo} error={errors.interview} />
         <ChoiceGroup legend={<span className="h3">{t('outcome.job')}</span>} type="radio" name="job" className="choices--segmented" value={job} onChange={(v) => setJob(v as YesNo)} options={yesNo} error={errors.job} />
         {job === 'yes' && (

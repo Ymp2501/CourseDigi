@@ -122,7 +122,7 @@ function QuestionScreen({ qid }: { qid: string }) {
           <span style={{ width: `${((idx + 1) / visible.length) * 100}%` }} />
         </div>
       </div>
-      <form noValidate onSubmit={submit} className="stack question">
+      <form noValidate onSubmit={submit} className="stack question panel">
         <QuestionInput q={q} answers={live} help={t(`q.${q.id}.help${sfx}`)} title={title} value={value} error={error} onChange={(v) => { setValue(v); setError(undefined); }} />
         {saveError && <div role="alert"><FieldError>{saveError}</FieldError></div>}
         <Pill type="submit" arrow block disabled={busy} aria-busy={busy || undefined}>

@@ -1,4 +1,4 @@
-// Template motion, kept small: word-by-word headline reveal, a count-up number and the band's kinetic words.
+// Template motion, kept small: word-by-word headline reveal and a count-up number.
 // All show their final state without JS animation (see lib/scrub.ts, useReveal) and under reduced motion.
 import { useEffect, useRef, type CSSProperties } from 'react';
 import { reducedMotion } from '../lib/useReveal';
@@ -54,22 +54,5 @@ export function CountUp({ value, shown, format }: { value: number; shown: boolea
       <span ref={ref} aria-hidden="true">{format(value)}</span>
       <span className="visually-hidden">{format(value)}</span>
     </>
-  );
-}
-
-/**
- * Kinetic word for the journey band: letters rise out of a mask as the parent's --w goes 0 → 1 (CSS does the
- * per-letter stagger and easing). `whole` keeps the word in one piece (Devanagari: splitting would break
- * conjuncts and matras) and wipes it in with clip-path instead. Decorative: put it inside aria-hidden.
- */
-export function SplitWord({ text, whole }: { text: string; whole?: boolean }) {
-  const parts = whole ? [text] : Array.from(text);
-  const vars = { '--g': whole ? 0 : 0.5 / Math.max(1, parts.length - 1), '--m': whole ? 1 : 2 } as CSSProperties;
-  return (
-    <span className={whole ? 'kw kw--w' : 'kw'} style={vars}>
-      {parts.map((c, k) => (
-        <span key={k} className="kw__c" style={{ '--k': k } as CSSProperties}>{c}</span>
-      ))}
-    </span>
   );
 }

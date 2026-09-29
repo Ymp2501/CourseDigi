@@ -52,7 +52,7 @@ export default function BirthYear() {
       <Eyebrow>{t('start.step', { n: 1, total: 2 })}</Eyebrow>
       <PageTitle>{t('start.year.title')}</PageTitle>
       <p className="lead">{t('start.year.lead')}</p>
-      <form noValidate onSubmit={submit} className="stack">
+      <form noValidate onSubmit={submit} className="stack panel">
         <TextField
           ref={input}
           label={t('start.year.label')}

@@ -3,6 +3,51 @@
 The visual language (tokens, pills, eyebrow, rows, rounded cards, stats panel, footer watermark, the
 four-pill band, header + full-screen menu) comes from Lumora. These are the places we changed it, and why.
 
+## Theme v4 — "Dark with light cards" + night-city journey (owner's choice; supersedes v3 where they differ)
+
+- **Dark everywhere.** Every page is midnight/navy: `--bg` `#0b1026` with a still grain (`--grain-s`, ≤10% white
+  per speck) and soft blue/cyan glows down `main` (a 90rem tile); landing bands alternate `#0b1026` / `#0e1533`
+  (`.zone`, `.zone--alt`) with their own glow; header, heroes, menu, stats panel and footer stay `#070b1a`.
+  No large white page areas remain.
+- **Light cards.** Content that is read at length stays light: cards, course/job cards, roadmap steps, how-it-works
+  cards, notes, banners, the safety note, job counts, the job filters, and the forms (onboarding question, year of
+  birth, outcome are `.panel`s). Controls (`.choice`, `.role-card`, `.toggle`, `.input`) are white wherever they sit.
+  Cards float on the dark with a blue-tinted shadow and a faint blue edge (`--shadow`).
+- **One token system, contextual.** `:root` is the dark context (text `#e6ecff`, muted `#b4c0e6`, links `#8fb4ff`,
+  translucent surfaces, cyan focus with a midnight gap, errors `#ffa198`). The light classes above re-token to the
+  light context (ink `#0b1220`, muted `#465170`, links `#1d4ed8`, `#eef3ff` surfaces, deep-blue focus with a white
+  gap). Controls take the light text tokens but keep the focus colour of where they sit, because their ring is
+  drawn outside them. `.dark` re-tokens back to dark (the CTA card, stats panel). A course/job card's own
+  focus ring (the stretched link) is cyan, since it is drawn on the dark band (deep blue inside roadmap job blocks).
+- **Contrast** (WCAG AA, computed; worst case = brightest glow + a 10% white grain speck under the text):
+  `#e6ecff` ≥9.7:1, muted `#b4c0e6` ≥6.3:1 (10.8:1 on `#070b1a`), links `#8fb4ff` ≥5.5:1, errors `#ffa198` ≥5.9:1,
+  cyan focus ≥6.3:1. Light cards: ink ≥15.7:1, muted ≥6.6:1, links ≥5.6:1, `#b3261e` ≥5.5:1, chips 5.8–8.7:1.
+  Scene captions sit on a 90%-midnight strip: white ≥15.5:1, inactive muted ≥8.6:1 even with a white card behind.
+- **Journey band replaced** by the night-city scene (`components/CityScene.tsx`, CSS "City scene"): a pinned
+  (250vh desktop / 200vh phones) 2.5D drive. Night sky (stars, crescent moon, horizon glow), two parallax skyline
+  layers generated from a seeded PRNG (inline SVG: a dome with minarets, a water tank, windows in three groups that
+  flicker on as you go), an elevated metro with a moving train, near buildings flanking the road, and real CSS 3D:
+  `perspective` = one stage height, objects placed with `translate3d(x, ground, −depth)`. The road is a static SVG
+  drawn with the same projection so the gates, lamps, marigold dashes and signposts always sit on it. Three moments:
+  (1) Questions gate — three light question cards float up and tick one by one, then drift away before you drive
+  through; (2) Roadmap gate — four course cards (Free · Hindi · N weeks) turn from edge-on to face the road like
+  signposts, a cyan→marigold progress bar fills; (3) the road ends at a lit office — its shop window turns marigold,
+  "Hired! / नौकरी मिली!" pops with a spark burst. Fine pointers get a slight camera parallax (layers by depth, the
+  road skews about the horizon); touch gets none.
+  - *Why dashes stand upright:* flat (`rotateX(90deg)`) dashes crossed other 3D planes and made Chrome drop paint
+    of nearby layers; upright dashes squashed with `scaleY` to their foreshortened length look the same.
+  - *Performance:* one rAF loop, only while the section is on screen and only while the camera/pointer is still
+    easing; geometry measured on resize; transform/opacity (plus a few scrubbed custom properties) written only
+    when changed; `will-change` only while live; train/star/window flicker animations paused off screen.
+    375px, DPR 2, 4× CPU throttle, touch-scroll gestures through the scene and back: mean frame 16.7ms, p95 16.7ms.
+  - *Accessibility:* the picture is `aria-hidden`; a visually hidden sentence tells the story and the three
+    captions are real text (all three always in the DOM; the current one is highlighted — on phones only the
+    current one is shown in a single slot). Hindi text is never split.
+  - *Reduced motion / no IntersectionObserver:* no pinning; one still picture looking down the road through both
+    gates to the office (the office is drawn nearer than its true depth so the "Hired" moment reads), every moment
+    finished, and the three captions listed under the picture.
+- `lib/scrub.ts` now caches `scrollHeight` (reading it every frame forced a style/layout flush).
+
 ## Theme v3 — "Midnight & marigold" (owner's choice; supersedes the light scheme below)
 
 The owner picked a mix of "midnight + electric blue" and "indigo night + marigold". Where the numbered items
@@ -37,7 +82,7 @@ below talk about the light-only scheme, orange accent, `LineReveal` or the light
 - **(c) Grain + light rays** on every dark band: an inline-SVG `feTurbulence` tile jittered in 8 steps/s and
   a faint `repeating-conic-gradient` fan swaying ±7° over 38s — both CSS only, a still picture under
   reduced motion.
-- **Journey band** unchanged in behaviour: Questions (white/blue-tint), Roadmap liquid in electric blue
+- **Journey band** *(removed in v4, replaced by the night-city scene)*: Questions (white/blue-tint), Roadmap liquid in electric blue
   (`#2b5ff0 → #1a3fc4`, white text ≥5.3:1), midnight arrow with a cyan charge glow and speed lines, Job
   flipping to a marigold face (ink text ≥8.7:1) with marigold/cyan/blue sparks; comet and path in blue/cyan.
 - **Contrast** (WCAG AA, computed): body text 17.6:1 on page; muted `#465170` ≥7.0:1 on page/white/surface;

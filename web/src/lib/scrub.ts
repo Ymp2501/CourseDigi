@@ -36,12 +36,12 @@ export function useScrub() {
     const root = document.getElementById('root');
     if (!root) return;
     const items = new Map<HTMLElement, Item>();
-    let raf = 0, t0 = 0, geo = true, vh = innerHeight;
+    let raf = 0, t0 = 0, geo = true, vh = innerHeight, docH = 0;
 
     const scan = () => {
       for (const it of items.values()) if (!it.el.isConnected) items.delete(it.el);
       root.querySelectorAll<HTMLElement>(SEL).forEach((el) => {
-        if (items.has(el) || el.closest('.menu, .jscene, [data-rv-off]')) return;
+        if (items.has(el) || el.closest('.menu, .city, [data-rv-off]')) return;
         const px = el.hasAttribute('data-px');
         const rv = !px || el.hasAttribute('data-rv');
         items.set(el, { el, top: 0, h: 0, cur: 0, px, rv, done: false });
@@ -54,6 +54,7 @@ export function useScrub() {
     };
     const measure = () => {
       vh = innerHeight;
+      docH = document.documentElement.scrollHeight; // cached: reading it per frame would force a style/layout flush
       const rows = new Map<number, number>();
       for (const it of items.values()) {
         it.top = absTop(it.el);
@@ -76,7 +77,7 @@ export function useScrub() {
         measure();
       }
       const y = scrollY;
-      const end = y + vh >= document.documentElement.scrollHeight - 2; // bottom of the page: show everything
+      const end = y + vh >= docH - 2; // bottom of the page: show everything
       const k = 1 - Math.exp(-dt * 9);
       let moving = false;
       for (const it of items.values()) {

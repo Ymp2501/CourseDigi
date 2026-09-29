@@ -8,7 +8,7 @@ export function RoadmapCta() {
   const { t } = useI18n();
   const { status } = useSession();
   return (
-    <section className="cta-card" aria-labelledby="cta-title">
+    <section className="cta-card dark" aria-labelledby="cta-title">
       <Spark className="cta-card__spark" aria-hidden="true" />
       <h2 id="cta-title" className="cta-card__title">{t('cta.title')}</h2>
       <p>{t('cta.body')}</p>
