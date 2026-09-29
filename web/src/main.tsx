@@ -6,9 +6,11 @@ import { SessionProvider } from './store/session';
 import { FlashProvider } from './store/flash';
 import { isMockApi } from './api';
 import { applyDebugFlags } from './api/mock/debug';
+import { startPointerGlow } from './lib/pointerGlow';
 import './styles/global.css';
 
 if (isMockApi) applyDebugFlags();
+startPointerGlow();
 
 async function start() {
   let lang = initialLang();

@@ -164,6 +164,15 @@ h1:focus, h2:focus, h3:focus { outline: none; box-shadow: none !important; } /* 
 /* the same star field as the inner pages, above each band's own background and below its content */
 .zone { isolation: isolate; }
 .zone::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: var(--stars); background-size: 320px 240px; }
+
+/* Cursor glow (lib/pointerGlow.ts): a soft light that follows the mouse over the whole site. It is painted on the
+   page background and on each landing band (fixed to the viewport, so --gx/--gy are screen coordinates), i.e.
+   underneath every card: card text is never covered. Mouse/trackpad only; off under reduced motion. */
+:root { --glow: radial-gradient(circle 18rem at var(--gx, -40rem) var(--gy, -40rem), rgba(47, 107, 255, 0.24), rgba(34, 211, 238, 0.08) 45%, transparent 72%); }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  html[data-glow] body { background: var(--glow) fixed, radial-gradient(ellipse 85% 24rem at 50% 100%, rgba(47, 107, 255, 0.42), rgba(34, 211, 238, 0.12) 55%, transparent 78%), var(--grain-s), var(--bg); }
+  html[data-glow] .zone::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: var(--glow) fixed; }
+}
 .section { margin-top: 2.5rem; }
 .stack { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 1.5rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin: 1rem 0; }
