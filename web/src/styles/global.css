@@ -109,7 +109,7 @@ html { font-size: 100%; -webkit-text-size-adjust: 100%; } /* respect the user's 
 body {
   margin: 0;
   /* a still grain over the navy page (the bands and cards paint over it) */
-  background: radial-gradient(ellipse 70% 16rem at 50% 100%, rgba(47, 107, 255, 0.22), rgba(34, 211, 238, 0.05) 60%, transparent 75%), var(--grain-s), var(--bg);
+  background: radial-gradient(ellipse 85% 24rem at 50% 100%, rgba(47, 107, 255, 0.42), rgba(34, 211, 238, 0.12) 55%, transparent 78%), var(--grain-s), var(--bg);
   min-height: 100vh;
   color: var(--fg);
   font-family: var(--font);
@@ -161,6 +161,9 @@ h1:focus, h2:focus, h3:focus { outline: none; box-shadow: none !important; } /* 
 .zone { position: relative; padding-block: 4rem; background: radial-gradient(48rem 30rem at 88% 0%, rgba(47, 107, 255, 0.16), transparent 70%), var(--grain-s), var(--night-2); }
 .zone--alt { background: radial-gradient(44rem 28rem at 8% 100%, rgba(34, 211, 238, 0.08), transparent 70%), radial-gradient(40rem 26rem at 100% 10%, rgba(67, 56, 202, 0.2), transparent 70%), var(--grain-s), var(--night-3); }
 .zone > .section { margin-top: 0; }
+/* the same star field as the inner pages, above each band's own background and below its content */
+.zone { isolation: isolate; }
+.zone::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: var(--stars); background-size: 320px 240px; }
 .section { margin-top: 2.5rem; }
 .stack { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 1.5rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin: 1rem 0; }
@@ -346,7 +349,7 @@ html[data-hero] .banners .banner { margin-top: 0.5rem; }
 /* ---------- Page hero band (components/PageHero.tsx) ---------- */
 .phero { position: relative; isolation: isolate; overflow: hidden; padding: 1.25rem 0 2.5rem; border-radius: 0 0 var(--r-card) var(--r-card); background: var(--night); }
 /* curved, glowing lower edge (heroes, landing hero, header on pages without a hero): the night-city horizon */
-.phero, .lhero, html:not([data-hero]) .header { box-shadow: 0 1px 0 rgba(34, 211, 238, 0.35), 0 18px 40px -24px rgba(47, 107, 255, 0.85); }
+.phero, .lhero, html:not([data-hero]) .header { box-shadow: 0 1.5px 0 rgba(34, 211, 238, 0.7), 0 6px 22px -6px rgba(34, 211, 238, 0.45), 0 26px 54px -22px rgba(47, 107, 255, 1); }
 .phero__title { font-size: 2rem; line-height: 1.25; margin-bottom: 0.75rem; max-width: 22ch; }
 .phero__lead { max-width: 44rem; color: var(--fg); margin: 0; }
 .phero .back { color: var(--ink); }
@@ -821,14 +824,21 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
 
 /* ---------- Theme v5: night details, glass cards, the lit road ---------- */
 /* Faint stars over every page (one static tile); the horizon glow at the foot of the page is on body. */
-.main::after {
-  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background:
-    radial-gradient(1px 1px at 24px 36px, rgba(255, 255, 255, 0.35), transparent),
-    radial-gradient(1.5px 1.5px at 150px 90px, rgba(219, 231, 255, 0.3), transparent),
-    radial-gradient(1px 1px at 214px 22px, rgba(255, 255, 255, 0.3), transparent),
-    radial-gradient(1px 1px at 88px 150px, rgba(207, 224, 255, 0.25), transparent),
-    radial-gradient(1px 1px at 250px 170px, rgba(255, 255, 255, 0.28), transparent) 0 0 / 280px 200px;
+/* Stars over every page: one 320x240 tile (every layer repeats), placed on .main and on each landing band. */
+.main::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: var(--stars); background-size: 320px 240px; }
+:root {
+  --stars:
+    radial-gradient(1.5px 1.5px at 24px 36px, rgba(255, 255, 255, 0.75), transparent),
+    radial-gradient(2px 2px at 150px 90px, rgba(219, 231, 255, 0.65), transparent),
+    radial-gradient(1.5px 1.5px at 214px 22px, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(1.5px 1.5px at 88px 150px, rgba(207, 224, 255, 0.55), transparent),
+    radial-gradient(1.5px 1.5px at 262px 176px, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(2.5px 2.5px at 190px 130px, rgba(159, 220, 255, 0.6), transparent),
+    radial-gradient(1px 1px at 60px 100px, rgba(255, 255, 255, 0.55), transparent),
+    radial-gradient(1.5px 1.5px at 300px 60px, rgba(255, 255, 255, 0.5), transparent),
+    radial-gradient(1px 1px at 120px 210px, rgba(219, 231, 255, 0.55), transparent),
+    radial-gradient(2px 2px at 20px 200px, rgba(255, 232, 180, 0.5), transparent),
+    radial-gradient(1px 1px at 240px 110px, rgba(255, 255, 255, 0.5), transparent);
 }
 
 /* Glass cards: frosted light panels with a 1px blue → cyan edge (a masked ::before) and a blue-tinted shadow. */
