@@ -1,4 +1,4 @@
-// Landing "Night-city journey": a pinned, scroll-driven 2.5D scene (styles: "City scene").
+// Landing "Night-city journey": a self-playing 2.5D scene (styles: "City scene").
 // A night skyline in parallax layers, a glowing road running to the horizon and three lit gates the camera
 // drives through: Questions (cards float up and tick) → Roadmap (course cards fan out like signposts, a progress
 // bar fills) → Job (an office at the end of the road lights up, "Hired" pops with sparks).
@@ -10,11 +10,12 @@
 // road is a static SVG drawn with the same formula, so the two always line up.
 //   - Render: every object gets its resting position for a fixed camera (STILL) as CSS variables, which is the
 //     picture people see with reduced motion (no pinning, all three moments finished, all captions shown).
-//   - JS (useCity): the stage pins, scroll moves the camera 0 → END, one rAF loop runs only while the section is on
-//     screen and only while something is still moving; it writes transforms/opacity (and a few custom properties)
-//     straight to elements, only when a value changed. Fine pointers get a slight camera parallax.
+//   - JS (useCity): time moves the camera 0 → END over ~12 s, holds on "Hired", fades and starts again. One rAF
+//     loop runs only while the scene is on screen, the tab is visible and the user hasn't paused it (pause button,
+//     remembered for the session); it writes transforms/opacity (and a few custom properties) straight to
+//     elements, only when a value changed. Fine pointers get a slight camera parallax.
 // The whole picture is aria-hidden; captions are real text and a visually hidden sentence tells the story.
-import { useEffect, useRef, type CSSProperties, type RefObject } from 'react';
+import { useEffect, useRef, useState, type CSSProperties, type MutableRefObject, type RefObject } from 'react';
 import { useI18n } from '../i18n';
 import { reducedMotion } from '../lib/useReveal';
 
@@ -29,6 +30,7 @@ const dashK = (u: number) => (DASH_L / Math.max(0.05, 1 + u + DASH_L)).toFixed(4
 const SIGNS: Array<[number, number]> = [[1.4, -1], [1.6, 1], [1.8, -1], [2.0, 1]]; // [depth, side]
 const WEEKS = [3, 2, 4, 6];
 const CAPS = ['landing.city.s1', 'landing.city.s2', 'landing.city.s3'] as const;
+const PAUSE_KEY = 'cd.city.paused';
 
 const c01 = (x: number) => (x < 0 ? 0 : x > 1 ? 1 : x);
 const seg = (p: number, a: number, b: number) => c01((p - a) / (b - a));
@@ -139,13 +141,35 @@ const BURST = Array.from({ length: 12 }, (_, i) => {
 export function CityScene() {
   const { t, num } = useI18n();
   const ref = useRef<HTMLDivElement>(null);
-  useCity(ref);
+  const [paused, setPaused] = useState(() => {
+    try {
+      return sessionStorage.getItem(PAUSE_KEY) === '1';
+    } catch {
+      return false;
+    }
+  });
+  const pausedRef = useRef(paused);
+  pausedRef.current = paused;
+  useCity(ref, pausedRef);
+  useEffect(() => {
+    try {
+      sessionStorage.setItem(PAUSE_KEY, paused ? '1' : '0');
+    } catch {
+      /* storage blocked: the choice lasts until reload */
+    }
+    ref.current?.dispatchEvent(new Event('cs-kick'));
+  }, [paused]);
   const dashes = Array.from({ length: NDASH }, (_, i) => wrap(i * DASH - STILL, NDASH * DASH) - 0.35);
   const lamps = Array.from({ length: NLAMP }, (_, i) => wrap(i * LAMP + 0.35 - STILL, NLAMP * LAMP) - 0.35);
   return (
     <div ref={ref} className="city">
       <p className="visually-hidden">{t('landing.city.sr')}</p>
-      <div className="cs">
+      <div className="cs" data-paused={paused ? '' : undefined}>
+        <button type="button" className="cs__pause" aria-pressed={paused} aria-label={t(paused ? 'landing.city.play' : 'landing.city.pause')} onClick={() => setPaused((v) => !v)}>
+          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+            {paused ? <path d="M4 2.5v11l9.5-5.5z" /> : <path d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z" />}
+          </svg>
+        </button>
         <div className="cs__view" aria-hidden="true">
           <div className="cs__stars" />
           <div className="cs__moon" />
@@ -230,7 +254,7 @@ export function CityScene() {
 }
 
 // ---------- Motion ----------
-function useCity(sceneRef: RefObject<HTMLDivElement>) {
+function useCity(sceneRef: RefObject<HTMLDivElement>, paused: MutableRefObject<boolean>) {
   useEffect(() => {
     const scene = sceneRef.current;
     if (!scene || reducedMotion() || typeof IntersectionObserver === 'undefined' || typeof requestAnimationFrame === 'undefined') return;
@@ -258,14 +282,12 @@ function useCity(sceneRef: RefObject<HTMLDivElement>) {
       if (stage.getAttribute(k) !== v) stage.setAttribute(k, v);
     };
 
-    let g = MOB, W = 1, H = 1, E = 1, top = 0, run = 1;
+    let g = MOB, W = 1, H = 1, E = 1;
     const measure = () => {
       g = wide.matches ? DESK : MOB;
       W = view.clientWidth;
       H = view.clientHeight;
       E = (1 - g.h0) * H;
-      top = scene.getBoundingClientRect().top + scrollY;
-      run = Math.max(1, scene.offsetHeight - H);
       world.style.perspective = `${H}px`;
       last.clear();
     };
@@ -322,11 +344,14 @@ function useCity(sceneRef: RefObject<HTMLDivElement>) {
       put(fr, 'transform', `translate3d(${(fx - mx * 30).toFixed(1)}px,0,0) scale(${(1 + 0.45 * p).toFixed(4)})`);
       put(road, 'transform', `skewX(${Math.atan((mx * 40) / E).toFixed(4)}rad)`);
 
-      attr('data-stage', p < 0.31 ? '0' : p < 0.64 ? '1' : '2');
+      // caption changes once the camera has actually passed each gate
+      attr('data-stage', c < G1 + 0.1 ? '0' : c < G2 + 0.15 ? '1' : '2');
       attr('data-lit', String(p < 0.02 ? 1 : p < 0.36 ? 2 : 3));
     };
 
-    let raf = 0, t0 = 0, live = false, geo = true, first = true;
+    // Time drives the journey: PLAY seconds from start to "Hired", hold, fade out, start again.
+    const PLAY = 12, HOLD = 2.5, FADE = 0.5;
+    let raf = 0, t0 = 0, live = false, geo = true, clock = 0;
     let c = 0, mx = 0, my = 0, tmx = 0, tmy = 0;
     const frame = (now: number) => {
       raf = 0;
@@ -336,11 +361,11 @@ function useCity(sceneRef: RefObject<HTMLDivElement>) {
         geo = false;
         measure();
       }
-      const tc = END * c01((scrollY - top) / run);
-      const k = first ? 1 : 1 - Math.exp(-dt * 9);
-      first = false;
-      c += (tc - c) * k;
-      if (Math.abs(tc - c) < 0.0006) c = tc;
+      const playing = live && !paused.current && !document.hidden;
+      if (playing) clock += dt;
+      if (clock >= PLAY + HOLD) clock = 0; // restart (the view fades back in)
+      stage.toggleAttribute('data-fade', playing && clock > PLAY + HOLD - FADE); // never stay faded when paused
+      c = END * (0.5 - 0.5 * Math.cos(Math.PI * c01(clock / PLAY))); // gentle start and arrival
       const kp = 1 - Math.exp(-dt * 5);
       mx += (tmx - mx) * kp;
       my += (tmy - my) * kp;
@@ -349,20 +374,20 @@ function useCity(sceneRef: RefObject<HTMLDivElement>) {
         my = tmy;
       }
       render(c, mx, my);
-      if (live && (c !== tc || mx !== tmx || my !== tmy)) raf = requestAnimationFrame(frame);
+      if (live && (playing || mx !== tmx || my !== tmy)) raf = requestAnimationFrame(frame);
       else t0 = 0;
     };
     const kick = () => {
       if (live && !raf) raf = requestAnimationFrame(frame);
     };
     const io = new IntersectionObserver(([e]) => {
-      live = e.isIntersecting;
+      live = e.isIntersecting && e.intersectionRatio >= 0.39; // play once ~40% of the scene is on screen
       scene.toggleAttribute('data-live', live);
       if (live) {
         geo = true;
         kick();
       }
-    });
+    }, { threshold: 0.4 });
     io.observe(scene);
     const reflow = () => {
       geo = true;
@@ -380,7 +405,8 @@ function useCity(sceneRef: RefObject<HTMLDivElement>) {
       tmx = tmy = 0;
       kick();
     };
-    addEventListener('scroll', kick, { passive: true });
+    document.addEventListener('visibilitychange', kick);
+    scene.addEventListener('cs-kick', kick);
     if (fine) {
       stage.addEventListener('pointermove', move, { passive: true });
       stage.addEventListener('pointerleave', leave);
@@ -389,11 +415,12 @@ function useCity(sceneRef: RefObject<HTMLDivElement>) {
       cancelAnimationFrame(raf);
       io.disconnect();
       ro?.disconnect();
-      removeEventListener('scroll', kick);
+      document.removeEventListener('visibilitychange', kick);
+      scene.removeEventListener('cs-kick', kick);
       stage.removeEventListener('pointermove', move);
       stage.removeEventListener('pointerleave', leave);
       scene.removeAttribute('data-js');
       scene.removeAttribute('data-live');
     };
-  }, [sceneRef]);
+  }, [sceneRef, paused]);
 }

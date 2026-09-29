@@ -560,10 +560,18 @@ html[data-hero] .banners .banner { margin-top: 0.5rem; }
 .city[data-js] .cs__n { background: rgba(255, 255, 255, 0.12); color: #fff; transition: background-color 0.35s ease, color 0.35s ease; }
 .cs[data-stage='0'] .cs__cap:nth-child(1), .cs[data-stage='1'] .cs__cap:nth-child(2), .cs[data-stage='2'] .cs__cap:nth-child(3) { opacity: 1; color: #fff; background: rgba(47, 107, 255, 0.28); }
 :is(.cs[data-stage='0'] .cs__cap:nth-child(1), .cs[data-stage='1'] .cs__cap:nth-child(2), .cs[data-stage='2'] .cs__cap:nth-child(3)) .cs__n { background: var(--marigold); color: var(--on-marigold); }
-@supports (position: sticky) {
-  .city[data-js] { height: 200vh; }
-  .city[data-js] .cs { position: sticky; top: 0; height: 100vh; height: 100svh; }
+/* self-playing (time-driven) stage: a normal section, no pinning */
+.city[data-js] .cs { height: 82vh; height: 82svh; min-height: 30rem; max-height: 760px; }
+.city[data-js] .cs__view { transition: opacity 0.5s ease; }
+.cs[data-fade] .cs__view { opacity: 0; }
+.cs[data-paused] .cs__view * { animation-play-state: paused; } /* flickers and the train stop too */
+.cs__pause {
+  position: absolute; z-index: 6; top: 1rem; right: var(--gutter); display: grid; place-items: center; width: 2.75rem; height: 2.75rem;
+  border: 1px solid rgba(143, 180, 255, 0.45); border-radius: 50%; background: rgba(7, 11, 26, 0.75); color: #fff; cursor: pointer;
 }
+.cs__pause:hover { background: rgba(47, 107, 255, 0.35); }
+.cs__pause svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }
+.city:not([data-js]) .cs__pause { display: none; }
 
 /* How it works: portfolio-style cards */
 .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
@@ -929,7 +937,7 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
   .cs__caps { grid-template-columns: repeat(3, 1fr); max-width: 64rem; margin-inline: auto; width: 100%; }
   .city[data-js] .cs__caps { grid-template-columns: repeat(3, 1fr); }
   .city[data-js] .cs__cap { grid-area: auto; opacity: 1; }
-  @supports (position: sticky) { .city[data-js] { height: 250vh; } }
+  .city[data-js] .cs { height: min(100vh, 760px); }
   .header__nav { display: flex; gap: 0.25rem; margin-right: auto; margin-left: 1rem; }
   .frow { grid-template-columns: 4rem minmax(0, 1.1fr) minmax(0, 1fr) auto; padding: 1.75rem 1.25rem; }
   .frow__title { font-size: 1.75rem; }
