@@ -10,6 +10,7 @@
 //        Only the answers (no name, phone, email or any id of the person) are sent, to POST /roadmap/preview
 //        and POST /skill-roadmap/preview.
 //      - not set: the in-browser mock engine (./mock), nothing leaves the phone.
+import { isChunkError, reloadForNewRelease } from '../lib/lazyRetry';
 import * as store from './local-store';
 import type {
   Answers, Bilingual, CheckinAnswer, City, CourseStatus, FieldCourseFilters, FieldCourses, FieldSummary, JobCity, JobQuery, JobsPage,
@@ -45,7 +46,11 @@ export const isMockApi = apiMode === 'mock';
 
 let recsPromise: Promise<RecsImpl> | undefined;
 function recs(): Promise<RecsImpl> {
-  recsPromise ??= apiMode === 'hybrid' ? import('./hybrid-api').then((m) => m.hybridRecs) : import('./mock').then((m) => m.mockRecs);
+  recsPromise ??= (apiMode === 'hybrid' ? import('./hybrid-api').then((m) => m.hybridRecs) : import('./mock').then((m) => m.mockRecs)).catch((e) => {
+    recsPromise = undefined; // a failed chunk load must not stick: the next call tries again
+    if (isChunkError(e)) reloadForNewRelease();
+    throw e;
+  });
   return recsPromise;
 }
 

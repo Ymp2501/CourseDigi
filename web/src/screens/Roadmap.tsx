@@ -3,7 +3,8 @@
 // part glows marigold (progress saved on this phone). Phones (<48rem): three tabs — Path · Jobs · My answers.
 // Wider screens: the path as the main column, suggested jobs + the job box in a slim side column, answers folded
 // away under "Edit my answers". Skill plans render ./SkillRoadmap (its own chunk) with the same road.
-import { lazy, Suspense, useEffect, useState } from 'react';
+import { Suspense, useEffect, useState } from 'react';
+import { lazyRetry } from '../lib/lazyRetry';
 import { useI18n } from '../i18n';
 import { useSession } from '../store/session';
 import { useAsync } from '../lib/useAsync';
@@ -24,7 +25,7 @@ import { Skeleton } from '../components/Skeleton';
 import { FieldError } from '../components/Form';
 import { Road, Tabs, totalCostText } from '../components/RoadParts';
 
-const SkillRoadmap = lazy(() => import('./SkillRoadmap'));
+const SkillRoadmap = lazyRetry(() => import('./SkillRoadmap'));
 const NO_PROGRESS: ProgressData = { courses: [] };
 
 export default function RoadmapScreen({ params }: { params: Record<string, string> }) {

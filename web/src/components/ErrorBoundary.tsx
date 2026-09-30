@@ -3,6 +3,7 @@ import { Component, type ReactNode } from 'react';
 import { StateView } from './StateView';
 import { Pill } from './PillButton';
 import { useI18n } from '../i18n';
+import { isChunkError, reloadForNewRelease } from '../lib/lazyRetry';
 
 function Fallback() {
   const { t } = useI18n();
@@ -23,6 +24,8 @@ export class ErrorBoundary extends Component<{ children: ReactNode }, { failed: 
   }
   componentDidCatch(error: unknown) {
     console.error(error);
+    // Old tab after a new release: fetch the current version instead of showing an error.
+    if (isChunkError(error)) reloadForNewRelease();
   }
   render() {
     return this.state.failed ? <Fallback /> : this.props.children;

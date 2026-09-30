@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useRef, type ComponentType, type LazyExoticComponent } from 'react';
+import { Suspense, useEffect, useRef, type ComponentType, type LazyExoticComponent } from 'react';
 import { useLocation, matchPath, hasViewTransitions } from './lib/router';
 import { useFlash } from './store/flash';
 import { useI18n } from './i18n';
@@ -6,6 +6,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { FlashBanner, GuestBanner, OfflineBanner } from './components/Banners';
 import { ErrorBoundary } from './components/ErrorBoundary';
+import { lazyRetry } from './lib/lazyRetry';
 import { StateView } from './components/StateView';
 import { useScrub } from './lib/scrub';
 import Landing from './screens/Landing';
@@ -13,30 +14,30 @@ import Landing from './screens/Landing';
 // Every screen except Landing is its own chunk, so first load stays small on slow data.
 type Screen = LazyExoticComponent<ComponentType<{ params: Record<string, string> }>> | ComponentType<{ params: Record<string, string> }>;
 
-const Roadmap = lazy(() => import('./screens/Roadmap')); // #/roadmap (the plan used last) and #/plans/:planId
+const Roadmap = lazyRetry(() => import('./screens/Roadmap')); // #/roadmap (the plan used last) and #/plans/:planId
 
 const ROUTES: Array<[string, Screen, { footer?: boolean }?]> = [
   ['/', Landing, { footer: true }],
-  ['/start', lazy(() => import('./screens/Entry')), { footer: true }],
-  ['/education', lazy(() => import('./screens/EducationLater')), { footer: true }],
-  ['/birth-year', lazy(() => import('./screens/start/BirthYear'))],
-  ['/privacy', lazy(() => import('./screens/start/Privacy')), { footer: true }],
-  ['/guest', lazy(() => import('./screens/start/GuestNotice'))],
-  ['/start-over', lazy(() => import('./screens/start/StartOver'))],
-  ['/onboarding/:qid', lazy(() => import('./screens/Onboarding'))],
+  ['/start', lazyRetry(() => import('./screens/Entry')), { footer: true }],
+  ['/education', lazyRetry(() => import('./screens/EducationLater')), { footer: true }],
+  ['/birth-year', lazyRetry(() => import('./screens/start/BirthYear'))],
+  ['/privacy', lazyRetry(() => import('./screens/start/Privacy')), { footer: true }],
+  ['/guest', lazyRetry(() => import('./screens/start/GuestNotice'))],
+  ['/start-over', lazyRetry(() => import('./screens/start/StartOver'))],
+  ['/onboarding/:qid', lazyRetry(() => import('./screens/Onboarding'))],
   ['/roadmap', Roadmap],
-  ['/plans', lazy(() => import('./screens/Plans'))],
+  ['/plans', lazyRetry(() => import('./screens/Plans'))],
   ['/plans/:planId', Roadmap],
-  ['/skills', lazy(() => import('./screens/Skills')), { footer: true }],
-  ['/skills/:skillId/start', lazy(() => import('./screens/SkillStart'))],
-  ['/progress', lazy(() => import('./screens/Progress'))],
-  ['/outcome', lazy(() => import('./screens/Outcome'))],
-  ['/settings', lazy(() => import('./screens/Settings'))],
-  ['/fields', lazy(() => import('./screens/Fields')), { footer: true }],
-  ['/fields/:fieldId', lazy(() => import('./screens/FieldCourses')), { footer: true }],
-  ['/jobs', lazy(() => import('./screens/Jobs')), { footer: true }],
+  ['/skills', lazyRetry(() => import('./screens/Skills')), { footer: true }],
+  ['/skills/:skillId/start', lazyRetry(() => import('./screens/SkillStart'))],
+  ['/progress', lazyRetry(() => import('./screens/Progress'))],
+  ['/outcome', lazyRetry(() => import('./screens/Outcome'))],
+  ['/settings', lazyRetry(() => import('./screens/Settings'))],
+  ['/fields', lazyRetry(() => import('./screens/Fields')), { footer: true }],
+  ['/fields/:fieldId', lazyRetry(() => import('./screens/FieldCourses')), { footer: true }],
+  ['/jobs', lazyRetry(() => import('./screens/Jobs')), { footer: true }],
 ];
-const NotFound = lazy(() => import('./screens/NotFound'));
+const NotFound = lazyRetry(() => import('./screens/NotFound'));
 
 function Loading() {
   const { t } = useI18n();

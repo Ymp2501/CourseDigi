@@ -7,10 +7,12 @@ import { FlashProvider } from './store/flash';
 import { isMockApi } from './api';
 import { applyDebugFlags } from './api/mock/debug';
 import { startPointerGlow } from './lib/pointerGlow';
+import { watchPreloadErrors } from './lib/lazyRetry';
 import './styles/global.css';
 
 if (isMockApi) applyDebugFlags();
 startPointerGlow();
+watchPreloadErrors();
 
 async function start() {
   let lang = initialLang();
