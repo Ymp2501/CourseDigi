@@ -488,3 +488,1131 @@ courses:
     verified: false
     verified_at: null
     notes: "From web search only: 8-week course on entrepreneurship and the start-up ecosystem (2025 run URL; later runs get new codes). total_hours 30 is our estimate; language not confirmed -> null."
+  - id: "life_coursera_learning_how_to_learn"
+    title: {en: "Learning How to Learn: Powerful mental tools to help you master tough subjects", hi: "सीखना कैसे सीखें: कठिन विषयों में महारत के लिए मानसिक तरीके"}
+    provider: "Coursera (Deep Teaching Solutions)"
+    url: "https://www.coursera.org/learn/learning-how-to-learn"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid", hi: "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड"}
+    total_hours: 20
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफिकेट (पेड)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["study_skills"]
+    skill_depth: {study_skills: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/learning-how-to-learn"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: Beginner, 2 weeks at 10 hours/week (2x10=20 h), subtitles in 25+ languages; meta description says 'Enroll for free', financial aid available."
+  - id: "life_openlearn_learning_how_to_learn"
+    title: {en: "Learning how to learn", hi: "सीखना कैसे सीखें"}
+    provider: "OpenLearn (The Open University)"
+    url: "https://www.open.edu/openlearn/education-development/learning-how-learn/content-section-0"
+    cost_inr: 0
+    cost_note: {en: "Free course; free statement of participation", hi: "मुफ़्त कोर्स; भागीदारी का मुफ़्त प्रमाणपत्र"}
+    total_hours: 8
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Free OpenLearn statement of participation", hi: "OpenLearn भागीदारी प्रमाणपत्र (मुफ़्त)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["study_skills"]
+    skill_depth: {study_skills: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.open.edu"
+    source_url: "https://www.open.edu/openlearn/education-development/learning-how-learn/content-section-0"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: free OpenLearn course on personal ways of learning and reflective learning, with a free statement of participation. The page does not show the study hours; total_hours 8 is our estimate."
+  - id: "life_openlearn_english_skills_for_learning"
+    title: {en: "English: skills for learning", hi: "अंग्रेज़ी: पढ़ाई के लिए कौशल"}
+    provider: "OpenLearn (The Open University)"
+    url: "https://www.open.edu/openlearn/education-development/english-skills-learning/content-section-overview"
+    cost_inr: 0
+    cost_note: {en: "Free course; free digital badge and statement of participation", hi: "मुफ़्त कोर्स; मुफ़्त डिजिटल बैज और भागीदारी प्रमाणपत्र"}
+    total_hours: 24
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Free OpenLearn badge and statement of participation", hi: "OpenLearn बैज और भागीदारी प्रमाणपत्र (मुफ़्त)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["study_skills", "academic_writing"]
+    skill_depth: {study_skills: intermediate, academic_writing: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.open.edu"
+    source_url: "https://www.open.edu/openlearn/education-development/english-skills-learning/content-section-overview"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: 8 weeks at about 3 hours/week (8x3=24 h); academic reading, note-making, essay writing, vocabulary and punctuation; badge and statement of participation, 24 CPD points."
+  - id: "life_gl_quantitative_aptitude_basics"
+    title: {en: "Quantitative Aptitude Basics", hi: "क्वांटिटेटिव एप्टीट्यूड की बुनियादी बातें"}
+    provider: "Great Learning Academy"
+    url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/quantitative-aptitude-basics"
+    cost_inr: 0
+    cost_note: {en: "Free to learn; the completion certificate needs a small fee", hi: "सीखना मुफ़्त; कोर्स पूरा करने के सर्टिफ़िकेट की छोटी फ़ीस"}
+    total_hours: 1.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Great Learning completion certificate (paid)", hi: "ग्रेट लर्निंग का कोर्स पूरा करने का सर्टिफ़िकेट (पेड)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["aptitude_reasoning"]
+    skill_depth: {aptitude_reasoning: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.mygreatlearning.com"
+    source_url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/quantitative-aptitude-basics"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: Beginner, 1.5 hours, free content; the certificate needs a fee. Teaching language not stated (page and title in English)."
+  - id: "life_gl_time_speed_distance_work"
+    title: {en: "Time, Distance, Work and Speed (aptitude)", hi: "समय, दूरी, काम और चाल (एप्टीट्यूड)"}
+    provider: "Great Learning Academy"
+    url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/time-speed-distance-and-work"
+    cost_inr: 0
+    cost_note: {en: "Free to learn; the completion certificate needs a small fee", hi: "सीखना मुफ़्त; कोर्स पूरा करने के सर्टिफ़िकेट की छोटी फ़ीस"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Great Learning completion certificate (paid)", hi: "ग्रेट लर्निंग का कोर्स पूरा करने का सर्टिफ़िकेट (पेड)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["aptitude_reasoning"]
+    skill_depth: {aptitude_reasoning: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.mygreatlearning.com"
+    source_url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/time-speed-distance-and-work"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: Beginner, 2.25 hours, free content, certificate after the assessment (fee, as on other Great Learning Academy courses). Teaching language not stated (page in English)."
+  - id: "life_coursera_code_yourself_scratch"
+    title: {en: "Code Yourself! An Introduction to Programming", hi: "कोड योरसेल्फ़! प्रोग्रामिंग का परिचय (स्क्रैच)"}
+    provider: "Coursera (University of Edinburgh and ORT Uruguay)"
+    url: "https://www.coursera.org/learn/intro-programming"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid", hi: "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड"}
+    total_hours: 10
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफिकेट (पेड)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["scratch_coding"]
+    skill_depth: {scratch_coding: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/intro-programming"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: Beginner, 1 week at 10 hours (10 h), programming with Scratch; financial aid available. Needs a computer (or tablet) to build Scratch projects."
+  - id: "life_alison_intro_scratch_programming"
+    title: {en: "Introduction to Scratch Programming", hi: "स्क्रैच प्रोग्रामिंग का परिचय"}
+    provider: "Alison"
+    url: "https://alison.com/course/introduction-to-scratch-programming"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["scratch_coding"]
+    skill_depth: {scratch_coding: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/introduction-to-scratch-programming"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Sprites, events, variables and simple games; page labels it 'Advanced Level'. Videos play on the Alison app, but building Scratch projects needs a computer or tablet. Page read: average 1.5-3 hours (midpoint used)."
+  - id: "life_harvard_cs50_scratch"
+    title: {en: "CS50's Introduction to Programming with Scratch", hi: "CS50: स्क्रैच से प्रोग्रामिंग का परिचय"}
+    provider: "Harvard University (via edX)"
+    url: "https://pll.harvard.edu/course/cs50s-introduction-programming-scratch"
+    cost_inr: 0
+    cost_note: {en: "Free to audit on edX; the verified certificate costs US$299", hi: "edX पर मुफ़्त ऑडिट; वेरिफ़ाइड सर्टिफ़िकेट US$299"}
+    total_hours: null
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "edX verified certificate from HarvardX (paid)", hi: "HarvardX का edX वेरिफ़ाइड सर्टिफ़िकेट (पेड)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["scratch_coding"]
+    skill_depth: {scratch_coding: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:pll.harvard.edu"
+    source_url: "https://pll.harvard.edu/course/cs50s-introduction-programming-scratch"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: introductory, 3 weeks self-paced, free audit on edX, verified certificate US$299. Weekly hours not given -> total_hours null (not recommendable until checked)."
+  - id: "life_coursera_intro_public_speaking"
+    title: {en: "Introduction to Public Speaking", hi: "पब्लिक स्पीकिंग का परिचय"}
+    provider: "Coursera (University of Washington)"
+    url: "https://www.coursera.org/learn/public-speaking"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid", hi: "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड"}
+    total_hours: 10
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफिकेट (पेड)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["public_speaking"]
+    skill_depth: {public_speaking: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/public-speaking"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: Beginner, 1 week at 10 hours (10 h), subtitles in 20+ languages; you record speeches with a phone camera."
+  - id: "life_alison_art_of_speaking"
+    title: {en: "Skills for Speaking Effectively - The Art of Speaking", hi: "असरदार बोलने के कौशल - बोलने की कला"}
+    provider: "Alison"
+    url: "https://alison.com/course/skills-for-speaking-effectively-the-art-of-speaking"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["public_speaking"]
+    skill_depth: {public_speaking: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/skills-for-speaking-effectively-the-art-of-speaking"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course on public speaking, body language, communication models and word choice. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "life_coursera_essay_writing"
+    title: {en: "Getting Started with Essay Writing", hi: "निबंध लेखन की शुरुआत"}
+    provider: "Coursera (University of California, Irvine)"
+    url: "https://www.coursera.org/learn/getting-started-with-essay-writing"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid", hi: "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड"}
+    total_hours: 10
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफिकेट (पेड)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["academic_writing"]
+    skill_depth: {academic_writing: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/getting-started-with-essay-writing"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: 1 week at 10 hours (10 h); intermediate English needed; subtitles in 20+ languages."
+  - id: "life_alison_citations_references"
+    title: {en: "How to Write Citations, References and Bibliographies", hi: "उद्धरण, संदर्भ और ग्रंथसूची कैसे लिखें"}
+    provider: "Alison"
+    url: "https://alison.com/course/how-to-write-citations-references-and-bibliographies"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["academic_writing", "research_basics"]
+    skill_depth: {academic_writing: basic, research_basics: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/how-to-write-citations-references-and-bibliographies"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course on citations, references, style guides and reference managers. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "life_alison_research_methodology"
+    title: {en: "Essentials of Research Methodology", hi: "शोध पद्धति की ज़रूरी बातें"}
+    provider: "Alison"
+    url: "https://alison.com/course/essentials-of-research-methodology"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["research_basics"]
+    skill_depth: {research_basics: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/essentials-of-research-methodology"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner-labelled course on research types, ethics, research problem, design, sampling, data collection and writing a proposal. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "life_khan_ncert_math_class10_en"
+    title: {en: "NCERT Math Class 10", hi: "NCERT गणित कक्षा 10"}
+    provider: "Khan Academy"
+    url: "https://www.khanacademy.org/math/ncert-class-10"
+    cost_inr: 0
+    cost_note: {en: "Free (non-profit), no ads", hi: "मुफ़्त (नॉन-प्रॉफ़िट), कोई विज्ञापन नहीं"}
+    total_hours: 60
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "No certificate (free practice with progress tracking)", hi: "कोई सर्टिफ़िकेट नहीं (मुफ़्त अभ्यास, प्रगति ट्रैकिंग के साथ)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["school_maths"]
+    skill_depth: {school_maths: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.khanacademy.org"
+    source_url: "https://www.khanacademy.org/math/ncert-class-10"
+    verified: false
+    verified_at: null
+    notes: "From search snippet; not page-verified (the page is JavaScript-rendered and came back empty). Snippet lists 'NCERT Math Class 10' units (real numbers, polynomials, pair of linear equations ...). total_hours 60 is our estimate for the full class 10 course. Khan Academy has Android/iOS apps."
+  - id: "life_khan_class10_maths_hi"
+    title: {en: "Class 10 Maths (India) in Hindi", hi: "कक्षा 10 गणित (इंडिया)"}
+    provider: "Khan Academy (Hindi)"
+    url: "https://hi.khanacademy.org/math/in-in-grade-10-ncert"
+    cost_inr: 0
+    cost_note: {en: "Free (non-profit), no ads", hi: "मुफ़्त (नॉन-प्रॉफ़िट), कोई विज्ञापन नहीं"}
+    total_hours: 60
+    languages: ["hi"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "No certificate (free practice with progress tracking)", hi: "कोई सर्टिफ़िकेट नहीं (मुफ़्त अभ्यास, प्रगति ट्रैकिंग के साथ)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["school_maths"]
+    skill_depth: {school_maths: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:hi.khanacademy.org"
+    source_url: "https://hi.khanacademy.org/math/in-in-grade-10-ncert"
+    verified: false
+    verified_at: null
+    notes: "From search snippet; not page-verified (JavaScript page). Snippet: 'कक्षा 10 गणित (इंडिया) · यूनिट 1: वास्तविक संख्याएँ · यूनिट 2: बहुपद ...'. total_hours 60 is our estimate. Khan Academy has Android/iOS apps."
+  - id: "life_khan_board_prep_class10_science_hi"
+    title: {en: "Board exam preparation Class 10: Science (Hindi)", hi: "बोर्ड की तैयारी कक्षा 10 | विज्ञान"}
+    provider: "Khan Academy (Hindi)"
+    url: "https://hi.khanacademy.org/science/board-preparation-class-10"
+    cost_inr: 0
+    cost_note: {en: "Free (non-profit), no ads", hi: "मुफ़्त (नॉन-प्रॉफ़िट), कोई विज्ञापन नहीं"}
+    total_hours: 30
+    languages: ["hi"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "No certificate (free practice with progress tracking)", hi: "कोई सर्टिफ़िकेट नहीं (मुफ़्त अभ्यास, प्रगति ट्रैकिंग के साथ)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["school_science"]
+    skill_depth: {school_science: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:hi.khanacademy.org"
+    source_url: "https://hi.khanacademy.org/science/board-preparation-class-10"
+    verified: false
+    verified_at: null
+    notes: "From search snippet; not page-verified (JavaScript page). Title 'बोर्ड की तैयारी कक्षा 10 | विज्ञान' on hi.khanacademy.org. total_hours 30 is our estimate."
+  - id: "life_khan_ncert_physics_class10_en"
+    title: {en: "NCERT Physics Class 10", hi: "NCERT भौतिकी कक्षा 10"}
+    provider: "Khan Academy"
+    url: "https://www.khanacademy.org/science/in-in-class10th-physics"
+    cost_inr: 0
+    cost_note: {en: "Free (non-profit), no ads", hi: "मुफ़्त (नॉन-प्रॉफ़िट), कोई विज्ञापन नहीं"}
+    total_hours: 15
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "No certificate (free practice with progress tracking)", hi: "कोई सर्टिफ़िकेट नहीं (मुफ़्त अभ्यास, प्रगति ट्रैकिंग के साथ)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["school_science"]
+    skill_depth: {school_science: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.khanacademy.org"
+    source_url: "https://www.khanacademy.org/science/in-in-class10th-physics"
+    verified: false
+    verified_at: null
+    notes: "From search snippet; not page-verified (JavaScript page). Snippet shows units such as 'Light - reflection & refraction | NCERT Physics Class 10'. Physics part of class 10 science only; total_hours 15 is our estimate."
+  - id: "life_coursera_emotional_intelligence"
+    title: {en: "Inspiring Leadership through Emotional Intelligence", hi: "इमोशनल इंटेलिजेंस से प्रेरक नेतृत्व"}
+    provider: "Coursera (Case Western Reserve University)"
+    url: "https://www.coursera.org/learn/emotional-intelligence-leadership"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid", hi: "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड"}
+    total_hours: 20
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफिकेट (पेड)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["emotional_intelligence"]
+    skill_depth: {emotional_intelligence: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/emotional-intelligence-leadership"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: Beginner, 2 weeks at 10 hours/week (2x10=20 h), subtitles in 20+ languages."
+  - id: "life_alison_intro_emotional_intelligence"
+    title: {en: "Introduction to Emotional Intelligence", hi: "इमोशनल इंटेलिजेंस का परिचय"}
+    provider: "Alison"
+    url: "https://alison.com/course/introduction-to-emotional-intelligence"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["emotional_intelligence"]
+    skill_depth: {emotional_intelligence: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/introduction-to-emotional-intelligence"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course on self-management, emotions, anger triggers and optimism. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "life_nism_sebi_investor_certification"
+    title: {en: "SEBI Investor Certification Examination", hi: "SEBI निवेशक सर्टिफ़िकेशन परीक्षा"}
+    provider: "NISM (National Institute of Securities Markets, set up by SEBI)"
+    url: "https://www.nism.ac.in/certifications/sebi-investor-certification-examination"
+    cost_inr: 0
+    cost_note: {en: "Free exam (fee ₹0)", hi: "मुफ़्त परीक्षा (फ़ीस ₹0)"}
+    total_hours: 10
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "SEBI-NISM investor certificate (valid 2 years)", hi: "SEBI-NISM निवेशक सर्टिफ़िकेट (2 साल मान्य)"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["stock_market_basics", "personal_finance"]
+    skill_depth: {stock_market_basics: basic, personal_finance: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.nism.ac.in"
+    source_url: "https://www.nism.ac.in/certifications/sebi-investor-certification-examination"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: fee ₹0; 60-minute online test, 50 questions, 50% to pass, certificate valid 2 years; syllabus covers saving and budgeting, inflation, government schemes, markets, exchanges, depositories, risks, investor rights and grievances. total_hours 10 is our estimate of study time. Device set to computer (online test)."
+  - id: "life_nism_investor_education_advanced"
+    title: {en: "Investor Education (Advanced)", hi: "निवेशक शिक्षा (एडवांस्ड)"}
+    provider: "NISM (National Institute of Securities Markets, set up by SEBI)"
+    url: "https://online.nism.ac.in/module/Investor%20Education%20(Advanced).html"
+    cost_inr: 0
+    cost_note: {en: "Free; access for 1 month", hi: "मुफ़्त; 1 महीने तक एक्सेस"}
+    total_hours: 2
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "NISM completion certificate", hi: "NISM पूरा करने का सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["stock_market_basics"]
+    skill_depth: {stock_market_basics: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:online.nism.ac.in"
+    source_url: "https://online.nism.ac.in/module/Investor%20Education%20(Advanced).html"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: free, 2 hours of content, 1 month access, completion certificate; modules on financial planning, instruments, taxation, macroeconomics, behavioural finance and tools."
+  - id: "life_teachoo_free_itr_course"
+    title: {en: "Free Income Tax Certification Course", hi: "मुफ़्त इनकम टैक्स सर्टिफ़िकेशन कोर्स"}
+    provider: "Teachoo"
+    url: "https://www.teachoo.com/subjects/courses/free-itr-certification-course/"
+    cost_inr: 0
+    cost_note: {en: "Free course", hi: "मुफ़्त कोर्स"}
+    total_hours: 5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Teachoo course certificate", hi: "Teachoo कोर्स सर्टिफ़िकेट"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["tax_filing_itr"]
+    skill_depth: {tax_filing_itr: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.teachoo.com"
+    source_url: "https://www.teachoo.com/subjects/courses/free-itr-certification-course/"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: 10 chapters (heads of income, ITR forms and due dates, tax rates, salary and deductions, business income, house property, capital gains, contract employees). Hours and teaching language are not shown; total_hours 5 is our estimate and the page is in English."
+  - id: "life_sidh_indian_taxation_system"
+    title: {en: "Indian Taxation System", hi: "भारतीय कर प्रणाली"}
+    provider: "Skill India Digital Hub"
+    url: "https://www.skillindiadigital.gov.in/courses/detail/850b34d6-79fb-49a7-b610-bf30ad37e773"
+    cost_inr: null
+    cost_note: {en: "Cost not confirmed (page could not be read) - check the course page", hi: "कीमत की पुष्टि नहीं (पेज नहीं खुला) - कोर्स पेज देखें"}
+    total_hours: null
+    languages: null
+    device: null
+    mode: "online"
+    credential: {en: "Skill India Digital Hub certificate, if offered", hi: "स्किल इंडिया डिजिटल हब सर्टिफ़िकेट, यदि उपलब्ध"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["tax_filing_itr"]
+    skill_depth: {tax_filing_itr: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.skillindiadigital.gov.in"
+    source_url: "https://www.skillindiadigital.gov.in/courses/detail/850b34d6-79fb-49a7-b610-bf30ad37e773"
+    verified: false
+    verified_at: null
+    notes: "From search snippet; not page-verified (JavaScript page). Snippet: principles of the Indian taxation system, tax regulations and compliance. Cost/hours/language/device unknown -> null."
+  - id: "life_kerala_img_rti_certificate"
+    title: {en: "RTI Certificate Programme (online)", hi: "RTI सर्टिफ़िकेट प्रोग्राम (ऑनलाइन)"}
+    provider: "Institute of Management in Government (IMG), Government of Kerala"
+    url: "https://rti.img.kerala.gov.in/rti/rtigen_instructn.php"
+    cost_inr: 0
+    cost_note: {en: "Totally free, including the certificate", hi: "पूरी तरह मुफ़्त, सर्टिफ़िकेट भी"}
+    total_hours: 8
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Online certificate after a 40-question test", hi: "40 सवालों के टेस्ट के बाद ऑनलाइन सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["legal_rights"]
+    skill_depth: {legal_rights: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:rti.img.kerala.gov.in"
+    source_url: "https://rti.img.kerala.gov.in/rti/rtigen_instructn.php"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: open to citizens aged 16+; 2 weeks; 8 modules in English or Malayalam; 40-question test (50% to pass, 3 attempts); downloadable certificate; totally free. total_hours 8 is our estimate (8 modules)."
+  - id: "life_swayam_human_rights"
+    title: {en: "Human Rights (SWAYAM)", hi: "मानव अधिकार (स्वयं)"}
+    provider: "SWAYAM (CEC)"
+    url: "https://onlinecourses.swayam2.ac.in/cec21_lw07/preview"
+    cost_inr: null
+    cost_note: {en: "Cost not shown in search result (SWAYAM courses are usually free to learn; exam/certificate may have a fee) — check the course page", hi: "सर्च रिज़ल्ट में कीमत नहीं (SWAYAM कोर्स आमतौर पर सीखने में मुफ़्त; परीक्षा/सर्टिफिकेट फ़ीस हो सकती है) — कोर्स पेज देखें"}
+    total_hours: null
+    languages: null
+    device: null
+    mode: "online"
+    credential: {en: "SWAYAM certificate after the proctored exam, if offered", hi: "प्रॉक्टर्ड परीक्षा के बाद SWAYAM सर्टिफ़िकेट, यदि उपलब्ध"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["legal_rights"]
+    skill_depth: {legal_rights: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:onlinecourses.swayam2.ac.in"
+    source_url: "https://onlinecourses.swayam2.ac.in/cec21_lw07/preview"
+    verified: false
+    verified_at: null
+    notes: "From search snippet; not page-verified (SWAYAM preview pages are JavaScript-rendered). Snippet: rights of the marginalised including women, children, elderly, workers and transgender persons. 2021 run URL; later runs get new codes. Cost/hours/language/device unknown -> null."
+  - id: "life_swayam_consumer_protection_cpi101"
+    title: {en: "CPI-101: Consumer Protection Legislation (IGNOU, SWAYAM)", hi: "CPI-101: उपभोक्ता संरक्षण कानून (IGNOU, स्वयं)"}
+    provider: "SWAYAM (IGNOU)"
+    url: "https://onlinecourses.swayam2.ac.in/nou22_lw01/preview"
+    cost_inr: null
+    cost_note: {en: "Cost not shown in search result (SWAYAM courses are usually free to learn; exam/certificate may have a fee) — check the course page", hi: "सर्च रिज़ल्ट में कीमत नहीं (SWAYAM कोर्स आमतौर पर सीखने में मुफ़्त; परीक्षा/सर्टिफिकेट फ़ीस हो सकती है) — कोर्स पेज देखें"}
+    total_hours: null
+    languages: null
+    device: null
+    mode: "online"
+    credential: {en: "SWAYAM certificate after the proctored exam, if offered", hi: "प्रॉक्टर्ड परीक्षा के बाद SWAYAM सर्टिफ़िकेट, यदि उपलब्ध"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["legal_rights"]
+    skill_depth: {legal_rights: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:onlinecourses.swayam2.ac.in"
+    source_url: "https://onlinecourses.swayam2.ac.in/nou22_lw01/preview"
+    verified: false
+    verified_at: null
+    notes: "From search snippet (title only); not page-verified (JavaScript page). IGNOU lists CPI-101 as a 4-credit course (about 120 notional study hours) of its Certificate in Consumer Protection. 2022 run URL. Cost/hours/language/device unconfirmed -> null."
+  - id: "life_ignou_chr_human_rights"
+    title: {en: "Certificate in Human Rights (CHR)", hi: "मानव अधिकार में सर्टिफ़िकेट (CHR)"}
+    provider: "IGNOU"
+    url: "https://www.ignou.ac.in/schools/programme/CHR"
+    cost_inr: null
+    cost_note: {en: "Programme fee not shown on the page read - check IGNOU's fee schedule", hi: "पढ़े गए पेज पर फ़ीस नहीं - IGNOU की फ़ीस सूची देखें"}
+    total_hours: 480
+    languages: null
+    device: "phone"
+    mode: "blended"
+    credential: {en: "IGNOU certificate (university)", hi: "IGNOU सर्टिफ़िकेट (विश्वविद्यालय)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["legal_rights"]
+    skill_depth: {legal_rights: advanced}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.ignou.ac.in"
+    source_url: "https://www.ignou.ac.in/schools/programme/CHR"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: ODL certificate, CHR-011 (8 credits) + CHR-012 (8 credits) = 16 credits (16 x 30 = 480 notional hours). The fee/duration tab did not render -> cost null (not recommendable until checked). Medium not confirmed -> null."
+  - id: "life_ignou_ccp_consumer_protection"
+    title: {en: "Certificate in Consumer Protection (CCP)", hi: "उपभोक्ता संरक्षण में सर्टिफ़िकेट (CCP)"}
+    provider: "IGNOU"
+    url: "https://www.ignou.ac.in/schools/programme/CCP"
+    cost_inr: null
+    cost_note: {en: "Programme fee not shown on the page read - check IGNOU's fee schedule", hi: "पढ़े गए पेज पर फ़ीस नहीं - IGNOU की फ़ीस सूची देखें"}
+    total_hours: 480
+    languages: null
+    device: "phone"
+    mode: "blended"
+    credential: {en: "IGNOU certificate (university)", hi: "IGNOU सर्टिफ़िकेट (विश्वविद्यालय)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["legal_rights"]
+    skill_depth: {legal_rights: advanced}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.ignou.ac.in"
+    source_url: "https://www.ignou.ac.in/schools/programme/CCP"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: ODL certificate, courses CPI-101 to CPIP-104 at 4 credits each = 16 credits (480 notional hours); CPI-101 is Consumer and Consumer Protection Legislation. Fee not rendered -> cost null. Medium not confirmed -> null."
+  - id: "life_alison_understanding_mental_health"
+    title: {en: "Understanding Mental Health", hi: "मानसिक स्वास्थ्य को समझना"}
+    provider: "Alison"
+    url: "https://alison.com/course/understanding-mental-health"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["mental_health"]
+    skill_depth: {mental_health: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/understanding-mental-health"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course: depression, anxiety, panic, schizophrenia, therapy, suicide warning signs and self-harm. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "life_alison_mhpss"
+    title: {en: "Mental Health and Psychosocial Support (MHPSS)", hi: "मानसिक स्वास्थ्य और मनोसामाजिक सहायता (MHPSS)"}
+    provider: "Alison"
+    url: "https://alison.com/course/mental-health-and-psychosocial-support-mhpss"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["mental_health"]
+    skill_depth: {mental_health: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/mental-health-and-psychosocial-support-mhpss"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner-labelled course: MHPSS, common disorders, trauma-informed care, Psychological First Aid, signs of stress and anxiety, self-care. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "life_nptel_mental_health_wellbeing"
+    title: {en: "Mental Health and Wellbeing (NPTEL, IIT Kanpur)", hi: "मानसिक स्वास्थ्य और कल्याण (NPTEL, IIT कानपुर)"}
+    provider: "NPTEL (IIT Kanpur)"
+    url: "https://onlinecourses.nptel.ac.in/noc25_hs109/preview"
+    cost_inr: null
+    cost_note: {en: "Cost not confirmed (page could not be read); NPTEL courses are usually free to learn with a paid exam", hi: "कीमत की पुष्टि नहीं (पेज नहीं खुला); NPTEL कोर्स आमतौर पर सीखने में मुफ़्त, परीक्षा पेड"}
+    total_hours: null
+    languages: null
+    device: null
+    mode: "online"
+    credential: {en: "NPTEL certificate after the proctored exam", hi: "प्रॉक्टर्ड परीक्षा के बाद NPTEL सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["mental_health"]
+    skill_depth: {mental_health: advanced}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:onlinecourses.nptel.ac.in"
+    source_url: "https://onlinecourses.nptel.ac.in/noc25_hs109/preview"
+    verified: false
+    verified_at: null
+    notes: "From search snippet (title only); not page-verified (JavaScript page). 2025 run URL; later runs get new codes. Cost/hours/language/device unknown -> null."
+  - id: "life_sidh_mental_wellbeing"
+    title: {en: "Mental Wellbeing", hi: "मानसिक कल्याण"}
+    provider: "Skill India Digital Hub"
+    url: "https://www.skillindiadigital.gov.in/courses/detail/482c484d-b0fb-494a-bcfc-838b87abc948"
+    cost_inr: null
+    cost_note: {en: "Cost not confirmed (page could not be read) - check the course page", hi: "कीमत की पुष्टि नहीं (पेज नहीं खुला) - कोर्स पेज देखें"}
+    total_hours: null
+    languages: null
+    device: null
+    mode: "online"
+    credential: {en: "Skill India Digital Hub certificate, if offered", hi: "स्किल इंडिया डिजिटल हब सर्टिफ़िकेट, यदि उपलब्ध"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["mental_health"]
+    skill_depth: {mental_health: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.skillindiadigital.gov.in"
+    source_url: "https://www.skillindiadigital.gov.in/courses/detail/482c484d-b0fb-494a-bcfc-838b87abc948"
+    verified: false
+    verified_at: null
+    notes: "From search snippet; not page-verified (JavaScript page). Snippet: fundamental concepts of mental health, emotions and emotional intelligence. Cost/hours/language/device unknown -> null."
+  - id: "life_alison_yoga_exercises"
+    title: {en: "Yoga Exercises", hi: "योग अभ्यास"}
+    provider: "Alison"
+    url: "https://alison.com/course/yoga-exercises-revised"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["yoga_fitness"]
+    skill_depth: {yoga_fitness: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/yoga-exercises-revised"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course: postures, pranayama, Sivananda sequence, flexibility and core strength. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "life_alison_yoga_foundations_teaching"
+    title: {en: "Yoga Foundations and Teaching", hi: "योग की नींव और सिखाना"}
+    provider: "Alison"
+    url: "https://alison.com/course/yoga-foundations-and-teaching"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 4.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["yoga_fitness"]
+    skill_depth: {yoga_fitness: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/yoga-foundations-and-teaching"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Yoga foundations and how to teach a class; page labels it 'Advanced Level'. Page read: average 4-5 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "life_alison_emergency_crisis_management"
+    title: {en: "Introduction to Emergency Crisis Management", hi: "आपात संकट प्रबंधन का परिचय"}
+    provider: "Alison"
+    url: "https://alison.com/course/introduction-to-emergency-crisis-management"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["disaster_preparedness"]
+    skill_depth: {disaster_preparedness: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/introduction-to-emergency-crisis-management"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course: crisis vs routine emergencies, crisis management plans, leadership, warning signs and stakeholders. Organisation-focused rather than household-focused. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "life_nidm_online_drr_courses"
+    title: {en: "NIDM online courses on disaster risk reduction", hi: "आपदा जोखिम न्यूनीकरण पर NIDM के ऑनलाइन कोर्स"}
+    provider: "NIDM (National Institute of Disaster Management, Ministry of Home Affairs)"
+    url: "https://nidm.gov.in/online.asp"
+    cost_inr: null
+    cost_note: {en: "Fee not shown on the page - check the NIDM e-learning portal", hi: "पेज पर फ़ीस नहीं - NIDM ई-लर्निंग पोर्टल देखें"}
+    total_hours: null
+    languages: ["en"]
+    device: null
+    mode: "online"
+    credential: {en: "NIDM course completion certificate", hi: "NIDM कोर्स पूरा करने का सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["disaster_preparedness"]
+    skill_depth: {disaster_preparedness: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:nidm.gov.in"
+    source_url: "https://nidm.gov.in/online.asp"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: 10 online courses on elearning.nidm.gov.in (1 basic course + 9 thematic, e.g. community-based disaster risk management, earthquakes, climate and disaster risk, safe cities); assignments and an end project; NIDM course completion certificate. Fee, hours and device not on the page -> null."
+  - id: "life_alison_diploma_traffic_laws_safety"
+    title: {en: "Diploma in Traffic Laws and Safety", hi: "ट्रैफ़िक कानून और सुरक्षा में डिप्लोमा"}
+    provider: "Alison"
+    url: "https://alison.com/course/diploma-in-traffic-laws-and-safety"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 8
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison diploma (CPD-accredited course)", hi: "एलिसन डिप्लोमा (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["road_safety"]
+    skill_depth: {road_safety: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/diploma-in-traffic-laws-and-safety"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Road signs, right of way, speed, violations, pedestrians, distracted and defensive driving; page labels it 'Advanced Level'. Examples follow general (not India-specific) traffic law. Page read: average 6-10 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "life_grsf_think_road_safety"
+    title: {en: "Think Road Safety (e-learning)", hi: "थिंक रोड सेफ़्टी (ई-लर्निंग)"}
+    provider: "Global Road Safety Facility (World Bank)"
+    url: "https://www.globalroadsafetyfacility.org/e-learning-course"
+    cost_inr: 0
+    cost_note: {en: "Free, on demand (World Bank Open Learning Campus)", hi: "मुफ़्त, कभी भी (वर्ल्ड बैंक ओपन लर्निंग कैंपस)"}
+    total_hours: null
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Course completion (World Bank Open Learning Campus)", hi: "कोर्स पूरा (वर्ल्ड बैंक ओपन लर्निंग कैंपस)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["road_safety"]
+    skill_depth: {road_safety: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.globalroadsafetyfacility.org"
+    source_url: "https://www.globalroadsafetyfacility.org/e-learning-course"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: free, on-demand course on the World Bank Open Learning Campus in English, Spanish and Portuguese; Safe System approach, speed, vehicle safety and enforcement (policy-oriented). Duration not on the page -> total_hours null (not recommendable until checked)."
+  - id: "life_ciet_basic_isl_2026"
+    title: {en: "Basic Indian Sign Language (ISL) Course 2026", hi: "बेसिक भारतीय सांकेतिक भाषा (ISL) कोर्स 2026"}
+    provider: "CIET-NCERT with ISLRTC (Government of India)"
+    url: "https://ciet.ncert.gov.in/activity/isl2026"
+    cost_inr: 0
+    cost_note: {en: "Free (TV channel and YouTube recordings)", hi: "मुफ़्त (टीवी चैनल और यूट्यूब रिकॉर्डिंग)"}
+    total_hours: 3.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "No certificate now (the 2026 certificate quiz has closed); recordings for learning", hi: "अभी सर्टिफ़िकेट नहीं (2026 का क्विज़ बंद); सीखने के लिए रिकॉर्डिंग"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["sign_language"]
+    skill_depth: {sign_language: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:ciet.ncert.gov.in"
+    source_url: "https://ciet.ncert.gov.in/activity/isl2026"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: 5 days (16-20 Feb 2026) of 40-minute sessions on PM e-Vidya DTH ISL channel 31 and YouTube, recordings archived; certificate was for >=70% in a quiz that closed on 20 Mar 2026, so the credential text starts with 'No certificate'. total_hours 3.5 = 5 x 40 min plus practice. Spoken language of the explanations not stated; set to English."
+  - id: "life_islrtc_basic_isl_self_learning"
+    title: {en: "Online Basic ISL Course (self-learning mode)", hi: "ऑनलाइन बेसिक ISL कोर्स (स्व-अध्ययन)"}
+    provider: "ISLRTC (Indian Sign Language Research and Training Centre, Government of India)"
+    url: "https://islrtc.nic.in/online-basic-isl-course-in-self-learning-mode/"
+    cost_inr: null
+    cost_note: {en: "Fee not stated on the page - check with ISLRTC", hi: "पेज पर फ़ीस नहीं - ISLRTC से पूछें"}
+    total_hours: null
+    languages: null
+    device: null
+    mode: "online"
+    credential: {en: "ISLRTC course (certificate details not stated)", hi: "ISLRTC कोर्स (सर्टिफ़िकेट की जानकारी नहीं)"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["sign_language"]
+    skill_depth: {sign_language: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:islrtc.nic.in"
+    source_url: "https://islrtc.nic.in/online-basic-isl-course-in-self-learning-mode/"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: self-learning course with 10 modules (greetings, introductions, common words, colours and shapes, grammar, need-based vocabulary, situational conversation) and a quiz per module; aimed at government staff, educators and public-facing staff. Fee, hours, language and device not stated -> null."
+  - id: "life_alison_diabetes_awareness"
+    title: {en: "Global Health Initiative: Diabetes Awareness", hi: "वैश्विक स्वास्थ्य पहल: डायबिटीज़ जागरूकता"}
+    provider: "Alison"
+    url: "https://alison.com/course/global-health-initiative-diabetes-awareness-revised"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["diabetes_awareness"]
+    skill_depth: {diabetes_awareness: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/global-health-initiative-diabetes-awareness-revised"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course: types of diabetes, facts, symptoms and diagnosis, prevention and coping. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "life_alison_diabetes_management_diet"
+    title: {en: "Understanding Diabetes Management and a Balanced Diet", hi: "डायबिटीज़ प्रबंधन और संतुलित आहार को समझना"}
+    provider: "Alison"
+    url: "https://alison.com/course/understanding-diabetes-management-and-balanced-diet"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["diabetes_awareness", "nutrition_basics"]
+    skill_depth: {diabetes_awareness: intermediate, nutrition_basics: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/understanding-diabetes-management-and-balanced-diet"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Intermediate course: insulin, type 1 vs type 2, complications, hypo- and hyperglycaemia, person-centred support and diet. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "life_alison_intro_self_defense"
+    title: {en: "Introduction to Self-Defense for Beginners", hi: "शुरुआती लोगों के लिए आत्मरक्षा"}
+    provider: "Alison"
+    url: "https://alison.com/course/introduction-to-self-defense-for-beginners"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 3.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["self_defence"]
+    skill_depth: {self_defence: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/introduction-to-self-defense-for-beginners"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course: escaping bear hugs, chokeholds and wrist grabs, knife attacks, multiple opponents and ground defence. Practise with a partner. Page read: average 3-4 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "life_alison_krav_maga_basics"
+    title: {en: "Basics of Krav Maga Self-Defense", hi: "क्राव मागा आत्मरक्षा की बुनियादी बातें"}
+    provider: "Alison"
+    url: "https://alison.com/course/basics-of-krav-maga-self-defense"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 3.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["self_defence"]
+    skill_depth: {self_defence: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/basics-of-krav-maga-self-defense"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Stance and footwork, Retzev drills, defending against chokes, punches and knife attacks; page labels it 'Advanced Level'. Page read: average 3-4 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "life_alison_positive_parenting"
+    title: {en: "Positive Parenting Skills and Techniques", hi: "सकारात्मक पेरेंटिंग के कौशल और तरीके"}
+    provider: "Alison"
+    url: "https://alison.com/course/positive-parenting-skills-and-techniques"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["parenting"]
+    skill_depth: {parenting: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/positive-parenting-skills-and-techniques"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Parent-child relationships, behaviour as communication, discipline, boundaries and consequences; page labels it 'Intermediate Level'. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "life_alison_essential_baby_care"
+    title: {en: "Essential Baby Care: A Guide to Raising a Happy and Healthy Infant", hi: "शिशु की ज़रूरी देखभाल: स्वस्थ और ख़ुश बच्चे की परवरिश"}
+    provider: "Alison"
+    url: "https://alison.com/course/essential-baby-care-a-guide-to-raising-a-happy-and-healthy-infant"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["baby_care", "parenting"]
+    skill_depth: {baby_care: intermediate, parenting: intermediate}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/essential-baby-care-a-guide-to-raising-a-happy-and-healthy-infant"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Newborn bathing, navel care, rashes, diarrhoea, immunisation, teething and baby food; page labels it 'Advanced Level'. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "life_spoken_pregnancy_breastfeeding_en"
+    title: {en: "Pregnancy, Breastfeeding and Growth Monitoring - video tutorials", hi: "गर्भावस्था, स्तनपान और विकास की निगरानी - वीडियो ट्यूटोरियल"}
+    provider: "Spoken Tutorial, IIT Bombay"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Pregnancy%2C+Breastfeeding+and+Growth+Monitoring&search_language=English"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 6
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["baby_care"]
+    skill_depth: {baby_care: basic}
+    fields: []
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:spoken-tutorial.org"
+    source_url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Pregnancy%2C+Breastfeeding+and+Growth+Monitoring&search_language=English"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Tutorial list read: 35 English tutorials, level Basic (breastfeeding holds and latching, colostrum, kangaroo mother care, skin-to-skin after C-section, growth charts). Not offered in Hindi. total_hours 6 is our estimate (35 x ~10 min). Videos play in a phone browser."

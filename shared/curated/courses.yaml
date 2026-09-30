@@ -698,8 +698,8 @@ courses:
     credential: {en: "Company certificate / digital badge", hi: "कंपनी का सर्टिफ़िकेट / डिजिटल बैज"}
     recognition: "industry"
     prerequisites: []
-    skills: ["cyber_safety"]
-    skill_depth: {cyber_safety: basic}
+    skills: ["cyber_safety", "cybersecurity_basics"]
+    skill_depth: {cyber_safety: basic, cybersecurity_basics: basic}
     fields: ["it_support", "bfsi_accounts"]
     free_alternative_id: null
     why_paid: null

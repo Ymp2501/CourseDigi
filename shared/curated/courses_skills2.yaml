@@ -1,0 +1,1282 @@
+# CourseDigi courses for the second "Learn a skill" batch (trades and digital skills added with the
+# study_school group). Same record format as courses.yaml (shared/CONTRACT.md §3); every course carries
+# skill_depth. Pages were read on 2026-09-30 (source "apify:<host>"); records built only from a search
+# snippet are verified: false with null cost/hours/language/device, so they are stored but not recommended.
+# Student and life-skill courses of the same batch are in courses_life.yaml. Run: python3 shared/validate.py
+
+version: 1
+courses:
+  - id: "skl_coursera_arduino_platform"
+    title: {en: "The Arduino Platform and C Programming", hi: "आर्डुइनो प्लेटफ़ॉर्म और C प्रोग्रामिंग"}
+    provider: "Coursera (University of California, Irvine)"
+    url: "https://www.coursera.org/learn/arduino-platform"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid", hi: "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड"}
+    total_hours: 10
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफिकेट (पेड)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["arduino_basics"]
+    skill_depth: {arduino_basics: intermediate}
+    fields: ["electrical_electronics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/arduino-platform"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: 1 week at 10 hours (10 h); basic programming helpful; needs a computer for the Arduino IDE."
+  - id: "skl_spoken_arduino_en"
+    title: {en: "Arduino video tutorials (English)", hi: "आर्डुइनो वीडियो ट्यूटोरियल (अंग्रेज़ी)"}
+    provider: "Spoken Tutorial, IIT Bombay"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Arduino&search_language=English"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 5
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["arduino_basics"]
+    skill_depth: {arduino_basics: basic}
+    fields: ["electrical_electronics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:spoken-tutorial.org"
+    source_url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Arduino&search_language=English"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Tutorial list read: 27 English tutorials (basic 1-12, intermediate IoT/robot 13-16, advanced 17+). total_hours 5 is our estimate (27 x ~10 min). Practice needs a computer and an Arduino board."
+  - id: "skl_spoken_arduino_hi"
+    title: {en: "Arduino video tutorials (Hindi)", hi: "आर्डुइनो वीडियो ट्यूटोरियल (हिंदी)"}
+    provider: "Spoken Tutorial, IIT Bombay"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Arduino&search_language=Hindi"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 3
+    languages: ["hi"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["arduino_basics"]
+    skill_depth: {arduino_basics: basic}
+    fields: ["electrical_electronics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:spoken-tutorial.org"
+    source_url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Arduino&search_language=Hindi"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Tutorial list read: 17 Hindi tutorials (basic 1-12, advanced 13-17). total_hours 3 is our estimate (17 x ~10 min). Practice needs a computer and an Arduino board."
+  - id: "skl_alison_theory_of_beekeeping"
+    title: {en: "Theory of Beekeeping", hi: "मधुमक्खी पालन का सिद्धांत"}
+    provider: "Alison"
+    url: "https://alison.com/course/theory-of-beekeeping"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["beekeeping"]
+    skill_depth: {beekeeping: basic}
+    fields: ["agriculture_allied"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/theory-of-beekeeping"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Honeybee biology and colony management; page labels it 'Advanced Level'. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_beekeeping_102"
+    title: {en: "Beekeeping 102: Beekeeping Equipment and Hive Types", hi: "मधुमक्खी पालन 102: उपकरण और छत्तों के प्रकार"}
+    provider: "Alison"
+    url: "https://alison.com/course/beekeeping-102-beekeeping-equipment-and-hive-types"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 3.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["beekeeping"]
+    skill_depth: {beekeeping: intermediate}
+    fields: ["agriculture_allied"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/beekeeping-102-beekeeping-equipment-and-hive-types"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Smoker, hives, gloves and hive types; page labels it 'Advanced Level'. Page read: average 3-4 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_essentials_fish_farming"
+    title: {en: "Essentials of Fish Farming", hi: "मछली पालन की ज़रूरी बातें"}
+    provider: "Alison"
+    url: "https://alison.com/course/essentials-of-fish-farming"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["fish_farming"]
+    skill_depth: {fish_farming: intermediate}
+    fields: ["agriculture_allied"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/essentials-of-fish-farming"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page labels it 'Intermediate Level'. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_alison_agri_science_gardening_aquaculture"
+    title: {en: "Agricultural Science - Gardening, Animal Farming and Aquaculture", hi: "कृषि विज्ञान - बागवानी, पशुपालन और मछली पालन"}
+    provider: "Alison"
+    url: "https://alison.com/course/agricultural-science-gardening-animal-farming-and-aquaculture"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["gardening_nursery", "fish_farming"]
+    skill_depth: {gardening_nursery: basic, fish_farming: basic}
+    fields: ["agriculture_allied"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/agricultural-science-gardening-animal-farming-and-aquaculture"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course: home gardening, ornamentals, permaculture, aquaculture, cattle and milk. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_alison_kitchen_gardening"
+    title: {en: "Kitchen Gardening - The Complete Guide", hi: "किचन गार्डनिंग - पूरी गाइड"}
+    provider: "Alison"
+    url: "https://alison.com/course/kitchen-gardening-the-complete-guide"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["gardening_nursery"]
+    skill_depth: {gardening_nursery: basic}
+    fields: ["agriculture_allied"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/kitchen-gardening-the-complete-guide"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Crop rotation, soil, beds, pests and harvest; page labels it 'Intermediate Level'. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_intro_hydroponics_gardening"
+    title: {en: "Introduction to Hydroponics Gardening", hi: "हाइड्रोपोनिक्स बागवानी का परिचय"}
+    provider: "Alison"
+    url: "https://alison.com/course/introduction-to-hydroponics-gardening"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["hydroponics"]
+    skill_depth: {hydroponics: basic}
+    fields: ["agriculture_allied"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/introduction-to-hydroponics-gardening"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Hydroponic systems, plant nutrients, pests, growing media and a backyard greenhouse; page labels it 'Intermediate Level'. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_hydroponics_aquaponics"
+    title: {en: "Introduction to Hydroponics and Aquaponics", hi: "हाइड्रोपोनिक्स और एक्वापोनिक्स का परिचय"}
+    provider: "Alison"
+    url: "https://alison.com/course/introduction-to-hydroponics-and-aquaponics"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 4.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["hydroponics"]
+    skill_depth: {hydroponics: intermediate}
+    fields: ["agriculture_allied"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/introduction-to-hydroponics-and-aquaponics"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Soilless cultivation systems, aquaponics, wick systems and aeroponics; page labels it 'Intermediate Level'. Page read: average 4-5 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_basics_house_painting"
+    title: {en: "Basics of House Painting", hi: "घर की पेंटिंग की बुनियादी बातें"}
+    provider: "Alison"
+    url: "https://alison.com/course/basics-of-house-painting"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["house_painting"]
+    skill_depth: {house_painting: basic}
+    fields: ["construction_plumbing"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/basics-of-house-painting"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course: PPE, colour matching, doors and windows, exterior rolling and brushing, self-employment. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_alison_painter_decorator"
+    title: {en: "Become a Painter and Decorator", hi: "पेंटर और डेकोरेटर बनें"}
+    provider: "Alison"
+    url: "https://alison.com/course/become-a-painter-and-decorator"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 5.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["house_painting"]
+    skill_depth: {house_painting: intermediate}
+    fields: ["construction_plumbing"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/become-a-painter-and-decorator"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner-labelled course: paint, wallpaper and tiles on any surface, working at heights, PPE and running a business. Page read: average 5-6 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_intro_home_improvement"
+    title: {en: "Introduction to Home Improvement", hi: "घर सुधार (होम इम्प्रूवमेंट) का परिचय"}
+    provider: "Alison"
+    url: "https://alison.com/course/introduction-to-home-improvement"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["house_painting", "interior_design"]
+    skill_depth: {house_painting: basic, interior_design: basic}
+    fields: ["construction_plumbing"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/introduction-to-home-improvement"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Painting, wallpapering and tiling walls, and simple plumbing fixes. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_intro_carpentry"
+    title: {en: "Introduction to Carpentry", hi: "बढ़ईगीरी का परिचय"}
+    provider: "Alison"
+    url: "https://alison.com/course/introduction-to-carpentry-revised"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["carpentry"]
+    skill_depth: {carpentry: basic}
+    fields: ["construction_plumbing"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/introduction-to-carpentry-revised"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course: scope of carpentry, building materials, fasteners and adhesives, hand and power tools, safety. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_alison_becoming_a_carpenter"
+    title: {en: "Basics of Becoming a Carpenter", hi: "कारपेंटर बनने की बुनियादी बातें"}
+    provider: "Alison"
+    url: "https://alison.com/course/basics-of-becoming-a-carpenter"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 3.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["carpentry"]
+    skill_depth: {carpentry: intermediate}
+    fields: ["construction_plumbing"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/basics-of-becoming-a-carpenter"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner-labelled course: measurement, tool care, wood types, wall and roof framing, windows and doors, wood flooring. Page read: average 3-4 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_sidh_carpenter_wooden_furniture"
+    title: {en: "Carpenter Wooden Furniture", hi: "कारपेंटर - लकड़ी का फ़र्नीचर"}
+    provider: "Skill India Digital Hub"
+    url: "https://www.skillindiadigital.gov.in/courses/detail/7443462f-f779-4ef4-8124-823b51d92fbc"
+    cost_inr: null
+    cost_note: {en: "Cost not confirmed (page could not be read) - check the course page", hi: "कीमत की पुष्टि नहीं (पेज नहीं खुला) - कोर्स पेज देखें"}
+    total_hours: null
+    languages: null
+    device: null
+    mode: "online"
+    credential: {en: "Skill India Digital Hub certificate, if offered", hi: "स्किल इंडिया डिजिटल हब सर्टिफ़िकेट, यदि उपलब्ध"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["carpentry"]
+    skill_depth: {carpentry: intermediate}
+    fields: ["construction_plumbing"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.skillindiadigital.gov.in"
+    source_url: "https://www.skillindiadigital.gov.in/courses/detail/7443462f-f779-4ef4-8124-823b51d92fbc"
+    verified: false
+    verified_at: null
+    notes: "From search snippet; not page-verified (the SIDH page is JavaScript-rendered and came back empty). Snippet: overview of client coordination, team supervision and quality check. Cost, hours, language and device unknown -> null (not recommendable until checked)."
+  - id: "skl_sidh_helper_shuttering_carpenter_hi"
+    title: {en: "Helper Shuttering Carpenter - Hindi", hi: "हेल्पर शटरिंग कारपेंटर - हिंदी"}
+    provider: "Skill India Digital Hub"
+    url: "https://www.skillindiadigital.gov.in/courses/detail/d3ae9385-8c03-4515-99a3-5a7b00432bd0"
+    cost_inr: null
+    cost_note: {en: "Cost not confirmed (page could not be read) - check the course page", hi: "कीमत की पुष्टि नहीं (पेज नहीं खुला) - कोर्स पेज देखें"}
+    total_hours: null
+    languages: null
+    device: null
+    mode: "online"
+    credential: {en: "Skill India Digital Hub certificate, if offered", hi: "स्किल इंडिया डिजिटल हब सर्टिफ़िकेट, यदि उपलब्ध"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["carpentry"]
+    skill_depth: {carpentry: basic}
+    fields: ["construction_plumbing"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.skillindiadigital.gov.in"
+    source_url: "https://www.skillindiadigital.gov.in/courses/detail/d3ae9385-8c03-4515-99a3-5a7b00432bd0"
+    verified: false
+    verified_at: null
+    notes: "From search snippet; not page-verified (JavaScript page). Title says Hindi, but language is left null until the page is read. Snippet: identify types of shutters and materials. Cost/hours/device unknown -> null."
+  - id: "skl_alison_gel_manicure_nail_artistry"
+    title: {en: "Gel Manicure and Nail Artistry", hi: "जेल मैनीक्योर और नेल आर्ट"}
+    provider: "Alison"
+    url: "https://alison.com/course/gel-manicure-and-nail-artistry"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["nail_art"]
+    skill_depth: {nail_art: basic}
+    fields: ["beauty_wellness"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/gel-manicure-and-nail-artistry"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Manicure, pedicure, nail art, gel/shellac and a salon plan; page labels it 'Advanced Level'. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_manicure_nail_artistry_techniques"
+    title: {en: "Manicure and Nail Artistry Techniques", hi: "मैनीक्योर और नेल आर्ट की तकनीकें"}
+    provider: "Alison"
+    url: "https://alison.com/course/manicure-and-nail-artistry-techniques"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 3.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["nail_art"]
+    skill_depth: {nail_art: intermediate}
+    fields: ["beauty_wellness"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/manicure-and-nail-artistry-techniques"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Client safety, sterilising, cuticle care, gel and polish, extensions, nail art and pricing; page labels it 'Advanced Level'. Page read: average 3-4 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_upper_body_massage"
+    title: {en: "Upper Body Massage Therapy", hi: "ऊपरी शरीर की मसाज थेरेपी"}
+    provider: "Alison"
+    url: "https://alison.com/course/upper-body-massage-therapy"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 3.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["massage_therapy"]
+    skill_depth: {massage_therapy: basic}
+    fields: ["beauty_wellness"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/upper-body-massage-therapy"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Back, shoulder and neck massage, essential oils and Indian head massage; page labels it 'Intermediate Level'. Page read: average 3-4 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_alison_diploma_massage_therapy"
+    title: {en: "Diploma in Massage Therapy", hi: "मसाज थेरेपी में डिप्लोमा"}
+    provider: "Alison"
+    url: "https://alison.com/course/diploma-in-massage-therapy"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 8
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison diploma (CPD-accredited course)", hi: "एलिसन डिप्लोमा (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["massage_therapy"]
+    skill_depth: {massage_therapy: intermediate}
+    fields: ["beauty_wellness"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/diploma-in-massage-therapy"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Sports, deep tissue, hot stone, prenatal, reflexology and lymphatic massage, plus running a business; page labels it 'Advanced Level'. Page read: average 6-10 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_alison_soap_making_masterclass"
+    title: {en: "Soap Making Masterclass", hi: "साबुन बनाने की मास्टरक्लास"}
+    provider: "Alison"
+    url: "https://alison.com/course/soap-making-masterclass"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["soap_candle_making"]
+    skill_depth: {soap_candle_making: basic}
+    fields: ["beauty_wellness", "sales_retail_ecommerce"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/soap-making-masterclass"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course: saponification, melt-and-pour, hot and cold process, safety. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_alison_basics_candle_making"
+    title: {en: "Basics of Candle Making", hi: "मोमबत्ती बनाने की बुनियादी बातें"}
+    provider: "Alison"
+    url: "https://alison.com/course/basics-of-candle-making"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 3.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["soap_candle_making"]
+    skill_depth: {soap_candle_making: intermediate}
+    fields: ["sales_retail_ecommerce"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/basics-of-candle-making"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner-labelled course: waxes, wicks, soy and gel candles, safety and branding a candle business. Page read: average 3-4 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_garuda_dgca_small_rpc"
+    title: {en: "DGCA-certified drone pilot training (small class RPC)", hi: "DGCA प्रमाणित ड्रोन पायलट ट्रेनिंग (स्मॉल क्लास RPC)"}
+    provider: "Garuda Aerospace (DGCA-approved RPTO)"
+    url: "https://www.garudaaerospace.com/training/courses/drone-pilots-course-dgca-certified-drone-pilot-training"
+    cost_inr: 29500
+    cost_note: {en: "₹25,000 + 18% GST (about ₹29,500)", hi: "₹25,000 + 18% GST (लगभग ₹29,500)"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 48
+    languages: ["en"]
+    device: "phone"
+    mode: "blended"
+    credential: {en: "DGCA Remote Pilot Certificate (small class)", hi: "DGCA रिमोट पायलट सर्टिफ़िकेट (स्मॉल क्लास)"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["drone_pilot"]
+    skill_depth: {drone_pilot: intermediate}
+    fields: ["agriculture_allied"]
+    free_alternative_id: null
+    why_paid: {en: "The DGCA remote pilot certificate needed to fly drones for work is only given by DGCA-approved training organisations; no free course leads to it.", hi: "काम के लिए ड्रोन उड़ाने को ज़रूरी DGCA रिमोट पायलट सर्टिफ़िकेट केवल DGCA-मान्य ट्रेनिंग संस्थान देते हैं; कोई मुफ़्त कोर्स यह नहीं देता।"}
+    level: 2
+    source: "apify:www.garudaaerospace.com"
+    source_url: "https://www.garudaaerospace.com/training/courses/drone-pilots-course-dgca-certified-drone-pilot-training"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: DGCA small-class RPC course, ₹25,000 excluding GST, 6 days (2 days online theory + 4 days on-site practical). total_hours 48 is our estimate (6 days x ~8 h). Teaching language not stated (English page). Theory is online; practical needs travel to the training site."
+  - id: "skl_igrua_drone_training"
+    title: {en: "Drone pilot training (DGCA RPC)", hi: "ड्रोन पायलट ट्रेनिंग (DGCA RPC)"}
+    provider: "IGRUA (Indira Gandhi Rashtriya Uran Akademi, Ministry of Civil Aviation)"
+    url: "https://igrua.gov.in/drone-training"
+    cost_inr: null
+    cost_note: {en: "Fee not shown on the page - ask IGRUA", hi: "पेज पर फ़ीस नहीं - IGRUA से पूछें"}
+    total_hours: 40
+    languages: null
+    device: "phone"
+    mode: "in_person"
+    credential: {en: "DGCA Remote Pilot Certificate", hi: "DGCA रिमोट पायलट सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["drone_pilot"]
+    skill_depth: {drone_pilot: intermediate}
+    fields: ["agriculture_allied"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:igrua.gov.in"
+    source_url: "https://igrua.gov.in/drone-training"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: DGCA-certified RPC training with a partner, 5 days; needs class 10 pass, age 18+, Aadhaar and a medical; centres include Gurugram, Gwalior, Bhopal, Kangra, Bangalore and Coimbatore. Fee and language not on the page -> null (not recommendable until checked). total_hours 40 is our estimate (5 days x 8 h)."
+  - id: "skl_sidh_drone_developer_programme"
+    title: {en: "Drone Developer Certification Programme", hi: "ड्रोन डेवलपर सर्टिफ़िकेशन प्रोग्राम"}
+    provider: "Skill India Digital Hub"
+    url: "https://www.skillindiadigital.gov.in/courses/detail/3c56b60a-16db-4d38-9f02-7ec4fda6aab5"
+    cost_inr: null
+    cost_note: {en: "Cost not confirmed (page could not be read) - check the course page", hi: "कीमत की पुष्टि नहीं (पेज नहीं खुला) - कोर्स पेज देखें"}
+    total_hours: null
+    languages: null
+    device: null
+    mode: "online"
+    credential: {en: "Skill India Digital Hub certificate, if offered", hi: "स्किल इंडिया डिजिटल हब सर्टिफ़िकेट, यदि उपलब्ध"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["drone_pilot"]
+    skill_depth: {drone_pilot: basic}
+    fields: ["agriculture_allied"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.skillindiadigital.gov.in"
+    source_url: "https://www.skillindiadigital.gov.in/courses/detail/3c56b60a-16db-4d38-9f02-7ec4fda6aab5"
+    verified: false
+    verified_at: null
+    notes: "From search snippet; not page-verified (JavaScript page). Snippet: a foundation in drone technology, to understand and operate drones. Cost/hours/language/device unknown -> null."
+  - id: "skl_alison_diploma_interior_design"
+    title: {en: "Diploma in Interior Design", hi: "इंटीरियर डिज़ाइन में डिप्लोमा"}
+    provider: "Alison"
+    url: "https://alison.com/course/diploma-in-interior-design"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 12.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison diploma (CPD-accredited course)", hi: "एलिसन डिप्लोमा (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["interior_design"]
+    skill_depth: {interior_design: intermediate}
+    fields: ["design_video", "construction_plumbing"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/diploma-in-interior-design"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Diploma-level course on interior design principles, space, colour and materials. Page read: average 10-15 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_alison_pest_control_management"
+    title: {en: "Pest Control and Management", hi: "कीट नियंत्रण और प्रबंधन"}
+    provider: "Alison"
+    url: "https://alison.com/course/pest-control-and-management"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["pest_control"]
+    skill_depth: {pest_control: basic}
+    fields: ["agriculture_allied", "hospitality_food"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/pest-control-and-management"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course: pest types and life cycles, chemical and non-chemical control, pesticide application, residential/commercial/industrial control. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_alison_pest_control_strategies"
+    title: {en: "Comprehensive Guide to Pest Control and Management Strategies", hi: "कीट नियंत्रण और प्रबंधन की रणनीतियों की पूरी गाइड"}
+    provider: "Alison"
+    url: "https://alison.com/course/comprehensive-guide-to-pest-control-and-management-strategies"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 3.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["pest_control"]
+    skill_depth: {pest_control: intermediate}
+    fields: ["agriculture_allied", "hospitality_food"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/comprehensive-guide-to-pest-control-and-management-strategies"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Intermediate course: site assessment, Integrated Pest Management plans, monitoring programmes. Page read: average 3-4 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_dog_grooming_basics"
+    title: {en: "Dog Grooming: The Basics and Business Setup", hi: "डॉग ग्रूमिंग: बुनियादी बातें और बिज़नेस शुरू करना"}
+    provider: "Alison"
+    url: "https://alison.com/course/dog-grooming-the-basics-and-business-setup"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["pet_grooming"]
+    skill_depth: {pet_grooming: intermediate}
+    fields: ["agriculture_allied"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/dog-grooming-the-basics-and-business-setup"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Intermediate course: grooming tools, brushing and combing, grooming emergencies, muzzling and starting a grooming business. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_alison_basics_of_pet_care"
+    title: {en: "Basics of Pet Care", hi: "पालतू जानवरों की देखभाल की बुनियादी बातें"}
+    provider: "Alison"
+    url: "https://alison.com/course/basics-of-pet-care"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["pet_grooming"]
+    skill_depth: {pet_grooming: basic}
+    fields: ["agriculture_allied"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/basics-of-pet-care"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Animal welfare, health, nutrition, hygiene and first aid for dogs, cats, birds and fish; page labels it 'Advanced Level'. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_coursera_google_ux_foundations"
+    title: {en: "Foundations of User Experience (UX) Design", hi: "यूज़र एक्सपीरियंस (UX) डिज़ाइन की नींव"}
+    provider: "Coursera (Google)"
+    url: "https://www.coursera.org/learn/foundations-user-experience-design"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid", hi: "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड"}
+    total_hours: 10
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफिकेट (पेड)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ui_ux_design"]
+    skill_depth: {ui_ux_design: intermediate}
+    fields: ["design_video", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/foundations-user-experience-design"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: Beginner, 1 week at 10 hours (10 h), subtitles in 11 languages; course 1 of the Google UX Design Professional Certificate."
+  - id: "skl_alison_complete_guide_ux_design"
+    title: {en: "A Complete Guide to User Experience Design", hi: "यूज़र एक्सपीरियंस डिज़ाइन की पूरी गाइड"}
+    provider: "Alison"
+    url: "https://alison.com/course/a-complete-guide-to-user-experience-design"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["ui_ux_design"]
+    skill_depth: {ui_ux_design: basic}
+    fields: ["design_video", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/a-complete-guide-to-user-experience-design"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "UX principles, product/market fit, user interviews, A/B testing and the UX process; page labels it 'Advanced Level'. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_coursera_google_foundations_cybersecurity"
+    title: {en: "Foundations of Cybersecurity", hi: "साइबर सिक्योरिटी की नींव"}
+    provider: "Coursera (Google)"
+    url: "https://www.coursera.org/learn/foundations-of-cybersecurity"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid", hi: "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड"}
+    total_hours: 10
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफिकेट (पेड)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["cybersecurity_basics"]
+    skill_depth: {cybersecurity_basics: intermediate}
+    fields: ["it_support"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/foundations-of-cybersecurity"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: Beginner, 1 week at 10 hours (10 h), subtitles in 12 languages; course 1 of the Google Cybersecurity Professional Certificate."
+  - id: "skl_alison_freelance_mastery"
+    title: {en: "Freelance Mastery: Your Complete Guide", hi: "फ्रीलांस मास्टरी: पूरी गाइड"}
+    provider: "Alison"
+    url: "https://alison.com/course/freelance-mastery-your-complete-guide"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["freelancing"]
+    skill_depth: {freelancing: basic}
+    fields: ["digital_marketing", "data_entry_backoffice"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/freelance-mastery-your-complete-guide"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Profile, portfolio, platforms, marketing, negotiation, pricing and tools; page labels it 'Intermediate Level'. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_principles_dynamics_freelancing"
+    title: {en: "Principles and Dynamics of Freelancing", hi: "फ्रीलांसिंग के सिद्धांत और तरीके"}
+    provider: "Alison"
+    url: "https://alison.com/course/principles-and-dynamics-of-freelancing"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 4.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["freelancing"]
+    skill_depth: {freelancing: intermediate}
+    fields: ["digital_marketing", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/principles-and-dynamics-of-freelancing"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Intermediate course on proposals, client channels and delivery; examples lean towards software/tech freelancing. Page read: average 4-5 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_freelance_translator"
+    title: {en: "Working as a Freelance Translator", hi: "फ्रीलांस अनुवादक के रूप में काम"}
+    provider: "Alison"
+    url: "https://alison.com/course/working-as-a-freelance-translator"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["translation", "freelancing"]
+    skill_depth: {translation: basic, freelancing: basic}
+    fields: ["office_admin_hr"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/working-as-a-freelance-translator"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Translator vs interpreter, CAT tools and finding clients; page labels it 'Intermediate Level'. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_alison_professional_translator"
+    title: {en: "Working as a Professional Translator", hi: "पेशेवर अनुवादक के रूप में काम"}
+    provider: "Alison"
+    url: "https://alison.com/course/working-as-a-professional-translator"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["translation"]
+    skill_depth: {translation: intermediate}
+    fields: ["office_admin_hr"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/working-as-a-professional-translator"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Employment models, CAT tools, review, terminology, quality and post-editing; page labels it 'Intermediate Level'. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_mit_app_inventor_beginner"
+    title: {en: "MIT App Inventor beginner tutorials", hi: "MIT ऐप इन्वेंटर: शुरुआती ट्यूटोरियल"}
+    provider: "MIT App Inventor"
+    url: "https://appinventor.mit.edu/explore/ai2/beginner-videos"
+    cost_inr: 0
+    cost_note: {en: "Free tool and tutorials", hi: "मुफ़्त टूल और ट्यूटोरियल"}
+    total_hours: 4
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["android_app_dev"]
+    skill_depth: {android_app_dev: basic}
+    fields: ["web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:appinventor.mit.edu"
+    source_url: "https://appinventor.mit.edu/explore/ai2/beginner-videos"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: 4 beginner video tutorials of about 1 hour each (4x1=4 h). Coding needs a Mac/Windows computer or Chromebook; apps are tested on an Android phone or tablet. No certificate mentioned."
+  - id: "skl_coursera_android_app_development"
+    title: {en: "Get Started with Android App Development", hi: "एंड्रॉयड ऐप डेवलपमेंट की शुरुआत"}
+    provider: "Coursera (SkillUp)"
+    url: "https://www.coursera.org/learn/get-started-with-android-app-development"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid", hi: "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड"}
+    total_hours: 6
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफिकेट (पेड)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["android_app_dev"]
+    skill_depth: {android_app_dev: intermediate}
+    fields: ["web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/get-started-with-android-app-development"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: Beginner, 6 hours; needs a Windows/Linux/macOS computer for Android Studio; final project is a fitness tracker app."
+  - id: "skl_spoken_android_kotlin_en"
+    title: {en: "Android app using Kotlin - video tutorials", hi: "कोटलिन से एंड्रॉयड ऐप - वीडियो ट्यूटोरियल"}
+    provider: "Spoken Tutorial, IIT Bombay"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Android+app+using+Kotlin&search_language=English"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 2
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["android_app_dev"]
+    skill_depth: {android_app_dev: intermediate}
+    fields: ["web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:spoken-tutorial.org"
+    source_url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Android+app+using+Kotlin&search_language=English"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Tutorial list read: 10 English tutorials (6 basic, 4 intermediate) using Android Studio 3.x. total_hours 2 is our estimate (10 x ~10 min); practice time is extra."
+  - id: "skl_coursera_ai_for_everyone"
+    title: {en: "AI For Everyone", hi: "सबके लिए AI"}
+    provider: "Coursera (DeepLearning.AI)"
+    url: "https://www.coursera.org/learn/ai-for-everyone"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit; the certificate needs payment (price varies by region, not shown) or financial aid", hi: "मुफ़्त में एनरोल/ऑडिट; सर्टिफिकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से, पेज पर नहीं) या फ़ाइनेंशियल एड"}
+    total_hours: 7
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफिकेट (पेड)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ai_ml_basics"]
+    skill_depth: {ai_ml_basics: basic}
+    fields: ["data_analytics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/ai-for-everyone"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Page read: Beginner, 7 hours, non-technical; meta description says 'Enroll for free'; subtitles in 20+ languages."
+  - id: "skl_alison_diploma_fundamentals_ai"
+    title: {en: "Diploma in Fundamentals of Artificial Intelligence", hi: "आर्टिफिशियल इंटेलिजेंस की बुनियाद में डिप्लोमा"}
+    provider: "Alison"
+    url: "https://alison.com/course/diploma-in-fundamentals-of-artificial-intelligence"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 12.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison diploma (CPD-accredited course)", hi: "एलिसन डिप्लोमा (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["ai_ml_basics"]
+    skill_depth: {ai_ml_basics: intermediate}
+    fields: ["data_analytics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/diploma-in-fundamentals-of-artificial-intelligence"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "AI definitions, heuristics and search, knowledge representation and planning; page labels it 'Advanced Level'. Page read: average 10-15 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_mobile_photography"
+    title: {en: "Mobile Photography", hi: "मोबाइल फोटोग्राफी"}
+    provider: "Alison"
+    url: "https://alison.com/course/mobile-photography"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["photography"]
+    skill_depth: {photography: basic}
+    fields: ["design_video"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/mobile-photography"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Phone lenses, focus, light and shooting techniques; page labels it 'Intermediate Level'. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_beginner_digital_photography"
+    title: {en: "Beginner Digital Photography", hi: "डिजिटल फोटोग्राफी की शुरुआत"}
+    provider: "Alison"
+    url: "https://alison.com/course/beginner-digital-photography"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["photography"]
+    skill_depth: {photography: intermediate}
+    fields: ["design_video"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/beginner-digital-photography"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course on camera modes, lenses, shutter/aperture/ISO, light, and editing in Photoshop and Lightroom; needs a camera for practice. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_blender_3d_modelling"
+    title: {en: "Getting Started with Blender and 3D Modelling", hi: "ब्लेंडर और 3D मॉडलिंग की शुरुआत"}
+    provider: "Alison"
+    url: "https://alison.com/course/getting-started-with-blender-and-3d-modelling"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 3.5
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["blender_3d"]
+    skill_depth: {blender_3d: basic}
+    fields: ["design_video"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/getting-started-with-blender-and-3d-modelling"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course: Blender interface, modelling, mesh topology, PBR materials and 3-point lighting. Videos play on the Alison app, but Blender needs a computer. Page read: average 3-4 hours (midpoint used)."
+  - id: "skl_spoken_blender_41_en"
+    title: {en: "Blender 4.1 video tutorials", hi: "ब्लेंडर 4.1 वीडियो ट्यूटोरियल"}
+    provider: "Spoken Tutorial, IIT Bombay"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Blender+4.1&search_language=English"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 2
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "No certificate (learning only)", hi: "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["blender_3d"]
+    skill_depth: {blender_3d: intermediate}
+    fields: ["design_video"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:spoken-tutorial.org"
+    source_url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Blender+4.1&search_language=English"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Tutorial list read: 9 English tutorials (basic 1-4: install, navigation, camera; intermediate 5-9: model and animate a car). total_hours 2 is our estimate (9 x ~12 min); practice time is extra."
+  - id: "skl_alison_basics_technical_writing"
+    title: {en: "Basics of Technical Writing", hi: "तकनीकी लेखन की बुनियादी बातें"}
+    provider: "Alison"
+    url: "https://alison.com/course/basics-of-technical-writing"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["technical_writing"]
+    skill_depth: {technical_writing: basic}
+    fields: ["office_admin_hr", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/basics-of-technical-writing"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course: audience, tone, clarity and style guides. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_alison_technical_writing_essentials"
+    title: {en: "Technical Writing Essentials", hi: "तकनीकी लेखन की ज़रूरी बातें"}
+    provider: "Alison"
+    url: "https://alison.com/course/technical-writing-essentials"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["technical_writing"]
+    skill_depth: {technical_writing: intermediate}
+    fields: ["office_admin_hr", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/technical-writing-essentials"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner-labelled course: conventions, headings/figures/tables, research sources, document types and instruction manuals. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_alison_working_as_virtual_assistant"
+    title: {en: "Working as a Virtual Assistant", hi: "वर्चुअल असिस्टेंट के रूप में काम"}
+    provider: "Alison"
+    url: "https://alison.com/course/working-as-a-virtual-assistant"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["virtual_assistant"]
+    skill_depth: {virtual_assistant: basic}
+    fields: ["office_admin_hr", "data_entry_backoffice"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/working-as-a-virtual-assistant"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course: virtual teams, choosing a niche, tools, finding clients and data security. Page read: average 1.5-3 hours (midpoint used); also offered in Spanish. Alison has Android/iOS apps."
+  - id: "skl_alison_virtual_assistant_professional"
+    title: {en: "Virtual Assistant Professional Skills", hi: "वर्चुअल असिस्टेंट के पेशेवर कौशल"}
+    provider: "Alison"
+    url: "https://alison.com/course/virtual-assistant-professional-skills"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 5.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["virtual_assistant"]
+    skill_depth: {virtual_assistant: intermediate}
+    fields: ["office_admin_hr", "data_entry_backoffice"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/virtual-assistant-professional-skills"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Intermediate course: scope of work, marketplaces, portfolio, rates, contracts (MSA/SOW) and KPIs. Page read: average 5-6 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_how_to_use_3d_printer"
+    title: {en: "How To Use A 3D Printer", hi: "3D प्रिंटर कैसे चलाएँ"}
+    provider: "Alison"
+    url: "https://alison.com/course/how-to-use-a-3d-printer-revised"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 2.25
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["printing_3d"]
+    skill_depth: {printing_3d: basic}
+    fields: ["mechanical_manufacturing", "design_video"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/how-to-use-a-3d-printer-revised"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Beginner course: setting up a desktop 3D printer, 3D Builder software, model repair and filament. Page read: average 1.5-3 hours (midpoint used). Alison has Android/iOS apps."
+  - id: "skl_alison_3d_printing_software_materials"
+    title: {en: "Essentials of 3D Printing Software and Materials", hi: "3D प्रिंटिंग सॉफ़्टवेयर और सामग्री की ज़रूरी बातें"}
+    provider: "Alison"
+    url: "https://alison.com/course/essentials-of-3d-printing-software-and-materials"
+    cost_inr: 0
+    cost_note: {en: "Free to learn on Alison; certificate/diploma download is paid (price varies)", hi: "एलिसन पर सीखना मुफ़्त; सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)"}
+    total_hours: 3.5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Alison certificate (CPD-accredited course)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["printing_3d"]
+    skill_depth: {printing_3d: intermediate}
+    fields: ["mechanical_manufacturing", "design_video"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:alison.com"
+    source_url: "https://alison.com/course/essentials-of-3d-printing-software-and-materials"
+    verified: true
+    verified_at: "2026-09-30"
+    notes: "Intermediate course: FDM and resin printers, slicer settings and G-code, materials, TinkerCAD and Meshmixer. Practice needs a computer. Page read: average 3-4 hours (midpoint used). Alison has Android/iOS apps."

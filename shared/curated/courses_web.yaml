@@ -2925,8 +2925,8 @@ courses:
     credential: {en: "Alison certificate (CPD-accredited course; paid download)", hi: "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स; डाउनलोड पेड)"}
     recognition: "completion"
     prerequisites: []
-    skills: ["crop_advisory"]
-    skill_depth: {crop_advisory: basic}
+    skills: ["crop_advisory", "gardening_nursery"]
+    skill_depth: {crop_advisory: basic, gardening_nursery: intermediate}
     fields: ["agriculture_allied"]
     free_alternative_id: null
     why_paid: null

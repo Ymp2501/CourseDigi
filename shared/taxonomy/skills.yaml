@@ -31,6 +31,8 @@ skill_groups:
     title: {en: "Delivery, warehouse and security", hi: "डिलीवरी, गोदाम और सुरक्षा"}
   - id: "everyday_life"
     title: {en: "Everyday life skills", hi: "रोज़मर्रा की ज़िंदगी के कौशल"}
+  - id: "study_school"
+    title: {en: "Study, exams and school subjects", hi: "पढ़ाई, परीक्षा और स्कूल के विषय"}
 
 skills:
   - id: "computer_basics"
@@ -1876,3 +1878,647 @@ skills:
     keywords:
       en: ["recruitment", "candidate sourcing", "resume screening", "talent acquisition", "naukri portal", "hr recruiter", "bulk hiring", "employee onboarding"]
       hi: ["भर्ती", "रिक्रूटमेंट"]
+  - id: "study_skills"
+    name: {en: "Study skills (learning how to learn, notes, exams)", hi: "पढ़ाई के तरीके (सीखना सीखना, नोट्स, परीक्षा)"}
+    category: "soft"
+    group: "study_school"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["study skills", "learning how to learn", "note making", "exam preparation", "memory techniques"]
+      hi: ["पढ़ाई के तरीके", "परीक्षा की तैयारी", "नोट्स बनाना"]
+    can_do:
+      - {en: "Plan study time and revise with short, spaced sessions", hi: "पढ़ाई का समय तय करना और थोड़ा-थोड़ा करके दोहराना"}
+      - {en: "Make short notes and summaries from a chapter", hi: "किसी पाठ से छोटे नोट्स और सारांश बनाना"}
+      - {en: "Prepare for an exam without last-night cramming", hi: "आख़िरी रात रटे बिना परीक्षा की तैयारी करना"}
+  - id: "aptitude_reasoning"
+    name: {en: "Aptitude and reasoning (for exams and job tests)", hi: "एप्टीट्यूड और रीज़निंग (परीक्षा और नौकरी के टेस्ट के लिए)"}
+    category: "foundation"
+    group: "study_school"
+    level: 1
+    prerequisites: ["basic_maths"]
+    onboarding: false
+    keywords:
+      en: ["quantitative aptitude", "logical reasoning", "aptitude test", "verbal reasoning", "time and work"]
+      hi: ["रीज़निंग", "एप्टीट्यूड", "तर्कशक्ति"]
+    can_do:
+      - {en: "Solve percentage, ratio and average questions quickly", hi: "प्रतिशत, अनुपात और औसत के सवाल जल्दी हल करना"}
+      - {en: "Solve time, speed, distance and work problems", hi: "समय, चाल, दूरी और काम के सवाल हल करना"}
+      - {en: "Attempt the aptitude round of a job or entrance test", hi: "नौकरी या प्रवेश परीक्षा का एप्टीट्यूड राउंड देना"}
+  - id: "school_maths"
+    name: {en: "School maths (Class 10, NCERT)", hi: "स्कूल गणित (कक्षा 10, NCERT)"}
+    category: "foundation"
+    group: "study_school"
+    level: 1
+    prerequisites: ["basic_maths"]
+    onboarding: false
+    keywords:
+      en: ["class 10 maths", "ncert maths", "algebra", "geometry", "trigonometry"]
+      hi: ["कक्षा 10 गणित", "बीजगणित", "ज्यामिति", "त्रिकोणमिति"]
+    can_do:
+      - {en: "Solve linear and quadratic equations", hi: "रैखिक और द्विघात समीकरण हल करना"}
+      - {en: "Use basic trigonometry and geometry results", hi: "त्रिकोणमिति और ज्यामिति के बुनियादी नियम लगाना"}
+      - {en: "Practise board-exam style questions", hi: "बोर्ड परीक्षा जैसे सवालों का अभ्यास करना"}
+  - id: "school_science"
+    name: {en: "School science (Class 10, NCERT)", hi: "स्कूल विज्ञान (कक्षा 10, NCERT)"}
+    category: "foundation"
+    group: "study_school"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["class 10 science", "ncert science", "physics basics", "chemistry basics", "biology basics"]
+      hi: ["कक्षा 10 विज्ञान", "विज्ञान", "भौतिकी"]
+    can_do:
+      - {en: "Explain light, electricity and magnetism at Class 10 level", hi: "कक्षा 10 स्तर पर प्रकाश, बिजली और चुंबकत्व समझाना"}
+      - {en: "Balance simple chemical equations", hi: "सरल रासायनिक समीकरण संतुलित करना"}
+      - {en: "Revise for the Class 10 board science paper", hi: "कक्षा 10 बोर्ड के विज्ञान पेपर की दोहराई करना"}
+  - id: "academic_writing"
+    name: {en: "Essay and academic writing", hi: "निबंध और अकादमिक लेखन"}
+    category: "language"
+    group: "study_school"
+    level: 2
+    prerequisites: ["english_basic"]
+    onboarding: false
+    keywords:
+      en: ["essay writing", "academic writing", "paraphrasing", "citation", "referencing"]
+      hi: ["निबंध लेखन", "अकादमिक लेखन"]
+    can_do:
+      - {en: "Plan and write a clear essay with an introduction and conclusion", hi: "भूमिका और निष्कर्ष के साथ साफ़ निबंध लिखना"}
+      - {en: "Put ideas in your own words and cite sources", hi: "बातें अपने शब्दों में लिखना और स्रोत बताना"}
+      - {en: "Write a reference list in a standard style", hi: "मानक तरीके से संदर्भ सूची लिखना"}
+  - id: "research_basics"
+    name: {en: "Research basics (projects, surveys, references)", hi: "रिसर्च की बुनियादी बातें (प्रोजेक्ट, सर्वे, संदर्भ)"}
+    category: "soft"
+    group: "study_school"
+    level: 2
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["research methodology", "literature review", "research proposal", "questionnaire design", "bibliography"]
+      hi: ["शोध", "रिसर्च पद्धति"]
+    can_do:
+      - {en: "Frame a research question for a project", hi: "प्रोजेक्ट के लिए रिसर्च का सवाल तय करना"}
+      - {en: "Plan a simple survey and sample", hi: "सरल सर्वे और सैंपल की योजना बनाना"}
+      - {en: "Cite sources and prepare a bibliography", hi: "स्रोत बताना और ग्रंथसूची तैयार करना"}
+  - id: "public_speaking"
+    name: {en: "Public speaking", hi: "सबके सामने बोलना (पब्लिक स्पीकिंग)"}
+    category: "soft"
+    group: "communication_language"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["public speaking", "stage fear", "speech delivery", "elocution", "anchoring"]
+      hi: ["भाषण", "मंच पर बोलना", "पब्लिक स्पीकिंग"]
+    can_do:
+      - {en: "Prepare and give a short speech", hi: "छोटा भाषण तैयार करके देना"}
+      - {en: "Control stage fear and use body language", hi: "मंच का डर काबू करना और हाव-भाव का सही इस्तेमाल करना"}
+      - {en: "Speak clearly to a class or group", hi: "कक्षा या समूह के सामने साफ़ बोलना"}
+  - id: "emotional_intelligence"
+    name: {en: "Emotional intelligence (managing feelings, empathy)", hi: "भावनात्मक समझ (इमोशनल इंटेलिजेंस)"}
+    category: "soft"
+    group: "communication_language"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["emotional intelligence", "empathy", "self-awareness", "anger management"]
+      hi: ["भावनात्मक बुद्धिमत्ता", "सहानुभूति", "गुस्से पर काबू"]
+    can_do:
+      - {en: "Notice your own feelings and triggers", hi: "अपनी भावनाएँ और गुस्से की वजहें पहचानना"}
+      - {en: "Stay calm and respond instead of reacting", hi: "शांत रहकर सोच-समझकर जवाब देना"}
+      - {en: "Listen with empathy to others", hi: "दूसरों की बात सहानुभूति से सुनना"}
+  - id: "scratch_coding"
+    name: {en: "Coding for beginners with Scratch", hi: "स्क्रैच से कोडिंग की शुरुआत"}
+    category: "digital"
+    group: "it_software"
+    level: 1
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["scratch programming", "block coding", "scratch coding", "coding for kids"]
+      hi: ["स्क्रैच", "ब्लॉक कोडिंग"]
+    can_do:
+      - {en: "Make a small game or animation with Scratch blocks", hi: "स्क्रैच ब्लॉक से छोटा गेम या एनिमेशन बनाना"}
+      - {en: "Use loops, conditions and variables", hi: "लूप, कंडीशन और वेरिएबल इस्तेमाल करना"}
+      - {en: "Find and fix mistakes in a program", hi: "प्रोग्राम की गलतियाँ ढूँढकर ठीक करना"}
+  - id: "arduino_basics"
+    name: {en: "Arduino and simple electronics projects", hi: "आर्डुइनो और छोटे इलेक्ट्रॉनिक्स प्रोजेक्ट"}
+    category: "digital"
+    group: "it_software"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["arduino", "microcontroller", "iot projects", "embedded c", "arduino uno"]
+      hi: ["आर्डुइनो", "माइक्रोकंट्रोलर"]
+    can_do:
+      - {en: "Wire LEDs, buttons and sensors to an Arduino board", hi: "आर्डुइनो बोर्ड से LED, बटन और सेंसर जोड़ना"}
+      - {en: "Write and upload simple Arduino programs", hi: "सरल आर्डुइनो प्रोग्राम लिखकर अपलोड करना"}
+      - {en: "Build a small school science or IoT project", hi: "स्कूल साइंस या IoT का छोटा प्रोजेक्ट बनाना"}
+  - id: "beekeeping"
+    name: {en: "Beekeeping (honey production)", hi: "मधुमक्खी पालन (शहद उत्पादन)"}
+    category: "trade"
+    group: "farming_food"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["beekeeping", "apiculture", "honey production", "bee keeping", "beekeeper"]
+      hi: ["मधुमक्खी पालन", "शहद उत्पादन"]
+    can_do:
+      - {en: "Explain how a honeybee colony works", hi: "मधुमक्खी की कॉलोनी कैसे काम करती है, समझाना"}
+      - {en: "Choose hives and safety gear like the smoker and gloves", hi: "छत्ता-बक्सा और स्मोकर, दस्ताने जैसे सुरक्षा सामान चुनना"}
+      - {en: "Plan a small honey unit", hi: "शहद की छोटी इकाई की योजना बनाना"}
+  - id: "fish_farming"
+    name: {en: "Fish farming (aquaculture)", hi: "मछली पालन (एक्वाकल्चर)"}
+    category: "trade"
+    group: "farming_food"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["fish farming", "aquaculture", "pisciculture", "fish pond", "fish farmer"]
+      hi: ["मछली पालन", "मत्स्य पालन"]
+    can_do:
+      - {en: "Prepare and manage a small fish pond", hi: "छोटा मछली तालाब तैयार करना और संभालना"}
+      - {en: "Feed fish and watch water quality", hi: "मछलियों को दाना देना और पानी की गुणवत्ता देखना"}
+      - {en: "Spot common fish health problems", hi: "मछलियों की आम बीमारियाँ पहचानना"}
+  - id: "gardening_nursery"
+    name: {en: "Gardening and plant nursery work", hi: "बागवानी और पौधों की नर्सरी का काम"}
+    category: "trade"
+    group: "farming_food"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["gardening", "plant nursery", "horticulture", "kitchen garden", "gardener", "landscaping"]
+      hi: ["बागवानी", "माली", "पौधों की नर्सरी"]
+    can_do:
+      - {en: "Prepare soil and beds and sow seeds", hi: "मिट्टी और क्यारियाँ तैयार करके बीज बोना"}
+      - {en: "Water, prune and care for plants", hi: "पौधों को पानी देना, छँटाई और देखभाल करना"}
+      - {en: "Control common garden pests", hi: "बगीचे के आम कीट काबू करना"}
+  - id: "hydroponics"
+    name: {en: "Hydroponics (growing plants without soil)", hi: "हाइड्रोपोनिक्स (बिना मिट्टी के पौधे उगाना)"}
+    category: "trade"
+    group: "farming_food"
+    level: 2
+    prerequisites: ["gardening_nursery"]
+    onboarding: false
+    keywords:
+      en: ["hydroponics", "aquaponics", "soilless farming", "vertical farming"]
+      hi: ["हाइड्रोपोनिक्स", "बिना मिट्टी की खेती"]
+    can_do:
+      - {en: "Explain the main hydroponic systems", hi: "हाइड्रोपोनिक्स के मुख्य सिस्टम समझाना"}
+      - {en: "Mix nutrients and pick a growing medium", hi: "पोषक घोल बनाना और उगाने का माध्यम चुनना"}
+      - {en: "Plan a small home or greenhouse setup", hi: "घर या ग्रीनहाउस में छोटा सेटअप प्लान करना"}
+  - id: "house_painting"
+    name: {en: "House painting and decorating", hi: "घर की पेंटिंग और सजावट"}
+    category: "trade"
+    group: "trades_repair"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["house painting", "painter", "wall painting", "putty work", "painting contractor", "wallpaper"]
+      hi: ["पेंटर", "पुताई", "रंगाई-पुताई"]
+    can_do:
+      - {en: "Prepare walls with scraping, putty and primer", hi: "दीवार की घिसाई, पुट्टी और प्राइमर से तैयारी करना"}
+      - {en: "Paint walls, doors and windows neatly with brush and roller", hi: "ब्रश और रोलर से दीवार, दरवाज़े और खिड़कियाँ साफ़ पेंट करना"}
+      - {en: "Use safety gear and estimate paint for a room", hi: "सुरक्षा सामान पहनना और कमरे के लिए पेंट का अंदाज़ा लगाना"}
+  - id: "carpentry"
+    name: {en: "Carpentry and woodwork", hi: "बढ़ईगीरी और लकड़ी का काम"}
+    category: "trade"
+    group: "trades_repair"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["carpenter", "carpentry", "woodwork", "furniture making", "joinery", "woodworking"]
+      hi: ["बढ़ई", "कारपेंटर", "लकड़ी का काम"]
+    can_do:
+      - {en: "Measure, mark and cut wood accurately", hi: "लकड़ी को सही नाप से मार्क करके काटना"}
+      - {en: "Use hand and power tools safely", hi: "हाथ और बिजली के औज़ार सुरक्षित चलाना"}
+      - {en: "Join pieces with nails, screws and glue", hi: "कील, पेंच और गोंद से टुकड़े जोड़ना"}
+  - id: "nail_art"
+    name: {en: "Nail art and nail technician work", hi: "नेल आर्ट और नेल टेक्नीशियन का काम"}
+    category: "trade"
+    group: "creative_media"
+    level: 1
+    prerequisites: ["beauty_basics"]
+    onboarding: false
+    keywords:
+      en: ["nail art", "nail technician", "gel nails", "nail extensions", "nail salon"]
+      hi: ["नेल आर्ट", "नेल टेक्नीशियन"]
+    can_do:
+      - {en: "Prepare and shape nails hygienically", hi: "साफ़-सफ़ाई से नाखून तैयार करना और आकार देना"}
+      - {en: "Apply gel polish and simple nail art designs", hi: "जेल पॉलिश और आसान नेल आर्ट डिज़ाइन लगाना"}
+      - {en: "Price your nail services for customers", hi: "ग्राहकों के लिए नेल सर्विस की कीमत तय करना"}
+  - id: "massage_therapy"
+    name: {en: "Massage therapy (spa and wellness)", hi: "मसाज थेरेपी (स्पा और वेलनेस)"}
+    category: "trade"
+    group: "creative_media"
+    level: 2
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["massage therapist", "body massage", "spa therapist", "head massage", "massage therapy"]
+      hi: ["मालिश", "मसाज", "स्पा थेरेपिस्ट"]
+    can_do:
+      - {en: "Give a safe back, neck and shoulder massage", hi: "पीठ, गर्दन और कंधे की सुरक्षित मालिश करना"}
+      - {en: "Give an Indian head massage", hi: "सिर की भारतीय मालिश करना"}
+      - {en: "Know when massage should not be given", hi: "कब मालिश नहीं करनी चाहिए, यह जानना"}
+  - id: "soap_candle_making"
+    name: {en: "Soap and candle making (home business)", hi: "साबुन और मोमबत्ती बनाना (घरेलू व्यवसाय)"}
+    category: "trade"
+    group: "creative_media"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["soap making", "candle making", "handmade soap", "handmade candles"]
+      hi: ["साबुन बनाना", "मोमबत्ती बनाना"]
+    can_do:
+      - {en: "Make melt-and-pour and cold-process soap safely", hi: "मेल्ट-एंड-पोर और कोल्ड-प्रोसेस साबुन सुरक्षित बनाना"}
+      - {en: "Make wax candles with the right wick", hi: "सही बत्ती के साथ मोम की मोमबत्तियाँ बनाना"}
+      - {en: "Pack and brand products to sell", hi: "बेचने के लिए सामान की पैकिंग और ब्रांडिंग करना"}
+  - id: "drone_pilot"
+    name: {en: "Drone pilot (DGCA remote pilot)", hi: "ड्रोन पायलट (DGCA रिमोट पायलट)"}
+    category: "trade"
+    group: "trades_repair"
+    level: 2
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["drone pilot", "drone operator", "remote pilot certificate", "agricultural drone", "uav"]
+      hi: ["ड्रोन पायलट", "ड्रोन चलाना"]
+    can_do:
+      - {en: "Know India's drone rules and no-fly zones", hi: "भारत के ड्रोन नियम और नो-फ्लाई ज़ोन जानना"}
+      - {en: "Fly a small drone safely with pre-flight checks", hi: "उड़ान से पहले जाँच करके छोटा ड्रोन सुरक्षित उड़ाना"}
+      - {en: "Prepare for the DGCA remote pilot certificate", hi: "DGCA रिमोट पायलट सर्टिफिकेट की तैयारी करना"}
+  - id: "interior_design"
+    name: {en: "Interior design basics", hi: "इंटीरियर डिज़ाइन की बुनियादी बातें"}
+    category: "trade"
+    group: "creative_media"
+    level: 2
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["interior design", "interior designer", "home decor", "space planning", "interior decoration"]
+      hi: ["इंटीरियर डिज़ाइन", "घर की सजावट"]
+    can_do:
+      - {en: "Plan furniture layout for a room", hi: "कमरे में फ़र्नीचर की जगह तय करना"}
+      - {en: "Choose colours, lighting and materials", hi: "रंग, रोशनी और सामान चुनना"}
+      - {en: "Explain a simple design idea to a client", hi: "ग्राहक को आसान डिज़ाइन आइडिया समझाना"}
+  - id: "pest_control"
+    name: {en: "Pest control (homes, shops and farms)", hi: "कीट नियंत्रण (घर, दुकान और खेत)"}
+    category: "trade"
+    group: "trades_repair"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["pest control", "termite treatment", "fumigation", "pest management", "pest control technician"]
+      hi: ["कीट नियंत्रण", "दीमक उपचार"]
+    can_do:
+      - {en: "Identify common pests and signs of infestation", hi: "आम कीट और उनके फैलने के संकेत पहचानना"}
+      - {en: "Use safe chemical and non-chemical control methods", hi: "सुरक्षित रासायनिक और बिना रसायन वाले तरीके अपनाना"}
+      - {en: "Plan regular monitoring for a building", hi: "किसी इमारत की नियमित निगरानी की योजना बनाना"}
+  - id: "pet_grooming"
+    name: {en: "Pet grooming and pet care", hi: "पालतू जानवरों की ग्रूमिंग और देखभाल"}
+    category: "trade"
+    group: "farming_food"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["pet grooming", "dog grooming", "pet care", "pet groomer", "pet shop"]
+      hi: ["पालतू जानवरों की देखभाल", "डॉग ग्रूमिंग"]
+    can_do:
+      - {en: "Brush, bathe and trim nails of a dog safely", hi: "कुत्ते को सुरक्षित तरीके से ब्रश करना, नहलाना और नाखून काटना"}
+      - {en: "Spot signs of illness in pets", hi: "पालतू जानवरों में बीमारी के संकेत पहचानना"}
+      - {en: "Set up a small grooming service", hi: "ग्रूमिंग की छोटी सेवा शुरू करना"}
+  - id: "ui_ux_design"
+    name: {en: "UI/UX design (apps and websites)", hi: "UI/UX डिज़ाइन (ऐप और वेबसाइट)"}
+    category: "digital"
+    group: "creative_media"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["ui ux", "ux design", "user experience", "ui design", "wireframing", "ux designer"]
+      hi: ["यूआई यूएक्स डिज़ाइन"]
+    can_do:
+      - {en: "Understand users' needs through short interviews", hi: "छोटे इंटरव्यू से यूज़र की ज़रूरतें समझना"}
+      - {en: "Sketch wireframes for an app screen", hi: "ऐप स्क्रीन के वायरफ़्रेम बनाना"}
+      - {en: "Test a design with users and improve it", hi: "यूज़र के साथ डिज़ाइन जाँचकर सुधारना"}
+  - id: "cybersecurity_basics"
+    name: {en: "Cybersecurity for jobs (security analyst basics)", hi: "नौकरी के लिए साइबर सिक्योरिटी (सिक्योरिटी एनालिस्ट की शुरुआत)"}
+    category: "digital"
+    group: "it_software"
+    level: 2
+    prerequisites: ["cyber_safety"]
+    onboarding: false
+    keywords:
+      en: ["cybersecurity analyst", "information security", "soc analyst", "network security", "ethical hacking"]
+      hi: ["साइबर सिक्योरिटी एनालिस्ट", "सूचना सुरक्षा"]
+    can_do:
+      - {en: "Explain common attacks and how organisations defend against them", hi: "आम साइबर हमले और संस्थाएँ उनसे कैसे बचती हैं, समझाना"}
+      - {en: "Describe the work of a security analyst", hi: "सिक्योरिटी एनालिस्ट के काम को समझाना"}
+      - {en: "Follow basic security frameworks and controls", hi: "बुनियादी सुरक्षा ढाँचे और नियंत्रण अपनाना"}
+  - id: "freelancing"
+    name: {en: "Freelancing (finding online clients)", hi: "फ्रीलांसिंग (ऑनलाइन ग्राहक ढूँढना)"}
+    category: "soft"
+    group: "sales_business"
+    level: 2
+    prerequisites: ["internet_email"]
+    onboarding: false
+    keywords:
+      en: ["freelancing", "freelancer", "upwork", "fiverr", "freelance work"]
+      hi: ["फ्रीलांसिंग", "फ्रीलांसर"]
+    can_do:
+      - {en: "Build a profile and portfolio on a freelance platform", hi: "फ्रीलांस प्लेटफ़ॉर्म पर प्रोफ़ाइल और पोर्टफ़ोलियो बनाना"}
+      - {en: "Write proposals and set your rates", hi: "प्रस्ताव लिखना और अपनी दरें तय करना"}
+      - {en: "Manage clients, deadlines and payments", hi: "ग्राहक, समय-सीमा और भुगतान संभालना"}
+  - id: "translation"
+    name: {en: "Translation (Hindi-English and more)", hi: "अनुवाद (हिंदी-अंग्रेज़ी और अन्य)"}
+    category: "language"
+    group: "communication_language"
+    level: 2
+    prerequisites: ["english_fluent"]
+    onboarding: false
+    keywords:
+      en: ["translator", "translation", "hindi translation", "interpreter", "localisation"]
+      hi: ["अनुवाद", "अनुवादक", "ट्रांसलेटर"]
+    can_do:
+      - {en: "Translate documents accurately and naturally", hi: "दस्तावेज़ों का सही और सहज अनुवाद करना"}
+      - {en: "Use CAT tools and keep a glossary", hi: "CAT टूल इस्तेमाल करना और शब्दावली रखना"}
+      - {en: "Find translation clients and check quality", hi: "अनुवाद के ग्राहक ढूँढना और गुणवत्ता जाँचना"}
+  - id: "android_app_dev"
+    name: {en: "Android app development", hi: "एंड्रॉयड ऐप बनाना"}
+    category: "digital"
+    group: "it_software"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["android development", "android studio", "kotlin", "mobile app development", "app inventor", "android developer"]
+      hi: ["ऐप बनाना", "एंड्रॉयड ऐप"]
+    can_do:
+      - {en: "Build a simple app with MIT App Inventor", hi: "MIT ऐप इन्वेंटर से आसान ऐप बनाना"}
+      - {en: "Create screens and buttons in Android Studio", hi: "एंड्रॉयड स्टूडियो में स्क्रीन और बटन बनाना"}
+      - {en: "Test an app on your own phone", hi: "अपने फ़ोन पर ऐप चलाकर जाँचना"}
+  - id: "ai_ml_basics"
+    name: {en: "AI and machine learning basics", hi: "AI और मशीन लर्निंग की बुनियादी बातें"}
+    category: "digital"
+    group: "it_software"
+    level: 2
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["artificial intelligence", "machine learning", "ai basics", "deep learning", "ml engineer"]
+      hi: ["आर्टिफिशियल इंटेलिजेंस", "मशीन लर्निंग"]
+    can_do:
+      - {en: "Explain what AI and machine learning can and cannot do", hi: "AI और मशीन लर्निंग क्या कर सकते हैं और क्या नहीं, समझाना"}
+      - {en: "Spot where AI can help in a business or job", hi: "किसी काम या बिज़नेस में AI कहाँ मदद कर सकता है, पहचानना"}
+      - {en: "Understand basic AI ideas like search and knowledge representation", hi: "सर्च और नॉलेज रिप्रेज़ेंटेशन जैसे बुनियादी AI विचार समझना"}
+  - id: "photography"
+    name: {en: "Photography (mobile and camera)", hi: "फोटोग्राफी (मोबाइल और कैमरा)"}
+    category: "digital"
+    group: "creative_media"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["photography", "photographer", "mobile photography", "dslr", "product photography"]
+      hi: ["फोटोग्राफी", "फोटोग्राफर"]
+    can_do:
+      - {en: "Take sharp, well-lit photos with a phone", hi: "फ़ोन से साफ़ और अच्छी रोशनी वाली फ़ोटो लेना"}
+      - {en: "Use shutter speed, aperture and ISO on a camera", hi: "कैमरे में शटर स्पीड, अपर्चर और ISO इस्तेमाल करना"}
+      - {en: "Edit photos and shoot products for selling", hi: "फ़ोटो एडिट करना और बेचने के लिए प्रोडक्ट की फ़ोटो लेना"}
+  - id: "blender_3d"
+    name: {en: "3D modelling and animation with Blender", hi: "ब्लेंडर से 3D मॉडलिंग और एनिमेशन"}
+    category: "digital"
+    group: "creative_media"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["blender", "3d modelling", "3d modeling", "3d animation", "3d artist"]
+      hi: ["3डी मॉडलिंग", "ब्लेंडर"]
+    can_do:
+      - {en: "Navigate Blender and model simple objects", hi: "ब्लेंडर चलाना और सरल चीज़ों के मॉडल बनाना"}
+      - {en: "Add materials, lights and a camera", hi: "मटीरियल, लाइट और कैमरा लगाना"}
+      - {en: "Animate and render a short scene", hi: "छोटा सीन एनिमेट और रेंडर करना"}
+  - id: "technical_writing"
+    name: {en: "Technical writing (manuals, guides, SOPs)", hi: "तकनीकी लेखन (मैनुअल, गाइड, SOP)"}
+    category: "digital"
+    group: "computer_office"
+    level: 2
+    prerequisites: ["english_writing"]
+    onboarding: false
+    keywords:
+      en: ["technical writing", "technical writer", "user manual", "documentation writer", "sop writing"]
+      hi: ["तकनीकी लेखन"]
+    can_do:
+      - {en: "Write step-by-step instructions for a task", hi: "किसी काम के लिए चरण-दर-चरण निर्देश लिखना"}
+      - {en: "Use headings, tables and figures clearly", hi: "शीर्षक, टेबल और चित्र साफ़ तरीके से इस्तेमाल करना"}
+      - {en: "Follow a style guide for tone and clarity", hi: "भाषा और स्पष्टता के लिए स्टाइल गाइड अपनाना"}
+  - id: "virtual_assistant"
+    name: {en: "Virtual assistant work (remote admin support)", hi: "वर्चुअल असिस्टेंट का काम (ऑनलाइन एडमिन सपोर्ट)"}
+    category: "digital"
+    group: "computer_office"
+    level: 2
+    prerequisites: ["internet_email"]
+    onboarding: false
+    keywords:
+      en: ["virtual assistant", "remote assistant", "online assistant", "personal assistant"]
+      hi: ["वर्चुअल असिस्टेंट"]
+    can_do:
+      - {en: "Manage email, calendar and files for a client online", hi: "ग्राहक का ईमेल, कैलेंडर और फ़ाइलें ऑनलाइन संभालना"}
+      - {en: "Use online tools to work with a remote team", hi: "दूर बैठी टीम के साथ ऑनलाइन टूल से काम करना"}
+      - {en: "Find clients and agree scope and rates", hi: "ग्राहक ढूँढना और काम का दायरा और दरें तय करना"}
+  - id: "printing_3d"
+    name: {en: "3D printing", hi: "3D प्रिंटिंग"}
+    category: "digital"
+    group: "trades_repair"
+    level: 2
+    prerequisites: ["computer_basics"]
+    onboarding: false
+    keywords:
+      en: ["3d printing", "3d printer", "additive manufacturing", "tinkercad", "fdm printer"]
+      hi: ["3डी प्रिंटिंग"]
+    can_do:
+      - {en: "Set up and run a desktop 3D printer", hi: "डेस्कटॉप 3D प्रिंटर सेट करके चलाना"}
+      - {en: "Prepare a model in slicer software", hi: "स्लाइसर सॉफ़्टवेयर में मॉडल तैयार करना"}
+      - {en: "Choose the right filament or resin", hi: "सही फ़िलामेंट या रेज़िन चुनना"}
+  - id: "stock_market_basics"
+    name: {en: "Stock market basics (shares, SEBI, investor rights)", hi: "शेयर बाज़ार की बुनियादी बातें (शेयर, SEBI, निवेशक अधिकार)"}
+    category: "domain"
+    group: "money_safety"
+    level: 2
+    prerequisites: ["personal_finance"]
+    onboarding: false
+    keywords:
+      en: ["stock market", "share market", "equity investment", "stock exchange", "investor awareness"]
+      hi: ["शेयर बाजार", "स्टॉक मार्केट"]
+    can_do:
+      - {en: "Explain shares, stock exchanges and depositories", hi: "शेयर, स्टॉक एक्सचेंज और डिपॉज़िटरी समझाना"}
+      - {en: "Spot investment frauds and 'sure-shot' tips", hi: "निवेश धोखाधड़ी और 'पक्का मुनाफ़ा' वाली टिप्स पहचानना"}
+      - {en: "Know how to file a complaint with SEBI", hi: "SEBI में शिकायत कैसे करें, जानना"}
+  - id: "tax_filing_itr"
+    name: {en: "Income tax and filing your ITR", hi: "इनकम टैक्स और ITR भरना"}
+    category: "domain"
+    group: "money_safety"
+    level: 2
+    prerequisites: ["personal_finance"]
+    onboarding: false
+    keywords:
+      en: ["income tax return", "itr filing", "income tax", "tax filing", "tax return"]
+      hi: ["आयकर रिटर्न", "इनकम टैक्स", "आईटीआर"]
+    can_do:
+      - {en: "Know the heads of income and which ITR form fits", hi: "आय के प्रकार और कौन-सा ITR फ़ॉर्म लागू है, जानना"}
+      - {en: "Work out tax on a salary with common deductions", hi: "आम छूट के साथ सैलरी पर टैक्स निकालना"}
+      - {en: "File an ITR before the due date", hi: "आख़िरी तारीख़ से पहले ITR भरना"}
+  - id: "legal_rights"
+    name: {en: "Knowing your rights (RTI, consumer and human rights)", hi: "अपने अधिकार जानना (RTI, उपभोक्ता और मानव अधिकार)"}
+    category: "soft"
+    group: "everyday_life"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["right to information", "rti application", "consumer rights", "human rights", "consumer complaint", "legal awareness"]
+      hi: ["सूचना का अधिकार", "उपभोक्ता अधिकार", "मानव अधिकार", "कानूनी जागरूकता"]
+    can_do:
+      - {en: "Write and file an RTI application", hi: "RTI आवेदन लिखकर दाख़िल करना"}
+      - {en: "File a consumer complaint", hi: "उपभोक्ता शिकायत दर्ज करना"}
+      - {en: "Know basic rights of women, children and workers", hi: "महिलाओं, बच्चों और मज़दूरों के बुनियादी अधिकार जानना"}
+  - id: "mental_health"
+    name: {en: "Mental health and stress care", hi: "मानसिक स्वास्थ्य और तनाव की देखभाल"}
+    category: "soft"
+    group: "health_care"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["mental health", "stress management", "mental wellbeing", "psychological first aid", "mental health counselling"]
+      hi: ["मानसिक स्वास्थ्य", "तनाव प्रबंधन"]
+    can_do:
+      - {en: "Recognise signs of stress, anxiety and depression", hi: "तनाव, घबराहट और डिप्रेशन के संकेत पहचानना"}
+      - {en: "Use simple self-care habits", hi: "ख़ुद की देखभाल की आसान आदतें अपनाना"}
+      - {en: "Support someone in distress and know where to get help", hi: "परेशान व्यक्ति का साथ देना और मदद कहाँ मिलेगी, जानना"}
+  - id: "yoga_fitness"
+    name: {en: "Yoga and fitness", hi: "योग और फ़िटनेस"}
+    category: "soft"
+    group: "health_care"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["yoga", "yoga instructor", "pranayama", "yoga teacher", "fitness trainer"]
+      hi: ["योग", "प्राणायाम", "योग शिक्षक"]
+    can_do:
+      - {en: "Do basic asanas and breathing safely", hi: "बुनियादी आसन और साँस के अभ्यास सुरक्षित करना"}
+      - {en: "Follow a daily routine for flexibility and strength", hi: "लचीलेपन और ताक़त के लिए रोज़ का रूटीन अपनाना"}
+      - {en: "Guide a small group through a simple yoga session", hi: "छोटे समूह को आसान योग सत्र करवाना"}
+  - id: "disaster_preparedness"
+    name: {en: "Disaster preparedness (floods, earthquakes, emergencies)", hi: "आपदा से बचाव की तैयारी (बाढ़, भूकंप, आपात स्थिति)"}
+    category: "soft"
+    group: "everyday_life"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["disaster management", "disaster preparedness", "emergency preparedness", "crisis management", "disaster risk reduction"]
+      hi: ["आपदा प्रबंधन", "आपदा से बचाव"]
+    can_do:
+      - {en: "Make a family or workplace emergency plan", hi: "परिवार या काम की जगह के लिए आपात योजना बनाना"}
+      - {en: "Know what to do in floods, fires and earthquakes", hi: "बाढ़, आग और भूकंप में क्या करना है, जानना"}
+      - {en: "Help your community prepare for disasters", hi: "अपने समुदाय को आपदा के लिए तैयार करने में मदद करना"}
+  - id: "road_safety"
+    name: {en: "Road safety and traffic rules", hi: "सड़क सुरक्षा और ट्रैफ़िक नियम"}
+    category: "soft"
+    group: "everyday_life"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["road safety", "traffic rules", "defensive driving", "traffic signs"]
+      hi: ["सड़क सुरक्षा", "ट्रैफिक नियम"]
+    can_do:
+      - {en: "Read traffic signs and follow right-of-way rules", hi: "ट्रैफ़िक संकेत पढ़ना और रास्ते के अधिकार के नियम मानना"}
+      - {en: "Drive or ride defensively and avoid distractions", hi: "सावधानी से गाड़ी चलाना और ध्यान भटकने से बचना"}
+      - {en: "Keep pedestrians and children safe on the road", hi: "सड़क पर पैदल चलने वालों और बच्चों को सुरक्षित रखना"}
+  - id: "sign_language"
+    name: {en: "Indian Sign Language basics", hi: "भारतीय सांकेतिक भाषा (ISL) की शुरुआत"}
+    category: "language"
+    group: "communication_language"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["sign language", "indian sign language", "isl interpreter"]
+      hi: ["सांकेतिक भाषा", "साइन लैंग्वेज"]
+    can_do:
+      - {en: "Greet and introduce yourself in ISL", hi: "ISL में अभिवादन करना और अपना परिचय देना"}
+      - {en: "Sign common words, colours and numbers", hi: "आम शब्द, रंग और संख्याएँ संकेतों में बताना"}
+      - {en: "Hold a short, simple conversation with a Deaf person", hi: "किसी बधिर व्यक्ति से छोटी, आसान बातचीत करना"}
+  - id: "diabetes_awareness"
+    name: {en: "Diabetes awareness and care", hi: "डायबिटीज़ (मधुमेह) की जानकारी और देखभाल"}
+    category: "soft"
+    group: "health_care"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["diabetes", "blood sugar", "diabetes care", "diabetic diet"]
+      hi: ["मधुमेह", "डायबिटीज", "शुगर की बीमारी"]
+    can_do:
+      - {en: "Know the signs and risk factors of type 1 and type 2 diabetes", hi: "टाइप 1 और टाइप 2 डायबिटीज़ के लक्षण और जोखिम जानना"}
+      - {en: "Plan a balanced diet for someone with diabetes", hi: "डायबिटीज़ वाले व्यक्ति के लिए संतुलित खाना तय करना"}
+      - {en: "Recognise high and low blood sugar emergencies", hi: "ब्लड शुगर बहुत बढ़ने या घटने की आपात स्थिति पहचानना"}
+  - id: "self_defence"
+    name: {en: "Self-defence", hi: "आत्मरक्षा (सेल्फ़ डिफ़ेंस)"}
+    category: "soft"
+    group: "everyday_life"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["self defence", "self-defence", "self defense", "self-defense", "krav maga"]
+      hi: ["आत्मरक्षा", "सेल्फ डिफेंस"]
+    can_do:
+      - {en: "Escape from common grabs and holds", hi: "आम पकड़ और जकड़ से छूटना"}
+      - {en: "Defend against punches and chokes", hi: "मुक्कों और गला दबाने से बचाव करना"}
+      - {en: "Stay alert and avoid risky situations", hi: "सतर्क रहना और ख़तरे वाली स्थितियों से बचना"}
+  - id: "parenting"
+    name: {en: "Positive parenting", hi: "सकारात्मक पालन-पोषण (पेरेंटिंग)"}
+    category: "soft"
+    group: "teaching_childcare"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["parenting", "positive parenting", "parenting skills", "child discipline"]
+      hi: ["पालन-पोषण", "परवरिश"]
+    can_do:
+      - {en: "Build a warm, trusting relationship with your child", hi: "बच्चे के साथ प्यार और भरोसे का रिश्ता बनाना"}
+      - {en: "Set rules and consequences without shouting or hitting", hi: "चिल्लाए या मारे बिना नियम और नतीजे तय करना"}
+      - {en: "Support your child's learning and confidence", hi: "बच्चे की पढ़ाई और आत्मविश्वास बढ़ाने में मदद करना"}
+  - id: "baby_care"
+    name: {en: "Pregnancy, breastfeeding and baby care", hi: "गर्भावस्था, स्तनपान और शिशु की देखभाल"}
+    category: "soft"
+    group: "health_care"
+    level: 1
+    prerequisites: []
+    onboarding: false
+    keywords:
+      en: ["baby care", "newborn care", "infant care", "breastfeeding", "kangaroo mother care"]
+      hi: ["शिशु की देखभाल", "नवजात की देखभाल", "स्तनपान"]
+    can_do:
+      - {en: "Breastfeed with a good hold and latch", hi: "सही पकड़ और लैच से स्तनपान कराना"}
+      - {en: "Bathe a newborn and care for the navel", hi: "नवजात को नहलाना और नाभि की देखभाल करना"}
+      - {en: "Know the vaccination schedule and danger signs", hi: "टीकाकरण का समय और ख़तरे के संकेत जानना"}
