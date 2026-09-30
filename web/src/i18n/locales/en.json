@@ -85,7 +85,8 @@
     },
     "crash": {
       "title": "This page couldn't open",
-      "body": "The network may have been slow. Try reloading the page."
+      "body": "Something went wrong on this page. Reloading usually fixes it.",
+      "details": "Technical details"
     }
   },
   "errors": {

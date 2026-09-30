@@ -1193,3 +1193,8 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
 @media (prefers-reduced-motion: reduce) {
   .stile, .stile__go { transition: none; transform: none !important; }
 }
+
+/* Error screen: collapsed technical detail for bug reports */
+.crash-detail { margin-top: 1rem; color: var(--muted, #b8c2dc); font-size: .85rem; }
+.crash-detail summary { cursor: pointer; }
+.crash-detail code { display: block; margin-top: .5rem; white-space: pre-wrap; word-break: break-word; opacity: .9; }
