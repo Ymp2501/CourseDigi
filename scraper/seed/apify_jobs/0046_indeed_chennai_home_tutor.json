@@ -1,0 +1,113 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "dxZhyBrYgeM6M4fP4",
+ "fetched_at": "2026-09-29T14:08:17.350Z",
+ "city": "chennai",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Chennai",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 50,
+  "datePosted": "14"
+ },
+ "items_fetched": 9,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0019,
+ "items": [
+  {
+   "source_job_id": "f8ecaff4a2ee642a",
+   "title": "Social Media Executive",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T05:16:09.242Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f8ecaff4a2ee642a"
+  },
+  {
+   "source_job_id": "e0e2660d5c812441",
+   "title": "Digital Marketing and Social Media Executive",
+   "company": "BM Cosmetic Clinic & Hospitals",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹28,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-27T12:56:53.461Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e0e2660d5c812441"
+  },
+  {
+   "source_job_id": "19a36ec9b59b5b97",
+   "title": "Marketing and Social Media Executive",
+   "company": "Corkage&Co",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T13:45:38.185Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=19a36ec9b59b5b97"
+  },
+  {
+   "source_job_id": "332a1e6d4a125d29",
+   "title": "Social Media Executive",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T05:34:52.277Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=332a1e6d4a125d29"
+  },
+  {
+   "source_job_id": "e3955e9e55239f40",
+   "title": "Creative Content Writer & Social Media Executive",
+   "company": "Chennaijobs",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T10:31:03.493Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e3955e9e55239f40"
+  },
+  {
+   "source_job_id": "930b600d8d5025cc",
+   "title": "Tailor",
+   "location": "Chennai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T14:49:18.274Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=930b600d8d5025cc"
+  },
+  {
+   "source_job_id": "b9de7f6c435cb932",
+   "title": "Freelance Social Media Executive",
+   "company": "Kumon KK Nagar",
+   "location": "Chennai",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Freelance",
+   "posted_at": "2026-09-21T06:38:12.638Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b9de7f6c435cb932"
+  },
+  {
+   "source_job_id": "e4b51eb32be93c74",
+   "title": "Tailor",
+   "company": "Kalyan Grnad",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-21T06:33:33.172Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e4b51eb32be93c74"
+  },
+  {
+   "source_job_id": "4fed38171923006c",
+   "title": "Social Media Executive",
+   "company": "Vedita Ventures",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T09:37:50.502Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4fed38171923006c"
+  }
+ ]
+}

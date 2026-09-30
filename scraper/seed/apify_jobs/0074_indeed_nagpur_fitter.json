@@ -1,0 +1,46 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "7fiqkVK4PhsdTNDXJ",
+ "fetched_at": "2026-09-30T06:03:25.983Z",
+ "city": "nagpur",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Nagpur",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "8d5ec3d83499c280",
+   "title": "Maintenance Fitter",
+   "company": "ankit pulps and board",
+   "location": "Nagpur",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T10:28:04.684Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8d5ec3d83499c280"
+  },
+  {
+   "source_job_id": "e4ba32ade776ab54",
+   "title": "Mechanical Fitter/Welder",
+   "company": "TECHWELL AUTOMATION & CONTROLS",
+   "location": "Nagpur",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T08:52:31.197Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e4ba32ade776ab54"
+  }
+ ]
+}

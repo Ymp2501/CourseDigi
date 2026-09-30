@@ -52,6 +52,7 @@ Logs are JSON lines on stderr. Command results are printed to stdout.
 | `coursedigi-scraper export` | Writes canonical postings to `data/exports/postings.csv` and `.parquet`, **and** the CONTRACT.md files `exports/skill_demand.csv`, `exports/role_demand.csv`, `exports/role_coverage.csv`, `exports/courses.jsonl` (`--no-contract` to skip them). |
 | `coursedigi-scraper import-raw` | Stores a saved response file as a raw response, for offline work. |
 | `coursedigi-scraper import-firecrawl-seed [DIR ...]` | Stores Firecrawl / web-search job seed files as raw responses (default: `seed/firecrawl_jobs/` **and** `seed/parallel_jobs/`; dirs or glob patterns accepted). Parallel files with an `extracted` block become source `parallel_jobs`, the rest `firecrawl_jobs`. Portal counts go to the `portal_counts` table. Idempotent. See "Firecrawl job collection". |
+| `coursedigi-scraper import-apify-seed [DIR ...]` | Stores Apify actor-run seed files (`seed/apify_jobs/`, Indeed / Naukri / NCS) as raw responses (source `apify_jobs`); `parse` turns them into postings with source `indeed` / `naukri` / `ncs`. Idempotent. See "Apify job seed". |
 | `coursedigi-scraper tag` | Tags postings and courses with skill ids and assigns a role to each posting. Rebuilds the tag tables, so it is safe to re-run. |
 | `coursedigi-scraper courses sources` | Lists course adapters, enabled/opt-in status, missing credentials, and how fragile each one is. |
 | `coursedigi-scraper courses collect` | Fetches enabled course sources into `course_raw_responses` (`--source`, `--limit`, `--dry-run`). |
@@ -109,6 +110,35 @@ coursedigi-scraper import-raw -s greenhouse -f tests/fixtures/greenhouse_board.j
     --url "https://boards-api.greenhouse.io/v1/boards/phonepe/jobs?content=true"
 coursedigi-scraper parse && coursedigi-scraper stats
 ```
+
+## Apify job seed (Indeed India / Naukri / NCS, import-only)
+
+`seed/apify_jobs/` holds one JSON file per Apify actor run (owner decision 2026-09-29, see DATA_NOTES.md and
+`seed/apify_jobs/MANIFEST.md`). The pipeline never calls Apify itself; it only imports these files:
+
+```bash
+coursedigi-scraper import-apify-seed                 # default: seed/apify_jobs/ next to config.yaml
+coursedigi-scraper import-apify-seed 'path/to/*'     # other directories / glob patterns
+coursedigi-scraper parse && coursedigi-scraper tag && coursedigi-scraper export
+```
+
+```json
+{"format": "coursedigi.apify_jobs.v1", "actor": "valig/naukri-jobs-scraper", "run_id": "...", "fetched_at": "ISO8601",
+ "city": "pune", "source": "indeed" | "naukri" | "ncs", "query": "...", "roles": ["electrician", ...],
+ "items": [{"source_job_id", "title", "company", "location", "salary_text", "experience_text",
+            "employment_type", "posted_at", "job_url"}]}
+```
+
+* Each file becomes one raw response with source **`apify_jobs`** (`seed://apify/<board>/<run_id>`, PII-scrubbed body,
+  stable hash, so re-importing is a no-op). Files with a wrong `format`, an unknown board or no `items` list are skipped.
+* `parse` (`sources/apify_jobs.py`) makes one posting per item with **`source` = the board** (`indeed`, `naukri`,
+  `ncs`) and id `<board>|<board job id>`, so the same ad returned by two runs is one posting and the usual listing /
+  source-kind rules apply. Items older than `sources.apify_jobs.max_age_days` (30) before `fetched_at` are dropped;
+  `location` must name a configured city (the collector writes "(outside the city)" otherwise). Cross-board copies of
+  one ad are linked by `dedupe` (same title + company + city, no description).
+* `sources.apify_jobs.require_role_family: false` keeps postings of any roles.yaml role (read from the raw's source).
+* Role coverage: a run that returned an `items` list marks every role in its `roles` list as `sampled=1`.
+* `parse --rebuild --source apify_jobs` removes the board postings built from these raws before re-parsing.
 
 ## Firecrawl job collection (paid API, disabled by default)
 

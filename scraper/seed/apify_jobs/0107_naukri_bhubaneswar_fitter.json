@@ -1,0 +1,48 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "vdM9ffOEkDouQGLMz",
+ "fetched_at": "2026-09-30T06:05:02.676Z",
+ "city": "bhubaneswar",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Bhubaneswar",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0018,
+ "items": [
+  {
+   "source_job_id": "090526003406",
+   "title": "ATO-Fitter",
+   "company": "C.V. Raman Global University ( A Unit Of Society Raman Education)",
+   "location": "Bhubaneswar",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T12:29:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ato-fitter-c-v-raman-global-university-a-unit-of-society-raman-education-bhubaneswar-0-to-2-years-090526003406"
+  },
+  {
+   "source_job_id": "020926013053",
+   "title": "Mechanical Technician",
+   "company": "Hindustan Aeronotics",
+   "location": "Bhubaneswar",
+   "salary_text": "50,000-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-02T11:38:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mechanical-technician-kikstart-careers-private-limited-bhubaneswar-0-to-2-years-020926013053"
+  }
+ ]
+}

@@ -4,6 +4,7 @@ To add a source: write a module with a SourceAdapter subclass and add it here.
 """
 from __future__ import annotations
 
+from .apify_jobs import ApifyJobsAdapter
 from .apna import ApnaAdapter
 from .ashby import AshbyAdapter
 from .base import PostingFields, SourceAdapter, looks_blocked
@@ -27,6 +28,8 @@ REGISTRY: dict[str, type[SourceAdapter]] = {
         FirecrawlJobsAdapter,
         # Import-only (Parallel web-search seed files; job boards' ToS):
         ParallelJobsAdapter,
+        # Import-only (Apify actor runs for Indeed / Naukri / NCS; postings keep the board as source):
+        ApifyJobsAdapter,
     )
 }
 

@@ -63,6 +63,37 @@ cities:
   - name: Hyderabad
     state: Telangana
     aliases: ["hyderabad", "secunderabad", "हैदराबाद"]
+  # Added 2026-09-29 (Apify seed: Indeed / Naukri / NCS). Tests stay pinned to Jaipur/Lucknow (tests/conftest.py).
+  - name: Pune
+    state: Maharashtra
+    aliases: ["pune", "poona", "pimpri-chinchwad", "pimpri chinchwad", "पुणे"]
+  - name: Ahmedabad
+    state: Gujarat
+    aliases: ["ahmedabad", "amdavad", "ahmadabad", "अहमदाबाद", "અમદાવાદ"]
+  - name: Kolkata
+    state: West Bengal
+    aliases: ["kolkata", "calcutta", "कोलकाता", "कलकत्ता", "কলকাতা"]
+  - name: Chennai
+    state: Tamil Nadu
+    aliases: ["chennai", "madras", "चेन्नई", "சென்னை"]
+  - name: Nagpur
+    state: Maharashtra
+    aliases: ["nagpur", "नागपुर"]
+  - name: Surat
+    state: Gujarat
+    aliases: ["surat", "सूरत", "સુરત"]
+  - name: Varanasi
+    state: Uttar Pradesh
+    aliases: ["varanasi", "banaras", "benares", "वाराणसी", "बनारस"]
+  - name: Ranchi
+    state: Jharkhand
+    aliases: ["ranchi", "रांची", "राँची"]
+  - name: Bhubaneswar
+    state: Odisha
+    aliases: ["bhubaneswar", "bhubaneshwar", "भुवनेश्वर", "ଭୁବନେଶ୍ୱର"]
+  - name: Guwahati
+    state: Assam
+    aliases: ["guwahati", "gauhati", "गुवाहाटी", "গুৱাহাটী"]
 
 # Role families. `keywords` are matched against the job TITLE (case-insensitive, substring
 # on word boundaries for Latin script). `search_queries` are what query-based sources
@@ -209,6 +240,15 @@ sources:
     enabled: false
     require_role_family: false    # keep postings of ANY roles.yaml role
     page_city_for_unmatched_location: false
+
+  # Apify actor runs (Indeed India, Naukri, National Career Service) stored as seed files (seed/apify_jobs/).
+  # IMPORT-ONLY: nothing is fetched by the pipeline; `import-apify-seed` stores the files, `parse` turns their items
+  # into postings whose source is the board (indeed / naukri / ncs). OWNER DECISION (2026-09-29): collect from these
+  # boards accepting their terms-of-use risk - see DATA_NOTES.md and seed/apify_jobs/MANIFEST.md.
+  apify_jobs:
+    enabled: false
+    require_role_family: false    # keep postings of ANY roles.yaml role (the demand export needs a taxonomy role)
+    max_age_days: 30              # drop items posted more than 30 days before the run's fetched_at
 
 # =====================================================================================
 # COURSES  (`coursedigi-scraper courses collect|parse|stats|export`)

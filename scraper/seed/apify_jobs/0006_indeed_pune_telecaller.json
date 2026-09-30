@@ -1,0 +1,264 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "bRsw5cVuGsIuN2LR9",
+ "fetched_at": "2026-09-29T14:02:44.183Z",
+ "city": "pune",
+ "source": "indeed",
+ "query": "telecaller or \"field sales executive\"",
+ "location": "Pune",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 24,
+  "datePosted": "14"
+ },
+ "items_fetched": 24,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0034,
+ "items": [
+  {
+   "source_job_id": "51038732b8c465ac",
+   "title": "Tele Caller Executive",
+   "location": "Pune",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T10:29:58.953Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=51038732b8c465ac"
+  },
+  {
+   "source_job_id": "13ab09eb5e8a557c",
+   "title": "Telecaller",
+   "company": "Class Topper",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹32,477 a month",
+   "employment_type": "Part-time, Full-time",
+   "posted_at": "2026-09-29T06:01:06.562Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=13ab09eb5e8a557c"
+  },
+  {
+   "source_job_id": "6b2b8572bc6d86a6",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Pune",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T13:56:43.985Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6b2b8572bc6d86a6"
+  },
+  {
+   "source_job_id": "6dbc5fc8cadef1ac",
+   "title": "FIELD SALES EXECUTIVE",
+   "company": "Asia SS Industries",
+   "location": "Pune",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T10:19:03.787Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6dbc5fc8cadef1ac"
+  },
+  {
+   "source_job_id": "eba12b615d2b0f8d",
+   "title": "Tellecaller",
+   "company": "Enside Elevation Interior Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T07:36:25.412Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eba12b615d2b0f8d"
+  },
+  {
+   "source_job_id": "3d3025361b788ea4",
+   "title": "Field Sales Executive (FMCG)",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T05:35:48.217Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3d3025361b788ea4"
+  },
+  {
+   "source_job_id": "8d302934dbd1451b",
+   "title": "Telecaller – Lead Conversion",
+   "company": "MCA GYAN",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Part-time, Full-time",
+   "posted_at": "2026-09-28T04:24:15.427Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8d302934dbd1451b"
+  },
+  {
+   "source_job_id": "a5d53d2b826d3f07",
+   "title": "Field sales executive",
+   "company": "Darshan enterprises",
+   "location": "Pune",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T12:54:53.813Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a5d53d2b826d3f07"
+  },
+  {
+   "source_job_id": "34562a914973fd5c",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Pune",
+   "salary_text": "₹30,512 - ₹40,176 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-26T10:11:21.487Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=34562a914973fd5c"
+  },
+  {
+   "source_job_id": "a2c91cbc4039865c",
+   "title": "Field Sales Executive",
+   "company": "Asia SS Industries",
+   "location": "Pune",
+   "salary_text": "₹10,515 - ₹30,179 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T07:31:07.676Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a2c91cbc4039865c"
+  },
+  {
+   "source_job_id": "868b92cd36606757",
+   "title": "Telecaller Sales Executive",
+   "company": "Eternal soft associates",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T05:43:30.541Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=868b92cd36606757"
+  },
+  {
+   "source_job_id": "d564444d94779a2c",
+   "title": "Senior Quality Analyst Voice Appointment Generation B2B",
+   "company": "VSynergize",
+   "location": "Pune",
+   "salary_text": "₹35,000 - ₹45,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T21:31:03.179Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d564444d94779a2c"
+  },
+  {
+   "source_job_id": "e0be360c125f2013",
+   "title": "Field Sales Executive",
+   "location": "Pune",
+   "salary_text": "₹22,000 - ₹40,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T11:46:22.649Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e0be360c125f2013"
+  },
+  {
+   "source_job_id": "120a9c6fb93f05c0",
+   "title": "Senior Field Sales Executive",
+   "company": "KEJE ELECTRIC COMPANY",
+   "location": "Pune",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T10:51:23.876Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=120a9c6fb93f05c0"
+  },
+  {
+   "source_job_id": "c955ae8a35f4226e",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics international PVT LTD",
+   "location": "MH (outside the city)",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-25T10:10:37.966Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c955ae8a35f4226e"
+  },
+  {
+   "source_job_id": "fa56e56d5ee98a79",
+   "title": "Telecaller Sales Executive",
+   "company": "Eternal soft associates",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T09:13:41.883Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fa56e56d5ee98a79"
+  },
+  {
+   "source_job_id": "c7ad81c48ed58d1c",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics international PVT LTD",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-24T12:43:28.764Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c7ad81c48ed58d1c"
+  },
+  {
+   "source_job_id": "b414e0a2f6a75a0f",
+   "title": "Field Sales Representative",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹45,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T11:13:33.856Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b414e0a2f6a75a0f"
+  },
+  {
+   "source_job_id": "3dab7376e0977380",
+   "title": "Tele Caller Executive",
+   "company": "CHATE ADVERTISING",
+   "location": "Pune",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T09:26:28.676Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3dab7376e0977380"
+  },
+  {
+   "source_job_id": "cf9bf492d153990b",
+   "title": "Telecaller Sales Executive",
+   "company": "Eternal soft associates",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T09:21:02.776Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cf9bf492d153990b"
+  },
+  {
+   "source_job_id": "3fa482b68a3919e5",
+   "title": "Tele Caller Executive",
+   "company": "EDITING LAB",
+   "location": "Pune",
+   "salary_text": "₹240,000 - ₹420,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T08:06:44.114Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3fa482b68a3919e5"
+  },
+  {
+   "source_job_id": "a2ce39716f323a0c",
+   "title": "Field Sales Executive",
+   "company": "Asia SS Industries",
+   "location": "Pune",
+   "salary_text": "₹10,515 - ₹30,179 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T06:37:14.334Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a2ce39716f323a0c"
+  },
+  {
+   "source_job_id": "942cef0905133a1c",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics international PVT LTD",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-24T06:21:43.540Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=942cef0905133a1c"
+  },
+  {
+   "source_job_id": "3d36672fbe59aa4e",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics international PVT LTD",
+   "location": "MH (outside the city)",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-24T06:17:44.644Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3d36672fbe59aa4e"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "whOxaWFQAwjw0lx63",
+ "fetched_at": "2026-09-29T14:08:12.912Z",
+ "city": "chennai",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Chennai",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "aed3a3f9745c6cb3",
+   "title": "BPO Telecaller",
+   "company": "Indian School of Business Management and Administration",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T11:40:22.449Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=aed3a3f9745c6cb3"
+  },
+  {
+   "source_job_id": "ead0dfa92f2a5a03",
+   "title": "Field Sales Executive",
+   "company": "maruthi power control systems",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T11:27:52.995Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ead0dfa92f2a5a03"
+  },
+  {
+   "source_job_id": "31f3b696489e38f8",
+   "title": "Field Sales Executive",
+   "company": "maruthi power control systems",
+   "location": "TN (outside the city)",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T11:24:31.500Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=31f3b696489e38f8"
+  },
+  {
+   "source_job_id": "45f8b0f0e7c7c5de",
+   "title": "Field Sales Executive",
+   "company": "BBS Solutions",
+   "location": "Chennai",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-29T08:57:01.232Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=45f8b0f0e7c7c5de"
+  },
+  {
+   "source_job_id": "3ee11f421becfedd",
+   "title": "Telecaller Malayalam (Chennai)",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T12:29:32.183Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3ee11f421becfedd"
+  },
+  {
+   "source_job_id": "96f16677a1270fac",
+   "title": "Field Sales Executive – Industrial Lubricants & Chemicals",
+   "location": "Chennai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T11:43:32.539Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=96f16677a1270fac"
+  },
+  {
+   "source_job_id": "42524e78ad5af9c4",
+   "title": "Telecaller",
+   "company": "Fabsmith India private Limited",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹39,000 a month",
+   "employment_type": "Part-time, Full-time",
+   "posted_at": "2026-09-28T09:36:37.443Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=42524e78ad5af9c4"
+  },
+  {
+   "source_job_id": "f2e3386f8182bf6f",
+   "title": "Receptionist, telecaller",
+   "company": "Excellent Tiles & Paver",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T07:33:43.302Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f2e3386f8182bf6f"
+  },
+  {
+   "source_job_id": "d0065c03dca0d553",
+   "title": "Receptionist cum telecaller",
+   "company": "V square Developers",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T06:55:03.395Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d0065c03dca0d553"
+  },
+  {
+   "source_job_id": "0c537f883203c375",
+   "title": "Senior Telecaller",
+   "company": "ASD HOUSING PROPERTIES INDIA PRIVATE LIMITED",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-28T05:29:29.515Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0c537f883203c375"
+  },
+  {
+   "source_job_id": "2ab0d2f2424200c5",
+   "title": "Telecaller",
+   "company": "Advanced Grohair & Gloskin Clinic",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T10:22:17.401Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2ab0d2f2424200c5"
+  },
+  {
+   "source_job_id": "7b0967f7965b145d",
+   "title": "Telecaller - Kannada , Telugu",
+   "company": "Xindo Window",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-26T09:27:06.859Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7b0967f7965b145d"
+  },
+  {
+   "source_job_id": "012e1ff533d457e7",
+   "title": "Customer Support Executive- Telecaller",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T06:46:42.118Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=012e1ff533d457e7"
+  },
+  {
+   "source_job_id": "a7a01c8546999fc5",
+   "title": "Telecaller",
+   "company": "Advanced Grohair Clinic",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T05:57:00.428Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a7a01c8546999fc5"
+  },
+  {
+   "source_job_id": "a346756b21d6abcf",
+   "title": "Field Sales Executive",
+   "company": "Malu Technologies Pvt. Ltd.",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹32,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T05:48:19.243Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a346756b21d6abcf"
+  },
+  {
+   "source_job_id": "0a06b86d57c93c92",
+   "title": "Telugu Telecaller / Inside Sales Executive",
+   "company": "Xindo Window",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹28,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-25T10:56:31.484Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0a06b86d57c93c92"
+  },
+  {
+   "source_job_id": "44d2eb5f43de1cf3",
+   "title": "Telugu Inside Sales Executive / Telecaller",
+   "company": "Xindo Window",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹28,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-25T10:54:40.806Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=44d2eb5f43de1cf3"
+  },
+  {
+   "source_job_id": "f405d7503dd06616",
+   "title": "Field Sales Executive",
+   "company": "Hourglass IT Solutions",
+   "location": "Chennai",
+   "salary_text": "₹18,515 - ₹25,179 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-25T09:20:55.180Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f405d7503dd06616"
+  },
+  {
+   "source_job_id": "d3e43ab2e73fc9f8",
+   "title": "Receptionist and telecaller",
+   "company": "COSH Multispeciality Hospital",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T06:59:18.126Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d3e43ab2e73fc9f8"
+  },
+  {
+   "source_job_id": "8bb79ae1183732c4",
+   "title": "Telecaller / Inside Sales Executive",
+   "company": "Xindo Window",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-25T06:44:49.455Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8bb79ae1183732c4"
+  }
+ ]
+}

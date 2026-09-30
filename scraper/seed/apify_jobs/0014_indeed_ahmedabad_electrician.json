@@ -1,0 +1,136 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "RKbjc6coVj5rmsPuO",
+ "fetched_at": "2026-09-29T14:04:42.521Z",
+ "city": "ahmedabad",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Ahmedabad",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 11,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0021,
+ "items": [
+  {
+   "source_job_id": "e45a1443c50815c7",
+   "title": "Electrician",
+   "company": "OCS Group India Pvt. Ltd.",
+   "location": "Ahmedabad",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T11:20:08.784Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e45a1443c50815c7"
+  },
+  {
+   "source_job_id": "b10e2d1f8b494a10",
+   "title": "Maintenance Electrician",
+   "company": "Woodenfloat",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹28,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T07:09:48.951Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b10e2d1f8b494a10"
+  },
+  {
+   "source_job_id": "1b3c304bc3304c20",
+   "title": "Electrician - Maintenance Work Experience In Foundry",
+   "company": "Bhagwati Spherocast Private Limited",
+   "location": "Ahmedabad",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T04:24:48.428Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1b3c304bc3304c20"
+  },
+  {
+   "source_job_id": "1e8d50196cbd645d",
+   "title": "Maintenance – Electrician - Engineer/ Manufacturing Industry - Ahmedabad",
+   "company": "Wooden Float Architecture",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹28,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T08:20:15.332Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1e8d50196cbd645d"
+  },
+  {
+   "source_job_id": "8be73604948ddab6",
+   "title": "Electrician",
+   "company": "KATIRA CONSTRUCTION LTD",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T11:06:49.145Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8be73604948ddab6"
+  },
+  {
+   "source_job_id": "ad8bc02129fd6a3e",
+   "title": "Maintenance Electrician - Manufacturing Industry - Bhayla - Ahmedabad",
+   "company": "Shivashakti group of companies",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹28,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-23T10:48:17.837Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ad8bc02129fd6a3e"
+  },
+  {
+   "source_job_id": "ee247a468aae0e9d",
+   "title": "ITI ELECTRICIAN",
+   "company": "Sankalp Recreation Pvt Ltd",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T09:36:42.974Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ee247a468aae0e9d"
+  },
+  {
+   "source_job_id": "9b42ea140052ec27",
+   "title": "Electrician",
+   "company": "Shree Sainath Industries",
+   "location": "Ahmedabad",
+   "salary_text": "₹8,695 - ₹29,144 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T11:25:10.573Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9b42ea140052ec27"
+  },
+  {
+   "source_job_id": "0c36aa66ae2c16d8",
+   "title": "Electrician",
+   "company": "Jayantilal & Co",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T10:29:22.452Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0c36aa66ae2c16d8"
+  },
+  {
+   "source_job_id": "2339d5a291c73c3f",
+   "title": "Electrician",
+   "company": "Jayantilal & Co",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T10:22:34.461Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2339d5a291c73c3f"
+  },
+  {
+   "source_job_id": "7689c29b3bcf00e9",
+   "title": "Electrician",
+   "company": "Visiontech Services",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹27,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T08:05:03.577Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7689c29b3bcf00e9"
+  }
+ ]
+}

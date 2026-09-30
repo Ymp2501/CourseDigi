@@ -1,0 +1,69 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "Uu2wZrbEA3vZdxIDv",
+ "fetched_at": "2026-09-30T06:03:28.855Z",
+ "city": "surat",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Surat",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0026,
+ "items": [
+  {
+   "source_job_id": "290926040797",
+   "title": "fabrication fitter / welder",
+   "company": "Barot Consultancy Services",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T20:15:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fabrication-fitter-welder-barot-consultancy-services-surat-0-to-5-years-290926040797"
+  },
+  {
+   "source_job_id": "250926036665",
+   "title": "Fitter",
+   "company": "Barot Consultancy Services",
+   "location": "Surat",
+   "salary_text": "2-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T19:47:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fitter-barot-consultancy-services-dahej-vapi-surat-0-to-5-years-250926036665"
+  },
+  {
+   "source_job_id": "200926014025",
+   "title": "Iti Technician",
+   "company": "Staffing Mart Surat",
+   "location": "Surat",
+   "salary_text": "1.5-3.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-20T19:58:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-technician-staffing-mart-surat-valsad-navsari-bhusawal-ahmedabad-boisar-surat-0-to-3-years-200926014025"
+  },
+  {
+   "source_job_id": "180926500867",
+   "title": "Technician",
+   "company": "Aarvi Encon",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T17:47:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technician-aarvi-encon-pvt-ltd-surat-0-to-5-years-180926500867"
+  }
+ ]
+}

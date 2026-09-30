@@ -1,0 +1,416 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "CbRmZpuOiGIaMcl1Y",
+ "fetched_at": "2026-09-29T14:08:08.436Z",
+ "city": "chennai",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Chennai",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 40,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.005,
+ "items": [
+  {
+   "source_job_id": "c63818df41bb473e",
+   "title": "CNC Operator",
+   "company": "SIRUVASRI ENTERPRISES",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T11:17:42.439Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c63818df41bb473e"
+  },
+  {
+   "source_job_id": "e58913e6722da47d",
+   "title": "CNC Operator",
+   "company": "EPIQ INDIA SUPPORT SERVICES LLP",
+   "location": "Chennai",
+   "salary_text": "₹8,086 - ₹50,270 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T06:38:42.901Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e58913e6722da47d"
+  },
+  {
+   "source_job_id": "250779ee5e57273e",
+   "title": "Plumber - Chennai candidates preferred",
+   "company": "Envirotech Services",
+   "location": "Chennai",
+   "salary_text": "₹28,000 - ₹29,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T06:06:35.053Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=250779ee5e57273e"
+  },
+  {
+   "source_job_id": "05714e92478a0e49",
+   "title": "Quality Inspectors & CNC Operators",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹23,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T04:48:01.768Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=05714e92478a0e49"
+  },
+  {
+   "source_job_id": "1563d3ac1410b223",
+   "title": "Car mechanic",
+   "company": "Everest Fleet Pvt Ltd",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T11:47:15.241Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1563d3ac1410b223"
+  },
+  {
+   "source_job_id": "0c770136233117cc",
+   "title": "ITI-Fitter/Turner-Fresher",
+   "company": "PMI Engineering Exports Pvt Ltd",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-28T09:51:21.059Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0c770136233117cc"
+  },
+  {
+   "source_job_id": "e2a5e62273b4bcbb",
+   "title": "Welder/Fabricator/Fitter",
+   "company": "Casagrande Propcare",
+   "location": "TN (outside the city)",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T09:34:43.994Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e2a5e62273b4bcbb"
+  },
+  {
+   "source_job_id": "704ea7f64a335a15",
+   "title": "Welder/Fabricator/Fitter",
+   "company": "Casagrande Propcare",
+   "location": "TN (outside the city)",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T08:49:42.107Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=704ea7f64a335a15"
+  },
+  {
+   "source_job_id": "0d72eedc4998908b",
+   "title": "ITI FITTER- Freshers",
+   "company": "EPIQ INDIA SUPPORT SERVICES LLP",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-28T06:28:10.287Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0d72eedc4998908b"
+  },
+  {
+   "source_job_id": "ee44253615707590",
+   "title": "Fitter",
+   "company": "6th Sense innovation",
+   "location": "Chennai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T04:55:04.371Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ee44253615707590"
+  },
+  {
+   "source_job_id": "a27d26fc48143a5b",
+   "title": "Welder/Fabricator/Fitter",
+   "company": "Sri Easwari Scientific Solution Private Limited",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹40,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T11:48:28.747Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a27d26fc48143a5b"
+  },
+  {
+   "source_job_id": "9742d8d088512699",
+   "title": "Fabrication Fitter",
+   "company": "Stalwarts Servicios",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T11:45:15.862Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9742d8d088512699"
+  },
+  {
+   "source_job_id": "b2656ac37dd9ef5e",
+   "title": "Car Mechanic",
+   "company": "Cresco Maruti Suzuki",
+   "location": "Chennai",
+   "salary_text": "₹8,086 - ₹44,370 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T11:39:45.894Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b2656ac37dd9ef5e"
+  },
+  {
+   "source_job_id": "712b636f1fe2bc31",
+   "title": "Assembly Fitter",
+   "company": "Stalwarts Servicios",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T11:15:54.368Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=712b636f1fe2bc31"
+  },
+  {
+   "source_job_id": "d5d0c10d5eba0f69",
+   "title": "Car Mechanic -TATA Motors Dealership",
+   "company": "TATA AUTOMOBILE SERVICE CENTRE",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T09:58:44.230Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d5d0c10d5eba0f69"
+  },
+  {
+   "source_job_id": "7d198c5afc858def",
+   "title": "Car Mechanic TATA Motors Dealership",
+   "company": "TATA AUTOMOBILE SERVICE CENTRE",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T09:46:41.031Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7d198c5afc858def"
+  },
+  {
+   "source_job_id": "c66d3151f46fe4d7",
+   "title": "Plumber",
+   "company": "Kauvery Hospital",
+   "location": "Chennai",
+   "posted_at": "2026-09-24T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c66d3151f46fe4d7"
+  },
+  {
+   "source_job_id": "120ae25d664bda6d",
+   "title": "Plumber for Germany Job location",
+   "company": "Insha Education Solutions",
+   "location": "Chennai",
+   "salary_text": "₹200,000 - ₹300,001 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T11:24:53.825Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=120ae25d664bda6d"
+  },
+  {
+   "source_job_id": "0f884df5353cd2ba",
+   "title": "Plumber",
+   "company": "Dhana Fincorp",
+   "location": "Chennai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T06:34:48.797Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0f884df5353cd2ba"
+  },
+  {
+   "source_job_id": "cf84ef5b3ce29811",
+   "title": "Fitter",
+   "company": "Nexteel Industries",
+   "location": "Chennai",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-23T12:00:22.998Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cf84ef5b3ce29811"
+  },
+  {
+   "source_job_id": "82a7f6c38d9d67ec",
+   "title": "Mechanical Fitter",
+   "company": "Korent Solution India Private Limited",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T09:13:36.875Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=82a7f6c38d9d67ec"
+  },
+  {
+   "source_job_id": "dcfa5cb59b145886",
+   "title": "CNC Operator cum Programmer",
+   "company": "EFFICIENT ENGINEERING",
+   "location": "Chennai",
+   "salary_text": "₹35,000 - ₹40,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T07:12:10.734Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dcfa5cb59b145886"
+  },
+  {
+   "source_job_id": "7b69acea04fddfdb",
+   "title": "Iti fitter",
+   "company": "Smartbridge Resources",
+   "location": "Chennai",
+   "salary_text": "₹12,000 - ₹16,000 an hour",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T16:41:55.811Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7b69acea04fddfdb"
+  },
+  {
+   "source_job_id": "a21dfa5ca6de1f9d",
+   "title": "Mechanical Fitter",
+   "company": "Trios Technologies Pvt Ltd",
+   "location": "Chennai",
+   "salary_text": "₹24,670 - ₹34,670 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time, Contractual / Temporary, Internship, Freelance",
+   "posted_at": "2026-09-22T12:44:13.497Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a21dfa5ca6de1f9d"
+  },
+  {
+   "source_job_id": "4d1af0f1b9e7c6a9",
+   "title": "Plumber/Pipefitter",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T08:28:53.112Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4d1af0f1b9e7c6a9"
+  },
+  {
+   "source_job_id": "b1614a58c1e4533f",
+   "title": "CNC Operator- Turning operator",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T08:00:32.809Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b1614a58c1e4533f"
+  },
+  {
+   "source_job_id": "c922483ec2a70862",
+   "title": "Fitter",
+   "company": "UPSPL integrated services Pvt ltd",
+   "location": "Chennai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T06:36:18.986Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c922483ec2a70862"
+  },
+  {
+   "source_job_id": "533320b5d8f157e1",
+   "title": "iti fitter",
+   "company": "Imperial Automotive",
+   "location": "Chennai",
+   "salary_text": "₹14,000 - ₹20,000 a month",
+   "employment_type": "Full-time, Contractual / Temporary",
+   "posted_at": "2026-09-22T06:35:09.369Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=533320b5d8f157e1"
+  },
+  {
+   "source_job_id": "91e93fc9dbcaaae5",
+   "title": "Plumber",
+   "company": "Geetham Veg",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T06:20:39.067Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=91e93fc9dbcaaae5"
+  },
+  {
+   "source_job_id": "eb770b28d2d531be",
+   "title": "Electrician/Plumber/ Driver 4-8 years",
+   "company": "StepsStone Promoters Pvt Ltd",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T13:43:19.113Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eb770b28d2d531be"
+  },
+  {
+   "source_job_id": "b63ae76ca6702707",
+   "title": "Plumber",
+   "location": "AP (outside the city)",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T09:13:59.694Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b63ae76ca6702707"
+  },
+  {
+   "source_job_id": "feaeee5c837bec30",
+   "title": "Structural Fitter",
+   "company": "Unique Solutions",
+   "location": "Chennai",
+   "salary_text": "₹9,266 - ₹29,087 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T08:28:39.512Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=feaeee5c837bec30"
+  },
+  {
+   "source_job_id": "a10a7e92f938e216",
+   "title": "Plumber",
+   "company": "Royal land and Developers",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹28,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-18T07:39:01.992Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a10a7e92f938e216"
+  },
+  {
+   "source_job_id": "ebffeef3f2194aac",
+   "title": "Urgent Vacancy - Electrician, AC Technician, Plumber",
+   "company": "Envirotech Services",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T06:27:41.820Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ebffeef3f2194aac"
+  },
+  {
+   "source_job_id": "9ee21ceeada08f0e",
+   "title": "CNC Operator cum Programmer",
+   "company": "Win Solutions Ltda",
+   "location": "Chennai",
+   "salary_text": "₹10,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T04:48:50.644Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9ee21ceeada08f0e"
+  },
+  {
+   "source_job_id": "a92f369c48ef5711",
+   "title": "Fitter",
+   "company": "Elite Engineering",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹32,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-18T00:50:44.645Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a92f369c48ef5711"
+  },
+  {
+   "source_job_id": "f39001aad8d99885",
+   "title": "CNC Operator/ vmc operator",
+   "company": "Vels enterprises",
+   "location": "Chennai",
+   "salary_text": "₹19,500 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T10:30:55.393Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f39001aad8d99885"
+  },
+  {
+   "source_job_id": "31ecc2f66ab9dacc",
+   "title": "Electrician/Plumber",
+   "company": "DEEJOS ARCHITECTS AND CONSTRUCTIONS PVT LTD",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T12:37:18.398Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=31ecc2f66ab9dacc"
+  },
+  {
+   "source_job_id": "95c04e057f5b35fb",
+   "title": "Immediate Hiring for CNC operator in Chennai",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T11:15:40.780Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=95c04e057f5b35fb"
+  },
+  {
+   "source_job_id": "d4ba75b84f595423",
+   "title": "Plumber",
+   "company": "ALWISE INDUSTRIAL CONSTRUSTION & DEVELOPERS",
+   "location": "Chennai",
+   "salary_text": "₹20,400 - ₹34,827 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-16T08:56:43.062Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d4ba75b84f595423"
+  }
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "9SFKbEuckdU0yeyxu",
+ "fetched_at": "2026-09-29T14:02:47.070Z",
+ "city": "pune",
+ "source": "indeed",
+ "query": "\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor",
+ "location": "Pune",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 60,
+  "datePosted": "14"
+ },
+ "items_fetched": 56,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0066,
+ "items": [
+  {
+   "source_job_id": "885b1bc98c04da54",
+   "title": "Social Media Executive- Ad Agency Pune",
+   "company": "Pink Sky HR Services",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T08:09:36.898Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=885b1bc98c04da54"
+  },
+  {
+   "source_job_id": "471cac460cf0118d",
+   "title": "Social Media Executive",
+   "company": "BHARTIYA JAIN SANGHATANA",
+   "location": "Pune",
+   "salary_text": "₹20,068 - ₹40,793 a month",
+   "employment_type": "Contractual / Temporary",
+   "posted_at": "2026-09-29T04:36:07.078Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=471cac460cf0118d"
+  },
+  {
+   "source_job_id": "efb1e0d3bee126d3",
+   "title": "CTO I&A Transformation Director & Capability LeadAccess Lifecycle & Role Management, Director",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=efb1e0d3bee126d3"
+  },
+  {
+   "source_job_id": "41a0a5cb520b3ff2",
+   "title": "AI & Agentic Systems Engineering, AVP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=41a0a5cb520b3ff2"
+  },
+  {
+   "source_job_id": "6c3a8a4e6ea8a16a",
+   "title": "IT Auditor, AVP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6c3a8a4e6ea8a16a"
+  },
+  {
+   "source_job_id": "1253887969bfa42d",
+   "title": "AI & Agentic Systems Engineering, AVP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1253887969bfa42d"
+  },
+  {
+   "source_job_id": "eabeb6ec902b07e2",
+   "title": "HR cum Office Administrator",
+   "company": "DIUENDE DESIGNS PVT. LTD.",
+   "location": "Pune",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-28T11:04:26.126Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eabeb6ec902b07e2"
+  },
+  {
+   "source_job_id": "52899037a2b4b8a0",
+   "title": "Preschool Teacher",
+   "company": "Innovera School",
+   "location": "Pune",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T06:28:01.706Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=52899037a2b4b8a0"
+  },
+  {
+   "source_job_id": "0cab0a4a7d30bdd1",
+   "title": "PMO Coordinator",
+   "company": "MUFG",
+   "location": "Pune",
+   "posted_at": "2026-09-25T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0cab0a4a7d30bdd1"
+  },
+  {
+   "source_job_id": "5324180358e37f8b",
+   "title": "Social Media Executive",
+   "company": "FlairList",
+   "location": "Pune",
+   "salary_text": "₹250,000 - ₹800,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T10:08:32.093Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5324180358e37f8b"
+  },
+  {
+   "source_job_id": "0d8012c33b38ff68",
+   "title": "Full Stack Reporting Lead, VP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0d8012c33b38ff68"
+  },
+  {
+   "source_job_id": "18084c7cb56eaabe",
+   "title": "Full Stack Reporting Lead, VP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=18084c7cb56eaabe"
+  },
+  {
+   "source_job_id": "7ce9b23e14e66df2",
+   "title": "Day Care Teacher",
+   "company": "Kidzonia",
+   "location": "Pune",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-24T09:52:10.888Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7ce9b23e14e66df2"
+  },
+  {
+   "source_job_id": "9066d5c5802b3370",
+   "title": "Accounts Assistant",
+   "company": "YASH GROUP OF INDUSTRIES",
+   "location": "Pune",
+   "posted_at": "2026-09-24T05:58:54.779Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9066d5c5802b3370"
+  },
+  {
+   "source_job_id": "c9e4ea79290e965e",
+   "title": "Learning Specialist",
+   "company": "GP Strategies",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c9e4ea79290e965e"
+  },
+  {
+   "source_job_id": "3ce87149b7a05965",
+   "title": "DWS Senior Risk Analyst – Model Validation",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3ce87149b7a05965"
+  },
+  {
+   "source_job_id": "95163f4d4649b162",
+   "title": "Asset Services (Fixed income / Claims/Redemptions)​, NCT",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=95163f4d4649b162"
+  },
+  {
+   "source_job_id": "3a09a390eb58959f",
+   "title": "DevOps Engineer, VP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3a09a390eb58959f"
+  },
+  {
+   "source_job_id": "94a338c1951d48df",
+   "title": "Social Media Executive",
+   "company": "Get Social",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T04:50:16.863Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=94a338c1951d48df"
+  },
+  {
+   "source_job_id": "4d41a6a10b3918d0",
+   "title": "Packaged/SaaS Application Engineer",
+   "company": "Accenture",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4d41a6a10b3918d0"
+  },
+  {
+   "source_job_id": "b51aaa32cec46100",
+   "title": "Director / Sr. Director",
+   "company": "Jade Global",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b51aaa32cec46100"
+  },
+  {
+   "source_job_id": "a1c28d84a973a239",
+   "title": "Social Media Executive",
+   "company": "BRYT BAZAAR",
+   "location": "Pune",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T14:49:10.057Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a1c28d84a973a239"
+  },
+  {
+   "source_job_id": "ff16026f89ed233a",
+   "title": "Lead Business functional Analyst, VP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ff16026f89ed233a"
+  },
+  {
+   "source_job_id": "8cd75dff8ec5076e",
+   "title": "Team Co-ordinator",
+   "company": "Nyati technologies",
+   "location": "Pune",
+   "salary_text": "₹22,000 - ₹32,900 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-22T13:51:07.199Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8cd75dff8ec5076e"
+  },
+  {
+   "source_job_id": "655cd07a77d14782",
+   "title": "Marketing and Social Media Executive",
+   "company": "Teonox",
+   "location": "Pune",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T07:38:50.918Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=655cd07a77d14782"
+  },
+  {
+   "source_job_id": "028f8f04e08bd409",
+   "title": "Lead Engineer, VP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=028f8f04e08bd409"
+  },
+  {
+   "source_job_id": "bc981c662357080f",
+   "title": "Lead Engineer, VP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bc981c662357080f"
+  },
+  {
+   "source_job_id": "cdf72555435783e2",
+   "title": "Lead Engineer, VP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cdf72555435783e2"
+  },
+  {
+   "source_job_id": "9ab6c329b371436c",
+   "title": "Production Support Engineer, AVP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9ab6c329b371436c"
+  },
+  {
+   "source_job_id": "925434c1ae68fc56",
+   "title": "UX Designer, AVP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=925434c1ae68fc56"
+  },
+  {
+   "source_job_id": "fa869e062efca5c3",
+   "title": "Service Operations - Production Support Engineer",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fa869e062efca5c3"
+  },
+  {
+   "source_job_id": "b8937f8f7e2b5dd2",
+   "title": "Technology Service Specialist, AVP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b8937f8f7e2b5dd2"
+  },
+  {
+   "source_job_id": "abc7e43415550f8b",
+   "title": "Production Engineer Support, AVP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=abc7e43415550f8b"
+  },
+  {
+   "source_job_id": "51d62acf0ad90bf5",
+   "title": "Pre-Primary Teacher",
+   "company": "Bramhapriya World School",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T09:06:57.665Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=51d62acf0ad90bf5"
+  },
+  {
+   "source_job_id": "405ae247129f2030",
+   "title": "Pre-Primary Teacher",
+   "company": "Sanskriti School",
+   "location": "Pune",
+   "salary_text": "₹22,000 - ₹28,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T06:29:07.576Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=405ae247129f2030"
+  },
+  {
+   "source_job_id": "48cece54b6e344ca",
+   "title": "Pre-Primary Teacher",
+   "company": "Sanskriti School",
+   "location": "Pune",
+   "salary_text": "₹22,000 - ₹28,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T06:27:36.919Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=48cece54b6e344ca"
+  },
+  {
+   "source_job_id": "5b8bb04719bad840",
+   "title": "Corporate Actions & Income Analyst - NCT",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5b8bb04719bad840"
+  },
+  {
+   "source_job_id": "0fd8ddc78f174910",
+   "title": "Senior Engineer - AVP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0fd8ddc78f174910"
+  },
+  {
+   "source_job_id": "f8cd92d178059a80",
+   "title": "Engineer, AS",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f8cd92d178059a80"
+  },
+  {
+   "source_job_id": "313ecbbeb7596685",
+   "title": "Test Environment Analyst - AVP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=313ecbbeb7596685"
+  },
+  {
+   "source_job_id": "0105b441e35d8c37",
+   "title": "Digital Marketing Executive",
+   "company": "Mittal Brothers Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-18T06:57:03.942Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0105b441e35d8c37"
+  },
+  {
+   "source_job_id": "8bb9286b0a562345",
+   "title": "Social Media Manager",
+   "company": "Teonox",
+   "location": "Pune",
+   "salary_text": "₹30,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-18T05:30:31.398Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8bb9286b0a562345"
+  },
+  {
+   "source_job_id": "d22d67099b1a164a",
+   "title": "Data Visualization (Power BI) Senior Consultant",
+   "company": "Systems Plus",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d22d67099b1a164a"
+  },
+  {
+   "source_job_id": "4c5127baf31f4d4d",
+   "title": "QA Testing Automation Engineer, AVP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4c5127baf31f4d4d"
+  },
+  {
+   "source_job_id": "f656174a24ddc456",
+   "title": "Java Full Stack Engineer, AVP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f656174a24ddc456"
+  },
+  {
+   "source_job_id": "5fd661a2aa3d6521",
+   "title": "Sales Manager – Mortgage, NCT",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5fd661a2aa3d6521"
+  },
+  {
+   "source_job_id": "e00a1b0015955452",
+   "title": "ITAO, AVP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e00a1b0015955452"
+  },
+  {
+   "source_job_id": "e38af456ac0cf132",
+   "title": "Experienced Tailor – Business Partnership",
+   "company": "BBP Electricals",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T10:05:04.057Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e38af456ac0cf132"
+  },
+  {
+   "source_job_id": "baf3e337cd161897",
+   "title": "MSOL - SW&SS - Leader",
+   "company": "Emerson",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=baf3e337cd161897"
+  },
+  {
+   "source_job_id": "fbc66c989c15fe3b",
+   "title": "Associate Partner - Strategic Deals 3",
+   "company": "Genpact",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fbc66c989c15fe3b"
+  },
+  {
+   "source_job_id": "2da0638ea114b82a",
+   "title": "Financial Reporting",
+   "company": "Apex Group",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2da0638ea114b82a"
+  },
+  {
+   "source_job_id": "24cc7f5947f64ee9",
+   "title": "Sales Manager – Mortgage",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=24cc7f5947f64ee9"
+  },
+  {
+   "source_job_id": "75c28510a8d67e58",
+   "title": "Sales Manager – Mortgage",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=75c28510a8d67e58"
+  },
+  {
+   "source_job_id": "5cd716b8fc0a51e6",
+   "title": "Project Manager, AVP",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5cd716b8fc0a51e6"
+  },
+  {
+   "source_job_id": "e2c0ce7113084f58",
+   "title": "SDM-IOA Delivery",
+   "company": "Cognizant",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-15T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e2c0ce7113084f58"
+  },
+  {
+   "source_job_id": "4842c6b0a8c1bab2",
+   "title": "Corporate Actions & Income Analyst - NCT",
+   "company": "Deutsche Bank",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4842c6b0a8c1bab2"
+  }
+ ]
+}

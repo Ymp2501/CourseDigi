@@ -1,0 +1,333 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "x8bf8wAVeq4Mmntvb",
+ "fetched_at": "2026-09-30T06:05:19.495Z",
+ "city": "guwahati",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Guwahati",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 30,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.013,
+ "items": [
+  {
+   "source_job_id": "310326016993",
+   "title": "Urgent opening For 'Technician' role",
+   "company": "Millennium Aero Dynamics",
+   "location": "(outside the city)",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-01T10:11:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-opening-for-technician-role-millennium-aero-dynamics-varanasi-chennai-mumbai-all-areas-0-to-2-years-310326016993"
+  },
+  {
+   "source_job_id": "290926033251",
+   "title": "Solar Technician",
+   "company": "Sun Industrial Automation & Solutions",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:19:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-technician-sun-industrial-automation-solutions-chennai-bengaluru-0-to-1-years-290926033251"
+  },
+  {
+   "source_job_id": "120326029880",
+   "title": "Technical Supervisor",
+   "company": "EFS Facilities Services",
+   "location": "(outside the city)",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:58:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-supervisor-efs-facilities-services-bengaluru-0-to-4-years-120326029880"
+  },
+  {
+   "source_job_id": "130126035278",
+   "title": "Electrical Technician",
+   "company": "EFS Facilities Services",
+   "location": "(outside the city)",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-29T15:15:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-technician-efs-facilities-services-bengaluru-0-to-4-years-130126035278"
+  },
+  {
+   "source_job_id": "290926023114",
+   "title": "Electrician",
+   "company": "Khemchand",
+   "location": "(outside the city)",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T13:49:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-khemchand-madurai-bhusawal-jodhpur-0-to-2-years-290926023114"
+  },
+  {
+   "source_job_id": "290926022180",
+   "title": "Interior Designer and Project Manager",
+   "company": "Shaark Inc",
+   "location": "(outside the city)",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T13:17:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-interior-designer-and-project-manager-shaark-inc-mumbai-0-to-2-years-290926022180"
+  },
+  {
+   "source_job_id": "290926021010",
+   "title": "Solar O&M - DET / GET / Technician / Engineer",
+   "company": "Mahindra Teqo",
+   "location": "(outside the city)",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:52:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-o-m-det-get-technician-engineer-mahindra-teqo-tamil-nadu-telangana-maharashtra-0-to-6-years-290926021010"
+  },
+  {
+   "source_job_id": "290926020426",
+   "title": "ITI Electrician- Fresher- On Contract 1 Year",
+   "company": "John Cockerill",
+   "location": "(outside the city)",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:34:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-electrician-fresher-on-contract-1-year-john-cockerill-mumbai-0-to-0-years-290926020426"
+  },
+  {
+   "source_job_id": "290926019342",
+   "title": "ITI Fitter Apprentice",
+   "company": "John Cockerill",
+   "location": "(outside the city)",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:09:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-apprentice-john-cockerill-mumbai-0-to-0-years-290926019342"
+  },
+  {
+   "source_job_id": "290926007746",
+   "title": "Process Operator",
+   "company": "Spectrum Talent Management",
+   "location": "(outside the city)",
+   "salary_text": "2-2.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T08:08:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-process-operator-spectrum-talent-management-vijayawada-kurnool-0-to-1-years-290926007746"
+  },
+  {
+   "source_job_id": "280926027219",
+   "title": "Maintenance Engineer Intern",
+   "company": "Digyug",
+   "location": "(outside the city)",
+   "salary_text": "17,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T18:20:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-maintenance-engineer-intern-digyug-chittaurgarh-0-to-1-years-280926027219"
+  },
+  {
+   "source_job_id": "280926026538",
+   "title": "Electrical Technician",
+   "company": "Ace Telecom",
+   "location": "(outside the city)",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T18:13:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-technician-ace-telecom-hyderabad-0-to-6-years-280926026538"
+  },
+  {
+   "source_job_id": "280926017361",
+   "title": "Atm Service Engineer",
+   "company": "Perto",
+   "location": "(outside the city)",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T16:25:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-atm-service-engineer-perto-mumbai-dharashiv-nashik-pune-sangli-wardha-0-to-2-years-280926017361"
+  },
+  {
+   "source_job_id": "280926014933",
+   "title": "Walk-in || Production Trainee Jobs in Pune | Freshers Hiring at KIML",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "2.5-3.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T15:21:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-jobs-in-pune-freshers-hiring-at-kiml-talentcorp-solutions-pune-madurai-coimbatore-virudhunagar-0-to-3-years-280926014933"
+  },
+  {
+   "source_job_id": "150926013036",
+   "title": "Solar panel Technician",
+   "company": "CIEL HR",
+   "location": "(outside the city)",
+   "salary_text": "2.25-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T14:25:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-panel-technician-ciel-hr-kanpur-pune-jaipur-0-to-1-years-150926013036"
+  },
+  {
+   "source_job_id": "280926009648",
+   "title": "Electrician",
+   "company": "M V Hospital",
+   "location": "(outside the city)",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T12:43:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-m-v-hospital-chennai-0-to-5-years-280926009648"
+  },
+  {
+   "source_job_id": "280926008795",
+   "title": "Walk-in || Production Trainee Jobs in Pune | Freshers Hiring at KIML",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "2.5-3.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T12:23:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-jobs-in-pune-freshers-hiring-at-kiml-talentcorp-solutions-pune-salem-namakkal-dharmapuri-0-to-3-years-280926008795"
+  },
+  {
+   "source_job_id": "280926006345",
+   "title": "Walk-in || Production Trainee Jobs in Pune | Freshers Hiring at KIML",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "2.5-3.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T11:45:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-jobs-in-pune-freshers-hiring-at-kiml-talentcorp-solutions-pune-parbhani-nanded-hingoli-0-to-3-years-280926006345"
+  },
+  {
+   "source_job_id": "280926006191",
+   "title": "Urgent openings For Electrical Engineering (Fresher) - Sharjah(UAE)",
+   "company": "Z Tech Solutions",
+   "location": "(outside the city)",
+   "salary_text": "5-6 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T11:41:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-openings-for-electrical-engineering-fresher-sharjah-uae-z-tech-solutions-dubai-united-arab-emirates-0-to-1-years-280926006191"
+  },
+  {
+   "source_job_id": "280926005118",
+   "title": "Multi Skill Technician",
+   "company": "Avcados",
+   "location": "(outside the city)",
+   "salary_text": "2.4-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T11:26:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-multi-skill-technician-avcados-kochi-0-to-5-years-280926005118"
+  },
+  {
+   "source_job_id": "280926003091",
+   "title": "Walk-in || Industrial Electrician",
+   "company": "Sudhir Power",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T10:50:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-industrial-electrician-sudhir-power-manesar-0-to-1-years-280926003091"
+  },
+  {
+   "source_job_id": "270926003253",
+   "title": "Walk-in || Technician",
+   "company": "Bry Air",
+   "location": "(outside the city)",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-27T21:07:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technician-bry-air-gurugram-0-to-2-years-270926003253"
+  },
+  {
+   "source_job_id": "270926000480",
+   "title": "Territory Growth Executive | Kolkata (Newtown & Saltlake)",
+   "company": "Human Before Resource",
+   "location": "(outside the city)",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-27T05:07:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-territory-growth-executive-kolkata-newtown-saltlake-human-before-resource-kolkata-rajarhat-0-to-5-years-270926000480"
+  },
+  {
+   "source_job_id": "301124000085",
+   "title": "FRESH HVAC Engineer",
+   "company": "Trac Fujico Air Systems",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T17:58:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresh-hvac-engineer-trac-fujico-air-systems-vijayawada-sriperumbudur-chennai-0-to-1-years-301124000085"
+  },
+  {
+   "source_job_id": "260926007871",
+   "title": "Site Engineer",
+   "company": "Kool Pack & Allied Industries",
+   "location": "(outside the city)",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T17:43:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-site-engineer-kool-pack-allied-industries-solan-0-to-4-years-260926007871"
+  },
+  {
+   "source_job_id": "260926007561",
+   "title": "Solar Plant O&M Technician / Engineer",
+   "company": "Solarcare",
+   "location": "(outside the city)",
+   "salary_text": "1.44-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T17:17:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-plant-o-m-technician-engineer-solarcare-surat-0-to-1-years-260926007561"
+  },
+  {
+   "source_job_id": "260926007539",
+   "title": "Walk-In || Solar Technician",
+   "company": "Yali Energies",
+   "location": "(outside the city)",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T17:15:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-walk-in-solar-technician-yali-energies-chennai-kanchipuram-thiruvallur-0-to-4-years-260926007539"
+  },
+  {
+   "source_job_id": "260926006036",
+   "title": "Field Service Engineer",
+   "company": "SV Electronics",
+   "location": "(outside the city)",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T15:23:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-service-engineer-sv-electronics-chhatrapati-sambhajinagar-0-to-2-years-260926006036"
+  },
+  {
+   "source_job_id": "260926003973",
+   "title": "Machine & Mould Maintenance Engineer",
+   "company": "Kumar Elastomech",
+   "location": "(outside the city)",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T13:04:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machine-mould-maintenance-engineer-kumar-elastomech-pune-chhatrapati-sambhajinagar-0-to-5-years-260926003973"
+  }
+ ]
+}

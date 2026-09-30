@@ -1,0 +1,219 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "o9ryCpLzgrxGhUVDN",
+ "fetched_at": "2026-09-29T14:04:51.024Z",
+ "city": "ahmedabad",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Ahmedabad",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "51f23747776580da",
+   "title": "Field Sales Executive",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T10:36:54.320Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=51f23747776580da"
+  },
+  {
+   "source_job_id": "b6abd191a3d1c8b3",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T06:51:45.922Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b6abd191a3d1c8b3"
+  },
+  {
+   "source_job_id": "aeebf7edd115cefd",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T06:44:09.427Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=aeebf7edd115cefd"
+  },
+  {
+   "source_job_id": "1290e26e4fd30d24",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T06:33:05.377Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1290e26e4fd30d24"
+  },
+  {
+   "source_job_id": "33982bb119f14f33",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T06:22:25.283Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=33982bb119f14f33"
+  },
+  {
+   "source_job_id": "9ecc3c987e95a919",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T06:15:10.660Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9ecc3c987e95a919"
+  },
+  {
+   "source_job_id": "6e8004289c7f5725",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T06:08:34.560Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6e8004289c7f5725"
+  },
+  {
+   "source_job_id": "58fc4df0c6bd743d",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T06:00:08.827Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=58fc4df0c6bd743d"
+  },
+  {
+   "source_job_id": "5b5901871965c658",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:28:39.767Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5b5901871965c658"
+  },
+  {
+   "source_job_id": "84742751331d954c",
+   "title": "Field sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Ahmedabad",
+   "salary_text": "₹30,512 - ₹40,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-29T05:05:28.376Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=84742751331d954c"
+  },
+  {
+   "source_job_id": "2fbb1c66bb8bc89a",
+   "title": "Field sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Ahmedabad",
+   "salary_text": "₹30,512 - ₹40,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-29T05:02:32.995Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2fbb1c66bb8bc89a"
+  },
+  {
+   "source_job_id": "bd1b8de54e9fd826",
+   "title": "Field Sales Executive - Surety Bonds",
+   "company": "i-Sourcing Technologies P. L.",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T12:56:45.901Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bd1b8de54e9fd826"
+  },
+  {
+   "source_job_id": "c49b3e6b2546b837",
+   "title": "Field Sales Executive",
+   "company": "i-sourcing Technologies Pvt Ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T12:53:06.137Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c49b3e6b2546b837"
+  },
+  {
+   "source_job_id": "cfc643084223de2f",
+   "title": "Field Sales Executive",
+   "location": "Ahmedabad",
+   "salary_text": "₹14,000 - ₹18,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T09:37:37.346Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cfc643084223de2f"
+  },
+  {
+   "source_job_id": "a131bf49eb704800",
+   "title": "Field sales executive",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹20,512 - ₹30,178 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-28T08:55:02.261Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a131bf49eb704800"
+  },
+  {
+   "source_job_id": "372824461cce4d44",
+   "title": "Field Sales Executive",
+   "company": "DGkul Academy",
+   "location": "Ahmedabad",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T08:01:23.540Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=372824461cce4d44"
+  },
+  {
+   "source_job_id": "0dbfbd7638ae27fe",
+   "title": "Field Sales Executive",
+   "company": "BiomX",
+   "location": "Ahmedabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T04:12:52.025Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0dbfbd7638ae27fe"
+  },
+  {
+   "source_job_id": "4b60663784db78b9",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics international PVT LTD",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T13:09:41.298Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4b60663784db78b9"
+  },
+  {
+   "source_job_id": "6e9a45fb645b7657",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Ahmedabad",
+   "salary_text": "₹30,512 - ₹40,176 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-26T10:10:21.829Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6e9a45fb645b7657"
+  },
+  {
+   "source_job_id": "49ae718566fc2433",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Ahmedabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T09:01:01.224Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=49ae718566fc2433"
+  }
+ ]
+}

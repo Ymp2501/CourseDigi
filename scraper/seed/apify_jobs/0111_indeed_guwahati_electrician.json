@@ -1,0 +1,66 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "nwZOfLfMrywOVXjLk",
+ "fetched_at": "2026-09-30T06:05:08.780Z",
+ "city": "guwahati",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Guwahati",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "d30e0a4d713deeda",
+   "title": "ELECTRICIAN",
+   "company": "SM FRESHY GROUP",
+   "location": "Guwahati",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T05:54:58.267Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d30e0a4d713deeda"
+  },
+  {
+   "source_job_id": "91f3b90ab09f28f0",
+   "title": "Solar Technician",
+   "company": "The BIG Advantage",
+   "location": "Guwahati",
+   "salary_text": "₹400,000 - ₹800,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T11:20:15.487Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=91f3b90ab09f28f0"
+  },
+  {
+   "source_job_id": "8552b90d9308566e",
+   "title": "Electrician",
+   "company": "Aasray Foods Pvt Ltd",
+   "location": "Guwahati",
+   "salary_text": "₹20,000 - ₹23,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T07:37:00.421Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8552b90d9308566e"
+  },
+  {
+   "source_job_id": "0ec9e7e733fc2a09",
+   "title": "Solar Technician",
+   "company": "7Hills NexGram",
+   "location": "Guwahati",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-18T09:23:09.052Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0ec9e7e733fc2a09"
+  }
+ ]
+}

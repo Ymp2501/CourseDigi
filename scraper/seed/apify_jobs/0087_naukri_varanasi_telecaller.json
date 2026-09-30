@@ -1,0 +1,133 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "eBvyBkpVUdJFnL29b",
+ "fetched_at": "2026-09-30T06:03:45.899Z",
+ "city": "varanasi",
+ "source": "naukri",
+ "query": "telecaller, field sales executive",
+ "location": "Varanasi",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 20,
+  "sort": "f"
+ },
+ "items_fetched": 10,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.005,
+ "items": [
+  {
+   "source_job_id": "280926021919",
+   "title": "Relationship Officer- Personal Loan",
+   "company": "Axis Bank",
+   "location": "Varanasi",
+   "salary_text": "1.25-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:22:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-relationship-officer-personal-loan-axis-bank-varanasi-kanpur-0-to-2-years-280926021919"
+  },
+  {
+   "source_job_id": "250926018056",
+   "title": "Relationship Officer - UP",
+   "company": "Axis Bank",
+   "location": "Varanasi",
+   "salary_text": "1.25-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T14:17:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-relationship-officer-up-axis-bank-varanasi-lucknow-0-to-3-years-250926018056"
+  },
+  {
+   "source_job_id": "150926011722",
+   "title": "Sales/ Data Entry/Fresher/Experience",
+   "company": "Cyitechsearch",
+   "location": "Varanasi",
+   "salary_text": "1.5-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-15T12:32:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-data-entry-fresher-experience-cyitechsearch-prayagraj-varanasi-gorakhpur-0-to-4-years-150926011722"
+  },
+  {
+   "source_job_id": "080926013946",
+   "title": "Walk-in || Sales Executive",
+   "company": "Anand Bandages",
+   "location": "Varanasi",
+   "salary_text": "1.25-1.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-12T10:50:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-anand-bandages-varanasi-0-to-2-years-080926013946"
+  },
+  {
+   "source_job_id": "110926008765",
+   "title": "Sales Executive",
+   "company": "Solar Ace Energy",
+   "location": "Varanasi",
+   "salary_text": "1.2-2.7 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-11T12:19:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-solar-ace-energy-varanasi-nagpur-ahmedabad-0-to-1-years-110926008765"
+  },
+  {
+   "source_job_id": "020926036429",
+   "title": "Bulk Hiring !!Field Sales Executive!!Apply Now",
+   "company": "Tsmnewindia",
+   "location": "Varanasi",
+   "salary_text": "4-4.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-09T09:24:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bulk-hiring-field-sales-executive-apply-now-tsmnewindia-varanasi-bhopal-indore-0-to-2-years-020926036429"
+  },
+  {
+   "source_job_id": "080926035210",
+   "title": "Field Sales Solar Executive",
+   "company": "ASA Hr Management",
+   "location": "Varanasi",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-08T22:24:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-solar-executive-asa-hr-management-chitrakoot-prayagraj-varanasi-0-to-5-years-080926035210"
+  },
+  {
+   "source_job_id": "050926010000",
+   "title": "Medical Sales Representative",
+   "company": "Lasermart",
+   "location": "Varanasi",
+   "salary_text": "2-7 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-05T13:49:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-medical-sales-representative-lasermart-varanasi-0-to-5-years-050926010000"
+  },
+  {
+   "source_job_id": "290926500158",
+   "title": "Customer Sales Executive - Two Wheeler Loans",
+   "company": "Tata Capital",
+   "location": "Varanasi",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T13:07:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-sales-executive-two-wheeler-loans-tata-capital-ltd-varanasi-0-to-7-years-290926500158"
+  },
+  {
+   "source_job_id": "180926500414",
+   "title": "Customer Sales Executive - Two Wheeler Loans",
+   "company": "Tata Capital",
+   "location": "Varanasi",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T15:21:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-sales-executive-two-wheeler-loans-tata-capital-ltd-varanasi-0-to-6-years-180926500414"
+  }
+ ]
+}

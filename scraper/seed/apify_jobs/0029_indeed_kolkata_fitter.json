@@ -1,0 +1,76 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "YFoA6YIaDEwKRPbPX",
+ "fetched_at": "2026-09-29T14:06:31.603Z",
+ "city": "kolkata",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Kolkata",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0015,
+ "items": [
+  {
+   "source_job_id": "d81b229cd7e65eae",
+   "title": "Fitter",
+   "company": "SPACEAGE MULTIPRODUCTS (P) LTD.",
+   "location": "Kolkata",
+   "salary_text": "₹8,000 - ₹11,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T10:22:00.327Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d81b229cd7e65eae"
+  },
+  {
+   "source_job_id": "74fad9a005d92d32",
+   "title": "Fitter",
+   "company": "OVER THE TOP EXPLORER LLP",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time, Freelance",
+   "posted_at": "2026-09-24T10:31:54.758Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=74fad9a005d92d32"
+  },
+  {
+   "source_job_id": "552f49347718ccdf",
+   "title": "Iti fitter",
+   "company": "Ambica Group",
+   "location": "Kolkata",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T09:07:21.751Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=552f49347718ccdf"
+  },
+  {
+   "source_job_id": "0443af6e3ec820d4",
+   "title": "Fabrication Fitter",
+   "location": "WB (outside the city)",
+   "salary_text": "₹16,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-20T17:17:33.293Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0443af6e3ec820d4"
+  },
+  {
+   "source_job_id": "235267fcd6360f67",
+   "title": "Welder/Fitter",
+   "company": "Ambica Group",
+   "location": "Kolkata",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-18T06:40:41.072Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=235267fcd6360f67"
+  }
+ ]
+}

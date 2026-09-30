@@ -1,0 +1,91 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "FarRCqIbHU2apeK15",
+ "fetched_at": "2026-09-29T14:06:43.701Z",
+ "city": "kolkata",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Kolkata",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 6,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0034,
+ "items": [
+  {
+   "source_job_id": "270926000480",
+   "title": "Territory Growth Executive | Kolkata (Newtown & Saltlake)",
+   "company": "Human Before Resource",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-27T05:07:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-territory-growth-executive-kolkata-newtown-saltlake-human-before-resource-kolkata-rajarhat-0-to-5-years-270926000480"
+  },
+  {
+   "source_job_id": "240926933544",
+   "title": "Trainee Engineer - Electrical - Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Kolkata",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:36:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trainee-engineer-electrical-fresher-hindco-recruitment-consultants-kolkata-0-to-1-years-240926933544"
+  },
+  {
+   "source_job_id": "230926042669",
+   "title": "Electrical Engineer | Electrical Engineering | Fresher",
+   "company": "Nova Technologies",
+   "location": "Kolkata",
+   "salary_text": "4.5-6.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T20:01:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-electrical-engineering-fresher-nova-technologies-kolkata-hyderabad-chennai-0-to-1-years-230926042669"
+  },
+  {
+   "source_job_id": "160926031796",
+   "title": "Service Engineer",
+   "company": "Technosys Equipments",
+   "location": "Kolkata",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T15:20:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-engineer-technosys-equipments-kolkata-ahmedabad-mumbai-all-areas-0-to-3-years-160926031796"
+  },
+  {
+   "source_job_id": "191224017883",
+   "title": "Electrician",
+   "company": "THE Instinct",
+   "location": "Kolkata",
+   "salary_text": "2-3.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-09T19:09:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-the-instinct-kolkata-0-to-5-years-191224017883"
+  },
+  {
+   "source_job_id": "110826029028",
+   "title": "Solar Pump Technicians",
+   "company": "Desire Consultancy Service",
+   "location": "Kolkata",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-01T15:42:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-pump-technicians-desire-consultancy-service-kolkata-0-to-5-years-110826029028"
+  }
+ ]
+}

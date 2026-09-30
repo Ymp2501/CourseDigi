@@ -1,0 +1,37 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "vhUv6D4U6eh0UsGcl",
+ "fetched_at": "2026-09-30T06:05:21.157Z",
+ "city": "guwahati",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Guwahati",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "090926016329",
+   "title": "PRE Intern",
+   "company": "Apollo HomeCare",
+   "location": "Guwahati",
+   "salary_text": "80,000-1 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-09T12:42:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pre-intern-apollo-homecare-guwahati-0-to-1-years-090926016329"
+  }
+ ]
+}

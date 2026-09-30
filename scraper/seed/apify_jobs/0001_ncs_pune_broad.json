@@ -1,0 +1,124 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "jobsapi/ncs-jobs-search-scraper",
+ "run_id": "XkfnP5vUKuwjOf9QV",
+ "fetched_at": "2026-09-29T13:58:01.912Z",
+ "city": "pune",
+ "source": "ncs",
+ "query": "fresher",
+ "location": "Pune",
+ "roles": [],
+ "filters": {
+  "mode": "search",
+  "maxItems": 10,
+  "maxCandidates": 12,
+  "maxPages": 2,
+  "maxDetailRequests": 12,
+  "maxRequests": 24,
+  "includeDetails": false
+ },
+ "items_fetched": 10,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.0309,
+ "items": [
+  {
+   "source_job_id": "3063932",
+   "title": "Pharmacist",
+   "company": "MONSTER INDIA PRIVATE LIMITED (On behalf of Confidential)",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 9,50,000 - 15,50,000",
+   "experience_text": "2 - 10 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-09-28",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3063932"
+  },
+  {
+   "source_job_id": "3063651",
+   "title": "Sales and Marketing Executive",
+   "company": "MONSTER INDIA PRIVATE LIMITED (On behalf of Confidential)",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 2,50,000 - 7,50,000",
+   "experience_text": "0 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-09-28",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3063651"
+  },
+  {
+   "source_job_id": "3063635",
+   "title": "Business Development Executive",
+   "company": "MONSTER INDIA PRIVATE LIMITED (On behalf of Confidential)",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 2,50,000 - 7,50,000",
+   "experience_text": "0 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-09-28",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3063635"
+  },
+  {
+   "source_job_id": "3061240",
+   "title": "International Customer Support | Pune",
+   "company": "MONSTER INDIA PRIVATE LIMITED (On behalf of Confidential)",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 2,50,000 - 3,00,000",
+   "experience_text": "0 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-09-25",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3061240"
+  },
+  {
+   "source_job_id": "3056954",
+   "title": "Sales and Marketing Executive",
+   "company": "MONSTER INDIA PRIVATE LIMITED (On behalf of Confidential)",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 2,50,000 - 7,50,000",
+   "experience_text": "0 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-09-21",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3056954"
+  },
+  {
+   "source_job_id": "3056740",
+   "title": "Business Development Executive",
+   "company": "MONSTER INDIA PRIVATE LIMITED (On behalf of Confidential)",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 2,50,000 - 7,50,000",
+   "experience_text": "0 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-09-21",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3056740"
+  },
+  {
+   "source_job_id": "3050630",
+   "title": "Business Associate",
+   "company": "MONSTER INDIA PRIVATE LIMITED (On behalf of Confidential)",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 2,50,000 - 7,50,000",
+   "experience_text": "0 - 2 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-09-14",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3050630"
+  },
+  {
+   "source_job_id": "3044611",
+   "title": "Business Development Executive",
+   "company": "MONSTER INDIA PRIVATE LIMITED (On behalf of Confidential)",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 2,50,000 - 75,00,000",
+   "experience_text": "0 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-09-07",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3044611"
+  },
+  {
+   "source_job_id": "3044610",
+   "title": "Business Development Executive",
+   "company": "MONSTER INDIA PRIVATE LIMITED (On behalf of Confidential)",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 2,50,000 - 7,50,000",
+   "experience_text": "0 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-09-07",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3044610"
+  }
+ ]
+}

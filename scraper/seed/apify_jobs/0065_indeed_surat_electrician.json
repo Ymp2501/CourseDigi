@@ -1,0 +1,54 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "9bxV3mMFGjFmNNgJn",
+ "fetched_at": "2026-09-29T14:20:00.274Z",
+ "city": "surat",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Surat",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 3,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0013,
+ "items": [
+  {
+   "source_job_id": "159f23d717232ab9",
+   "title": "Electrician",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T10:08:54.592Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=159f23d717232ab9"
+  },
+  {
+   "source_job_id": "3d04499522d7f1cb",
+   "title": "Electrician",
+   "company": "Green Pearl Chemicals pvt. ltd.",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T04:52:48.867Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3d04499522d7f1cb"
+  },
+  {
+   "source_job_id": "028bda7944342765",
+   "title": "Electrician & AC Technician",
+   "location": "Surat",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T12:46:59.890Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=028bda7944342765"
+  }
+ ]
+}

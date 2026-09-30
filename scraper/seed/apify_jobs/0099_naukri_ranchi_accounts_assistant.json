@@ -1,0 +1,77 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "KtnPTkTGq7Ci10F7I",
+ "fetched_at": "2026-09-30T06:04:50.453Z",
+ "city": "ranchi",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Ranchi",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "290926926307",
+   "title": "Cashier",
+   "company": "Shree Hr Consultancy Services",
+   "location": "Ranchi",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T14:59:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-shree-hr-consultancy-services-ranchi-ranchi-jharkhand-0-to-1-years-290926926307"
+  },
+  {
+   "source_job_id": "250926005321",
+   "title": "Pharmacist",
+   "company": "Janta Clinic",
+   "location": "Ranchi",
+   "salary_text": "4-6.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T11:52:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-janta-clinic-kolkata-patna-ranchi-0-to-5-years-250926005321"
+  },
+  {
+   "source_job_id": "230926038892",
+   "title": "Accountant",
+   "company": "Adhiraj Anapurna Scans",
+   "location": "Ranchi",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T18:42:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-adhiraj-anapurna-scans-ranchi-0-to-5-years-230926038892"
+  },
+  {
+   "source_job_id": "280926500214",
+   "title": "Pharmacist - Hospitals II",
+   "company": "TATA 1 MG",
+   "location": "Ranchi",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T16:01:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-hospitals-ii-1mg-ranchi-0-to-5-years-280926500214"
+  },
+  {
+   "source_job_id": "010926506673",
+   "title": "Billing Executive / Cashier",
+   "company": "Arban Supermart",
+   "location": "Ranchi",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-01T18:03:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-billing-executive-cashier-arban-supermart-ranchi-0-to-2-years-010926506673"
+  }
+ ]
+}

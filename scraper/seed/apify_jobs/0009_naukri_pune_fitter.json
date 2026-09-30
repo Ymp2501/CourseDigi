@@ -1,0 +1,361 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "eMNi541dfJp4WVXRg",
+ "fetched_at": "2026-09-29T14:02:48.977Z",
+ "city": "pune",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Pune",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 60,
+  "sort": "f"
+ },
+ "items_fetched": 31,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0134,
+ "items": [
+  {
+   "source_job_id": "230926035368",
+   "title": "Mastercam Programmer / CNC Programmer / CAM Expert",
+   "company": "Freelancer",
+   "location": "Pune",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T15:35:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mastercam-programmer-cnc-programmer-cam-expert-freelancer-pune-0-to-7-years-230926035368"
+  },
+  {
+   "source_job_id": "150926013036",
+   "title": "Solar panel Technician",
+   "company": "CIEL HR",
+   "location": "Pune",
+   "salary_text": "2.25-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T14:25:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-panel-technician-ciel-hr-kanpur-pune-jaipur-0-to-1-years-150926013036"
+  },
+  {
+   "source_job_id": "280926002444",
+   "title": "Production Trainee",
+   "company": "Genius Consultants",
+   "location": "Pune",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T10:31:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-genius-consultants-pune-0-to-0-years-280926002444"
+  },
+  {
+   "source_job_id": "280926001289",
+   "title": "Production Associate / Machine Operator | Finolex Cables Ltd. | Pune |",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T09:40:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-associate-machine-operator-finolex-cables-ltd-pune-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-3-years-280926001289"
+  },
+  {
+   "source_job_id": "260926003973",
+   "title": "Machine & Mould Maintenance Engineer",
+   "company": "Kumar Elastomech",
+   "location": "Pune",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T13:04:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machine-mould-maintenance-engineer-kumar-elastomech-pune-chhatrapati-sambhajinagar-0-to-5-years-260926003973"
+  },
+  {
+   "source_job_id": "240926027726",
+   "title": "Walk-in || Maintenance Fitter",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "1.25-2.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T15:46:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-maintenance-fitter-talentcorp-solutions-pune-pune-ahmedabad-solapur-0-to-2-years-240926027726"
+  },
+  {
+   "source_job_id": "240926026304",
+   "title": "Walk-in || Maintenance Fitter",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "1.25-2.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T15:32:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-maintenance-fitter-talentcorp-solutions-pune-pune-satara-mumbai-all-areas-0-to-3-years-240926026304"
+  },
+  {
+   "source_job_id": "240926018388",
+   "title": "Production Trainee",
+   "company": "Genius Consultants",
+   "location": "Pune",
+   "salary_text": "50,000-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T12:37:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-genius-consultants-pune-0-to-1-years-240926018388"
+  },
+  {
+   "source_job_id": "230926935012",
+   "title": "CNC Supervisor / Programmer",
+   "company": "Shashwath Solution",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:41:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-supervisor-programmer-shashwath-solution-pune-0-to-2-years-230926935012"
+  },
+  {
+   "source_job_id": "190926015544",
+   "title": "Jalaram Group Hiring: CNC, VMC Machine Operators & Quality Inspector",
+   "company": "Mayur Enterprises",
+   "location": "Pune",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-19T13:05:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-jalaram-group-hiring-cnc-vmc-machine-operators-quality-inspector-mayur-enterprises-pune-0-to-3-years-190926015544"
+  },
+  {
+   "source_job_id": "180926022738",
+   "title": "Quality Inspector",
+   "company": "Accurate Engineering Company",
+   "location": "Pune",
+   "salary_text": "50,000-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T15:32:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-quality-inspector-accurate-engineering-company-pune-0-to-1-years-180926022738"
+  },
+  {
+   "source_job_id": "110726010464",
+   "title": "Iti Fitter",
+   "company": "Electrodigit Automation And Robotics",
+   "location": "Pune",
+   "salary_text": "1.75-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T09:57:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-electrodigit-automation-and-robotics-pune-0-to-3-years-110726010464"
+  },
+  {
+   "source_job_id": "170926029763",
+   "title": "Fresher Hiring Production Apprentice | Haier Appliances | Pune",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T16:48:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-hiring-production-apprentice-haier-appliances-pune-talentcorp-solutions-pune-pune-satara-solapur-0-to-1-years-170926029763"
+  },
+  {
+   "source_job_id": "170926011830",
+   "title": "Manufacturing Shop Supervisor",
+   "company": "Electrodigit Automation And Robotics",
+   "location": "Pune",
+   "salary_text": "2-5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T11:05:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-manufacturing-shop-supervisor-electrodigit-automation-and-robotics-pune-0-to-3-years-170926011830"
+  },
+  {
+   "source_job_id": "150926015478",
+   "title": "Production Trainee",
+   "company": "KDT Infrastructure",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-15T14:23:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-kdt-infrastructure-pune-0-to-3-years-150926015478"
+  },
+  {
+   "source_job_id": "120926012786",
+   "title": "ITI Diploma",
+   "company": "Uttam Tools",
+   "location": "Pune",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-12T14:55:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-diploma-uttam-tools-pune-0-to-2-years-120926012786"
+  },
+  {
+   "source_job_id": "120926010641",
+   "title": "Assistant",
+   "company": "Siddhalaxmi Engineering Industries",
+   "location": "Pune",
+   "salary_text": "1.25-1.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-12T12:25:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-assistant-siddhalaxmi-engineering-industries-pimpri-chinchwad-pune-0-to-1-years-120926010641"
+  },
+  {
+   "source_job_id": "110926022340",
+   "title": "Trainee",
+   "company": "Shhambhawee Services",
+   "location": "Pune",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-11T18:28:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trainee-shhambhawee-services-pune-0-to-2-years-110926022340"
+  },
+  {
+   "source_job_id": "100926029664",
+   "title": "Quality Inspector",
+   "company": "Accurate Engineering Company",
+   "location": "Pune",
+   "salary_text": "1.75-2 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T17:52:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-quality-inspector-accurate-engineering-company-pune-0-to-0-years-100926029664"
+  },
+  {
+   "source_job_id": "100926005672",
+   "title": "Quality Engineer",
+   "company": "Aromotive Technologies",
+   "location": "Pune",
+   "salary_text": "1.75-4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T09:22:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-quality-engineer-aromotive-technologies-pune-0-to-2-years-100926005672"
+  },
+  {
+   "source_job_id": "080926024599",
+   "title": "Walk-in || Production Trainee Tata Group Of Company",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-08T16:15:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-tata-group-of-company-talentcorp-solutions-pune-pune-jalna-ahmedabad-0-to-1-years-080926024599"
+  },
+  {
+   "source_job_id": "070926013133",
+   "title": "Walk-in || Production Trainee Tata Group Of Company",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T15:29:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-tata-group-of-company-talentcorp-solutions-pune-pune-sangli-satara-0-to-2-years-070926013133"
+  },
+  {
+   "source_job_id": "070926001028",
+   "title": "Walk-in || Production Trainee Tata Group Of Company",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T07:35:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-tata-group-of-company-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-2-years-070926001028"
+  },
+  {
+   "source_job_id": "050926013672",
+   "title": "Quality Inspector",
+   "company": "Accurate Engineering Company",
+   "location": "Pune",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-05T18:06:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-quality-inspector-accurate-engineering-company-pune-0-to-1-years-050926013672"
+  },
+  {
+   "source_job_id": "050926013449",
+   "title": "Quality Inspector",
+   "company": "Accurate Engineering Company",
+   "location": "Pune",
+   "salary_text": "50,000-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-05T17:51:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-quality-inspector-accurate-engineering-company-pune-0-to-1-years-050926013449"
+  },
+  {
+   "source_job_id": "050926012559",
+   "title": "Service Technician Trainee",
+   "company": "Mahasurya Ventures India",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-05T16:51:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-technician-trainee-mahasurya-ventures-india-pune-0-to-2-years-050926012559"
+  },
+  {
+   "source_job_id": "040926031666",
+   "title": "service hero",
+   "company": "CIEL HR",
+   "location": "Pune",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-04T23:41:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-hero-ciel-hr-pune-bengaluru-0-to-2-years-040926031666"
+  },
+  {
+   "source_job_id": "020926011177",
+   "title": "Solar panel Maintenance",
+   "company": "CIEL HR",
+   "location": "Pune",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-02T10:58:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-panel-maintenance-ciel-hr-pune-ahmedabad-chhatrapati-sambhajinagar-0-to-1-years-020926011177"
+  },
+  {
+   "source_job_id": "010926008665",
+   "title": "Fitter Trainee",
+   "company": "Konvertor",
+   "location": "Pune",
+   "salary_text": "1.25-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-01T09:53:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fitter-trainee-konvertor-pune-0-to-1-years-010926008665"
+  },
+  {
+   "source_job_id": "230926503068",
+   "title": "Machinist - Level III",
+   "company": "Cummins",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T16:54:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machinist-level-iii-cummins-india-ltd-pune-0-to-2-years-230926503068"
+  },
+  {
+   "source_job_id": "090926500065",
+   "title": "Machinist - Level II",
+   "company": "Cummins",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-09T14:12:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machinist-level-ii-cummins-india-ltd-pune-0-to-2-years-090926500065"
+  }
+ ]
+}

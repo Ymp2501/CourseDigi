@@ -1,0 +1,23 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "jobsapi/ncs-jobs-search-scraper",
+ "run_id": "testNcsRun01",
+ "fetched_at": "2026-09-24T06:20:00Z",
+ "city": "lucknow",
+ "source": "ncs",
+ "query": "fresher",
+ "location": "Lucknow",
+ "roles": [],
+ "filters": {"mode": "search", "maxItems": 5},
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.007,
+ "items": [
+  {"source_job_id": "3000001", "title": "Data Entry Operator", "company": "Example Logistics", "location": "Lucknow, Uttar Pradesh",
+   "salary_text": "INR 1,80,000 - 2,40,000", "experience_text": "0 years", "employment_type": "Full time",
+   "posted_at": "2026-09-22", "job_url": "https://ncs.gov.in/job-listing/applying/3000001"},
+  {"source_job_id": "3000002", "title": "Telecaller", "company": "Sample Finance", "location": "Lucknow, Uttar Pradesh",
+   "experience_text": "0 - 1 years", "employment_type": "Full time",
+   "posted_at": "2026-09-21", "job_url": "https://ncs.gov.in/job-listing/applying/3000002"}
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "4yAIHOWagWNZwyQhS",
+ "fetched_at": "2026-09-29T14:20:00.907Z",
+ "city": "surat",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Surat",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0017,
+ "items": [
+  {
+   "source_job_id": "a4be71be7f059b31",
+   "title": "Fitter",
+   "company": "HEXXA GEO SYSTEMS INTEGRATORS PVT. LTD.",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T09:30:50.370Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a4be71be7f059b31"
+  },
+  {
+   "source_job_id": "fd2d4ad7019da2b3",
+   "title": "Fitter",
+   "company": "Madhusudan enterprise",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹10,000 - ₹19,786 a month",
+   "employment_type": "Full-time, Contractual / Temporary",
+   "posted_at": "2026-09-24T06:44:39.406Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fd2d4ad7019da2b3"
+  },
+  {
+   "source_job_id": "2f5a3816db28cc44",
+   "title": "Welder/Fitter",
+   "company": "RR Infraprojects Pvt. Ltd.",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹18,000 - ₹21,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T05:54:06.443Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2f5a3816db28cc44"
+  },
+  {
+   "source_job_id": "458ba64b53dfac82",
+   "title": "Mechanical Fitter",
+   "company": "Elysium Industries India Pvt. Ltd.",
+   "location": "Surat",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-22T05:32:10.817Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=458ba64b53dfac82"
+  },
+  {
+   "source_job_id": "a4261896047b3e89",
+   "title": "Maintenance Fitter",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T01:55:23.494Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a4261896047b3e89"
+  },
+  {
+   "source_job_id": "37198dd48a9deb76",
+   "title": "Fitter",
+   "company": "zorba sports & lifestyle ltd",
+   "location": "Surat",
+   "salary_text": "₹22,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-21T12:52:47.961Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=37198dd48a9deb76"
+  },
+  {
+   "source_job_id": "73cd911781134b23",
+   "title": "CNC Operator",
+   "company": "Konnekt India",
+   "location": "Surat",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T12:32:33.633Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=73cd911781134b23"
+  }
+ ]
+}

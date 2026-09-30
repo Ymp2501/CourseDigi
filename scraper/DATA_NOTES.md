@@ -1,7 +1,7 @@
 # Data notes
 
 What this dataset contains, what it leaves out, and how far to trust each field.
-Last updated 2026-09-24.
+Last updated 2026-09-30.
 
 ## Sources used (enabled by default)
 
@@ -266,6 +266,13 @@ accepting the terms-of-use risk (e.g. takedown requests). `listable_sources` in 
 phone numbers, e-mails and names are never stored. Many board links open a listing page rather than a single ad.
 To revert: drop the board sources from both lists and re-export.
 
+**Owner decision, 2026-09-29:** the owner chose to collect entry-level postings for 10 new cities (Pune, Ahmedabad,
+Kolkata, Chennai, Nagpur, Surat, Varanasi, Ranchi, Bhubaneswar, Guwahati) from **Indeed India, Naukri and the
+National Career Service** through Apify actors, accepting the job boards' terms-of-use risk, on a hard budget of
+$3.50 (Apify free tier). The existing 10 cities were deliberately not refreshed. The postings keep their board as
+`source` (`indeed`, `naukri`, `ncs`) and are listed like other board postings. See "Apify job data" below and
+`seed/apify_jobs/MANIFEST.md`.
+
 The adapter never uses stealth proxies, browser actions, logins or cookies. It checks the target's robots.txt
 and stops a domain on the first block.
 
@@ -380,4 +387,73 @@ numbers inside URLs become `phone-redacted`, and "Contact person - <name>" is re
 (`redact_pii_json`), and so does the parser (`scrub_pii`). A scan of `seed/` and `exports/` for e-mail addresses and
 10-digit Indian mobile numbers finds nothing. `tests/test_parallel_jobs.py` asserts that postings, raws and
 `portal_counts.csv` stay PII-free.
+
+# Apify job data (sources `indeed`, `naukri`, `ncs` via raw source `apify_jobs`)
+
+Added 2026-09-29/30 for the 10 new cities (owner decision 2026-09-29, see "Legal / ToS" above). Per-run details and
+costs are in `seed/apify_jobs/MANIFEST.md`; the format and importer are described in README.md ("Apify job seed").
+
+## Method
+
+* **Actors:** `valig/indeed-jobs-scraper` (Indeed India, search results only), `valig/naukri-jobs-scraper` (search
+  mode only; the detail / contact modes were never used) and `jobsapi/ncs-jobs-search-scraper` (National Career
+  Service search). Every run had a `maxTotalChargeUsd` cap and 256 MB memory.
+* **Queries:** the 21 priority roles were batched into 6 keyword groups per city and board (trades-electrical,
+  trades-mechanical, office, calling/sales, accounts/cashier/pharmacy, tutor/teacher/social media/hardware/tailor).
+  Indeed: `title:(a or "b c" ...)` restricted to job titles, posted in the last 14 days, up to 10 ads per role
+  (Pune used a plain OR query that also matched descriptions and returned more off-role ads). Naukri: comma-separated
+  keywords, `experience: 0`, posted in the last 30 days, newest first, up to 10-15 ads per role. Naukri's
+  tutor/teacher/social-media group was dropped after Chennai/Nagpur because it returned mostly internships and SEO
+  ads. **123 runs, 121 seed files, estimated spend $0.75** of the $3.50 budget (listed per-item price x items + one
+  start event per run; the MCP run record does not expose the billed amount).
+* **NCS:** tested first (Pune, 10 items, worked). In practice most NCS "fresher" results are multi-city "DSA bank"
+  ads whose title carries a recruiter's name and phone number; Kolkata ("technician": 0, "ITI": 1 irrelevant) and
+  Varanasi (15 items, 14 of them such ads) gave almost nothing, so NCS was not run for the other 5 cities.
+  NCS contributes only a handful of Pune / Ahmedabad postings (mostly Monster reposts).
+* **Kept fields:** job id, title, employer, city/area, salary text, experience text, employment type, posted date,
+  job URL. No descriptions, recruiter names, contact details, addresses or applicant data.
+* **Location:** Indeed ads count for a city when their coordinates are within 45 km of the city centre; Naukri ads
+  when the job URL names the city (Naukri's location search also returns ads from other cities, e.g. almost the whole
+  Guwahati trades search); NCS ads when one of their locations names the city. Others are written as
+  "(outside the city)" and dropped by the normal city filter.
+* **Window:** items posted more than 30 days before the run are dropped at parse time
+  (`sources.apify_jobs.max_age_days`).
+
+## Result
+
+* 1,732 items stored in 121 files. After the city / seniority / experience filters there are 1,460 board postings
+  (the same ad returned by two keyword groups is one posting). After `dedupe`, 1,352 are canonical. 947 of those get a
+  roles.yaml role and are counted in `role_demand.csv`, and 938 are in `job_listings.csv` (at most 25 per city and
+  role; 2 Indeed links whose job key looks like a phone number are dropped by the URL rule).
+* Per city (canonical postings with a role; Indeed / Naukri / NCS): Pune 98 / 106 / 4, Ahmedabad 82 / 73 / 1,
+  Chennai 140 / 68 / 0, Kolkata 66 / 41 / 0, Nagpur 27 / 42 / 0, Surat 43 / 29 / 0, Bhubaneswar 28 / 29 / 0,
+  Varanasi 7 / 15 / 0, Ranchi 4 / 17 / 0, Guwahati 15 / 12 / 0.
+* The demand window is now 2026-07-02..2026-09-30 (it follows the newest posting). For the original 10 cities this
+  drops the two postings dated 2026-06-27 / 06-30 (Bengaluru telecaller 13 -> 12, Lucknow primary_teacher 10 -> 9);
+  every other existing-city row is unchanged.
+
+## Biases and caveats
+
+* **Board mix, not the market.** Naukri is dominated by white-collar / BPO / sales ads and by a few consultancies
+  that post the same set of generic ads in every city (e.g. one recruiter's "Any Fresher", "Telecaller - Malayalam",
+  "D. Pharm Fresher" series). Indeed carries many more small-employer trade ads (electrician, fitter, cashier).
+  Counts compare roles within one city and one collection plan only.
+* **Small cities are thin.** Varanasi, Ranchi and Guwahati returned very few Indeed ads (0-6 per group); many
+  roles there are `sampled=1` with 0 postings, which means "searched, found nothing on these boards", not "no jobs".
+* **Duplicates.** The same Naukri ad often appears in several keyword groups (one posting, same id); cross-board
+  copies with identical title + employer + city are linked by `dedupe`. Consultancies re-posting one vacancy under
+  slightly different titles are not merged.
+* **Salaries** are the boards' text: Indeed's structured ranges (some are Indeed's own estimates with odd decimals,
+  rounded to whole rupees), Naukri's annual "Lacs" bands.
+* **ToS:** Indeed's and Naukri's terms restrict automated collection; using a third-party actor does not change that.
+  This is the owner's documented choice (2026-09-29).
+
+## PII
+
+Every stored text value was run through an e-mail / Indian phone (mobile, +91, landline, 1800) redaction. Items whose
+title or employer contained a phone or e-mail, whose title solicits direct contact ("CALL HR <name>", numbers written
+with the letter O), or whose "employer" is a private person's name were dropped entirely (not just redacted). The
+importer (`redact_pii_json`) and the parser (`scrub_pii`) scrub again. A boundary-aware scan of all 1,732 stored items
+finds no e-mail address or phone number (the only pattern hits are 16-character hex Indeed job keys inside URLs;
+`job_listings.csv` drops those two links by rule).
 

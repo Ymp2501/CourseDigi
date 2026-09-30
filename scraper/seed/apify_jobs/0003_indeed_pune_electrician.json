@@ -1,0 +1,351 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "wcTtJR3gR0OVWerAu",
+ "fetched_at": "2026-09-29T14:00:23.901Z",
+ "city": "pune",
+ "source": "indeed",
+ "query": "electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\"",
+ "location": "Pune",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 60,
+  "datePosted": "14"
+ },
+ "items_fetched": 34,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0044,
+ "items": [
+  {
+   "source_job_id": "4c8ff3de485346e9",
+   "title": "Electrician - Level II",
+   "company": "Cummins",
+   "location": "Pune",
+   "posted_at": "2026-09-29T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4c8ff3de485346e9"
+  },
+  {
+   "source_job_id": "cd1f15eacfd8e52a",
+   "title": "Maintenance Manager",
+   "company": "Anjali T Precision",
+   "location": "Pune",
+   "salary_text": "₹540,000 - ₹720,000 a year",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-29T09:15:34.619Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cd1f15eacfd8e52a"
+  },
+  {
+   "source_job_id": "19182cb816a212a5",
+   "title": "Electrical Technician",
+   "company": "Asia SS Industries",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T10:23:02.726Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=19182cb816a212a5"
+  },
+  {
+   "source_job_id": "d27fd4d4bead69ad",
+   "title": "Cable tray installation",
+   "company": "Shivaro Prime HR Solutions",
+   "location": "Pune",
+   "salary_text": "₹55,000 - ₹70,000 a month",
+   "employment_type": "Full-time, Contractual / Temporary",
+   "posted_at": "2026-09-28T08:35:13.912Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d27fd4d4bead69ad"
+  },
+  {
+   "source_job_id": "1be30e9755281e3e",
+   "title": "Fresher Technician / Helper",
+   "company": "Kuber Corporate",
+   "location": "Pune",
+   "salary_text": "₹8,367 - ₹20,919 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time, Contractual / Temporary, Internship",
+   "posted_at": "2026-09-28T07:39:28.570Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1be30e9755281e3e"
+  },
+  {
+   "source_job_id": "ca9ab449fefa3daa",
+   "title": "WELDER/FITTER/ELECTRICIAN",
+   "company": "THERMOTECH ENGINEERING (INDIA) PVT LTD",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T06:50:36.356Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ca9ab449fefa3daa"
+  },
+  {
+   "source_job_id": "9df8509b5281bba8",
+   "title": "Power Press Setter/Operator",
+   "location": "Pune",
+   "salary_text": "₹18,000 - ₹28,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-27T06:45:02.531Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9df8509b5281bba8"
+  },
+  {
+   "source_job_id": "846ee8348b4feba8",
+   "title": "Senior Interior Designer",
+   "company": "Espee Designs",
+   "location": "Pune",
+   "salary_text": "₹25,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T11:48:20.608Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=846ee8348b4feba8"
+  },
+  {
+   "source_job_id": "732b926d0d585d9e",
+   "title": "Maintenance Engineer – Foundry Industry",
+   "company": "YASH GROUP OF INDUSTRIES",
+   "location": "MH (outside the city)",
+   "posted_at": "2026-09-25T13:08:47.401Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=732b926d0d585d9e"
+  },
+  {
+   "source_job_id": "2a5538e79ed400ad",
+   "title": "Electrician",
+   "company": "KEJE ELECTRIC COMPANY",
+   "location": "Pune",
+   "salary_text": "₹13,253 - ₹29,151 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T11:16:14.424Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2a5538e79ed400ad"
+  },
+  {
+   "source_job_id": "8658d0100fd028c6",
+   "title": "Electrician",
+   "company": "Hyperbaric technologies pvt ltd",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T10:16:52.467Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8658d0100fd028c6"
+  },
+  {
+   "source_job_id": "eb1e0e2ea1a2d001",
+   "title": "Solar technician",
+   "company": "VEDANTA POWER SOLUTION PVT. LTD.",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹40,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-24T12:04:51.318Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eb1e0e2ea1a2d001"
+  },
+  {
+   "source_job_id": "1d0d499c50764c21",
+   "title": "Electrician - Pune",
+   "company": "Drishti IAS",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1d0d499c50764c21"
+  },
+  {
+   "source_job_id": "c9f6f9a11534bcb0",
+   "title": "Electrician",
+   "company": "Warade PackTech Private Limited",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:11:18.273Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c9f6f9a11534bcb0"
+  },
+  {
+   "source_job_id": "ca7423d9d342dd76",
+   "title": "Duty Engineer",
+   "company": "JLL",
+   "location": "Pune",
+   "posted_at": "2026-09-21T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ca7423d9d342dd76"
+  },
+  {
+   "source_job_id": "6616f52af10680ed",
+   "title": "Senior Software Engineer Java",
+   "company": "incVersity Limited",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6616f52af10680ed"
+  },
+  {
+   "source_job_id": "20de8ed0c9d63f17",
+   "title": "Electrician",
+   "company": "SAGAR TECH SOLUTIONS",
+   "location": "Pune",
+   "salary_text": "₹300 - ₹600 a day",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T15:02:05.127Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=20de8ed0c9d63f17"
+  },
+  {
+   "source_job_id": "b42d9d3ffa765489",
+   "title": "Interior Designer",
+   "company": "Greenovation Projects Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T11:17:05.809Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b42d9d3ffa765489"
+  },
+  {
+   "source_job_id": "a87ed33cc9e056d5",
+   "title": "Electrician -Electrical control Panel",
+   "company": "POWER EXCEL",
+   "location": "Pune",
+   "salary_text": "₹12,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Internship",
+   "posted_at": "2026-09-22T12:04:01.880Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a87ed33cc9e056d5"
+  },
+  {
+   "source_job_id": "42d19ed3a5dc5756",
+   "title": "Interior Site Supervisor",
+   "company": "Divya jain Interiors",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T07:12:50.827Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=42d19ed3a5dc5756"
+  },
+  {
+   "source_job_id": "4db5007c604d9350",
+   "title": "Interior site engineer",
+   "company": "Studio Digiarch",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:38:46.144Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4db5007c604d9350"
+  },
+  {
+   "source_job_id": "76bd1424c9359ae7",
+   "title": "ELECTRICAL ENGINEER -MAINTENANCE",
+   "company": "YASH GROUP OF INDUSTRIES",
+   "location": "MH (outside the city)",
+   "posted_at": "2026-09-19T11:43:57.266Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=76bd1424c9359ae7"
+  },
+  {
+   "source_job_id": "c2d79635fb4bac47",
+   "title": "JUNIOR ELECTRICAL ENGINEER",
+   "company": "YASH GROUP OF INDUSTRIES",
+   "location": "MH (outside the city)",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher",
+   "posted_at": "2026-09-19T11:34:01.255Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c2d79635fb4bac47"
+  },
+  {
+   "source_job_id": "bf1ba1ae9e3dc88f",
+   "title": "Electrician",
+   "company": "MORAYA CONSTRUCTION AND DEVELOPERS",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T09:22:25.909Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bf1ba1ae9e3dc88f"
+  },
+  {
+   "source_job_id": "f97d9c82acdaa732",
+   "title": "Property Maintenance Technician",
+   "company": "Antheia Resorts",
+   "location": "MH (outside the city)",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T08:19:55.701Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f97d9c82acdaa732"
+  },
+  {
+   "source_job_id": "cbdd4ce57de5174e",
+   "title": "Technical Executive",
+   "company": "JLL",
+   "location": "Pune",
+   "posted_at": "2026-09-16T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cbdd4ce57de5174e"
+  },
+  {
+   "source_job_id": "193beb34eb957d8f",
+   "title": "Technical Executive",
+   "company": "JLL",
+   "location": "Pune",
+   "posted_at": "2026-09-16T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=193beb34eb957d8f"
+  },
+  {
+   "source_job_id": "0dd4696da79f8b1e",
+   "title": "Electrician",
+   "company": "Riseco Infra Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹8,086 - ₹28,041 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T11:34:02.589Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0dd4696da79f8b1e"
+  },
+  {
+   "source_job_id": "e8f78c2df743cf84",
+   "title": "Electrician",
+   "company": "Prochem Turnkey Projects Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-18T09:58:25.052Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e8f78c2df743cf84"
+  },
+  {
+   "source_job_id": "20fd69b0be7b8652",
+   "title": "Business Development Executive – Commercial Electrical Projects",
+   "company": "Apna Electrician",
+   "location": "Pune",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time, Freelance",
+   "posted_at": "2026-09-18T07:26:03.156Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=20fd69b0be7b8652"
+  },
+  {
+   "source_job_id": "e5c938468bd67f3c",
+   "title": "Electrical Engineer and Mechanical Engineer (Fresher)",
+   "company": "YASH GROUP OF INDUSTRIES",
+   "location": "MH (outside the city)",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher",
+   "posted_at": "2026-09-17T08:24:25.197Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e5c938468bd67f3c"
+  },
+  {
+   "source_job_id": "93d02f50e62e6102",
+   "title": "Maintenance Engineer – Foundry Industry",
+   "company": "YASH GROUP OF INDUSTRIES",
+   "location": "MH (outside the city)",
+   "posted_at": "2026-09-17T08:18:27.783Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=93d02f50e62e6102"
+  },
+  {
+   "source_job_id": "31e4e7a61c05ed7f",
+   "title": "Electrician",
+   "company": "KPS Constructions, Civil, and Interiors.",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-16T10:39:52.370Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=31e4e7a61c05ed7f"
+  },
+  {
+   "source_job_id": "36827411c45608df",
+   "title": "iti electrician",
+   "company": "secure zone",
+   "location": "Pune",
+   "salary_text": "₹8,695 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T08:45:44.771Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=36827411c45608df"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "jobsapi/ncs-jobs-search-scraper",
+ "run_id": "QP6ZCgdcRinJOkfSg",
+ "fetched_at": "2026-09-29T14:08:03.271Z",
+ "city": "kolkata",
+ "source": "ncs",
+ "query": "technician",
+ "location": "Kolkata",
+ "roles": [],
+ "filters": {
+  "mode": "search",
+  "maxItems": 20,
+  "maxCandidates": 30,
+  "maxPages": 2,
+  "maxDetailRequests": 25,
+  "maxRequests": 40,
+  "includeDetails": false
+ },
+ "items_fetched": 0,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.001,
+ "items": []
+}

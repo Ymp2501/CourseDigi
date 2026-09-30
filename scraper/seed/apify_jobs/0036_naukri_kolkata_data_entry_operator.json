@@ -1,0 +1,290 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "iSIurRImBjVpMtNPy",
+ "fetched_at": "2026-09-29T14:06:48.163Z",
+ "city": "kolkata",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Kolkata",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "290926032205",
+   "title": "Data Entry Executive",
+   "company": "Campaignwala",
+   "location": "Kolkata",
+   "salary_text": "2-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Part Time, Permanent",
+   "posted_at": "2026-09-29T16:51:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-executive-campaignwala-kolkata-0-to-4-years-290926032205"
+  },
+  {
+   "source_job_id": "290926023200",
+   "title": "Back Office Coordinator",
+   "company": "Printers Supply",
+   "location": "Kolkata",
+   "salary_text": "1.44-2.16 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T13:51:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-coordinator-printers-supply-kolkata-0-to-4-years-290926023200"
+  },
+  {
+   "source_job_id": "280926025857",
+   "title": "Customer Service || Chat & Voice || Sal Upto 3.5LPA",
+   "company": "Humalife Healthcare",
+   "location": "Kolkata",
+   "salary_text": "1.5-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T18:05:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-chat-voice-sal-upto-3-5lpa-humalife-healthcare-kolkata-0-to-3-years-280926025857"
+  },
+  {
+   "source_job_id": "270926003140",
+   "title": "Process Associate",
+   "company": "Talents Villa Staffing Solution",
+   "location": "Kolkata",
+   "salary_text": "2.5-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-27T20:34:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-process-associate-talents-villa-staffing-solution-kolkata-0-to-3-years-270926003140"
+  },
+  {
+   "source_job_id": "260926008469",
+   "title": "Flipkart Process hiring Customer Service Executive.",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T18:38:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-flipkart-process-hiring-customer-service-executive-ayka-communication-kolkata-hyderabad-bengaluru-0-to-2-years-260926008469"
+  },
+  {
+   "source_job_id": "260926008413",
+   "title": "Flipkart Process hiring Customer Service Executive.",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T18:32:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-flipkart-process-hiring-customer-service-executive-ayka-communication-kolkata-hyderabad-bengaluru-0-to-5-years-260926008413"
+  },
+  {
+   "source_job_id": "190226028248",
+   "title": "Walk-in || Data Processing Associate",
+   "company": "Intelligent Image Management",
+   "location": "Kolkata",
+   "salary_text": "1-1.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Freelance/Homebased",
+   "posted_at": "2026-09-26T11:11:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-processing-associate-intelligent-image-management-kolkata-0-to-1-years-190226028248"
+  },
+  {
+   "source_job_id": "250926034274",
+   "title": "Amazon process hiring Customer Support Executive(Voice & Chat).",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T18:14:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-amazon-process-hiring-customer-support-executive-voice-chat-ayka-communication-kolkata-hyderabad-bengaluru-0-to-5-years-250926034274"
+  },
+  {
+   "source_job_id": "250926033376",
+   "title": "Amazon International process hiring Customer Support Executive.",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T18:07:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-amazon-international-process-hiring-customer-support-executive-ayka-communication-kolkata-hyderabad-bengaluru-0-to-2-years-250926033376"
+  },
+  {
+   "source_job_id": "190926012948",
+   "title": "Sales Back Office Intern",
+   "company": "Lux Industries",
+   "location": "Kolkata",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:14:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-back-office-intern-lux-industries-kolkata-0-to-1-years-190926012948"
+  },
+  {
+   "source_job_id": "240926936941",
+   "title": "Back Office Executive | Leading Digital Marketing Co.",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Kolkata",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:55:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-leading-digital-marketing-co-hindco-recruitment-consultants-kolkata-0-to-3-years-240926936941"
+  },
+  {
+   "source_job_id": "240926936760",
+   "title": "Business Coordinator",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:54:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-coordinator-hindco-recruitment-consultants-kolkata-0-to-5-years-240926936760"
+  },
+  {
+   "source_job_id": "240926936717",
+   "title": "Any Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Kolkata",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:54:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-any-fresher-hindco-recruitment-consultants-kolkata-0-to-1-years-240926936717"
+  },
+  {
+   "source_job_id": "240926936420",
+   "title": "Data Entry Operator",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:53:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-operator-hindco-recruitment-consultants-kolkata-0-to-5-years-240926936420"
+  },
+  {
+   "source_job_id": "240926936326",
+   "title": "Back Office Executive",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Kolkata",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:52:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-hindco-recruitment-consultants-kolkata-0-to-2-years-240926936326"
+  },
+  {
+   "source_job_id": "240926035696",
+   "title": "Flipkart Process hiring Customer Service Executive(Blended Process)",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:50:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-flipkart-process-hiring-customer-service-executive-blended-process-ayka-communication-kolkata-hyderabad-bengaluru-0-to-2-years-240926035696"
+  },
+  {
+   "source_job_id": "240926935172",
+   "title": "Bsc - Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:46:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bsc-fresher-hindco-recruitment-consultants-kolkata-0-to-5-years-240926935172"
+  },
+  {
+   "source_job_id": "240926934839",
+   "title": "Telecaller - Malayalam",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Kolkata",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:44:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecaller-malayalam-hindco-recruitment-consultants-kolkata-0-to-1-years-240926934839"
+  },
+  {
+   "source_job_id": "240926034797",
+   "title": "Flipkart Process hiring Customer Service Executive(Blended Process)",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:44:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-flipkart-process-hiring-customer-service-executive-blended-process-ayka-communication-kolkata-hyderabad-bengaluru-0-to-5-years-240926034797"
+  },
+  {
+   "source_job_id": "240926934689",
+   "title": "Part-Time HR Intern - Job Posting",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Kolkata",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:43:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-part-time-hr-intern-posting-hindco-recruitment-consultants-kolkata-0-to-1-years-240926934689"
+  },
+  {
+   "source_job_id": "240926934451",
+   "title": "Operations Executive",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Kolkata",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:42:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-executive-hindco-recruitment-consultants-kolkata-0-to-1-years-240926934451"
+  },
+  {
+   "source_job_id": "240926933666",
+   "title": "Telecaller",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Kolkata",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:37:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecaller-hindco-recruitment-consultants-kolkata-0-to-1-years-240926933666"
+  },
+  {
+   "source_job_id": "240926014780",
+   "title": "Customer Care Executive || Kolkata || Salary upto 20K",
+   "company": "Fastinfo Legal Service",
+   "location": "Kolkata",
+   "salary_text": "1.5-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T11:12:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-kolkata-salary-upto-20k-fastinfo-legal-service-kolkata-0-to-5-years-240926014780"
+  },
+  {
+   "source_job_id": "230926034991",
+   "title": "Flipkart Process hiring Customer Service Executive(Voice/Chat Process)",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:41:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-flipkart-process-hiring-customer-service-executive-voice-chat-process-ayka-communication-kolkata-hyderabad-bengaluru-0-to-2-years-230926034991"
+  },
+  {
+   "source_job_id": "230926027559",
+   "title": "Process Associate",
+   "company": "Talent Acquaintance",
+   "location": "Kolkata",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T16:11:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-process-associate-talent-acquaintance-kolkata-patna-darjeeling-0-to-5-years-230926027559"
+  }
+ ]
+}

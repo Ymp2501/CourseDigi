@@ -1,0 +1,84 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "dFG5xh6GctCmJ0zEI",
+ "fetched_at": "2026-09-30T06:04:51.804Z",
+ "city": "bhubaneswar",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Bhubaneswar",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 6,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0016,
+ "items": [
+  {
+   "source_job_id": "4e3fe93358feb096",
+   "title": "ITI Electrician - A.T.O",
+   "location": "Bhubaneswar",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T09:42:14.018Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4e3fe93358feb096"
+  },
+  {
+   "source_job_id": "a6183b24563008b9",
+   "title": "Senior Electrician",
+   "company": "Koustuv Group of Institution",
+   "location": "Bhubaneswar",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T12:28:29.370Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a6183b24563008b9"
+  },
+  {
+   "source_job_id": "e83b87e50894d4fe",
+   "title": "ATO-Electrician Trade",
+   "company": "C.V. Raman Institute of Technology - CVRIT",
+   "location": "Bhubaneswar",
+   "salary_text": "₹13,000 - ₹15,500 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T06:53:59.796Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e83b87e50894d4fe"
+  },
+  {
+   "source_job_id": "3c0f668dbdfeebe0",
+   "title": "Electrician",
+   "company": "SISUM hEALTHCARE PVT.LTD.",
+   "location": "Bhubaneswar",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T06:36:46.232Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3c0f668dbdfeebe0"
+  },
+  {
+   "source_job_id": "262774b6bdba9be5",
+   "title": "Solar technician",
+   "company": "Aziottech Solution Private Limited.",
+   "location": "Bhubaneswar",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-18T05:47:08.241Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=262774b6bdba9be5"
+  },
+  {
+   "source_job_id": "a9bdbd94ab014e06",
+   "title": "Electrician",
+   "company": "Shree Hospitals",
+   "location": "Bhubaneswar",
+   "salary_text": "₹13,000 - ₹17,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T05:53:30.313Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a9bdbd94ab014e06"
+  }
+ ]
+}

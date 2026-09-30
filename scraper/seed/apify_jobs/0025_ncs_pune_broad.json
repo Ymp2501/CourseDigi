@@ -1,0 +1,101 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "jobsapi/ncs-jobs-search-scraper",
+ "run_id": "fpHiEIsCcKYlRbpDq",
+ "fetched_at": "2026-09-29T14:05:16.165Z",
+ "city": "pune",
+ "source": "ncs",
+ "query": "technician, executive",
+ "location": "Pune",
+ "roles": [],
+ "filters": {
+  "mode": "searchMultiple",
+  "maxItems": 20,
+  "maxCandidates": 40,
+  "maxPages": 2,
+  "maxDetailRequests": 30,
+  "maxRequests": 50,
+  "includeDetails": false
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0219,
+ "items": [
+  {
+   "source_job_id": "3049019",
+   "title": "Hiring: Field Technician (Full-Time)",
+   "company": "MONSTER INDIA PRIVATE LIMITED (On behalf of Confidential)",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 24,000 - 36,000",
+   "experience_text": "1 - 5 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-09-11",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3049019"
+  },
+  {
+   "source_job_id": "3040047",
+   "title": "Lab Technician",
+   "company": "MONSTER INDIA PRIVATE LIMITED (On behalf of Confidential)",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 3,00,000 - 6,00,000",
+   "experience_text": "1 - 4 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-09-03",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3040047"
+  },
+  {
+   "source_job_id": "3051935",
+   "title": "NEED A NEW STAFF FOR BACK OFFICE ASSISTANT AT H DFC BANK",
+   "company": "REDJINNI INDUSTRIES PRIVATE LIMITED",
+   "location": "Pune, Maharashtra",
+   "experience_text": "0 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-09-15",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3051935"
+  },
+  {
+   "source_job_id": "2951330",
+   "title": "Marketing Executive",
+   "company": "MONSTER INDIA PRIVATE LIMITED",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 3,00,000 - 6,00,000",
+   "experience_text": "1 - 2 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-06-12",
+   "job_url": "https://ncs.gov.in/job-listing/applying/2951330"
+  },
+  {
+   "source_job_id": "2949948",
+   "title": "Marketing Executive",
+   "company": "MONSTER INDIA PRIVATE LIMITED",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 9,00,000 - 12,00,000",
+   "experience_text": "2 - 7 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-06-11",
+   "job_url": "https://ncs.gov.in/job-listing/applying/2949948"
+  },
+  {
+   "source_job_id": "2949930",
+   "title": "Sr. Lifecycle Marketing Specialist",
+   "company": "MONSTER INDIA PRIVATE LIMITED",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 2,00,000 - 5,00,000",
+   "experience_text": "4 - 7 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-06-11",
+   "job_url": "https://ncs.gov.in/job-listing/applying/2949930"
+  },
+  {
+   "source_job_id": "2949912",
+   "title": "Marketing Operations Specialist",
+   "company": "MONSTER INDIA PRIVATE LIMITED",
+   "location": "Pune, Maharashtra",
+   "salary_text": "INR 3,00,000 - 6,00,000",
+   "experience_text": "3 - 8 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-06-11",
+   "job_url": "https://ncs.gov.in/job-listing/applying/2949912"
+  }
+ ]
+}

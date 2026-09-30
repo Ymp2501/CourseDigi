@@ -1,0 +1,480 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "YL9feawaZTZzdY9FF",
+ "fetched_at": "2026-09-29T14:02:41.677Z",
+ "city": "pune",
+ "source": "indeed",
+ "query": "fitter or \"CNC operator\" or plumber or \"car mechanic\"",
+ "location": "Pune",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 48,
+  "datePosted": "14"
+ },
+ "items_fetched": 48,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0058,
+ "items": [
+  {
+   "source_job_id": "2562b83337699fee",
+   "title": "Area Sales Manager – Plumbing",
+   "company": "Souave consulting",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T13:05:45.906Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2562b83337699fee"
+  },
+  {
+   "source_job_id": "e41fbfb4f7f91a5e",
+   "title": "Engineering Executive",
+   "company": "Hilton",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e41fbfb4f7f91a5e"
+  },
+  {
+   "source_job_id": "37ec2e7200cedeaa",
+   "title": "iti fitter",
+   "company": "A S Engineering",
+   "location": "Pune",
+   "salary_text": "₹18,000 - ₹23,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:56:31.679Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=37ec2e7200cedeaa"
+  },
+  {
+   "source_job_id": "19182cb816a212a5",
+   "title": "Electrical Technician",
+   "company": "Asia SS Industries",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T10:23:02.726Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=19182cb816a212a5"
+  },
+  {
+   "source_job_id": "0b4b30b437a64f92",
+   "title": "Electrical Technician (kitchen Equipment)",
+   "company": "Asia SS Industries",
+   "location": "Pune",
+   "salary_text": "₹8,815 - ₹29,389 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T07:14:17.761Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0b4b30b437a64f92"
+  },
+  {
+   "source_job_id": "c29d088f3530a38a",
+   "title": "Crane Maintenance Fitter",
+   "company": "BRIGHT TECH INDUSTRIALS INDIA PVT LTD",
+   "location": "MH (outside the city)",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T04:46:14.466Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c29d088f3530a38a"
+  },
+  {
+   "source_job_id": "ca9ab449fefa3daa",
+   "title": "WELDER/FITTER/ELECTRICIAN",
+   "company": "THERMOTECH ENGINEERING (INDIA) PVT LTD",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T06:50:36.356Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ca9ab449fefa3daa"
+  },
+  {
+   "source_job_id": "846ee8348b4feba8",
+   "title": "Senior Interior Designer",
+   "company": "Espee Designs",
+   "location": "Pune",
+   "salary_text": "₹25,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T11:48:20.608Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=846ee8348b4feba8"
+  },
+  {
+   "source_job_id": "1aa47236d961bfeb",
+   "title": "Cnc operator",
+   "location": "Pune",
+   "employment_type": "Contractual / Temporary",
+   "posted_at": "2026-09-26T10:15:53.395Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1aa47236d961bfeb"
+  },
+  {
+   "source_job_id": "9ed4000213c923f3",
+   "title": "VMC Operator",
+   "company": "Accurate Gauging and Instruments Pvt Ltd Pune",
+   "location": "Pune",
+   "salary_text": "₹9,155 - ₹29,948 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T06:45:38.255Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9ed4000213c923f3"
+  },
+  {
+   "source_job_id": "732b926d0d585d9e",
+   "title": "Maintenance Engineer – Foundry Industry",
+   "company": "YASH GROUP OF INDUSTRIES",
+   "location": "MH (outside the city)",
+   "posted_at": "2026-09-25T13:08:47.401Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=732b926d0d585d9e"
+  },
+  {
+   "source_job_id": "bd1da940bcba96d5",
+   "title": "Apprentice",
+   "company": "NBFC Company",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T12:39:53.404Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bd1da940bcba96d5"
+  },
+  {
+   "source_job_id": "a3a04b943e60386b",
+   "title": "PCB Testing Fixture Manufacturing Engineer / Technician",
+   "company": "BOTANIX LABS",
+   "location": "Pune",
+   "salary_text": "₹144,000 - ₹350,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T07:20:16.437Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a3a04b943e60386b"
+  },
+  {
+   "source_job_id": "570eb50df0e229d3",
+   "title": "iti fitter",
+   "company": "Rakhoh industries pvt ltd",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T05:24:35.572Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=570eb50df0e229d3"
+  },
+  {
+   "source_job_id": "fda43926f8e1fcac",
+   "title": "Mechanical Fitter",
+   "location": "Pune",
+   "salary_text": "₹22,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T10:05:00.239Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fda43926f8e1fcac"
+  },
+  {
+   "source_job_id": "78669b13022477af",
+   "title": "Power Tool Trainer",
+   "company": "Greysim Learning Foundation",
+   "location": "Pune",
+   "salary_text": "₹24,000 - ₹27,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T12:12:51.763Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=78669b13022477af"
+  },
+  {
+   "source_job_id": "f142857b9a7bad1d",
+   "title": "iti fitter",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T07:56:00.381Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f142857b9a7bad1d"
+  },
+  {
+   "source_job_id": "64f42bf7b17ca285",
+   "title": "Senior Data Scientist - R(Exp - 5+years)",
+   "company": "ZecData Technology",
+   "location": "Pune",
+   "salary_text": "₹90,000 - ₹100,000 a month",
+   "employment_type": "Full-time, Contractual / Temporary",
+   "posted_at": "2026-09-23T06:17:39.599Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=64f42bf7b17ca285"
+  },
+  {
+   "source_job_id": "d1bffce1d7de13db",
+   "title": "Senior Data Scientist – R (Exp 5+ yrs)",
+   "company": "ZecData Technology",
+   "location": "Pune",
+   "salary_text": "₹700,000 - ₹1,200,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:55:19.534Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d1bffce1d7de13db"
+  },
+  {
+   "source_job_id": "cd5a81c1bb6e0565",
+   "title": "Laser Cutting & CNC Bending Machine Operator – Sheet Metal Works",
+   "company": "POWER EXCEL",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-22T12:10:58.077Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cd5a81c1bb6e0565"
+  },
+  {
+   "source_job_id": "7896248446d9c2e9",
+   "title": "Fitter - Assembly",
+   "location": "Pune",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-22T08:58:11.346Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7896248446d9c2e9"
+  },
+  {
+   "source_job_id": "42d19ed3a5dc5756",
+   "title": "Interior Site Supervisor",
+   "company": "Divya jain Interiors",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T07:12:50.827Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=42d19ed3a5dc5756"
+  },
+  {
+   "source_job_id": "7fae6ee66aeb8023",
+   "title": "Fabrication Fitter",
+   "company": "Prochem Turnkey Projects Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹9,014 - ₹29,323 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T03:39:18.125Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7fae6ee66aeb8023"
+  },
+  {
+   "source_job_id": "3a70b539cc99c809",
+   "title": "Machine Operator - Drilling | Milling",
+   "location": "Pune",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T10:35:34.578Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3a70b539cc99c809"
+  },
+  {
+   "source_job_id": "505d14a243b06613",
+   "title": "iti fitter",
+   "company": "A S Engineering",
+   "location": "Pune",
+   "salary_text": "₹18,000 - ₹23,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T09:56:23.690Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=505d14a243b06613"
+  },
+  {
+   "source_job_id": "d9cc9a19ab06de17",
+   "title": "ITI Fitter",
+   "location": "Pune",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-21T08:25:15.304Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d9cc9a19ab06de17"
+  },
+  {
+   "source_job_id": "4db5007c604d9350",
+   "title": "Interior site engineer",
+   "company": "Studio Digiarch",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:38:46.144Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4db5007c604d9350"
+  },
+  {
+   "source_job_id": "76bd1424c9359ae7",
+   "title": "ELECTRICAL ENGINEER -MAINTENANCE",
+   "company": "YASH GROUP OF INDUSTRIES",
+   "location": "MH (outside the city)",
+   "posted_at": "2026-09-19T11:43:57.266Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=76bd1424c9359ae7"
+  },
+  {
+   "source_job_id": "c2d79635fb4bac47",
+   "title": "JUNIOR ELECTRICAL ENGINEER",
+   "company": "YASH GROUP OF INDUSTRIES",
+   "location": "MH (outside the city)",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher",
+   "posted_at": "2026-09-19T11:34:01.255Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c2d79635fb4bac47"
+  },
+  {
+   "source_job_id": "f88611b05f8b9a73",
+   "title": "Assembly Fitter",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T11:12:10.400Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f88611b05f8b9a73"
+  },
+  {
+   "source_job_id": "fc898a08ce458ec7",
+   "title": "Helpers",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time, Contractual / Temporary",
+   "posted_at": "2026-09-19T09:59:56.996Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fc898a08ce458ec7"
+  },
+  {
+   "source_job_id": "d844d30f5427c4cf",
+   "title": "Grinder Man",
+   "location": "Pune",
+   "salary_text": "₹21,000 - ₹24,000 a month",
+   "employment_type": "Permanent, Full-time, Contractual / Temporary",
+   "posted_at": "2026-09-19T09:53:42.847Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d844d30f5427c4cf"
+  },
+  {
+   "source_job_id": "23fb291c1dd9c5c8",
+   "title": "Heavy Fabrication Fitters",
+   "location": "Pune",
+   "salary_text": "₹23,000 - ₹26,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T09:34:39.819Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=23fb291c1dd9c5c8"
+  },
+  {
+   "source_job_id": "673fcb7a4872e731",
+   "title": "Production Supervisor",
+   "company": "Pavni Engineering opc Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹45,000 - ₹55,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T05:09:35.388Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=673fcb7a4872e731"
+  },
+  {
+   "source_job_id": "e37163689d1baa64",
+   "title": "Fabrication Engineer",
+   "location": "Pune",
+   "salary_text": "₹400,000 - ₹900,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T10:04:48.303Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e37163689d1baa64"
+  },
+  {
+   "source_job_id": "2b5c7b4470f9cd83",
+   "title": "Plumber",
+   "company": "KEM Hospital",
+   "location": "Pune",
+   "posted_at": "2026-09-18T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2b5c7b4470f9cd83"
+  },
+  {
+   "source_job_id": "8b597a3a6ee0c168",
+   "title": "Mechanical Assembly Fitter",
+   "company": "Ergomatic Automation India Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T09:31:12.121Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8b597a3a6ee0c168"
+  },
+  {
+   "source_job_id": "dbb1d96d4ff35b70",
+   "title": "ARC WELDER",
+   "company": "TECHNO ENGINEERING AND SOLUTIONS",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-18T07:50:17.792Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dbb1d96d4ff35b70"
+  },
+  {
+   "source_job_id": "e5c938468bd67f3c",
+   "title": "Electrical Engineer and Mechanical Engineer (Fresher)",
+   "company": "YASH GROUP OF INDUSTRIES",
+   "location": "MH (outside the city)",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher",
+   "posted_at": "2026-09-17T08:24:25.197Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e5c938468bd67f3c"
+  },
+  {
+   "source_job_id": "93d02f50e62e6102",
+   "title": "Maintenance Engineer – Foundry Industry",
+   "company": "YASH GROUP OF INDUSTRIES",
+   "location": "MH (outside the city)",
+   "posted_at": "2026-09-17T08:18:27.783Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=93d02f50e62e6102"
+  },
+  {
+   "source_job_id": "2e50d734a306f1c4",
+   "title": "Fabrication Fitter",
+   "company": "Prochem Turnkey Projects Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹9,014 - ₹29,323 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T08:00:22.644Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2e50d734a306f1c4"
+  },
+  {
+   "source_job_id": "cbfcd0bc7fa0e19d",
+   "title": "HIRING – LATHE OPERATOR & FITTER",
+   "company": "CRYPTZO Engineering Private Limited",
+   "location": "MH (outside the city)",
+   "salary_text": "₹14,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T05:37:28.910Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cbfcd0bc7fa0e19d"
+  },
+  {
+   "source_job_id": "d2b31f8ddb4ed5e4",
+   "title": "WE ARE HIRING – WELDER & FITTER",
+   "company": "CRYPTZO Engineering Private Limited",
+   "location": "MH (outside the city)",
+   "salary_text": "₹14,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T05:22:02.604Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d2b31f8ddb4ed5e4"
+  },
+  {
+   "source_job_id": "57af99cf4d770ced",
+   "title": "Quality & Weld Specialist",
+   "company": "Manitowoc",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=57af99cf4d770ced"
+  },
+  {
+   "source_job_id": "ba55f16ffd2a4fdb",
+   "title": "Executive - Production",
+   "company": "Padmatech Industries Private Limited",
+   "location": "Pune",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-16T10:30:08.391Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ba55f16ffd2a4fdb"
+  },
+  {
+   "source_job_id": "4c04544e6649c794",
+   "title": "Production Chain Assembler",
+   "company": "Statfield India Private Limited",
+   "location": "Pune",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-16T09:23:36.264Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4c04544e6649c794"
+  },
+  {
+   "source_job_id": "3e3dab0d99e18e27",
+   "title": "Fitter/Fabricator",
+   "company": "Privansa Enginering Pvt Ltd.",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-16T05:09:40.168Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3e3dab0d99e18e27"
+  },
+  {
+   "source_job_id": "85363c0e6ccc26ac",
+   "title": "Lathe Machine Operator",
+   "company": "Statfield India Private Limited",
+   "location": "Pune",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-16T03:26:17.404Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=85363c0e6ccc26ac"
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "2ADilMSK4wAPv0tcO",
+ "fetched_at": "2026-09-29T14:20:21.470Z",
+ "city": "surat",
+ "source": "naukri",
+ "query": "telecaller, field sales executive",
+ "location": "Surat",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 20,
+  "sort": "f"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.009,
+ "items": [
+  {
+   "source_job_id": "110926021953",
+   "title": "Hdfc | Onroll | Sales officer/ Financial service | Freshers Can apply",
+   "company": "Hire Hub Hiring Solutions",
+   "location": "Surat",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:22:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hdfc-onroll-sales-officer-financial-service-freshers-can-apply-hire-hub-hiring-solutions-rajkot-surat-vadodara-0-to-5-years-110926021953"
+  },
+  {
+   "source_job_id": "290926028756",
+   "title": "Tele Sales Executive",
+   "company": "Signature Lubricant",
+   "location": "Surat",
+   "salary_text": "1.44-1.8 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T15:24:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-sales-executive-signature-lubricant-surat-0-to-2-years-290926028756"
+  },
+  {
+   "source_job_id": "290926018163",
+   "title": "Hdfc Sales : Sales Officer | Home Loan Sales | - Fresher Can Apply",
+   "company": "Hirva Hr Solutions",
+   "location": "Surat",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T11:43:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hdfc-sales-sales-officer-home-loan-sales-fresher-can-apply-hirva-hr-solutions-ahmedabad-surat-vadodara-0-to-5-years-290926018163"
+  },
+  {
+   "source_job_id": "280926021767",
+   "title": "Sales Manager",
+   "company": "Bluejay Worktech",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:21:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-manager-bluejay-worktech-surat-0-to-1-years-280926021767"
+  },
+  {
+   "source_job_id": "280926009993",
+   "title": "Bank Jobs For Freshers",
+   "company": "TekPillar",
+   "location": "Surat",
+   "salary_text": "90,000-2.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T12:52:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bank-jobs-for-freshers-tekpillar-bharuch-valsad-vapi-navsari-surat-vadodara-0-to-0-years-280926009993"
+  },
+  {
+   "source_job_id": "280926009260",
+   "title": "Field Sales Executive",
+   "company": "DINEX ECOPACK",
+   "location": "Surat",
+   "salary_text": "1.44-2.76 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T12:35:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-dinex-ecopack-surat-0-to-6-years-280926009260"
+  },
+  {
+   "source_job_id": "280926006654",
+   "title": "Telecalling Executive",
+   "company": "Parikh Bikes",
+   "location": "Surat",
+   "salary_text": "1.44-1.8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T11:48:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecalling-executive-parikh-bikes-surat-0-to-5-years-280926006654"
+  },
+  {
+   "source_job_id": "280926004116",
+   "title": "Sales Executive",
+   "company": "IndiaMART",
+   "location": "Surat",
+   "salary_text": "3.75-4.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T11:04:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-indiamart-indore-ahmedabad-surat-0-to-3-years-280926004116"
+  },
+  {
+   "source_job_id": "260926008510",
+   "title": "Urgent Hiring For Direct Channel Sales - Axis Max Life Insurance !!",
+   "company": "Next Vision Business Solution",
+   "location": "Surat",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T18:42:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-direct-channel-sales-axis-max-life-insurance-next-vision-business-solution-pune-surat-mumbai-all-areas-0-to-2-years-260926008510"
+  },
+  {
+   "source_job_id": "260926008255",
+   "title": "Bank Job For Freshers",
+   "company": "TekPillar",
+   "location": "Surat",
+   "salary_text": "1.25-2.75 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T18:16:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bank-for-freshers-tekpillar-bharuch-navsari-jamnagar-ahmedabad-surat-vadodara-0-to-0-years-260926008255"
+  },
+  {
+   "source_job_id": "170826002476",
+   "title": "Field Sales Executive",
+   "company": "IndiaMART",
+   "location": "Surat",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T10:56:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-indiamart-ahmedabad-rajkot-surat-0-to-3-years-170826002476"
+  },
+  {
+   "source_job_id": "250926927730",
+   "title": "Any Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:29:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-any-fresher-hindco-recruitment-consultants-surat-0-to-1-years-250926927730"
+  },
+  {
+   "source_job_id": "250926927673",
+   "title": "Customer Care Executive",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Surat",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:28:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-hindco-recruitment-consultants-surat-0-to-3-years-250926927673"
+  },
+  {
+   "source_job_id": "250926927444",
+   "title": "Customer Support Executive",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:26:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-hindco-recruitment-consultants-surat-0-to-1-years-250926927444"
+  },
+  {
+   "source_job_id": "250926926554",
+   "title": "Bsc - Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:22:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bsc-fresher-hindco-recruitment-consultants-surat-0-to-5-years-250926926554"
+  },
+  {
+   "source_job_id": "250926926140",
+   "title": "Telecaller - Malayalam",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:19:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecaller-malayalam-hindco-recruitment-consultants-surat-0-to-1-years-250926926140"
+  },
+  {
+   "source_job_id": "250926926071",
+   "title": "Online Sales Intern - Freshers",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:19:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-online-sales-intern-freshers-hindco-recruitment-consultants-surat-0-to-1-years-250926926071"
+  },
+  {
+   "source_job_id": "250926925965",
+   "title": "Telecaller - Telugu",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:17:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecaller-telugu-hindco-recruitment-consultants-surat-0-to-1-years-250926925965"
+  },
+  {
+   "source_job_id": "250926925509",
+   "title": "Telecaller",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:12:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecaller-hindco-recruitment-consultants-surat-0-to-1-years-250926925509"
+  }
+ ]
+}

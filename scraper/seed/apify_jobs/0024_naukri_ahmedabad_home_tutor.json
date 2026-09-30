@@ -1,0 +1,551 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "WZ1z00z9TPETNwm9L",
+ "fetched_at": "2026-09-29T14:05:13.454Z",
+ "city": "ahmedabad",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Ahmedabad",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 50,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.021,
+ "items": [
+  {
+   "source_job_id": "290926040210",
+   "title": "International Customer Support | Ahmedabad | Upto 40k",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "3.5-4.5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T19:24:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-customer-support-ahmedabad-upto-40k-arise-solutions-ahmedabad-0-to-4-years-290926040210"
+  },
+  {
+   "source_job_id": "290926039982",
+   "title": "International Chat Support-Rotational Shift-Experienced-@Ahmedabad",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "1-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T19:11:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-chat-support-rotational-shift-experienced-ahmedabad-arise-solutions-ahmedabad-0-to-5-years-290926039982"
+  },
+  {
+   "source_job_id": "290926031313",
+   "title": "Video Editor + Graphic Designer + Social Media",
+   "company": "EXCELPTP",
+   "location": "Ahmedabad",
+   "salary_text": "1.5-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:28:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-graphic-designer-social-media-excelptp-ahmedabad-0-to-5-years-290926031313"
+  },
+  {
+   "source_job_id": "290926031171",
+   "title": "Telecaller / Telesales / Inside Sales / BDE",
+   "company": "EXCELPTP",
+   "location": "Ahmedabad",
+   "salary_text": "2-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:24:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecaller-telesales-inside-sales-bde-excelptp-ahmedabad-0-to-5-years-290926031171"
+  },
+  {
+   "source_job_id": "280926022483",
+   "title": "International Chat Process(FluentEnglish)-Night Shift-Ahmedabd-Fresher",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "1-3.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:28:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-chat-process-fluentenglish-night-shift-ahmedabd-fresher-arise-solutions-ahmedabad-0-to-5-years-280926022483"
+  },
+  {
+   "source_job_id": "250826030049",
+   "title": "UK Recruiter | Work from Office | IMS group",
+   "company": "Interactive Manpower Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "2.25-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T16:39:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-uk-recruiter-work-from-office-ims-group-interactive-manpower-solutions-ahmedabad-0-to-5-years-250826030049"
+  },
+  {
+   "source_job_id": "200826024714",
+   "title": "UK Recruiters & Customer Support Associates || Ahmedabad",
+   "company": "Interactive Manpower Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T16:36:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-uk-customer-support-associates-ahmedabad-interactive-manpower-solutions-ahmedabad-0-to-5-years-200826024714"
+  },
+  {
+   "source_job_id": "250826027800",
+   "title": "UK/US Recruitment Consultant | IMS Group | WFO",
+   "company": "Interactive Manpower Solutions",
+   "location": "Ahmedabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T16:27:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-uk-us-recruitment-consultant-ims-group-wfo-interactive-manpower-solutions-ahmedabad-0-to-5-years-250826027800"
+  },
+  {
+   "source_job_id": "250826030340",
+   "title": "UK Recruiter | Work from Office",
+   "company": "Interactive Manpower Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "2.5-4.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T16:26:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-uk-recruiter-work-from-office-interactive-manpower-solutions-ahmedabad-0-to-5-years-250826030340"
+  },
+  {
+   "source_job_id": "280926017118",
+   "title": "Hiring: HR Interns",
+   "company": "Shanti Educational Initiatives",
+   "location": "Ahmedabad",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T16:19:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-hr-interns-shanti-educational-initiatives-ahmedabad-0-to-1-years-280926017118"
+  },
+  {
+   "source_job_id": "210926026335",
+   "title": "Executive - Export Facilitation Workshops",
+   "company": "India Sme Forum Research And Development Group",
+   "location": "Ahmedabad",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-28T16:08:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-executive-export-facilitation-workshops-india-sme-forum-research-and-development-group-ahmedabad-0-to-2-years-210926026335"
+  },
+  {
+   "source_job_id": "280926016690",
+   "title": "Influencer Marketer",
+   "company": "Pintola",
+   "location": "Ahmedabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T16:07:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-influencer-marketer-pintola-ahmedabad-0-to-2-years-280926016690"
+  },
+  {
+   "source_job_id": "280926009954",
+   "title": "Business Development Associate",
+   "company": "Vyas Global Innovations Pvt Ltd",
+   "location": "Ahmedabad",
+   "salary_text": "2.4-6 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T12:51:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-development-associate-vyas-global-innovations-pvt-ltd-ahmedabad-0-to-2-years-280926009954"
+  },
+  {
+   "source_job_id": "280926006950",
+   "title": "Marketing Coordinator",
+   "company": "CSE Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T11:57:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-marketing-coordinator-cse-solutions-ahmedabad-0-to-2-years-280926006950"
+  },
+  {
+   "source_job_id": "260926004434",
+   "title": "Junior Interior Designer",
+   "company": "Lineweights Architecture",
+   "location": "Ahmedabad",
+   "salary_text": "96,000-1.8 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T13:35:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-interior-designer-lineweights-architecture-ahmedabad-0-to-1-years-260926004434"
+  },
+  {
+   "source_job_id": "250926926746",
+   "title": "Digital Marketing Intern",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Ahmedabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:23:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-intern-hindco-recruitment-consultants-ahmedabad-0-to-1-years-250926926746"
+  },
+  {
+   "source_job_id": "250926926689",
+   "title": "Digital Marketing Trainee / Intern",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Ahmedabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:22:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-trainee-intern-hindco-recruitment-consultants-ahmedabad-0-to-2-years-250926926689"
+  },
+  {
+   "source_job_id": "250926926312",
+   "title": "SEO Intern",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Ahmedabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:20:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-seo-intern-hindco-recruitment-consultants-ahmedabad-0-to-1-years-250926926312"
+  },
+  {
+   "source_job_id": "250926926054",
+   "title": "Part-Time HR Intern - Job Posting",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Ahmedabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:18:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-part-time-hr-intern-posting-hindco-recruitment-consultants-ahmedabad-0-to-1-years-250926926054"
+  },
+  {
+   "source_job_id": "250926925694",
+   "title": "SEO Executive",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Ahmedabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:14:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-seo-executive-hindco-recruitment-consultants-ahmedabad-0-to-2-years-250926925694"
+  },
+  {
+   "source_job_id": "250926016818",
+   "title": "Digital Marketing & Sales Executive (best overall, clear and common)",
+   "company": "Kothari Techno Tex",
+   "location": "Ahmedabad",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T13:46:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-sales-executive-best-overall-clear-and-common-kothari-techno-tex-ahmedabad-0-to-2-years-250926016818"
+  },
+  {
+   "source_job_id": "250926004980",
+   "title": "Business Development Executive Intern",
+   "company": "Atversion",
+   "location": "Ahmedabad",
+   "salary_text": "60,000-1.2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T11:43:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-development-executive-intern-atversion-ahmedabad-0-to-1-years-250926004980"
+  },
+  {
+   "source_job_id": "271123001959",
+   "title": "Cssd Technician",
+   "company": "Prashanti Medical Services And Research Foundation",
+   "location": "Ahmedabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T10:48:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cssd-technician-prashanti-medical-services-and-research-foundation-ahmedabad-0-to-3-years-271123001959"
+  },
+  {
+   "source_job_id": "240926020985",
+   "title": "Human Resource Recruiter",
+   "company": "ETERNAL",
+   "location": "Ahmedabad",
+   "salary_text": "50,000-60,000",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T13:54:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-eternal-ahmedabad-0-to-5-years-240926020985"
+  },
+  {
+   "source_job_id": "090926015429",
+   "title": "Real Estate Sales Executive",
+   "company": "Sanelite Solar",
+   "location": "Ahmedabad",
+   "salary_text": "1.75-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T13:10:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-real-estate-sales-executive-sanelite-solar-ahmedabad-0-to-3-years-090926015429"
+  },
+  {
+   "source_job_id": "240926019412",
+   "title": "Executive - Branding & Marketing",
+   "company": "Adani Group",
+   "location": "Ahmedabad",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T13:02:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-executive-branding-marketing-adani-group-ahmedabad-0-to-4-years-240926019412"
+  },
+  {
+   "source_job_id": "240926018237",
+   "title": "Hr Recruiter",
+   "company": "KK Hr Services",
+   "location": "Ahmedabad",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T12:33:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-recruiter-kk-hr-services-ahmedabad-0-to-1-years-240926018237"
+  },
+  {
+   "source_job_id": "230926936033",
+   "title": "Digital Marketing Executive",
+   "company": "Burner India Mehsana",
+   "location": "Ahmedabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:47:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-burner-india-ahmedabad-0-to-2-years-230926936033"
+  },
+  {
+   "source_job_id": "230926013483",
+   "title": "Content Creator",
+   "company": "Themapstores.com",
+   "location": "Ahmedabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T12:02:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-creator-themapstores-com-ahmedabad-0-to-2-years-230926013483"
+  },
+  {
+   "source_job_id": "220926049680",
+   "title": "Us Healthcare Recruiter",
+   "company": "Selva Infotech",
+   "location": "Ahmedabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T19:25:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-us-healthcare-recruiter-selva-infotech-ahmedabad-0-to-3-years-220926049680"
+  },
+  {
+   "source_job_id": "220926037167",
+   "title": "Video Editor & Motion Graphic Designer",
+   "company": "Hitech Digital Solutions",
+   "location": "Ahmedabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T16:46:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-motion-graphic-designer-hitech-digital-solutions-ahmedabad-0-to-5-years-220926037167"
+  },
+  {
+   "source_job_id": "080926012552",
+   "title": "Trainee Patient Counsellor",
+   "company": "Hitech Digital Solutions",
+   "location": "Ahmedabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T13:24:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trainee-patient-counsellor-hitech-digital-solutions-ahmedabad-0-to-1-years-080926012552"
+  },
+  {
+   "source_job_id": "220926014943",
+   "title": "Tele Caller | Recruiter | HR Intern (Day Shift) - Female Only",
+   "company": "Gautam Consultancy",
+   "location": "Ahmedabad",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T13:10:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-caller-recruiter-hr-intern-day-shift-female-only-gautam-consultancy-ahmedabad-0-to-0-years-220926014943"
+  },
+  {
+   "source_job_id": "220926002935",
+   "title": "Sales & Marketing Intern",
+   "company": "Third Rock Techkno Llp",
+   "location": "Ahmedabad",
+   "salary_text": "10,000",
+   "employment_type": "Part Time, Permanent",
+   "posted_at": "2026-09-22T11:54:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-marketing-intern-third-rock-techkno-llp-ahmedabad-0-to-1-years-220926002935"
+  },
+  {
+   "source_job_id": "220926002024",
+   "title": "Sales And Marketing Executive",
+   "company": "Dharmadev Infrastructure",
+   "location": "Ahmedabad",
+   "salary_text": "1.75-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T09:57:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-and-marketing-executive-dharmadev-infrastructure-ahmedabad-0-to-5-years-220926002024"
+  },
+  {
+   "source_job_id": "210926026918",
+   "title": "Social Media & Back Office Executive",
+   "company": "EXCELPTP",
+   "location": "Ahmedabad",
+   "salary_text": "2-6.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T18:45:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-back-office-executive-excelptp-ahmedabad-0-to-5-years-210926026918"
+  },
+  {
+   "source_job_id": "210926026225",
+   "title": "Video Editor",
+   "company": "Naukri E-hire",
+   "location": "Ahmedabad",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T18:23:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-naukri-e-hire-ahmedabad-0-to-3-years-210926026225"
+  },
+  {
+   "source_job_id": "210926017332",
+   "title": "Fluent English-Non Voice Process-Rotational Shift-Ahmedabad-Fresher",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "1.25-3.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T15:28:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fluent-english-non-voice-process-rotational-shift-ahmedabad-fresher-arise-solutions-ahmedabad-0-to-5-years-210926017332"
+  },
+  {
+   "source_job_id": "210926017244",
+   "title": "International Chat Support-Rotational Shift-Fluent ENG-@Ahmedabad Only",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "1.75-3.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T15:25:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-chat-support-rotational-shift-fluent-eng-ahmedabad-only-arise-solutions-ahmedabad-0-to-5-years-210926017244"
+  },
+  {
+   "source_job_id": "210926909143",
+   "title": "Social Media Intern",
+   "company": "Radhe Digital Marketing Agency",
+   "location": "Ahmedabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T12:46:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-intern-rdm-radhe-digital-marketing-consultant-ahmedabad-0-to-1-years-210926909143"
+  },
+  {
+   "source_job_id": "210926907984",
+   "title": "Technical Sales Engineer",
+   "company": "Burner India Mehsana",
+   "location": "Ahmedabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T12:36:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-sales-engineer-burner-india-ahmedabad-0-to-2-years-210926907984"
+  },
+  {
+   "source_job_id": "190926015680",
+   "title": "Talent Acquisition Specialist",
+   "company": "Premier Consultants",
+   "location": "Ahmedabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-19T13:12:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-talent-acquisition-specialist-premier-consultants-ahmedabad-0-to-5-years-190926015680"
+  },
+  {
+   "source_job_id": "180926037405",
+   "title": "Ahmedabad -SEO -Fresher To Experienced",
+   "company": "Words Kshetra",
+   "location": "Ahmedabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T19:25:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ahmedabad-seo-fresher-to-experienced-words-kshetra-ahmedabad-0-to-5-years-180926037405"
+  },
+  {
+   "source_job_id": "180926037336",
+   "title": "HR Trainee - HR Operations & Offboarding",
+   "company": "Welspun World",
+   "location": "Ahmedabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T19:23:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-trainee-hr-operations-offboarding-welspun-world-ahmedabad-0-to-1-years-180926037336"
+  },
+  {
+   "source_job_id": "180926025424",
+   "title": "Human Resource Recruiter Intern (Female) @Ahmedabad",
+   "company": "Gautam Consultancy",
+   "location": "Ahmedabad",
+   "salary_text": "10,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T16:54:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-intern-female-ahmedabad-gautam-consultancy-ahmedabad-0-to-1-years-180926025424"
+  },
+  {
+   "source_job_id": "180926915815",
+   "title": "Content Writer",
+   "company": "Techimply Com",
+   "location": "Ahmedabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T12:48:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-writer-techimply-ahmedabad-c-g-road-0-to-2-years-180926915815"
+  },
+  {
+   "source_job_id": "180926915696",
+   "title": "Sales Executive",
+   "company": "Burner India Mehsana",
+   "location": "Ahmedabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T12:46:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-burner-india-ahmedabad-0-to-2-years-180926915696"
+  },
+  {
+   "source_job_id": "090926024549",
+   "title": "Influencer Marketing Executive",
+   "company": "Trinex Consumer",
+   "location": "Ahmedabad",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T17:20:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-influencer-marketing-executive-trinex-consumer-private-limited-ahmedabad-0-to-1-years-090926024549"
+  },
+  {
+   "source_job_id": "170926922359",
+   "title": "Graphic Designer & Video Editor",
+   "company": "Xceltec",
+   "location": "Ahmedabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T14:30:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-graphic-designer-video-editor-xceltec-ahmedabad-0-to-1-years-170926922359"
+  },
+  {
+   "source_job_id": "170926020273",
+   "title": "Marketing Executive",
+   "company": "Miracle Ventures",
+   "location": "Ahmedabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T13:25:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-marketing-executive-miracle-ventures-ahmedabad-0-to-3-years-170926020273"
+  }
+ ]
+}

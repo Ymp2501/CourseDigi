@@ -1,0 +1,221 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "zSaIfyYQXsln0yEiu",
+ "fetched_at": "2026-09-29T14:06:36.788Z",
+ "city": "kolkata",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Kolkata",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "551e606204d19c43",
+   "title": "Telecaller – Sales & Marketing",
+   "company": "Talnex",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T11:37:09.727Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=551e606204d19c43"
+  },
+  {
+   "source_job_id": "a777ecedbdefe8ba",
+   "title": "Telecaller – Sales & Marketing",
+   "company": "NSCS",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T11:34:57.459Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a777ecedbdefe8ba"
+  },
+  {
+   "source_job_id": "120114066c277373",
+   "title": "Telecaller – Sales & Marketing",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T11:31:57.047Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=120114066c277373"
+  },
+  {
+   "source_job_id": "c53e4c9e28301df6",
+   "title": "Telecaller – Sales & Marketing",
+   "company": "NextHire Solutions",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T11:30:08.709Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c53e4c9e28301df6"
+  },
+  {
+   "source_job_id": "f88ae791dbeeb609",
+   "title": "Telecaller – Sales & Marketing",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T11:28:42.226Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f88ae791dbeeb609"
+  },
+  {
+   "source_job_id": "987e58b9f3cf9242",
+   "title": "Telecaller – Sales & Marketing",
+   "company": "Prohire Solutions",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T11:27:10.335Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=987e58b9f3cf9242"
+  },
+  {
+   "source_job_id": "637c5501a156835c",
+   "title": "Telecaller – Sales & Marketing",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T11:24:50.776Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=637c5501a156835c"
+  },
+  {
+   "source_job_id": "d41f70c8619b2a61",
+   "title": "Telecaller – Sales & Marketing",
+   "company": "NextStep Consultancy Services",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T11:22:40.114Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d41f70c8619b2a61"
+  },
+  {
+   "source_job_id": "90012964cacfd983",
+   "title": "Telecaller",
+   "company": "ARKCA CORPORATE SOLUTIONS",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T10:45:45.533Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=90012964cacfd983"
+  },
+  {
+   "source_job_id": "ef4c2b70ac2acd30",
+   "title": "International Telecaller Executive",
+   "company": "Telford Sells LLP",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T05:45:31.035Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ef4c2b70ac2acd30"
+  },
+  {
+   "source_job_id": "23a5b0efddc7343a",
+   "title": "WE ARE HIRING – FIELD SALES EXECUTIVE",
+   "location": "Kolkata",
+   "salary_text": "₹10,512 - ₹30,176 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T03:06:42.657Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=23a5b0efddc7343a"
+  },
+  {
+   "source_job_id": "1f842e87c216fb82",
+   "title": "Software field sales executive",
+   "company": "EQUICONSULTING SERVICES PRIVATE LIMITED",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time, Internship",
+   "posted_at": "2026-09-28T12:07:08.381Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1f842e87c216fb82"
+  },
+  {
+   "source_job_id": "df73aa16332f7cd6",
+   "title": "Field Sales Executive",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T10:01:49.035Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=df73aa16332f7cd6"
+  },
+  {
+   "source_job_id": "ec296aa814032f59",
+   "title": "Field Sales Executive",
+   "company": "Pranda Jewellry Pvt. Ltd.",
+   "location": "Kolkata",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T09:27:16.703Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ec296aa814032f59"
+  },
+  {
+   "source_job_id": "1e4099e165f5d7e8",
+   "title": "Field Sales Executive",
+   "company": "Dukadoo",
+   "location": "Kolkata",
+   "salary_text": "₹8,840 - ₹12,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T20:56:55.086Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1e4099e165f5d7e8"
+  },
+  {
+   "source_job_id": "f9af45d12365f04b",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics international PVT LTD",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T13:18:16.779Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f9af45d12365f04b"
+  },
+  {
+   "source_job_id": "21185e1b9f7b5808",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics international PVT LTD",
+   "location": "WB (outside the city)",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T13:17:18.277Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=21185e1b9f7b5808"
+  },
+  {
+   "source_job_id": "b4bbee00122229d9",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics international PVT LTD",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T13:16:07.750Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b4bbee00122229d9"
+  },
+  {
+   "source_job_id": "79906f471eca860d",
+   "title": "Telecaller & Client Co-Ordinator",
+   "company": "SPLENDID INDUSTRIES PRIVATE LIMITED",
+   "location": "Kolkata",
+   "salary_text": "₹17,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T12:54:14.900Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=79906f471eca860d"
+  },
+  {
+   "source_job_id": "2e4d8e3f390fef90",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics international PVT LTD",
+   "location": "Kolkata",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-25T12:48:19.705Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2e4d8e3f390fef90"
+  }
+ ]
+}

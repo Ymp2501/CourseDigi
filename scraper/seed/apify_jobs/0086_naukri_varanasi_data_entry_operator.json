@@ -1,0 +1,48 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "bg9sSxXDRt92pYlfb",
+ "fetched_at": "2026-09-30T06:03:44.102Z",
+ "city": "varanasi",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Varanasi",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0018,
+ "items": [
+  {
+   "source_job_id": "290926029436",
+   "title": "Data Entry Executive",
+   "company": "Campaignwala",
+   "location": "Varanasi",
+   "salary_text": "2.25-4.25 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Part Time, Permanent",
+   "posted_at": "2026-09-29T15:43:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-executive-campaignwala-varanasi-0-to-4-years-290926029436"
+  },
+  {
+   "source_job_id": "210926006386",
+   "title": "Urgent Hiring-Bank Customer Service+ Back office jobs-Fresher-CG & UP",
+   "company": "Talentedge",
+   "location": "Varanasi",
+   "salary_text": "2.75-4.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T12:14:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-bank-customer-service-back-office-jobs-fresher-cg-up-talentedge-varanasi-bilaspur-raipur-0-to-1-years-210926006386"
+  }
+ ]
+}

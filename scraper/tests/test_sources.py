@@ -11,8 +11,9 @@ def by_title(postings):
 
 def test_registry_has_all_sources():
     assert set(REGISTRY) == {"greenhouse", "lever", "ashby", "ncs", "schema_org", "naukri", "indeed", "shine", "apna",
-                             "firecrawl_jobs", "parallel_jobs"}
-    assert all(REGISTRY[n].tos_restricted for n in ("naukri", "indeed", "shine", "apna", "firecrawl_jobs", "parallel_jobs"))
+                             "firecrawl_jobs", "parallel_jobs", "apify_jobs"}
+    assert all(REGISTRY[n].tos_restricted for n in ("naukri", "indeed", "shine", "apna", "firecrawl_jobs", "parallel_jobs",
+                                                    "apify_jobs"))
     assert not any(REGISTRY[n].tos_restricted for n in ("greenhouse", "lever", "ashby", "ncs", "schema_org"))
 
 

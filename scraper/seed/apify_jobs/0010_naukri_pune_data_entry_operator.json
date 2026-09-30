@@ -1,0 +1,502 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "RnhSO5oCPJlqac2AM",
+ "fetched_at": "2026-09-29T14:02:50.115Z",
+ "city": "pune",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Pune",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 45,
+  "sort": "f"
+ },
+ "items_fetched": 45,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.019,
+ "items": [
+  {
+   "source_job_id": "290926030980",
+   "title": "Data Entry Operator",
+   "company": "Nine Down Town Wine Store",
+   "location": "Pune",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:19:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-operator-nine-down-town-wine-store-pune-0-to-2-years-290926030980"
+  },
+  {
+   "source_job_id": "290926030896",
+   "title": "Store Supervisor",
+   "company": "Electrolead",
+   "location": "Pune",
+   "salary_text": "3-3.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:17:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-store-supervisor-electrolead-pune-pvt-ltd-pune-0-to-1-years-290926030896"
+  },
+  {
+   "source_job_id": "290926030500",
+   "title": "Fresher Graduate",
+   "company": "ICE Data Services",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:07:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-graduate-ice-data-services-pune-0-to-2-years-290926030500"
+  },
+  {
+   "source_job_id": "290926020442",
+   "title": "Office Boy",
+   "company": "Thee House Of Real Estate Solutions Private Limite D",
+   "location": "Pune",
+   "salary_text": "2.16-2.4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:34:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-office-boy-thee-house-of-real-estate-solutions-private-limite-d-pune-0-to-5-years-290926020442"
+  },
+  {
+   "source_job_id": "290926014978",
+   "title": "Back Office Executive",
+   "company": "Fynbit Tech",
+   "location": "Pune",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T10:44:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-fynbit-tech-pune-0-to-2-years-290926014978"
+  },
+  {
+   "source_job_id": "280926030708",
+   "title": "Hiring For Freshers- Case Processing Executive",
+   "company": "AM Infoweb",
+   "location": "Pune",
+   "salary_text": "2-3.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T19:50:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-freshers-case-processing-executive-am-infoweb-pune-0-to-1-years-280926030708"
+  },
+  {
+   "source_job_id": "280926021071",
+   "title": "Office Assistant And Sales Coordinator",
+   "company": "Eaupure Chemicals",
+   "location": "Pune",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:14:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-office-assistant-and-sales-coordinator-eaupure-chemicals-pvt-ltd-pune-0-to-1-years-280926021071"
+  },
+  {
+   "source_job_id": "280926019882",
+   "title": "Back Office Operations Executive | Work From Home | Freshers Welcome",
+   "company": "Gens Hiree",
+   "location": "Pune",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:06:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-operations-executive-work-from-home-freshers-welcome-gens-hiree-pune-0-to-4-years-280926019882"
+  },
+  {
+   "source_job_id": "280926019867",
+   "title": "Data Entry Executive | Work From Home & Office Both",
+   "company": "Gens Hiree",
+   "location": "Pune",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:06:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-executive-work-from-home-office-both-gens-hiree-pune-0-to-4-years-280926019867"
+  },
+  {
+   "source_job_id": "280926019621",
+   "title": "Tele calling & Data Searching Executive",
+   "company": "Sva Electricals",
+   "location": "Pune",
+   "salary_text": "1.44-1.8 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:02:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-calling-data-searching-executive-sva-electricals-pune-0-to-1-years-280926019621"
+  },
+  {
+   "source_job_id": "280926015255",
+   "title": "Back Office Executive",
+   "company": "Suntel",
+   "location": "Pune",
+   "salary_text": "1-1.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T15:29:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-suntel-pune-0-to-1-years-280926015255"
+  },
+  {
+   "source_job_id": "280926006148",
+   "title": "Graduate Engineer Trainee",
+   "company": "General Energy Management Systems",
+   "location": "Pune",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T11:40:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-graduate-engineer-trainee-general-energy-management-systems-pune-0-to-1-years-280926006148"
+  },
+  {
+   "source_job_id": "190926019228",
+   "title": "Walk-in || Admin - Fresher",
+   "company": "Nextgen SAP Academy",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T11:32:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-admin-fresher-nextgen-sap-academy-pune-0-to-2-years-190926019228"
+  },
+  {
+   "source_job_id": "280926002537",
+   "title": "Back Office Manager",
+   "company": "Great Fire Safety Solutions",
+   "location": "Pune",
+   "salary_text": "2.59-4.32 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T10:35:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-manager-great-fire-safety-solutions-pune-0-to-4-years-280926002537"
+  },
+  {
+   "source_job_id": "280926000893",
+   "title": "MNC Giant hiring For - Voice/ Non Voice/ Data Med Billing",
+   "company": "Creative Hands HR",
+   "location": "Pune",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T08:52:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mnc-giant-hiring-for-voice-non-voice-data-med-billing-creative-hands-hr-thane-pune-mumbai-all-areas-0-to-5-years-280926000893"
+  },
+  {
+   "source_job_id": "260926008342",
+   "title": "Amazon US Process hiring Customer Service Executive.",
+   "company": "Ayka Communication",
+   "location": "Pune",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T18:24:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-amazon-us-process-hiring-customer-service-executive-ayka-communication-mumbai-navi-mumbai-pune-0-to-2-years-260926008342"
+  },
+  {
+   "source_job_id": "260926008281",
+   "title": "Amazon US Process hiring Customer Service Executive.",
+   "company": "Ayka Communication",
+   "location": "Pune",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T18:19:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-amazon-us-process-hiring-customer-service-executive-ayka-communication-mumbai-navi-mumbai-pune-0-to-5-years-260926008281"
+  },
+  {
+   "source_job_id": "250926037238",
+   "title": "Office Assistant And Sales Coordinator",
+   "company": "Eaupure Chemicals",
+   "location": "Pune",
+   "salary_text": "1.92-2.04 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T20:58:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-office-assistant-and-sales-coordinator-eaupure-chemicals-pune-0-to-1-years-250926037238"
+  },
+  {
+   "source_job_id": "240926025188",
+   "title": "Data Intern",
+   "company": "Krsnaa Diagnostics",
+   "location": "Pune",
+   "salary_text": "10,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T15:20:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-intern-krsnaa-diagnostics-pune-0-to-1-years-240926025188"
+  },
+  {
+   "source_job_id": "240926021736",
+   "title": "Back Office Executive",
+   "company": "TG Get Hired Services Llp",
+   "location": "Pune",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T14:22:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-tg-get-hired-services-llp-pune-0-to-0-years-240926021736"
+  },
+  {
+   "source_job_id": "240926010937",
+   "title": "Customer Support Executive",
+   "company": "Sbem",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T09:31:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-sbem-pune-0-to-3-years-240926010937"
+  },
+  {
+   "source_job_id": "230926043306",
+   "title": "Back Office Sales Officer",
+   "company": "Suntel",
+   "location": "Pune",
+   "salary_text": "50,000-2.5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T20:25:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-sales-officer-suntel-pune-0-to-4-years-230926043306"
+  },
+  {
+   "source_job_id": "230926027219",
+   "title": "Technical Customer Support Executive",
+   "company": "Talent Acquaintance",
+   "location": "Pune",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T16:07:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-customer-support-executive-talent-acquaintance-pune-bengaluru-mumbai-all-areas-0-to-5-years-230926027219"
+  },
+  {
+   "source_job_id": "220926947020",
+   "title": "Back Office Executive | Leading Digital Marketing Co.",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T18:01:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-leading-digital-marketing-co-hindco-recruitment-consultants-pune-0-to-3-years-220926947020"
+  },
+  {
+   "source_job_id": "220926946927",
+   "title": "Business Coordinator",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T18:00:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-coordinator-hindco-recruitment-consultants-pune-0-to-5-years-220926946927"
+  },
+  {
+   "source_job_id": "220926946911",
+   "title": "Any Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Pune",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T18:00:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-any-fresher-hindco-recruitment-consultants-pune-0-to-1-years-220926946911"
+  },
+  {
+   "source_job_id": "220926946727",
+   "title": "Data Entry Operator",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T17:59:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-operator-hindco-recruitment-consultants-pune-0-to-5-years-220926946727"
+  },
+  {
+   "source_job_id": "220926946676",
+   "title": "Back Office Executive",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T17:59:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-hindco-recruitment-consultants-pune-0-to-2-years-220926946676"
+  },
+  {
+   "source_job_id": "220926945914",
+   "title": "Bsc - Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T17:54:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bsc-fresher-hindco-recruitment-consultants-pune-0-to-5-years-220926945914"
+  },
+  {
+   "source_job_id": "220926945637",
+   "title": "Telecaller - Malayalam",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Pune",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T17:52:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecaller-malayalam-hindco-recruitment-consultants-pune-0-to-1-years-220926945637"
+  },
+  {
+   "source_job_id": "220926945489",
+   "title": "Part-Time HR Intern - Job Posting",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Pune",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T17:51:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-part-time-hr-intern-posting-hindco-recruitment-consultants-pune-0-to-1-years-220926945489"
+  },
+  {
+   "source_job_id": "220926945409",
+   "title": "Financial Admin Assistant",
+   "company": "UPS Supply Chain Solutions (UPS SCS)",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T17:50:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-financial-admin-assistant-ups-express-private-limited-pune-0-to-5-years-220926945409"
+  },
+  {
+   "source_job_id": "220926945208",
+   "title": "Operations Executive",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Pune",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T17:49:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-executive-hindco-recruitment-consultants-pune-0-to-1-years-220926945208"
+  },
+  {
+   "source_job_id": "220926944554",
+   "title": "Telecaller",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Pune",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T17:45:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecaller-hindco-recruitment-consultants-pune-0-to-1-years-220926944554"
+  },
+  {
+   "source_job_id": "180925033043",
+   "title": "Data Entry Operator",
+   "company": "Star India Logistics",
+   "location": "Pune",
+   "salary_text": "1-1.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T16:31:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-operator-star-india-logistics-new-delhi-pune-0-to-1-years-180925033043"
+  },
+  {
+   "source_job_id": "220926909883",
+   "title": "Customer Service Associate",
+   "company": "Happinesscue",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T12:23:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-associate-happinesscue-noida-pune-delhi-ncr-0-to-3-years-220926909883"
+  },
+  {
+   "source_job_id": "220926909753",
+   "title": "Customer Service Associate",
+   "company": "Happinesscue",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T12:22:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-associate-happinesscue-noida-pune-delhi-ncr-0-to-3-years-220926909753"
+  },
+  {
+   "source_job_id": "160926042518",
+   "title": "Mutual Fund Operations & Client Servicing Associate",
+   "company": "Magnum Investsmart Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T09:02:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mutual-fund-operations-client-servicing-associate-magnum-investsmart-pvt-ltd-pune-0-to-3-years-160926042518"
+  },
+  {
+   "source_job_id": "210926026919",
+   "title": "Back Office Executive",
+   "company": "Mercury Ev-tech Limited",
+   "location": "Pune",
+   "salary_text": "1.5-2.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T18:45:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-mercury-ev-tech-limited-pune-0-to-2-years-210926026919"
+  },
+  {
+   "source_job_id": "210926022834",
+   "title": "Back Office Freshers",
+   "company": "Independent Recruitment Consultant (freelancer)",
+   "location": "Pune",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T17:10:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-freshers-independent-recruitment-consultant-freelancer-pune-0-to-0-years-210926022834"
+  },
+  {
+   "source_job_id": "210926017271",
+   "title": "Data Entry Executive",
+   "company": "Advent Creation",
+   "location": "Pune",
+   "salary_text": "1.25-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T15:26:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-executive-advent-creation-pune-0-to-2-years-210926017271"
+  },
+  {
+   "source_job_id": "210926010899",
+   "title": "Data Entry Operator",
+   "company": "General Energy Management Systems",
+   "location": "Pune",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-21T13:09:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-operator-general-energy-management-systems-pune-chennai-0-to-4-years-210926010899"
+  },
+  {
+   "source_job_id": "130826012687",
+   "title": "Sales Coordinator",
+   "company": "Cleanstar Machines",
+   "location": "Pune",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T12:29:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-coordinator-cleanstar-machines-pune-0-to-5-years-130826012687"
+  },
+  {
+   "source_job_id": "111025016356",
+   "title": "Back Office Executive",
+   "company": "Lokmangal Development Foundation",
+   "location": "Pune",
+   "salary_text": "50,000",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T12:15:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-yrk-ventures-pune-0-to-0-years-111025016356"
+  },
+  {
+   "source_job_id": "230726013066",
+   "title": "Fraud Analyst | Backend Operations | Freshers Hiring | Kochi | Pune",
+   "company": "Trigger Education Services",
+   "location": "Pune",
+   "salary_text": "2.5-3.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T11:57:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fraud-analyst-backend-operations-freshers-hiring-kochi-pune-trigger-education-services-navi-mumbai-pune-0-to-1-years-230726013066"
+  }
+ ]
+}

@@ -7,6 +7,7 @@ from typing import List, Optional
 
 import typer
 
+from .apify_seed import DEFAULT_SEED_DIR as APIFY_SEED_DIR, import_apify_seed_dirs
 from .config import AppConfig, load_config
 from .contract_exports import (CityIndex, export_courses_jsonl, export_demand, export_job_listings,
                                export_job_post_counts, export_portal_counts, export_role_coverage)
@@ -286,6 +287,34 @@ def import_firecrawl_seed(
     typer.echo(f"seed dirs: {len(s.dirs)}; seed files: {s.files_seen}; stored new: {s.stored_new}; "
                f"already stored: {s.already_stored}; by tool: {s.by_tool}; by source: {s.by_source}; "
                f"portal counts: {s.portal_counts}; malformed: {len(s.malformed)}")
+    for name, err in s.malformed:
+        typer.echo(f"  skipped {name}: {err}")
+    typer.echo("next: coursedigi-scraper parse && coursedigi-scraper tag && coursedigi-scraper export")
+
+
+@app.command("import-apify-seed")
+def import_apify_seed(
+    directories: Optional[List[str]] = typer.Argument(
+        None, help=f"Seed directories or glob patterns (default: {APIFY_SEED_DIR}/ next to the config)."),
+):
+    """Store Apify job seed files (coursedigi.apify_jobs.v1: Indeed / Naukri / NCS actor runs) as raw responses.
+
+    `parse` turns their items into postings with source indeed / naukri / ncs. Idempotent.
+    Then run: parse -> tag -> export.
+    """
+    cfg = _cfg()
+    dirs = [str(d) for d in directories] if directories else [str(cfg.resolve_path(APIFY_SEED_DIR))]
+    db = _db(cfg)
+    try:
+        s = import_apify_seed_dirs(cfg, db, dirs)
+    except FileNotFoundError as exc:
+        typer.echo(f"error: {exc}", err=True)
+        raise typer.Exit(1)
+    finally:
+        db.close()
+    typer.echo(f"seed dirs: {len(s.dirs)}; seed files: {s.files_seen}; stored new: {s.stored_new}; "
+               f"already stored: {s.already_stored}; items: {s.items}; by board: {s.by_board}; "
+               f"by city: {s.by_city}; malformed: {len(s.malformed)}")
     for name, err in s.malformed:
         typer.echo(f"  skipped {name}: {err}")
     typer.echo("next: coursedigi-scraper parse && coursedigi-scraper tag && coursedigi-scraper export")

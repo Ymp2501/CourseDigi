@@ -1,0 +1,93 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "CN58hA7NCOPKUIUio",
+ "fetched_at": "2026-09-29T14:20:10.687Z",
+ "city": "surat",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Surat",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 50,
+  "datePosted": "14"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0017,
+ "items": [
+  {
+   "source_job_id": "5aa90085ba4615af",
+   "title": "Social Media Executive",
+   "company": "Sun fashion",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T13:26:54.504Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5aa90085ba4615af"
+  },
+  {
+   "source_job_id": "6a871733e076c5f0",
+   "title": "Social Media Executive",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T09:09:57.157Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6a871733e076c5f0"
+  },
+  {
+   "source_job_id": "80307262cd6b823e",
+   "title": "Social Media Executive",
+   "company": "Bhuguard Climate Pvt. Ltd.",
+   "location": "Surat",
+   "salary_text": "₹10,500 - ₹27,500 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T04:40:27.011Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=80307262cd6b823e"
+  },
+  {
+   "source_job_id": "3fda68bbbd5a79ed",
+   "title": "Social Media Executive",
+   "company": "BM Concept School",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T05:13:33.330Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3fda68bbbd5a79ed"
+  },
+  {
+   "source_job_id": "f871aeaa661f9e2b",
+   "title": "Social Media Executive",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T11:42:12.061Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f871aeaa661f9e2b"
+  },
+  {
+   "source_job_id": "ae8aa8a44ce10988",
+   "title": "Social Media Executive",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T10:01:03.036Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ae8aa8a44ce10988"
+  },
+  {
+   "source_job_id": "e2a5d52712179d6b",
+   "title": "Social Media Executive",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T09:57:48.151Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e2a5d52712179d6b"
+  }
+ ]
+}

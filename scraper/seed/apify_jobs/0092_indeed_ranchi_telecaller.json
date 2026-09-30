@@ -1,0 +1,74 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "pqTJHBIXHKXfjXTXH",
+ "fetched_at": "2026-09-30T06:04:39.374Z",
+ "city": "ranchi",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Ranchi",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0015,
+ "items": [
+  {
+   "source_job_id": "432c8884eb15c222",
+   "title": "Field Sales Executive",
+   "location": "Ranchi",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Part-time, Full-time",
+   "posted_at": "2026-09-28T23:43:16.864Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=432c8884eb15c222"
+  },
+  {
+   "source_job_id": "b19ec022db88cca3",
+   "title": "Field Sales Executive",
+   "company": "Primic Health Care",
+   "location": "Ranchi",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T06:07:41.282Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b19ec022db88cca3"
+  },
+  {
+   "source_job_id": "003717cbf901b83d",
+   "title": "Field Sales Executive",
+   "company": "Belluga Papers Private Limited",
+   "location": "Ranchi",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T11:56:46.475Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=003717cbf901b83d"
+  },
+  {
+   "source_job_id": "e3c21b6aab27f107",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics International (P) Ltd.",
+   "location": "Ranchi",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-18T12:10:38.535Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e3c21b6aab27f107"
+  },
+  {
+   "source_job_id": "34ad3df4538086f6",
+   "title": "Telecaller Associate Trainer",
+   "company": "Rastogi Education Society",
+   "location": "WB (outside the city)",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T09:04:41.722Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=34ad3df4538086f6"
+  }
+ ]
+}

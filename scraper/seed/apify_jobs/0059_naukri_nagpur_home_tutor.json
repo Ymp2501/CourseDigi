@@ -1,0 +1,184 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "m8CfCOulqbgZJma2r",
+ "fetched_at": "2026-09-29T14:18:43.468Z",
+ "city": "nagpur",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Nagpur",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 15,
+  "sort": "f"
+ },
+ "items_fetched": 15,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.007,
+ "items": [
+  {
+   "source_job_id": "260926007787",
+   "title": "Walk-in || Faculty - General Knowledge & Current Affairs (CLAT / CAT / IPMAT)",
+   "company": "Career Launcher Nagpur",
+   "location": "Nagpur",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Part Time, Temporary/Contractual",
+   "posted_at": "2026-09-26T17:35:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-faculty-general-knowledge-current-affairs-clat-cat-ipmat-career-launcher-nagpur-nagpur-0-to-2-years-260926007787"
+  },
+  {
+   "source_job_id": "250926036993",
+   "title": "Video Editor Intern",
+   "company": "Nriway",
+   "location": "Nagpur",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T20:29:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-intern-nriway-nagpur-0-to-1-years-250926036993"
+  },
+  {
+   "source_job_id": "250926036877",
+   "title": "Search Engine Optimization Intern",
+   "company": "Nriway",
+   "location": "Nagpur",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T20:12:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-search-engine-optimization-intern-nriway-nagpur-0-to-1-years-250926036877"
+  },
+  {
+   "source_job_id": "230926043967",
+   "title": "AI-Focused Marketing & Business Development Intern / Fresher",
+   "company": "delaPlex",
+   "location": "Nagpur",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T22:05:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ai-focused-marketing-business-development-intern-fresher-delaplex-limited-nagpur-0-to-1-years-230926043967"
+  },
+  {
+   "source_job_id": "230926933736",
+   "title": "Digital Marketing Intern",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Nagpur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:30:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-intern-hindco-recruitment-consultants-nagpur-0-to-1-years-230926933736"
+  },
+  {
+   "source_job_id": "230926933720",
+   "title": "Digital Marketing Trainee / Intern",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Nagpur",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:30:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-trainee-intern-hindco-recruitment-consultants-nagpur-0-to-2-years-230926933720"
+  },
+  {
+   "source_job_id": "230926933435",
+   "title": "SEO Intern",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Nagpur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:28:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-seo-intern-hindco-recruitment-consultants-nagpur-0-to-1-years-230926933435"
+  },
+  {
+   "source_job_id": "230926933245",
+   "title": "Part-Time HR Intern - Job Posting",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Nagpur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:26:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-part-time-hr-intern-posting-hindco-recruitment-consultants-nagpur-0-to-1-years-230926933245"
+  },
+  {
+   "source_job_id": "230926932840",
+   "title": "SEO Executive",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Nagpur",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:21:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-seo-executive-hindco-recruitment-consultants-nagpur-0-to-2-years-230926932840"
+  },
+  {
+   "source_job_id": "230926031944",
+   "title": "Social Media Marketing Intern",
+   "company": "Pincodedweb Technologies",
+   "location": "Nagpur",
+   "salary_text": "60,000-72,000",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:13:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-marketing-intern-pincodedweb-technologies-nagpur-0-to-1-years-230926031944"
+  },
+  {
+   "source_job_id": "240226023444",
+   "title": "Graphic Designer",
+   "company": "The Job Square Nagpur",
+   "location": "Nagpur",
+   "salary_text": "1.5-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T13:25:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-graphic-designer-the-square-nagpur-nagpur-0-to-3-years-240226023444"
+  },
+  {
+   "source_job_id": "210926028500",
+   "title": "Social Media marketing Executive",
+   "company": "Nexus Hr Consultancy",
+   "location": "Nagpur",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T20:29:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-marketing-executive-nexus-hr-consultancy-nagpur-nashik-chhatrapati-sambhajinagar-0-to-2-years-210926028500"
+  },
+  {
+   "source_job_id": "200926008963",
+   "title": "Walk-in || Production Trainee Jobs in Pune | Freshers Hiring at KIML",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Nagpur",
+   "salary_text": "2.5-3.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-20T11:34:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-jobs-in-pune-freshers-hiring-at-kiml-talentcorp-solutions-pune-chandrapur-nagpur-wardha-0-to-3-years-200926008963"
+  },
+  {
+   "source_job_id": "170926030341",
+   "title": "Fresher Hiring Production Apprentice | Haier Appliances | Pune",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Nagpur",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T17:02:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-hiring-production-apprentice-haier-appliances-pune-talentcorp-solutions-pune-nagpur-bhandara-wardha-0-to-1-years-170926030341"
+  },
+  {
+   "source_job_id": "170926923822",
+   "title": "Marketing Intern",
+   "company": "Techquadra",
+   "location": "Nagpur",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T14:51:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-marketing-intern-techquadra-software-solutions-nagpur-0-to-0-years-170926923822"
+  }
+ ]
+}

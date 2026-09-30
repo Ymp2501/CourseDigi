@@ -1,0 +1,48 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "Qux48OmPcWoWzFr21",
+ "fetched_at": "2026-09-30T06:03:41.495Z",
+ "city": "varanasi",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Varanasi",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0018,
+ "items": [
+  {
+   "source_job_id": "310326016993",
+   "title": "Urgent opening For 'Technician' role",
+   "company": "Millennium Aero Dynamics",
+   "location": "Varanasi",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-01T10:11:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-opening-for-technician-role-millennium-aero-dynamics-varanasi-chennai-mumbai-all-areas-0-to-2-years-310326016993"
+  },
+  {
+   "source_job_id": "170926031616",
+   "title": "Fresher Hiring Production Apprentice | Haier Appliances | Pune",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Varanasi",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T17:34:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-hiring-production-apprentice-haier-appliances-pune-talentcorp-solutions-pune-mirzapur-varanasi-banda-0-to-1-years-170926031616"
+  }
+ ]
+}

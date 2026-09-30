@@ -1,0 +1,61 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "UTAzNKLZA5i5nFVc9",
+ "fetched_at": "2026-09-30T06:04:53.406Z",
+ "city": "bhubaneswar",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Bhubaneswar",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "2df1d0920e591a28",
+   "title": "Machine Operator - Cutting- Manufacturing Industry - ITI Fitter or ITI Electrical",
+   "location": "Bhubaneswar",
+   "salary_text": "₹20,000 - ₹26,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-28T19:13:11.913Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2df1d0920e591a28"
+  },
+  {
+   "source_job_id": "09d808f1ec4bc64f",
+   "title": "Mechanical Engineer/Fitter",
+   "location": "Bhubaneswar",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T11:47:54.052Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=09d808f1ec4bc64f"
+  },
+  {
+   "source_job_id": "f5e7ef2a11a49e26",
+   "title": "ITI FITTER - A.T.O",
+   "location": "Bhubaneswar",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T09:50:43.037Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f5e7ef2a11a49e26"
+  },
+  {
+   "source_job_id": "2e99c5cfb0c9ec52",
+   "title": "ATO- Fitter",
+   "company": "C.V. Raman Institute of Technology - CVRIT",
+   "location": "Bhubaneswar",
+   "salary_text": "₹13,000 - ₹15,500 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T06:55:46.522Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2e99c5cfb0c9ec52"
+  }
+ ]
+}

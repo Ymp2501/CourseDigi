@@ -19,7 +19,9 @@ role_coverage.csv  (which roles were actually LOOKED FOR in each city; CONTRACT 
     parallel_jobs) for that city has role_hint = the role (a seed "succeeded" when its call returned no
     error / HTTP < 400 and at least one posting (scrape) or result (search); a Parallel search with an
     `extracted` block succeeds when it returned a results list, even with 0 postings for the role;
-    failed, blocked, blank and never-executed calls do NOT count), OR (b) >= 1 canonical posting in that city (inside the window) was assigned the role.
+    failed, blocked, blank and never-executed calls do NOT count; an Apify seed file (source apify_jobs) that
+    returned an items list marks every role in its `roles` list), OR (b) >= 1 canonical posting in that city
+    (inside the window) was assigned the role.
     Other sources (NCS, Naukri, Shine... adapters) have no per-role query record, so only (b) applies.
   * postings_found = that city+role's postings_total in role_demand.csv (0 when none).
   * A city "has data" when it has >= 1 counted posting or >= 1 successful seed file.
@@ -78,6 +80,9 @@ JOB_POST_COUNTS_HEADER = ["city_id", "role_id", "date", "count"]
 JOB_LISTINGS_PER_CITY_ROLE = 25
 SEED_SOURCE = "firecrawl_jobs"
 SEED_SOURCES = ("firecrawl_jobs", "parallel_jobs")
+#: Raw sources whose seed files record which roles were searched (role_coverage condition (a)).
+COVERAGE_SEED_SOURCES = (*SEED_SOURCES, "apify_jobs")
+APIFY_SEED_FORMAT = "coursedigi.apify_jobs.v1"
 COURSE_KEYS = ["id", "title", "provider", "url", "cost_inr", "cost_note", "total_hours", "languages", "device",
                "credential", "recognition", "prerequisites", "skills", "fields", "free_alternative_id", "why_paid",
                "level", "source", "source_url", "verified", "verified_at", "notes", "description", "fetched_at",
@@ -235,32 +240,40 @@ def seed_succeeded(envelope: dict) -> bool:
     return bool(results)
 
 
-def seeded_roles(db: Database, cities: CityIndex) -> set[tuple[str, str]]:
-    """(city_id, role_id) pairs with at least one successful seed file (condition (a))."""
-    out: set[tuple[str, str]] = set()
-    for body, city in db.con.execute("SELECT body, city FROM raw_responses WHERE source IN (?, ?)", list(SEED_SOURCES)).fetchall():
+def apify_seed_succeeded(envelope: dict) -> bool:
+    """An Apify actor run 'looked for' its roles when it finished and returned an items list (possibly empty)."""
+    return (envelope.get("format") == APIFY_SEED_FORMAT and isinstance(envelope.get("items"), list)
+            and not envelope.get("error"))
+
+
+def _seed_envelopes(db: Database, cities: CityIndex):
+    """(city_id, roles searched) for every successful seed file (Firecrawl / Parallel / Apify)."""
+    sql = f"SELECT body, city FROM raw_responses WHERE source IN ({', '.join('?' * len(COVERAGE_SEED_SOURCES))})"
+    for body, city in db.con.execute(sql, list(COVERAGE_SEED_SOURCES)).fetchall():
         try:
             env = json.loads(body)
         except (TypeError, ValueError):
             continue
-        role = env.get("role_hint")
+        if not isinstance(env, dict):
+            continue
         cid = cities.city_id(env.get("city")) or cities.city_id(city)
-        if isinstance(role, str) and role and cid and seed_succeeded(env):
-            out.add((cid, role))
-    return out
+        if not cid:
+            continue
+        if env.get("format") == APIFY_SEED_FORMAT:
+            if apify_seed_succeeded(env):
+                yield cid, [r for r in env.get("roles") or [] if isinstance(r, str) and r]
+        elif seed_succeeded(env):
+            role = env.get("role_hint")
+            yield cid, [role] if isinstance(role, str) and role else []
+
+
+def seeded_roles(db: Database, cities: CityIndex) -> set[tuple[str, str]]:
+    """(city_id, role_id) pairs with at least one successful seed file (condition (a))."""
+    return {(cid, role) for cid, roles in _seed_envelopes(db, cities) for role in roles}
 
 
 def seed_cities(db: Database, cities: CityIndex) -> set[str]:
-    out: set[str] = set()
-    for body, city in db.con.execute("SELECT body, city FROM raw_responses WHERE source IN (?, ?)", list(SEED_SOURCES)).fetchall():
-        try:
-            env = json.loads(body)
-        except (TypeError, ValueError):
-            continue
-        cid = cities.city_id(env.get("city")) or cities.city_id(city)
-        if cid and seed_succeeded(env):
-            out.add(cid)
-    return out
+    return {cid for cid, _ in _seed_envelopes(db, cities)}
 
 
 def export_role_coverage(db: Database, out_dir: str | Path, cities: CityIndex, role_ids: list[str],

@@ -1,0 +1,35 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "I70cs30o9j7K891AU",
+ "fetched_at": "2026-09-30T06:05:14.812Z",
+ "city": "guwahati",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Guwahati",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0011,
+ "items": [
+  {
+   "source_job_id": "50dbebd33b1fe65b",
+   "title": "Cashier",
+   "company": "The BIG Advantage",
+   "location": "Guwahati",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T06:22:26.357Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=50dbebd33b1fe65b"
+  }
+ ]
+}

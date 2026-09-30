@@ -1,0 +1,65 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "OIwnuP1SPzvvfGuyp",
+ "fetched_at": "2026-09-30T06:05:11.900Z",
+ "city": "guwahati",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Guwahati",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "8da408c330922d90",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "K.L.GROUP",
+   "location": "Guwahati",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-28T10:27:49.331Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8da408c330922d90"
+  },
+  {
+   "source_job_id": "3dfb6a5d4e6da9a1",
+   "title": "Back Office Executive",
+   "company": "Wizeiz LLP",
+   "location": "Guwahati",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T09:57:33.883Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3dfb6a5d4e6da9a1"
+  },
+  {
+   "source_job_id": "083c2b8a6bf28f9e",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Placement Corporation",
+   "location": "Guwahati",
+   "salary_text": "₹13,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T04:39:12.478Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=083c2b8a6bf28f9e"
+  },
+  {
+   "source_job_id": "1e3ffc519e60d005",
+   "title": "Back Office Executive",
+   "company": "Placement Corporation",
+   "location": "Guwahati",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T16:29:33.662Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1e3ffc519e60d005"
+  }
+ ]
+}

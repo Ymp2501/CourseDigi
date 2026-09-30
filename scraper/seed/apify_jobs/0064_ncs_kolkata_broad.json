@@ -1,0 +1,36 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "jobsapi/ncs-jobs-search-scraper",
+ "run_id": "qWsPgkAXNwqxBhjKw",
+ "fetched_at": "2026-09-29T14:19:57.975Z",
+ "city": "kolkata",
+ "source": "ncs",
+ "query": "ITI",
+ "location": "Kolkata",
+ "roles": [],
+ "filters": {
+  "mode": "search",
+  "maxItems": 15,
+  "maxCandidates": 25,
+  "maxPages": 2,
+  "maxDetailRequests": 20,
+  "maxRequests": 35,
+  "includeDetails": false
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.004,
+ "items": [
+  {
+   "source_job_id": "2951148",
+   "title": "Resource Network Leader",
+   "company": "MONSTER INDIA PRIVATE LIMITED",
+   "location": "Kolkata, West Bengal",
+   "salary_text": "INR 13,00,000 - 20,50,000",
+   "experience_text": "12 - 15 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-06-12",
+   "job_url": "https://ncs.gov.in/job-listing/applying/2951148"
+  }
+ ]
+}

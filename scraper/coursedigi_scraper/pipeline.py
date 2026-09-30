@@ -131,10 +131,15 @@ def _collect_one(adapter, db: Database, run_id: str, city: str | None, limit: in
 # -------------------------------------------------------------------------- parse ----
 
 
-def filter_reason(p: JobPosting, cfg: AppConfig) -> str | None:
-    """Why a posting is out of scope (None = keep)."""
+def filter_reason(p: JobPosting, cfg: AppConfig, raw_source: str | None = None) -> str | None:
+    """Why a posting is out of scope (None = keep).
+
+    `raw_source` = the source of the stored raw the posting came from. Source settings are read from it first,
+    so an import-only source whose postings carry another name (apify_jobs -> indeed / naukri / ncs) keeps its
+    own `require_role_family`.
+    """
     f = cfg.filters
-    src = cfg.sources.get(p.source)
+    src = (cfg.sources.get(raw_source) if raw_source else None) or cfg.sources.get(p.source)
     # A source may relax the role-family filter (e.g. firecrawl_jobs covers every roles.yaml role;
     # postings without a taxonomy role are then skipped by the demand export instead).
     require_family = src.get("require_role_family", f.require_role_family) if src else f.require_role_family
@@ -164,6 +169,9 @@ def parse_all(cfg: AppConfig, db: Database, source: str | None = None, rebuild: 
     adapters = {name: cls(cfg, cfg.sources.get(name)) for name, cls in REGISTRY.items()}
     if rebuild:
         db.delete_postings(source)
+        if source:  # postings named after another source (apify_jobs -> indeed/naukri/ncs) go by their raw
+            db.con.execute("DELETE FROM postings WHERE raw_id IN (SELECT id FROM raw_responses WHERE source = ?)",
+                           [source])
     batch: dict[str, JobPosting] = {}
     for raw in db.iter_raw(source):
         summary.raw_seen += 1
@@ -178,7 +186,7 @@ def parse_all(cfg: AppConfig, db: Database, source: str | None = None, rebuild: 
             continue
         for p in postings:
             summary.postings_parsed += 1
-            reason = filter_reason(p, cfg)
+            reason = filter_reason(p, cfg, raw.source)
             if reason:
                 summary.dropped[reason] += 1
                 continue

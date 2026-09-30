@@ -1,0 +1,197 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "P3MNzlBmw3zExZQF2",
+ "fetched_at": "2026-09-29T14:19:48.130Z",
+ "city": "nagpur",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Nagpur",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 18,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.0028,
+ "items": [
+  {
+   "source_job_id": "2f8cd471520bc7fc",
+   "title": "Salesperson / Field Sales Executive",
+   "location": "Nagpur",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T12:30:56.531Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2f8cd471520bc7fc"
+  },
+  {
+   "source_job_id": "7b2c4761092c9042",
+   "title": "Sales & Marketing manager, telecaller, HR intern",
+   "company": "Balaji Group",
+   "location": "Nagpur",
+   "salary_text": "₹7,000 - ₹80,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time, Internship, Freelance",
+   "posted_at": "2026-09-26T08:07:59.219Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7b2c4761092c9042"
+  },
+  {
+   "source_job_id": "145b1cd71625af62",
+   "title": "Field Sales Executive",
+   "company": "New Learning Horizons",
+   "location": "Nagpur",
+   "salary_text": "₹10,515 - ₹30,179 a month",
+   "employment_type": "Part-time",
+   "posted_at": "2026-09-25T06:26:33.777Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=145b1cd71625af62"
+  },
+  {
+   "source_job_id": "55ae273ae917769d",
+   "title": "Telecaller",
+   "company": "Arin Energy",
+   "location": "Nagpur",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T12:59:10.707Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=55ae273ae917769d"
+  },
+  {
+   "source_job_id": "c4d2650e32146985",
+   "title": "Field Sales Executive",
+   "location": "Nagpur",
+   "salary_text": "₹10,515 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:53:40.051Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c4d2650e32146985"
+  },
+  {
+   "source_job_id": "604f4567590456d6",
+   "title": "Sales & marketing, telecaller, hr intern",
+   "company": "Balaji Group",
+   "location": "Nagpur",
+   "salary_text": "₹10,000 - ₹23,919 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time, Internship, Freelance",
+   "posted_at": "2026-09-23T11:01:09.009Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=604f4567590456d6"
+  },
+  {
+   "source_job_id": "318b715772f07597",
+   "title": "Field Sales Executive",
+   "location": "Nagpur",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:06:45.345Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=318b715772f07597"
+  },
+  {
+   "source_job_id": "795e09b7825fd5d1",
+   "title": "Field Sales Executive",
+   "company": "21st century entertainment private limited",
+   "location": "Nagpur",
+   "salary_text": "₹10,000 - ₹14,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T12:45:08.335Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=795e09b7825fd5d1"
+  },
+  {
+   "source_job_id": "d3ad076cff9964f4",
+   "title": "Telecaller / Education Sales Executive",
+   "company": "Digiguru Paathsala Private Limited",
+   "location": "Nagpur",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T07:27:08.614Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d3ad076cff9964f4"
+  },
+  {
+   "source_job_id": "e0f33d0e8f8db36f",
+   "title": "Telecaller (Sales & Customer Support)",
+   "company": "Velnix Edutech Private Limited",
+   "location": "Nagpur",
+   "salary_text": "₹10,000 - ₹22,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time, Internship, Freelance",
+   "posted_at": "2026-09-18T12:37:23.544Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e0f33d0e8f8db36f"
+  },
+  {
+   "source_job_id": "03528f54c416bc08",
+   "title": "Field Sales Executive",
+   "company": "Glass build industry",
+   "location": "Nagpur",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T14:00:16.173Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=03528f54c416bc08"
+  },
+  {
+   "source_job_id": "7a521ffdc3e61e09",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics International (P) Ltd.",
+   "location": "Nagpur",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-16T11:23:36.724Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7a521ffdc3e61e09"
+  },
+  {
+   "source_job_id": "43c89ef7e4504141",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics International (P) Ltd.",
+   "location": "Nagpur",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-16T11:23:09.022Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=43c89ef7e4504141"
+  },
+  {
+   "source_job_id": "e5843487eb520055",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics International (P) Ltd.",
+   "location": "MH (outside the city)",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-16T11:22:27.363Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e5843487eb520055"
+  },
+  {
+   "source_job_id": "af65c6b41760d6b1",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics International (P) Ltd.",
+   "location": "MH (outside the city)",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-16T11:21:53.325Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=af65c6b41760d6b1"
+  },
+  {
+   "source_job_id": "4280288cb31f5b36",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics International (P) Ltd.",
+   "location": "Nagpur",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-16T11:21:12.685Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4280288cb31f5b36"
+  },
+  {
+   "source_job_id": "4f47625daaad2498",
+   "title": "Field Sales Executive",
+   "location": "Nagpur",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-15T14:29:37.168Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4f47625daaad2498"
+  }
+ ]
+}

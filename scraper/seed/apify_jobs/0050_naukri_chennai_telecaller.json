@@ -1,0 +1,238 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "OkrGRZJ7vqPczLNTL",
+ "fetched_at": "2026-09-29T14:08:26.751Z",
+ "city": "chennai",
+ "source": "naukri",
+ "query": "telecaller, field sales executive",
+ "location": "Chennai",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 20,
+  "sort": "f"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.009,
+ "items": [
+  {
+   "source_job_id": "080926033818",
+   "title": "Walk-in || Hiring Freshers - International Technical Support Voice",
+   "company": "Sutherland",
+   "location": "Chennai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:58:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-freshers-international-technical-support-voice-sutherland-chennai-0-to-1-years-080926033818"
+  },
+  {
+   "source_job_id": "241125023944",
+   "title": "Hiring Freshers - International Technical Support Voice",
+   "company": "Sutherland",
+   "location": "Chennai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T18:39:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-freshers-international-technical-support-voice-sutherland-chennai-0-to-1-years-241125023944"
+  },
+  {
+   "source_job_id": "280226012909",
+   "title": "Hiring For International Non-Voice Process - Freshers",
+   "company": "Sutherland",
+   "location": "Chennai",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T21:48:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-international-non-voice-process-freshers-sutherland-chennai-0-to-0-years-280226012909"
+  },
+  {
+   "source_job_id": "260926007497",
+   "title": "Walk-in || Medical Billing | Voice Process | AR Caller | Fresher!!!!!",
+   "company": "Global Healthcare Billing Partners",
+   "location": "Chennai",
+   "salary_text": "50,000-2.75 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T18:20:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-medical-billing-voice-process-ar-caller-fresher-global-healthcare-billing-partners-chennai-0-to-0-years-260926007497"
+  },
+  {
+   "source_job_id": "290926036687",
+   "title": "Sales Executive",
+   "company": "Shoum Tech Solutions",
+   "location": "Chennai",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-29T18:10:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-shoum-tech-solutions-chennai-0-to-1-years-290926036687"
+  },
+  {
+   "source_job_id": "110926016085",
+   "title": "Hiring Field Sales Manager @Thrissur and Chennai",
+   "company": "ICICI Lombard",
+   "location": "Chennai",
+   "salary_text": "2.25-4.25 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:30:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-field-sales-manager-thrissur-and-chennai-icici-lombard-thrissur-chennai-0-to-4-years-110926016085"
+  },
+  {
+   "source_job_id": "290926032092",
+   "title": "Business Development Executive",
+   "company": "CareerFit.ai",
+   "location": "Chennai",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:49:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-development-executive-careerfit-ai-pune-chennai-bengaluru-0-to-3-years-290926032092"
+  },
+  {
+   "source_job_id": "290926032033",
+   "title": "Customer Support Executive -Chennai, Bangalore. Hyderabad",
+   "company": "Takecare Manpower Services",
+   "location": "Chennai",
+   "salary_text": "1.25-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:47:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-chennai-bangalore-hyderabad-takecare-manpower-services-hyderabad-chennai-bengaluru-0-to-1-years-290926032033"
+  },
+  {
+   "source_job_id": "280926029551",
+   "title": "Walk-in || Hindi Voice Process - Freshers (Chennai candidates Only)",
+   "company": "Sutherland",
+   "location": "Chennai",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:27:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hindi-voice-process-freshers-chennai-candidates-only-sutherland-chennai-0-to-1-years-280926029551"
+  },
+  {
+   "source_job_id": "280726018937",
+   "title": "Walk-in || Hindi Voice Process - Freshers",
+   "company": "Sutherland",
+   "location": "Chennai",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:27:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hindi-voice-process-freshers-sutherland-chennai-0-to-1-years-280726018937"
+  },
+  {
+   "source_job_id": "290926029489",
+   "title": "Customer Care Executive",
+   "company": "TP",
+   "location": "Chennai",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T15:45:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-tp-chennai-0-to-0-years-290926029489"
+  },
+  {
+   "source_job_id": "290926028863",
+   "title": "Fresher Hiring For Tamil Voice Process- Immediate Joining- 0 To 1 Yrs",
+   "company": "Glitz Info Solutions",
+   "location": "Chennai",
+   "salary_text": "1.25-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T15:27:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-hiring-for-tamil-voice-process-immediate-joining-0-to-1-yrs-glitz-info-solutions-chennai-0-to-1-years-290926028863"
+  },
+  {
+   "source_job_id": "290926026513",
+   "title": "Walk-in || Customer Support Executive",
+   "company": "Thinksynq Solutions",
+   "location": "Chennai",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T15:01:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-thinksynq-solutions-chennai-0-to-2-years-290926026513"
+  },
+  {
+   "source_job_id": "290926026037",
+   "title": "Sales Executive",
+   "company": "XLT Engineers",
+   "location": "Chennai",
+   "salary_text": "2.16-2.4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T14:57:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-xltengineers-chennai-0-to-5-years-290926026037"
+  },
+  {
+   "source_job_id": "190226022620",
+   "title": "Customer Care Executive",
+   "company": "Nac Jewellers",
+   "location": "Chennai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T14:28:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-nac-jewellers-chennai-0-to-1-years-190226022620"
+  },
+  {
+   "source_job_id": "290926023644",
+   "title": "Walk-in || Mega Walk-In Drive For Fresher Voice Process - Oct 1st",
+   "company": "AGS Health",
+   "location": "Chennai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T14:08:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mega-walk-in-drive-for-fresher-voice-process-oct-1st-ags-health-chennai-0-to-1-years-290926023644"
+  },
+  {
+   "source_job_id": "290926023570",
+   "title": "Walk-in || Premium Acquisition Manager",
+   "company": "Kotak Mahindra Bank",
+   "location": "Chennai",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T14:05:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-acquisition-manager-kotak-mahindra-bank-chennai-0-to-3-years-290926023570"
+  },
+  {
+   "source_job_id": "290926021949",
+   "title": "Sales Executive",
+   "company": "Aquatek Sanitary Fittings",
+   "location": "Chennai",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T13:10:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-aquatek-sanitary-fittings-chennai-0-to-4-years-290926021949"
+  },
+  {
+   "source_job_id": "290826010114",
+   "title": "Hiring Customer Care Executive Kannada Language Salary upto 21k",
+   "company": "Protalk Solutions",
+   "location": "Chennai",
+   "salary_text": "2.1-2.7 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T13:05:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-customer-care-executive-kannada-language-salary-upto-21k-protalk-solutions-chennai-0-to-4-years-290826010114"
+  },
+  {
+   "source_job_id": "290926021500",
+   "title": "Wanted Female Telecaller in Chennai",
+   "company": "Oms Healthcare Chennai",
+   "location": "Chennai",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:58:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-wanted-female-telecaller-in-chennai-oms-healthcare-chennai-chennai-0-to-2-years-290926021500"
+  }
+ ]
+}

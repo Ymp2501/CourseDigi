@@ -1,0 +1,59 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "zYglIB72i3GoNSlZS",
+ "fetched_at": "2026-09-29T14:06:45.953Z",
+ "city": "kolkata",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Kolkata",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 3,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0022,
+ "items": [
+  {
+   "source_job_id": "270926000480",
+   "title": "Territory Growth Executive | Kolkata (Newtown & Saltlake)",
+   "company": "Human Before Resource",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-27T05:07:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-territory-growth-executive-kolkata-newtown-saltlake-human-before-resource-kolkata-rajarhat-0-to-5-years-270926000480"
+  },
+  {
+   "source_job_id": "160726031996",
+   "title": "Urgent Opening!!! CNC Machine Operator at Kiswok Industries Pvt Ltd",
+   "company": "KISWOK",
+   "location": "Kolkata",
+   "salary_text": "2-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-05T20:31:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-opening-cnc-machine-operator-at-kiswok-industries-pvt-ltd-kiswok-kolkata-dankuni-0-to-5-years-160726031996"
+  },
+  {
+   "source_job_id": "110826029028",
+   "title": "Solar Pump Technicians",
+   "company": "Desire Consultancy Service",
+   "location": "Kolkata",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-01T15:42:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-pump-technicians-desire-consultancy-service-kolkata-0-to-5-years-110826029028"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "5hxZtBZBrXqIv4oDJ",
+ "fetched_at": "2026-09-30T06:04:57.898Z",
+ "city": "bhubaneswar",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Bhubaneswar",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0011,
+ "items": [
+  {
+   "source_job_id": "24874e5e8bf119c0",
+   "title": "Accounts Assistant",
+   "company": "M/s Ready Mix Concrete",
+   "location": "Bhubaneswar",
+   "salary_text": "₹7,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T11:14:10.692Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=24874e5e8bf119c0"
+  }
+ ]
+}

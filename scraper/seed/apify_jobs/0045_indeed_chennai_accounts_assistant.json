@@ -1,0 +1,322 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "hAZLpcxHFGe4SGys1",
+ "fetched_at": "2026-09-29T14:08:15.109Z",
+ "city": "chennai",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Chennai",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 30,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.004,
+ "items": [
+  {
+   "source_job_id": "483c5b6f0763d428",
+   "title": "Accounts Assistant",
+   "company": "SRI NAMBI METAL",
+   "location": "Chennai",
+   "salary_text": "₹17,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T11:49:15.230Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=483c5b6f0763d428"
+  },
+  {
+   "source_job_id": "99e8f947153c3a20",
+   "title": "Cashier",
+   "company": "Thalappakatti hotels private Limited",
+   "location": "Chennai",
+   "salary_text": "₹16,000 - ₹18,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-29T10:37:08.797Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=99e8f947153c3a20"
+  },
+  {
+   "source_job_id": "a9031f87d88fbebe",
+   "title": "Cashier",
+   "company": "Velammal Nexus Group of Schools",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:54:45.306Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a9031f87d88fbebe"
+  },
+  {
+   "source_job_id": "83b2be01ae48cd18",
+   "title": "Accounts Assistant",
+   "company": "Frokme",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹28,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T09:44:15.549Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=83b2be01ae48cd18"
+  },
+  {
+   "source_job_id": "257d2b94d80eec57",
+   "title": "Pharmacy Assistant",
+   "company": "Geoconcept India Private Limited",
+   "location": "Chennai",
+   "salary_text": "₹8,086 - ₹24,075 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-09-28T02:56:13.055Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=257d2b94d80eec57"
+  },
+  {
+   "source_job_id": "1c61a1b70dec3265",
+   "title": "Accounts Assistant",
+   "company": "SURYADEV ALLOYS AND POWER PVT LTD",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T09:31:33.081Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1c61a1b70dec3265"
+  },
+  {
+   "source_job_id": "593f9b699c4e8d50",
+   "title": "Pharmacy Assistant",
+   "company": "Medplus Pharmacy",
+   "location": "Chennai",
+   "salary_text": "₹17,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-26T05:11:24.902Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=593f9b699c4e8d50"
+  },
+  {
+   "source_job_id": "2520b7c4bc4d7eb1",
+   "title": "Accounts Assistant",
+   "company": "Shri Pavithra Auto Products Private Limited",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T12:16:14.873Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2520b7c4bc4d7eb1"
+  },
+  {
+   "source_job_id": "f8e1358f12eb9acb",
+   "title": "Cashier",
+   "company": "Geoconcept India Private Limited",
+   "location": "Chennai",
+   "salary_text": "₹18,300 - ₹47,001 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-09-25T11:48:40.013Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f8e1358f12eb9acb"
+  },
+  {
+   "source_job_id": "f01ab7d0e3296a01",
+   "title": "Accounts Assistant - Freight forwarding ( UK shift timing",
+   "company": "ALPHA GLOBAL LOGISTICS",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T05:54:54.624Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f01ab7d0e3296a01"
+  },
+  {
+   "source_job_id": "016b579fd778fbd2",
+   "title": "Pharmacy Assistant",
+   "company": "sri balaji hospital",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T07:48:48.225Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=016b579fd778fbd2"
+  },
+  {
+   "source_job_id": "f707f81372fa39c8",
+   "title": "Account Assistant",
+   "company": "KAY - EM SPECTRA HOTELS",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T12:54:58.430Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f707f81372fa39c8"
+  },
+  {
+   "source_job_id": "a0f0d902b8c8797c",
+   "title": "Accounts Assistant",
+   "company": "Singhvi Health Center",
+   "location": "Chennai",
+   "salary_text": "₹12 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T10:32:39.191Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a0f0d902b8c8797c"
+  },
+  {
+   "source_job_id": "46fe192d891b0ff4",
+   "title": "Admin & Accounts Assistant",
+   "company": "KNM Management Advisory Services",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T06:40:39.127Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=46fe192d891b0ff4"
+  },
+  {
+   "source_job_id": "ffc076e48028e6ab",
+   "title": "Accounts Assistant",
+   "company": "Caresoft Technologies",
+   "location": "Chennai",
+   "salary_text": "₹17,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T04:49:07.369Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ffc076e48028e6ab"
+  },
+  {
+   "source_job_id": "87673fd906de9238",
+   "title": "Retail Cashier - ECR ( Uthandi )",
+   "company": "Arvind Car Accessories",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹23,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T14:58:29.280Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=87673fd906de9238"
+  },
+  {
+   "source_job_id": "e04bd3022e6c47d1",
+   "title": "Accounts Assistant",
+   "company": "Aalayam Selveer c/o MAPA Solutions",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T14:35:49.949Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e04bd3022e6c47d1"
+  },
+  {
+   "source_job_id": "cc0f0aa8c9a183dc",
+   "title": "Accounts Assistant",
+   "company": "CRAFT KANAGATA INDIA PRIVATE LIMITED",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T11:31:57.553Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cc0f0aa8c9a183dc"
+  },
+  {
+   "source_job_id": "f5f47cac9ad1850f",
+   "title": "Billing and cashier",
+   "company": "RS Supermarket",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T10:15:35.314Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f5f47cac9ad1850f"
+  },
+  {
+   "source_job_id": "486fc7ccf5c613a9",
+   "title": "Accounts Assistant",
+   "company": "Sujani Maheswaran Associates",
+   "location": "Chennai",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-21T12:27:37.873Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=486fc7ccf5c613a9"
+  },
+  {
+   "source_job_id": "7d8ee5cbc77a281b",
+   "title": "Pharmacy Assistant",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-21T10:12:37.782Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7d8ee5cbc77a281b"
+  },
+  {
+   "source_job_id": "8256440452b84ff5",
+   "title": "Supermarket Cashier and bagger",
+   "company": "Mini Supermarket",
+   "location": "Chennai",
+   "salary_text": "₹10,000 - ₹16,000 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-09-20T19:06:05.955Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8256440452b84ff5"
+  },
+  {
+   "source_job_id": "0b8a9092dda5d3fe",
+   "title": "Cashier/Customer Service",
+   "company": "MAHAVIR COMPUTER SPARES",
+   "location": "Chennai",
+   "salary_text": "₹16,661 - ₹20,561 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-20T02:08:03.080Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0b8a9092dda5d3fe"
+  },
+  {
+   "source_job_id": "71e09b918b0b1d5a",
+   "title": "Pharmacy Assistant",
+   "company": "DUVEE TECHNOLOGIES PVT LTD",
+   "location": "Chennai",
+   "salary_text": "₹8,086 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T10:24:44.698Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=71e09b918b0b1d5a"
+  },
+  {
+   "source_job_id": "5b961facd6c32244",
+   "title": "Accounts Assistant",
+   "company": "Sooriya Hospital",
+   "location": "Chennai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T07:45:47.410Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5b961facd6c32244"
+  },
+  {
+   "source_job_id": "8c8f4414f1197918",
+   "title": "Accounts Assistant cum Computer Operator",
+   "company": "Vijetha Marketing",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T07:39:34.180Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8c8f4414f1197918"
+  },
+  {
+   "source_job_id": "7039d308c9c15859",
+   "title": "Accounts Assistant",
+   "company": "VELS University",
+   "location": "Chennai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-17T09:29:08.765Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7039d308c9c15859"
+  },
+  {
+   "source_job_id": "1f678e4fd2bac446",
+   "title": "Billing/Cashier",
+   "company": "SHREESHA FABS & HANDLOOMS PVT.LTD.",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T05:48:22.146Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1f678e4fd2bac446"
+  },
+  {
+   "source_job_id": "e4af18f017c581de",
+   "title": "Service Cashier",
+   "company": "Haritha's Motors",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-17T05:07:23.831Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e4af18f017c581de"
+  },
+  {
+   "source_job_id": "191853c1098c8aa0",
+   "title": "Cashier and Billing Executive",
+   "company": "American Traveller",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T13:04:28.654Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=191853c1098c8aa0"
+  }
+ ]
+}

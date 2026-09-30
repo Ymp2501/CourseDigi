@@ -1,0 +1,379 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "hfwa2feUs6OptU15E",
+ "fetched_at": "2026-09-29T14:02:43.078Z",
+ "city": "pune",
+ "source": "indeed",
+ "query": "\"data entry operator\" or \"back office\" or \"store keeper\"",
+ "location": "Pune",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 36,
+  "datePosted": "14"
+ },
+ "items_fetched": 36,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0046,
+ "items": [
+  {
+   "source_job_id": "86e920ec552555ed",
+   "title": "Jr. Officer (Sales Administration)",
+   "company": "FJ Direct",
+   "location": "Pune",
+   "salary_text": "₹300,000 - ₹500,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T11:52:08.482Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=86e920ec552555ed"
+  },
+  {
+   "source_job_id": "a019c5aeefb40cf6",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Express Roadways Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹13,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-29T11:12:51.106Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a019c5aeefb40cf6"
+  },
+  {
+   "source_job_id": "84ca3128394ec520",
+   "title": "Back Office Executive",
+   "company": "Unitech Enterprises",
+   "location": "Pune",
+   "salary_text": "₹22,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T10:43:40.072Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=84ca3128394ec520"
+  },
+  {
+   "source_job_id": "5f3c560b8ff7a84e",
+   "title": "Data Entry Executive",
+   "company": "Wirtgen India Pvt. Ltd",
+   "location": "Pune",
+   "salary_text": "₹16,675 - ₹33,882 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-29T05:27:47.708Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5f3c560b8ff7a84e"
+  },
+  {
+   "source_job_id": "9fd4f5a52fc8b502",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "e-Whiz Solutions Pvt. Ltd.",
+   "location": "Pune",
+   "salary_text": "₹11,734 - ₹33,994 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-09-29T04:59:03.892Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9fd4f5a52fc8b502"
+  },
+  {
+   "source_job_id": "db90545d4bfb6d50",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Aress Software & Education Technologies",
+   "location": "Pune",
+   "salary_text": "₹16,930 - ₹35,610 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-29T04:55:41.597Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=db90545d4bfb6d50"
+  },
+  {
+   "source_job_id": "39a25f9374a79552",
+   "title": "Manager, Product Development - Network Products",
+   "company": "Mastercard",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=39a25f9374a79552"
+  },
+  {
+   "source_job_id": "61d6c99965340724",
+   "title": "Back Office Executive",
+   "company": "Infinity data Technologies Pvt Ltd",
+   "location": "Pune",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T12:44:01.807Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=61d6c99965340724"
+  },
+  {
+   "source_job_id": "06518494d3892620",
+   "title": "HR Recruiter",
+   "company": "Icon Infoline Pvt. Ltd.",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-28T12:35:01.748Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=06518494d3892620"
+  },
+  {
+   "source_job_id": "87ebdb122299e4a3",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Naksh Technologies",
+   "location": "Pune",
+   "salary_text": "₹19,734 - ₹33,994 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-28T12:09:56.722Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=87ebdb122299e4a3"
+  },
+  {
+   "source_job_id": "bef65b33414404e5",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Yatnavat Technologies Private Limited",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T09:44:30.815Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bef65b33414404e5"
+  },
+  {
+   "source_job_id": "00eb8c31fd7cf918",
+   "title": "Sr Manager/ Manager - Admission Support",
+   "company": "International School of Management Studies",
+   "location": "MH (outside the city)",
+   "salary_text": "₹17,081 - ₹50,758 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T07:29:05.776Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=00eb8c31fd7cf918"
+  },
+  {
+   "source_job_id": "6fbef0cb895fb3f3",
+   "title": "Graduate Engineer Trainee - Project business - PUNE state office",
+   "company": "General Energy Management Systems",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6fbef0cb895fb3f3"
+  },
+  {
+   "source_job_id": "2b669a6e892d3cb2",
+   "title": "Back Office Operations",
+   "company": "EncureIT Systems Private Limited",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-28T06:11:17.014Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2b669a6e892d3cb2"
+  },
+  {
+   "source_job_id": "00ce71b64b21a200",
+   "title": "Automation Technical Support Executive",
+   "location": "Pune",
+   "salary_text": "₹10,806 - ₹37,591 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T05:06:16.875Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=00ce71b64b21a200"
+  },
+  {
+   "source_job_id": "467a9a30b15cb65b",
+   "title": "Back Office Executive",
+   "location": "Pune",
+   "salary_text": "₹10,733 - ₹31,490 a month",
+   "employment_type": "Part-time, Full-time",
+   "posted_at": "2026-09-28T04:16:11.892Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=467a9a30b15cb65b"
+  },
+  {
+   "source_job_id": "5b2452dbaa809528",
+   "title": "Executive - Back Office",
+   "company": "Kuksons Electronics Pvt. Ltd",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-27T05:33:52.627Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5b2452dbaa809528"
+  },
+  {
+   "source_job_id": "28707c5d517fa359",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Libra Valuers",
+   "location": "Pune",
+   "salary_text": "₹13,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Internship",
+   "posted_at": "2026-09-26T12:58:46.476Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=28707c5d517fa359"
+  },
+  {
+   "source_job_id": "4328d762f5ccecef",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "ThinkResource Infosolutions",
+   "location": "Pune",
+   "salary_text": "₹14,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T09:58:06.404Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4328d762f5ccecef"
+  },
+  {
+   "source_job_id": "e5fe57efb537a936",
+   "title": "Service Coordinator",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹27,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T07:05:14.465Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e5fe57efb537a936"
+  },
+  {
+   "source_job_id": "14900b15c3b1a4bd",
+   "title": "Back Office Executive & Tele Sales",
+   "company": "Dream Creations Event Management Services",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T06:00:14.203Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=14900b15c3b1a4bd"
+  },
+  {
+   "source_job_id": "2100755e5a2ecd40",
+   "title": "Back Office Executive",
+   "company": "Unitech Enterprises",
+   "location": "Pune",
+   "salary_text": "₹25,570 - ₹38,740 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-25T17:18:27.495Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2100755e5a2ecd40"
+  },
+  {
+   "source_job_id": "905978ba6659e800",
+   "title": "Back Office Executive & Tele Sales",
+   "company": "Dream Creations Event Management Services",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T08:23:13.986Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=905978ba6659e800"
+  },
+  {
+   "source_job_id": "8f365870b49f9801",
+   "title": "Back Office Executive",
+   "company": "Nexus Software System",
+   "location": "Pune",
+   "salary_text": "₹18,000 - ₹28,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-25T06:58:32.755Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8f365870b49f9801"
+  },
+  {
+   "source_job_id": "cfdd8539bd56aee5",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "e-Whiz Solutions Pvt. Ltd.",
+   "location": "Pune",
+   "salary_text": "₹11,727 - ₹33,986 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-09-25T05:00:32.385Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cfdd8539bd56aee5"
+  },
+  {
+   "source_job_id": "901d07c2caa5e4bd",
+   "title": "Business Consultant COE",
+   "company": "Honeywell",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=901d07c2caa5e4bd"
+  },
+  {
+   "source_job_id": "92b756b906dad206",
+   "title": "Store Assistant",
+   "company": "Jaipur Watch Company",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T12:14:20.145Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=92b756b906dad206"
+  },
+  {
+   "source_job_id": "addf9c7fcd9b0950",
+   "title": "Back Office Executive",
+   "company": "Autocal Engineers Global Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T09:22:28.319Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=addf9c7fcd9b0950"
+  },
+  {
+   "source_job_id": "df532f7bb3a90725",
+   "title": "Back Office Executive",
+   "company": "Sara Technologies",
+   "location": "Pune",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T06:38:08.677Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=df532f7bb3a90725"
+  },
+  {
+   "source_job_id": "7af11b1e1f098fa6",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Dyna Energy Solutions LLP",
+   "location": "Pune",
+   "salary_text": "₹11,705 - ₹33,981 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-09-24T05:05:04.826Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7af11b1e1f098fa6"
+  },
+  {
+   "source_job_id": "d1ba7e7b30927669",
+   "title": "Process Specialist",
+   "company": "Principal Global Services",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d1ba7e7b30927669"
+  },
+  {
+   "source_job_id": "db05c71fe2e35bfe",
+   "title": "Data entry operator",
+   "company": "360 Solutions",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-23T17:46:38.205Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=db05c71fe2e35bfe"
+  },
+  {
+   "source_job_id": "e5e766e39b4e09d9",
+   "title": "Mutual Fund Operations & Client Servicing Associate",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T13:43:55.357Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e5e766e39b4e09d9"
+  },
+  {
+   "source_job_id": "69b8e639e585f4e2",
+   "title": "Accounts Executive",
+   "company": "Pumpkin Patch Daycare",
+   "location": "Pune",
+   "salary_text": "₹15,500 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T12:05:25.696Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=69b8e639e585f4e2"
+  },
+  {
+   "source_job_id": "92122935993de5ee",
+   "title": "Customer Support Analyst - German",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T10:22:57.583Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=92122935993de5ee"
+  },
+  {
+   "source_job_id": "4c249a0b83bac882",
+   "title": "Customer Support Analyst - German",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T10:21:39.017Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4c249a0b83bac882"
+  }
+ ]
+}

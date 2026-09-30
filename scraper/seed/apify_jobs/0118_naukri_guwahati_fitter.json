@@ -1,0 +1,345 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "gE54C7RxIYou99Jfp",
+ "fetched_at": "2026-09-30T06:05:20.099Z",
+ "city": "guwahati",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Guwahati",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 30,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.013,
+ "items": [
+  {
+   "source_job_id": "110926014690",
+   "title": "Production Operator Welding & Fitter",
+   "company": "Vision India Services",
+   "location": "(outside the city)",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-11T15:13:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-operator-welding-fitter-vision-india-services-sriperumbudur-0-to-1-years-110926014690"
+  },
+  {
+   "source_job_id": "310326016993",
+   "title": "Urgent opening For 'Technician' role",
+   "company": "Millennium Aero Dynamics",
+   "location": "(outside the city)",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-01T10:11:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-opening-for-technician-role-millennium-aero-dynamics-varanasi-chennai-mumbai-all-areas-0-to-2-years-310326016993"
+  },
+  {
+   "source_job_id": "300926003016",
+   "title": "Walk-in || Production Operator",
+   "company": "Archance HR",
+   "location": "(outside the city)",
+   "salary_text": "2.5-2.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T10:30:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-operator-archance-hr-bengaluru-0-to-2-years-300926003016"
+  },
+  {
+   "source_job_id": "290926040797",
+   "title": "fabrication fitter / welder",
+   "company": "Barot Consultancy Services",
+   "location": "(outside the city)",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T20:15:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fabrication-fitter-welder-barot-consultancy-services-surat-0-to-5-years-290926040797"
+  },
+  {
+   "source_job_id": "270826026815",
+   "title": "Iti Trainee",
+   "company": "Mikuni",
+   "location": "(outside the city)",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-29T17:45:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-trainee-mikuni-neemrana-0-to-1-years-270826026815"
+  },
+  {
+   "source_job_id": "290926030387",
+   "title": "Diploma Engineer Trainee",
+   "company": "Mabel Engineers",
+   "location": "(outside the city)",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:04:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-diploma-engineer-trainee-mabel-engineers-gummidipoondi-0-to-1-years-290926030387"
+  },
+  {
+   "source_job_id": "230926035368",
+   "title": "Mastercam Programmer / CNC Programmer / CAM Expert",
+   "company": "Freelancer",
+   "location": "(outside the city)",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T15:35:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mastercam-programmer-cnc-programmer-cam-expert-freelancer-pune-0-to-7-years-230926035368"
+  },
+  {
+   "source_job_id": "120326029880",
+   "title": "Technical Supervisor",
+   "company": "EFS Facilities Services",
+   "location": "(outside the city)",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:58:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-supervisor-efs-facilities-services-bengaluru-0-to-4-years-120326029880"
+  },
+  {
+   "source_job_id": "290926022518",
+   "title": "Plumber",
+   "company": "VIBGYOR Group of Schools",
+   "location": "(outside the city)",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T13:27:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-plumber-vibgyor-group-of-schools-bengaluru-0-to-5-years-290926022518"
+  },
+  {
+   "source_job_id": "290926022180",
+   "title": "Interior Designer and Project Manager",
+   "company": "Shaark Inc",
+   "location": "(outside the city)",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T13:17:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-interior-designer-and-project-manager-shaark-inc-mumbai-0-to-2-years-290926022180"
+  },
+  {
+   "source_job_id": "290926020426",
+   "title": "ITI Electrician- Fresher- On Contract 1 Year",
+   "company": "John Cockerill",
+   "location": "(outside the city)",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:34:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-electrician-fresher-on-contract-1-year-john-cockerill-mumbai-0-to-0-years-290926020426"
+  },
+  {
+   "source_job_id": "290926019342",
+   "title": "ITI Fitter Apprentice",
+   "company": "John Cockerill",
+   "location": "(outside the city)",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:09:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-apprentice-john-cockerill-mumbai-0-to-0-years-290926019342"
+  },
+  {
+   "source_job_id": "290926019264",
+   "title": "CNC- Setter Cum Operators",
+   "company": "RV Industrials",
+   "location": "(outside the city)",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:07:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-setter-operators-rv-industrials-coimbatore-0-to-7-years-290926019264"
+  },
+  {
+   "source_job_id": "290926015952",
+   "title": "Manufacturing Trainee",
+   "company": "Subalok Solutions",
+   "location": "(outside the city)",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T11:04:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-manufacturing-trainee-subalok-solutions-anugul-solan-una-0-to-0-years-290926015952"
+  },
+  {
+   "source_job_id": "290926915614",
+   "title": "CNC Operator",
+   "company": "Shree Hr Consultancy Services",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T10:56:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-operator-shree-hr-consultancy-services-ranchi-ranchi-0-to-1-years-290926915614"
+  },
+  {
+   "source_job_id": "290926915394",
+   "title": "CNC Operator",
+   "company": "Shree Hr Consultancy Services",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T10:51:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-operator-shree-hr-consultancy-services-ranchi-ranchi-0-to-1-years-290926915394"
+  },
+  {
+   "source_job_id": "290926007746",
+   "title": "Process Operator",
+   "company": "Spectrum Talent Management",
+   "location": "(outside the city)",
+   "salary_text": "2-2.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T08:08:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-process-operator-spectrum-talent-management-vijayawada-kurnool-0-to-1-years-290926007746"
+  },
+  {
+   "source_job_id": "280926030988",
+   "title": "Hiring For Mould Designers, CNC/VMC/EDM Operators & Fitters",
+   "company": "Macro Moulds And Plastics",
+   "location": "(outside the city)",
+   "salary_text": "1.8-2.4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T20:19:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-mould-designers-cnc-vmc-edm-operators-fitters-macro-moulds-and-plastics-chennai-0-to-2-years-280926030988"
+  },
+  {
+   "source_job_id": "280926029470",
+   "title": "Production Operator - ITI, Diploma",
+   "company": "Hire Best Recruitment Company",
+   "location": "(outside the city)",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T18:42:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-operator-iti-diploma-hire-best-recruitment-company-thane-panvel-navi-mumbai-0-to-2-years-280926029470"
+  },
+  {
+   "source_job_id": "280926023188",
+   "title": "Iti Fitter",
+   "company": "Security and Intelligence Services (SIS)",
+   "location": "(outside the city)",
+   "salary_text": "1-3 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:36:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-security-and-intelligence-services-sis-sutrapada-0-to-4-years-280926023188"
+  },
+  {
+   "source_job_id": "240726025423",
+   "title": "Machine Operator Trainee",
+   "company": "Popular Switch Gears",
+   "location": "(outside the city)",
+   "salary_text": "1.5-1.75 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:01:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machine-operator-trainee-popular-switch-gears-savli-0-to-0-years-240726025423"
+  },
+  {
+   "source_job_id": "280926017620",
+   "title": "Maintenance Helper / Technician Helper",
+   "company": "Job Junction India",
+   "location": "(outside the city)",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T16:32:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-maintenance-helper-technician-helper-junction-india-bengaluru-0-to-2-years-280926017620"
+  },
+  {
+   "source_job_id": "280926014933",
+   "title": "Walk-in || Production Trainee Jobs in Pune | Freshers Hiring at KIML",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "2.5-3.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T15:21:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-jobs-in-pune-freshers-hiring-at-kiml-talentcorp-solutions-pune-madurai-coimbatore-virudhunagar-0-to-3-years-280926014933"
+  },
+  {
+   "source_job_id": "150926013036",
+   "title": "Solar panel Technician",
+   "company": "CIEL HR",
+   "location": "(outside the city)",
+   "salary_text": "2.25-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T14:25:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-panel-technician-ciel-hr-kanpur-pune-jaipur-0-to-1-years-150926013036"
+  },
+  {
+   "source_job_id": "280926008795",
+   "title": "Walk-in || Production Trainee Jobs in Pune | Freshers Hiring at KIML",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "2.5-3.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T12:23:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-jobs-in-pune-freshers-hiring-at-kiml-talentcorp-solutions-pune-salem-namakkal-dharmapuri-0-to-3-years-280926008795"
+  },
+  {
+   "source_job_id": "280926006892",
+   "title": "fresher Job Openings For CNC Operator_Peenya",
+   "company": "Ontime Global",
+   "location": "(outside the city)",
+   "salary_text": "2.25-2.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T11:55:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-openings-for-cnc-operator-peenya-ontime-global-bengaluru-0-to-1-years-280926006892"
+  },
+  {
+   "source_job_id": "280926006345",
+   "title": "Walk-in || Production Trainee Jobs in Pune | Freshers Hiring at KIML",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "2.5-3.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T11:45:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-jobs-in-pune-freshers-hiring-at-kiml-talentcorp-solutions-pune-parbhani-nanded-hingoli-0-to-3-years-280926006345"
+  },
+  {
+   "source_job_id": "280926003091",
+   "title": "Walk-in || Industrial Electrician",
+   "company": "Sudhir Power",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T10:50:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-industrial-electrician-sudhir-power-manesar-0-to-1-years-280926003091"
+  },
+  {
+   "source_job_id": "280926002444",
+   "title": "Production Trainee",
+   "company": "Genius Consultants",
+   "location": "(outside the city)",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T10:31:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-genius-consultants-pune-0-to-0-years-280926002444"
+  },
+  {
+   "source_job_id": "280926001590",
+   "title": "Production Associate / Machine Operator | Finolex Cables Ltd. | Pune |",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T09:51:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-associate-machine-operator-finolex-cables-ltd-pune-talentcorp-solutions-pune-washim-akola-amravati-0-to-3-years-280926001590"
+  }
+ ]
+}

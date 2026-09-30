@@ -1,0 +1,84 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "OZ04qpktH2eusChbK",
+ "fetched_at": "2026-09-30T06:03:36.450Z",
+ "city": "varanasi",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Varanasi",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 6,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0016,
+ "items": [
+  {
+   "source_job_id": "137389a759869c70",
+   "title": "Telecaller",
+   "location": "Varanasi",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T07:53:45.888Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=137389a759869c70"
+  },
+  {
+   "source_job_id": "b9d20d68c5a12837",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Varanasi",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T15:49:17.864Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b9d20d68c5a12837"
+  },
+  {
+   "source_job_id": "5091bd3db0a53262",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Varanasi",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T14:05:43.237Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5091bd3db0a53262"
+  },
+  {
+   "source_job_id": "2133ecf7838b2778",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Varanasi",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-24T06:18:32.268Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2133ecf7838b2778"
+  },
+  {
+   "source_job_id": "d432af31c1acd242",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics International (P) Ltd.",
+   "location": "Varanasi",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-24T06:14:53.775Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d432af31c1acd242"
+  },
+  {
+   "source_job_id": "249fe84441303da1",
+   "title": "Telecaller",
+   "company": "JV financial and investment consultant Pvt Ltd",
+   "location": "Varanasi",
+   "salary_text": "₹5,000 - ₹8,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:22:32.824Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=249fe84441303da1"
+  }
+ ]
+}

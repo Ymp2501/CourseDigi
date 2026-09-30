@@ -1,0 +1,47 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "470cPhs38CULSbrS7",
+ "fetched_at": "2026-09-30T06:05:16.565Z",
+ "city": "guwahati",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Guwahati",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 50,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "206b342bc36f1a2f",
+   "title": "Nursery Teacher for Bihar",
+   "company": "The Edge",
+   "location": "ML (outside the city)",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T08:21:39.038Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=206b342bc36f1a2f"
+  },
+  {
+   "source_job_id": "bf38c04f7c54c5b8",
+   "title": "Tailor",
+   "company": "House Of Homes Furnishings",
+   "location": "Guwahati",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T07:39:28.944Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bf38c04f7c54c5b8"
+  }
+ ]
+}

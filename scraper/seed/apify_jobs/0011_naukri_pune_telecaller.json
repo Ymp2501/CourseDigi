@@ -1,0 +1,348 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "l6d3ngfqTfKQGA6Lb",
+ "fetched_at": "2026-09-29T14:02:51.601Z",
+ "city": "pune",
+ "source": "naukri",
+ "query": "telecaller, field sales executive",
+ "location": "Pune",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 30,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.013,
+ "items": [
+  {
+   "source_job_id": "200826032145",
+   "title": "International Voice Process I AR Caller Fresher",
+   "company": "Access Healthcare",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T18:58:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-voice-process-i-ar-caller-fresher-access-healthcare-pimpri-chinchwad-pune-0-to-2-years-200826032145"
+  },
+  {
+   "source_job_id": "040826025624",
+   "title": "Customer Service Executive",
+   "company": "Right Move Staffing",
+   "location": "Pune",
+   "salary_text": "3.5-7.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T18:56:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-executive-right-move-staffing-pune-0-to-5-years-040826025624"
+  },
+  {
+   "source_job_id": "290926039615",
+   "title": "Sales Executive",
+   "company": "Illusion Dental Laboratory",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T18:53:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-illusion-dental-laboratory-navi-mumbai-pune-0-to-3-years-290926039615"
+  },
+  {
+   "source_job_id": "290926036677",
+   "title": "Bulk Hiring For HSC Pass / Telecaller Executive / Customer Care / Pune",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "1.25-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T18:04:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bulk-hiring-for-hsc-pass-telecaller-executive-customer-care-pune-credicus-business-services-pimpri-chinchwad-pune-0-to-3-years-290926036677"
+  },
+  {
+   "source_job_id": "290926036473",
+   "title": "Immediate Joining For Bajaj - HSC Fresher / Voice Process @Pune",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "1.5-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T18:02:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-immediate-joining-for-bajaj-hsc-fresher-voice-process-pune-credicus-business-services-pune-0-to-3-years-290926036473"
+  },
+  {
+   "source_job_id": "290926036179",
+   "title": "TVS & BAJAJ Process || 12th Pass || Call Center BPO - Voice Process",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "1.25-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:59:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tvs-bajaj-process-12th-pass-call-center-bpo-voice-process-credicus-business-services-pune-0-to-3-years-290926036179"
+  },
+  {
+   "source_job_id": "290926036092",
+   "title": "Marathi & Hindi - Voice Process | HSC Pass Fresher... Apply Now !!",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "1.5-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:58:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-marathi-hindi-voice-process-hsc-pass-fresher-apply-now-credicus-business-services-pimpri-chinchwad-pune-0-to-3-years-290926036092"
+  },
+  {
+   "source_job_id": "290926035908",
+   "title": "Massive Hiring For Poonawala Process || Domestic BPO Voice @Pune",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "1.5-3.75 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:55:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-massive-hiring-for-poonawala-process-domestic-bpo-voice-pune-credicus-business-services-pune-0-to-4-years-290926035908"
+  },
+  {
+   "source_job_id": "290926035633",
+   "title": "BAJAJ Process For Freshers - Call Center BPO | Hindi / Marathi @Pune",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "1.25-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:52:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bajaj-process-for-freshers-call-center-bpo-hindi-marathi-pune-credicus-business-services-pune-0-to-3-years-290926035633"
+  },
+  {
+   "source_job_id": "290926035258",
+   "title": "Call Center / Fresher / BPO / Day Shift / Debt Recovery Process @Pune",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "1.25-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:50:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-call-center-fresher-bpo-day-shift-debt-recovery-process-pune-credicus-business-services-pune-0-to-3-years-290926035258"
+  },
+  {
+   "source_job_id": "290926034588",
+   "title": "Fresher BPO | Customer Service | Call center Jobs Apply Now...",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "1.25-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:44:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-bpo-customer-service-call-center-jobs-apply-now-credicus-business-services-pune-0-to-3-years-290926034588"
+  },
+  {
+   "source_job_id": "290926033886",
+   "title": "Loan Advisor Intern",
+   "company": "Instarinn",
+   "location": "Pune",
+   "salary_text": "60,000-72,000",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:33:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-loan-advisor-intern-instarinn-pune-0-to-1-years-290926033886"
+  },
+  {
+   "source_job_id": "290926033874",
+   "title": "Marathi / Hindi - Voice Process / Domestic BPO / HSC Freshers @Pune",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "1.25-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:32:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-marathi-hindi-voice-process-domestic-bpo-hsc-freshers-pune-credicus-business-services-pune-0-to-4-years-290926033874"
+  },
+  {
+   "source_job_id": "290926033589",
+   "title": "Mass Hiring :: Bpo Telecaller / Marathi & Hindi / HSC Pass Fresher",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "2-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:25:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mass-hiring-bpo-telecaller-marathi-hindi-hsc-pass-fresher-credicus-business-services-pune-0-to-3-years-290926033589"
+  },
+  {
+   "source_job_id": "290926033331",
+   "title": "Urgent Hiring For Domestic Voice Process / BPO Tele caller / HSC Pass",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "1.25-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:21:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-domestic-voice-process-bpo-tele-caller-hsc-pass-credicus-business-services-pune-0-to-3-years-290926033331"
+  },
+  {
+   "source_job_id": "290926033184",
+   "title": "BAJAJ Process For Freshers - Customer Care | Hindi / Marathi @Pune",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "1.25-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:16:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bajaj-process-for-freshers-customer-care-hindi-marathi-pune-credicus-business-services-pimpri-chinchwad-pune-0-to-3-years-290926033184"
+  },
+  {
+   "source_job_id": "290926033103",
+   "title": "Hindi / Marathi Voice Process - HSC Fresher | Day Shift | Call Center",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "1.25-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:14:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hindi-marathi-voice-process-hsc-fresher-day-shift-call-center-credicus-business-services-pune-0-to-3-years-290926033103"
+  },
+  {
+   "source_job_id": "290926032970",
+   "title": "Opening For Freshers || Viman Nagar || Domestic BPO || Hindi / Marathi",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "1.5-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:12:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-opening-for-freshers-viman-nagar-domestic-bpo-hindi-marathi-credicus-business-services-pune-0-to-3-years-290926032970"
+  },
+  {
+   "source_job_id": "290926032712",
+   "title": "Drive For BPO Fresher || Customer Service || Telecaller || 12th Pass",
+   "company": "Credicus Business Services",
+   "location": "Pune",
+   "salary_text": "1.5-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:05:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-drive-for-bpo-fresher-customer-service-telecaller-12th-pass-credicus-business-services-pune-0-to-3-years-290926032712"
+  },
+  {
+   "source_job_id": "290926032683",
+   "title": "KPO - Insurance Non-voice process - ONLY Fresher- UK Shift",
+   "company": "Skyscraper Consulting",
+   "location": "Pune",
+   "salary_text": "2-3.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:04:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-kpo-insurance-non-voice-process-only-fresher-uk-shift-skyscraper-consulting-pimpri-chinchwad-pune-0-to-1-years-290926032683"
+  },
+  {
+   "source_job_id": "290926032303",
+   "title": "Walk-in || Sales Executive",
+   "company": "24 Dimensions",
+   "location": "Pune",
+   "salary_text": "50,000",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:54:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-24-dimensions-pune-0-to-3-years-290926032303"
+  },
+  {
+   "source_job_id": "290926032092",
+   "title": "Business Development Executive",
+   "company": "CareerFit.ai",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:49:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-development-executive-careerfit-ai-pune-chennai-bengaluru-0-to-3-years-290926032092"
+  },
+  {
+   "source_job_id": "080726009480",
+   "title": "Hiring - Fresher (International voice support) - Night Shift",
+   "company": "Trigent Software",
+   "location": "Pune",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T15:17:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-fresher-international-voice-support-night-shift-trigent-software-pune-bengaluru-mumbai-all-areas-0-to-0-years-080726009480"
+  },
+  {
+   "source_job_id": "290926027499",
+   "title": "Walk-in || Customer Service Executive",
+   "company": "Jobsly Recruitment",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T15:10:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-executive-jobsly-recruitment-pune-0-to-3-years-290926027499"
+  },
+  {
+   "source_job_id": "290926023125",
+   "title": "Field Sales Executive",
+   "company": "Kalcon Communication",
+   "location": "Pune",
+   "salary_text": "1-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T13:53:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-kalcon-communication-pune-0-to-3-years-290926023125"
+  },
+  {
+   "source_job_id": "290926020376",
+   "title": "Sales Executive",
+   "company": "Linea Designs",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:32:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-linea-designs-pune-0-to-5-years-290926020376"
+  },
+  {
+   "source_job_id": "290926018582",
+   "title": "Sales Executive",
+   "company": "Ugam Chemicals",
+   "location": "Pune",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T11:51:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-ugam-chemicals-pune-0-to-1-years-290926018582"
+  },
+  {
+   "source_job_id": "290926016046",
+   "title": "Field Sales Manager",
+   "company": "ICICI Lombard",
+   "location": "Pune",
+   "salary_text": "1.25-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T11:05:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-manager-icici-lombard-pune-0-to-5-years-290926016046"
+  },
+  {
+   "source_job_id": "290926014917",
+   "title": "Walk-in || Customer Care Executive",
+   "company": "eClerx",
+   "location": "Pune",
+   "salary_text": "50,000-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T10:42:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-eclerx-pune-0-to-2-years-290926014917"
+  },
+  {
+   "source_job_id": "290926014702",
+   "title": "Walk-in || Customer Support Executive",
+   "company": "eClerx",
+   "location": "Pune",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T10:37:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-eclerx-pune-0-to-1-years-290926014702"
+  }
+ ]
+}

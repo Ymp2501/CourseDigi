@@ -1,0 +1,58 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "jobsapi/ncs-jobs-search-scraper",
+ "run_id": "UARrKdzjESejzT22P",
+ "fetched_at": "2026-09-29T14:06:27.044Z",
+ "city": "ahmedabad",
+ "source": "ncs",
+ "query": "fresher",
+ "location": "Ahmedabad",
+ "roles": [],
+ "filters": {
+  "mode": "search",
+  "maxItems": 30,
+  "maxCandidates": 40,
+  "maxPages": 3,
+  "maxDetailRequests": 40,
+  "maxRequests": 60,
+  "includeDetails": false
+ },
+ "items_fetched": 18,
+ "items_dropped_pii": 15,
+ "cost_usd_est": 0.0548,
+ "items": [
+  {
+   "source_job_id": "3060893",
+   "title": "Wireman - Fresher / Trainee / Intern",
+   "company": "Exceliot Technologies Pvt Ltd",
+   "location": "Ahmedabad, Gujarat",
+   "salary_text": "INR 1,20,000 - 1,20,001",
+   "experience_text": "0 years",
+   "employment_type": "Internship",
+   "posted_at": "2026-09-25",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3060893"
+  },
+  {
+   "source_job_id": "3044671",
+   "title": "Java Fresher",
+   "company": "MONSTER INDIA PRIVATE LIMITED (On behalf of Confidential)",
+   "location": "Ahmedabad, Gujarat",
+   "salary_text": "INR 1,00,000 - 2,50,000",
+   "experience_text": "1 - 3 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-09-07",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3044671"
+  },
+  {
+   "source_job_id": "3030534",
+   "title": "Fresher Customer Care Vacancy II A X I S Bank DSA Partner Payroll",
+   "company": "lEADING CORPORATE SMALL BANK",
+   "location": "Ahmedabad, Gujarat",
+   "salary_text": "INR 15,000 - 25,000",
+   "experience_text": "0 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-08-25",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3030534"
+  }
+ ]
+}

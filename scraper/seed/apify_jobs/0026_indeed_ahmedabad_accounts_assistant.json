@@ -1,0 +1,182 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "zqJuXbFDpSBe8m5dS",
+ "fetched_at": "2026-09-29T14:06:24.668Z",
+ "city": "ahmedabad",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Ahmedabad",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 16,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0026,
+ "items": [
+  {
+   "source_job_id": "89452b2256132887",
+   "title": "Retail Pharmacy Assistant",
+   "company": "Mahesh medical store",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-29T05:18:06.630Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=89452b2256132887"
+  },
+  {
+   "source_job_id": "d6c869d28dae1b54",
+   "title": "Pharmacy Assistant",
+   "company": "Parth Hospital",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T04:16:42.417Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d6c869d28dae1b54"
+  },
+  {
+   "source_job_id": "da176800738eb963",
+   "title": "Accounts Assistant",
+   "company": "Leo Nutriscience LLP",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T04:02:29.029Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=da176800738eb963"
+  },
+  {
+   "source_job_id": "64767517ff2f48fb",
+   "title": "Cashier",
+   "location": "Ahmedabad",
+   "salary_text": "₹14,000 - ₹17,771 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T13:22:47.168Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=64767517ff2f48fb"
+  },
+  {
+   "source_job_id": "30cfac5daf35e280",
+   "title": "Account Assistant (Fresher Apply)",
+   "company": "Panch Industries",
+   "location": "Ahmedabad",
+   "salary_text": "₹17,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T07:58:40.269Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=30cfac5daf35e280"
+  },
+  {
+   "source_job_id": "21a1794aa7972c5f",
+   "title": "Accounts Assistant",
+   "company": "Noronic Pharmaceutical Pvt Ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T07:54:52.310Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=21a1794aa7972c5f"
+  },
+  {
+   "source_job_id": "a71ce05a6c744787",
+   "title": "Cashier",
+   "company": "Smart tech",
+   "location": "Ahmedabad",
+   "salary_text": "₹13,000 - ₹17,789 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-24T08:21:35.347Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a71ce05a6c744787"
+  },
+  {
+   "source_job_id": "e8f7cdedf360ea53",
+   "title": "Store / Account Assistant",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T10:48:31.267Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e8f7cdedf360ea53"
+  },
+  {
+   "source_job_id": "ad4b404eeb0ae7f1",
+   "title": "Account Assistant",
+   "company": "mahalaxmi rubtech limited",
+   "location": "Ahmedabad",
+   "salary_text": "₹300,000 - ₹400,000 a year",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T09:34:20.629Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ad4b404eeb0ae7f1"
+  },
+  {
+   "source_job_id": "35790b90ee479aa8",
+   "title": "Accounts Assistant",
+   "company": "BHIMJI VELJI SORATHIA CONSTRUCTION PVT.LTD.",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T06:11:55.294Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=35790b90ee479aa8"
+  },
+  {
+   "source_job_id": "c1f3f04cc3f67910",
+   "title": "Account Assistant",
+   "company": "Chemietron Clean Tech Pvt Ltd",
+   "location": "Ahmedabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T10:00:53.923Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c1f3f04cc3f67910"
+  },
+  {
+   "source_job_id": "b6fb0aa91b5d9a3a",
+   "title": "Job Opening for Cashier at a Cafe",
+   "company": "Citizen Industries",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:45:02.764Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b6fb0aa91b5d9a3a"
+  },
+  {
+   "source_job_id": "8149572d3e904957",
+   "title": "Manager cum cashier",
+   "location": "Ahmedabad",
+   "salary_text": "₹14,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T04:50:51.197Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8149572d3e904957"
+  },
+  {
+   "source_job_id": "02294d8bc0a0a865",
+   "title": "Accounts Assistant",
+   "company": "Aarya ITES Pvt Ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T10:25:08.179Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=02294d8bc0a0a865"
+  },
+  {
+   "source_job_id": "6e94ea6039f90aa8",
+   "title": "Accounts Assistant",
+   "company": "Samarthhrconsultant",
+   "location": "Ahmedabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T08:42:38.731Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6e94ea6039f90aa8"
+  },
+  {
+   "source_job_id": "0fdd922552a1a3f6",
+   "title": "Accounts Assistant",
+   "company": "Apoorvaa Foundation",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹21,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-16T07:13:08.496Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0fdd922552a1a3f6"
+  }
+ ]
+}

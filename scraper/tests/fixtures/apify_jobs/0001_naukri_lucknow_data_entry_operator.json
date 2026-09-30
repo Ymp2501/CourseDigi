@@ -1,0 +1,32 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "testNaukriRun01",
+ "fetched_at": "2026-09-24T06:00:00Z",
+ "city": "lucknow",
+ "source": "naukri",
+ "query": "data entry operator, back office",
+ "location": "Lucknow",
+ "roles": ["data_entry_operator", "back_office_executive"],
+ "filters": {"jobAge": "30", "experience": 0},
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {"source_job_id": "220926000001", "title": "Data Entry Operator", "company": "Example Logistics", "location": "Lucknow",
+   "salary_text": "1.5-2 Lacs", "experience_text": "0-1 Yrs", "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T11:00:00+05:30", "job_url": "https://www.naukri.com/job-listings-data-entry-operator-example-logistics-lucknow-0-to-1-years-220926000001"},
+  {"source_job_id": "220926000001", "title": "Data Entry Operator", "company": "Example Logistics", "location": "Lucknow",
+   "salary_text": "1.5-2 Lacs", "experience_text": "0-1 Yrs", "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T11:00:00+05:30", "job_url": "https://www.naukri.com/job-listings-data-entry-operator-example-logistics-lucknow-0-to-1-years-220926000001"},
+  {"source_job_id": "200926000002", "title": "Back Office Executive call 9876543210", "company": "Sample Traders", "location": "Lucknow",
+   "salary_text": "Not Disclosed", "experience_text": "0-2 Yrs", "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-20T09:00:00+05:30", "job_url": "https://www.naukri.com/job-listings-back-office-executive-sample-traders-lucknow-0-to-2-years-200926000002"},
+  {"source_job_id": "010726000003", "title": "Data Entry Executive", "company": "Old Posting Co", "location": "Lucknow",
+   "experience_text": "0-1 Yrs", "posted_at": "2026-07-01T10:00:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-executive-old-posting-co-lucknow-0-to-1-years-010726000003"},
+  {"source_job_id": "210926000004", "title": "Data Entry Operator", "company": "Elsewhere Pvt Ltd", "location": "(outside the city)",
+   "experience_text": "0-1 Yrs", "posted_at": "2026-09-21T10:00:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-operator-elsewhere-kanpur-0-to-1-years-210926000004"}
+ ]
+}

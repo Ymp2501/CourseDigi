@@ -1,0 +1,164 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "qYYxAyO6PwFoNdQOE",
+ "fetched_at": "2026-09-29T14:04:59.674Z",
+ "city": "ahmedabad",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Ahmedabad",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 40,
+  "sort": "f"
+ },
+ "items_fetched": 13,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0062,
+ "items": [
+  {
+   "source_job_id": "250926925442",
+   "title": "Trainee Engineer - Electrical - Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Ahmedabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:11:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trainee-engineer-electrical-fresher-hindco-recruitment-consultants-ahmedabad-0-to-1-years-250926925442"
+  },
+  {
+   "source_job_id": "120826031867",
+   "title": "ITI Fresher",
+   "company": "Geniehr Solutions Delhi",
+   "location": "Ahmedabad",
+   "salary_text": "1.5-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T11:02:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fresher-geniehr-solutions-delhi-ahmedabad-0-to-1-years-120826031867"
+  },
+  {
+   "source_job_id": "210926004773",
+   "title": "Walk-in || Swimming pool / Water Treatment Technician",
+   "company": "Molecule Water Inc.",
+   "location": "Ahmedabad",
+   "salary_text": "1.25-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T11:30:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-swimming-pool-water-treatment-technician-molecule-water-inc-ahmedabad-0-to-1-years-210926004773"
+  },
+  {
+   "source_job_id": "200926014025",
+   "title": "Iti Technician",
+   "company": "Staffing Mart Surat",
+   "location": "Ahmedabad",
+   "salary_text": "1.5-3.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-20T19:58:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-technician-staffing-mart-surat-valsad-navsari-bhusawal-ahmedabad-boisar-surat-0-to-3-years-200926014025"
+  },
+  {
+   "source_job_id": "160926031796",
+   "title": "Service Engineer",
+   "company": "Technosys Equipments",
+   "location": "Ahmedabad",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T15:20:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-engineer-technosys-equipments-kolkata-ahmedabad-mumbai-all-areas-0-to-3-years-160926031796"
+  },
+  {
+   "source_job_id": "280324010531",
+   "title": "Electrician And Technician",
+   "company": "Prashanti Medical Services And Research Foundation",
+   "location": "Ahmedabad",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-11T10:28:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-and-technician-prashanti-medical-services-and-research-foundation-ahmedabad-0-to-4-years-280324010531"
+  },
+  {
+   "source_job_id": "100926021547",
+   "title": "Service Technician Trainee",
+   "company": "Mahasurya Ventures India",
+   "location": "Ahmedabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T15:02:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-technician-trainee-mahasurya-ventures-india-ahmedabad-0-to-2-years-100926021547"
+  },
+  {
+   "source_job_id": "100926017039",
+   "title": "Quality Control Officer",
+   "company": "Talentnode Hr Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "1-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T13:08:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-quality-control-officer-talentnode-hr-solutions-vapi-daman-diu-ahmedabad-0-to-5-years-100926017039"
+  },
+  {
+   "source_job_id": "080926024599",
+   "title": "Walk-in || Production Trainee Tata Group Of Company",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Ahmedabad",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-08T16:15:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-tata-group-of-company-talentcorp-solutions-pune-pune-jalna-ahmedabad-0-to-1-years-080926024599"
+  },
+  {
+   "source_job_id": "200826029710",
+   "title": "Interior Designer",
+   "company": "Rhythm Abrol Shastri",
+   "location": "Ahmedabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T18:17:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-interior-designer-rhythm-abrol-shastri-ahmedabad-0-to-3-years-200826029710"
+  },
+  {
+   "source_job_id": "260826031679",
+   "title": "Sales Executive",
+   "company": "Ashra Corporation",
+   "location": "Ahmedabad",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T18:14:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-ashra-corporation-ahmedabad-0-to-3-years-260826031679"
+  },
+  {
+   "source_job_id": "020926011177",
+   "title": "Solar panel Maintenance",
+   "company": "CIEL HR",
+   "location": "Ahmedabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-02T10:58:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-panel-maintenance-ciel-hr-pune-ahmedabad-chhatrapati-sambhajinagar-0-to-1-years-020926011177"
+  },
+  {
+   "source_job_id": "310826506658",
+   "title": "Electrician",
+   "company": "Honda",
+   "location": "Ahmedabad",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-08-31T18:36:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-honda-motorcycle-scooter-india-pvt-ltd-jamnagar-ahmedabad-rajkot-surat-vadodara-0-to-6-years-310826506658"
+  }
+ ]
+}

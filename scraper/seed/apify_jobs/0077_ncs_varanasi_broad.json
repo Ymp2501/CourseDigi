@@ -1,0 +1,36 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "jobsapi/ncs-jobs-search-scraper",
+ "run_id": "NEPCMNrlyjMQS2slP",
+ "fetched_at": "2026-09-30T06:03:30.683Z",
+ "city": "varanasi",
+ "source": "ncs",
+ "query": "fresher",
+ "location": "Varanasi",
+ "roles": [],
+ "filters": {
+  "mode": "search",
+  "maxItems": 20,
+  "maxCandidates": 30,
+  "maxPages": 2,
+  "maxDetailRequests": 25,
+  "maxRequests": 40,
+  "includeDetails": false
+ },
+ "items_fetched": 15,
+ "items_dropped_pii": 14,
+ "cost_usd_est": 0.0459,
+ "items": [
+  {
+   "source_job_id": "3018638",
+   "title": "Delivery Boy",
+   "company": "ANGLE COURIER AND LOGISTICS PRIVATE LIMITED",
+   "location": "varanasi, UTTAR PRADESH",
+   "salary_text": "INR 12,000 - 20,000",
+   "experience_text": "0 - 1 years",
+   "employment_type": "Full time",
+   "posted_at": "2026-08-05",
+   "job_url": "https://ncs.gov.in/job-listing/applying/3018638"
+  }
+ ]
+}

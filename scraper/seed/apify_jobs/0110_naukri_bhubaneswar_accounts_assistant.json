@@ -1,0 +1,91 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "ec1JgVaeZU6dcgw7Q",
+ "fetched_at": "2026-09-30T06:05:07.325Z",
+ "city": "bhubaneswar",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Bhubaneswar",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 6,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0034,
+ "items": [
+  {
+   "source_job_id": "230926934091",
+   "title": "D. Pharm Fresher - Pharmacist",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Bhubaneswar",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:34:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-d-pharm-fresher-pharmacist-hindco-recruitment-consultants-bhubaneswar-0-to-2-years-230926934091"
+  },
+  {
+   "source_job_id": "220926000079",
+   "title": "Sales Executive",
+   "company": "Shree Durga Medicine Store",
+   "location": "Bhubaneswar",
+   "salary_text": "1-1.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T00:25:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-shree-durga-medicine-store-bhubaneswar-0-to-2-years-220926000079"
+  },
+  {
+   "source_job_id": "150926018387",
+   "title": "Walk-in || Accountant",
+   "company": "Jmds Consultants India",
+   "location": "Bhubaneswar",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-15T15:42:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-jmds-consultants-india-bhubaneswar-0-to-2-years-150926018387"
+  },
+  {
+   "source_job_id": "030926034049",
+   "title": "Finance Executive",
+   "company": "Aapjimini Techsoft",
+   "location": "Bhubaneswar",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-03T21:55:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-finance-executive-aapjimini-techsoft-bhubaneswar-pune-0-to-5-years-030926034049"
+  },
+  {
+   "source_job_id": "310826020145",
+   "title": "Pharmacist",
+   "company": "bigbasket",
+   "location": "Bhubaneswar",
+   "salary_text": "1-2.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-08-31T17:16:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-bigbasket-guwahati-bhubaneswar-kolkata-0-to-5-years-310826020145"
+  },
+  {
+   "source_job_id": "310826014301",
+   "title": "Accountant",
+   "company": "Xtraserve Consultancy",
+   "location": "Bhubaneswar",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-08-31T15:43:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-xtraserve-consultancy-bhubaneswar-0-to-5-years-310826014301"
+  }
+ ]
+}

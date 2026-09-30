@@ -1,0 +1,279 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "WTfjywj8HcZh6JsnD",
+ "fetched_at": "2026-09-29T14:00:18.060Z",
+ "city": "pune",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Pune",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 60,
+  "sort": "f"
+ },
+ "items_fetched": 28,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0122,
+ "items": [
+  {
+   "source_job_id": "280926017361",
+   "title": "Atm Service Engineer",
+   "company": "Perto",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T16:25:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-atm-service-engineer-perto-mumbai-dharashiv-nashik-pune-sangli-wardha-0-to-2-years-280926017361"
+  },
+  {
+   "source_job_id": "150926013036",
+   "title": "Solar panel Technician",
+   "company": "CIEL HR",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T14:25:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-panel-technician-ciel-hr-kanpur-pune-jaipur-0-to-1-years-150926013036"
+  },
+  {
+   "source_job_id": "280926002537",
+   "title": "Back Office Manager",
+   "company": "Great Fire Safety Solutions",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T10:35:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-manager-great-fire-safety-solutions-pune-0-to-4-years-280926002537"
+  },
+  {
+   "source_job_id": "260926003973",
+   "title": "Machine & Mould Maintenance Engineer",
+   "company": "Kumar Elastomech",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T13:04:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machine-mould-maintenance-engineer-kumar-elastomech-pune-chhatrapati-sambhajinagar-0-to-5-years-260926003973"
+  },
+  {
+   "source_job_id": "190826021736",
+   "title": "ITI Electrician - Fresher (0-2 years)",
+   "company": "Poona Flour And Foods",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T16:04:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-electrician-fresher-0-2-years-poona-flour-and-foods-pune-0-to-2-years-190826021736"
+  },
+  {
+   "source_job_id": "240926027680",
+   "title": "Rooftop Solar Project Engineer",
+   "company": "Variate Consultants",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T15:45:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-rooftop-solar-project-engineer-variate-consultants-pune-0-to-3-years-240926027680"
+  },
+  {
+   "source_job_id": "230926042517",
+   "title": "Electrical Engineer | Electrical Engineering | Fresher",
+   "company": "Nova Technologies",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T19:59:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-electrical-engineering-fresher-nova-technologies-pune-bengaluru-delhi-ncr-0-to-1-years-230926042517"
+  },
+  {
+   "source_job_id": "230926018802",
+   "title": "Service Engineer",
+   "company": "Whitelion",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T13:00:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-engineer-whitelion-pune-0-to-2-years-230926018802"
+  },
+  {
+   "source_job_id": "220926944463",
+   "title": "Trainee Engineer - Electrical - Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T17:44:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trainee-engineer-electrical-fresher-hindco-recruitment-consultants-pune-0-to-1-years-220926944463"
+  },
+  {
+   "source_job_id": "180926032041",
+   "title": "ITI Electrician",
+   "company": "Aqua Eco Packaging",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T18:18:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-electrician-aqua-eco-packaging-pune-0-to-2-years-180926032041"
+  },
+  {
+   "source_job_id": "170926029763",
+   "title": "Fresher Hiring Production Apprentice | Haier Appliances | Pune",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T16:48:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-hiring-production-apprentice-haier-appliances-pune-talentcorp-solutions-pune-pune-satara-solapur-0-to-1-years-170926029763"
+  },
+  {
+   "source_job_id": "170926023753",
+   "title": "Walk-in || Production Technician",
+   "company": "Becker Robotic Equipment India",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T14:50:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-technician-becker-robotic-equipment-india-pune-0-to-2-years-170926023753"
+  },
+  {
+   "source_job_id": "170926021174",
+   "title": "Walk-in || Electrical Engineer",
+   "company": "Nitin Management Services",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T13:55:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-nitin-management-services-pune-talegaon-dabhade-0-to-5-years-170926021174"
+  },
+  {
+   "source_job_id": "170926010042",
+   "title": "ITI Apprentice",
+   "company": "Biz Hero India",
+   "location": "Pune",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-17T10:35:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-apprentice-biz-hero-india-pune-0-to-1-years-170926010042"
+  },
+  {
+   "source_job_id": "110926022340",
+   "title": "Trainee",
+   "company": "Shhambhawee Services",
+   "location": "Pune",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-11T18:28:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trainee-shhambhawee-services-pune-0-to-2-years-110926022340"
+  },
+  {
+   "source_job_id": "110926010672",
+   "title": "ITI Technician Fiber",
+   "company": "Kalcon Communication",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-11T13:04:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-technician-fiber-kalcon-communication-pune-0-to-3-years-110926010672"
+  },
+  {
+   "source_job_id": "110926007343",
+   "title": "Field Service Technician",
+   "company": "AE Telelink Systems",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-11T11:42:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-service-technician-ae-telelink-systems-kharagpur-pune-chakradharpur-0-to-4-years-110926007343"
+  },
+  {
+   "source_job_id": "100926025557",
+   "title": "Iti Electrician",
+   "company": "VR Automation",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T16:28:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-electrician-vr-automation-pune-0-to-2-years-100926025557"
+  },
+  {
+   "source_job_id": "080926030698",
+   "title": "Technician",
+   "company": "Integrated Personnel Services",
+   "location": "Pune",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-08T17:51:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technician-integrated-personnel-services-pune-0-to-2-years-080926030698"
+  },
+  {
+   "source_job_id": "080926024599",
+   "title": "Walk-in || Production Trainee Tata Group Of Company",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-08T16:15:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-tata-group-of-company-talentcorp-solutions-pune-pune-jalna-ahmedabad-0-to-1-years-080926024599"
+  },
+  {
+   "source_job_id": "070926013133",
+   "title": "Walk-in || Production Trainee Tata Group Of Company",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T15:29:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-tata-group-of-company-talentcorp-solutions-pune-pune-sangli-satara-0-to-2-years-070926013133"
+  },
+  {
+   "source_job_id": "070926001028",
+   "title": "Walk-in || Production Trainee Tata Group Of Company",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T07:35:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-tata-group-of-company-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-2-years-070926001028"
+  },
+  {
+   "source_job_id": "050926012559",
+   "title": "Service Technician Trainee",
+   "company": "Mahasurya Ventures India",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-05T16:51:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-technician-trainee-mahasurya-ventures-india-pune-0-to-2-years-050926012559"
+  },
+  {
+   "source_job_id": "050926011066",
+   "title": "Walk-in || Manager Electrical Projects",
+   "company": "Fernandes Electricals",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-05T15:07:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-manager-electrical-projects-fernandes-electricals-pune-0-to-4-years-050926011066"
+  },
+  {
+   "source_job_id": "040926012482",
+   "title": "Trainee Engineer - Electrical | Fresher | Pune",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-04T11:51:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trainee-engineer-electrical-fresher-pune-hindco-recruitment-consultants-pimpri-chinchwad-nashik-pune-0-to-1-years-040926012482"
+  },
+  {
+   "source_job_id": "020926019808",
+   "title": "Technician Apprentice - ARAI Chakan, Pune",
+   "company": "BVG India",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-02T13:51:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technician-apprentice-arai-chakan-pune-bvg-india-pune-chakan-pune-0-to-2-years-020926019808"
+  },
+  {
+   "source_job_id": "020926011177",
+   "title": "Solar panel Maintenance",
+   "company": "CIEL HR",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-02T10:58:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-panel-maintenance-ciel-hr-pune-ahmedabad-chhatrapati-sambhajinagar-0-to-1-years-020926011177"
+  },
+  {
+   "source_job_id": "160926501873",
+   "title": "Dispatch Technician",
+   "company": "GTT Communications",
+   "location": "Pune",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T17:26:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-dispatch-technician-gtt-communications-pune-0-to-5-years-160926501873"
+  }
+ ]
+}
