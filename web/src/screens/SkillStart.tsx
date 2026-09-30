@@ -57,7 +57,10 @@ function SkillQuestions({ skillId }: { skillId: string }) {
   const [busy, setBusy] = useState(false);
   const cat = useAsync(loadSkillCatalog, []);
   const stepParam = query.get('step');
-  useEffect(() => window.scrollTo(0, 0), [stepParam]); // steps change only the query, so App doesn't scroll
+  // Braces matter: newer Chrome returns a Promise from scrollTo, and React would call it as the cleanup.
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [stepParam]); // steps change only the query, so App doesn't scroll
 
   if (!cat.data) {
     if (cat.status === 'error') return <div className="shell narrow page"><ErrorState error={cat.error} onRetry={cat.retry} /></div>;

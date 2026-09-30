@@ -167,7 +167,9 @@ function CityPicker({ value, onChange }: { value: string; onChange: (id: string)
 function Results({ res, onPickRole }: { res: DebugResult; onPickRole: (id: string) => void }) {
   const { roadmap: r, debug: d } = res;
   const [open, setOpen] = useState<string | null>(r.selectedRoleId);
-  useEffect(() => setOpen(r.selectedRoleId), [r.selectedRoleId]);
+  useEffect(() => {
+    setOpen(r.selectedRoleId);
+  }, [r.selectedRoleId]);
   const maxScore = useMemo(() => Math.max(0.0001, ...d.roles.map((x) => Math.abs(x.score))), [d.roles]);
   const maxComp = useMemo(() => Math.max(0.0001, ...d.roles.flatMap((x) => x.components.map((c) => Math.abs(c.contribution)))), [d.roles]);
   const openRole = d.roles.find((x) => x.role_id === open);
