@@ -13,7 +13,7 @@
 import { isChunkError, reloadForNewRelease } from '../lib/lazyRetry';
 import * as store from './local-store';
 import type {
-  Answers, Bilingual, CheckinAnswer, City, CourseStatus, FieldCourseFilters, FieldCourses, FieldSummary, JobCity, JobQuery, JobsPage,
+  Answers, Bilingual, CheckinAnswer, City, CourseStatus, FieldCourseFilters, FieldCourses, FieldSummary, JobCity, JobQuery, JobsPage, SiteStats,
   Outcome, ProgressData, Roadmap, RoleSummary, SkillAnswers, SkillCatalog, SkillRoadmap, SkillsConfig, StopReason,
 } from './types';
 
@@ -34,6 +34,8 @@ export interface RecsImpl {
   getJobs(query: JobQuery): Promise<JobsPage>;
   /** Cities we have job posts for, with how many. */
   getJobCities(): Promise<JobCity[]>;
+  /** Live course / skill / job numbers for the landing page. */
+  getStats(): Promise<SiteStats>;
   /** Every skill we can make a learning path for, grouped by area, popular first. */
   getSkillCatalog(): Promise<SkillCatalog>;
   /** A learning path for one skill. Throws ApiError('validation') if the answers are incomplete, 'not_found' for an unknown skill. */
@@ -73,6 +75,7 @@ export const getFields = call('getFields');
 export const getFieldCourses = call('getFieldCourses');
 export const getJobs = call('getJobs');
 export const getJobCities = call('getJobCities');
+export const getStats = call('getStats');
 export const getSkillCatalog = call('getSkillCatalog');
 export const getSkillRoadmap = call('getSkillRoadmap');
 

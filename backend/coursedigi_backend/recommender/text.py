@@ -318,6 +318,16 @@ def why_paid_recognition(cost: int, recognition: str | None, free_title: Bi) -> 
     )
 
 
+def why_paid_choice(cost: int, recognition: str | None, free_title: Bi) -> Bi:
+    r = RECOGNITION.get(recognition or "completion", RECOGNITION["completion"])
+    return Bi(
+        f"Costs ₹{rupees(cost)} and fits your budget. It is a structured course with a {r.en} certificate. "
+        f"If you would rather not pay, the free option is \"{free_title.en}\".",
+        f"इसकी फ़ीस ₹{rupees(cost)} है और यह आपके बजट में है। यह {r.hi} सर्टिफ़िकेट वाला व्यवस्थित कोर्स है। "
+        f"अगर पैसे नहीं लगाने हैं, तो मुफ़्त विकल्प \"{free_title.hi}\" है।",
+    )
+
+
 def why_paid_no_free(cost: int, skills: Bi) -> Bi:
     return Bi(
         f"No free course for {skills.en} fits your device and language, so this ₹{rupees(cost)} course is the best option within your budget.",

@@ -52,7 +52,7 @@
   "footer": {
     "tagline": "Your personal course roadmap, based on the jobs in your city.",
     "education": "Education help",
-    "note": "Most courses are free. No sign-in: your answers stay on your phone.",
+    "note": "Free and paid courses. No sign-in: your answers stay on your phone.",
     "cta": "See your\nroadmap today",
     "colStart": "Start",
     "colData": "Your data",
@@ -103,7 +103,7 @@
   },
   "landing": {
     "eyebrow": "For people looking for work",
-    "title": "The right courses\nfor the jobs your\ncity is hiring for —\nmostly free.",
+    "title": "The right courses\nfor the jobs your\ncity is hiring for.",
     "lead": "Answer a few simple questions. We'll show which jobs you can realistically get, and which courses to take, in what order.",
     "cta": "Get started",
     "howTitle": "How it works",
@@ -115,19 +115,20 @@
     },
     "continue": "Continue to my roadmap",
     "storageBlocked": "Your browser is blocking saving on this phone. You can still see a roadmap, but nothing will be saved.",
-    "trust": "300+ free courses · 200+ in Hindi",
+    "trust": "{courses} courses · {hindi} in Hindi",
     "how": "How it works",
     "bar": {
-      "cities": "Job data for 10 cities, growing",
+      "cities": "Job posts from {n} cities",
       "lang": "Hindi and English",
-      "scroll": "Scroll down"
+      "scroll": "Scroll down",
+      "citiesPlain": "Job posts from cities across India"
     },
     "city": {
       "sr": "A few answers give you a roadmap, and the roadmap leads to a job.",
       "s1": "Answer a few questions",
       "s2": "Get your course roadmap",
       "s3": "Get the job",
-      "free": "Free",
+      "free": "Certificate",
       "hindi": "Hindi",
       "weeks": "{n} weeks",
       "hired": "Hired!",
@@ -137,14 +138,14 @@
     "stepDesc": {
       "answer": "Your studies, city and what you can do — simple questions on your phone.",
       "roadmap": "The jobs that suit you, and which courses to take in what order.",
-      "learn": "Free courses first. A paid one only if it's really worth it.",
+      "learn": "The best courses for your budget — free or paid, with certificates employers trust.",
       "job": "Finish the courses, note your progress and get ready to apply."
     },
     "stepTag": {
       "answer1": "5 minutes",
       "answer2": "Low data",
       "roadmap1": "Based on your city",
-      "learn1": "Free first",
+      "learn1": "Fits your budget",
       "job1": "Entry-level jobs"
     },
     "fieldsTitle": "Fields we find courses for",
@@ -174,13 +175,13 @@
         "desc": "Teaching assistant, tutor, pre-school"
       }
     },
-    "fieldsMore": "See all 24 fields",
+    "fieldsMore": "See all {n} fields",
     "statsTitle": "By the numbers",
     "stat": {
       "courses": "courses in our list",
-      "free": "free courses",
-      "roles": "kinds of entry-level job",
-      "fields": "fields of work"
+      "skills": "skills you can learn",
+      "jobCities": "cities with job posts",
+      "jobPosts": "job posts in the last 30 days"
     },
     "card": {
       "label": "What CourseDigi offers",
@@ -191,20 +192,22 @@
         "text": "Courses for the jobs that are in demand."
       },
       "free": {
-        "title": "Free courses first",
-        "text": "A paid course only if it's really worth it."
+        "title": "Courses for every budget",
+        "text": "Free or paid — with certificates employers trust."
       },
       "lang": {
         "title": "In Hindi",
         "text": "Hindi and English — switch any time."
       }
     },
-    "learnSkill": "Learn a skill"
+    "learnSkill": "Learn a skill",
+    "trustPlain": "Courses in Hindi and English",
+    "fieldsAll": "See all fields"
   },
   "fields": {
     "eyebrow": "Courses by field",
     "title": "Pick a field of work",
-    "lead": "Every field we find courses for. Open one to see its courses — most of them are free.",
+    "lead": "Every field we find courses for. Open one to see its free and paid courses.",
     "loading": "Loading the fields…",
     "empty": {
       "title": "No fields yet",

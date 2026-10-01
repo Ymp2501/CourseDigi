@@ -248,6 +248,9 @@ Share across several cities = Σ postings_with_skill / Σ postings_total over th
      **strictly better recognition** than the best free course covering the same skills, covers at least as
      much value, and is at most `paid_upgrade_max_effort_ratio` (3×) the effort — then the paid course is
      taken and that free course becomes its `freeAlternative`;
+     With `prefer_paid_within_budget` (on by default; owner decision 2026-10-01) a paid course with a
+     certificate and **equal or better** recognition also qualifies (`whyPaid`: "fits your budget … the free
+     option is …"); a ₹0 budget still only ever gets free courses;
    * a paid course is also taken when **no free course** within the constraints teaches what is left.
    * **long-course penalty**: a course longer than `long_course_share` (50 %) of the role's training budget
      (below) costs `long_course_factor` (3×) the effort when up to `max_swap_courses` (2) shorter courses
@@ -322,8 +325,9 @@ advanced; else intermediate.
    past the goal, one course at their level (note says so).
 2. **One course per depth** in the range, from recommendable courses teaching the skill at that depth that are
    `usable` (job-mode rule: phone → phone courses; long full-time centre courses need 10+ h/week). Free first; a
-   paid course only when no free course fits that depth and it is within the budget left (`whyPaid` like job
-   mode; `freeAlternative` = the free rival or the curated `free_alternative_id` when usable). Then: language
+   paid course when no free course fits that depth and it is within the budget left, or (with
+   `prefer_paid_within_budget`) when a paid course with a certificate, at least as well recognised as the free
+   pick and at most 3× its hours, fits the budget left (`whyPaid` like job mode; `freeAlternative` = the free rival or the curated `free_alternative_id` when usable). Then: language
    (hi/any → Hindi when available, en → English), device fit (computer learners → computer courses), online
    before centre, fewer hours (floored at `min_effort_hours`), better recognition, fewer skills (focused courses).
    For `certificate`, the LAST depth is chosen among courses that carry a certificate (credential present and not

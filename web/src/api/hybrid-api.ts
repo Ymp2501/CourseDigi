@@ -49,6 +49,7 @@ export const hybridRecs: RecsImpl = {
     recs<FieldCourses>('GET', `/fields/${enc(fieldId)}/courses${qs({ free: f.free, lang: f.lang, device: f.device, limit: f.limit ?? 20, offset: f.offset ?? 0 })}`),
   getJobs: (q) => recs<JobsPage>('GET', `/jobs${qs({ city: q.city, role: q.role, field: q.field, limit: q.limit ?? 20, offset: q.offset ?? 0 })}`),
   getJobCities: () => recs('GET', '/jobs/cities'),
+  getStats: () => recs('GET', '/stats'),
   getSkillCatalog: () => recs<SkillCatalog>('GET', '/skills/catalog'),
   getSkillRoadmap: async (skillId, answers) => {
     if (!isSkillComplete(answers)) throw new ApiError('validation');

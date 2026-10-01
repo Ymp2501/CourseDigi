@@ -186,6 +186,10 @@ def create_app(
     def job_cities(request: Request) -> list[dict[str, Any]]:
         return catalog.job_cities_json(snap(request), request.app.state.today())
 
+    @app.get("/stats", response_model=S.Stats, tags=["reference"], **RESPONSE_OPTS)
+    def stats(request: Request) -> dict[str, Any]:
+        return catalog.stats_json(snap(request), request.app.state.today())
+
     app.include_router(stub_router)
     from ..config import admin_enabled
 

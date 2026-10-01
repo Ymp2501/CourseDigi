@@ -23,13 +23,14 @@ inferred from level + hours (snapshot.infer_depth).
 from __future__ import annotations
 
 import math
-import re
 from dataclasses import dataclass
 from typing import Any, Mapping
 
 from . import text as T
 from .config import RECOGNITION_RANK, RecConfig
-from .engine import MODE_RANK, Answers, RecommendationError, centre_rate, course_allowed, course_json, schedule_blocked, usable
+from .engine import (
+    MODE_RANK, Answers, RecommendationError, centre_rate, course_allowed, course_json, has_certificate, schedule_blocked, usable,
+)
 from .snapshot import DEPTHS, Bi, CourseDef, Snapshot, skill_group
 
 LEVEL_START = {"none": 0, "some": 1, "confident": 2}
@@ -37,7 +38,6 @@ GOAL_TARGET = {"basics": 0, "confident": 1, "certificate": 1}
 DEVICES = ("phone", "shared_computer", "own_computer")
 LANGUAGES = ("hi", "en", "any")
 MAX_ROLES = 6
-_NO_CERT = re.compile(r"^\s*(no|without)\b", re.I)
 
 
 class SkillNotFound(LookupError):
@@ -68,11 +68,6 @@ def validate(a: SkillAnswers, cfg: RecConfig) -> None:
     ):
         if value not in allowed:
             raise RecommendationError(f"invalid {name}: {value!r}")
-
-
-def has_certificate(c: CourseDef) -> bool:
-    """A course 'carries a credential' unless it has none or says it gives none ("No certificate ...")."""
-    return c.credential is not None and not _NO_CERT.match(c.credential.en or "")
 
 
 def _recog(c: CourseDef) -> int:
@@ -219,6 +214,16 @@ def skill_roadmap(snap: Snapshot, skill_id: str, answers: SkillAnswers | Mapping
             over = over or over2
             if pick is not None and pick.cost_inr > 0:
                 why = ("no_free", None)
+        if pick is not None and pick.cost_inr == 0 and cfg.prefer_paid_within_budget:
+            # The budget covers a paid course with a certificate, as well recognised and not far more work: take it.
+            paid = [
+                c for c in pool
+                if 0 < c.cost_inr <= budget_left and has_certificate(c) and _recog(c) <= _recog(pick)
+                and max(c.total_hours, cfg.min_effort_hours) <= cfg.paid_upgrade_max_effort_ratio * max(pick.total_hours, cfg.min_effort_hours)
+            ]
+            if paid:
+                rival, pick = pick, min(paid, key=lambda c: rank(c, cert_step=last and want_cert))
+                why = ("paid_choice", rival)
         if pick is None and a.device == "phone":
             # like the job roadmap: rather than an empty step, offer a computer course (CSC centre / cyber café)
             computer_pool = [c for c in at_depth if usable(c, ea_computer, cfg)]
@@ -302,6 +307,8 @@ def skill_roadmap(snap: Snapshot, skill_id: str, answers: SkillAnswers | Mapping
             kind = pk.why[0] if pk.why else "no_free"
             if c.why_paid is not None:
                 why_paid = c.why_paid
+            elif kind == "paid_choice" and pk.free_rival is not None:
+                why_paid = T.why_paid_choice(c.cost_inr, c.recognition, pk.free_rival.title)
             elif kind == "certificate" and pk.free_rival is not None:
                 why_paid = T.why_paid_recognition(c.cost_inr, c.recognition, pk.free_rival.title)
             elif kind == "certificate":

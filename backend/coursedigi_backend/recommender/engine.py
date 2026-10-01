@@ -9,6 +9,7 @@ from __future__ import annotations
 import datetime as dt
 import heapq
 import math
+import re
 import statistics
 from dataclasses import dataclass, field
 from typing import Any, Iterable, Mapping
@@ -394,6 +395,14 @@ def _recog(c: CourseDef) -> int:
     return RECOGNITION_RANK.get(c.recognition or "completion", 3)
 
 
+_NO_CERT = re.compile(r"^\s*(no|without)\b", re.I)
+
+
+def has_certificate(c: CourseDef) -> bool:
+    """A course 'carries a credential' unless it has none or says it gives none ("No certificate ...")."""
+    return c.credential is not None and not _NO_CERT.match(c.credential.en or "")
+
+
 def centre_rate(c: CourseDef, cfg: RecConfig) -> float | None:
     """Hours per week set by the centre's timetable for in-person / blended courses, else None."""
     mode = c.mode or "online"
@@ -531,22 +540,25 @@ def plan_path(
             break
         # A paid course may replace the best free course *for the same skills* only if its
         # recognition is strictly better, it covers at least as much, and it is not far more work.
-        upgrades: list[tuple[CourseDef, CourseDef]] = []
+        # With prefer_paid_within_budget, an equally recognised paid course that gives a certificate qualifies too.
+        upgrades: list[tuple[CourseDef, CourseDef, str]] = []
         for p in paid:
             rivals = [c for c in free if new(c) & new(p)]
             if rivals:
                 rival = min(rivals, key=key)
+                better = _recog(p) < _recog(rival)
+                chosen_paid = cfg.prefer_paid_within_budget and has_certificate(p) and _recog(p) <= _recog(rival)
                 if (
-                    _recog(p) < _recog(rival)
+                    (better or chosen_paid)
                     and value(p) >= value(rival)
                     and effort(p) <= cfg.paid_upgrade_max_effort_ratio * effort(rival)
                 ):
-                    upgrades.append((p, rival))
+                    upgrades.append((p, rival, "recognition" if better else "paid_choice"))
         if upgrades:
-            pick, rival = min(upgrades, key=lambda pr: key(pr[0]))
-            why_kind[pick.id] = ("recognition", rival)
+            pick, rival, kind = min(upgrades, key=lambda pr: (pr[2] != "recognition", key(pr[0])))
+            why_kind[pick.id] = (kind, rival)
             free_alt[pick.id] = rival
-            note(f"pick {pick.id} (paid Rs{pick.cost_inr}, better recognition than free {rival.id})")
+            note(f"pick {pick.id} (paid Rs{pick.cost_inr}, {kind} over free {rival.id})")
         elif free:
             pick = min(free, key=key)
             if trace:
@@ -698,6 +710,8 @@ def plan_path(
         kind, extra = why_kind.get(c.id, ("no_free", [s for s in c.skills if s in gap_set]))
         if kind == "recognition":
             why_paid[c.id] = T.why_paid_recognition(c.cost_inr, c.recognition, extra.title)
+        elif kind == "paid_choice":
+            why_paid[c.id] = T.why_paid_choice(c.cost_inr, c.recognition, extra.title)
         elif kind == "prerequisite":
             why_paid[c.id] = T.why_paid_prerequisite(c.cost_inr, extra.title)
         elif kind == "topup":

@@ -197,6 +197,20 @@ class JobsPage(Camel):
     search_links: list[SearchLink]
 
 
+class Stats(Camel):
+    """GET /stats: live numbers for the landing page (backend addition, used by the web hybrid mode)."""
+
+    courses: int
+    free_courses: int
+    paid_courses: int
+    hindi_courses: int
+    skills: int
+    roles: int
+    fields: int
+    job_cities: int
+    job_posts: int
+
+
 class JobCity(Camel):
     city_id: str
     name: Bilingual

@@ -188,6 +188,9 @@ class RecConfig:
     )
     non_hindi_factor: float = 1.3  # English-only course when Hindi is preferred (english=medium)
     paid_upgrade_max_effort_ratio: float = 3.0  # a better-recognised paid course may cost at most this much more effort
+    # Owner decision 2026-10-01: when the budget covers it, a paid course with a certificate that is at least as
+    # well recognised as the best free option is picked over it (the free one stays listed as the alternative).
+    prefer_paid_within_budget: bool = True
     # ---- minimum readiness (see RECOMMENDER.md §5 "Readiness top-up")
     # default training hours a path should reach, by the role's min_qualification (roles.yaml
     # `min_training_hours` overrides per role)

@@ -391,6 +391,16 @@ def test_job_cities_from_counts(client):
     assert data[0]["name"] == {"hi": "जयपुर", "en": "Jaipur"}
 
 
+def test_stats_are_live_counts(client):
+    r = client.get("/stats")
+    assert r.status_code == 200
+    d = r.json()
+    assert d["jobCities"] == 4 and d["jobPosts"] == 13 + 4 + 3 + 1  # same numbers as /jobs/cities
+    assert d["courses"] == d["freeCourses"] + d["paidCourses"] and d["courses"] > 0
+    assert 0 < d["hindiCourses"] <= d["courses"]
+    assert d["skills"] > 0 and d["roles"] > 0 and d["fields"] > 0
+
+
 # ------------------------------------------------------------------ roadmap recentJobs / jobsCount / searchLinks
 
 

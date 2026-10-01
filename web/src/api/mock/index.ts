@@ -38,6 +38,21 @@ export const mockRecs: RecsImpl = {
   getFieldCourses: (fieldId, filters) => mock(() => coursesForField(fieldId, filters)),
   getJobs: (q) => mock(() => listJobs(q)),
   getJobCities: () => mock(jobCities),
+  getStats: () =>
+    mock(() => {
+      const cities = jobCities();
+      return {
+        courses: ALL_COURSES.length,
+        freeCourses: ALL_COURSES.filter((c) => c.costInr === 0).length,
+        paidCourses: ALL_COURSES.filter((c) => c.costInr > 0).length,
+        hindiCourses: ALL_COURSES.filter((c) => c.languages.includes('hi')).length,
+        skills: skillCatalog().groups.reduce((n, g) => n + g.skills.length, 0),
+        roles: listRoleSummaries().length,
+        fields: listFields().length,
+        jobCities: cities.length,
+        jobPosts: cities.reduce((n, c) => n + c.count, 0),
+      };
+    }),
   getSkillCatalog: () => mock(skillCatalog),
   getSkillRoadmap: (skillId, answers) =>
     mock(() => {

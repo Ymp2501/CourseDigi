@@ -344,6 +344,20 @@ export interface JobsPage {
   searchLinks: SearchLink[];
 }
 
+/** Live catalogue and job numbers for the landing page (GET /stats). */
+export interface SiteStats {
+  courses: number;
+  freeCourses: number;
+  paidCourses: number;
+  hindiCourses: number;
+  skills: number;
+  roles: number;
+  fields: number;
+  jobCities: number;
+  /** Job posts in the last 30 days, all cities. */
+  jobPosts: number;
+}
+
 export interface JobCity {
   cityId: string;
   name: Bilingual;

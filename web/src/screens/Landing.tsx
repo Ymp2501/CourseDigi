@@ -12,12 +12,14 @@ import { Aurora } from '../components/Aurora';
 import { useHeroFlag } from '../components/PageHero';
 import { Link } from '../lib/router';
 import { reducedMotion, useLive, useReveal } from '../lib/useReveal';
-import { getFields, isMockApi, type FieldSummary } from '../api';
+import { getFields, getStats, isMockApi, type FieldSummary, type SiteStats } from '../api';
 
-// Catalogue facts shown in the stats panel. Not imported at build time (the catalogue lives in shared/,
-// outside the web bundle); keep in sync with: shared/curated/courses*.yaml (421 courses, 308 with
-// cost_inr 0) and shared/taxonomy/roles.yaml (75 roles in 24 fields). See also the root README.
-const STATS = [['courses', 421], ['free', 308], ['roles', 75], ['fields', 24]] as const;
+// Stats panel: live numbers from GET /stats (hybrid mode). Mock mode shows these rough demo numbers
+// instead, so the landing page never downloads the mock engine.
+const STAT_KEYS = ['courses', 'skills', 'jobCities', 'jobPosts'] as const;
+const DEMO_STATS: SiteStats = {
+  courses: 470, freeCourses: 350, paidCourses: 120, hindiCourses: 200, skills: 210, roles: 75, fields: 24, jobCities: 20, jobPosts: 1800,
+};
 const STEPS = ['answer', 'roadmap', 'learn', 'job'] as const;
 const STEP_TAGS = { answer: 2, roadmap: 1, learn: 1, job: 1 } as const;
 // Six featured rows → real field ids (shared/taxonomy/roles.yaml; the mock data uses the same ids).
@@ -31,16 +33,17 @@ export default function Landing() {
   const { t, num } = useI18n();
   const { status, storageBlocked } = useSession();
   const [stepsRef, stepsIn] = useReveal<HTMLOListElement>();
-  const [statsRef, statsIn] = useReveal<HTMLUListElement>();
   const howRef = useRef<HTMLHeadingElement>(null);
   useHeroFlag();
   // Hybrid mode: real course counts per field, and a row whose id the back end doesn't know links to the index.
   // (Mock mode skips this so the landing page never downloads the mock engine.)
   const [fields, setFields] = useState<Map<string, FieldSummary> | null>(null);
+  const [stats, setStats] = useState<SiteStats | null>(isMockApi ? DEMO_STATS : null);
   useEffect(() => {
     if (isMockApi) return;
     let alive = true;
     getFields().then((fs) => alive && setFields(new Map(fs.map((f) => [f.id, f]))), () => undefined);
+    getStats().then((st) => alive && setStats(st), () => undefined);
     return () => {
       alive = false;
     };
@@ -71,7 +74,7 @@ export default function Landing() {
             <p className="lead" data-rv="">{t('landing.lead')}</p>
             <p className="trust" data-rv="">
               <span className="trust__stars" aria-hidden="true"><Spark /><Spark /><Spark /></span>
-              {t('landing.trust')}
+              {stats ? t('landing.trust', { courses: num(stats.courses), hindi: num(stats.hindiCourses) }) : t('landing.trustPlain')}
             </p>
             <div className="actions" data-rv="">
               {status === 'none' ? (
@@ -88,7 +91,7 @@ export default function Landing() {
           <HeroCard />
         </div>
         <div className="shell lhero__bar" aria-hidden="true">
-          <span>{t('landing.bar.cities')}</span>
+          <span>{stats ? t('landing.bar.cities', { n: num(stats.jobCities) }) : t('landing.bar.citiesPlain')}</span>
           <span className="lhero__bar-mid">{t('landing.bar.lang')}</span>
           <span>{t('landing.bar.scroll')} ↓</span>
         </div>
@@ -149,30 +152,13 @@ export default function Landing() {
           })}
         </ol>
         <p data-rv="">
-          <Link to="/fields" className="text-link">{t('landing.fieldsMore')} <ArrowRight /></Link>
+          <Link to="/fields" className="text-link">{(stats ? t('landing.fieldsMore', { n: num(stats.fields) }) : t('landing.fieldsAll'))} <ArrowRight /></Link>
         </p>
       </section>
       </div>
 
       <div className="zone">
-      <section className="shell section" aria-labelledby="stats-title">
-        <div className="npanel dark" data-rv="">
-          <Aurora kind="panel" follow={false} />
-          <div data-rv="words">
-            <h2 id="stats-title" className="sec-title"><WordReveal text={t('landing.statsTitle')} /></h2>
-          </div>
-          <ul ref={statsRef} className={`nums${on(statsIn)}`}>
-            {STATS.map(([k, v]) => (
-              <li key={k} className="nums__item" data-rv="">
-                <span className="nums__big">
-                  <CountUp value={v} shown={statsIn} format={num} />
-                </span>
-                <span>{t(`landing.stat.${k}`)}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+      {stats && <StatsPanel stats={stats} />}
       </div>
     </>
   );
@@ -201,5 +187,32 @@ function HeroCard() {
         </div>
       </div>
     </div>
+  );
+}
+
+/** Its own component so the reveal observer starts when the live numbers arrive. */
+function StatsPanel({ stats }: { stats: SiteStats }) {
+  const { t, num } = useI18n();
+  const [statsRef, statsIn] = useReveal<HTMLUListElement>();
+  const on = (shown: boolean) => (shown ? ' is-in' : '');
+  return (
+    <section className="shell section" aria-labelledby="stats-title">
+      <div className="npanel dark" data-rv="">
+        <Aurora kind="panel" follow={false} />
+        <div data-rv="words">
+          <h2 id="stats-title" className="sec-title"><WordReveal text={t('landing.statsTitle')} /></h2>
+        </div>
+        <ul ref={statsRef} className={`nums${on(statsIn)}`}>
+          {STAT_KEYS.map((k) => (
+            <li key={k} className="nums__item" data-rv="">
+              <span className="nums__big">
+                <CountUp value={stats[k]} shown={statsIn} format={num} />
+              </span>
+              <span>{t(`landing.stat.${k}`)}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
   );
 }

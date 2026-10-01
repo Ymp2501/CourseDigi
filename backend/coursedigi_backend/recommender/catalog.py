@@ -259,6 +259,23 @@ def job_cities_json(snap: Snapshot, today: dt.date) -> list[dict[str, Any]]:
     return [{"cityId": c, "name": snap.cities[c].name.json(), "count": n} for c, n in rows]
 
 
+def stats_json(snap: Snapshot, today: dt.date) -> dict[str, Any]:
+    """GET /stats: live catalogue and job numbers for the landing page."""
+    courses = list(snap.courses.values())
+    cities = job_cities_json(snap, today)
+    return {
+        "courses": len(courses),
+        "freeCourses": sum(1 for c in courses if c.cost_inr == 0),
+        "paidCourses": sum(1 for c in courses if c.cost_inr > 0),
+        "hindiCourses": sum(1 for c in courses if "hi" in c.languages),
+        "skills": len(snap.skills),
+        "roles": len(snap.roles),
+        "fields": len(snap.fields),
+        "jobCities": len(cities),
+        "jobPosts": sum(c["count"] for c in cities),
+    }
+
+
 def roadmap_jobs(
     snap: Snapshot, home_city: str, relocation: str, role_id: str, today: dt.date, recent: list[JobDef] | None = None,
 ) -> tuple[list[dict[str, Any]], int]:

@@ -16,6 +16,7 @@ from coursedigi_backend.loader import load_all
 from coursedigi_backend.migrate import downgrade, upgrade
 from coursedigi_backend.recommender import RecommendationError, load_snapshot
 from coursedigi_backend.recommender.skill_path import SkillNotFound, has_certificate, skill_roadmap, skills_catalog
+from coursedigi_backend.recommender.config import RecConfig
 from coursedigi_backend.recommender.snapshot import infer_depth
 
 from conftest import FIX, fixture_paths
@@ -269,10 +270,28 @@ def test_certificate_goal_picks_paid_certified_course(sp_snap):
     assert r["goalReached"] is True
 
 
-def test_certificate_goal_prefers_free_certified_course(sp_snap):
+def test_certificate_goal_paid_within_budget_beats_free(sp_snap):
+    # Owner decision 2026-10-01: the budget covers the paid government certificate, so it is picked;
+    # the free university one stays listed as the alternative.
     r = skill_roadmap(sp_snap, "excel_basic", ans(level="confident", goal="certificate", device="own_computer", budget="more"))
-    assert ids(r) == ["ex_adv_nptel"]  # free university certificate beats the paid government one
+    assert ids(r) == ["ex_adv_paid_gov"]
+    assert r["totalCostInr"] == 3000 and r["goalReached"] is True
+    step = r["steps"][0]
+    assert step["freeAlternative"]["id"] == "ex_adv_nptel"
+    assert "fits your budget" in step["course"]["whyPaid"]["en"]
+
+
+def test_certificate_goal_free_when_budget_too_small(sp_snap):
+    r = skill_roadmap(sp_snap, "excel_basic", ans(level="confident", goal="certificate", device="own_computer", budget="1000"))
+    assert ids(r) == ["ex_adv_nptel"]  # ₹3,000 doesn't fit a ₹1,000 budget
     assert r["totalCostInr"] == 0 and r["goalReached"] is True
+
+
+def test_certificate_goal_free_first_when_switched_off(sp_snap):
+    cfg = RecConfig(prefer_paid_within_budget=False)
+    r = skill_roadmap(sp_snap, "excel_basic", ans(level="confident", goal="certificate", device="own_computer", budget="more"), cfg)
+    assert ids(r) == ["ex_adv_nptel"]  # free university certificate beats the paid government one
+    assert r["totalCostInr"] == 0
 
 
 # ============================================================ prerequisites
