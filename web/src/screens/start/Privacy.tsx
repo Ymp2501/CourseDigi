@@ -11,14 +11,17 @@ import { FieldError } from '../../components/Form';
 import { StateView, errorMessageKey } from '../../components/StateView';
 
 /**
- * Plain-language notice for the device-only account model. During "Get started" (18+) it ends
- * with ONE button that saves a profile on this device. Opened from the menu/footer it is read-only.
+ * Plain-language notice for the device-only account model. During "Get started" it ends with ONE
+ * button that saves a profile on this device. Under 18, a parent or guardian must agree first (India's
+ * DPDP Act 2023: consent for a child's data comes from the parent). Opened from the menu/footer it is read-only.
  */
 export default function Privacy() {
   const { t } = useI18n();
   const session = useSession();
   const year = session.pendingYear;
-  const creating = !!year && !isMinor(year) && session.status !== 'adult';
+  const creating = !!year && session.status !== 'adult';
+  const minor = !!year && isMinor(year);
+  const [parentOk, setParentOk] = useState(false);
   const [error, setError] = useState<string>();
   const [blocked, setBlocked] = useState(false);
 
@@ -26,6 +29,10 @@ export default function Privacy() {
 
   const agree = () => {
     setError(undefined);
+    if (minor && !parentOk) {
+      setError(t('privacy.parentRequired'));
+      return;
+    }
     try {
       session.createAccount(year!);
       goOn();
@@ -68,7 +75,7 @@ export default function Privacy() {
         </>
       )}
       <PageTitle>{t('privacy.title')}</PageTitle>
-      <p className="lead">{t(creating ? 'privacy.lead' : 'privacy.leadReadOnly')}</p>
+      <p className="lead">{t(creating ? (minor ? 'privacy.leadMinor' : 'privacy.lead') : 'privacy.leadReadOnly')}</p>
       <div className="cards">
         {sections.map((s) => (
           <section key={s} className="card card--soft">
@@ -79,8 +86,14 @@ export default function Privacy() {
       </div>
       {creating ? (
         <div className="stack">
-          {error && <div role="alert"><FieldError>{error}</FieldError></div>}
-          <Pill arrow block onClick={agree}>{t('privacy.agree')}</Pill>
+          {minor && (
+            <label className="choice">
+              <input type="checkbox" checked={parentOk} onChange={(e) => { setParentOk(e.target.checked); setError(undefined); }} aria-describedby={error ? 'privacy-err' : undefined} />
+              <span className="choice__text"><span className="choice__label">{t('privacy.parentConsent')}</span></span>
+            </label>
+          )}
+          {error && <div role="alert"><FieldError id="privacy-err">{error}</FieldError></div>}
+          <Pill arrow block onClick={agree}>{t(minor ? 'privacy.agreeParent' : 'privacy.agree')}</Pill>
         </div>
       ) : (
         session.status === 'none' && <p><PillLink to="/start" arrow>{t('menu.getStarted')}</PillLink></p>

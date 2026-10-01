@@ -60,9 +60,9 @@ web/
 | `#/` | Landing. No profile: "Get started". Profile on this device (or guest in this tab): "Continue to my roadmap" + "Start over" |
 | `#/start` | "Looking for a job in the next 12 months?" (No → education screen) |
 | `#/education` | Education guidance "coming later" + useful links (no profile) |
-| `#/birth-year` | Year of birth (step 1 of 2). 18+ → `#/privacy`, under 18 → `#/guest` |
+| `#/birth-year` | Year of birth (step 1 of 2), then `#/privacy` |
 | `#/privacy` | Plain-language notice + one "I agree — create my account" (read-only when opened from the menu/footer) |
-| `#/guest` | Under 18: "we won't save anything" + "Continue as guest" |
+| `#/guest` | Old link: redirects to `#/privacy` (or the roadmap for an open guest tab) |
 | `#/start-over` | Confirmation: erases everything on this device, then back to `#/start` |
 | `#/onboarding/:question` | One question per screen; `?return=roadmap|settings` edits one answer |
 | `#/roadmap` | Target roles, skill gap, ordered course path, answer summary |
@@ -124,7 +124,7 @@ All reads and writes of the learner's own data go through `src/api/local-store.t
 | Who | Where | Lifetime |
 |---|---|---|
 | Adult (18+) who pressed "I agree — create my account" | `localStorage["cd.profile.v1"]` | until Settings → Delete, "Start over", or the browser's data is cleared |
-| Guest (under 18) | `sessionStorage["cd.guest.v1"]` (memory if sessionStorage is blocked) | until the tab is closed (memory: until reload) |
+| Guest (only when the browser won't save) | `sessionStorage["cd.guest.v1"]` (memory if sessionStorage is blocked) | until the tab is closed (memory: until reload) |
 | Everyone | `localStorage["cd.lang"]` (language choice) | kept even after Delete (not personal) |
 | Mock only | `sessionStorage["cd.mockError"]` (debug flag) | the tab |
 
@@ -231,7 +231,7 @@ with a matching `preferredTrades` a small boost.
 - Real offline mode works too (DevTools → Network → Offline): banner + offline states. Progress can
   still be saved offline (it is local), but the roadmap needs the recommendation engine.
 - "No jobs matched" empty state: choose qualification "Other / below Class 12".
-- Guest mode: enter a year of birth that makes you under 18 (e.g. the current year − 16).
+- Under 18: enter a year of birth like the current year − 16; the privacy step asks for the parent/guardian tick. Guest mode: use a browser that blocks site storage.
 - Storage blocked: open the app in a browser profile that blocks site data; the privacy screen offers
   "Continue as guest".
 - Fixture courses/providers are **illustrative**: real platforms, approximate titles/hours/fees.
@@ -260,7 +260,7 @@ with a matching `preferredTrades` a small boost.
 - Device-only accounts: data is lost if the browser's data is cleared or the phone changes, anyone
   using the same browser can see it, and there is no way to move it to another device (the JSON
   download is a copy for the learner, not an import). See DEVIATIONS.md.
-- Guests (under 18) lose their answers when the tab closes; nothing (not even progress) is saved.
+- Guests (browser won't save) lose their answers when the tab closes; nothing (not even progress) is saved.
 - Progress is tied to course ids; if answers change and a course leaves the path, its old progress is
   still kept (and shown in Settings) but not on the Progress screen.
 - No reminders: with no contact details there is nothing to send them to (the setting was removed).

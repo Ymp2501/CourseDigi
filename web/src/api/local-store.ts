@@ -126,7 +126,7 @@ function saveGuest(data: LocalData): void {
   quiet(() => writeRaw('session', GUEST_KEY, JSON.stringify({ profile: doc.profile })));
 }
 
-/** Adult: saves a new profile on this device. Throws ApiError('storage') if the browser won't save. */
+/** Saves a new profile on this device (any age, after the privacy notice). Throws ApiError('storage') if the browser won't save. */
 export function createProfile(yearOfBirth: number): Profile {
   const data: LocalData = { profile: newProfile(yearOfBirth, false), progress: { courses: [] } };
   saveAdult(data);
@@ -134,7 +134,7 @@ export function createProfile(yearOfBirth: number): Profile {
   return data.profile;
 }
 
-/** Under 18: a profile for this tab only. Works even when storage is blocked. */
+/** Guest (the browser won't save): a profile for this tab only. Works even when storage is blocked. */
 export function startGuest(yearOfBirth: number): Profile {
   const profile = newProfile(yearOfBirth, true);
   saveGuest({ profile, progress: { courses: [] } });

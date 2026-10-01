@@ -6,7 +6,7 @@ import { PillLink } from './PillButton';
 
 /**
  * Renders children only when there is a profile on this device (adult) or in this tab (guest).
- * adultOnly: guests get a plain explainer instead (nothing is saved for under-18s) — never a dead end.
+ * adultOnly: guests get a plain explainer instead (nothing is saved in guest mode) — never a dead end.
  */
 export function ProfileGate({ children, adultOnly = false }: { children: ReactNode; adultOnly?: boolean }) {
   const { status } = useSession();

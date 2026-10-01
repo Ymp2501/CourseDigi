@@ -235,7 +235,7 @@ readable on every screen). Auto-advancing carousel (WCAG 2.2.2; the owner asked 
   branches), straight after the qualification. It has "Something else", no free-text box: a typed trade could
   not be matched to jobs anyway. Only a few options carry a second line (e.g. COPA spelled out); the rest are
   short enough to read at a glance.
-- Minimum age 14, maximum 80 for the year of birth; under 18 = guest mode, nothing saved (year-only, see README).
+- Minimum age 14, maximum 80 for the year of birth; under 18 = a parent/guardian agrees on the privacy step (see B).
 - Content in mock fixtures (role names, course titles, reasons) is bilingual `{hi, en}` data rather than
   locale-file strings, because in production it comes from the back end.
 
@@ -274,24 +274,23 @@ here so reviewers can see what was traded away.
 - **Still sent over the network:** in hybrid mode, only the onboarding answers (+ chosen role id) go to
   `POST /roadmap/preview`, with no auth header or cookies. In the default mock mode nothing is sent.
 
-### B. No parent consent; under 18 = guest mode, nothing stored
+### B. Under 18: parent/guardian agreement on the privacy step (guest mode removed, owner decision 2026-10-01)
 
 - **Original spec:** under-18s give a parent's phone number; a verifiable-consent request is sent; the
   student is in guest mode until approval, then the draft is saved to the account.
-- **Now:** the whole consent flow is removed (`src/consent/`, `#/consent`, its strings and README
-  section). An under-18 sees one friendly screen ("You can still see a roadmap. Because you're under 18,
-  we won't save anything — it disappears when you close this tab.") and continues as a guest. Their
-  answers live in `sessionStorage` for that tab only (memory if blocked); progress and outcome are never
-  stored; Progress, Outcome and Settings show a plain explainer with a way back to the roadmap.
-- **Rationale (DPDP Act 2023, s. 9):** processing a child's personal data requires *verifiable* consent
-  of a parent/guardian, which needs identifying the parent (the old flow asked for the parent's phone
-  number — itself more personal data). By not retaining anything about under-18s beyond the open tab
-  (and never sending anything but anonymous answers for a recommendation), the app avoids holding
-  children's personal data at all, so there is nothing to consent to and no parent data to collect. This
-  is a product/legal judgement by the owner, not legal advice; it should be re-checked if the app ever
-  starts storing data for minors or if the DPDP Rules' treatment of such transient processing changes.
-- **Trade-off:** a 16-year-old cannot track progress. Age is by year of birth only, and self-declared
-  (as before): someone can type an older year. The notice screens make the consequences clear either way.
+- **Until 2026-10-01:** under-18s were guests (nothing saved beyond the tab, no consent needed).
+- **Now:** everyone sees the same privacy notice after the year of birth. Under 18, the lead asks them to
+  read it with a parent or guardian, and the save button refuses (with a message) until they tick "My
+  parent or guardian has read this and agrees to it". The profile is then saved on the device like an
+  adult's. `#/guest` only redirects (old links); guest mode remains only as the fallback when the browser
+  won't save.
+- **Caveat (DPDP Act 2023, s. 9):** the Act asks for *verifiable* consent of a parent/guardian for a
+  child's data. A self-ticked box is a declaration, not verification. What keeps the risk low: the data
+  stays on the learner's device (CourseDigi keeps no copy and receives only anonymous answers for a
+  recommendation), and no name, phone, email or parent data is collected. This is the owner's product
+  judgement, not legal advice; re-check it with a lawyer before any server-side storage or launch at scale.
+- **Trade-off:** age and the parent's agreement are self-declared.
+
 
 ### C. English is the default language (Hindi one tap away)
 

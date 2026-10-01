@@ -19,7 +19,7 @@ export interface Bilingual {
 export interface Profile {
   /** Version of the stored data shape; bumped when it changes (local-store.ts migrates old data). */
   schemaVersion: number;
-  /** true = under 18: nothing is saved beyond this tab. */
+  /** true = guest (the browser won't save): nothing is saved beyond this tab. Older profiles: under-18 guest mode. */
   isGuest: boolean;
   yearOfBirth: number;
   /** Saved plans, oldest first. A v1 profile's answers + chosen job became plan #1. */

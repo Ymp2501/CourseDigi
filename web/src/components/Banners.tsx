@@ -19,7 +19,7 @@ export function OfflineBanner() {
   );
 }
 
-/** Persistent note for under-18 guests: nothing is saved. */
+/** Persistent note for guests (the browser won't save): nothing is saved. */
 export function GuestBanner() {
   const { t } = useI18n();
   const { isGuest } = useSession();

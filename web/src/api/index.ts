@@ -2,7 +2,7 @@
 //
 // Two responsibilities, two modules behind this one:
 //  1. The learner's own data (profile, answers, chosen job, progress, outcome) lives ON THIS DEVICE:
-//     ./local-store.ts (localStorage for adults, the tab's sessionStorage for under-18 guests).
+//     ./local-store.ts (localStorage for adults, the tab's sessionStorage for guests when the browser won't save).
 //     There are no accounts, no sign-in and no server copy.
 //  2. Recommendations and reference data (skills checklist, cities, roles, roadmaps), chosen at build time
 //     and loaded lazily so the landing page doesn't download them:

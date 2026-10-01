@@ -1,7 +1,7 @@
 // The learner's profile as React state: a mirror of what api/local-store.ts keeps on this device.
-// No sign-in: status is 'adult' (profile saved in this browser), 'guest' (under 18, this tab only)
+// No sign-in: status is 'adult' (profile saved in this browser), 'guest' (the browser won't save, this tab only)
 // or 'none'. The year of birth typed during "Get started" is kept in memory until the learner
-// agrees to the privacy notice (adult) or continues as a guest.
+// agrees to the privacy notice (under 18: with a parent or guardian), or continues as a guest.
 // A profile holds several plans (job / learn a skill). `answers` and `selectedRoleId` are those of
 // "my job plan" (the job plan used last), so the job screens work as before.
 import { createContext, useCallback, useContext, useMemo, useRef, useState, type ReactNode } from 'react';
@@ -28,9 +28,9 @@ interface SessionValue {
   /** Year of birth typed on the year screen, not saved anywhere until the next step. */
   pendingYear?: number;
   setPendingYear(y: number | undefined): void;
-  /** Adult: save a new profile on this device. Throws ApiError('storage') if the browser won't. */
+  /** Save a new profile (any age, after the privacy notice) on this device. Throws ApiError('storage') if the browser won't. */
   createAccount(yearOfBirth: number): void;
-  /** Under 18 (or storage blocked): a profile for this tab only. */
+  /** Storage blocked: a profile for this tab only. */
   startGuest(yearOfBirth: number): void;
   /** Saves a job plan's answers (planId, else my job plan; makes one if needed). Resolves to the plan's id. */
   saveAnswers(a: Answers, planId?: string): Promise<string>;

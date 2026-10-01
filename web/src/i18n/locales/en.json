@@ -21,7 +21,6 @@
     "saving": "Saving…",
     "skip": "Skip",
     "skipToContent": "Skip to main content",
-    "startAgain": "Start again",
     "yes": "Yes"
   },
   "header": {
@@ -692,16 +691,9 @@
     "exists": {
       "title": "Your data is already saved on this phone",
       "body": "You can continue where you left off. To start again from the beginning, first erase the saved data."
-    },
-    "missing": {
-      "title": "Please enter your year of birth first",
-      "body": "The page may have reloaded. Please start again — it only takes a minute."
     }
   },
   "guestNotice": {
-    "title": "You can still see a roadmap",
-    "body": "Because you're under 18, we won't save anything — it disappears when you close this tab.",
-    "more": "Answer the questions and see which jobs and courses suit you. Nothing is sent with your name, and there's no account.",
     "continue": "Continue as guest"
   },
   "storage": {
@@ -752,7 +744,11 @@
       "title": "When it is lost",
       "body": "If the browser's data is cleared, or you change phones, your data is gone. It can't be brought back on another phone, because there is no copy anywhere else."
     },
-    "agree": "I agree — create my account"
+    "agree": "I agree — create my account",
+    "leadMinor": "Because you're under 18, please read this together with your parent or guardian. There's no sign-in: your account is saved only on this phone.",
+    "parentConsent": "My parent or guardian has read this and agrees to it.",
+    "parentRequired": "Please ask your parent or guardian to read this and agree, then tick the box.",
+    "agreeParent": "We agree — create my account"
   },
   "settings": {
     "eyebrow": "My data",

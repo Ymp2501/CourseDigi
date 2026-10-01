@@ -2,14 +2,14 @@ import { useRef, useState, type FormEvent } from 'react';
 import { useI18n } from '../../i18n';
 import { useSession } from '../../store/session';
 import { navigate } from '../../lib/router';
-import { ageFromYear, isMinor, MAX_AGE, MIN_AGE } from '../../lib/age';
+import { ageFromYear, MAX_AGE, MIN_AGE } from '../../lib/age';
 import { PageTitle } from '../../components/PageTitle';
 import { Pill, PillLink } from '../../components/PillButton';
 import { BackButton, Eyebrow } from '../../components/Bits';
 import { TextField } from '../../components/Form';
 import { StateView } from '../../components/StateView';
 
-/** Step 1 of 2. The year stays in memory; 18+ → privacy notice, under 18 → guest notice. */
+/** Step 1 of 2. The year stays in memory; then the privacy notice (under 18: a parent or guardian agrees). */
 export default function BirthYear() {
   const { t } = useI18n();
   const session = useSession();
@@ -43,7 +43,7 @@ export default function BirthYear() {
       return;
     }
     session.setPendingYear(y);
-    navigate(isMinor(y) ? '/guest' : '/privacy');
+    navigate('/privacy');
   };
 
   return (
