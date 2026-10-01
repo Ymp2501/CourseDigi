@@ -1,0 +1,3059 @@
+# CourseDigi courses for emerging fields (AI tools, AI/ML, data, cloud, cybersecurity, web/mobile, UI/UX,
+# digital marketing, e-commerce, EV, solar, drones, medical coding, GST/fintech, logistics, GDA), with a strong
+# share of paid courses that give a real certificate. Same record format as courses.yaml (shared/CONTRACT.md §3);
+# every course carries skill_depth. Pages were read on 2026-10-01 with the Apify web-fetch actor (source
+# "apify:<host>"). Rupee prices: from the official page where shown; USD prices converted at ₹84 per $ and marked
+# cost_estimate: true (Coursera: US list $49/month -> ₹4,100/month; the India checkout price is often lower).
+# Records whose page could not be read are verified: false and say so in notes. Run: python3 shared/validate.py
+
+version: 1
+courses:
+  - id: "em_coursera_google_ai_essentials"
+    title: {en: "Google AI Essentials", hi: "Google AI एसेंशियल्स (काम में AI टूल)"}
+    provider: "Google (via Coursera)"
+    url: "https://www.coursera.org/learn/google-ai-essentials"
+    cost_inr: 4100
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [1, 2]
+    free_trial_days: 7
+    financial_aid: true
+    total_hours: 8
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Google AI Essentials certificate (Coursera)", hi: "Google AI एसेंशियल्स सर्टिफ़िकेट (Coursera)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ai_tools_basics"]
+    skill_depth: {ai_tools_basics: "intermediate"}
+    fields: ["office_admin_hr", "data_entry_backoffice", "customer_service_bpo", "digital_marketing"]
+    free_alternative_id: "em_coursera_genai_for_everyone"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 1
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/google-ai-essentials"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 5-course series (1+2+2+1+2 h listed), 'under 10 hours', beginner, Gemini and prompting, responsible AI; FAQ says US price $49/month after a 7-day trial and the course cannot be taken free (financial aid available). Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 1 month(s) = Coursera's own duration estimate; range 1–2 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_coursera_google_prompting_essentials"
+    title: {en: "Google Prompting Essentials", hi: "Google प्रॉम्प्टिंग एसेंशियल्स"}
+    provider: "Google (via Coursera)"
+    url: "https://www.coursera.org/learn/google-prompting-essentials"
+    cost_inr: 4100
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [1, 2]
+    free_trial_days: 7
+    financial_aid: true
+    total_hours: 9
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Google Prompting Essentials certificate (Coursera)", hi: "Google प्रॉम्प्टिंग एसेंशियल्स सर्टिफ़िकेट (Coursera)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ai_tools_basics"]
+    skill_depth: {ai_tools_basics: "intermediate"}
+    fields: ["office_admin_hr", "data_entry_backoffice", "customer_service_bpo", "digital_marketing"]
+    free_alternative_id: "em_gl_prompt_engineering_chatgpt"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 1
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/google-prompting-essentials"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed; schema.org duration 1 month. Hours (~9) are our estimate from Google's 'under 10 hours' description of its short Career Essentials programmes. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 1 month(s) = Coursera's own duration estimate; range 1–2 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_coursera_vanderbilt_prompt_engineering"
+    title: {en: "Prompt Engineering Specialization (Vanderbilt University)", hi: "प्रॉम्प्ट इंजीनियरिंग स्पेशलाइज़ेशन (वैंडरबिल्ट यूनिवर्सिटी)"}
+    provider: "Vanderbilt University (via Coursera)"
+    url: "https://www.coursera.org/specializations/prompt-engineering"
+    cost_inr: 4100
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [1, 2]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 30
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Coursera specialization certificate from Vanderbilt University", hi: "वैंडरबिल्ट यूनिवर्सिटी का Coursera स्पेशलाइज़ेशन सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["ai_tools_basics"]
+    skill_depth: {ai_tools_basics: "advanced"}
+    fields: ["office_admin_hr", "digital_marketing", "data_entry_backoffice"]
+    free_alternative_id: "em_coursera_prompt_engineering_chatgpt"
+    why_paid: {en: "University certificate for the full prompt-engineering series; the free option is the first course only, audited without a certificate.", hi: "पूरी प्रॉम्प्ट-इंजीनियरिंग सीरीज़ पर यूनिवर्सिटी सर्टिफ़िकेट; मुफ़्त विकल्प में सिर्फ़ पहला कोर्स, बिना सर्टिफ़िकेट।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/specializations/prompt-engineering"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed; schema.org duration 1 month. ~30 h is our estimate for the 3-course series. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 1 month(s) = Coursera's own duration estimate; range 1–2 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_coursera_genai_for_everyone"
+    title: {en: "Generative AI for Everyone (DeepLearning.AI)", hi: "सबके लिए जनरेटिव AI (DeepLearning.AI)"}
+    provider: "DeepLearning.AI (via Coursera)"
+    url: "https://www.coursera.org/learn/generative-ai-for-everyone"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit on Coursera; the certificate needs payment (price varies by region) or financial aid", hi: "Coursera पर मुफ़्त एनरोल/ऑडिट; सर्टिफ़िकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से) या फ़ाइनेंशियल एड"}
+    total_hours: 6
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफ़िकेट (पेड)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ai_tools_basics", "ai_ml_basics"]
+    skill_depth: {ai_tools_basics: "basic", ai_ml_basics: "basic"}
+    fields: ["office_admin_hr", "data_entry_backoffice", "customer_service_bpo", "data_analytics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/generative-ai-for-everyone"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed (Andrew Ng's non-technical course). Hours (~6) are our estimate; check the page."
+  - id: "em_coursera_prompt_engineering_chatgpt"
+    title: {en: "Prompt Engineering for ChatGPT (Vanderbilt University)", hi: "ChatGPT के लिए प्रॉम्प्ट इंजीनियरिंग (वैंडरबिल्ट यूनिवर्सिटी)"}
+    provider: "Vanderbilt University (via Coursera)"
+    url: "https://www.coursera.org/learn/prompt-engineering"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit on Coursera; the certificate needs payment (price varies by region) or financial aid", hi: "Coursera पर मुफ़्त एनरोल/ऑडिट; सर्टिफ़िकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से) या फ़ाइनेंशियल एड"}
+    total_hours: 18
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफ़िकेट (पेड)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["ai_tools_basics"]
+    skill_depth: {ai_tools_basics: "intermediate"}
+    fields: ["office_admin_hr", "digital_marketing"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/prompt-engineering"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed. ~18 h is our estimate; free to audit, certificate paid."
+  - id: "em_mslearn_copilot_ms4018"
+    title: {en: "Draft, Analyze and Present with Microsoft Copilot (MS-4018)", hi: "Microsoft Copilot से ड्राफ़्ट, एनालिसिस और प्रेज़ेंटेशन (MS-4018)"}
+    provider: "Microsoft Learn"
+    url: "https://learn.microsoft.com/en-us/training/paths/draft-analyze-present-microsoft-365-copilot/"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 4
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Microsoft Learn achievement badge (free)", hi: "Microsoft Learn उपलब्धि बैज (मुफ़्त)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["ai_tools_basics"]
+    skill_depth: {ai_tools_basics: "basic"}
+    fields: ["office_admin_hr", "data_entry_backoffice"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:learn.microsoft.com"
+    source_url: "https://learn.microsoft.com/en-us/training/paths/draft-analyze-present-microsoft-365-copilot/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: free Microsoft Learn path on prompt flows in Word, Excel, PowerPoint, Outlook and Teams with Copilot. Hours (~4) are our estimate."
+  - id: "em_google_genai_for_educators"
+    title: {en: "Generative AI for Educators (Google)", hi: "शिक्षकों के लिए जनरेटिव AI (Google)"}
+    provider: "Grow with Google"
+    url: "https://grow.google/ai-for-educators/"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 2
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Certificate of completion from Google (free)", hi: "Google का पूरा करने का सर्टिफ़िकेट (मुफ़्त)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ai_tools_basics", "digital_teaching"]
+    skill_depth: {ai_tools_basics: "basic", digital_teaching: "basic"}
+    fields: ["education_teaching"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:grow.google"
+    source_url: "https://grow.google/ai-for-educators/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: free self-paced course for teachers (lesson planning, saving time, personalising instruction with AI). ~2 h per Google's description (not re-checked)."
+  - id: "em_guvi_ai_for_india"
+    title: {en: "AI for India 2.0 (GUVI with Skill India) - Hindi and other Indian languages", hi: "AI for India 2.0 (GUVI और स्किल इंडिया) - हिंदी व अन्य भारतीय भाषाओं में"}
+    provider: "GUVI (HCL GUVI) with Skill India"
+    url: "https://www.guvi.in/mlp/ai-for-india-2_0-ap"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 6
+    languages: ["hi", "en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Free GUVI certificate (programme with Skill India / NCVET)", hi: "GUVI का मुफ़्त सर्टिफ़िकेट (स्किल इंडिया / NCVET के साथ)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["ai_tools_basics", "ai_ml_basics", "python_basics"]
+    skill_depth: {ai_tools_basics: "basic", ai_ml_basics: "basic", python_basics: "basic"}
+    fields: ["data_entry_backoffice", "office_admin_hr", "data_analytics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.guvi.in"
+    source_url: "https://www.guvi.in/mlp/ai-for-india-2_0-ap"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Landing page read (title: free AI programme). Launched 2023 by MSDE and GUVI in 9 Indian languages incl. Hindi (press reports). Hours (~6) estimated; check that registration is still open."
+  - id: "em_gl_prompt_engineering_chatgpt"
+    title: {en: "Prompt Engineering for ChatGPT (Great Learning)", hi: "ChatGPT के लिए प्रॉम्प्ट इंजीनियरिंग (ग्रेट लर्निंग)"}
+    provider: "Great Learning Academy"
+    url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/prompt-engineering-for-chatgpt"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 2
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Free Great Learning certificate of completion", hi: "ग्रेट लर्निंग का मुफ़्त पूरा करने का सर्टिफ़िकेट"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["ai_tools_basics"]
+    skill_depth: {ai_tools_basics: "basic"}
+    fields: ["office_admin_hr", "data_entry_backoffice", "customer_service_bpo"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.mygreatlearning.com"
+    source_url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/prompt-engineering-for-chatgpt"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: free course with certificate, English. Hours (~2) estimated from Great Learning's short-course format."
+  - id: "em_simplilearn_prompt_engineering"
+    title: {en: "Prompt Engineering with ChatGPT (Simplilearn SkillUp)", hi: "ChatGPT के साथ प्रॉम्प्ट इंजीनियरिंग (Simplilearn SkillUp)"}
+    provider: "Simplilearn SkillUp"
+    url: "https://www.simplilearn.com/free-prompt-engineering-with-chatgpt-course-skillup"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 3
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Free SkillUp certificate of completion", hi: "SkillUp का मुफ़्त पूरा करने का सर्टिफ़िकेट"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["ai_tools_basics"]
+    skill_depth: {ai_tools_basics: "basic"}
+    fields: ["office_admin_hr", "data_entry_backoffice", "customer_service_bpo", "digital_marketing"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.simplilearn.com"
+    source_url: "https://www.simplilearn.com/free-prompt-engineering-with-chatgpt-course-skillup"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: free prompt-engineering course. Hours (~3) estimated."
+  - id: "em_linkedin_career_essentials_genai"
+    title: {en: "Career Essentials in Generative AI (Microsoft and LinkedIn)", hi: "जनरेटिव AI में करियर एसेंशियल्स (Microsoft और LinkedIn)"}
+    provider: "LinkedIn Learning with Microsoft"
+    url: "https://www.linkedin.com/learning/paths/career-essentials-in-generative-ai-by-microsoft-and-linkedin"
+    cost_inr: null
+    cost_note: {en: "Was free to learn; LinkedIn Learning otherwise needs a subscription - check whether free access still applies", hi: "पहले मुफ़्त था; वरना LinkedIn Learning सब्सक्रिप्शन लगता है - देख लें कि अभी मुफ़्त है या नहीं"}
+    total_hours: 4
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "LinkedIn Learning certificate of completion", hi: "LinkedIn Learning पूरा करने का सर्टिफ़िकेट"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ai_tools_basics"]
+    skill_depth: {ai_tools_basics: "basic"}
+    fields: ["office_admin_hr", "data_entry_backoffice", "customer_service_bpo"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.linkedin.com"
+    source_url: "https://www.linkedin.com/learning/paths/career-essentials-in-generative-ai-by-microsoft-and-linkedin"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: path updated 25 Sep 2026 (adds 'Learning Microsoft 365 Copilot for Work'). Cost left unknown: free access was a time-limited offer. Hours (~4) estimated."
+  - id: "em_internshala_excel_ai_hindi"
+    title: {en: "Advanced Excel with AI - in Hindi (Internshala Trainings)", hi: "AI के साथ एडवांस्ड एक्सेल - हिंदी में (इंटर्नशाला ट्रेनिंग्स)"}
+    provider: "Internshala Trainings (with IIT Madras Pravartak, NSDC)"
+    url: "https://trainings.internshala.com/excel-course-hindi/"
+    cost_inr: 1999
+    cost_note: {en: "List price ₹1,999 (search listing showed an offer price of ₹999; prices change often)", hi: "लिस्ट कीमत ₹1,999 (सर्च में ऑफ़र कीमत ₹999 दिखी; कीमत अक्सर बदलती है)"}
+    cost_type: "one_time"
+    cost_estimate: true
+    total_hours: 40
+    languages: ["hi", "en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Internshala certificate + NSDC/Skill India certificate (pass the final test)", hi: "इंटर्नशाला सर्टिफ़िकेट + NSDC/स्किल इंडिया सर्टिफ़िकेट (फ़ाइनल टेस्ट पास करने पर)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["excel_basic", "excel_advanced", "ai_tools_basics"]
+    skill_depth: {excel_basic: "intermediate", excel_advanced: "intermediate", ai_tools_basics: "basic"}
+    fields: ["data_entry_backoffice", "office_admin_hr", "data_analytics"]
+    free_alternative_id: "web_simplilearn_intro_ms_excel"
+    why_paid: {en: "Hindi videos with practice projects and a government (NSDC) certificate; the free option is English only.", hi: "हिंदी वीडियो, प्रैक्टिस प्रोजेक्ट और सरकारी (NSDC) सर्टिफ़िकेट; मुफ़्त विकल्प सिर्फ़ अंग्रेज़ी में।"}
+    level: 1
+    source: "apify:trainings.internshala.com"
+    source_url: "https://trainings.internshala.com/excel-course-hindi/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 4 weeks access, 1-2 h/day suggested (≈40 h), Hindi or English videos (text/quizzes in English), ChatGPT and Microsoft 365 AI tools, proctored final test needs a laptop. Price is rendered client-side and was not on the fetched page: ₹1,999 list / ₹999 offer from the search listing."
+  - id: "em_coursera_google_cloud_intro_genai"
+    title: {en: "Introduction to Generative AI (Google Cloud)", hi: "जनरेटिव AI का परिचय (Google Cloud)"}
+    provider: "Google Cloud (via Coursera)"
+    url: "https://www.coursera.org/learn/introduction-to-generative-ai"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit on Coursera; the certificate needs payment (price varies by region) or financial aid", hi: "Coursera पर मुफ़्त एनरोल/ऑडिट; सर्टिफ़िकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से) या फ़ाइनेंशियल एड"}
+    total_hours: 1
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफ़िकेट (पेड)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ai_tools_basics", "ai_ml_basics"]
+    skill_depth: {ai_tools_basics: "basic", ai_ml_basics: "basic"}
+    fields: ["office_admin_hr", "data_entry_backoffice", "customer_service_bpo", "data_analytics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/introduction-to-generative-ai"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed ('Introduction to Generative AI | Coursera'). Short micro-course; ~1 h estimated; free to audit."
+  - id: "em_google_skills_intro_genai_path"
+    title: {en: "Introduction to Generative AI learning path (Google Skills)", hi: "जनरेटिव AI का परिचय - लर्निंग पाथ (Google Skills)"}
+    provider: "Google Cloud (Google Skills)"
+    url: "https://www.skills.google/paths/118"
+    cost_inr: 0
+    cost_note: {en: "Free learning path on Google Skills; some hands-on labs may need credits", hi: "Google Skills पर मुफ़्त लर्निंग पाथ; कुछ हैंड्स-ऑन लैब के लिए क्रेडिट लग सकते हैं"}
+    total_hours: 5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Google Skills completion badges (free)", hi: "Google Skills पूरा करने के बैज (मुफ़्त)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ai_tools_basics", "ai_ml_basics"]
+    skill_depth: {ai_tools_basics: "basic", ai_ml_basics: "basic"}
+    fields: ["office_admin_hr", "data_entry_backoffice", "customer_service_bpo", "data_analytics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.skills.google"
+    source_url: "https://www.skills.google/paths/118"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'Beginner: Introduction to Generative AI | Google Skills' (free). ~5 h estimated."
+  - id: "em_coursera_ibm_data_science_pc"
+    title: {en: "IBM Data Science Professional Certificate", hi: "IBM डेटा साइंस प्रोफ़ेशनल सर्टिफ़िकेट"}
+    provider: "IBM (via Coursera)"
+    url: "https://www.coursera.org/professional-certificates/ibm-data-science"
+    cost_inr: 16400
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [3, 6]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 160
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "IBM professional certificate + IBM digital badge (Coursera)", hi: "IBM प्रोफ़ेशनल सर्टिफ़िकेट + IBM डिजिटल बैज (Coursera)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["python_basics", "sql_basics", "data_analysis", "ai_ml_basics", "statistics_basics"]
+    skill_depth: {python_basics: "intermediate", sql_basics: "intermediate", data_analysis: "intermediate", ai_ml_basics: "intermediate", statistics_basics: "basic"}
+    fields: ["data_analytics", "web_app_dev"]
+    free_alternative_id: "em_kaggle_intro_ml"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/professional-certificates/ibm-data-science"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 12 courses (Python, SQL, data analysis/visualisation, machine learning, capstone), beginner, rating 4.6, 'less than 6 months'; schema.org duration 4 months. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 4 month(s) = Coursera's own duration estimate; range 3–6 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_coursera_ml_specialization"
+    title: {en: "Machine Learning Specialization (Stanford and DeepLearning.AI)", hi: "मशीन लर्निंग स्पेशलाइज़ेशन (स्टैनफ़र्ड और DeepLearning.AI)"}
+    provider: "Stanford University and DeepLearning.AI (via Coursera)"
+    url: "https://www.coursera.org/specializations/machine-learning-introduction"
+    cost_inr: 8200
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [2, 4]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 80
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Coursera specialization certificate (Stanford / DeepLearning.AI)", hi: "Coursera स्पेशलाइज़ेशन सर्टिफ़िकेट (स्टैनफ़र्ड / DeepLearning.AI)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["ai_ml_basics", "python_basics", "statistics_basics"]
+    skill_depth: {ai_ml_basics: "advanced", python_basics: "intermediate", statistics_basics: "intermediate"}
+    fields: ["data_analytics", "web_app_dev"]
+    free_alternative_id: "em_google_ml_crash_course"
+    why_paid: {en: "Andrew Ng's well-known course with graded labs and a university certificate; the free Google course has no graded certificate.", hi: "एंड्रयू एनजी का मशहूर कोर्स, ग्रेडेड लैब और यूनिवर्सिटी सर्टिफ़िकेट; मुफ़्त Google कोर्स में ग्रेडेड सर्टिफ़िकेट नहीं।"}
+    level: 3
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/specializations/machine-learning-introduction"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed ('Machine Learning'); schema.org duration 2 months (~80 h at Coursera's ~10 h/week). Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 2 month(s) = Coursera's own duration estimate; range 2–4 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_coursera_deep_learning_spec"
+    title: {en: "Deep Learning Specialization (DeepLearning.AI)", hi: "डीप लर्निंग स्पेशलाइज़ेशन (DeepLearning.AI)"}
+    provider: "DeepLearning.AI (via Coursera)"
+    url: "https://www.coursera.org/specializations/deep-learning"
+    cost_inr: 12300
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [3, 5]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 120
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Coursera specialization certificate (DeepLearning.AI)", hi: "Coursera स्पेशलाइज़ेशन सर्टिफ़िकेट (DeepLearning.AI)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ai_ml_basics", "python_basics"]
+    skill_depth: {ai_ml_basics: "advanced", python_basics: "intermediate"}
+    fields: ["data_analytics", "web_app_dev"]
+    free_alternative_id: "em_fastai_practical_dl"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 3
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/specializations/deep-learning"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed; schema.org duration 3 months. Best after the Machine Learning Specialization. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 3 month(s) = Coursera's own duration estimate; range 3–5 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_ms_ai900_exam"
+    title: {en: "Microsoft Azure AI Fundamentals certification exam (AI-900)", hi: "Microsoft Azure AI फ़ंडामेंटल्स सर्टिफ़िकेशन परीक्षा (AI-900)"}
+    provider: "Microsoft (Pearson VUE)"
+    url: "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/"
+    cost_inr: 3696
+    cost_note: {en: "Exam fee per attempt about ₹3,696 plus taxes (India price for Microsoft Fundamentals exams); the official training to prepare is free", hi: "हर प्रयास की परीक्षा फ़ीस लगभग ₹3,696 + टैक्स; तैयारी की आधिकारिक ट्रेनिंग मुफ़्त"}
+    cost_type: "per_exam"
+    cost_estimate: true
+    total_hours: 12
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Microsoft Certified: Azure AI Fundamentals", hi: "Microsoft Certified: Azure AI फ़ंडामेंटल्स"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ai_ml_basics"]
+    skill_depth: {ai_ml_basics: "basic"}
+    fields: ["data_analytics", "it_support"]
+    free_alternative_id: "skl_coursera_ai_for_everyone"
+    why_paid: {en: "Official Microsoft certificate that recruiters search for; prepare free on Microsoft Learn and watch for free exam vouchers at Microsoft events.", hi: "Microsoft का आधिकारिक सर्टिफ़िकेट जिसे रिक्रूटर खोजते हैं; तैयारी Microsoft Learn पर मुफ़्त, Microsoft इवेंट में मुफ़्त वाउचर भी मिलते हैं।"}
+    level: 2
+    source: "apify:learn.microsoft.com"
+    source_url: "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Certification page read (price shown 'based on the country'). ₹3,696 = India price for Fundamentals exams reported on Microsoft Q&A and other sites (not on the page we fetched) → estimate. ~12 h prep with the free Microsoft Learn path."
+  - id: "em_nielit_python_data_science"
+    title: {en: "Python Programming and Data Science - online (NIELIT Gorakhpur)", hi: "पायथन प्रोग्रामिंग और डेटा साइंस - ऑनलाइन (NIELIT गोरखपुर)"}
+    provider: "NIELIT Gorakhpur"
+    url: "https://www.nielit.in/hi/node/16224#python_data_science"
+    cost_inr: 1800
+    cost_note: {en: "₹1,800 course fee (4 weeks, online)", hi: "₹1,800 कोर्स फ़ीस (4 हफ़्ते, ऑनलाइन)"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 40
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NIELIT (Govt. of India, MeitY) course certificate", hi: "NIELIT (भारत सरकार, MeitY) कोर्स सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["python_basics", "data_analysis"]
+    skill_depth: {python_basics: "intermediate", data_analysis: "basic"}
+    fields: ["data_analytics", "web_app_dev"]
+    free_alternative_id: "nptel_python_data_science"
+    why_paid: {en: "Short live course with a Government of India (NIELIT) certificate for a small fee.", hi: "कम फ़ीस में भारत सरकार (NIELIT) सर्टिफ़िकेट वाला छोटा लाइव कोर्स।"}
+    level: 2
+    source: "apify:www.nielit.in"
+    source_url: "https://www.nielit.in/hi/node/16224"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: NIELIT Gorakhpur online course table (2026 batches), fee for Indian residents, non-refundable; register at regn.nielitvte.edu.in. Hours estimated from the duration (live online classes); teaching language not stated."
+  - id: "em_nielit_python_programming"
+    title: {en: "Python Programming - online (NIELIT Gorakhpur)", hi: "पायथन प्रोग्रामिंग - ऑनलाइन (NIELIT गोरखपुर)"}
+    provider: "NIELIT Gorakhpur"
+    url: "https://www.nielit.in/hi/node/16224#python_programming"
+    cost_inr: 1800
+    cost_note: {en: "₹1,800 course fee (4 weeks, online)", hi: "₹1,800 कोर्स फ़ीस (4 हफ़्ते, ऑनलाइन)"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 40
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NIELIT (Govt. of India, MeitY) course certificate", hi: "NIELIT (भारत सरकार, MeitY) कोर्स सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["python_basics"]
+    skill_depth: {python_basics: "intermediate"}
+    fields: ["web_app_dev", "data_analytics"]
+    free_alternative_id: "nptel_joy_of_computing_python"
+    why_paid: {en: "Live classes with a Government of India (NIELIT) certificate.", hi: "भारत सरकार (NIELIT) सर्टिफ़िकेट के साथ लाइव क्लास।"}
+    level: 2
+    source: "apify:www.nielit.in"
+    source_url: "https://www.nielit.in/hi/node/16224"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: NIELIT Gorakhpur online course table (2026 batches), fee for Indian residents, non-refundable; register at regn.nielitvte.edu.in. Hours estimated from the duration (live online classes); teaching language not stated."
+  - id: "em_google_ml_crash_course"
+    title: {en: "Machine Learning Crash Course (Google)", hi: "मशीन लर्निंग क्रैश कोर्स (Google)"}
+    provider: "Google for Developers"
+    url: "https://developers.google.com/machine-learning/crash-course"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 15
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "No formal certificate (free self-study course with exercises)", hi: "कोई औपचारिक सर्टिफ़िकेट नहीं (अभ्यास वाला मुफ़्त कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["ai_ml_basics"]
+    skill_depth: {ai_ml_basics: "intermediate"}
+    fields: ["data_analytics", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:developers.google.com"
+    source_url: "https://developers.google.com/machine-learning/crash-course"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed. ~15 h is our estimate for the modules and exercises."
+  - id: "em_kaggle_intro_ml"
+    title: {en: "Intro to Machine Learning (Kaggle Learn)", hi: "मशीन लर्निंग का परिचय (Kaggle Learn)"}
+    provider: "Kaggle"
+    url: "https://www.kaggle.com/learn/intro-to-machine-learning"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 3
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Free Kaggle certificate of completion", hi: "Kaggle का मुफ़्त पूरा करने का सर्टिफ़िकेट"}
+    recognition: "completion"
+    prerequisites: ["kaggle_python"]
+    skills: ["ai_ml_basics", "python_basics"]
+    skill_depth: {ai_ml_basics: "basic", python_basics: "basic"}
+    fields: ["data_analytics", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.kaggle.com"
+    source_url: "https://www.kaggle.com/learn/intro-to-machine-learning"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'Learn the core ideas in machine learning, and build your first models.' ~3 h estimated (Kaggle micro-course)."
+  - id: "em_fastai_practical_dl"
+    title: {en: "Practical Deep Learning for Coders (fast.ai)", hi: "कोडर्स के लिए प्रैक्टिकल डीप लर्निंग (fast.ai)"}
+    provider: "fast.ai"
+    url: "https://course.fast.ai/"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 70
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "No certificate (free video course)", hi: "कोई सर्टिफ़िकेट नहीं (मुफ़्त वीडियो कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["ai_ml_basics", "python_basics"]
+    skill_depth: {ai_ml_basics: "advanced", python_basics: "intermediate"}
+    fields: ["data_analytics", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 3
+    source: "apify:course.fast.ai"
+    source_url: "https://course.fast.ai/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'A free course designed for people with some coding experience'. ~70 h is our estimate (lessons + practice)."
+  - id: "em_nptel_intro_ml_iitm"
+    title: {en: "Introduction to Machine Learning (NPTEL, IIT Madras)", hi: "मशीन लर्निंग का परिचय (NPTEL, IIT मद्रास)"}
+    provider: "NPTEL (IIT Madras)"
+    url: "https://nptel.ac.in/courses/106106139"
+    cost_inr: 0
+    cost_note: {en: "Free to learn; optional proctored exam (about ₹1,000) for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए वैकल्पिक परीक्षा (लगभग ₹1,000)"}
+    total_hours: 50
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["ai_ml_basics", "statistics_basics"]
+    skill_depth: {ai_ml_basics: "intermediate", statistics_basics: "basic"}
+    fields: ["data_analytics", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 3
+    source: "apify:nptel.ac.in"
+    source_url: "https://nptel.ac.in/courses/106106139"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'NOC: Introduction to Machine Learning, IIT Madras', Prof. Balaraman Ravindran. ~50 h estimated for a 12-week NPTEL course."
+  - id: "em_campusx_100_days_ml"
+    title: {en: "100 Days of Machine Learning (CampusX, in Hindi)", hi: "मशीन लर्निंग के 100 दिन (CampusX, हिंदी में)"}
+    provider: "CampusX (YouTube)"
+    url: "https://www.youtube.com/playlist?list=PLKnIA16_Rmvbr7zKYQuBfsVkjoLcJgxHH"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 60
+    languages: ["hi"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "No certificate (free video course)", hi: "कोई सर्टिफ़िकेट नहीं (मुफ़्त वीडियो कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["ai_ml_basics", "python_basics", "data_analysis"]
+    skill_depth: {ai_ml_basics: "intermediate", python_basics: "basic", data_analysis: "basic"}
+    fields: ["data_analytics", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.youtube.com"
+    source_url: "https://www.youtube.com/playlist?list=PLKnIA16_Rmvbr7zKYQuBfsVkjoLcJgxHH"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Playlist page read ('100 Days of Machine Learning | CampusX'), Hindi teaching. ~60 h estimated (about 130 videos). Free; no certificate."
+  - id: "em_coursera_ibm_data_analyst_pc"
+    title: {en: "IBM Data Analyst Professional Certificate", hi: "IBM डेटा एनालिस्ट प्रोफ़ेशनल सर्टिफ़िकेट"}
+    provider: "IBM (via Coursera)"
+    url: "https://www.coursera.org/professional-certificates/ibm-data-analyst"
+    cost_inr: 16400
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [3, 6]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 150
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "IBM professional certificate + IBM digital badge (Coursera)", hi: "IBM प्रोफ़ेशनल सर्टिफ़िकेट + IBM डिजिटल बैज (Coursera)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["excel_advanced", "sql_basics", "data_analysis", "power_bi", "python_basics"]
+    skill_depth: {excel_advanced: "intermediate", sql_basics: "intermediate", data_analysis: "intermediate", power_bi: "basic", python_basics: "basic"}
+    fields: ["data_analytics", "data_entry_backoffice"]
+    free_alternative_id: "ibm_skillsbuild_data_analyst"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/professional-certificates/ibm-data-analyst"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed, rating 4.6, schema.org duration 4 months. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 4 month(s) = Coursera's own duration estimate; range 3–6 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_coursera_ms_power_bi_pc"
+    title: {en: "Microsoft Power BI Data Analyst Professional Certificate", hi: "Microsoft Power BI डेटा एनालिस्ट प्रोफ़ेशनल सर्टिफ़िकेट"}
+    provider: "Microsoft (via Coursera)"
+    url: "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
+    cost_inr: 20500
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [3, 6]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 180
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Microsoft professional certificate (Coursera); prepares for exam PL-300", hi: "Microsoft प्रोफ़ेशनल सर्टिफ़िकेट (Coursera); PL-300 परीक्षा की तैयारी"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["power_bi", "excel_advanced", "data_analysis", "mis_reporting"]
+    skill_depth: {power_bi: "advanced", excel_advanced: "intermediate", data_analysis: "intermediate", mis_reporting: "intermediate"}
+    fields: ["data_analytics", "data_entry_backoffice"]
+    free_alternative_id: "ms_learn_power_bi_analyst"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed; schema.org duration 5 months. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 5 month(s) = Coursera's own duration estimate; range 3–6 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_coursera_google_advanced_da_pc"
+    title: {en: "Google Advanced Data Analytics Professional Certificate", hi: "Google एडवांस्ड डेटा एनालिटिक्स प्रोफ़ेशनल सर्टिफ़िकेट"}
+    provider: "Google (via Coursera)"
+    url: "https://www.coursera.org/professional-certificates/google-advanced-data-analytics"
+    cost_inr: 24600
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [4, 8]
+    free_trial_days: 7
+    financial_aid: true
+    total_hours: 200
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Google Career Certificate (Coursera)", hi: "Google करियर सर्टिफ़िकेट (Coursera)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["python_basics", "statistics_basics", "data_analysis", "ai_ml_basics"]
+    skill_depth: {python_basics: "intermediate", statistics_basics: "advanced", data_analysis: "advanced", ai_ml_basics: "basic"}
+    fields: ["data_analytics", "data_entry_backoffice"]
+    free_alternative_id: "nptel_python_data_science"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 3
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/professional-certificates/google-advanced-data-analytics"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed; schema.org duration 6 months. For people who already know data-analysis basics (e.g. after Google Data Analytics). Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 6 month(s) = Coursera's own duration estimate; range 4–8 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_ms_pl300_exam"
+    title: {en: "Microsoft Power BI Data Analyst certification exam (PL-300)", hi: "Microsoft Power BI डेटा एनालिस्ट सर्टिफ़िकेशन परीक्षा (PL-300)"}
+    provider: "Microsoft (Pearson VUE)"
+    url: "https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/"
+    cost_inr: 4800
+    cost_note: {en: "Exam fee per attempt about ₹4,800 plus taxes (India price for Microsoft Associate exams); the official training to prepare is free", hi: "हर प्रयास की परीक्षा फ़ीस लगभग ₹4,800 + टैक्स; तैयारी की आधिकारिक ट्रेनिंग मुफ़्त"}
+    cost_type: "per_exam"
+    cost_estimate: true
+    total_hours: 40
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Microsoft Certified: Power BI Data Analyst Associate", hi: "Microsoft Certified: Power BI डेटा एनालिस्ट एसोसिएट"}
+    recognition: "industry"
+    prerequisites: ["ms_learn_power_bi_analyst"]
+    skills: ["power_bi", "data_analysis"]
+    skill_depth: {power_bi: "advanced", data_analysis: "intermediate"}
+    fields: ["data_analytics", "data_entry_backoffice"]
+    free_alternative_id: "ms_learn_power_bi_analyst"
+    why_paid: {en: "Official Microsoft certification that data-analyst job posts ask for; prepare free on Microsoft Learn.", hi: "डेटा एनालिस्ट नौकरियों में माँगा जाने वाला Microsoft का आधिकारिक सर्टिफ़िकेशन; तैयारी Microsoft Learn पर मुफ़्त।"}
+    level: 3
+    source: "apify:learn.microsoft.com"
+    source_url: "https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Certification page read. ₹4,800 = India price for Microsoft role-based exams reported by third-party sites (not on the fetched page) → estimate. ~40 h prep with the free Microsoft Learn path."
+  - id: "em_coursera_excel_skills_business"
+    title: {en: "Excel Skills for Business Specialization (Macquarie University)", hi: "बिज़नेस के लिए एक्सेल स्किल्स स्पेशलाइज़ेशन (मैक्वेरी यूनिवर्सिटी)"}
+    provider: "Macquarie University (via Coursera)"
+    url: "https://www.coursera.org/specializations/excel"
+    cost_inr: 12300
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [2, 5]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 100
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Coursera specialization certificate from Macquarie University", hi: "मैक्वेरी यूनिवर्सिटी का Coursera स्पेशलाइज़ेशन सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["excel_basic", "excel_advanced", "mis_reporting"]
+    skill_depth: {excel_basic: "advanced", excel_advanced: "advanced", mis_reporting: "basic"}
+    fields: ["data_analytics", "data_entry_backoffice", "office_admin_hr", "bfsi_accounts"]
+    free_alternative_id: "gl_excel_intermediate"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/specializations/excel"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed; schema.org duration 3 months. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 3 month(s) = Coursera's own duration estimate; range 2–5 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_coursera_sql_for_data_science"
+    title: {en: "SQL for Data Science (UC Davis)", hi: "डेटा साइंस के लिए SQL (UC डेविस)"}
+    provider: "University of California, Davis (via Coursera)"
+    url: "https://www.coursera.org/learn/sql-for-data-science"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit on Coursera; the certificate needs payment (price varies by region) or financial aid", hi: "Coursera पर मुफ़्त एनरोल/ऑडिट; सर्टिफ़िकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से) या फ़ाइनेंशियल एड"}
+    total_hours: 14
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफ़िकेट (पेड)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["sql_basics"]
+    skill_depth: {sql_basics: "intermediate"}
+    fields: ["data_analytics", "data_entry_backoffice"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/sql-for-data-science"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed. ~14 h is our estimate; free to audit."
+  - id: "em_coursera_tableau_spec"
+    title: {en: "Data Visualization with Tableau Specialization (UC Davis)", hi: "Tableau से डेटा विज़ुअलाइज़ेशन स्पेशलाइज़ेशन (UC डेविस)"}
+    provider: "University of California, Davis (via Coursera)"
+    url: "https://www.coursera.org/specializations/data-visualization"
+    cost_inr: 4100
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [1, 3]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 40
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Coursera specialization certificate from UC Davis", hi: "UC डेविस का Coursera स्पेशलाइज़ेशन सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["power_bi", "data_analysis"]
+    skill_depth: {power_bi: "intermediate", data_analysis: "basic"}
+    fields: ["data_analytics", "data_entry_backoffice"]
+    free_alternative_id: "ms_learn_data_analytics_intro"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/specializations/data-visualization"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed; schema.org duration 1 month (~40 h estimate). Tableau is covered by the power_bi skill (dashboards with Power BI / Tableau). Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 1 month(s) = Coursera's own duration estimate; range 1–3 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_fcc_data_analysis_python"
+    title: {en: "Data Analysis with Python certification (freeCodeCamp)", hi: "पायथन से डेटा एनालिसिस सर्टिफ़िकेशन (freeCodeCamp)"}
+    provider: "freeCodeCamp"
+    url: "https://www.freecodecamp.org/learn/data-analysis-with-python/"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 300
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Free freeCodeCamp certification (after 5 projects)", hi: "freeCodeCamp का मुफ़्त सर्टिफ़िकेशन (5 प्रोजेक्ट के बाद)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["python_basics", "data_analysis"]
+    skill_depth: {python_basics: "intermediate", data_analysis: "intermediate"}
+    fields: ["data_analytics", "data_entry_backoffice"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.freecodecamp.org"
+    source_url: "https://www.freecodecamp.org/learn/data-analysis-with-python/"
+    verified: false
+    verified_at: null
+    notes: "UNVERIFIED content: the URL loads (HTTP 200) but the page is a JavaScript app and rendered empty for our fetcher; title and 300 h are from freeCodeCamp's usual certification format. Check the page."
+  - id: "em_gl_python_data_analysis_hindi"
+    title: {en: "Python for Data Analysis in Hindi (Great Learning)", hi: "हिंदी में डेटा एनालिसिस के लिए पायथन (ग्रेट लर्निंग)"}
+    provider: "Great Learning Academy"
+    url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/python-for-data-analysis-in-hindi"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 2
+    languages: ["hi"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Free Great Learning certificate of completion", hi: "ग्रेट लर्निंग का मुफ़्त पूरा करने का सर्टिफ़िकेट"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["data_analysis", "python_basics"]
+    skill_depth: {data_analysis: "basic", python_basics: "basic"}
+    fields: ["data_analytics", "data_entry_backoffice"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.mygreatlearning.com"
+    source_url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/python-for-data-analysis-in-hindi"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed ('Free Python Data Analysis Course in Hindi'). EDA with Pandas, Matplotlib, Seaborn. ~2 h estimated."
+  - id: "em_kaggle_data_visualization"
+    title: {en: "Data Visualization (Kaggle Learn)", hi: "डेटा विज़ुअलाइज़ेशन (Kaggle Learn)"}
+    provider: "Kaggle"
+    url: "https://www.kaggle.com/learn/data-visualization"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 4
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Free Kaggle certificate of completion", hi: "Kaggle का मुफ़्त पूरा करने का सर्टिफ़िकेट"}
+    recognition: "completion"
+    prerequisites: ["kaggle_python"]
+    skills: ["data_analysis", "python_basics"]
+    skill_depth: {data_analysis: "basic", python_basics: "basic"}
+    fields: ["data_analytics", "data_entry_backoffice"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.kaggle.com"
+    source_url: "https://www.kaggle.com/learn/data-visualization"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed. ~4 h estimated (Kaggle micro-course)."
+  - id: "em_aws_ccp_exam"
+    title: {en: "AWS Certified Cloud Practitioner exam (CLF-C02)", hi: "AWS सर्टिफ़ाइड क्लाउड प्रैक्टिशनर परीक्षा (CLF-C02)"}
+    provider: "Amazon Web Services (Pearson VUE)"
+    url: "https://aws.amazon.com/certification/certified-cloud-practitioner/"
+    cost_inr: 8400
+    cost_note: {en: "Exam fee per attempt: $100 (≈₹8,400 at ₹84 per $) plus taxes; the official training to prepare is free", hi: "हर प्रयास की परीक्षा फ़ीस: $100 (≈₹8,400, ₹84 प्रति $ पर) + टैक्स; तैयारी की आधिकारिक ट्रेनिंग मुफ़्त"}
+    cost_type: "per_exam"
+    cost_estimate: true
+    total_hours: 20
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "AWS Certified Cloud Practitioner (valid 3 years)", hi: "AWS सर्टिफ़ाइड क्लाउड प्रैक्टिशनर (3 साल वैध)"}
+    recognition: "industry"
+    prerequisites: ["aws_cloud_practitioner_essentials"]
+    skills: ["cloud_basics"]
+    skill_depth: {cloud_basics: "intermediate"}
+    fields: ["it_support", "web_app_dev"]
+    free_alternative_id: "aws_cloud_practitioner_essentials"
+    why_paid: {en: "Official AWS certificate that cloud job posts ask for; the free course teaches the same content but gives no certification.", hi: "क्लाउड नौकरियों में माँगा जाने वाला AWS का आधिकारिक सर्टिफ़िकेट; मुफ़्त कोर्स वही सिखाता है पर सर्टिफ़िकेशन नहीं देता।"}
+    level: 2
+    source: "apify:aws.amazon.com"
+    source_url: "https://aws.amazon.com/certification/certified-cloud-practitioner/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: foundational, 90 minutes, 65 questions, cost 100 USD (AWS bills in USD; GST extra), valid 3 years, 50% off the next AWS exam. ~20 h prep with the free AWS Skill Builder exam-prep plan."
+  - id: "em_aws_saa_exam"
+    title: {en: "AWS Certified Solutions Architect - Associate exam (SAA-C03)", hi: "AWS सर्टिफ़ाइड सॉल्यूशंस आर्किटेक्ट - एसोसिएट परीक्षा"}
+    provider: "Amazon Web Services (Pearson VUE)"
+    url: "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+    cost_inr: 12600
+    cost_note: {en: "Exam fee per attempt: $150 (≈₹12,600 at ₹84 per $) plus taxes; the official training to prepare is free", hi: "हर प्रयास की परीक्षा फ़ीस: $150 (≈₹12,600, ₹84 प्रति $ पर) + टैक्स; तैयारी की आधिकारिक ट्रेनिंग मुफ़्त"}
+    cost_type: "per_exam"
+    cost_estimate: true
+    total_hours: 80
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "AWS Certified Solutions Architect - Associate", hi: "AWS सर्टिफ़ाइड सॉल्यूशंस आर्किटेक्ट - एसोसिएट"}
+    recognition: "industry"
+    prerequisites: ["em_coursera_aws_cloud_tech_essentials"]
+    skills: ["cloud_basics", "linux_basics"]
+    skill_depth: {cloud_basics: "advanced", linux_basics: "basic"}
+    fields: ["it_support", "web_app_dev"]
+    free_alternative_id: "em_coursera_aws_cloud_tech_essentials"
+    why_paid: {en: "The AWS certificate most asked for in cloud engineer jobs; take it after hands-on practice.", hi: "क्लाउड इंजीनियर नौकरियों में सबसे ज़्यादा माँगा जाने वाला AWS सर्टिफ़िकेट; प्रैक्टिस के बाद दें।"}
+    level: 3
+    source: "apify:aws.amazon.com"
+    source_url: "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: associate, 130 minutes, 65 questions, cost 150 USD. ~80 h prep is our estimate."
+  - id: "em_ms_az900_exam"
+    title: {en: "Microsoft Azure Fundamentals certification exam (AZ-900)", hi: "Microsoft Azure फ़ंडामेंटल्स सर्टिफ़िकेशन परीक्षा (AZ-900)"}
+    provider: "Microsoft (Pearson VUE)"
+    url: "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/"
+    cost_inr: 3696
+    cost_note: {en: "Exam fee per attempt about ₹3,696 plus taxes (India price for Microsoft Fundamentals exams); the official training to prepare is free", hi: "हर प्रयास की परीक्षा फ़ीस लगभग ₹3,696 + टैक्स; तैयारी की आधिकारिक ट्रेनिंग मुफ़्त"}
+    cost_type: "per_exam"
+    cost_estimate: true
+    total_hours: 15
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Microsoft Certified: Azure Fundamentals", hi: "Microsoft Certified: Azure फ़ंडामेंटल्स"}
+    recognition: "industry"
+    prerequisites: ["em_mslearn_cloud_concepts"]
+    skills: ["cloud_basics"]
+    skill_depth: {cloud_basics: "intermediate"}
+    fields: ["it_support", "web_app_dev"]
+    free_alternative_id: "ms_learn_azure_fundamentals"
+    why_paid: {en: "Official Microsoft certificate; free vouchers are sometimes given at Microsoft Virtual Training Days.", hi: "Microsoft का आधिकारिक सर्टिफ़िकेट; कभी-कभी Microsoft वर्चुअल ट्रेनिंग डे में मुफ़्त वाउचर मिलते हैं।"}
+    level: 2
+    source: "apify:learn.microsoft.com"
+    source_url: "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: beginner, 45-minute proctored exam, 'price based on the country or region'. ₹3,696 = India price reported on a Microsoft Q&A thread and other sites (estimate). ~15 h prep on Microsoft Learn."
+  - id: "em_ms_az104_exam"
+    title: {en: "Microsoft Azure Administrator certification exam (AZ-104)", hi: "Microsoft Azure एडमिनिस्ट्रेटर सर्टिफ़िकेशन परीक्षा (AZ-104)"}
+    provider: "Microsoft (Pearson VUE)"
+    url: "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"
+    cost_inr: 4800
+    cost_note: {en: "Exam fee per attempt about ₹4,800 plus taxes (India price for Microsoft Associate exams); the official training to prepare is free", hi: "हर प्रयास की परीक्षा फ़ीस लगभग ₹4,800 + टैक्स; तैयारी की आधिकारिक ट्रेनिंग मुफ़्त"}
+    cost_type: "per_exam"
+    cost_estimate: true
+    total_hours: 70
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Microsoft Certified: Azure Administrator Associate", hi: "Microsoft Certified: Azure एडमिनिस्ट्रेटर एसोसिएट"}
+    recognition: "industry"
+    prerequisites: ["em_mslearn_cloud_concepts"]
+    skills: ["cloud_basics"]
+    skill_depth: {cloud_basics: "advanced"}
+    fields: ["it_support", "web_app_dev"]
+    free_alternative_id: "ms_learn_azure_fundamentals"
+    why_paid: {en: "Job-level Azure certificate for cloud support/admin roles.", hi: "क्लाउड सपोर्ट/एडमिन नौकरियों के लिए Azure सर्टिफ़िकेट।"}
+    level: 3
+    source: "apify:learn.microsoft.com"
+    source_url: "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Certification page read. ₹4,800 = India price for Microsoft role-based exams reported by third-party sites (estimate). ~70 h prep estimated."
+  - id: "em_gcp_cdl_exam"
+    title: {en: "Google Cloud Digital Leader certification exam", hi: "Google क्लाउड डिजिटल लीडर सर्टिफ़िकेशन परीक्षा"}
+    provider: "Google Cloud (Pearson VUE)"
+    url: "https://cloud.google.com/learn/certification/cloud-digital-leader"
+    cost_inr: 8300
+    cost_note: {en: "Exam fee per attempt: $99 (≈₹8,300 at ₹84 per $) plus taxes; the official training to prepare is free", hi: "हर प्रयास की परीक्षा फ़ीस: $99 (≈₹8,300, ₹84 प्रति $ पर) + टैक्स; तैयारी की आधिकारिक ट्रेनिंग मुफ़्त"}
+    cost_type: "per_exam"
+    cost_estimate: true
+    total_hours: 20
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Google Cloud Certified - Cloud Digital Leader (valid 3 years)", hi: "Google Cloud सर्टिफ़ाइड - क्लाउड डिजिटल लीडर (3 साल वैध)"}
+    recognition: "industry"
+    prerequisites: ["em_google_skills_cdl_path"]
+    skills: ["cloud_basics"]
+    skill_depth: {cloud_basics: "intermediate"}
+    fields: ["it_support", "web_app_dev"]
+    free_alternative_id: "em_google_skills_cdl_path"
+    why_paid: {en: "Official Google Cloud certification; the free path prepares you but gives only badges.", hi: "Google Cloud का आधिकारिक सर्टिफ़िकेशन; मुफ़्त पाथ से तैयारी होती है पर सिर्फ़ बैज मिलते हैं।"}
+    level: 2
+    source: "apify:cloud.google.com"
+    source_url: "https://cloud.google.com/learn/certification/cloud-digital-leader"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed; fee $99 plus tax, 90 minutes, valid 3 years (official page snippet). ~20 h prep with the free Google Skills path."
+  - id: "em_gcp_ace_exam"
+    title: {en: "Google Cloud Associate Cloud Engineer certification exam", hi: "Google क्लाउड एसोसिएट क्लाउड इंजीनियर सर्टिफ़िकेशन परीक्षा"}
+    provider: "Google Cloud (Pearson VUE)"
+    url: "https://cloud.google.com/learn/certification/cloud-engineer"
+    cost_inr: 10500
+    cost_note: {en: "Exam fee per attempt: $125 (≈₹10,500 at ₹84 per $) plus taxes; the official training to prepare is free", hi: "हर प्रयास की परीक्षा फ़ीस: $125 (≈₹10,500, ₹84 प्रति $ पर) + टैक्स; तैयारी की आधिकारिक ट्रेनिंग मुफ़्त"}
+    cost_type: "per_exam"
+    cost_estimate: true
+    total_hours: 80
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Google Cloud Certified - Associate Cloud Engineer (valid 3 years)", hi: "Google Cloud सर्टिफ़ाइड - एसोसिएट क्लाउड इंजीनियर (3 साल वैध)"}
+    recognition: "industry"
+    prerequisites: ["em_google_skills_ace_path"]
+    skills: ["cloud_basics", "linux_basics"]
+    skill_depth: {cloud_basics: "advanced", linux_basics: "intermediate"}
+    fields: ["it_support", "web_app_dev"]
+    free_alternative_id: "em_google_skills_ace_path"
+    why_paid: {en: "Job-level Google Cloud certification for cloud engineer roles.", hi: "क्लाउड इंजीनियर नौकरियों के लिए Google Cloud सर्टिफ़िकेशन।"}
+    level: 3
+    source: "apify:cloud.google.com"
+    source_url: "https://cloud.google.com/learn/certification/cloud-engineer"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 2 hours, registration fee $125 plus tax, 50-60 questions, valid 3 years, 6+ months hands-on recommended. ~80 h prep estimated."
+  - id: "em_google_skills_cdl_path"
+    title: {en: "Cloud Digital Leader learning path (Google Skills)", hi: "क्लाउड डिजिटल लीडर लर्निंग पाथ (Google Skills)"}
+    provider: "Google Cloud (Google Skills)"
+    url: "https://www.skills.google/paths/9"
+    cost_inr: 0
+    cost_note: {en: "Free learning path on Google Skills; some hands-on labs may need credits", hi: "Google Skills पर मुफ़्त लर्निंग पाथ; कुछ हैंड्स-ऑन लैब के लिए क्रेडिट लग सकते हैं"}
+    total_hours: 20
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Google Skills completion badges (free)", hi: "Google Skills पूरा करने के बैज (मुफ़्त)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["cloud_basics"]
+    skill_depth: {cloud_basics: "intermediate"}
+    fields: ["it_support", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.skills.google"
+    source_url: "https://www.skills.google/paths/9"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'Cloud Digital Leader Certification | Google Skills' - free training. ~20 h estimated."
+  - id: "em_google_skills_ace_path"
+    title: {en: "Associate Cloud Engineer learning path (Google Skills)", hi: "एसोसिएट क्लाउड इंजीनियर लर्निंग पाथ (Google Skills)"}
+    provider: "Google Cloud (Google Skills)"
+    url: "https://www.skills.google/paths/11"
+    cost_inr: 0
+    cost_note: {en: "Free learning path on Google Skills; some hands-on labs may need credits", hi: "Google Skills पर मुफ़्त लर्निंग पाथ; कुछ हैंड्स-ऑन लैब के लिए क्रेडिट लग सकते हैं"}
+    total_hours: 60
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Google Skills completion badges (free)", hi: "Google Skills पूरा करने के बैज (मुफ़्त)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["cloud_basics", "linux_basics"]
+    skill_depth: {cloud_basics: "intermediate", linux_basics: "basic"}
+    fields: ["it_support", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 3
+    source: "apify:www.skills.google"
+    source_url: "https://www.skills.google/paths/11"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed; linked from the official Associate Cloud Engineer page as the exam training path. ~60 h estimated."
+  - id: "em_mslearn_cloud_concepts"
+    title: {en: "Introduction to Cloud Infrastructure: Describe Cloud Concepts (Microsoft Learn, AZ-900 part 1)", hi: "क्लाउड इंफ़्रास्ट्रक्चर का परिचय: क्लाउड कॉन्सेप्ट (Microsoft Learn, AZ-900 भाग 1)"}
+    provider: "Microsoft Learn"
+    url: "https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 3
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Microsoft Learn achievement badge (free)", hi: "Microsoft Learn उपलब्धि बैज (मुफ़्त)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["cloud_basics"]
+    skill_depth: {cloud_basics: "basic"}
+    fields: ["it_support", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:learn.microsoft.com"
+    source_url: "https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed. ~3 h estimated. First part of the free AZ-900 preparation."
+  - id: "em_nptel_cloud_computing"
+    title: {en: "Cloud Computing (NPTEL, IIT Kharagpur)", hi: "क्लाउड कंप्यूटिंग (NPTEL, IIT खड़गपुर)"}
+    provider: "NPTEL (IIT Kharagpur)"
+    url: "https://nptel.ac.in/courses/106105167"
+    cost_inr: 0
+    cost_note: {en: "Free to learn; optional proctored exam (about ₹1,000) for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए वैकल्पिक परीक्षा (लगभग ₹1,000)"}
+    total_hours: 50
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["cloud_basics"]
+    skill_depth: {cloud_basics: "intermediate"}
+    fields: ["it_support", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 3
+    source: "apify:nptel.ac.in"
+    source_url: "https://nptel.ac.in/courses/106105167"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'NOC: Cloud Computing, IIT Kharagpur', Prof. Soumya Kanti Ghosh. ~50 h estimated (12 weeks)."
+  - id: "em_gl_aws_hindi"
+    title: {en: "AWS in Hindi (Great Learning)", hi: "AWS हिंदी में (ग्रेट लर्निंग)"}
+    provider: "Great Learning Academy"
+    url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/aws-for-beginners-in-hindi"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 2
+    languages: ["hi"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Free Great Learning certificate of completion", hi: "ग्रेट लर्निंग का मुफ़्त पूरा करने का सर्टिफ़िकेट"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["cloud_basics"]
+    skill_depth: {cloud_basics: "basic"}
+    fields: ["it_support", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.mygreatlearning.com"
+    source_url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/aws-for-beginners-in-hindi"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read (Hindi title 'AWS इन हिंदी - क्या है AWS?'): free AWS basics in Hindi with certificate. ~2 h estimated."
+  - id: "em_coursera_aws_cloud_tech_essentials"
+    title: {en: "AWS Cloud Technical Essentials", hi: "AWS क्लाउड टेक्निकल एसेंशियल्स"}
+    provider: "Amazon Web Services (via Coursera)"
+    url: "https://www.coursera.org/learn/aws-cloud-technical-essentials"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit on Coursera; the certificate needs payment (price varies by region) or financial aid", hi: "Coursera पर मुफ़्त एनरोल/ऑडिट; सर्टिफ़िकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से) या फ़ाइनेंशियल एड"}
+    total_hours: 25
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफ़िकेट (पेड)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["cloud_basics"]
+    skill_depth: {cloud_basics: "intermediate"}
+    fields: ["it_support", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/aws-cloud-technical-essentials"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed. ~25 h estimated; free to audit."
+  - id: "em_aws_educate"
+    title: {en: "AWS Educate - free cloud training", hi: "AWS एजुकेट - मुफ़्त क्लाउड ट्रेनिंग"}
+    provider: "Amazon Web Services"
+    url: "https://aws.amazon.com/education/awseducate/"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 20
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "AWS Educate digital badges (free)", hi: "AWS एजुकेट डिजिटल बैज (मुफ़्त)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["cloud_basics"]
+    skill_depth: {cloud_basics: "basic"}
+    fields: ["it_support", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:aws.amazon.com"
+    source_url: "https://aws.amazon.com/education/awseducate/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'AWS Educate provides students and educators with no-cost access to cloud computing skills training ... plus career pathways'. Hands-on labs without a credit card. ~20 h estimated for a starter pathway."
+  - id: "em_coursera_google_cybersecurity_pc"
+    title: {en: "Google Cybersecurity Professional Certificate", hi: "Google साइबर सिक्योरिटी प्रोफ़ेशनल सर्टिफ़िकेट"}
+    provider: "Google (via Coursera)"
+    url: "https://www.coursera.org/professional-certificates/google-cybersecurity"
+    cost_inr: 24600
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [4, 8]
+    free_trial_days: 7
+    financial_aid: true
+    total_hours: 170
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Google Career Certificate (Coursera); helps prepare for CompTIA Security+", hi: "Google करियर सर्टिफ़िकेट (Coursera); CompTIA Security+ की तैयारी में मदद"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["cybersecurity_basics", "networking_basics", "linux_basics", "cyber_safety", "sql_basics", "python_basics"]
+    skill_depth: {cybersecurity_basics: "advanced", networking_basics: "intermediate", linux_basics: "intermediate", cyber_safety: "intermediate", sql_basics: "basic", python_basics: "basic"}
+    fields: ["it_support"]
+    free_alternative_id: "skl_coursera_google_foundations_cybersecurity"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/professional-certificates/google-cybersecurity"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 9-course series, '6 months at 7 hours a week', 170 hours of instruction, Python, Linux, SQL, SIEM (Chronicle, Splunk), IDS (Suricata); FAQ: $49/month in US/Canada, lower elsewhere; employer consortium includes India. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 6 month(s) = Coursera's own duration estimate; range 4–8 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_coursera_ibm_cyber_analyst_pc"
+    title: {en: "IBM Cybersecurity Analyst Professional Certificate", hi: "IBM साइबर सिक्योरिटी एनालिस्ट प्रोफ़ेशनल सर्टिफ़िकेट"}
+    provider: "IBM (via Coursera)"
+    url: "https://www.coursera.org/professional-certificates/ibm-cybersecurity-analyst"
+    cost_inr: 16400
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [3, 6]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 160
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "IBM professional certificate + IBM digital badge (Coursera)", hi: "IBM प्रोफ़ेशनल सर्टिफ़िकेट + IBM डिजिटल बैज (Coursera)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["cybersecurity_basics", "networking_basics", "cyber_safety"]
+    skill_depth: {cybersecurity_basics: "advanced", networking_basics: "intermediate", cyber_safety: "intermediate"}
+    fields: ["it_support"]
+    free_alternative_id: "cisco_intro_cybersecurity"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/professional-certificates/ibm-cybersecurity-analyst"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed; schema.org duration 4 months. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 4 month(s) = Coursera's own duration estimate; range 3–6 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_isc2_cc_exam"
+    title: {en: "ISC2 Certified in Cybersecurity (CC) exam", hi: "ISC2 सर्टिफ़ाइड इन साइबर सिक्योरिटी (CC) परीक्षा"}
+    provider: "ISC2"
+    url: "https://www.isc2.org/certifications/cc"
+    cost_inr: null
+    cost_note: {en: "Exam fee reported as $199 (≈₹16,700 at ₹84 per $) plus $50/year after passing - not confirmed on the official page; check before paying", hi: "परीक्षा फ़ीस $199 (≈₹16,700, ₹84 प्रति $) + पास होने पर $50 सालाना बताई गई - आधिकारिक पेज पर पुष्टि नहीं; भुगतान से पहले देखें"}
+    total_hours: 30
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "ISC2 Certified in Cybersecurity (CC); $50 yearly maintenance fee after passing", hi: "ISC2 सर्टिफ़ाइड इन साइबर सिक्योरिटी (CC); पास होने के बाद $50 सालाना फ़ीस"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["cybersecurity_basics", "cyber_safety"]
+    skill_depth: {cybersecurity_basics: "intermediate", cyber_safety: "intermediate"}
+    fields: ["it_support"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.isc2.org"
+    source_url: "https://www.isc2.org/certifications/cc"
+    verified: false
+    verified_at: null
+    notes: "UNVERIFIED: the ISC2 page returned an error page (HTTP 421) to our fetcher. From search snippets: the free 'One Million Certified in Cybersecurity' offer closed to new sign-ups on 20 May 2026; standard exam fee $199 plus $50/year maintenance. Check the page."
+  - id: "em_ms_sc900_exam"
+    title: {en: "Microsoft Security, Compliance and Identity Fundamentals exam (SC-900)", hi: "Microsoft सिक्योरिटी, कंप्लायंस और आइडेंटिटी फ़ंडामेंटल्स परीक्षा (SC-900)"}
+    provider: "Microsoft (Pearson VUE)"
+    url: "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/"
+    cost_inr: 3696
+    cost_note: {en: "Exam fee per attempt about ₹3,696 plus taxes (India price for Microsoft Fundamentals exams); the official training to prepare is free", hi: "हर प्रयास की परीक्षा फ़ीस लगभग ₹3,696 + टैक्स; तैयारी की आधिकारिक ट्रेनिंग मुफ़्त"}
+    cost_type: "per_exam"
+    cost_estimate: true
+    total_hours: 12
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Microsoft Certified: Security, Compliance, and Identity Fundamentals", hi: "Microsoft Certified: सिक्योरिटी, कंप्लायंस और आइडेंटिटी फ़ंडामेंटल्स"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["cybersecurity_basics"]
+    skill_depth: {cybersecurity_basics: "basic"}
+    fields: ["it_support"]
+    free_alternative_id: "cisco_intro_cybersecurity"
+    why_paid: {en: "Official Microsoft security certificate at a low exam fee.", hi: "कम परीक्षा फ़ीस में Microsoft का आधिकारिक सिक्योरिटी सर्टिफ़िकेट।"}
+    level: 2
+    source: "apify:learn.microsoft.com"
+    source_url: "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Certification page read. ₹3,696 India price for Fundamentals exams is reported by third parties (estimate). ~12 h prep on Microsoft Learn."
+  - id: "em_nielit_ai_da_cyber_training"
+    title: {en: "Industrial Training on AI, Data Analytics and Cyber Security - online (NIELIT Gorakhpur)", hi: "AI, डेटा एनालिटिक्स और साइबर सिक्योरिटी पर इंडस्ट्रियल ट्रेनिंग - ऑनलाइन (NIELIT गोरखपुर)"}
+    provider: "NIELIT Gorakhpur"
+    url: "https://www.nielit.in/hi/node/16224#ai_da_cyber"
+    cost_inr: 1350
+    cost_note: {en: "₹1,350 course fee (3 weeks, online)", hi: "₹1,350 कोर्स फ़ीस (3 हफ़्ते, ऑनलाइन)"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 45
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NIELIT (Govt. of India, MeitY) course certificate", hi: "NIELIT (भारत सरकार, MeitY) कोर्स सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["cybersecurity_basics", "data_analysis", "ai_ml_basics"]
+    skill_depth: {cybersecurity_basics: "basic", data_analysis: "basic", ai_ml_basics: "basic"}
+    fields: ["it_support", "data_analytics"]
+    free_alternative_id: "cisco_intro_cybersecurity"
+    why_paid: {en: "Short live course with a Government of India (NIELIT) certificate.", hi: "भारत सरकार (NIELIT) सर्टिफ़िकेट वाला छोटा लाइव कोर्स।"}
+    level: 2
+    source: "apify:www.nielit.in"
+    source_url: "https://www.nielit.in/hi/node/16224"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: NIELIT Gorakhpur online course table (2026 batches), fee for Indian residents, non-refundable; register at regn.nielitvte.edu.in. Hours estimated from the duration (live online classes); teaching language not stated. Offered under the AICTE-NIELIT employability programme, mainly for engineering students/graduates."
+  - id: "em_nielit_cyber_awareness"
+    title: {en: "Cyber Security Awareness Programme - online (NIELIT Gorakhpur)", hi: "साइबर सिक्योरिटी जागरूकता प्रोग्राम - ऑनलाइन (NIELIT गोरखपुर)"}
+    provider: "NIELIT Gorakhpur"
+    url: "https://www.nielit.in/hi/node/16224#cyber_awareness"
+    cost_inr: 0
+    cost_note: {en: "Free batch listed (another batch of the same programme costs ₹100)", hi: "मुफ़्त बैच (इसी प्रोग्राम का एक और बैच ₹100 का)"}
+    total_hours: 15
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NIELIT (Govt. of India, MeitY) course certificate", hi: "NIELIT (भारत सरकार, MeitY) कोर्स सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["cyber_safety", "cybersecurity_basics"]
+    skill_depth: {cyber_safety: "intermediate", cybersecurity_basics: "basic"}
+    fields: ["it_support", "office_admin_hr"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.nielit.in"
+    source_url: "https://www.nielit.in/hi/node/16224"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: NIELIT Gorakhpur online course table (2026 batches), fee for Indian residents, non-refundable; register at regn.nielitvte.edu.in. Hours estimated from the duration (live online classes); teaching language not stated. 5-day programme; the table lists one batch at ₹0 and one at ₹100."
+  - id: "em_cisco_cyber_career_path"
+    title: {en: "Cybersecurity career path - Junior Cybersecurity Analyst (Cisco Networking Academy)", hi: "साइबर सिक्योरिटी करियर पाथ - जूनियर साइबर सिक्योरिटी एनालिस्ट (Cisco नेटवर्किंग एकेडमी)"}
+    provider: "Cisco Networking Academy"
+    url: "https://www.netacad.com/career-paths/cybersecurity"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 100
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Cisco digital badges and certificates (free)", hi: "Cisco डिजिटल बैज और सर्टिफ़िकेट (मुफ़्त)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["cybersecurity_basics", "networking_basics"]
+    skill_depth: {cybersecurity_basics: "intermediate", networking_basics: "basic"}
+    fields: ["it_support"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.netacad.com"
+    source_url: "https://www.netacad.com/career-paths/cybersecurity"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'Free Cybersecurity Training by Cisco | Cyber Career Pathway' - a series of courses preparing for a cybersecurity career. ~100 h estimated for the full path."
+  - id: "em_tryhackme_presecurity"
+    title: {en: "Pre Security learning path (TryHackMe)", hi: "प्री-सिक्योरिटी लर्निंग पाथ (TryHackMe)"}
+    provider: "TryHackMe"
+    url: "https://tryhackme.com/path/outline/presecurity"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 40
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "TryHackMe path completion certificate", hi: "TryHackMe पाथ पूरा करने का सर्टिफ़िकेट"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["cybersecurity_basics", "networking_basics", "linux_basics"]
+    skill_depth: {cybersecurity_basics: "basic", networking_basics: "basic", linux_basics: "basic"}
+    fields: ["it_support"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:tryhackme.com"
+    source_url: "https://tryhackme.com/path/outline/presecurity"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed ('TryHackMe | Pre Security Training'). Beginner path with browser-based labs; ~40 h estimated; the free tier covers most of it."
+  - id: "em_nptel_cyber_security_privacy"
+    title: {en: "Cyber Security and Privacy (NPTEL, IIT Madras)", hi: "साइबर सिक्योरिटी और प्राइवेसी (NPTEL, IIT मद्रास)"}
+    provider: "NPTEL (IIT Madras)"
+    url: "https://nptel.ac.in/courses/106106248"
+    cost_inr: 0
+    cost_note: {en: "Free to learn; optional proctored exam (about ₹1,000) for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए वैकल्पिक परीक्षा (लगभग ₹1,000)"}
+    total_hours: 50
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["cybersecurity_basics", "cyber_safety"]
+    skill_depth: {cybersecurity_basics: "intermediate", cyber_safety: "intermediate"}
+    fields: ["it_support"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:nptel.ac.in"
+    source_url: "https://nptel.ac.in/courses/106106248"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'NOC: Cyber Security and Privacy, IIT Madras', Prof. Saji K Mathew. ~50 h estimated."
+  - id: "em_nptel_ethical_hacking"
+    title: {en: "Ethical Hacking (NPTEL, IIT Kharagpur)", hi: "एथिकल हैकिंग (NPTEL, IIT खड़गपुर)"}
+    provider: "NPTEL (IIT Kharagpur)"
+    url: "https://nptel.ac.in/courses/106105217"
+    cost_inr: 0
+    cost_note: {en: "Free to learn; optional proctored exam (about ₹1,000) for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए वैकल्पिक परीक्षा (लगभग ₹1,000)"}
+    total_hours: 50
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["cybersecurity_basics", "networking_basics"]
+    skill_depth: {cybersecurity_basics: "intermediate", networking_basics: "intermediate"}
+    fields: ["it_support"]
+    free_alternative_id: null
+    why_paid: null
+    level: 3
+    source: "apify:nptel.ac.in"
+    source_url: "https://nptel.ac.in/courses/106105217"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'NOC: Ethical Hacking, IIT Kharagpur', Prof. Indranil Sengupta. ~50 h estimated."
+  - id: "em_coursera_ibm_fullstack_pc"
+    title: {en: "IBM Full Stack Software Developer Professional Certificate", hi: "IBM फ़ुल स्टैक सॉफ़्टवेयर डेवलपर प्रोफ़ेशनल सर्टिफ़िकेट"}
+    provider: "IBM (via Coursera)"
+    url: "https://www.coursera.org/professional-certificates/ibm-full-stack-cloud-developer"
+    cost_inr: 24600
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [4, 8]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 220
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "IBM professional certificate + IBM digital badge (Coursera)", hi: "IBM प्रोफ़ेशनल सर्टिफ़िकेट + IBM डिजिटल बैज (Coursera)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["html_css", "javascript_basics", "react_basics", "git_basics", "python_basics", "cloud_basics"]
+    skill_depth: {html_css: "intermediate", javascript_basics: "intermediate", react_basics: "intermediate", git_basics: "intermediate", python_basics: "basic", cloud_basics: "basic"}
+    fields: ["web_app_dev"]
+    free_alternative_id: "em_odin_fullstack_js"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/professional-certificates/ibm-full-stack-cloud-developer"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed; schema.org duration 6 months. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 6 month(s) = Coursera's own duration estimate; range 4–8 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_coursera_meta_backend_pc"
+    title: {en: "Meta Back-End Developer Professional Certificate", hi: "Meta बैक-एंड डेवलपर प्रोफ़ेशनल सर्टिफ़िकेट"}
+    provider: "Meta (via Coursera)"
+    url: "https://www.coursera.org/professional-certificates/meta-back-end-developer"
+    cost_inr: 32800
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [6, 10]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 300
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Meta professional certificate (Coursera)", hi: "Meta प्रोफ़ेशनल सर्टिफ़िकेट (Coursera)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["python_basics", "sql_basics", "git_basics", "html_css", "javascript_basics"]
+    skill_depth: {python_basics: "intermediate", sql_basics: "intermediate", git_basics: "intermediate", html_css: "basic", javascript_basics: "basic"}
+    fields: ["web_app_dev"]
+    free_alternative_id: "em_fullstackopen"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/professional-certificates/meta-back-end-developer"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed; schema.org duration 8 months. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 8 month(s) = Coursera's own duration estimate; range 6–10 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_nielit_mern_fullstack"
+    title: {en: "Full Stack Development with MERN - online (NIELIT Gorakhpur)", hi: "MERN के साथ फ़ुल स्टैक डेवलपमेंट - ऑनलाइन (NIELIT गोरखपुर)"}
+    provider: "NIELIT Gorakhpur"
+    url: "https://www.nielit.in/hi/node/16224#mern_fullstack"
+    cost_inr: 2700
+    cost_note: {en: "₹2,700 course fee (6 weeks, online)", hi: "₹2,700 कोर्स फ़ीस (6 हफ़्ते, ऑनलाइन)"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 60
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NIELIT (Govt. of India, MeitY) course certificate", hi: "NIELIT (भारत सरकार, MeitY) कोर्स सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["html_css", "javascript_basics", "react_basics"]
+    skill_depth: {html_css: "intermediate", javascript_basics: "intermediate", react_basics: "basic"}
+    fields: ["web_app_dev"]
+    free_alternative_id: "fcc_javascript"
+    why_paid: {en: "Live MERN classes with a Government of India (NIELIT) certificate.", hi: "भारत सरकार (NIELIT) सर्टिफ़िकेट के साथ MERN की लाइव क्लास।"}
+    level: 2
+    source: "apify:www.nielit.in"
+    source_url: "https://www.nielit.in/hi/node/16224"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: NIELIT Gorakhpur online course table (2026 batches), fee for Indian residents, non-refundable; register at regn.nielitvte.edu.in. Hours estimated from the duration (live online classes); teaching language not stated."
+  - id: "em_odin_fullstack_js"
+    title: {en: "Full Stack JavaScript path (The Odin Project)", hi: "फ़ुल स्टैक जावास्क्रिप्ट पाथ (The Odin Project)"}
+    provider: "The Odin Project"
+    url: "https://www.theodinproject.com/paths/full-stack-javascript"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 800
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "No certificate (free video course)", hi: "कोई सर्टिफ़िकेट नहीं (मुफ़्त वीडियो कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["html_css", "javascript_basics", "react_basics", "git_basics"]
+    skill_depth: {html_css: "advanced", javascript_basics: "advanced", react_basics: "intermediate", git_basics: "intermediate"}
+    fields: ["web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.theodinproject.com"
+    source_url: "https://www.theodinproject.com/paths/full-stack-javascript"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'Full Stack JavaScript | The Odin Project' - free, project-based. ~800 h is our estimate for the full path (foundations + JS path)."
+  - id: "em_fullstackopen"
+    title: {en: "Full Stack Open (University of Helsinki)", hi: "फ़ुल स्टैक ओपन (हेलसिंकी यूनिवर्सिटी)"}
+    provider: "University of Helsinki"
+    url: "https://fullstackopen.com/en/"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 200
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Free University of Helsinki certificate (and optional ECTS credits)", hi: "हेलसिंकी यूनिवर्सिटी का मुफ़्त सर्टिफ़िकेट (वैकल्पिक ECTS क्रेडिट)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["react_basics", "javascript_basics", "git_basics", "sql_basics"]
+    skill_depth: {react_basics: "advanced", javascript_basics: "advanced", git_basics: "intermediate", sql_basics: "basic"}
+    fields: ["web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 3
+    source: "apify:fullstackopen.com"
+    source_url: "https://fullstackopen.com/en/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'Open online course on JavaScript based modern web development by University of Helsinki and Houston Inc.' ~200 h estimated for the core parts."
+  - id: "em_fcc_backend_apis"
+    title: {en: "Back End Development and APIs certification (freeCodeCamp)", hi: "बैक एंड डेवलपमेंट और API सर्टिफ़िकेशन (freeCodeCamp)"}
+    provider: "freeCodeCamp"
+    url: "https://www.freecodecamp.org/learn/back-end-development-and-apis/"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 300
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Free freeCodeCamp certification (after 5 projects)", hi: "freeCodeCamp का मुफ़्त सर्टिफ़िकेशन (5 प्रोजेक्ट के बाद)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["javascript_basics"]
+    skill_depth: {javascript_basics: "intermediate"}
+    fields: ["web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.freecodecamp.org"
+    source_url: "https://www.freecodecamp.org/learn/back-end-development-and-apis/"
+    verified: false
+    verified_at: null
+    notes: "UNVERIFIED content: the URL loads (HTTP 200) but the JavaScript page rendered empty for our fetcher; 300 h is freeCodeCamp's usual certification size. Node.js/Express/MongoDB."
+  - id: "em_codewithharry_sigma_webdev"
+    title: {en: "Sigma Web Development Course - in Hindi (CodeWithHarry)", hi: "सिग्मा वेब डेवलपमेंट कोर्स - हिंदी में (CodeWithHarry)"}
+    provider: "CodeWithHarry (YouTube)"
+    url: "https://www.youtube.com/playlist?list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 50
+    languages: ["hi"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "No certificate (free video course)", hi: "कोई सर्टिफ़िकेट नहीं (मुफ़्त वीडियो कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["html_css", "javascript_basics", "react_basics", "git_basics"]
+    skill_depth: {html_css: "intermediate", javascript_basics: "intermediate", react_basics: "basic", git_basics: "basic"}
+    fields: ["web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.youtube.com"
+    source_url: "https://www.youtube.com/playlist?list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Playlist page read ('Sigma Web Development Course - Web Development Tutorials in Hindi'). ~50 h estimated. Free; no certificate."
+  - id: "em_coursera_meta_android_pc"
+    title: {en: "Meta Android Developer Professional Certificate", hi: "Meta एंड्रॉइड डेवलपर प्रोफ़ेशनल सर्टिफ़िकेट"}
+    provider: "Meta (via Coursera)"
+    url: "https://www.coursera.org/professional-certificates/meta-android-developer"
+    cost_inr: 32800
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [6, 10]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 280
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Meta professional certificate (Coursera)", hi: "Meta प्रोफ़ेशनल सर्टिफ़िकेट (Coursera)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["android_app_dev", "git_basics", "problem_solving"]
+    skill_depth: {android_app_dev: "advanced", git_basics: "basic", problem_solving: "basic"}
+    fields: ["web_app_dev"]
+    free_alternative_id: "em_android_basics_compose"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/professional-certificates/meta-android-developer"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed; schema.org duration 8 months (Kotlin, Android Studio, Jetpack Compose). Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 8 month(s) = Coursera's own duration estimate; range 6–10 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_coursera_meta_react_native"
+    title: {en: "Meta React Native Specialization", hi: "Meta रिएक्ट नेटिव स्पेशलाइज़ेशन"}
+    provider: "Meta (via Coursera)"
+    url: "https://www.coursera.org/specializations/meta-react-native"
+    cost_inr: 32800
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [5, 10]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 250
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Meta specialization certificate (Coursera)", hi: "Meta स्पेशलाइज़ेशन सर्टिफ़िकेट (Coursera)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["android_app_dev", "react_basics", "javascript_basics"]
+    skill_depth: {android_app_dev: "intermediate", react_basics: "intermediate", javascript_basics: "intermediate"}
+    fields: ["web_app_dev"]
+    free_alternative_id: "em_flutter_first_app_codelab"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 3
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/specializations/meta-react-native"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title 'Meta React Native'; schema.org duration 8 months. Cross-platform (Android + iOS) apps with React Native. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 8 month(s) = Coursera's own duration estimate; range 5–10 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_android_basics_compose"
+    title: {en: "Android Basics with Compose (Google)", hi: "कंपोज़ के साथ एंड्रॉइड बेसिक्स (Google)"}
+    provider: "Android Developers (Google)"
+    url: "https://developer.android.com/courses/android-basics-compose/course"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 60
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Google Developer Profile badges (free)", hi: "Google डेवलपर प्रोफ़ाइल बैज (मुफ़्त)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["android_app_dev"]
+    skill_depth: {android_app_dev: "intermediate"}
+    fields: ["web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:developer.android.com"
+    source_url: "https://developer.android.com/courses/android-basics-compose/course"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'Learn the basics of building Android apps with Jetpack Compose'. ~60 h estimated; no programming experience needed."
+  - id: "em_flutter_first_app_codelab"
+    title: {en: "Your first Flutter app (Google Codelab)", hi: "आपका पहला Flutter ऐप (Google कोडलैब)"}
+    provider: "Google Codelabs"
+    url: "https://codelabs.developers.google.com/codelabs/flutter-codelab-first"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 2
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "No certificate (free video course)", hi: "कोई सर्टिफ़िकेट नहीं (मुफ़्त वीडियो कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["android_app_dev"]
+    skill_depth: {android_app_dev: "basic"}
+    fields: ["web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:codelabs.developers.google.com"
+    source_url: "https://codelabs.developers.google.com/codelabs/flutter-codelab-first"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'build a Flutter app that generates random, cool-sounding names'. ~2 h estimated."
+  - id: "em_coursera_google_ux_pc"
+    title: {en: "Google UX Design Professional Certificate", hi: "Google UX डिज़ाइन प्रोफ़ेशनल सर्टिफ़िकेट"}
+    provider: "Google (via Coursera)"
+    url: "https://www.coursera.org/professional-certificates/google-ux-design"
+    cost_inr: 24600
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [3, 7]
+    free_trial_days: 7
+    financial_aid: true
+    total_hours: 200
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Google Career Certificate (Coursera) with a 3-project portfolio", hi: "Google करियर सर्टिफ़िकेट (Coursera), 3 प्रोजेक्ट के पोर्टफ़ोलियो के साथ"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ui_ux_design", "graphic_design"]
+    skill_depth: {ui_ux_design: "advanced", graphic_design: "basic"}
+    fields: ["design_video", "web_app_dev"]
+    free_alternative_id: "skl_coursera_google_ux_foundations"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/professional-certificates/google-ux-design"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed; schema.org duration 6 months. Figma and Adobe XD. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 6 month(s) = Coursera's own duration estimate; range 3–7 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_coursera_calarts_uiux_spec"
+    title: {en: "UI / UX Design Specialization (CalArts)", hi: "UI / UX डिज़ाइन स्पेशलाइज़ेशन (CalArts)"}
+    provider: "California Institute of the Arts (via Coursera)"
+    url: "https://www.coursera.org/specializations/ui-ux-design"
+    cost_inr: 8200
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [2, 4]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 80
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Coursera specialization certificate from CalArts", hi: "CalArts का Coursera स्पेशलाइज़ेशन सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["ui_ux_design", "graphic_design"]
+    skill_depth: {ui_ux_design: "intermediate", graphic_design: "intermediate"}
+    fields: ["design_video", "web_app_dev"]
+    free_alternative_id: "skl_alison_complete_guide_ux_design"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/specializations/ui-ux-design"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed; schema.org duration 2 months. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 2 month(s) = Coursera's own duration estimate; range 2–4 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_ixdf_membership"
+    title: {en: "Interaction Design Foundation (IxDF) membership - UX/UI courses and certificates", hi: "इंटरैक्शन डिज़ाइन फ़ाउंडेशन (IxDF) मेंबरशिप - UX/UI कोर्स और सर्टिफ़िकेट"}
+    provider: "Interaction Design Foundation"
+    url: "https://www.interaction-design.org/join"
+    cost_inr: 22200
+    cost_note: {en: "Professional plan $22/month billed yearly (≈₹22,200 a year at ₹84 per $); a cheaper student plan ($15/month, yearly) exists; 14-day money-back", hi: "प्रोफ़ेशनल प्लान $22/महीना, साल भर का एक साथ (≈₹22,200 सालाना, ₹84 प्रति $); सस्ता स्टूडेंट प्लान ($15/महीना) भी; 14 दिन मनी-बैक"}
+    cost_type: "per_year"
+    cost_estimate: true
+    yearly_inr: 22200
+    years: 1
+    total_hours: 100
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "IxDF course certificates (industry-recognised)", hi: "IxDF कोर्स सर्टिफ़िकेट (इंडस्ट्री में मान्य)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ui_ux_design"]
+    skill_depth: {ui_ux_design: "advanced"}
+    fields: ["design_video", "web_app_dev"]
+    free_alternative_id: "skl_coursera_google_ux_foundations"
+    why_paid: {en: "Deep, research-based UX library with certificates; useful once you have the basics.", hi: "रिसर्च पर आधारित गहरी UX लाइब्रेरी और सर्टिफ़िकेट; बेसिक सीखने के बाद काम की।"}
+    level: 2
+    source: "apify:www.interaction-design.org"
+    source_url: "https://www.interaction-design.org/join"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Pricing page read: Student $15/month billed annually, Professional $22/month billed annually (shown discounted to $16.50 with '3 months free' - we used the list $22), Design League $99/month; unlimited access to 42 courses, 924 hours of material. ~100 h = a typical 3-4 course track."
+  - id: "em_nptel_design_thinking_hci"
+    title: {en: "Augmenting Design Thinking with Human-Computer Interaction (NPTEL, IIT Roorkee)", hi: "ह्यूमन-कंप्यूटर इंटरैक्शन के साथ डिज़ाइन थिंकिंग (NPTEL, IIT रुड़की)"}
+    provider: "NPTEL (IIT Roorkee)"
+    url: "https://nptel.ac.in/courses/107107580"
+    cost_inr: 0
+    cost_note: {en: "Free to learn; optional proctored exam (about ₹1,000) for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए वैकल्पिक परीक्षा (लगभग ₹1,000)"}
+    total_hours: 40
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["ui_ux_design"]
+    skill_depth: {ui_ux_design: "intermediate"}
+    fields: ["design_video", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:nptel.ac.in"
+    source_url: "https://nptel.ac.in/courses/107107580"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'NOC: Augmenting Design Thinking with Human-Computer Interaction, IIT Roorkee', Prof. Sonal Atreya. ~40 h estimated."
+  - id: "em_nptel_design_thinking_primer"
+    title: {en: "Design Thinking - A Primer (NPTEL, IIT Madras)", hi: "डिज़ाइन थिंकिंग - एक परिचय (NPTEL, IIT मद्रास)"}
+    provider: "NPTEL (IIT Madras)"
+    url: "https://nptel.ac.in/courses/110106124"
+    cost_inr: 0
+    cost_note: {en: "Free to learn; optional proctored exam (about ₹1,000) for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए वैकल्पिक परीक्षा (लगभग ₹1,000)"}
+    total_hours: 25
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["ui_ux_design"]
+    skill_depth: {ui_ux_design: "basic"}
+    fields: ["design_video", "web_app_dev"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:nptel.ac.in"
+    source_url: "https://nptel.ac.in/courses/110106124"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'NOC: Design Thinking - A Primer, IIT Madras'. ~25 h estimated."
+  - id: "em_coursera_meta_marketing_analytics_pc"
+    title: {en: "Meta Marketing Analytics Professional Certificate", hi: "Meta मार्केटिंग एनालिटिक्स प्रोफ़ेशनल सर्टिफ़िकेट"}
+    provider: "Meta (via Coursera)"
+    url: "https://www.coursera.org/professional-certificates/facebook-marketing-analytics"
+    cost_inr: 28700
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [5, 9]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 200
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Meta professional certificate (Coursera)", hi: "Meta प्रोफ़ेशनल सर्टिफ़िकेट (Coursera)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["digital_marketing_basics", "paid_ads", "data_analysis"]
+    skill_depth: {digital_marketing_basics: "intermediate", paid_ads: "intermediate", data_analysis: "basic"}
+    fields: ["digital_marketing", "data_analytics"]
+    free_alternative_id: "google_dg_fundamentals"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 3
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/professional-certificates/facebook-marketing-analytics"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed; schema.org duration 7 months. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 7 month(s) = Coursera's own duration estimate; range 5–9 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_meta_dma_exam"
+    title: {en: "Meta Certified Digital Marketing Associate exam (100-101)", hi: "Meta सर्टिफ़ाइड डिजिटल मार्केटिंग एसोसिएट परीक्षा (100-101)"}
+    provider: "Meta (Pearson VUE)"
+    url: "https://www.facebook.com/business/learn/certification/exams/100-101-exam"
+    cost_inr: 8300
+    cost_note: {en: "Exam fee per attempt: $99 (≈₹8,300 at ₹84 per $) plus taxes; the official training to prepare is free", hi: "हर प्रयास की परीक्षा फ़ीस: $99 (≈₹8,300, ₹84 प्रति $ पर) + टैक्स; तैयारी की आधिकारिक ट्रेनिंग मुफ़्त"}
+    cost_type: "per_exam"
+    cost_estimate: true
+    total_hours: 20
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Meta Certified Digital Marketing Associate", hi: "Meta सर्टिफ़ाइड डिजिटल मार्केटिंग एसोसिएट"}
+    recognition: "industry"
+    prerequisites: ["meta_blueprint"]
+    skills: ["paid_ads", "social_media_marketing", "digital_marketing_basics"]
+    skill_depth: {paid_ads: "intermediate", social_media_marketing: "intermediate", digital_marketing_basics: "intermediate"}
+    fields: ["digital_marketing"]
+    free_alternative_id: "meta_blueprint"
+    why_paid: {en: "Official Meta ads certificate that agencies look for; prepare free on Meta Blueprint.", hi: "एजेंसियाँ जिसे देखती हैं वह Meta का आधिकारिक विज्ञापन सर्टिफ़िकेट; तैयारी Meta Blueprint पर मुफ़्त।"}
+    level: 2
+    source: "apify:www.facebook.com"
+    source_url: "https://www.facebook.com/business/learn/certification/exams/100-101-exam"
+    verified: false
+    verified_at: null
+    notes: "UNVERIFIED: the Facebook page showed only a generic login wall to our fetcher. From the official page snippet: 60 questions, 90 minutes, pass 700/1000. Fee $99 is from search snippets; free prep on Meta Blueprint. Check before paying."
+  - id: "em_nielit_digital_marketing"
+    title: {en: "Digital Marketing - online (NIELIT Gorakhpur)", hi: "डिजिटल मार्केटिंग - ऑनलाइन (NIELIT गोरखपुर)"}
+    provider: "NIELIT Gorakhpur"
+    url: "https://www.nielit.in/hi/node/16224#digital_marketing"
+    cost_inr: 1800
+    cost_note: {en: "₹1,800 course fee (4 weeks, online)", hi: "₹1,800 कोर्स फ़ीस (4 हफ़्ते, ऑनलाइन)"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 40
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NIELIT (Govt. of India, MeitY) course certificate", hi: "NIELIT (भारत सरकार, MeitY) कोर्स सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["digital_marketing_basics", "seo_basics", "social_media_marketing"]
+    skill_depth: {digital_marketing_basics: "intermediate", seo_basics: "basic", social_media_marketing: "basic"}
+    fields: ["digital_marketing"]
+    free_alternative_id: "google_dg_fundamentals"
+    why_paid: {en: "Live classes with a Government of India (NIELIT) certificate for a small fee.", hi: "कम फ़ीस में भारत सरकार (NIELIT) सर्टिफ़िकेट के साथ लाइव क्लास।"}
+    level: 2
+    source: "apify:www.nielit.in"
+    source_url: "https://www.nielit.in/hi/node/16224"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: NIELIT Gorakhpur online course table (2026 batches), fee for Indian residents, non-refundable; register at regn.nielitvte.edu.in. Hours estimated from the duration (live online classes); teaching language not stated."
+  - id: "em_coursera_illinois_digital_marketing"
+    title: {en: "Digital Marketing Specialization (University of Illinois)", hi: "डिजिटल मार्केटिंग स्पेशलाइज़ेशन (इलिनॉय यूनिवर्सिटी)"}
+    provider: "University of Illinois Urbana-Champaign (via Coursera)"
+    url: "https://www.coursera.org/specializations/digital-marketing"
+    cost_inr: 12300
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [3, 6]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 120
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Coursera specialization certificate from the University of Illinois", hi: "इलिनॉय यूनिवर्सिटी का Coursera स्पेशलाइज़ेशन सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["digital_marketing_basics", "seo_basics", "social_media_marketing", "content_writing"]
+    skill_depth: {digital_marketing_basics: "advanced", seo_basics: "basic", social_media_marketing: "basic", content_writing: "basic"}
+    fields: ["digital_marketing"]
+    free_alternative_id: "google_dg_fundamentals"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/specializations/digital-marketing"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed (provider University of Illinois Urbana-Champaign); schema.org duration 3 months. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 3 month(s) = Coursera's own duration estimate; range 3–6 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_coursera_northwestern_smm"
+    title: {en: "Social Media Marketing Specialization (Northwestern University)", hi: "सोशल मीडिया मार्केटिंग स्पेशलाइज़ेशन (नॉर्थवेस्टर्न यूनिवर्सिटी)"}
+    provider: "Northwestern University (via Coursera)"
+    url: "https://www.coursera.org/specializations/social-media-marketing"
+    cost_inr: 4100
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [1, 4]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 40
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Coursera specialization certificate from Northwestern University", hi: "नॉर्थवेस्टर्न यूनिवर्सिटी का Coursera स्पेशलाइज़ेशन सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["social_media_marketing", "content_writing"]
+    skill_depth: {social_media_marketing: "intermediate", content_writing: "basic"}
+    fields: ["digital_marketing"]
+    free_alternative_id: "hubspot_social_media"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/specializations/social-media-marketing"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'Manage Your Social Strategies ... in five courses'; schema.org duration 1 month (~40 h estimate; many learners take longer). Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 1 month(s) = Coursera's own duration estimate; range 1–4 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_google_analytics_certification"
+    title: {en: "Google Analytics Certification (Google Skillshop)", hi: "Google एनालिटिक्स सर्टिफ़िकेशन (Google स्किलशॉप)"}
+    provider: "Google Skillshop"
+    url: "https://skillshop.docebosaas.com/learn/courses/14810/google-analytics-certification"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 6
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Free Google Analytics certification (valid 1 year)", hi: "मुफ़्त Google एनालिटिक्स सर्टिफ़िकेशन (1 साल वैध)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["digital_marketing_basics", "data_analysis"]
+    skill_depth: {digital_marketing_basics: "intermediate", data_analysis: "basic"}
+    fields: ["digital_marketing"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:skillshop.docebosaas.com"
+    source_url: "https://skillshop.docebosaas.com/learn/courses/14810/google-analytics-certification"
+    verified: false
+    verified_at: null
+    notes: "UNVERIFIED content: the Skillshop URL loads (HTTP 200) but showed only 'Loading' (JavaScript app). Title from search results; ~6 h estimated (prep + 50-question exam)."
+  - id: "em_amazon_ads_academy"
+    title: {en: "Amazon Ads Academy - Introduction to Amazon Ads certification", hi: "Amazon Ads एकेडमी - Amazon Ads परिचय सर्टिफ़िकेशन"}
+    provider: "Amazon Ads"
+    url: "https://advertising.amazon.com/academy"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 6
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Free Amazon Ads certification", hi: "मुफ़्त Amazon Ads सर्टिफ़िकेशन"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["paid_ads", "ecommerce_catalog"]
+    skill_depth: {paid_ads: "intermediate", ecommerce_catalog: "basic"}
+    fields: ["digital_marketing", "sales_retail_ecommerce"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:advertising.amazon.com"
+    source_url: "https://advertising.amazon.com/academy"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'Amazon Ads Academy - Explore training courses, certifications, and more' (free). ~6 h estimated."
+  - id: "em_sidh_kirana_digital_marketing_hi"
+    title: {en: "डिजिटल मार्केटिंग (बेसिक) : किराना उद्यमी", hi: "डिजिटल मार्केटिंग (बेसिक) : किराना उद्यमी"}
+    provider: "Skill India Digital Hub"
+    url: "https://www.skillindiadigital.gov.in/courses/detail/8974d87a-9049-40a8-80a8-61456f3fcfaa"
+    cost_inr: null
+    cost_note: null
+    total_hours: null
+    languages: null
+    device: null
+    mode: "online"
+    credential: {en: "Skill India Digital Hub certificate", hi: "स्किल इंडिया डिजिटल हब सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["digital_marketing_basics", "social_media_marketing"]
+    skill_depth: {digital_marketing_basics: "basic", social_media_marketing: "basic"}
+    fields: ["digital_marketing", "sales_retail_ecommerce"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.skillindiadigital.gov.in"
+    source_url: "https://www.skillindiadigital.gov.in/courses/detail/8974d87a-9049-40a8-80a8-61456f3fcfaa"
+    verified: false
+    verified_at: null
+    notes: "From search snippet only; not page-verified (SIDH pages are JavaScript and come back empty). Hindi course for kirana shop owners on local online visibility. Cost/hours/language/device unknown -> null."
+  - id: "em_shopify_academy"
+    title: {en: "Shopify Academy - free e-commerce courses", hi: "शॉपिफ़ाई एकेडमी - मुफ़्त ई-कॉमर्स कोर्स"}
+    provider: "Shopify"
+    url: "https://www.shopify.com/academy"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Shopify Academy credentials (some free)", hi: "शॉपिफ़ाई एकेडमी क्रेडेंशियल (कुछ मुफ़्त)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ecommerce_catalog", "digital_marketing_basics", "entrepreneurship_basics"]
+    skill_depth: {ecommerce_catalog: "intermediate", digital_marketing_basics: "basic", entrepreneurship_basics: "basic"}
+    fields: ["sales_retail_ecommerce", "digital_marketing"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:www.shopify.com"
+    source_url: "https://www.shopify.com/academy"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'Build your skills with free education. Stand out by earning credentials.' Some skill-verification badges may be paid. ~5 h estimated for a starter track."
+  - id: "em_gem_seller_lms"
+    title: {en: "GeM Seller Journey courses (Government e-Marketplace LMS)", hi: "GeM सेलर जर्नी कोर्स (गवर्नमेंट ई-मार्केटप्लेस LMS)"}
+    provider: "Government e-Marketplace (GeM)"
+    url: "https://elearning.gem.gov.in/"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 6
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "GeM e-learning completion (free)", hi: "GeM ई-लर्निंग पूरा करना (मुफ़्त)"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["ecommerce_catalog", "entrepreneurship_basics"]
+    skill_depth: {ecommerce_catalog: "intermediate", entrepreneurship_basics: "basic"}
+    fields: ["sales_retail_ecommerce"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:elearning.gem.gov.in"
+    source_url: "https://elearning.gem.gov.in/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: GeM Interactive LMS with 'Seller Journey - 6 Courses' (registration, catalogue, bidding, orders); free for GeM buyers/sellers. ~6 h estimated; regional language support not confirmed on the page."
+  - id: "em_ondc_academy"
+    title: {en: "ONDC Academy - selling on the Open Network for Digital Commerce", hi: "ONDC एकेडमी - ओपन नेटवर्क फ़ॉर डिजिटल कॉमर्स पर बेचना"}
+    provider: "ONDC"
+    url: "https://resources.ondc.org/ondc-academy"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 4
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "No formal certificate (learning resources)", hi: "कोई औपचारिक सर्टिफ़िकेट नहीं (सीखने की सामग्री)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["ecommerce_catalog"]
+    skill_depth: {ecommerce_catalog: "basic"}
+    fields: ["sales_retail_ecommerce"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:resources.ondc.org"
+    source_url: "https://resources.ondc.org/ondc-academy"
+    verified: false
+    verified_at: null
+    notes: "UNVERIFIED: the page fetch failed. From search snippet: ONDC Academy resources on best practices for network participants/sellers. ~4 h estimated."
+  - id: "em_coursera_bms_spec"
+    title: {en: "Algorithms for Battery Management Systems Specialization (University of Colorado)", hi: "बैटरी मैनेजमेंट सिस्टम के एल्गोरिदम स्पेशलाइज़ेशन (कोलोराडो यूनिवर्सिटी)"}
+    provider: "University of Colorado Boulder (via Coursera)"
+    url: "https://www.coursera.org/specializations/algorithms-for-battery-management-systems"
+    cost_inr: 12300
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [3, 5]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 120
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Coursera specialization certificate from CU Boulder", hi: "CU बोल्डर का Coursera स्पेशलाइज़ेशन सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["ev_basics"]
+    skill_depth: {ev_basics: "advanced"}
+    fields: ["automotive", "electrical_electronics"]
+    free_alternative_id: "em_asdc_battery_bms"
+    why_paid: {en: "University-level battery engineering with graded assignments, for EV battery design/testing jobs.", hi: "EV बैटरी डिज़ाइन/टेस्टिंग नौकरियों के लिए यूनिवर्सिटी-स्तर की बैटरी इंजीनियरिंग, ग्रेडेड असाइनमेंट के साथ।"}
+    level: 3
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/specializations/algorithms-for-battery-management-systems"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed; schema.org duration 3 months. Engineering level (lithium-ion cell models, state of charge/health) - for diploma/engineering learners. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 3 month(s) = Coursera's own duration estimate; range 3–5 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_nptel_ev_dynamics_drives"
+    title: {en: "EV - Vehicle Dynamics and Electric Motor Drives (NPTEL, IIT Delhi)", hi: "EV - व्हीकल डायनेमिक्स और इलेक्ट्रिक मोटर ड्राइव (NPTEL, IIT दिल्ली)"}
+    provider: "NPTEL (IIT Delhi)"
+    url: "https://nptel.ac.in/courses/108102121"
+    cost_inr: 0
+    cost_note: {en: "Free to learn; optional proctored exam (about ₹1,000) for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए वैकल्पिक परीक्षा (लगभग ₹1,000)"}
+    total_hours: 40
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["ev_basics", "auto_electrical"]
+    skill_depth: {ev_basics: "intermediate", auto_electrical: "basic"}
+    fields: ["automotive", "electrical_electronics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 3
+    source: "apify:nptel.ac.in"
+    source_url: "https://nptel.ac.in/courses/108102121"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'NOC: EV - Vehicle Dynamics and Electric Motor Drives, IIT Delhi'. ~40 h estimated."
+  - id: "em_asdc_e2w_diagnosis"
+    title: {en: "Electric 2-Wheeler (E-Scooter/E-Bike) Diagnosis and Service Certification (ASDC)", hi: "इलेक्ट्रिक टू-व्हीलर (ई-स्कूटर/ई-बाइक) डायग्नोसिस और सर्विस सर्टिफ़िकेशन (ASDC)"}
+    provider: "Automotive Skills Development Council (ASDC) with DIYguru"
+    url: "https://courses.asdc.org.in/public/course/electric-2-wheeler-diagnosis-and-service-certification"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 3
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "ASDC e-learning certificate (free)", hi: "ASDC ई-लर्निंग सर्टिफ़िकेट (मुफ़्त)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ev_basics", "two_wheeler_service", "auto_electrical"]
+    skill_depth: {ev_basics: "basic", two_wheeler_service: "basic", auto_electrical: "basic"}
+    fields: ["automotive", "electrical_electronics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:courses.asdc.org.in"
+    source_url: "https://courses.asdc.org.in/public/course/electric-2-wheeler-diagnosis-and-service-certification"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: free, English, 5 modules, 'time required 2.27 hours', video + quiz (80% to pass) + certificate. Motor, controller, battery, DC-DC, charger, wiring faults and servicing."
+  - id: "em_asdc_battery_bms"
+    title: {en: "Battery and Battery Management Systems (BMS) Course (ASDC)", hi: "बैटरी और बैटरी मैनेजमेंट सिस्टम (BMS) कोर्स (ASDC)"}
+    provider: "Automotive Skills Development Council (ASDC) with DIYguru"
+    url: "https://courses.asdc.org.in/public/course/battery-and-battery-management-systems-bms-course"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 4
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "ASDC e-learning certificate (free)", hi: "ASDC ई-लर्निंग सर्टिफ़िकेट (मुफ़्त)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ev_basics"]
+    skill_depth: {ev_basics: "basic"}
+    fields: ["automotive", "electrical_electronics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:courses.asdc.org.in"
+    source_url: "https://courses.asdc.org.in/public/course/battery-and-battery-management-systems-bms-course"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: free, English, 2 modules, 215 minutes, certificate after quiz. Lithium-ion chemistry, BMS architecture, thermal management, cell balancing."
+  - id: "em_asdc_basics_ev_hindi"
+    title: {en: "Basics of Electric Vehicle - Hindi (ASDC)", hi: "इलेक्ट्रिक व्हीकल की बेसिक्स - हिंदी (ASDC)"}
+    provider: "Automotive Skills Development Council (ASDC)"
+    url: "https://courses.asdc.org.in/public/course/basics-of-electric-vehicle-hindi"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 1
+    languages: ["hi"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "ASDC e-learning certificate (free)", hi: "ASDC ई-लर्निंग सर्टिफ़िकेट (मुफ़्त)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ev_basics"]
+    skill_depth: {ev_basics: "basic"}
+    fields: ["automotive", "electrical_electronics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:courses.asdc.org.in"
+    source_url: "https://courses.asdc.org.in/public/course/basics-of-electric-vehicle-hindi"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: free, language Hindi, 1 module, 1 hour, certificate after quiz. EV vs diesel, drivetrain, components, instrument cluster."
+  - id: "em_asdc_basics_ev_english"
+    title: {en: "Basics of Electric Vehicle - English (ASDC)", hi: "इलेक्ट्रिक व्हीकल की बेसिक्स - अंग्रेज़ी (ASDC)"}
+    provider: "Automotive Skills Development Council (ASDC)"
+    url: "https://courses.asdc.org.in/public/course/basics-of-electric-vehicle-english"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 1
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "ASDC e-learning certificate (free)", hi: "ASDC ई-लर्निंग सर्टिफ़िकेट (मुफ़्त)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["ev_basics"]
+    skill_depth: {ev_basics: "basic"}
+    fields: ["automotive", "electrical_electronics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:courses.asdc.org.in"
+    source_url: "https://courses.asdc.org.in/public/course/basics-of-electric-vehicle-english"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: free, language English, 1 module, 1 hour, certificate after quiz (80%). Same content as the Hindi version."
+  - id: "em_coursera_ev_mobility"
+    title: {en: "Electric Vehicles and Mobility (École des Ponts)", hi: "इलेक्ट्रिक व्हीकल और मोबिलिटी (École des Ponts)"}
+    provider: "École des Ponts ParisTech (via Coursera)"
+    url: "https://www.coursera.org/learn/electric-vehicles-mobility"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit on Coursera; the certificate needs payment (price varies by region) or financial aid", hi: "Coursera पर मुफ़्त एनरोल/ऑडिट; सर्टिफ़िकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से) या फ़ाइनेंशियल एड"}
+    total_hours: 15
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफ़िकेट (पेड)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["ev_basics"]
+    skill_depth: {ev_basics: "basic"}
+    fields: ["automotive", "electrical_electronics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/electric-vehicles-mobility"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed. ~15 h estimated; free to audit."
+  - id: "em_nptel_solar_pv_fundamentals"
+    title: {en: "Solar Photovoltaics: Fundamentals, Technology and Applications (NPTEL, IIT Roorkee)", hi: "सोलर फ़ोटोवोल्टिक: बुनियाद, तकनीक और उपयोग (NPTEL, IIT रुड़की)"}
+    provider: "NPTEL (IIT Roorkee)"
+    url: "https://nptel.ac.in/courses/115107116"
+    cost_inr: 0
+    cost_note: {en: "Free to learn; optional proctored exam (about ₹1,000) for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए वैकल्पिक परीक्षा (लगभग ₹1,000)"}
+    total_hours: 40
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["solar_installation"]
+    skill_depth: {solar_installation: "basic"}
+    fields: ["electrical_electronics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 3
+    source: "apify:nptel.ac.in"
+    source_url: "https://nptel.ac.in/courses/115107116"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'NOC: Solar Photovoltaics Fundamentals, Technology and Applications, IIT Roorkee'. Theory course (cells, modules, applications). ~40 h estimated."
+  - id: "em_nptel_design_pv_systems"
+    title: {en: "Design of Photovoltaic Systems (NPTEL, IISc Bangalore)", hi: "फ़ोटोवोल्टिक सिस्टम का डिज़ाइन (NPTEL, IISc बैंगलोर)"}
+    provider: "NPTEL (IISc Bangalore)"
+    url: "https://nptel.ac.in/courses/117108141"
+    cost_inr: 0
+    cost_note: {en: "Free to learn; optional proctored exam (about ₹1,000) for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए वैकल्पिक परीक्षा (लगभग ₹1,000)"}
+    total_hours: 40
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["solar_installation"]
+    skill_depth: {solar_installation: "intermediate"}
+    fields: ["electrical_electronics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 3
+    source: "apify:nptel.ac.in"
+    source_url: "https://nptel.ac.in/courses/117108141"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'NOC: Design of Photovoltaic Systems, IISc Bangalore', Prof. L. Umanand. ~40 h estimated."
+  - id: "em_coursera_photovoltaic_solar_energy"
+    title: {en: "Photovoltaic Solar Energy (Coursera)", hi: "फ़ोटोवोल्टिक सौर ऊर्जा (Coursera)"}
+    provider: "Institut Polytechnique de Paris (via Coursera)"
+    url: "https://www.coursera.org/learn/photovoltaic-solar-energy"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit on Coursera; the certificate needs payment (price varies by region) or financial aid", hi: "Coursera पर मुफ़्त एनरोल/ऑडिट; सर्टिफ़िकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से) या फ़ाइनेंशियल एड"}
+    total_hours: 20
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफ़िकेट (पेड)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["solar_installation"]
+    skill_depth: {solar_installation: "basic"}
+    fields: ["electrical_electronics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/photovoltaic-solar-energy"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed ('Photovoltaic solar energy | Coursera'). Provider name from our records, not re-read. ~20 h estimated."
+  - id: "em_coursera_renewable_energy_fundamentals"
+    title: {en: "Renewable Energy Technology Fundamentals (Coursera)", hi: "नवीकरणीय ऊर्जा तकनीक की बुनियाद (Coursera)"}
+    provider: "University of Colorado Boulder (via Coursera)"
+    url: "https://www.coursera.org/learn/renewable-energy-technology-fundamentals"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit on Coursera; the certificate needs payment (price varies by region) or financial aid", hi: "Coursera पर मुफ़्त एनरोल/ऑडिट; सर्टिफ़िकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से) या फ़ाइनेंशियल एड"}
+    total_hours: 15
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफ़िकेट (पेड)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["solar_installation"]
+    skill_depth: {solar_installation: "basic"}
+    fields: ["electrical_electronics"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/renewable-energy-technology-fundamentals"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed. Provider from our records (not re-read). ~15 h estimated."
+  - id: "em_nielit_drone_technology"
+    title: {en: "Drone Technology - online (NIELIT Gorakhpur)", hi: "ड्रोन टेक्नोलॉजी - ऑनलाइन (NIELIT गोरखपुर)"}
+    provider: "NIELIT Gorakhpur"
+    url: "https://www.nielit.in/hi/node/16224#drone_technology"
+    cost_inr: 1800
+    cost_note: {en: "₹1,800 course fee (2 weeks, online)", hi: "₹1,800 कोर्स फ़ीस (2 हफ़्ते, ऑनलाइन)"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 20
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NIELIT (Govt. of India, MeitY) course certificate", hi: "NIELIT (भारत सरकार, MeitY) कोर्स सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["drone_pilot"]
+    skill_depth: {drone_pilot: "basic"}
+    fields: ["agriculture_allied"]
+    free_alternative_id: null
+    why_paid: {en: "Low-cost government introduction to drones before paying for a DGCA pilot course.", hi: "DGCA पायलट कोर्स पर पैसे लगाने से पहले कम फ़ीस में सरकारी ड्रोन परिचय।"}
+    level: 1
+    source: "apify:www.nielit.in"
+    source_url: "https://www.nielit.in/hi/node/16224"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: NIELIT Gorakhpur online course table (2026 batches), fee for Indian residents, non-refundable; register at regn.nielitvte.edu.in. Hours estimated from the duration (live online classes); teaching language not stated. Theory/awareness course - it is NOT the DGCA Remote Pilot Certificate (that needs a DGCA-approved RPTO)."
+  - id: "em_droneacharya_rpc"
+    title: {en: "DGCA Drone Pilot Training - Remote Pilot Certificate (DroneAcharya RPTO)", hi: "DGCA ड्रोन पायलट ट्रेनिंग - रिमोट पायलट सर्टिफ़िकेट (DroneAcharya RPTO)"}
+    provider: "DroneAcharya Aerial Innovations (DGCA-approved RPTO)"
+    url: "https://droneacharya.com/drone-pilot-training/"
+    cost_inr: null
+    cost_note: {en: "Fee not published on the page - ask the centre (DGCA RPC courses usually cost tens of thousands of rupees)", hi: "फ़ीस पेज पर नहीं दी - सेंटर से पूछें (DGCA RPC कोर्स आम तौर पर हज़ारों रुपये के होते हैं)"}
+    total_hours: 40
+    languages: ["en", "hi"]
+    device: "phone"
+    mode: "in_person"
+    schedule_hours_per_week: 40
+    credential: {en: "DGCA Remote Pilot Certificate (RPC), valid 10 years", hi: "DGCA रिमोट पायलट सर्टिफ़िकेट (RPC), 10 साल वैध"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["drone_pilot"]
+    skill_depth: {drone_pilot: "intermediate"}
+    fields: ["agriculture_allied"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:droneacharya.com"
+    source_url: "https://droneacharya.com/drone-pilot-training/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 5-day course (theory, simulator, practical flying), small and medium class, 10th pass, age 18-65, centres in Pune, IIT Ropar, Jaipur, Noida, Coimbatore. Fee not on the page -> null. Languages assumed English/Hindi (not stated). The page's '100% job assistance' is support, not a placement guarantee."
+  - id: "em_hssc_medical_records_assistant"
+    title: {en: "Medical Records Assistant - e-course (HSSC)", hi: "मेडिकल रिकॉर्ड्स असिस्टेंट - ई-कोर्स (HSSC)"}
+    provider: "Healthcare Sector Skill Council (HSSC)"
+    url: "https://healthcare-eskilling.com/nsqf-course-details/36"
+    cost_inr: 597
+    cost_note: {en: "₹597 course fee on the HSSC e-skilling portal", hi: "HSSC ई-स्किलिंग पोर्टल पर ₹597 फ़ीस"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 30
+    languages: ["en", "hi"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Healthcare Sector Skill Council (HSSC) e-learning certificate", hi: "हेल्थकेयर सेक्टर स्किल काउंसिल (HSSC) ई-लर्निंग सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["medical_terminology", "medical_coding"]
+    skill_depth: {medical_terminology: "basic", medical_coding: "basic"}
+    fields: ["healthcare_support"]
+    free_alternative_id: "web_alison_basics_medical_billing_coding"
+    why_paid: {en: "Official sector-skill-council course for medical records jobs, with Hindi material, at a very low fee.", hi: "मेडिकल रिकॉर्ड नौकरियों के लिए सेक्टर स्किल काउंसिल का आधिकारिक कोर्स, हिंदी सामग्री, बहुत कम फ़ीस।"}
+    level: 2
+    source: "apify:healthcare-eskilling.com"
+    source_url: "https://healthcare-eskilling.com/nsqf-course-details/36"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read on HSSC's official e-skilling portal: price shown, handbooks/curriculum in English and Hindi. Hours not stated -> ~30 h estimate. Online theory only: hospital practicals/OJT and the NSQF assessment are separate. Covers compiling and maintaining patient records with current coding systems."
+  - id: "em_coursera_jhu_health_informatics"
+    title: {en: "Health Informatics Specialization (Johns Hopkins University)", hi: "हेल्थ इन्फ़ॉर्मेटिक्स स्पेशलाइज़ेशन (जॉन्स हॉपकिन्स यूनिवर्सिटी)"}
+    provider: "Johns Hopkins University (via Coursera)"
+    url: "https://www.coursera.org/specializations/health-informatics"
+    cost_inr: 4100
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [1, 4]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 40
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Coursera specialization certificate from Johns Hopkins University", hi: "जॉन्स हॉपकिन्स यूनिवर्सिटी का Coursera स्पेशलाइज़ेशन सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["medical_terminology", "data_analysis"]
+    skill_depth: {medical_terminology: "basic", data_analysis: "basic"}
+    fields: ["healthcare_support"]
+    free_alternative_id: "web_coursera_pitt_clinical_terminology"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 3
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/specializations/health-informatics"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title 'Health Informatics', provider Johns Hopkins University; schema.org duration 1 month (~40 h estimate). Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 1 month(s) = Coursera's own duration estimate; range 1–4 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_tally_prime_with_gst"
+    title: {en: "TallyPrime with GST - online course (Tally Education)", hi: "GST के साथ TallyPrime - ऑनलाइन कोर्स (टैली एजुकेशन)"}
+    provider: "Tally Education"
+    url: "https://tallyeducation.com/tepl/online-courses/tallyprime-with-gst/"
+    cost_inr: 2832
+    cost_note: {en: "₹2,400 + 18% GST = ₹2,832 (one-time, online)", hi: "₹2,400 + 18% GST = कुल ₹2,832 (एक बार, ऑनलाइन)"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 20
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Tally Education certificate (verified by Tally)", hi: "टैली एजुकेशन सर्टिफ़िकेट (टैली द्वारा सत्यापित)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["tally_prime", "gst_basics", "accounting_basics"]
+    skill_depth: {tally_prime: "intermediate", gst_basics: "intermediate", accounting_basics: "basic"}
+    fields: ["bfsi_accounts"]
+    free_alternative_id: "web_greatlearning_tallyprime"
+    why_paid: {en: "Official Tally course and certificate with GST return filing and e-invoicing practice.", hi: "GST रिटर्न फ़ाइलिंग और ई-इनवॉइस प्रैक्टिस के साथ टैली का आधिकारिक कोर्स और सर्टिफ़िकेट।"}
+    level: 2
+    source: "apify:tallyeducation.com"
+    source_url: "https://tallyeducation.com/tepl/online-courses/tallyprime-with-gst/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'Online Course 2,400 INR', English, 5 modules (TallyPrime start-up, GST transactions, printing, GSTR-1/3B filing, e-way bill, e-invoicing). Tally Education (official Tally Solutions training arm). 1-year content access, certificate of completion verified by Tally, access to the Tally job portal. Hours not stated -> estimate."
+  - id: "em_tally_prime_basics"
+    title: {en: "TallyPrime Basics - online course (Tally Education)", hi: "TallyPrime बेसिक्स - ऑनलाइन कोर्स (टैली एजुकेशन)"}
+    provider: "Tally Education"
+    url: "https://tallyeducation.com/tepl/online-courses/tallyprime-basics/"
+    cost_inr: 2832
+    cost_note: {en: "₹2,400 + 18% GST = ₹2,832 (one-time, online)", hi: "₹2,400 + 18% GST = कुल ₹2,832 (एक बार, ऑनलाइन)"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 15
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Tally Education certificate (verified by Tally)", hi: "टैली एजुकेशन सर्टिफ़िकेट (टैली द्वारा सत्यापित)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["tally_prime", "accounting_basics"]
+    skill_depth: {tally_prime: "basic", accounting_basics: "basic"}
+    fields: ["bfsi_accounts"]
+    free_alternative_id: "web_greatlearning_tallyprime"
+    why_paid: {en: "Official Tally certificate.", hi: "टैली का आधिकारिक सर्टिफ़िकेट।"}
+    level: 1
+    source: "apify:tallyeducation.com"
+    source_url: "https://tallyeducation.com/tepl/online-courses/tallyprime-basics/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed; price ₹2,400 + 18% GST from Tally Education's course listing. Transactions, accounts management, bank reconciliation. Tally Education (official Tally Solutions training arm). 1-year content access, certificate of completion verified by Tally, access to the Tally job portal. Hours not stated -> estimate."
+  - id: "em_tally_gst_fundamentals"
+    title: {en: "TallyPrime with GST Fundamentals - GST certification course (Tally Education)", hi: "TallyPrime with GST फ़ंडामेंटल्स - GST सर्टिफ़िकेशन कोर्स (टैली एजुकेशन)"}
+    provider: "Tally Education"
+    url: "https://tallyeducation.com/tepl/online-courses/tallyprime-with-gst-fundamentals/"
+    cost_inr: 4248
+    cost_note: {en: "₹3,600 + 18% GST = ₹4,248 (one-time, online)", hi: "₹3,600 + 18% GST = कुल ₹4,248 (एक बार, ऑनलाइन)"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 25
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Tally Education certificate (verified by Tally)", hi: "टैली एजुकेशन सर्टिफ़िकेट (टैली द्वारा सत्यापित)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["gst_basics", "tally_prime"]
+    skill_depth: {gst_basics: "intermediate", tally_prime: "intermediate"}
+    fields: ["bfsi_accounts"]
+    free_alternative_id: "gl_gst_fundamentals"
+    why_paid: {en: "Official Tally GST course with practitioner-level practice.", hi: "प्रैक्टिशनर-स्तर की प्रैक्टिस के साथ टैली का आधिकारिक GST कोर्स।"}
+    level: 2
+    source: "apify:tallyeducation.com"
+    source_url: "https://tallyeducation.com/tepl/online-courses/tallyprime-with-gst-fundamentals/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read ('GST Certification and Practitioner Course'); price ₹3,600 + 18% GST from Tally Education's listing. Tally Education (official Tally Solutions training arm). 1-year content access, certificate of completion verified by Tally, access to the Tally job portal. Hours not stated -> estimate."
+  - id: "em_tally_gst_filing"
+    title: {en: "GST Filing with TallyPrime - online course (Tally Education)", hi: "TallyPrime से GST फ़ाइलिंग - ऑनलाइन कोर्स (टैली एजुकेशन)"}
+    provider: "Tally Education"
+    url: "https://tallyeducation.com/tepl/online-courses/gst-filing-with-tallyprime/"
+    cost_inr: 5576
+    cost_note: {en: "₹4,725 + 18% GST = ₹5,576 (one-time, online)", hi: "₹4,725 + 18% GST = कुल ₹5,576 (एक बार, ऑनलाइन)"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 25
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Tally Education certificate (verified by Tally)", hi: "टैली एजुकेशन सर्टिफ़िकेट (टैली द्वारा सत्यापित)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["gst_basics", "tally_prime"]
+    skill_depth: {gst_basics: "advanced", tally_prime: "intermediate"}
+    fields: ["bfsi_accounts"]
+    free_alternative_id: "gl_gst_fundamentals"
+    why_paid: {en: "Hands-on GST return filing in TallyPrime with an official Tally certificate.", hi: "टैली के आधिकारिक सर्टिफ़िकेट के साथ TallyPrime में GST रिटर्न फ़ाइलिंग का अभ्यास।"}
+    level: 3
+    source: "apify:tallyeducation.com"
+    source_url: "https://tallyeducation.com/tepl/online-courses/gst-filing-with-tallyprime/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read ('GST Filing Course Online with TallyPrime'); price ₹4,725 + 18% GST from Tally Education's listing. Tally Education (official Tally Solutions training arm). 1-year content access, certificate of completion verified by Tally, access to the Tally job portal. Hours not stated -> estimate."
+  - id: "em_tally_inventory"
+    title: {en: "Simplifying Inventory Management with TallyPrime (Tally Education)", hi: "TallyPrime से इन्वेंटरी मैनेजमेंट (टैली एजुकेशन)"}
+    provider: "Tally Education"
+    url: "https://tallyeducation.com/tepl/online-courses/simplifying-inventory-management-with-tallyprime/"
+    cost_inr: 3540
+    cost_note: {en: "₹3,000 + 18% GST = ₹3,540 (one-time, online)", hi: "₹3,000 + 18% GST = कुल ₹3,540 (एक बार, ऑनलाइन)"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 15
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Tally Education certificate (verified by Tally)", hi: "टैली एजुकेशन सर्टिफ़िकेट (टैली द्वारा सत्यापित)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["inventory_management", "tally_prime"]
+    skill_depth: {inventory_management: "intermediate", tally_prime: "intermediate"}
+    fields: ["bfsi_accounts", "logistics_warehouse"]
+    free_alternative_id: "web_greatlearning_tallyprime"
+    why_paid: {en: "Official Tally course focused on stock control, useful for inventory/store jobs.", hi: "स्टॉक कंट्रोल पर टैली का आधिकारिक कोर्स, इन्वेंटरी/स्टोर नौकरियों के लिए।"}
+    level: 2
+    source: "apify:tallyeducation.com"
+    source_url: "https://tallyeducation.com/tepl/online-courses/simplifying-inventory-management-with-tallyprime/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read ('Inventory Management Training with TallyPrime'); price ₹3,000 + 18% GST from Tally Education's listing. Tally Education (official Tally Solutions training arm). 1-year content access, certificate of completion verified by Tally, access to the Tally job portal. Hours not stated -> estimate."
+  - id: "em_coursera_tally_bookkeeper_pc"
+    title: {en: "Tally Bookkeeper Professional Certificate", hi: "टैली बुककीपर प्रोफ़ेशनल सर्टिफ़िकेट"}
+    provider: "Tally Education (via Coursera)"
+    url: "https://www.coursera.org/professional-certificates/tally-bookkeeper"
+    cost_inr: 16400
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [3, 6]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 120
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Tally professional certificate (Coursera)", hi: "टैली प्रोफ़ेशनल सर्टिफ़िकेट (Coursera)"}
+    recognition: "industry"
+    prerequisites: []
+    skills: ["tally_prime", "accounting_basics", "gst_basics", "tds_payroll"]
+    skill_depth: {tally_prime: "advanced", accounting_basics: "intermediate", gst_basics: "intermediate", tds_payroll: "basic"}
+    fields: ["bfsi_accounts"]
+    free_alternative_id: "learnvern_tally_prime_hindi"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/professional-certificates/tally-bookkeeper"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed; schema.org duration 4 months. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 4 month(s) = Coursera's own duration estimate; range 3–6 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_nism_series_vii_sorm"
+    title: {en: "NISM Series VII: Securities Operations and Risk Management certification exam", hi: "NISM सीरीज़ VII: सिक्योरिटीज़ ऑपरेशंस और रिस्क मैनेजमेंट सर्टिफ़िकेशन परीक्षा"}
+    provider: "NISM (SEBI)"
+    url: "https://www.nism.ac.in/securities-operations-and-risk-management"
+    cost_inr: 1500
+    cost_note: {en: "₹1,500 exam fee per attempt + payment gateway charges", hi: "हर प्रयास ₹1,500 परीक्षा फ़ीस + पेमेंट गेटवे शुल्क"}
+    cost_type: "per_exam"
+    cost_estimate: false
+    total_hours: 30
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NISM Series VII certificate (valid 3 years) - needed for stock-broker back-office jobs", hi: "NISM सीरीज़ VII सर्टिफ़िकेट (3 साल वैध) - स्टॉक-ब्रोकर बैक-ऑफ़िस नौकरियों के लिए"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["stock_market_basics"]
+    skill_depth: {stock_market_basics: "intermediate"}
+    fields: ["bfsi_accounts"]
+    free_alternative_id: null
+    why_paid: {en: "Mandatory certificate for operations/back-office staff of stock brokers.", hi: "स्टॉक ब्रोकर के ऑपरेशंस/बैक-ऑफ़िस स्टाफ़ के लिए ज़रूरी सर्टिफ़िकेट।"}
+    level: 2
+    source: "apify:www.nism.ac.in"
+    source_url: "https://www.nism.ac.in/securities-operations-and-risk-management"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: fee ₹1,500 (+ gateway charges), 120 minutes, 100 questions, pass 50% with 25% negative marking, certificate valid 3 years (PAN needed). ~30 h self-study with the NISM workbook estimated."
+  - id: "em_nielit_tally_prime_accounting"
+    title: {en: "Financial Accounting using Tally Prime - online (NIELIT Gorakhpur)", hi: "Tally Prime से फ़ाइनेंशियल अकाउंटिंग - ऑनलाइन (NIELIT गोरखपुर)"}
+    provider: "NIELIT Gorakhpur"
+    url: "https://www.nielit.in/hi/node/16224#tally_prime"
+    cost_inr: 1800
+    cost_note: {en: "₹1,800 course fee (4 weeks, online)", hi: "₹1,800 कोर्स फ़ीस (4 हफ़्ते, ऑनलाइन)"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 40
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NIELIT (Govt. of India, MeitY) course certificate", hi: "NIELIT (भारत सरकार, MeitY) कोर्स सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["tally_prime", "accounting_basics", "gst_basics"]
+    skill_depth: {tally_prime: "intermediate", accounting_basics: "intermediate", gst_basics: "basic"}
+    fields: ["bfsi_accounts"]
+    free_alternative_id: "web_greatlearning_tallyprime"
+    why_paid: {en: "Live Tally classes with a Government of India (NIELIT) certificate.", hi: "भारत सरकार (NIELIT) सर्टिफ़िकेट के साथ टैली की लाइव क्लास।"}
+    level: 1
+    source: "apify:www.nielit.in"
+    source_url: "https://www.nielit.in/hi/node/16224"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: NIELIT Gorakhpur online course table (2026 batches), fee for Indian residents, non-refundable; register at regn.nielitvte.edu.in. Hours estimated from the duration (live online classes); teaching language not stated."
+  - id: "em_tally_learning_hub"
+    title: {en: "TallyPrime Learning Hub - free how-to videos (Tally Solutions)", hi: "TallyPrime लर्निंग हब - मुफ़्त वीडियो (टैली सॉल्यूशंस)"}
+    provider: "Tally Solutions"
+    url: "https://tallysolutions.com/learning-hub/"
+    cost_inr: 0
+    cost_note: null
+    total_hours: 5
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "No certificate (free video course)", hi: "कोई सर्टिफ़िकेट नहीं (मुफ़्त वीडियो कोर्स)"}
+    recognition: "completion"
+    prerequisites: []
+    skills: ["tally_prime"]
+    skill_depth: {tally_prime: "basic"}
+    fields: ["bfsi_accounts"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:tallysolutions.com"
+    source_url: "https://tallysolutions.com/learning-hub/"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: short official videos on accounting, banking, inventory, payroll and shortcuts in TallyPrime. ~5 h estimated; no certificate."
+  - id: "em_coursera_rutgers_scm_spec"
+    title: {en: "Supply Chain Management Specialization (Rutgers University)", hi: "सप्लाई चेन मैनेजमेंट स्पेशलाइज़ेशन (रटगर्स यूनिवर्सिटी)"}
+    provider: "Rutgers University (via Coursera)"
+    url: "https://www.coursera.org/specializations/supply-chain-management"
+    cost_inr: 8200
+    cost_note: {en: "Coursera subscription, billed monthly until you finish (US list price $49/month ≈ ₹4,100 at ₹84 per $; the India checkout price is often lower - check). 7-day free trial; financial aid can make it free.", hi: "Coursera सब्सक्रिप्शन, कोर्स पूरा होने तक हर महीने बिल (अमेरिका में $49/महीना ≈ ₹4,100, ₹84 प्रति $ पर; भारत में चेकआउट कीमत अक्सर कम होती है - देख लें)। 7 दिन मुफ़्त ट्रायल; फ़ाइनेंशियल एड से मुफ़्त भी हो सकता है।"}
+    cost_type: "subscription"
+    cost_estimate: true
+    monthly_inr: 4100
+    months: [2, 5]
+    free_trial_days: 7
+    financial_aid: true
+    audit_free: true
+    total_hours: 80
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "Coursera specialization certificate from Rutgers", hi: "रटगर्स का Coursera स्पेशलाइज़ेशन सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["supply_chain_basics", "inventory_management"]
+    skill_depth: {supply_chain_basics: "advanced", inventory_management: "intermediate"}
+    fields: ["logistics_warehouse"]
+    free_alternative_id: "coursera_supply_chain_logistics"
+    why_paid: {en: "Brand-name certificate that employers recognise, with graded projects; apply for Coursera financial aid first - it is often approved.", hi: "जाना-माना सर्टिफ़िकेट जिसे कंपनियाँ पहचानती हैं, ग्रेडेड प्रोजेक्ट के साथ; पहले Coursera फ़ाइनेंशियल एड माँगें - अक्सर मिल जाती है।"}
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/specializations/supply-chain-management"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: title confirmed; schema.org duration 2 months. Cost: ₹4,100/month (US list $49 at ₹84/$; India price not shown to our fetcher) × 2 month(s) = Coursera's own duration estimate; range 2–5 months. 'Enroll for free' starts a 7-day trial, then monthly billing."
+  - id: "em_nptel_logistics_scm"
+    title: {en: "Logistics and Supply Chain Management (NPTEL, IIT Kharagpur)", hi: "लॉजिस्टिक्स और सप्लाई चेन मैनेजमेंट (NPTEL, IIT खड़गपुर)"}
+    provider: "NPTEL (IIT Kharagpur)"
+    url: "https://nptel.ac.in/courses/109105494"
+    cost_inr: 0
+    cost_note: {en: "Free to learn; optional proctored exam (about ₹1,000) for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए वैकल्पिक परीक्षा (लगभग ₹1,000)"}
+    total_hours: 40
+    languages: ["en"]
+    device: "computer"
+    mode: "online"
+    credential: {en: "NPTEL/SWAYAM e-certificate after optional proctored exam", hi: "वैकल्पिक परीक्षा पास करने पर NPTEL/SWAYAM ई-सर्टिफ़िकेट"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["supply_chain_basics", "warehouse_ops"]
+    skill_depth: {supply_chain_basics: "intermediate", warehouse_ops: "basic"}
+    fields: ["logistics_warehouse"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:nptel.ac.in"
+    source_url: "https://nptel.ac.in/courses/109105494"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 'NOC: Logistics & Supply Chain Management, IIT Kharagpur', Prof. Vikas Thakur. ~40 h estimated."
+  - id: "em_coursera_supply_chain_principles"
+    title: {en: "Supply Chain Principles (Georgia Tech)", hi: "सप्लाई चेन के सिद्धांत (जॉर्जिया टेक)"}
+    provider: "Georgia Institute of Technology (via Coursera)"
+    url: "https://www.coursera.org/learn/supply-chain-principles"
+    cost_inr: 0
+    cost_note: {en: "Free to enrol/audit on Coursera; the certificate needs payment (price varies by region) or financial aid", hi: "Coursera पर मुफ़्त एनरोल/ऑडिट; सर्टिफ़िकेट के लिए भुगतान (कीमत क्षेत्र के हिसाब से) या फ़ाइनेंशियल एड"}
+    total_hours: 15
+    languages: ["en"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Shareable Coursera certificate (paid)", hi: "शेयर करने लायक Coursera सर्टिफ़िकेट (पेड)"}
+    recognition: "university"
+    prerequisites: []
+    skills: ["supply_chain_basics"]
+    skill_depth: {supply_chain_basics: "intermediate"}
+    fields: ["logistics_warehouse"]
+    free_alternative_id: null
+    why_paid: null
+    level: 2
+    source: "apify:www.coursera.org"
+    source_url: "https://www.coursera.org/learn/supply-chain-principles"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page title confirmed. Provider from our records (not re-read). ~15 h estimated; free to audit."
+  - id: "em_hssc_gda_ecourse"
+    title: {en: "General Duty Assistant - e-course (HSSC)", hi: "जनरल ड्यूटी असिस्टेंट - ई-कोर्स (HSSC)"}
+    provider: "Healthcare Sector Skill Council (HSSC)"
+    url: "https://healthcare-eskilling.com/nsqf-course-details/23"
+    cost_inr: 796
+    cost_note: {en: "₹796 course fee on the HSSC e-skilling portal", hi: "HSSC ई-स्किलिंग पोर्टल पर ₹796 फ़ीस"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 40
+    languages: ["en", "hi"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Healthcare Sector Skill Council (HSSC) e-learning certificate", hi: "हेल्थकेयर सेक्टर स्किल काउंसिल (HSSC) ई-लर्निंग सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["patient_care"]
+    skill_depth: {patient_care: "basic"}
+    fields: ["healthcare_support"]
+    free_alternative_id: "pmkvy_gda"
+    why_paid: {en: "Official HSSC learning material (Hindi and English) you can study before or alongside a GDA batch.", hi: "HSSC की आधिकारिक सामग्री (हिंदी और अंग्रेज़ी), GDA बैच से पहले या साथ में पढ़ें।"}
+    level: 1
+    source: "apify:healthcare-eskilling.com"
+    source_url: "https://healthcare-eskilling.com/nsqf-course-details/23"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read on HSSC's official e-skilling portal: price shown, handbooks/curriculum in English and Hindi. Hours not stated -> ~40 h estimate. Online theory only: hospital practicals/OJT and the NSQF assessment are separate."
+  - id: "em_hssc_gda_advanced_ecourse"
+    title: {en: "General Duty Assistant - Advanced, e-course (HSSC)", hi: "जनरल ड्यूटी असिस्टेंट - एडवांस्ड, ई-कोर्स (HSSC)"}
+    provider: "Healthcare Sector Skill Council (HSSC)"
+    url: "https://healthcare-eskilling.com/nsqf-course-details/25"
+    cost_inr: 796
+    cost_note: {en: "₹796 course fee on the HSSC e-skilling portal", hi: "HSSC ई-स्किलिंग पोर्टल पर ₹796 फ़ीस"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 40
+    languages: ["en", "hi"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Healthcare Sector Skill Council (HSSC) e-learning certificate", hi: "हेल्थकेयर सेक्टर स्किल काउंसिल (HSSC) ई-लर्निंग सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["patient_care", "elderly_care"]
+    skill_depth: {patient_care: "intermediate", elderly_care: "basic"}
+    fields: ["healthcare_support"]
+    free_alternative_id: "pmkvy_gda"
+    why_paid: {en: "Official HSSC material for the advanced GDA job role (hospital and home settings).", hi: "एडवांस्ड GDA जॉब रोल (अस्पताल और घर) के लिए HSSC की आधिकारिक सामग्री।"}
+    level: 2
+    source: "apify:healthcare-eskilling.com"
+    source_url: "https://healthcare-eskilling.com/nsqf-course-details/25"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read on HSSC's official e-skilling portal: price shown, handbooks/curriculum in English and Hindi. Hours not stated -> ~40 h estimate. Online theory only: hospital practicals/OJT and the NSQF assessment are separate."
+  - id: "em_hssc_home_health_aide"
+    title: {en: "Home Health Aide - e-course (HSSC)", hi: "होम हेल्थ एड - ई-कोर्स (HSSC)"}
+    provider: "Healthcare Sector Skill Council (HSSC)"
+    url: "https://healthcare-eskilling.com/nsqf-course-details/31"
+    cost_inr: 796
+    cost_note: {en: "₹796 course fee on the HSSC e-skilling portal", hi: "HSSC ई-स्किलिंग पोर्टल पर ₹796 फ़ीस"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 40
+    languages: ["en", "hi"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Healthcare Sector Skill Council (HSSC) e-learning certificate", hi: "हेल्थकेयर सेक्टर स्किल काउंसिल (HSSC) ई-लर्निंग सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["elderly_care", "patient_care"]
+    skill_depth: {elderly_care: "basic", patient_care: "basic"}
+    fields: ["healthcare_support"]
+    free_alternative_id: "pmkvy_home_health_aide"
+    why_paid: {en: "Official HSSC learning material in Hindi and English.", hi: "हिंदी और अंग्रेज़ी में HSSC की आधिकारिक सामग्री।"}
+    level: 1
+    source: "apify:healthcare-eskilling.com"
+    source_url: "https://healthcare-eskilling.com/nsqf-course-details/31"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read on HSSC's official e-skilling portal: price shown, handbooks/curriculum in English and Hindi. Hours not stated -> ~40 h estimate. Online theory only: hospital practicals/OJT and the NSQF assessment are separate."
+  - id: "em_hssc_patient_relations_associate"
+    title: {en: "Patient Relations Associate - e-course (HSSC)", hi: "पेशेंट रिलेशंस एसोसिएट - ई-कोर्स (HSSC)"}
+    provider: "Healthcare Sector Skill Council (HSSC)"
+    url: "https://healthcare-eskilling.com/nsqf-course-details/39"
+    cost_inr: 597
+    cost_note: {en: "₹597 course fee on the HSSC e-skilling portal", hi: "HSSC ई-स्किलिंग पोर्टल पर ₹597 फ़ीस"}
+    cost_type: "one_time"
+    cost_estimate: false
+    total_hours: 30
+    languages: ["en", "hi"]
+    device: "phone"
+    mode: "online"
+    credential: {en: "Healthcare Sector Skill Council (HSSC) e-learning certificate", hi: "हेल्थकेयर सेक्टर स्किल काउंसिल (HSSC) ई-लर्निंग सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["reception_skills", "medical_terminology"]
+    skill_depth: {reception_skills: "basic", medical_terminology: "basic"}
+    fields: ["healthcare_support", "office_admin_hr"]
+    free_alternative_id: null
+    why_paid: {en: "Official sector-skill-council material for hospital front-desk jobs at a very low fee.", hi: "अस्पताल फ़्रंट-डेस्क नौकरियों के लिए सेक्टर स्किल काउंसिल की आधिकारिक सामग्री, बहुत कम फ़ीस।"}
+    level: 1
+    source: "apify:healthcare-eskilling.com"
+    source_url: "https://healthcare-eskilling.com/nsqf-course-details/39"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read on HSSC's official e-skilling portal: price shown, handbooks/curriculum in English and Hindi. Hours not stated -> ~30 h estimate. Online theory only: hospital practicals/OJT and the NSQF assessment are separate. Hospital front-desk role: helping patients and visitors, records, billing paperwork."
+  - id: "em_apollo_medskills_gda"
+    title: {en: "General Duty Assistant (Apollo MedSkills, HSSC certified)", hi: "जनरल ड्यूटी असिस्टेंट (अपोलो मेडस्किल्स, HSSC सर्टिफ़ाइड)"}
+    provider: "Apollo MedSkills"
+    url: "https://apollomedskills.com/general-duty-assistant.html"
+    cost_inr: null
+    cost_note: {en: "Fee not published on the page; often free or subsidised in government/CSR batches - ask the centre", hi: "फ़ीस पेज पर नहीं; सरकारी/CSR बैच में अक्सर मुफ़्त या कम - सेंटर से पूछें"}
+    total_hours: 1000
+    languages: ["en", "hi"]
+    device: "phone"
+    mode: "in_person"
+    schedule_hours_per_week: 40
+    credential: {en: "Healthcare Sector Skill Council (HSSC) certificate", hi: "हेल्थकेयर सेक्टर स्किल काउंसिल (HSSC) सर्टिफ़िकेट"}
+    recognition: "government"
+    prerequisites: []
+    skills: ["patient_care", "infection_control", "first_aid", "workplace_communication"]
+    skill_depth: {patient_care: "advanced", infection_control: "intermediate", first_aid: "intermediate", workplace_communication: "basic"}
+    fields: ["healthcare_support"]
+    free_alternative_id: null
+    why_paid: null
+    level: 1
+    source: "apify:apollomedskills.com"
+    source_url: "https://apollomedskills.com/general-duty-assistant.html"
+    verified: true
+    verified_at: "2026-10-01"
+    notes: "Page read: 10th pass, 1000 hours (240 h classroom, 180 h skill lab, 580 h mandatory OJT), HSSC certification, 22-topic curriculum. Fee not on the page -> null. Languages assumed English/Hindi (not stated)."

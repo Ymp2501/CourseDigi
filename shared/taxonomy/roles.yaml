@@ -113,6 +113,44 @@ roles:
       en: ["network engineer", "network support", "noc engineer", "network technician", "network administrator", "l1 network"]
       hi: ["नेटवर्क इंजीनियर"]
     typical_salary_inr_month: [14000, 24000]
+  - id: "cloud_support_associate"
+    field: "it_support"
+    title: {en: "Cloud support associate (AWS / Azure / Google Cloud)", hi: "क्लाउड सपोर्ट एसोसिएट (AWS / Azure / Google Cloud)"}
+    search_phrase: "cloud support associate"
+    summary: {en: "IT services firms and cloud partners hire graduates to monitor and support customers' AWS, Azure or Google Cloud setups.", hi: "IT सर्विस कंपनियाँ और क्लाउड पार्टनर ग्राहकों के AWS, Azure या Google Cloud सिस्टम की निगरानी और सपोर्ट के लिए ग्रेजुएट रखते हैं।"}
+    min_qualification: "graduate"
+    max_training_hours: 300
+    accepted_subjects: []
+    preferred_subjects: ["computer", "science"]
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "own_computer"
+    interests: ["computers"]
+    required_skills: ["cloud_basics", "networking_basics", "linux_basics", "it_troubleshooting"]
+    nice_skills: ["cybersecurity_basics", "python_basics", "customer_handling"]
+    job_keywords:
+      en: ["cloud support", "cloud support associate", "cloud engineer trainee", "aws support engineer", "azure support engineer", "cloud operations"]
+      hi: ["क्लाउड सपोर्ट"]
+    typical_salary_inr_month: [20000, 35000]
+  - id: "cybersecurity_analyst"
+    field: "it_support"
+    title: {en: "Cybersecurity analyst / SOC analyst (L1)", hi: "साइबर सिक्योरिटी एनालिस्ट / SOC एनालिस्ट (L1)"}
+    search_phrase: "SOC analyst"
+    summary: {en: "Security operations centres (SOC) and IT firms hire graduates to watch alerts, check incidents and report threats.", hi: "सिक्योरिटी ऑपरेशंस सेंटर (SOC) और IT कंपनियाँ अलर्ट देखने, घटनाएँ जाँचने और खतरों की रिपोर्ट करने के लिए ग्रेजुएट रखती हैं।"}
+    min_qualification: "graduate"
+    max_training_hours: 350
+    accepted_subjects: []
+    preferred_subjects: ["computer", "science"]
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "own_computer"
+    interests: ["computers"]
+    required_skills: ["cybersecurity_basics", "networking_basics", "linux_basics", "cyber_safety"]
+    nice_skills: ["cloud_basics", "python_basics", "sql_basics"]
+    job_keywords:
+      en: ["soc analyst", "security analyst", "cyber security analyst", "cybersecurity analyst", "information security analyst", "l1 soc"]
+      hi: ["साइबर सिक्योरिटी एनालिस्ट"]
+    typical_salary_inr_month: [20000, 40000]
   - id: "manual_tester"
     field: "software_testing"
     title: {en: "Manual software tester (QA trainee)", hi: "मैनुअल सॉफ़्टवेयर टेस्टर (QA ट्रेनी)"}
@@ -1213,6 +1251,25 @@ roles:
       en: ["video editor", "video editing", "reels editor", "youtube editor", "wedding video editor", "post production"]
       hi: ["वीडियो एडिटर"]
     typical_salary_inr_month: [10000, 20000]
+  - id: "ui_ux_designer"
+    field: "design_video"
+    title: {en: "Junior UI/UX designer", hi: "जूनियर UI/UX डिज़ाइनर"}
+    search_phrase: "UI UX designer"
+    summary: {en: "Startups, agencies and IT firms hire designers to plan app and website screens in Figma and test them with users.", hi: "स्टार्टअप, एजेंसियाँ और IT कंपनियाँ Figma में ऐप/वेबसाइट की स्क्रीन बनाने और यूज़र से टेस्ट करने वाले डिज़ाइनर रखती हैं।"}
+    min_qualification: "graduate"
+    max_training_hours: 350
+    accepted_subjects: []
+    preferred_subjects: ["computer", "arts"]
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "own_computer"
+    interests: ["computers"]
+    required_skills: ["ui_ux_design", "graphic_design", "research_basics"]
+    nice_skills: ["html_css", "canva_design", "workplace_communication"]
+    job_keywords:
+      en: ["ui ux designer", "ui/ux designer", "ux designer", "ui designer", "product designer", "ux researcher"]
+      hi: ["UI UX डिज़ाइनर"]
+    typical_salary_inr_month: [18000, 35000]
   - id: "junior_web_developer"
     field: "web_app_dev"
     title: {en: "Junior web developer", hi: "जूनियर वेब डेवलपर"}
@@ -1249,6 +1306,25 @@ roles:
       en: ["software developer", "junior developer", "trainee software engineer", "associate software engineer", "java developer", "python developer", "graduate engineer trainee"]
       hi: ["सॉफ्टवेयर डेवलपर"]
     typical_salary_inr_month: [18000, 35000]
+  - id: "mobile_app_developer"
+    field: "web_app_dev"
+    title: {en: "Junior mobile app developer (Android / Flutter / React Native)", hi: "जूनियर मोबाइल ऐप डेवलपर (Android / Flutter / React Native)"}
+    search_phrase: "android developer"
+    summary: {en: "IT firms and startups hire developers to build and fix Android and cross-platform apps.", hi: "IT कंपनियाँ और स्टार्टअप Android और क्रॉस-प्लेटफ़ॉर्म ऐप बनाने और ठीक करने वाले डेवलपर रखते हैं।"}
+    min_qualification: "graduate"
+    max_training_hours: 450
+    accepted_subjects: []
+    preferred_subjects: ["computer", "science"]
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "own_computer"
+    interests: ["computers"]
+    required_skills: ["android_app_dev", "git_basics", "problem_solving"]
+    nice_skills: ["java_basics", "javascript_basics", "ui_ux_design"]
+    job_keywords:
+      en: ["android developer", "mobile app developer", "flutter developer", "react native developer", "app developer", "kotlin developer"]
+      hi: ["ऐप डेवलपर"]
+    typical_salary_inr_month: [18000, 35000]
   - id: "junior_data_analyst"
     field: "data_analytics"
     title: {en: "Junior data analyst", hi: "जूनियर डेटा एनालिस्ट"}
@@ -1267,6 +1343,25 @@ roles:
       en: ["data analyst", "junior data analyst", "business analyst trainee", "reporting analyst", "data analytics", "analyst trainee"]
       hi: ["डेटा एनालिस्ट"]
     typical_salary_inr_month: [15000, 28000]
+  - id: "junior_ml_engineer"
+    field: "data_analytics"
+    title: {en: "Junior AI/ML engineer / data scientist", hi: "जूनियर AI/ML इंजीनियर / डेटा साइंटिस्ट"}
+    search_phrase: "machine learning engineer"
+    summary: {en: "IT and product companies hire graduates who can clean data and build and test machine-learning models in Python.", hi: "IT और प्रोडक्ट कंपनियाँ पायथन में डेटा साफ़ करके मशीन-लर्निंग मॉडल बनाने और जाँचने वाले ग्रेजुएट रखती हैं।"}
+    min_qualification: "graduate"
+    max_training_hours: 450
+    accepted_subjects: []
+    preferred_subjects: ["computer", "science"]
+    requires_teaching_qual: []
+    english_min: "medium"
+    device_min: "own_computer"
+    interests: ["computers", "numbers"]
+    required_skills: ["python_basics", "ai_ml_basics", "statistics_basics", "sql_basics"]
+    nice_skills: ["data_analysis", "cloud_basics", "git_basics"]
+    job_keywords:
+      en: ["machine learning engineer", "ml engineer", "data scientist", "ai engineer", "junior data scientist", "ai/ml engineer"]
+      hi: ["डेटा साइंटिस्ट"]
+    typical_salary_inr_month: [25000, 50000]
   - id: "agri_input_sales"
     field: "agriculture_allied"
     title: {en: "Agri-input sales / field assistant", hi: "कृषि-इनपुट सेल्स / फ़ील्ड असिस्टेंट"}

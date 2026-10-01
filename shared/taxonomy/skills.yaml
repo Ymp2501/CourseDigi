@@ -202,7 +202,7 @@ skills:
     prerequisites: ["smartphone_internet"]
     onboarding: false
     keywords:
-      en: ["chatgpt", "generative ai", "gemini ai", "ai tools", "prompt writing", "copilot"]
+      en: ["chatgpt", "generative ai", "gemini ai", "ai tools", "prompt writing", "prompt engineering", "copilot"]
       hi: ["एआई टूल", "चैटजीपीटी"]
   - id: "english_basic"
     name: {en: "Basic English (read and understand simple English)", hi: "थोड़ी अंग्रेज़ी (आसान अंग्रेज़ी पढ़ना-समझना)"}
@@ -2264,7 +2264,7 @@ skills:
     prerequisites: ["computer_basics"]
     onboarding: false
     keywords:
-      en: ["android development", "android studio", "kotlin", "mobile app development", "app inventor", "android developer"]
+      en: ["android development", "android studio", "kotlin", "mobile app development", "app inventor", "android developer", "flutter", "react native"]
       hi: ["ऐप बनाना", "एंड्रॉयड ऐप"]
     can_do:
       - {en: "Build a simple app with MIT App Inventor", hi: "MIT ऐप इन्वेंटर से आसान ऐप बनाना"}

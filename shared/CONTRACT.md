@@ -11,6 +11,7 @@ shared/curated/courses.yaml     hand-verified courses   (hand-maintained)
 shared/curated/courses_web.yaml courses found/verified via Firecrawl + Parallel Search (same format)
 shared/curated/courses_life.yaml life-skill courses (money, digital life, govt services, English, health, small business; same format)
 shared/curated/courses_skills2.yaml courses for the second "Learn a skill" batch (trades, digital; same format)
+shared/curated/courses_emerging.yaml courses for emerging fields (AI, cloud, cyber, EV, solar, drones, ...; many paid certificates; same format)
 shared/reference/cities.json    cities                  (ids identical to web/src/api/mock/fixtures/cities.json)
 shared/validate.py              checks every cross-reference below; must pass in CI/tests
 

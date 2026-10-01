@@ -1877,8 +1877,8 @@ courses:
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
     recognition: "government"
     prerequisites: []
-    skills: ["teaching_kids", "lesson_planning", "basic_maths"]
-    skill_depth: {teaching_kids: intermediate, lesson_planning: intermediate, basic_maths: basic}
+    skills: ["teaching_kids", "lesson_planning"]
+    skill_depth: {teaching_kids: intermediate, lesson_planning: intermediate}
     fields: ["education_teaching"]
     free_alternative_id: null
     why_paid: null
@@ -5078,10 +5078,10 @@ courses:
     device: "computer"
     mode: "online"
     credential: {en: "Certificate of completion", hi: "कोर्स पूरा करने का सर्टिफ़िकेट"}
-    recognition: "government"
+    recognition: "completion"  # a catalogue of partner courses; certificate of completion only
     prerequisites: []
     skills: ["data_analysis", "ai_tools_basics", "cloud_basics"]
-    skill_depth: {data_analysis: intermediate, ai_tools_basics: intermediate, cloud_basics: intermediate}
+    skill_depth: {data_analysis: basic, ai_tools_basics: basic, cloud_basics: basic}
     fields: ["data_analytics", "it_support", "web_app_dev"]
     free_alternative_id: null
     why_paid: null
