@@ -94,6 +94,9 @@ cities:
   - name: Guwahati
     state: Assam
     aliases: ["guwahati", "gauhati", "गुवाहाटी", "গুৱাহাটী"]
+  - name: Agra
+    state: Uttar Pradesh
+    aliases: ["agra", "आगरा"]
 
 # Role families. `keywords` are matched against the job TITLE (case-insensitive, substring
 # on word boundaries for Latin script). `search_queries` are what query-based sources

@@ -1,0 +1,38 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "AwPbrUYnSDqoxabRZ",
+ "fetched_at": "2026-10-01T10:26:09.956Z",
+ "city": "agra",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Agra",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "261225015138",
+   "title": "Electrician",
+   "company": "Tapan Agro Industries",
+   "location": "Agra",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T17:29:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-tapan-agro-industries-agra-0-to-5-years-261225015138"
+  }
+ ]
+}

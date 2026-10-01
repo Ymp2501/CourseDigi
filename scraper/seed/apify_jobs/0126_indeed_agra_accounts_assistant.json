@@ -1,0 +1,63 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "BxsDGKRkGWGSZ2ULe",
+ "fetched_at": "2026-10-01T10:26:01.258Z",
+ "city": "agra",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Agra",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "6822db83ba5aee69",
+   "title": "Cashier",
+   "company": "Online Dimple Collection",
+   "location": "Agra",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T12:02:51.623Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6822db83ba5aee69"
+  },
+  {
+   "source_job_id": "0cd8c427b7703b0f",
+   "title": "Cashier/ billing executive",
+   "company": "A Womans Place",
+   "location": "Agra",
+   "salary_text": "₹12,999 - ₹19,999 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T14:51:15.140Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0cd8c427b7703b0f"
+  },
+  {
+   "source_job_id": "f44ce25e6e993eb9",
+   "title": "General Cashier - Fairmont Agra",
+   "company": "Accor",
+   "location": "Agra",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T09:02:35.652Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f44ce25e6e993eb9"
+  },
+  {
+   "source_job_id": "4c1628e92cd97c44",
+   "title": "Accounts Assistant",
+   "company": "Indian Ceramic House",
+   "location": "Agra",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T04:56:55.789Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4c1628e92cd97c44"
+  }
+ ]
+}

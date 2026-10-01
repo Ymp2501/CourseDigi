@@ -392,6 +392,8 @@ numbers inside URLs become `phone-redacted`, and "Contact person - <name>" is re
 
 Added 2026-09-29/30 for the 10 new cities (owner decision 2026-09-29, see "Legal / ToS" above). Per-run details and
 costs are in `seed/apify_jobs/MANIFEST.md`; the format and importer are described in README.md ("Apify job seed").
+Agra was added on 2026-10-01 with the same method (Indeed + Naukri, 12 runs, about $0.03; files 0122–0133).
+An ad listed in several cities is counted once, so a few multi-city Naukri ads moved from Varanasi / Kolkata to Agra.
 
 ## Method
 

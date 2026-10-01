@@ -1,0 +1,47 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "ee90zvsZWhXd5Maoa",
+ "fetched_at": "2026-10-01T10:26:13.837Z",
+ "city": "agra",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Agra",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0018,
+ "items": [
+  {
+   "source_job_id": "290926029227",
+   "title": "Data Entry Executive",
+   "company": "Campaignwala",
+   "location": "Agra",
+   "salary_text": "2-4.25 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T15:37:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-executive-campaignwala-agra-0-to-4-years-290926029227"
+  },
+  {
+   "source_job_id": "240926016813",
+   "title": "Back Office Executive",
+   "company": "Raghunandan Capital",
+   "location": "Agra",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T12:00:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-raghunandan-capital-agra-0-to-1-years-240926016813"
+  }
+ ]
+}

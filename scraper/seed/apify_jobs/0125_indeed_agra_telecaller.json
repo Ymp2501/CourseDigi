@@ -1,0 +1,73 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "QqAgxWDxvctT1Zyg8",
+ "fetched_at": "2026-10-01T10:25:59.100Z",
+ "city": "agra",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Agra",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0015,
+ "items": [
+  {
+   "source_job_id": "010b1d416271088f",
+   "title": "Senior Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "UP (outside the city)",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T09:23:47.523Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=010b1d416271088f"
+  },
+  {
+   "source_job_id": "7dc121c9dd710b24",
+   "title": "Field Sales Executive",
+   "company": "Ishan Ceramic (P) Ltd",
+   "location": "Agra",
+   "salary_text": "₹12,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T12:11:12.866Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7dc121c9dd710b24"
+  },
+  {
+   "source_job_id": "f9e0f7843ba5c225",
+   "title": "Field Sales Executive",
+   "location": "UP (outside the city)",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T10:52:34.429Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f9e0f7843ba5c225"
+  },
+  {
+   "source_job_id": "8a6b22835ac88ba5",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Agra",
+   "salary_text": "₹30,512 - ₹40,176 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-26T08:53:16.955Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8a6b22835ac88ba5"
+  },
+  {
+   "source_job_id": "d5a034429bd1226c",
+   "title": "Field Sales Executive",
+   "company": "Skillyards Versatillity Pvt Ltd",
+   "location": "Agra",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T05:14:31.804Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d5a034429bd1226c"
+  }
+ ]
+}

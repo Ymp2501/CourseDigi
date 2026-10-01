@@ -189,3 +189,22 @@ Format of every `*.json`: `coursedigi.apify_jobs.v1`, one file per actor run (se
 | 0119_naukri_guwahati_data_entry_operator.json | vhUv6D4U6eh0UsGcl | guwahati | naukri | 1 | 1 | $0.0014 |
 | 0120_naukri_guwahati_telecaller.json | 29QQmAMRYXEbj5GAH | guwahati | naukri | 20 | 19 | $0.0090 |
 | 0121_naukri_guwahati_accounts_assistant.json | tIW7wx9yeIu06bPI9 | guwahati | naukri | 4 | 4 | $0.0026 |
+
+## Agra (added 2026-10-01, same method and fields as above)
+
+| file | run | board | items fetched | kept | est. cost |
+|---|---|---|---|---|---|
+| 0122_indeed_agra_electrician.json | vvkl2jAX3VjHn8n3r | indeed | 1 | 1 | $0.0011 |
+| 0123_indeed_agra_fitter.json | 9U7IA7oiTx9hAREUZ | indeed | 0 | 0 | $0.0010 |
+| 0124_indeed_agra_data_entry_operator.json | RsDfq8eX6hi7OLblE | indeed | 6 | 6 | $0.0016 |
+| 0125_indeed_agra_telecaller.json | QqAgxWDxvctT1Zyg8 | indeed | 5 | 5 | $0.0015 |
+| 0126_indeed_agra_accounts_assistant.json | BxsDGKRkGWGSZ2ULe | indeed | 4 | 4 | $0.0014 |
+| 0127_indeed_agra_home_tutor.json | y9Hufze9AYh5euawx | indeed | 0 | 0 | $0.0010 |
+| 0128_naukri_agra_electrician.json | AwPbrUYnSDqoxabRZ | naukri | 1 | 1 | $0.0014 |
+| 0129_naukri_agra_fitter.json | mJT28sff2k9nf8xLN | naukri | 3 | 3 | $0.0022 |
+| 0130_naukri_agra_data_entry_operator.json | ee90zvsZWhXd5Maoa | naukri | 2 | 2 | $0.0018 |
+| 0131_naukri_agra_telecaller.json | 96rPAlLmXfgoagHsK | naukri | 20 | 19 | $0.0090 |
+| 0132_naukri_agra_accounts_assistant.json | rYdP8h3bn4sqOAcXt | naukri | 1 | 1 | $0.0014 |
+| 0133_naukri_agra_home_tutor.json | JgkOKNQmZnXZMusE9 | naukri | 11 | 10 | $0.0054 |
+
+Agra estimated spend: **$0.029**.
