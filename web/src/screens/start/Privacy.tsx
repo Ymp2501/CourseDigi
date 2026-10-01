@@ -13,7 +13,7 @@ import { StateView, errorMessageKey } from '../../components/StateView';
 /**
  * Plain-language notice for the device-only account model. During "Get started" it ends with ONE
  * button that saves a profile on this device. Under 18, a parent or guardian must agree first (India's
- * DPDP Act 2023: consent for a child's data comes from the parent). Opened from the menu/footer it is read-only.
+ * DPDP Act 2023: consent for a child's data comes from the parent); without that, guest mode (nothing saved). Opened from the menu/footer it is read-only.
  */
 export default function Privacy() {
   const { t } = useI18n();
@@ -94,6 +94,12 @@ export default function Privacy() {
           )}
           {error && <div role="alert"><FieldError id="privacy-err">{error}</FieldError></div>}
           <Pill arrow block onClick={agree}>{t(minor ? 'privacy.agreeParent' : 'privacy.agree')}</Pill>
+          {minor && (
+            <>
+              <p className="muted">{t('privacy.guestHint')}</p>
+              <Pill variant="light" block onClick={asGuest}>{t('guestNotice.continue')}</Pill>
+            </>
+          )}
         </div>
       ) : (
         session.status === 'none' && <p><PillLink to="/start" arrow>{t('menu.getStarted')}</PillLink></p>

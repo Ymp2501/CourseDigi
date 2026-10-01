@@ -282,8 +282,8 @@ here so reviewers can see what was traded away.
 - **Now:** everyone sees the same privacy notice after the year of birth. Under 18, the lead asks them to
   read it with a parent or guardian, and the save button refuses (with a message) until they tick "My
   parent or guardian has read this and agrees to it". The profile is then saved on the device like an
-  adult's. `#/guest` only redirects (old links); guest mode remains only as the fallback when the browser
-  won't save.
+  adult's. Without the tick they can "Continue as guest" (nothing saved, as before). `#/guest` only
+  redirects (old links); guest mode is otherwise the fallback when the browser won't save.
 - **Caveat (DPDP Act 2023, s. 9):** the Act asks for *verifiable* consent of a parent/guardian for a
   child's data. A self-ticked box is a declaration, not verification. What keeps the risk low: the data
   stays on the learner's device (CourseDigi keeps no copy and receives only anonymous answers for a
