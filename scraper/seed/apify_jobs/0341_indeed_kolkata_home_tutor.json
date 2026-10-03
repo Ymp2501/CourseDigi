@@ -1,0 +1,128 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "cKmnVULBELiW4R6c7",
+ "fetched_at": "2026-10-02T15:40:20.976Z",
+ "city": "kolkata",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Kolkata",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 10,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.002,
+ "items": [
+  {
+   "source_job_id": "0181a94e969d0b53",
+   "title": "Social Media Executive",
+   "company": "Digital Mitro Private Limited",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-02T11:12:40.155Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0181a94e969d0b53"
+  },
+  {
+   "source_job_id": "03197df2de7745f9",
+   "title": "Social Media Executive (Jewelry)",
+   "company": "SINGEM LIFESKILLS",
+   "location": "Kolkata",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T09:14:56.900Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=03197df2de7745f9"
+  },
+  {
+   "source_job_id": "d2a58c5c166b7aa0",
+   "title": "Social Media Executive",
+   "company": "WHITE ZONE DENTAL CLINIC",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹16,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-01T09:46:00.044Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d2a58c5c166b7aa0"
+  },
+  {
+   "source_job_id": "76930bb0d08e21d3",
+   "title": "Social Media Executive",
+   "company": "Saburi Ply",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T08:10:14.572Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=76930bb0d08e21d3"
+  },
+  {
+   "source_job_id": "7897eceba1d39885",
+   "title": "Social Media Executive",
+   "company": "Trisita Engineering LLP",
+   "location": "Kolkata",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T07:15:41.577Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7897eceba1d39885"
+  },
+  {
+   "source_job_id": "651e6f856278b0e3",
+   "title": "Social Media Executive",
+   "company": "Aspire Digital Media",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T07:27:04.245Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=651e6f856278b0e3"
+  },
+  {
+   "source_job_id": "5a2048b5d547f2bc",
+   "title": "Social Media Executive",
+   "company": "Boutiqbiz",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T06:22:51.811Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5a2048b5d547f2bc"
+  },
+  {
+   "source_job_id": "b425e722d59379a3",
+   "title": "Computer Hardware Technician",
+   "company": "I SERVER INFOTECH",
+   "location": "Kolkata",
+   "salary_text": "₹8,811 - ₹16,984 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T16:55:43.821Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b425e722d59379a3"
+  },
+  {
+   "source_job_id": "0ce8ca06e498ccd2",
+   "title": "Social Media Executive / Content Creator",
+   "company": "Digital Mitro Private Limited",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹16,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-22T14:25:47.783Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0ce8ca06e498ccd2"
+  },
+  {
+   "source_job_id": "8a136500bce8fd48",
+   "title": "Outreach & Social Media Executive",
+   "company": "Ozone India",
+   "location": "Kolkata",
+   "salary_text": "₹5,000 - ₹6,000 a month",
+   "employment_type": "Part-time, Full-time, Freelance",
+   "posted_at": "2026-09-22T10:48:56.140Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8a136500bce8fd48"
+  }
+ ]
+}

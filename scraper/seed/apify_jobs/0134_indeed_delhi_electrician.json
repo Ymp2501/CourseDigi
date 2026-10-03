@@ -1,0 +1,163 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "5Rq4d9o6ZWwUoTJkW",
+ "fetched_at": "2026-10-02T15:34:20.778Z",
+ "city": "delhi",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Delhi",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 14,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0024,
+ "items": [
+  {
+   "source_job_id": "58996f39c457441a",
+   "title": "Apprentice Electrician",
+   "company": "TPDDL",
+   "location": "DL (outside the city)",
+   "salary_text": "₹40,000 - ₹50,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-02T13:13:45.407Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=58996f39c457441a"
+  },
+  {
+   "source_job_id": "06e8c3a50439ddbf",
+   "title": "Electrician / Electrical Fitter",
+   "company": "SVAC Technologies",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T18:55:23.995Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=06e8c3a50439ddbf"
+  },
+  {
+   "source_job_id": "d8c59c79b03703be",
+   "title": "ITI Solar Technician",
+   "company": "washdown solar pvt ltd",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:14:47.581Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d8c59c79b03703be"
+  },
+  {
+   "source_job_id": "3a3bb3ce483275f3",
+   "title": "ITI Electrician Solar",
+   "company": "washdown solar pvt ltd",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T05:10:47.585Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3a3bb3ce483275f3"
+  },
+  {
+   "source_job_id": "830f9c03abc452df",
+   "title": "ITI Electrician",
+   "company": "washdown solar pvt ltd",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:08:58.474Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=830f9c03abc452df"
+  },
+  {
+   "source_job_id": "33e878a38431b593",
+   "title": "Control Panel Electrician",
+   "company": "Crescent Refrigeration pvt ltd",
+   "location": "Delhi",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T04:14:17.670Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=33e878a38431b593"
+  },
+  {
+   "source_job_id": "7cda4415098f31db",
+   "title": "Electrician",
+   "company": "SEVEN SEAS HOTEL",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T12:42:10.168Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7cda4415098f31db"
+  },
+  {
+   "source_job_id": "bb994571e26ebd25",
+   "title": "Electrician",
+   "company": "Gaursons India Ltd.",
+   "location": "Delhi",
+   "posted_at": "2026-09-28T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bb994571e26ebd25"
+  },
+  {
+   "source_job_id": "836636f68e5bb643",
+   "title": "Electrician",
+   "company": "SManik Technologies Pvt. Ltd.",
+   "location": "Delhi",
+   "salary_text": "₹28,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T06:24:01.766Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=836636f68e5bb643"
+  },
+  {
+   "source_job_id": "1b07de93f1a57e1c",
+   "title": "Electrician",
+   "company": "QPlus Staffing Globe",
+   "location": "DL (outside the city)",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:54:09.506Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1b07de93f1a57e1c"
+  },
+  {
+   "source_job_id": "8f71d6eb70c9e8df",
+   "title": "Licensed Electrician",
+   "company": "Geetu Electrical Systems pvt Ltd",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T10:25:20.024Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8f71d6eb70c9e8df"
+  },
+  {
+   "source_job_id": "b7784e21133ebcf7",
+   "title": "Sr.Electrician",
+   "company": "Geetu Electrical Systems pvt Ltd",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T08:58:36.945Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b7784e21133ebcf7"
+  },
+  {
+   "source_job_id": "8d1391044f6ca442",
+   "title": "Urgent: Need 15 Electricians, Plumbers & AC Technicians - Daily Pay",
+   "location": "Delhi",
+   "salary_text": "₹1 - ₹35,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-20T13:50:49.514Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8d1391044f6ca442"
+  },
+  {
+   "source_job_id": "ef593aa80176ce81",
+   "title": "Electrician",
+   "company": "Smart Joules",
+   "location": "DL (outside the city)",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-26T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ef593aa80176ce81"
+  }
+ ]
+}

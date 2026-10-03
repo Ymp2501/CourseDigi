@@ -1,0 +1,284 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "QVeo5Dte6EQPq56pC",
+ "fetched_at": "2026-10-02T15:34:27.231Z",
+ "city": "patna",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Patna",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0035,
+ "items": [
+  {
+   "source_job_id": "1e937eb495825013",
+   "title": "Back Office Coordinator",
+   "company": "S. T. GROUP OF INSTITUTIONS",
+   "location": "Patna",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T07:16:34.593Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1e937eb495825013"
+  },
+  {
+   "source_job_id": "8f67c9e1af11ef45",
+   "title": "Back-Office Executive cum Executive Assistant to Director",
+   "company": "Rose Medicare Pvt Ltd",
+   "location": "Patna",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T13:30:22.714Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8f67c9e1af11ef45"
+  },
+  {
+   "source_job_id": "244837540bbfe091",
+   "title": "Back Office Co-ordinator",
+   "company": "Vayu properties",
+   "location": "Patna",
+   "salary_text": "₹9,680 - ₹26,789 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-27T09:41:56.508Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=244837540bbfe091"
+  },
+  {
+   "source_job_id": "85bf92048b066fde",
+   "title": "Back Office Executive (Operations)",
+   "company": "Prime Group",
+   "location": "Patna",
+   "salary_text": "₹8,000 - ₹31,495 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-26T07:34:40.106Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=85bf92048b066fde"
+  },
+  {
+   "source_job_id": "689791aaa47e6be3",
+   "title": "Back Office Co-ordinator",
+   "company": "Shobha enterprises",
+   "location": "Patna",
+   "salary_text": "₹9,680 - ₹26,789 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-26T02:13:28.725Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=689791aaa47e6be3"
+  },
+  {
+   "source_job_id": "8c590110672e9811",
+   "title": "Back Office Executive (Operations)",
+   "company": "Prime Group",
+   "location": "Patna",
+   "salary_text": "₹8,000 - ₹31,495 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-25T12:56:31.598Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8c590110672e9811"
+  },
+  {
+   "source_job_id": "8effed751a7fded9",
+   "title": "Back Office Co-ordinator",
+   "location": "Patna",
+   "salary_text": "₹9,677 - ₹26,778 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-25T09:14:03.002Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8effed751a7fded9"
+  },
+  {
+   "source_job_id": "89cb58f16d3fc619",
+   "title": "Back Office Co-ordinator",
+   "location": "Patna",
+   "salary_text": "₹2,700 - ₹3,300 a day",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T08:27:48.702Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=89cb58f16d3fc619"
+  },
+  {
+   "source_job_id": "c91afa22b6b184e1",
+   "title": "Data Entry Operator (DEO)",
+   "location": "Patna",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T04:53:24.888Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c91afa22b6b184e1"
+  },
+  {
+   "source_job_id": "051661852a5e4382",
+   "title": "Back Office Co-ordinator",
+   "location": "Patna",
+   "salary_text": "₹9,677 - ₹26,778 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-22T09:31:38.497Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=051661852a5e4382"
+  },
+  {
+   "source_job_id": "2ac204838eab80e2",
+   "title": "Back Office Executive",
+   "location": "BR (outside the city)",
+   "salary_text": "₹10,734 - ₹31,492 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-22T06:27:14.508Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2ac204838eab80e2"
+  },
+  {
+   "source_job_id": "1546610078c4fc1b",
+   "title": "back office",
+   "company": "Vishal Enterprise",
+   "location": "Patna",
+   "salary_text": "₹10,734 - ₹31,492 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-22T02:04:50.016Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1546610078c4fc1b"
+  },
+  {
+   "source_job_id": "19b47bb8b09aca0e",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Shiksha.Com",
+   "location": "Patna",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T12:15:28.992Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=19b47bb8b09aca0e"
+  },
+  {
+   "source_job_id": "1b7fb1d47f498c54",
+   "title": "Back Office Executive",
+   "company": "Delcon homes pvt . ltd",
+   "location": "Patna",
+   "salary_text": "₹10,711 - ₹31,455 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-21T09:43:14.856Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1b7fb1d47f498c54"
+  },
+  {
+   "source_job_id": "c50fdf886df7adf5",
+   "title": "Back Office Co-ordinator",
+   "location": "Patna",
+   "salary_text": "₹9,675 - ₹26,425 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-21T07:27:54.434Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c50fdf886df7adf5"
+  },
+  {
+   "source_job_id": "5ea735732fa8f06f",
+   "title": "Back Office Co-ordinator",
+   "company": "Delcon homes pvt . ltd",
+   "location": "Patna",
+   "salary_text": "₹9,675 - ₹26,774 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-20T10:26:55.448Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5ea735732fa8f06f"
+  },
+  {
+   "source_job_id": "21992ca8033675a9",
+   "title": "Back Office Co-ordinator",
+   "location": "Patna",
+   "salary_text": "₹2,700 - ₹3,300 a day",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-20T08:27:19.017Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=21992ca8033675a9"
+  },
+  {
+   "source_job_id": "6acf6bab6739f25e",
+   "title": "Back Office Coordinator",
+   "company": "Ambey Enterprise",
+   "location": "Patna",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-19T12:19:28.057Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6acf6bab6739f25e"
+  },
+  {
+   "source_job_id": "96d7024b503cf647",
+   "title": "Back Office Co-ordinator",
+   "location": "Patna",
+   "salary_text": "₹9,674 - ₹26,774 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-19T11:37:44.921Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=96d7024b503cf647"
+  },
+  {
+   "source_job_id": "cfa9199f13eeea8e",
+   "title": "Back Office Co-ordinator",
+   "location": "Patna",
+   "salary_text": "₹9,674 - ₹26,774 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-19T11:31:47.189Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cfa9199f13eeea8e"
+  },
+  {
+   "source_job_id": "cd12092a72578d03",
+   "title": "Back Office Coordinator",
+   "company": "Maa Laxmi Enterprises Pivate Limited",
+   "location": "Patna",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-09-19T06:45:38.787Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cd12092a72578d03"
+  },
+  {
+   "source_job_id": "bc85c885146eda7d",
+   "title": "Back Office Executive",
+   "company": "kunal enterprises",
+   "location": "BR (outside the city)",
+   "salary_text": "₹10,711 - ₹31,455 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-19T02:52:48.198Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bc85c885146eda7d"
+  },
+  {
+   "source_job_id": "e01496a107d91c4f",
+   "title": "Back office Executive",
+   "company": "Realex Servicon Pvt Ltd",
+   "location": "BR (outside the city)",
+   "salary_text": "₹10,730 - ₹31,497 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-19T02:48:34.980Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e01496a107d91c4f"
+  },
+  {
+   "source_job_id": "9861a14609d7e449",
+   "title": "Back Office Executive",
+   "company": "kunal enterprises",
+   "location": "Patna",
+   "salary_text": "₹10,711 - ₹31,455 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-19T02:45:08.189Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9861a14609d7e449"
+  },
+  {
+   "source_job_id": "22bc3203c899c336",
+   "title": "Back office Executive",
+   "company": "Realex Servicon Pvt Ltd",
+   "location": "BR (outside the city)",
+   "salary_text": "₹10,730 - ₹31,497 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-19T02:41:05.875Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=22bc3203c899c336"
+  }
+ ]
+}

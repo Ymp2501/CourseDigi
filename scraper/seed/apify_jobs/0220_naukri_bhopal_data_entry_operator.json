@@ -1,0 +1,157 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "GeSJQTmozVjvrKDmD",
+ "fetched_at": "2026-10-02T15:37:53.920Z",
+ "city": "bhopal",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Bhopal",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 12,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0058,
+ "items": [
+  {
+   "source_job_id": "021026011756",
+   "title": "Technical Support Analyst",
+   "company": "Talent Acquaintance",
+   "location": "Bhopal",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T15:53:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-support-analyst-talent-acquaintance-kolkata-bhopal-visakhapatnam-0-to-5-years-021026011756"
+  },
+  {
+   "source_job_id": "021026010635",
+   "title": "Customer Care Associate",
+   "company": "Talent Acquaintance",
+   "location": "Bhopal",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T13:11:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-associate-talent-acquaintance-bhopal-indore-jaipur-0-to-5-years-021026010635"
+  },
+  {
+   "source_job_id": "021026010343",
+   "title": "Customer Support Representative || International Voice Process",
+   "company": "Talent Acquaintance",
+   "location": "Bhopal",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:37:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-representative-international-voice-process-talent-acquaintance-bhopal-indore-nagpur-0-to-5-years-021026010343"
+  },
+  {
+   "source_job_id": "011026028968",
+   "title": "Commercial Profile",
+   "company": "UltraTech Cement",
+   "location": "Bhopal",
+   "salary_text": "1.25-4 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-commercial-profile-ultratech-cement-bhopal-dhar-khargone-0-to-6-years-011026028968"
+  },
+  {
+   "source_job_id": "300926000205",
+   "title": "Urgent hiring For Back Office Manager",
+   "company": "Vision Enterprises",
+   "location": "Bhopal",
+   "salary_text": "4.25-15 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T00:56:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-back-office-manager-vision-enterprises-bhopal-gwalior-indore-0-to-5-years-300926000205"
+  },
+  {
+   "source_job_id": "290926032700",
+   "title": "Data Entry Executive",
+   "company": "Crystree Solutions",
+   "location": "Bhopal",
+   "salary_text": "2.25-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Part Time, Permanent",
+   "posted_at": "2026-09-29T17:05:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-executive-campaignwala-bhopal-0-to-4-years-290926032700"
+  },
+  {
+   "source_job_id": "230926007718",
+   "title": "Customer Care Representative",
+   "company": "Talent Acquaintance",
+   "location": "Bhopal",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T10:32:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-representative-talent-acquaintance-kolkata-bhopal-gandhinagar-0-to-5-years-230926007718"
+  },
+  {
+   "source_job_id": "110926015509",
+   "title": "HR cum Backoffice 0-2 Exp Loc- MP Nagar /narayan nagar Bhopal",
+   "company": "Vishwakarma Consultancy",
+   "location": "Bhopal",
+   "salary_text": "1.25-1.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-19T15:38:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-backoffice-0-2-exp-loc-mp-nagar-narayan-nagar-bhopal-vishwakarma-consultancy-bhopal-0-to-5-years-110926015509"
+  },
+  {
+   "source_job_id": "110926016252",
+   "title": "Data Entry Operator",
+   "company": "DBS Enterprise",
+   "location": "Bhopal",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-11T15:56:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-operator-dbs-enterprise-bhopal-gwalior-indore-0-to-5-years-110926016252"
+  },
+  {
+   "source_job_id": "100926014389",
+   "title": "Commercial Profile",
+   "company": "UltraTech Cement",
+   "location": "Bhopal",
+   "salary_text": "1.25-4 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T12:08:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-commercial-profile-ultratech-cement-bhopal-dhar-khargone-0-to-6-years-100926014389"
+  },
+  {
+   "source_job_id": "080926027942",
+   "title": "Urgent Hiring | Customer Support | Bhopal | Freshers",
+   "company": "Sutherland",
+   "location": "Bhopal",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-08T16:51:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-customer-support-bhopal-freshers-sutherland-bhopal-0-to-1-years-080926027942"
+  },
+  {
+   "source_job_id": "070926500089",
+   "title": "Office Assistant",
+   "company": "Feedsco Global",
+   "location": "Bhopal",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T11:05:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-office-assistant-feedsco-global-private-limited-bhopal-0-to-2-years-070926500089"
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "G6uk4Aj4L8bg8fYL2",
+ "fetched_at": "2026-10-02T15:38:06.763Z",
+ "city": "bengaluru",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Bengaluru",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 14,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0024,
+ "items": [
+  {
+   "source_job_id": "0e9a6519aacdb667",
+   "title": "Floor Manager, Cashier and Telecaller",
+   "company": "Tanishq jewellery",
+   "location": "KA (outside the city)",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-02T09:01:34.098Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0e9a6519aacdb667"
+  },
+  {
+   "source_job_id": "9773f1625b6c488e",
+   "title": "Cashier",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T12:00:00.727Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9773f1625b6c488e"
+  },
+  {
+   "source_job_id": "60b9c3afe335841b",
+   "title": "Accounts Assistant",
+   "company": "S.R. Consultants",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T06:07:57.743Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=60b9c3afe335841b"
+  },
+  {
+   "source_job_id": "af902a0e6ca4c9b3",
+   "title": "Accounts Assistant",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T06:23:51.495Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=af902a0e6ca4c9b3"
+  },
+  {
+   "source_job_id": "35c4bbc93171d55d",
+   "title": "Cashier (Restaurant Billing)",
+   "company": "HSR HIGH STREET",
+   "location": "Bengaluru",
+   "salary_text": "₹17,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-26T05:48:59.109Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=35c4bbc93171d55d"
+  },
+  {
+   "source_job_id": "13610e217cc9074f",
+   "title": "Service Cashier",
+   "company": "Burma Burma Restaurant & Tea Room",
+   "location": "Bengaluru",
+   "salary_text": "₹8,327 - ₹24,781 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T12:15:36.311Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=13610e217cc9074f"
+  },
+  {
+   "source_job_id": "dd507814c958db9b",
+   "title": "Accounts Assistant",
+   "company": "Watchdata Technologies (India) Pvt Ltd",
+   "location": "Bengaluru",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T05:34:59.373Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dd507814c958db9b"
+  },
+  {
+   "source_job_id": "24aee2229a5bc581",
+   "title": "Cashier/Shop Assistant",
+   "company": "Urban Fusion Foods",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T05:30:51.449Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=24aee2229a5bc581"
+  },
+  {
+   "source_job_id": "44afa033c853e2c0",
+   "title": "Accounts Assistant",
+   "company": "Bionutriz Healthcare Pvt Ltd",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹28,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T05:19:51.472Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=44afa033c853e2c0"
+  },
+  {
+   "source_job_id": "6c53adf87b13ddbe",
+   "title": "Cashier",
+   "company": "11thzense Foods Pvt Ltd",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-23T07:49:34.356Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6c53adf87b13ddbe"
+  },
+  {
+   "source_job_id": "6891ec41949a9748",
+   "title": "Cashier",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T07:18:30.760Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6891ec41949a9748"
+  },
+  {
+   "source_job_id": "f08a5544d3928b1a",
+   "title": "Cashier",
+   "company": "Ammas Pastries",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T06:47:11.897Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f08a5544d3928b1a"
+  },
+  {
+   "source_job_id": "07455bf540194ebb",
+   "title": "Accounts Assistant",
+   "company": "Kundapur and Co LLP",
+   "location": "Bengaluru",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T09:44:08.545Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=07455bf540194ebb"
+  },
+  {
+   "source_job_id": "bf310a5e30cdda54",
+   "title": "Accounts Assistant",
+   "company": "Bosq",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T05:17:32.193Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bf310a5e30cdda54"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "K87WOtOpavrkAKMG5",
+ "fetched_at": "2026-10-02T15:38:25.003Z",
+ "city": "bhubaneswar",
+ "source": "naukri",
+ "query": "telecaller, field sales executive",
+ "location": "Bhubaneswar",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "021026013539",
+   "title": "Field Sales Executive",
+   "company": "Huts4u",
+   "location": "Bhubaneswar",
+   "salary_text": "2.16-2.4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T19:49:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-huts4u-bhubaneswar-0-to-5-years-021026013539"
+  },
+  {
+   "source_job_id": "011026037951",
+   "title": "Financial Services Associate || Hdfc || Bhubaneswar",
+   "company": "Profex Tech",
+   "location": "Bhubaneswar",
+   "salary_text": "1.5-2.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T19:09:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-financial-services-associate-hdfc-bhubaneswar-profex-tech-bhubaneswar-0-to-5-years-011026037951"
+  },
+  {
+   "source_job_id": "011026028724",
+   "title": "Telecalling Executive",
+   "company": "Prime Placement Solution",
+   "location": "Bhubaneswar",
+   "salary_text": "1.68-1.8 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T16:58:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecalling-executive-prime-placement-solution-bhubaneswar-0-to-2-years-011026028724"
+  },
+  {
+   "source_job_id": "011026021815",
+   "title": "Walk-in || Mega Walk in - Banking Industry @ Bhubaneswar( Odisha)",
+   "company": "Axis Bank",
+   "location": "Bhubaneswar",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T15:02:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mega-walk-in-banking-industry-bhubaneswar-odisha-axis-bank-bhubaneswar-cuttack-jajpur-0-to-5-years-011026021815"
+  },
+  {
+   "source_job_id": "220526026402",
+   "title": "Customer Support Executive",
+   "company": "Good Life Placements Glp",
+   "location": "Bhubaneswar",
+   "salary_text": "3.25-4.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T11:43:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-good-life-placements-glp-bhubaneswar-cuttack-bareilly-siliguri-patna-jabalpur-jamshedpur-jaipur-raipur-0-to-5-years-220526026402"
+  },
+  {
+   "source_job_id": "070425010027",
+   "title": "Sales Executive | BDE | Freshers Hiring | 6-8 LPA",
+   "company": "PlanetSpark",
+   "location": "Bhubaneswar",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T10:49:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-bde-freshers-hiring-6-8-lpa-planetspark-bhubaneswar-kolkata-ahmedabad-0-to-3-years-070425010027"
+  },
+  {
+   "source_job_id": "110125007307",
+   "title": "Sales Executive | BDE | Freshers | Urgent Hiring",
+   "company": "PlanetSpark",
+   "location": "Bhubaneswar",
+   "salary_text": "6.5-7.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T10:48:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-bde-freshers-urgent-hiring-planetspark-bhubaneswar-chandigarh-bengaluru-0-to-3-years-110125007307"
+  },
+  {
+   "source_job_id": "300926030296",
+   "title": "Tele Sales Executive",
+   "company": "Cirruscloudsystems.com",
+   "location": "Bhubaneswar",
+   "salary_text": "1.2-1.44 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:55:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-sales-executive-cirruscloudsystems-com-bhubaneswar-0-to-1-years-300926030296"
+  },
+  {
+   "source_job_id": "300926029900",
+   "title": "Sales Executive (CASA)",
+   "company": "Utkarsh Small Finance Bank",
+   "location": "Bhubaneswar",
+   "salary_text": "2.25-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:46:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-casa-utkarsh-small-finance-bank-bhubaneswar-bhilai-bilaspur-0-to-4-years-300926029900"
+  },
+  {
+   "source_job_id": "300926929743",
+   "title": "Customer Support | Freshers | Telecom process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Bhubaneswar",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:45:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-freshers-telecom-process-professional-daydream-bhubaneswar-0-to-5-years-300926929743"
+  },
+  {
+   "source_job_id": "300926929043",
+   "title": "Freshers - Customer Support",
+   "company": "Daydream Recruiters",
+   "location": "Bhubaneswar",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:38:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-customer-support-daydream-private-limited-bhubaneswar-0-to-5-years-300926929043"
+  },
+  {
+   "source_job_id": "300926928867",
+   "title": "Customer Support Voice Fresher",
+   "company": "Daydream Recruiters",
+   "location": "Bhubaneswar",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:36:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-voice-fresher-daydream-private-limited-bhubaneswar-0-to-5-years-300926928867"
+  },
+  {
+   "source_job_id": "300926928598",
+   "title": "Voice process - Freshers",
+   "company": "Daydream Recruiters",
+   "location": "Bhubaneswar",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:33:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-voice-process-freshers-daydream-private-limited-bhubaneswar-0-to-5-years-300926928598"
+  },
+  {
+   "source_job_id": "300926014132",
+   "title": "Field Sales Executive",
+   "company": "Motwani Furnishers",
+   "location": "Bhubaneswar",
+   "salary_text": "2.4-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T13:01:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-motwani-furnishers-bhubaneswar-0-to-2-years-300926014132"
+  },
+  {
+   "source_job_id": "300926004942",
+   "title": "Sales Executive",
+   "company": "Wilyfox Media House",
+   "location": "Bhubaneswar",
+   "salary_text": "96,000-1.56 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T11:10:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-wilyfox-media-house-bhubaneswar-0-to-1-years-300926004942"
+  },
+  {
+   "source_job_id": "290926016117",
+   "title": "Tele Sales Executive",
+   "company": "Harimal Corporation",
+   "location": "Bhubaneswar",
+   "salary_text": "96,000-1.2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T11:06:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-sales-executive-harimal-corporation-bhubaneswar-0-to-1-years-290926016117"
+  },
+  {
+   "source_job_id": "280926027632",
+   "title": "Telecalling Executive",
+   "company": "Subudhi Technoengineers",
+   "location": "Bhubaneswar",
+   "salary_text": "1.2-2.4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T18:25:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecalling-executive-subudhi-technoengineers-bhubaneswar-0-to-2-years-280926027632"
+  },
+  {
+   "source_job_id": "280926009170",
+   "title": "Hiring For customer support executive (Salary UPTO 38K )-Ahmedabad",
+   "company": "Jobdunia Services",
+   "location": "Bhubaneswar",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T12:32:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-customer-support-executive-salary-upto-38k-ahmedabad-jobdunia-services-bhubaneswar-cuttack-sundargarh-0-to-5-years-280926009170"
+  },
+  {
+   "source_job_id": "280926002908",
+   "title": "Sales Executive",
+   "company": "Risesmart Solutions",
+   "location": "Bhubaneswar",
+   "salary_text": "1.2-4.8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T10:48:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-risesmart-solutions-bhubaneswar-0-to-5-years-280926002908"
+  },
+  {
+   "source_job_id": "250926036875",
+   "title": "Field Sales Executive | Hdfc Bank Home Loan -On-Roll | Odisha",
+   "company": "Prior Hr Services Pune",
+   "location": "Bhubaneswar",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T20:12:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-hdfc-bank-home-loan-on-roll-odisha-prior-hr-services-pune-bhubaneswar-cuttack-rourkela-0-to-5-years-250926036875"
+  },
+  {
+   "source_job_id": "230926934473",
+   "title": "Any Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Bhubaneswar",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:38:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-any-fresher-hindco-recruitment-consultants-bhubaneswar-0-to-1-years-230926934473"
+  },
+  {
+   "source_job_id": "230926934380",
+   "title": "Customer Care Executive",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Bhubaneswar",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:37:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-hindco-recruitment-consultants-bhubaneswar-0-to-3-years-230926934380"
+  },
+  {
+   "source_job_id": "230926934179",
+   "title": "Customer Support Executive",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Bhubaneswar",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:35:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-hindco-recruitment-consultants-bhubaneswar-0-to-1-years-230926934179"
+  },
+  {
+   "source_job_id": "230926933598",
+   "title": "Bsc - Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Bhubaneswar",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:29:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bsc-fresher-hindco-recruitment-consultants-bhubaneswar-0-to-5-years-230926933598"
+  }
+ ]
+}

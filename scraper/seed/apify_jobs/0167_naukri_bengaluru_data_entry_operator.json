@@ -1,0 +1,535 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "ZZObSkHcws5nOP4CT",
+ "fetched_at": "2026-10-02T15:38:48.278Z",
+ "city": "bengaluru",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Bengaluru",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 50,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.021,
+ "items": [
+  {
+   "source_job_id": "021026013079",
+   "title": "Swiggy Process hiring Customer Service Executive(Voice/Chat Process)",
+   "company": "Ayka Communication",
+   "location": "Bengaluru",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T18:27:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-swiggy-process-hiring-customer-service-executive-voice-chat-process-ayka-communication-kolkata-hyderabad-bengaluru-0-to-2-years-021026013079"
+  },
+  {
+   "source_job_id": "021026013057",
+   "title": "Swiggy Process hiring Customer Service Executive(Voice/Chat Process)",
+   "company": "Ayka Communication",
+   "location": "Bengaluru",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T18:23:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-swiggy-process-hiring-customer-service-executive-voice-chat-process-ayka-communication-kolkata-hyderabad-bengaluru-0-to-5-years-021026013057"
+  },
+  {
+   "source_job_id": "021026012888",
+   "title": "Back Office Operations Executive | Work From Home | Freshers Welcome",
+   "company": "Gens Hiree",
+   "location": "Bengaluru",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T18:06:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-operations-executive-work-from-home-freshers-welcome-gens-hiree-bengaluru-0-to-4-years-021026012888"
+  },
+  {
+   "source_job_id": "021026012886",
+   "title": "Data Entry Executive | Work From Home & Office Both",
+   "company": "Gens Hiree",
+   "location": "Bengaluru",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T18:06:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-executive-work-from-home-office-both-gens-hiree-bengaluru-0-to-4-years-021026012886"
+  },
+  {
+   "source_job_id": "021026012418",
+   "title": "Customer Support Executive",
+   "company": "Terraeon Milestone Management Services",
+   "location": "Bengaluru",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T17:13:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-terraeon-milestone-management-services-bengaluru-0-to-2-years-021026012418"
+  },
+  {
+   "source_job_id": "021026010616",
+   "title": "Customer Care Representative",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T13:08:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-representative-talent-acquaintance-mangaluru-bangalore-rural-bengaluru-0-to-5-years-021026010616"
+  },
+  {
+   "source_job_id": "021026010337",
+   "title": "Customer Care Executive || International Voice Process",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:37:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-international-voice-process-talent-acquaintance-kochi-chennai-bengaluru-0-to-5-years-021026010337"
+  },
+  {
+   "source_job_id": "011026038213",
+   "title": "Sales Coordinator",
+   "company": "Deep Consultancy",
+   "location": "Bengaluru",
+   "salary_text": "2.75-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T19:28:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-coordinator-deep-consultancy-bengaluru-0-to-5-years-011026038213"
+  },
+  {
+   "source_job_id": "011026931648",
+   "title": "Back Office Executive",
+   "company": "Atharv Consultants",
+   "location": "Bengaluru",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:45:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-atharv-consultants-bengaluru-0-to-2-years-011026931648"
+  },
+  {
+   "source_job_id": "011026031013",
+   "title": "Myntra Process hiring Customer Service Executive(Blended Process)",
+   "company": "Ayka Communication",
+   "location": "Bengaluru",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:36:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-myntra-process-hiring-customer-service-executive-blended-process-ayka-communication-kolkata-hyderabad-bengaluru-0-to-2-years-011026031013"
+  },
+  {
+   "source_job_id": "011026030829",
+   "title": "Myntra Process hiring Customer Service Executive(Blended Process)",
+   "company": "Ayka Communication",
+   "location": "Bengaluru",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:32:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-myntra-process-hiring-customer-service-executive-blended-process-ayka-communication-kolkata-hyderabad-bengaluru-0-to-5-years-011026030829"
+  },
+  {
+   "source_job_id": "011026929022",
+   "title": "Customer Care Representative || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:02:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-representative-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026929022"
+  },
+  {
+   "source_job_id": "011026929020",
+   "title": "Customer Relationship Executive || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:02:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-relationship-executive-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026929020"
+  },
+  {
+   "source_job_id": "011026929018",
+   "title": "Online Chat Representative",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-online-chat-representative-talent-acquaintance-bengaluru-0-to-5-years-011026929018"
+  },
+  {
+   "source_job_id": "011026929008",
+   "title": "Web Chat Associate || Non Voice process",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-web-chat-associate-non-voice-process-talent-acquaintance-bengaluru-0-to-5-years-011026929008"
+  },
+  {
+   "source_job_id": "011026929005",
+   "title": "Chat And Email Support Executive || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-and-email-support-executive-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026929005"
+  },
+  {
+   "source_job_id": "011026929001",
+   "title": "Customer Service | Voice and Chat | International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-voice-and-chat-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026929001"
+  },
+  {
+   "source_job_id": "011026929000",
+   "title": "Customer Support Executive || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026929000"
+  },
+  {
+   "source_job_id": "011026928999",
+   "title": "Chat Customer Service Representative",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-customer-service-representative-talent-acquaintance-bengaluru-0-to-5-years-011026928999"
+  },
+  {
+   "source_job_id": "011026928998",
+   "title": "Customer Support Associate|| International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-associate-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026928998"
+  },
+  {
+   "source_job_id": "011026928997",
+   "title": "Voice Process Associate || International BPO || Customer Service",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-voice-process-associate-international-bpo-customer-service-talent-acquaintance-bengaluru-0-to-5-years-011026928997"
+  },
+  {
+   "source_job_id": "011026928994",
+   "title": "Customer Care Executive || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026928994"
+  },
+  {
+   "source_job_id": "011026928987",
+   "title": "Chat Process Executive || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-process-executive-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026928987"
+  },
+  {
+   "source_job_id": "011026928986",
+   "title": "Technical Support Associate || Customer Support",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-support-associate-customer-support-talent-acquaintance-bengaluru-0-to-5-years-011026928986"
+  },
+  {
+   "source_job_id": "011026928984",
+   "title": "Customer Care Specialist || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-specialist-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026928984"
+  },
+  {
+   "source_job_id": "011026928983",
+   "title": "International Voice Process Executive",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-voice-process-executive-talent-acquaintance-bengaluru-0-to-5-years-011026928983"
+  },
+  {
+   "source_job_id": "011026928982",
+   "title": "Voice Specialist || Customer Support || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-voice-specialist-customer-support-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026928982"
+  },
+  {
+   "source_job_id": "011026928981",
+   "title": "Email Support Executive",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-email-support-executive-talent-acquaintance-bengaluru-0-to-5-years-011026928981"
+  },
+  {
+   "source_job_id": "011026928980",
+   "title": "Customer Service Executive || Internatioanl BPO || E-Commerce",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-executive-internatioanl-bpo-e-commerce-talent-acquaintance-bengaluru-0-to-5-years-011026928980"
+  },
+  {
+   "source_job_id": "011026928978",
+   "title": "Customer Care Representative || International Voice process",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-representative-international-voice-process-talent-acquaintance-bengaluru-0-to-5-years-011026928978"
+  },
+  {
+   "source_job_id": "011026928977",
+   "title": "Customer Care Representative || Internatioal BPO ||",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-representative-internatioal-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026928977"
+  },
+  {
+   "source_job_id": "011026928976",
+   "title": "Chat Support Executive || Non Voice BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-support-executive-non-voice-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026928976"
+  },
+  {
+   "source_job_id": "011026928973",
+   "title": "Process Associate || International BPO || Customer Support",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-process-associate-international-bpo-customer-support-talent-acquaintance-bengaluru-0-to-5-years-011026928973"
+  },
+  {
+   "source_job_id": "011026928969",
+   "title": "Chat Support Associate",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-support-associate-talent-acquaintance-bengaluru-0-to-5-years-011026928969"
+  },
+  {
+   "source_job_id": "011026928970",
+   "title": "Customer Support Executive || International BPO || Non Voice",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-international-bpo-non-voice-talent-acquaintance-bengaluru-0-to-5-years-011026928970"
+  },
+  {
+   "source_job_id": "011026928966",
+   "title": "Technical Customer Support Executive",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-customer-support-executive-talent-acquaintance-bengaluru-0-to-5-years-011026928966"
+  },
+  {
+   "source_job_id": "011026928963",
+   "title": "Customer Care Representative",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-representative-talent-acquaintance-bengaluru-0-to-5-years-011026928963"
+  },
+  {
+   "source_job_id": "011026928965",
+   "title": "Customer Service Executive || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-executive-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026928965"
+  },
+  {
+   "source_job_id": "011026928960",
+   "title": "Chat Support Executive || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-support-executive-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026928960"
+  },
+  {
+   "source_job_id": "011026928959",
+   "title": "Chat Customer Service Executive",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-customer-service-executive-talent-acquaintance-bengaluru-0-to-5-years-011026928959"
+  },
+  {
+   "source_job_id": "011026928957",
+   "title": "Customer Support Executive || International BPO || Non Voice process",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-international-bpo-non-voice-process-talent-acquaintance-bengaluru-0-to-5-years-011026928957"
+  },
+  {
+   "source_job_id": "011026928956",
+   "title": "Online Chat Representative || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-online-chat-representative-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026928956"
+  },
+  {
+   "source_job_id": "011026928955",
+   "title": "International BPO/KPO | Voice & Non Voice process",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-bpo-kpo-voice-non-voice-process-talent-acquaintance-bengaluru-0-to-5-years-011026928955"
+  },
+  {
+   "source_job_id": "011026928951",
+   "title": "Customer Care Associate",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-associate-talent-acquaintance-bengaluru-0-to-5-years-011026928951"
+  },
+  {
+   "source_job_id": "011026928952",
+   "title": "Web Chat Advisor || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-web-chat-advisor-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026928952"
+  },
+  {
+   "source_job_id": "011026928948",
+   "title": "US Non Voice process || Customer Care Executive || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-us-non-voice-process-customer-care-executive-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026928948"
+  },
+  {
+   "source_job_id": "011026928947",
+   "title": "Customer Support Associate",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-associate-talent-acquaintance-bengaluru-0-to-5-years-011026928947"
+  },
+  {
+   "source_job_id": "011026928946",
+   "title": "Customer Service Executive ||",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-executive-talent-acquaintance-bengaluru-0-to-5-years-011026928946"
+  },
+  {
+   "source_job_id": "011026928941",
+   "title": "Chat Customer Service Representative || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-customer-service-representative-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026928941"
+  },
+  {
+   "source_job_id": "011026928943",
+   "title": "Technical Support Associate || International BPO ||",
+   "company": "Talent Acquaintance",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:01:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-support-associate-international-bpo-talent-acquaintance-bengaluru-0-to-5-years-011026928943"
+  }
+ ]
+}

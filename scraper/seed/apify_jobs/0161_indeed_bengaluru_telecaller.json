@@ -1,0 +1,442 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "VNfDVQve77Z1nDhul",
+ "fetched_at": "2026-10-02T15:38:04.924Z",
+ "city": "bengaluru",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Bengaluru",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 44,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.0054,
+ "items": [
+  {
+   "source_job_id": "6cc620143b86874d",
+   "title": "Hiring: Telecaller – Multilingual Communication",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T11:46:00.248Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6cc620143b86874d"
+  },
+  {
+   "source_job_id": "0e9a6519aacdb667",
+   "title": "Floor Manager, Cashier and Telecaller",
+   "company": "Tanishq jewellery",
+   "location": "KA (outside the city)",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-02T09:01:34.098Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0e9a6519aacdb667"
+  },
+  {
+   "source_job_id": "6d83917ea8339b73",
+   "title": "Telecaller- Bangalore (Contractual)",
+   "company": "Flix SE",
+   "location": "Bengaluru",
+   "employment_type": "Contractual / Temporary",
+   "posted_at": "2026-10-01T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6d83917ea8339b73"
+  },
+  {
+   "source_job_id": "90165df96918ab6e",
+   "title": "Telecaller- Bangalore (Contractual)",
+   "company": "Flix SE",
+   "location": "Bengaluru",
+   "employment_type": "Contractual / Temporary",
+   "posted_at": "2026-10-01T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=90165df96918ab6e"
+  },
+  {
+   "source_job_id": "ea3b396d300517bb",
+   "title": "Field Sales Executive",
+   "company": "HCAH",
+   "location": "Bengaluru",
+   "salary_text": "₹10,512 - ₹35,178 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-01T11:36:04.080Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ea3b396d300517bb"
+  },
+  {
+   "source_job_id": "ed1ee10fb6ebaced",
+   "title": "Field Sales Executive",
+   "company": "Shree Trading Company",
+   "location": "Bengaluru",
+   "salary_text": "₹30,000 - ₹45,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-01T05:06:32.290Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ed1ee10fb6ebaced"
+  },
+  {
+   "source_job_id": "d6fa2ef3b70ece70",
+   "title": "Field Sales Executive",
+   "company": "Vitage Systems Pvt Ltd",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T04:57:29.450Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d6fa2ef3b70ece70"
+  },
+  {
+   "source_job_id": "1e41b495d3c13933",
+   "title": "Telecaller",
+   "company": "ROYALE CONCORDE INTERNATIONAL SCHOOL",
+   "location": "Bengaluru",
+   "salary_text": "₹22,000 - ₹28,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T18:18:24.634Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1e41b495d3c13933"
+  },
+  {
+   "source_job_id": "1e7b39ffbffb01ad",
+   "title": "Field Sales Executive",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T11:03:39.904Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1e7b39ffbffb01ad"
+  },
+  {
+   "source_job_id": "36904a8d7a60557b",
+   "title": "Telecaller",
+   "company": "kimberlite softwares",
+   "location": "Bengaluru",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T10:47:13.288Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=36904a8d7a60557b"
+  },
+  {
+   "source_job_id": "717899907a15783a",
+   "title": "Field Sales Executive",
+   "company": "Bukalo India Pvt Ltd",
+   "location": "Bengaluru",
+   "salary_text": "₹30,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T10:19:02.514Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=717899907a15783a"
+  },
+  {
+   "source_job_id": "751b792e8ba8a5ba",
+   "title": "Senior Field Sales Executive",
+   "company": "Laxmi Plastopack India Private Limited",
+   "location": "Bengaluru",
+   "salary_text": "₹35,000 - ₹70,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T08:01:07.684Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=751b792e8ba8a5ba"
+  },
+  {
+   "source_job_id": "6dc6e32005d49920",
+   "title": "Field Sales Executive",
+   "company": "CII - Model Career Centre",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T06:35:37.531Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6dc6e32005d49920"
+  },
+  {
+   "source_job_id": "b24578a053c9050d",
+   "title": "Telecaller / Inside Sales Executive",
+   "company": "Pragathi IT Ads",
+   "location": "Bengaluru",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T06:16:40.839Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b24578a053c9050d"
+  },
+  {
+   "source_job_id": "26c4db669314ae8b",
+   "title": "Field Sales Executive – B2B Coffee",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:57:29.813Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=26c4db669314ae8b"
+  },
+  {
+   "source_job_id": "bcf760bad443306f",
+   "title": "Telecaller / Customer Calling Executive",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:43:29.888Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bcf760bad443306f"
+  },
+  {
+   "source_job_id": "8dd065e0598ec79d",
+   "title": "Field Sales Executive",
+   "company": "shree umiya F-tech machines",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:27:38.455Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8dd065e0598ec79d"
+  },
+  {
+   "source_job_id": "83dd1675926d5897",
+   "title": "Field Sales Executive – Healthcare Services",
+   "company": "Path med care",
+   "location": "Bengaluru",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T04:46:42.327Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=83dd1675926d5897"
+  },
+  {
+   "source_job_id": "96bd2c7c045cf14a",
+   "title": "Telecaller Intern",
+   "location": "Bengaluru",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Contractual / Temporary",
+   "posted_at": "2026-09-29T04:36:12.759Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=96bd2c7c045cf14a"
+  },
+  {
+   "source_job_id": "23b0bd97133fc1d2",
+   "title": "Kannada Telecaller / Inside Sales Executive",
+   "company": "Xindo Window",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹28,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-28T13:46:25.555Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=23b0bd97133fc1d2"
+  },
+  {
+   "source_job_id": "b7f7629091d07f5d",
+   "title": "Field Sales Executive",
+   "company": "Vignesh Industries Private Limited",
+   "location": "Bengaluru",
+   "salary_text": "₹19,000 - ₹26,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T08:24:22.183Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b7f7629091d07f5d"
+  },
+  {
+   "source_job_id": "6688945e463d50e4",
+   "title": "Hindi Telecaller(Bangalore)",
+   "company": "sara infotech",
+   "location": "Bengaluru",
+   "salary_text": "₹22,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T07:24:08.871Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6688945e463d50e4"
+  },
+  {
+   "source_job_id": "af354bedf6f6896c",
+   "title": "Hindi Telecaller(Bengaluru)",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T07:12:13.956Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=af354bedf6f6896c"
+  },
+  {
+   "source_job_id": "f3170cf7455ab984",
+   "title": "Field Sales Executive – B2B Electronics",
+   "location": "Bengaluru",
+   "salary_text": "₹17,000 - ₹21,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T05:13:59.854Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f3170cf7455ab984"
+  },
+  {
+   "source_job_id": "7046a20310b89b17",
+   "title": "Field Sales Executive",
+   "company": "V-Learning",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T04:12:21.342Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7046a20310b89b17"
+  },
+  {
+   "source_job_id": "02c05d974db15716",
+   "title": "Field Sales Executive",
+   "location": "Bengaluru",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T09:40:27.339Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=02c05d974db15716"
+  },
+  {
+   "source_job_id": "a855a2fd22ed48b7",
+   "title": "Field Sales Executive",
+   "location": "Bengaluru",
+   "salary_text": "₹8,000 - ₹12,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time, Contractual / Temporary",
+   "posted_at": "2026-09-25T09:58:22.773Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a855a2fd22ed48b7"
+  },
+  {
+   "source_job_id": "0da0c0e05431fbd6",
+   "title": "Field Sales Executive",
+   "company": "Sarovar Infotech",
+   "location": "Bengaluru",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-25T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0da0c0e05431fbd6"
+  },
+  {
+   "source_job_id": "69a7f7a37a6d550b",
+   "title": "Field Sales Executive",
+   "company": "Sarovar Infotech",
+   "location": "Bengaluru",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-25T04:10:44.534Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=69a7f7a37a6d550b"
+  },
+  {
+   "source_job_id": "9366f54cf21c55c9",
+   "title": "Senior Field Sales Executive",
+   "company": "BYLD Group",
+   "location": "Bengaluru",
+   "salary_text": "₹40,000 - ₹60,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:36:29.675Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9366f54cf21c55c9"
+  },
+  {
+   "source_job_id": "2efbc384334ce0d7",
+   "title": "Field Sales Executive (FSE)",
+   "company": "Bharatpe",
+   "location": "Bengaluru",
+   "salary_text": "₹20,500 - ₹70,000 a month",
+   "employment_type": "Permanent, Part-time, Full-time, Freelance",
+   "posted_at": "2026-09-24T02:16:38.560Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2efbc384334ce0d7"
+  },
+  {
+   "source_job_id": "f3a6816bc16a5a90",
+   "title": "Field Sales Executive",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹30,176 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-23T12:42:43.558Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f3a6816bc16a5a90"
+  },
+  {
+   "source_job_id": "d92a6c749fd21173",
+   "title": "OFFICE ASSISTANT CUM TELECALLER",
+   "company": "MY HOME SOLUTIONS",
+   "location": "Bengaluru",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T06:29:56.524Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d92a6c749fd21173"
+  },
+  {
+   "source_job_id": "ef7afbac1aef92c8",
+   "title": "Telecaller",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T10:41:48.179Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ef7afbac1aef92c8"
+  },
+  {
+   "source_job_id": "8b59f3f12ad372b9",
+   "title": "Telecaller cums assistant",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-22T06:53:02.361Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8b59f3f12ad372b9"
+  },
+  {
+   "source_job_id": "05ca084e9369ab81",
+   "title": "Telecaller, receptionist",
+   "company": "Radhakrishna IVF and Multispeciality Hospital",
+   "location": "Bengaluru",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T03:36:43.793Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=05ca084e9369ab81"
+  },
+  {
+   "source_job_id": "c1ff15186c500bbc",
+   "title": "Kannada Telecaller",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-21T10:51:57.479Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c1ff15186c500bbc"
+  },
+  {
+   "source_job_id": "d8b54f2367918343",
+   "title": "Telecaller",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T10:09:39.911Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d8b54f2367918343"
+  },
+  {
+   "source_job_id": "f1c6c01f5483176b",
+   "title": "Telecaller",
+   "company": "Talent Corner HR Services Private Limited",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T09:00:27.941Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f1c6c01f5483176b"
+  },
+  {
+   "source_job_id": "4b7c0ddfecb3b2f2",
+   "title": "Real Estate Telecaller",
+   "company": "Ally Spaces",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹60,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:39:23.084Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4b7c0ddfecb3b2f2"
+  },
+  {
+   "source_job_id": "357d5bd3bb121bc4",
+   "title": "Field Sales Executive",
+   "company": "A2M Technologies Pvt Ltd",
+   "location": "Bengaluru",
+   "salary_text": "₹40,000 - ₹50,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T12:38:11.085Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=357d5bd3bb121bc4"
+  },
+  {
+   "source_job_id": "84e68a6739a22fee",
+   "title": "Field Sales Executive",
+   "company": "DELWIN PLYWOODS",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T08:46:41.114Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=84e68a6739a22fee"
+  },
+  {
+   "source_job_id": "a5c1db4840e4b5df",
+   "title": "Telecaller for Hospital",
+   "company": "Shoba scans",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-18T23:46:35.250Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a5c1db4840e4b5df"
+  }
+ ]
+}

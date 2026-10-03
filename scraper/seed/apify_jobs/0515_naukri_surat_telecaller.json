@@ -1,0 +1,272 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "ctj2LqqS5KFNBaGe5",
+ "fetched_at": "2026-10-03T14:43:29.550Z",
+ "city": "surat",
+ "source": "naukri",
+ "query": "telecaller, field sales executive",
+ "location": "Surat",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 2,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "031026007340",
+   "title": "Field Sales Executive",
+   "company": "Arvind udyog",
+   "location": "Surat",
+   "salary_text": "1.8-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-03T16:37:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-arvind-udyog-surat-0-to-2-years-031026007340"
+  },
+  {
+   "source_job_id": "020926036489",
+   "title": "Bulk Hiring !!Field Sales Executive!!Apply Now",
+   "company": "Tsmnewindia",
+   "location": "Surat",
+   "salary_text": "4-4.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-03T13:44:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bulk-hiring-field-sales-executive-apply-now-tsmnewindia-ahmedabad-surat-vadodara-0-to-2-years-020926036489"
+  },
+  {
+   "source_job_id": "021026012460",
+   "title": "Business Associate - Hiring Freshers",
+   "company": "Infinium Inc",
+   "location": "Surat",
+   "salary_text": "3-7 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T17:18:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-associate-hiring-freshers-infinium-inc-surat-0-to-2-years-021026012460"
+  },
+  {
+   "source_job_id": "021026008897",
+   "title": "Bank Job For Freshers",
+   "company": "TekPillar",
+   "location": "Surat",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T09:21:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bank-for-freshers-tekpillar-bharuch-valsad-vapi-navsari-jamnagar-ahmedabad-rajkot-surat-vadodara-0-to-0-years-021026008897"
+  },
+  {
+   "source_job_id": "011026018432",
+   "title": "Customer Support Executive",
+   "company": "Amar Entertainment Llp",
+   "location": "Surat",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T00:30:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-amar-entertainment-llp-surat-0-to-2-years-011026018432"
+  },
+  {
+   "source_job_id": "011026028174",
+   "title": "Field Sales Executive",
+   "company": "IndiaMART",
+   "location": "Surat",
+   "salary_text": "4-5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T16:45:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-indiamart-ahmedabad-rajkot-surat-0-to-3-years-011026028174"
+  },
+  {
+   "source_job_id": "300926036383",
+   "title": "Sales Executive",
+   "company": "Noor And Nest",
+   "location": "Surat",
+   "salary_text": "1.2-2.4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T22:02:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-noor-and-nest-surat-0-to-3-years-300926036383"
+  },
+  {
+   "source_job_id": "300926929730",
+   "title": "Customer Support | Freshers | Telecom process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:45:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-freshers-telecom-process-professional-daydream-surat-0-to-5-years-300926929730"
+  },
+  {
+   "source_job_id": "300926929036",
+   "title": "Freshers - Customer Support",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:38:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-customer-support-daydream-private-limited-surat-0-to-5-years-300926929036"
+  },
+  {
+   "source_job_id": "300926928862",
+   "title": "Customer Support Voice Fresher",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:36:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-voice-fresher-daydream-private-limited-surat-0-to-5-years-300926928862"
+  },
+  {
+   "source_job_id": "300926928590",
+   "title": "Voice process - Freshers",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:33:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-voice-process-freshers-daydream-private-limited-surat-0-to-5-years-300926928590"
+  },
+  {
+   "source_job_id": "300926014692",
+   "title": "Telecalling Executive",
+   "company": "Krijuna Research & Analytics",
+   "location": "Surat",
+   "salary_text": "1.8-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T13:20:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecalling-executive-krijuna-research-analytics-surat-0-to-3-years-300926014692"
+  },
+  {
+   "source_job_id": "110926021953",
+   "title": "Hdfc | Onroll | Sales officer/ Financial service | Freshers Can apply",
+   "company": "Hire Hub Hiring Solutions",
+   "location": "Surat",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:22:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hdfc-onroll-sales-officer-financial-service-freshers-can-apply-hire-hub-hiring-solutions-rajkot-surat-vadodara-0-to-5-years-110926021953"
+  },
+  {
+   "source_job_id": "290926018163",
+   "title": "Hdfc Sales : Sales Officer | Home Loan Sales | - Fresher Can Apply",
+   "company": "Hirva Hr Solutions",
+   "location": "Surat",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T11:43:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hdfc-sales-sales-officer-home-loan-sales-fresher-can-apply-hirva-hr-solutions-ahmedabad-surat-vadodara-0-to-5-years-290926018163"
+  },
+  {
+   "source_job_id": "280926021767",
+   "title": "Sales Manager",
+   "company": "Bluejay Worktech",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:21:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-manager-bluejay-worktech-surat-0-to-1-years-280926021767"
+  },
+  {
+   "source_job_id": "280926009993",
+   "title": "Bank Jobs For Freshers",
+   "company": "TekPillar",
+   "location": "Surat",
+   "salary_text": "90,000-2.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T12:52:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bank-jobs-for-freshers-tekpillar-bharuch-valsad-vapi-navsari-surat-vadodara-0-to-0-years-280926009993"
+  },
+  {
+   "source_job_id": "280926009260",
+   "title": "Field Sales Executive",
+   "company": "DINEX ECOPACK",
+   "location": "Surat",
+   "salary_text": "1.44-2.76 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T12:35:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-dinex-ecopack-surat-0-to-6-years-280926009260"
+  },
+  {
+   "source_job_id": "280926006654",
+   "title": "Telecalling Executive",
+   "company": "Parikh Bikes",
+   "location": "Surat",
+   "salary_text": "1.44-1.8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T11:48:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecalling-executive-parikh-bikes-surat-0-to-5-years-280926006654"
+  },
+  {
+   "source_job_id": "280926004116",
+   "title": "Sales Executive",
+   "company": "IndiaMART",
+   "location": "Surat",
+   "salary_text": "3.75-4.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T11:04:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-indiamart-indore-ahmedabad-surat-0-to-3-years-280926004116"
+  },
+  {
+   "source_job_id": "260926008510",
+   "title": "Urgent Hiring For Direct Channel Sales - Axis Max Life Insurance !!",
+   "company": "Next Vision Business Solution",
+   "location": "Surat",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T18:42:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-direct-channel-sales-axis-max-life-insurance-next-vision-business-solution-pune-surat-mumbai-all-areas-0-to-2-years-260926008510"
+  },
+  {
+   "source_job_id": "260926008255",
+   "title": "Bank Job For Freshers",
+   "company": "TekPillar",
+   "location": "Surat",
+   "salary_text": "1.25-2.75 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T18:16:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bank-for-freshers-tekpillar-bharuch-navsari-jamnagar-ahmedabad-surat-vadodara-0-to-0-years-260926008255"
+  },
+  {
+   "source_job_id": "170826002476",
+   "title": "Field Sales Executive",
+   "company": "IndiaMART",
+   "location": "Surat",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T10:56:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-indiamart-ahmedabad-rajkot-surat-0-to-3-years-170826002476"
+  },
+  {
+   "source_job_id": "250926927730",
+   "title": "Any Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:29:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-any-fresher-hindco-recruitment-consultants-surat-0-to-1-years-250926927730"
+  }
+ ]
+}

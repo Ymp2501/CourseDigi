@@ -1,0 +1,157 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "2sfafeuNMyUXI1Nd5",
+ "fetched_at": "2026-10-02T15:34:24.328Z",
+ "city": "pune",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Pune",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 14,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0024,
+ "items": [
+  {
+   "source_job_id": "e8e3b44caf240181",
+   "title": "Mechanical Fitter",
+   "company": "JPK Automation Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T06:47:26.132Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e8e3b44caf240181"
+  },
+  {
+   "source_job_id": "37ec2e7200cedeaa",
+   "title": "iti fitter",
+   "company": "A S Engineering",
+   "location": "Pune",
+   "salary_text": "₹18,000 - ₹23,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:56:31.679Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=37ec2e7200cedeaa"
+  },
+  {
+   "source_job_id": "c29d088f3530a38a",
+   "title": "Crane Maintenance Fitter",
+   "company": "BRIGHT TECH INDUSTRIALS INDIA PVT LTD",
+   "location": "MH (outside the city)",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T04:46:14.466Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c29d088f3530a38a"
+  },
+  {
+   "source_job_id": "ca9ab449fefa3daa",
+   "title": "WELDER/FITTER/ELECTRICIAN",
+   "company": "THERMOTECH ENGINEERING (INDIA) PVT LTD",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T06:50:36.356Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ca9ab449fefa3daa"
+  },
+  {
+   "source_job_id": "1aa47236d961bfeb",
+   "title": "Cnc operator",
+   "location": "Pune",
+   "employment_type": "Contractual / Temporary",
+   "posted_at": "2026-09-26T10:15:53.395Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1aa47236d961bfeb"
+  },
+  {
+   "source_job_id": "570eb50df0e229d3",
+   "title": "iti fitter",
+   "company": "Rakhoh industries pvt ltd",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T05:24:35.572Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=570eb50df0e229d3"
+  },
+  {
+   "source_job_id": "fda43926f8e1fcac",
+   "title": "Mechanical Fitter",
+   "location": "Pune",
+   "salary_text": "₹22,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T10:05:00.239Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fda43926f8e1fcac"
+  },
+  {
+   "source_job_id": "f142857b9a7bad1d",
+   "title": "iti fitter",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T07:56:00.381Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f142857b9a7bad1d"
+  },
+  {
+   "source_job_id": "89f3e5f72d5a104b",
+   "title": "Fitter - Fabrication",
+   "location": "Pune",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-22T09:05:11.264Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=89f3e5f72d5a104b"
+  },
+  {
+   "source_job_id": "7896248446d9c2e9",
+   "title": "Fitter - Assembly",
+   "location": "Pune",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-22T08:58:11.346Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7896248446d9c2e9"
+  },
+  {
+   "source_job_id": "505d14a243b06613",
+   "title": "iti fitter",
+   "company": "A S Engineering",
+   "location": "Pune",
+   "salary_text": "₹18,000 - ₹23,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T09:56:23.690Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=505d14a243b06613"
+  },
+  {
+   "source_job_id": "d9cc9a19ab06de17",
+   "title": "ITI Fitter",
+   "location": "Pune",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-21T08:25:15.304Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d9cc9a19ab06de17"
+  },
+  {
+   "source_job_id": "f88611b05f8b9a73",
+   "title": "Assembly Fitter",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T11:12:10.400Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f88611b05f8b9a73"
+  },
+  {
+   "source_job_id": "23fb291c1dd9c5c8",
+   "title": "Heavy Fabrication Fitters",
+   "location": "Pune",
+   "salary_text": "₹23,000 - ₹26,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T09:34:39.819Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=23fb291c1dd9c5c8"
+  }
+ ]
+}

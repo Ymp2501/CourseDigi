@@ -1,0 +1,559 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "wgUbRZcNDfav9pQNX",
+ "fetched_at": "2026-10-02T15:34:30.257Z",
+ "city": "delhi",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Delhi",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 56,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0066,
+ "items": [
+  {
+   "source_job_id": "9a8dbb7b75bae24f",
+   "title": "Receptionist and telecaller",
+   "company": "Expert Institute of advance Technologies Pvt.Ltd",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T17:55:18.098Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9a8dbb7b75bae24f"
+  },
+  {
+   "source_job_id": "32257c326e101234",
+   "title": "Field Sales Executive",
+   "company": "Porkish Delight",
+   "location": "DL (outside the city)",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Internship",
+   "posted_at": "2026-10-01T11:55:02.720Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=32257c326e101234"
+  },
+  {
+   "source_job_id": "4d18baf7519f7190",
+   "title": "Admission Counsellor / Telecaller",
+   "company": "SMRRC NARNAUL",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T11:38:12.178Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4d18baf7519f7190"
+  },
+  {
+   "source_job_id": "c24f7739355f7bb6",
+   "title": "Telecaller, Wedding Sales (English & Hindi)",
+   "company": "The Wedding Curator",
+   "location": "DL (outside the city)",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T09:24:25.307Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c24f7739355f7bb6"
+  },
+  {
+   "source_job_id": "0636da5530601b7e",
+   "title": "Telecaller / Telesales & Recruitment Executive",
+   "company": "Phailaav",
+   "location": "Delhi",
+   "salary_text": "₹8,000 - ₹12,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Internship",
+   "posted_at": "2026-10-01T07:19:01.536Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0636da5530601b7e"
+  },
+  {
+   "source_job_id": "5a434f1cffb3d1f0",
+   "title": "Field Sales Executive",
+   "company": "Advaita HR Solution",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T06:55:51.730Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5a434f1cffb3d1f0"
+  },
+  {
+   "source_job_id": "677ec52bdbecfe30",
+   "title": "Field Sales Executive",
+   "location": "DL (outside the city)",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T12:51:58.605Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=677ec52bdbecfe30"
+  },
+  {
+   "source_job_id": "c59c7481ce21db32",
+   "title": "Field Sales Executive",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T12:51:02.220Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c59c7481ce21db32"
+  },
+  {
+   "source_job_id": "4a84077047362b11",
+   "title": "Field Sales Executive",
+   "company": "Ryax Technology",
+   "location": "Delhi",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T08:16:58.170Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4a84077047362b11"
+  },
+  {
+   "source_job_id": "8af755b9693d46db",
+   "title": "Field Sales Executive",
+   "company": "Nedisha group",
+   "location": "Delhi",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T04:53:06.040Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8af755b9693d46db"
+  },
+  {
+   "source_job_id": "167c6609282aa5c3",
+   "title": "Senior Field Sales Executive /Medical Equipment",
+   "location": "Delhi",
+   "salary_text": "₹25,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T11:31:25.270Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=167c6609282aa5c3"
+  },
+  {
+   "source_job_id": "3dafb0d56aba9383",
+   "title": "Field Sales Executive",
+   "company": "Bukalo India Pvt Ltd",
+   "location": "Delhi",
+   "salary_text": "₹30,000 - ₹45,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T10:17:29.444Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3dafb0d56aba9383"
+  },
+  {
+   "source_job_id": "478f481dac22ed2a",
+   "title": "Field Sales Executive",
+   "company": "Geeta Vinay impex",
+   "location": "Delhi",
+   "salary_text": "₹25,000 - ₹45,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T09:29:06.930Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=478f481dac22ed2a"
+  },
+  {
+   "source_job_id": "c1c2cfdca6e8cab2",
+   "title": "Field Sales Executive",
+   "company": "washdown solar pvt ltd",
+   "location": "Delhi",
+   "salary_text": "₹30,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:23:51.010Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c1c2cfdca6e8cab2"
+  },
+  {
+   "source_job_id": "26f0ef22056f372b",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Delhi",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:15:49.522Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=26f0ef22056f372b"
+  },
+  {
+   "source_job_id": "888cd8963a7b61a6",
+   "title": "Sales Caller / Telecaller",
+   "company": "washdown solar pvt ltd",
+   "location": "Delhi",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:01:54.125Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=888cd8963a7b61a6"
+  },
+  {
+   "source_job_id": "36918dbe986dacf6",
+   "title": "Senior Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Delhi",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T13:49:09.556Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=36918dbe986dacf6"
+  },
+  {
+   "source_job_id": "1c8588468675ebb5",
+   "title": "Sales Telecaller",
+   "location": "Delhi",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T12:17:21.177Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1c8588468675ebb5"
+  },
+  {
+   "source_job_id": "e4c332a44378119b",
+   "title": "Field sales executive",
+   "location": "DL (outside the city)",
+   "salary_text": "₹30,512 - ₹40,176 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-28T08:12:19.600Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e4c332a44378119b"
+  },
+  {
+   "source_job_id": "9445cb8b5374262f",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "DL (outside the city)",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-28T07:45:45.524Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9445cb8b5374262f"
+  },
+  {
+   "source_job_id": "0080945ab76bc0aa",
+   "title": "Field Sales Executive",
+   "location": "DL (outside the city)",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-28T06:44:31.425Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0080945ab76bc0aa"
+  },
+  {
+   "source_job_id": "7c5fff3f9fac8f7d",
+   "title": "Telecaller – NBFC / Loan Telesales (Experienced)",
+   "location": "Delhi",
+   "salary_text": "₹8,671 - ₹31,356 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T05:45:20.140Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7c5fff3f9fac8f7d"
+  },
+  {
+   "source_job_id": "2c4879356022f76c",
+   "title": "Field Sales Executive",
+   "company": "The Hiring Master",
+   "location": "Delhi",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T11:20:05.345Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2c4879356022f76c"
+  },
+  {
+   "source_job_id": "5caab9e62c3690fd",
+   "title": "Field Sales Executive – Earthing Solutions",
+   "location": "Delhi",
+   "salary_text": "₹22,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T10:53:18.770Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5caab9e62c3690fd"
+  },
+  {
+   "source_job_id": "d31579d37604b871",
+   "title": "Telecaller Exhibitions and Events- B2B Sales",
+   "location": "Delhi",
+   "salary_text": "₹12,000 - ₹24,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T14:19:39.569Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d31579d37604b871"
+  },
+  {
+   "source_job_id": "c78f47ace3b67689",
+   "title": "Sr. Telecaller (English Language)",
+   "location": "DL (outside the city)",
+   "salary_text": "₹12,000 - ₹17,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T13:26:41.132Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c78f47ace3b67689"
+  },
+  {
+   "source_job_id": "5ef83fede1c2a959",
+   "title": "Sr. Telecaller (Kannada Language)",
+   "location": "DL (outside the city)",
+   "salary_text": "₹12,000 - ₹17,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T13:24:41.433Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5ef83fede1c2a959"
+  },
+  {
+   "source_job_id": "0e4975644427be7f",
+   "title": "Sr. Telecaller (Tamil Language)",
+   "location": "DL (outside the city)",
+   "salary_text": "₹12,000 - ₹17,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T13:22:50.633Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0e4975644427be7f"
+  },
+  {
+   "source_job_id": "4b8b782a1f2733fb",
+   "title": "Sr. Telecaller (Punjabi Language)",
+   "location": "DL (outside the city)",
+   "salary_text": "₹12,000 - ₹17,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T13:20:34.524Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4b8b782a1f2733fb"
+  },
+  {
+   "source_job_id": "a31d8de492ed43c7",
+   "title": "Field Sales Executive",
+   "location": "Delhi",
+   "salary_text": "₹10,515 - ₹15,179 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T06:59:19.868Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a31d8de492ed43c7"
+  },
+  {
+   "source_job_id": "cde62e2e3103099e",
+   "title": "Field Sales Executive",
+   "location": "Delhi",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time, Internship, Freelance",
+   "posted_at": "2026-09-25T06:35:51.237Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cde62e2e3103099e"
+  },
+  {
+   "source_job_id": "a40b5ed67ba422ec",
+   "title": "Field Sales Executive",
+   "location": "Delhi",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time, Freelance",
+   "posted_at": "2026-09-25T06:29:27.613Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a40b5ed67ba422ec"
+  },
+  {
+   "source_job_id": "4af066c3244eb4fd",
+   "title": "Field Sales Executive",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T04:17:00.674Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4af066c3244eb4fd"
+  },
+  {
+   "source_job_id": "d658419e84cf6937",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "DL (outside the city)",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T13:43:57.150Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d658419e84cf6937"
+  },
+  {
+   "source_job_id": "8755e36b864e0617",
+   "title": "Telecaller",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T11:50:03.908Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8755e36b864e0617"
+  },
+  {
+   "source_job_id": "0197261c6ad7c497",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "DL (outside the city)",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T10:44:24.099Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0197261c6ad7c497"
+  },
+  {
+   "source_job_id": "b92ff2025e0563c7",
+   "title": "Senior Field Sales Executive",
+   "company": "DDK Healthcare",
+   "location": "DL (outside the city)",
+   "salary_text": "₹12,500 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T10:21:45.733Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b92ff2025e0563c7"
+  },
+  {
+   "source_job_id": "659e1f1d5b44e619",
+   "title": "Field Sales Executive (Cloud Solutions)",
+   "location": "Delhi",
+   "salary_text": "₹20,515 - ₹40,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T09:21:34.524Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=659e1f1d5b44e619"
+  },
+  {
+   "source_job_id": "2354c92cb88e58f7",
+   "title": "IVF Telecaller / Patient Counselling Executive",
+   "company": "Kiara Lifestyle Clinic",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T08:22:55.085Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2354c92cb88e58f7"
+  },
+  {
+   "source_job_id": "482fd82aef22f041",
+   "title": "Field Sales Executive",
+   "company": "Ynaps",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T06:54:51.196Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=482fd82aef22f041"
+  },
+  {
+   "source_job_id": "12ec7a7f9c0745c5",
+   "title": "Sales Person / Field sales Executive",
+   "company": "Concept dash",
+   "location": "Delhi",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Contractual / Temporary, Internship, Freelance",
+   "posted_at": "2026-09-24T05:29:44.809Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=12ec7a7f9c0745c5"
+  },
+  {
+   "source_job_id": "aecad70690e1fb12",
+   "title": "Field Sales Executive",
+   "location": "Delhi",
+   "salary_text": "₹10,514 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T11:39:14.605Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=aecad70690e1fb12"
+  },
+  {
+   "source_job_id": "640057ff4b66ddd4",
+   "title": "Telecaller / B2B Sales",
+   "company": "CEOITBOX",
+   "location": "Delhi",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T09:36:39.504Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=640057ff4b66ddd4"
+  },
+  {
+   "source_job_id": "5f3056e5dcc6be37",
+   "title": "marathi telecaller",
+   "location": "Delhi",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T07:21:07.415Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5f3056e5dcc6be37"
+  },
+  {
+   "source_job_id": "ce068d2ec11119bd",
+   "title": "Telecaller – Full-Time",
+   "location": "Delhi",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:43:22.050Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ce068d2ec11119bd"
+  },
+  {
+   "source_job_id": "1aff9c9008f85ba6",
+   "title": "Field Sales Executive",
+   "company": "Wealthdoor",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T05:06:50.553Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1aff9c9008f85ba6"
+  },
+  {
+   "source_job_id": "6d50ae00e8e1804e",
+   "title": "Senior Telecaller",
+   "company": "LUXURY AESTHETICS",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T14:42:56.004Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6d50ae00e8e1804e"
+  },
+  {
+   "source_job_id": "22d025774b5966fe",
+   "title": "Field Sales Executive",
+   "location": "Delhi",
+   "salary_text": "₹18,000 - ₹28,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T10:45:42.264Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=22d025774b5966fe"
+  },
+  {
+   "source_job_id": "dd535a03ec30ba92",
+   "title": "Telecaller",
+   "location": "Delhi",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T10:44:46.673Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dd535a03ec30ba92"
+  },
+  {
+   "source_job_id": "11d3a2415fea47b4",
+   "title": "FIELD SALES EXECUTIVE",
+   "company": "METAHUD",
+   "location": "Delhi",
+   "salary_text": "₹10,515 - ₹30,174 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:49:36.045Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=11d3a2415fea47b4"
+  },
+  {
+   "source_job_id": "a21bf0da079322b6",
+   "title": "Field Sales Executive (B2B)",
+   "company": "Fastech Machinery Private Limited",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:38:54.177Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a21bf0da079322b6"
+  },
+  {
+   "source_job_id": "11f311e72dc92798",
+   "title": "Real Estate Telecaller",
+   "company": "Hindustan Poly Foams Private Limited",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:36:24.838Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=11f311e72dc92798"
+  },
+  {
+   "source_job_id": "3e556c0e07545b85",
+   "title": "HEALTH INSURANCE TELECALLERS",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-20T04:47:07.661Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3e556c0e07545b85"
+  },
+  {
+   "source_job_id": "f4e732d2704707b0",
+   "title": "Field Sales Executive",
+   "company": "ABC Mediamix",
+   "location": "Delhi",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T17:45:03.870Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f4e732d2704707b0"
+  },
+  {
+   "source_job_id": "2f81c8ced73f0e6b",
+   "title": "Field Sales Executive",
+   "company": "Ornima",
+   "location": "Delhi",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T04:58:18.071Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2f81c8ced73f0e6b"
+  },
+  {
+   "source_job_id": "d726cb1602dc9f74",
+   "title": "Field sales executive (Dreams Mattress)",
+   "company": "Swavalambh Infotech Pvt. Ltd.",
+   "location": "DL (outside the city)",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T03:58:54.554Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d726cb1602dc9f74"
+  }
+ ]
+}

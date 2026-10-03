@@ -1,0 +1,541 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "1bGfML82Su3Kc2PbX",
+ "fetched_at": "2026-10-02T15:35:36.475Z",
+ "city": "delhi",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Delhi",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 50,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.021,
+ "items": [
+  {
+   "source_job_id": "021026011424",
+   "title": "Marketing Intern",
+   "company": "Amani Store",
+   "location": "(outside the city)",
+   "salary_text": "1.2-1.8 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T15:06:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-marketing-intern-amani-store-noida-0-to-1-years-021026011424"
+  },
+  {
+   "source_job_id": "021026010847",
+   "title": "Influencer Marketing Intern - Work From Home",
+   "company": "Rojgar With Ankit",
+   "location": "(outside the city)",
+   "salary_text": "12,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T13:41:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-influencer-marketing-intern-work-from-home-rojgar-with-ankit-greater-noida-0-to-1-years-021026010847"
+  },
+  {
+   "source_job_id": "021026010222",
+   "title": "Jeans Tailor / Denim Sewing Machine Operator",
+   "company": "Madneel Ventures",
+   "location": "(outside the city)",
+   "salary_text": "1.5-2.25 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:23:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-jeans-tailor-denim-sewing-machine-operator-madneel-ventures-faridabad-0-to-4-years-021026010222"
+  },
+  {
+   "source_job_id": "021026010209",
+   "title": "Storyteler",
+   "company": "360 Digital Idea",
+   "location": "Delhi",
+   "salary_text": "10,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:21:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-storyteler-360-digital-idea-new-delhi-0-to-1-years-021026010209"
+  },
+  {
+   "source_job_id": "021026010200",
+   "title": "walk-in - (5th oct) Monday - B2B Corporate sales - Naukri.com",
+   "company": "Info Edge",
+   "location": "Delhi",
+   "salary_text": "6-7 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:20:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-walk-in-5th-oct-monday-b2b-corporate-sales-naukri-com-info-edge-delhi-ncr-0-to-3-years-021026010200"
+  },
+  {
+   "source_job_id": "021026010063",
+   "title": "Back Office Executive",
+   "company": "Succeed Services",
+   "location": "Delhi",
+   "salary_text": "1-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:05:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-succeed-services-delhi-ncr-0-to-2-years-021026010063"
+  },
+  {
+   "source_job_id": "021026009778",
+   "title": "Social Media Manager",
+   "company": "Josya",
+   "location": "(outside the city)",
+   "salary_text": "1.8-3.6 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T11:37:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-manager-josya-gurugram-0-to-2-years-021026009778"
+  },
+  {
+   "source_job_id": "020726014931",
+   "title": "Apprentice (Customer Service)",
+   "company": "AMERICAN EXPRESS",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-02T00:30:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-customer-service-american-express-gurugram-0-to-1-years-020726014931"
+  },
+  {
+   "source_job_id": "011026040083",
+   "title": "Video Editor Intern",
+   "company": "vhr Professional Services",
+   "location": "Delhi",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T23:58:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-intern-vhr-professional-services-delhi-ncr-0-to-1-years-011026040083"
+  },
+  {
+   "source_job_id": "011026040080",
+   "title": "Sales Associate",
+   "company": "The Matrix Labs",
+   "location": "Delhi",
+   "salary_text": "1.25-1.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T23:57:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-associate-the-matrix-labs-new-delhi-0-to-2-years-011026040080"
+  },
+  {
+   "source_job_id": "011026039833",
+   "title": "Content Writer Intern",
+   "company": "vhr Professional Services",
+   "location": "Delhi",
+   "salary_text": "10,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T23:11:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-writer-intern-vhr-professional-services-delhi-ncr-0-to-1-years-011026039833"
+  },
+  {
+   "source_job_id": "010925001156",
+   "title": "Digital Marketing Intern",
+   "company": "vhr Professional Services",
+   "location": "Delhi",
+   "salary_text": "25,000",
+   "employment_type": "Part Time, Permanent",
+   "posted_at": "2026-10-01T23:04:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-intern-vhr-professional-services-delhi-ncr-0-to-1-years-010925001156"
+  },
+  {
+   "source_job_id": "011026038466",
+   "title": "Admission Counsellor",
+   "company": "Celest Recruitment Solutions",
+   "location": "(outside the city)",
+   "salary_text": "3-4.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T19:50:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-admission-counsellor-celest-recruitment-solutions-noida-0-to-5-years-011026038466"
+  },
+  {
+   "source_job_id": "011026037160",
+   "title": "Talent Acquisition Executive",
+   "company": "Bestal Hr",
+   "location": "Delhi",
+   "salary_text": "1-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:47:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-talent-acquisition-executive-bestal-hr-noida-new-delhi-delhi-ncr-0-to-1-years-011026037160"
+  },
+  {
+   "source_job_id": "011026936040",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-faridabad-0-to-1-years-011026936040"
+  },
+  {
+   "source_job_id": "011026936039",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-ghaziabad-0-to-1-years-011026936039"
+  },
+  {
+   "source_job_id": "011026936038",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "Delhi",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-new-delhi-0-to-1-years-011026936038"
+  },
+  {
+   "source_job_id": "011026936037",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-gurugram-0-to-1-years-011026936037"
+  },
+  {
+   "source_job_id": "011026936036",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-noida-0-to-1-years-011026936036"
+  },
+  {
+   "source_job_id": "011026936033",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-greater-noida-0-to-1-years-011026936033"
+  },
+  {
+   "source_job_id": "011026936024",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "Delhi",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-delhi-ncr-0-to-1-years-011026936024"
+  },
+  {
+   "source_job_id": "011026935939",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-faridabad-0-to-1-years-011026935939"
+  },
+  {
+   "source_job_id": "011026935938",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-ghaziabad-0-to-1-years-011026935938"
+  },
+  {
+   "source_job_id": "011026935936",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "Delhi",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-new-delhi-0-to-1-years-011026935936"
+  },
+  {
+   "source_job_id": "011026935935",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-gurugram-0-to-1-years-011026935935"
+  },
+  {
+   "source_job_id": "011026935933",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-noida-0-to-1-years-011026935933"
+  },
+  {
+   "source_job_id": "011026935930",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-greater-noida-0-to-1-years-011026935930"
+  },
+  {
+   "source_job_id": "011026935919",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "Delhi",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-delhi-ncr-0-to-1-years-011026935919"
+  },
+  {
+   "source_job_id": "011026935855",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "(outside the city)",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-faridabad-0-to-1-years-011026935855"
+  },
+  {
+   "source_job_id": "011026935852",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "(outside the city)",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-ghaziabad-0-to-1-years-011026935852"
+  },
+  {
+   "source_job_id": "011026935851",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "Delhi",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-new-delhi-0-to-1-years-011026935851"
+  },
+  {
+   "source_job_id": "011026935849",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "(outside the city)",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:30:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-gurugram-0-to-1-years-011026935849"
+  },
+  {
+   "source_job_id": "011026935848",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "(outside the city)",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:30:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-noida-0-to-1-years-011026935848"
+  },
+  {
+   "source_job_id": "011026935846",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "(outside the city)",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:30:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-greater-noida-0-to-1-years-011026935846"
+  },
+  {
+   "source_job_id": "011026935833",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "Delhi",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:30:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-delhi-ncr-0-to-1-years-011026935833"
+  },
+  {
+   "source_job_id": "011026935167",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "(outside the city)",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-faridabad-0-to-5-years-011026935167"
+  },
+  {
+   "source_job_id": "011026935166",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "(outside the city)",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-ghaziabad-0-to-5-years-011026935166"
+  },
+  {
+   "source_job_id": "011026935165",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "Delhi",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-new-delhi-0-to-5-years-011026935165"
+  },
+  {
+   "source_job_id": "011026935163",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "(outside the city)",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-gurugram-0-to-5-years-011026935163"
+  },
+  {
+   "source_job_id": "011026935162",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "(outside the city)",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-noida-0-to-5-years-011026935162"
+  },
+  {
+   "source_job_id": "011026935161",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "(outside the city)",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-greater-noida-0-to-5-years-011026935161"
+  },
+  {
+   "source_job_id": "011026935149",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "Delhi",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-delhi-ncr-0-to-5-years-011026935149"
+  },
+  {
+   "source_job_id": "011026033507",
+   "title": "Digital Marketing Trainee",
+   "company": "Synergy Insolvency Professionals",
+   "location": "(outside the city)",
+   "salary_text": "72,000-1.2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:05:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-trainee-synergy-insolvency-professionals-noida-0-to-1-years-011026033507"
+  },
+  {
+   "source_job_id": "011026030925",
+   "title": "Intern - Software Test Automation",
+   "company": "Securiton India",
+   "location": "(outside the city)",
+   "salary_text": "20,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:35:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-intern-software-test-automation-securiton-india-gurugram-0-to-1-years-011026030925"
+  },
+  {
+   "source_job_id": "011026930574",
+   "title": "Senior Advisor Digital Marketing Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Delhi",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:25:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-senior-advisor-digital-marketing-voice-process-daydream-private-limited-noida-gurugram-delhi-ncr-0-to-5-years-011026930574"
+  },
+  {
+   "source_job_id": "011026930564",
+   "title": "Senior Advisor Digital Marketing Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Delhi",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:25:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-senior-advisor-digital-marketing-voice-process-daydream-private-limited-gurugram-delhi-ncr-0-to-5-years-011026930564"
+  },
+  {
+   "source_job_id": "011026930206",
+   "title": "Freshers - Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Delhi",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:20:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-voice-process-daydream-private-limited-noida-gurugram-delhi-ncr-0-to-1-years-011026930206"
+  },
+  {
+   "source_job_id": "011026929953",
+   "title": "Customer Support Blended Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Delhi",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:16:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-blended-process-professional-daydream-private-limited-gurugram-delhi-ncr-0-to-5-years-011026929953"
+  },
+  {
+   "source_job_id": "011026929951",
+   "title": "Digital Marketing Blended Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Delhi",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:16:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-blended-process-professional-daydream-private-limited-gurugram-delhi-ncr-0-to-5-years-011026929951"
+  }
+ ]
+}

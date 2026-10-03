@@ -1,0 +1,70 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "l8dgeq16iQ1EyxuNZ",
+ "fetched_at": "2026-10-02T15:40:38.131Z",
+ "city": "kanpur",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Kanpur",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0026,
+ "items": [
+  {
+   "source_job_id": "290926037622",
+   "title": "Walk-in || Data Entry Operator -Work From Home - Kanpur Region",
+   "company": "Shivangani Transline",
+   "location": "Kanpur",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T18:21:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-operator-work-from-home-kanpur-region-shivangani-transline-kanpur-nagar-0-to-1-years-290926037622"
+  },
+  {
+   "source_job_id": "290926028047",
+   "title": "Data Entry Executive",
+   "company": "Crystree Solutions",
+   "location": "Kanpur",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T15:16:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-executive-campaignwala-kanpur-0-to-4-years-290926028047"
+  },
+  {
+   "source_job_id": "240926041305",
+   "title": "Data Entry Operator",
+   "company": "DBS Enterprise",
+   "location": "Kanpur",
+   "salary_text": "1-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T19:59:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-operator-dbs-enterprise-ghaziabad-kanpur-lucknow-0-to-5-years-240926041305"
+  },
+  {
+   "source_job_id": "150926000035",
+   "title": "Hiring For CHAT Processes | 18K To 25K in hand || Gurgaon",
+   "company": "Touch Consultants",
+   "location": "Kanpur",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-15T00:11:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-chat-processes-18k-to-25k-in-hand-gurgaon-touch-consultants-kanpur-palwal-delhi-ncr-0-to-1-years-150926000035"
+  }
+ ]
+}

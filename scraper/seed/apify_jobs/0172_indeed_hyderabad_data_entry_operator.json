@@ -1,0 +1,146 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "rTvbv28cpcpSN11vl",
+ "fetched_at": "2026-10-02T15:39:46.643Z",
+ "city": "hyderabad",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Hyderabad",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 12,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0022,
+ "items": [
+  {
+   "source_job_id": "5e270d6b0465bb95",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Lp Shavucar7",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T13:09:51.162Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5e270d6b0465bb95"
+  },
+  {
+   "source_job_id": "15bc3351d257e261",
+   "title": "Back Office Executive (Tally + Client Representative)",
+   "company": "Shrey Electro Sales Pvt Ltd",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T16:52:56.748Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=15bc3351d257e261"
+  },
+  {
+   "source_job_id": "88ac87aa28160e13",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Mediciti Hospitals",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T06:32:40.605Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=88ac87aa28160e13"
+  },
+  {
+   "source_job_id": "f262796a75513350",
+   "title": "Back Office Executive",
+   "company": "FACE IT SYSTEMS LLP",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T08:37:19.034Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f262796a75513350"
+  },
+  {
+   "source_job_id": "719661591efe60c5",
+   "title": "DTP & Data Entry Operator",
+   "company": "GLOBAL SCHOOL BACHUPALLY",
+   "location": "Hyderabad",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-29T08:30:24.982Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=719661591efe60c5"
+  },
+  {
+   "source_job_id": "faee2f1ba0dd4567",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Express Roadways Pvt Ltd",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-28T06:47:59.779Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=faee2f1ba0dd4567"
+  },
+  {
+   "source_job_id": "1f40fe1c108700be",
+   "title": "Back Office Executive",
+   "company": "Coral Print Pack Pvt Ltd",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T04:45:48.877Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1f40fe1c108700be"
+  },
+  {
+   "source_job_id": "0df656293d8e97d4",
+   "title": "Back Office Executive – Property & General Insurance Claims",
+   "company": "Hexamed Healthcare Services LLP",
+   "location": "Hyderabad",
+   "salary_text": "₹25,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T12:47:05.461Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0df656293d8e97d4"
+  },
+  {
+   "source_job_id": "7d5a8ad683b3e168",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Lorven Pharma & Surgical",
+   "location": "Hyderabad",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T09:33:52.764Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7d5a8ad683b3e168"
+  },
+  {
+   "source_job_id": "b3579df523590a77",
+   "title": "Cutlery and Crockery Store Keeper",
+   "company": "KMK GLOBAL",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T06:17:40.848Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b3579df523590a77"
+  },
+  {
+   "source_job_id": "8079cb3bb5e316cf",
+   "title": "MCB Operator / Data Entry Operator",
+   "company": "Birla Edutech Ltd/Bodha Educational Society",
+   "location": "Hyderabad",
+   "salary_text": "₹25,508 - ₹45,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:18:18.304Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8079cb3bb5e316cf"
+  },
+  {
+   "source_job_id": "a02ce70ec1ae93b7",
+   "title": "Back Office Assistant",
+   "company": "Invitro Biotech Labs",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-21T04:14:58.051Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a02ce70ec1ae93b7"
+  }
+ ]
+}

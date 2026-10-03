@@ -1,0 +1,24 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "IdvuDw6mDaZ4Rtbm8",
+ "fetched_at": "2026-10-02T15:37:06.143Z",
+ "city": "bhubaneswar",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Bhubaneswar",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 0,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.001,
+ "items": []
+}

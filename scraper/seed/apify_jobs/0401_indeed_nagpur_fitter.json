@@ -1,0 +1,56 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "R7YlvJFDcRNOn0am8",
+ "fetched_at": "2026-10-02T15:34:23.837Z",
+ "city": "nagpur",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Nagpur",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 3,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0013,
+ "items": [
+  {
+   "source_job_id": "63e4381ae4fb7b77",
+   "title": "iti fitter",
+   "company": "SKG Refractories Ltd",
+   "location": "Nagpur",
+   "salary_text": "₹9,346 - ₹12,905 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T08:18:18.027Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=63e4381ae4fb7b77"
+  },
+  {
+   "source_job_id": "819dc2f0b3214823",
+   "title": "Welder/Fitter",
+   "company": "Sakshi Chem Sciences Pvt Ltd",
+   "location": "Nagpur",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T07:08:06.346Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=819dc2f0b3214823"
+  },
+  {
+   "source_job_id": "8d5ec3d83499c280",
+   "title": "Maintenance Fitter",
+   "company": "ankit pulps and board",
+   "location": "Nagpur",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T10:28:04.684Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8d5ec3d83499c280"
+  }
+ ]
+}

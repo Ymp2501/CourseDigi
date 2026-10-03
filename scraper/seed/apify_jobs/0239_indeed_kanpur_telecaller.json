@@ -1,0 +1,264 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "wP3OAh8oANvidy60x",
+ "fetched_at": "2026-10-02T15:40:02.602Z",
+ "city": "kanpur",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Kanpur",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 24,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0034,
+ "items": [
+  {
+   "source_job_id": "5a65e211dbc58310",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "UP (outside the city)",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-02T07:22:11.773Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5a65e211dbc58310"
+  },
+  {
+   "source_job_id": "b1e64c5d8cd26355",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Kanpur",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-02T07:20:22.497Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b1e64c5d8cd26355"
+  },
+  {
+   "source_job_id": "0dc5f49e44517313",
+   "title": "Senior Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "UP (outside the city)",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T14:44:40.185Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0dc5f49e44517313"
+  },
+  {
+   "source_job_id": "8149ed2589912acb",
+   "title": "Telecaller",
+   "company": "TopWorker Skills Development",
+   "location": "UP (outside the city)",
+   "salary_text": "₹10,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T13:36:18.169Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8149ed2589912acb"
+  },
+  {
+   "source_job_id": "b721d95cbf79d053",
+   "title": "Telecaller",
+   "company": "Topworker",
+   "location": "UP (outside the city)",
+   "salary_text": "₹10,000 - ₹16,000 an hour",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T13:34:35.377Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b721d95cbf79d053"
+  },
+  {
+   "source_job_id": "0be8286ac66a94e6",
+   "title": "Telecaller Sales Executive",
+   "location": "UP (outside the city)",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-01T13:29:22.206Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0be8286ac66a94e6"
+  },
+  {
+   "source_job_id": "6c2bf4c7b182d5a7",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "UP (outside the city)",
+   "salary_text": "₹30,512 - ₹40,178 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-30T06:59:54.099Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6c2bf4c7b182d5a7"
+  },
+  {
+   "source_job_id": "f92559c95ec68970",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "UP (outside the city)",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-30T06:08:12.739Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f92559c95ec68970"
+  },
+  {
+   "source_job_id": "714095b29bfb6950",
+   "title": "Field Sales Executive",
+   "company": "EduKyu Pvt Ltd",
+   "location": "UP (outside the city)",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T15:04:24.343Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=714095b29bfb6950"
+  },
+  {
+   "source_job_id": "48e62abf52c706ae",
+   "title": "Telecaller / Telesales Executive – Freshers Welcome",
+   "company": "Prime Trade",
+   "location": "UP (outside the city)",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T04:07:54.297Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=48e62abf52c706ae"
+  },
+  {
+   "source_job_id": "d9f6c16c49fe7faa",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Kanpur",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T16:41:17.556Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d9f6c16c49fe7faa"
+  },
+  {
+   "source_job_id": "f38cd0a5519cafd9",
+   "title": "Medical Telecaller",
+   "company": "Nano Homeopathy Institute of Research & Welfare (NHIRW)",
+   "location": "UP (outside the city)",
+   "salary_text": "₹8,671 - ₹10,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time, Internship, Freelance",
+   "posted_at": "2026-09-27T07:36:16.700Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f38cd0a5519cafd9"
+  },
+  {
+   "source_job_id": "19d88deb954d284b",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Kanpur",
+   "salary_text": "₹30,512 - ₹40,176 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-26T09:06:20.429Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=19d88deb954d284b"
+  },
+  {
+   "source_job_id": "ee61658681385318",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "UP (outside the city)",
+   "salary_text": "₹30,512 - ₹40,176 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-26T08:50:02.617Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ee61658681385318"
+  },
+  {
+   "source_job_id": "47037bb6e711582a",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "UP (outside the city)",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T16:24:23.786Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=47037bb6e711582a"
+  },
+  {
+   "source_job_id": "9d2257017208fa72",
+   "title": "Senior Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "UP (outside the city)",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T11:18:48.203Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9d2257017208fa72"
+  },
+  {
+   "source_job_id": "705b6b4b59f9922b",
+   "title": "Senior Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "UP (outside the city)",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T09:23:38.694Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=705b6b4b59f9922b"
+  },
+  {
+   "source_job_id": "b8b7fc8920ea6c87",
+   "title": "Digital Marketing Field Sales Executive",
+   "company": "Velobrisk Infotech Pvt. Ltd.",
+   "location": "Kanpur",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T07:54:52.396Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b8b7fc8920ea6c87"
+  },
+  {
+   "source_job_id": "e9ac16b9c17ba4f1",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Kanpur",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-24T06:46:21.272Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e9ac16b9c17ba4f1"
+  },
+  {
+   "source_job_id": "6e24408ee767ff67",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "UP (outside the city)",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-24T06:42:46.535Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6e24408ee767ff67"
+  },
+  {
+   "source_job_id": "4e4d8aaf9bba9563",
+   "title": "Senior Telecaller",
+   "location": "UP (outside the city)",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T04:55:45.107Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4e4d8aaf9bba9563"
+  },
+  {
+   "source_job_id": "5a841974333ae1fe",
+   "title": "Field Sales Executive – School & Hospital ERP",
+   "company": "Velocity Tech",
+   "location": "UP (outside the city)",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T05:19:49.034Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5a841974333ae1fe"
+  },
+  {
+   "source_job_id": "aa12f283501c9a8b",
+   "title": "Field Sales Executive – School & Hospital ERP",
+   "company": "Velocity Tech",
+   "location": "UP (outside the city)",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T05:16:42.644Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=aa12f283501c9a8b"
+  },
+  {
+   "source_job_id": "9b0cbb1b64df9c5d",
+   "title": "Field Sales Executive – School & Hospital ERP",
+   "company": "Velocitytech",
+   "location": "UP (outside the city)",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T05:13:12.559Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9b0cbb1b64df9c5d"
+  }
+ ]
+}

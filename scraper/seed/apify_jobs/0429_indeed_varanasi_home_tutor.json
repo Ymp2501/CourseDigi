@@ -1,0 +1,26 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "OkBRDa0btz5M9Ar9T",
+ "fetched_at": "2026-10-02T15:39:23.598Z",
+ "city": "varanasi",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Varanasi",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 0,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.001,
+ "items": []
+}

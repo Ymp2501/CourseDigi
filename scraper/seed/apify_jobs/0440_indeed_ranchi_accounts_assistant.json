@@ -1,0 +1,24 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "5wRWjuG1mqNXUbw0K",
+ "fetched_at": "2026-10-02T15:41:07.728Z",
+ "city": "ranchi",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Ranchi",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 0,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.001,
+ "items": []
+}

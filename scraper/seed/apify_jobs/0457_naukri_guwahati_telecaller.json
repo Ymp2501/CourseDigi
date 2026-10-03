@@ -1,0 +1,230 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "C09NFIwyZvsYSkYe8",
+ "fetched_at": "2026-10-02T15:43:33.205Z",
+ "city": "guwahati",
+ "source": "naukri",
+ "query": "telecaller, field sales executive",
+ "location": "Guwahati",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.009,
+ "items": [
+  {
+   "source_job_id": "021026010609",
+   "title": "Customer Care Executive",
+   "company": "Talent Acquaintance",
+   "location": "Guwahati",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T13:07:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-talent-acquaintance-guwahati-shillong-dimapur-0-to-5-years-021026010609"
+  },
+  {
+   "source_job_id": "021026009974",
+   "title": "Sales Executive",
+   "company": "Veniu Solutions",
+   "location": "Guwahati",
+   "salary_text": "1.44-3.6 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T11:54:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-veniu-solutions-guwahati-0-to-1-years-021026009974"
+  },
+  {
+   "source_job_id": "280926015734",
+   "title": "Sales Executive",
+   "company": "Xquizit",
+   "location": "Guwahati",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T21:48:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-xquizit-guwahati-agartala-kolkata-0-to-3-years-280926015734"
+  },
+  {
+   "source_job_id": "011026022119",
+   "title": "Walk-in || Mega Walk in - Banking Sales under Partner's payroll@Guwahati",
+   "company": "Axis Bank",
+   "location": "Guwahati",
+   "salary_text": "1.75-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T15:13:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mega-walk-in-banking-sales-under-partner-s-payroll-guwahati-axis-bank-guwahati-silchar-tezpur-0-to-5-years-011026022119"
+  },
+  {
+   "source_job_id": "280926024081",
+   "title": "Executive N - Beautiful HOMES",
+   "company": "Asian Paints",
+   "location": "Guwahati",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:46:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-executive-n-beautiful-homes-asian-paints-guwahati-hubballi-ahmedabad-0-to-5-years-280926024081"
+  },
+  {
+   "source_job_id": "260926007860",
+   "title": "International Customer Service Executive-MNC| Fluent English Required|",
+   "company": "Precise Talent Hunt",
+   "location": "Guwahati",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T17:42:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-customer-service-executive-mnc-fluent-english-required-precise-talent-hunt-guwahati-shillong-itanagar-0-to-5-years-260926007860"
+  },
+  {
+   "source_job_id": "260926007388",
+   "title": "Marketing & Branding Associate | Freshers' Apply Now!!",
+   "company": "Echobooom",
+   "location": "Guwahati",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T17:01:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-marketing-branding-associate-freshers-apply-now-echobooom-guwahati-0-to-1-years-260926007388"
+  },
+  {
+   "source_job_id": "250926037893",
+   "title": "Tele Sales / Tele Caller | Hdfc Bank Loans - On-Roll | Kolkata & Assam",
+   "company": "Prior Hr Services Pune",
+   "location": "Guwahati",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T22:52:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-sales-tele-caller-hdfc-bank-loans-on-roll-kolkata-assam-prior-hr-services-pune-guwahati-kolkata-0-to-5-years-250926037893"
+  },
+  {
+   "source_job_id": "250926037471",
+   "title": "Field Sales Executive | Hdfc Bank Home Loan-On-Roll | Kolkata & Assam",
+   "company": "Prior Hr Services Pune",
+   "location": "Guwahati",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T21:39:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-hdfc-bank-home-loan-on-roll-kolkata-assam-prior-hr-services-pune-guwahati-kolkata-0-to-5-years-250926037471"
+  },
+  {
+   "source_job_id": "200826022958",
+   "title": "We are hiring For Field Sales Executive",
+   "company": "Randstad",
+   "location": "Guwahati",
+   "salary_text": "1.75-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T20:32:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-we-are-hiring-for-field-sales-executive-randstad-guwahati-silchar-agartala-0-to-1-years-200826022958"
+  },
+  {
+   "source_job_id": "220926034955",
+   "title": "Relationship Manager",
+   "company": "Policybazaar",
+   "location": "Guwahati",
+   "salary_text": "2.75-4.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T16:22:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-relationship-manager-policybazaar-guwahati-agartala-0-to-5-years-220926034955"
+  },
+  {
+   "source_job_id": "210926026357",
+   "title": "Executive N - DECOR SALES - Guwahati",
+   "company": "Asian Paints",
+   "location": "Guwahati",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T18:27:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-executive-n-decor-sales-guwahati-asian-paints-guwahati-0-to-5-years-210926026357"
+  },
+  {
+   "source_job_id": "190926016709",
+   "title": "Walk-in || Business Development Executive",
+   "company": "Ankur Appliances And Mercantiles Pvt Ltd.",
+   "location": "Guwahati",
+   "salary_text": "1.25-1.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-19T14:23:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-development-executive-ankur-appliances-and-mercantiles-pvt-ltd-guwahati-0-to-2-years-190926016709"
+  },
+  {
+   "source_job_id": "160926041512",
+   "title": "Product Sales Executive (Guwahati)",
+   "company": "Rentokil PCI",
+   "location": "Guwahati",
+   "salary_text": "2-4 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T17:24:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-product-sales-executive-guwahati-rentokil-pci-guwahati-0-to-6-years-160926041512"
+  },
+  {
+   "source_job_id": "120125001353",
+   "title": "Sales Executive CTC (6.5-7.5LPA) - Fresher Hiring",
+   "company": "PlanetSpark",
+   "location": "Guwahati",
+   "salary_text": "6.5-7.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T12:22:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-ctc-6-5-7-5lpa-fresher-hiring-planetspark-guwahati-ranchi-raipur-0-to-5-years-120125001353"
+  },
+  {
+   "source_job_id": "110926920285",
+   "title": "Sales Manager",
+   "company": "Kotak Life Insurance",
+   "location": "Guwahati",
+   "salary_text": "3.5-4.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-11T17:52:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-manager-kotak-life-insurance-guwahati-0-to-5-years-110926920285"
+  },
+  {
+   "source_job_id": "260626018759",
+   "title": "Customer Support Executive",
+   "company": "Good Life Placements Glp",
+   "location": "Guwahati",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-09T10:12:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-good-life-placements-glp-guwahati-agartala-kolkata-siliguri-shillong-kohima-aizawl-gangtok-dimapur-0-to-5-years-260626018759"
+  },
+  {
+   "source_job_id": "030926032655",
+   "title": "Sales Officer",
+   "company": "Adidar Consulting",
+   "location": "Guwahati",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-03T19:19:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-officer-adidar-consulting-guwahati-dispur-0-to-5-years-030926032655"
+  },
+  {
+   "source_job_id": "070926503141",
+   "title": "Field Sales Executive",
+   "company": "Codelance Solutions",
+   "location": "Guwahati",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T15:16:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-codelance-solutions-guwahati-0-to-2-years-070926503141"
+  }
+ ]
+}

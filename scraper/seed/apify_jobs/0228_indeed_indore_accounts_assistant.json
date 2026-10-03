@@ -1,0 +1,64 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "EtYHtTHfDdFb0cgcD",
+ "fetched_at": "2026-10-02T15:38:51.224Z",
+ "city": "indore",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Indore",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "9a3bd1736dd69888",
+   "title": "Accounts Assistant",
+   "company": "Cygnuss Agro",
+   "location": "Indore",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T12:19:21.962Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9a3bd1736dd69888"
+  },
+  {
+   "source_job_id": "f87d261ef1714469",
+   "title": "Cashier",
+   "company": "Dream House Makerz",
+   "location": "Indore",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T14:40:28.662Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f87d261ef1714469"
+  },
+  {
+   "source_job_id": "1038d7dea690c9fa",
+   "title": "Cashier",
+   "location": "Indore",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T11:39:06.970Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1038d7dea690c9fa"
+  },
+  {
+   "source_job_id": "5d99fd7de0f30ed6",
+   "title": "Cashier",
+   "company": "Winners Institute",
+   "location": "Indore",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T10:45:28.524Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5d99fd7de0f30ed6"
+  }
+ ]
+}

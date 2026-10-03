@@ -1,0 +1,96 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "0hKcePFVpu11yBqtA",
+ "fetched_at": "2026-10-02T15:40:42.156Z",
+ "city": "hyderabad",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Hyderabad",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0017,
+ "items": [
+  {
+   "source_job_id": "1bef2d826e426c1d",
+   "title": "Social Media Executive & Video Content Creator",
+   "company": "B&D",
+   "location": "Hyderabad",
+   "salary_text": "₹20,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T07:43:06.865Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1bef2d826e426c1d"
+  },
+  {
+   "source_job_id": "e214ff811e90ef91",
+   "title": "Social Media Executive",
+   "company": "Sanctus World School (Pre-School), Kokapet",
+   "location": "Hyderabad",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T07:04:30.312Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e214ff811e90ef91"
+  },
+  {
+   "source_job_id": "324522c102cebed9",
+   "title": "Social Media Executive",
+   "company": "V Media and Advertising",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T04:55:31.812Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=324522c102cebed9"
+  },
+  {
+   "source_job_id": "f3e08a77932369d6",
+   "title": "Social Media Executive",
+   "location": "Hyderabad",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Internship",
+   "posted_at": "2026-09-25T06:15:30.779Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f3e08a77932369d6"
+  },
+  {
+   "source_job_id": "d0e2f9ebe529d26e",
+   "title": "Social Media Executive",
+   "location": "Hyderabad",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Internship",
+   "posted_at": "2026-09-25T06:12:15.497Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d0e2f9ebe529d26e"
+  },
+  {
+   "source_job_id": "cd7f90eb06200e73",
+   "title": "Content Creator & Social Media Executive",
+   "location": "Hyderabad",
+   "salary_text": "₹10,149 - ₹25,000 a month",
+   "employment_type": "Part-time, Full-time",
+   "posted_at": "2026-09-21T08:34:11.323Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cd7f90eb06200e73"
+  },
+  {
+   "source_job_id": "a74534b95a07ca47",
+   "title": "Social Media Executive",
+   "company": "NICE Hospital for Women Newborns & Children",
+   "location": "Hyderabad",
+   "salary_text": "₹10,000 - ₹140,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T08:04:12.246Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a74534b95a07ca47"
+  }
+ ]
+}

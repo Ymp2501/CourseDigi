@@ -1,0 +1,296 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "TD0tFMv0w0YrTK6Xc",
+ "fetched_at": "2026-10-02T15:35:56.303Z",
+ "city": "pune",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Pune",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "021026013006",
+   "title": "Swiggy Process hiring Customer Service Executive(Voice/Chat Process)",
+   "company": "Ayka Communication",
+   "location": "Pune",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T18:17:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-swiggy-process-hiring-customer-service-executive-voice-chat-process-ayka-communication-mumbai-navi-mumbai-pune-0-to-2-years-021026013006"
+  },
+  {
+   "source_job_id": "021026012942",
+   "title": "Swiggy Process hiring Customer Service Executive(Voice/Chat Process)",
+   "company": "Ayka Communication",
+   "location": "Pune",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T18:10:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-swiggy-process-hiring-customer-service-executive-voice-chat-process-ayka-communication-mumbai-navi-mumbai-pune-0-to-5-years-021026012942"
+  },
+  {
+   "source_job_id": "021026012915",
+   "title": "Data Entry Executive | Work From Home & Office Both",
+   "company": "Gens Hiree",
+   "location": "Pune",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T18:08:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-executive-work-from-home-office-both-gens-hiree-pune-0-to-4-years-021026012915"
+  },
+  {
+   "source_job_id": "021026012913",
+   "title": "Back Office Operations Executive | Work From Home | Freshers Welcome",
+   "company": "Gens Hiree",
+   "location": "Pune",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T18:08:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-operations-executive-work-from-home-freshers-welcome-gens-hiree-pune-0-to-4-years-021026012913"
+  },
+  {
+   "source_job_id": "021026010311",
+   "title": "Technical Customer Service Representative",
+   "company": "Talent Acquaintance",
+   "location": "Pune",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:34:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-customer-service-representative-talent-acquaintance-new-delhi-pune-mumbai-all-areas-0-to-5-years-021026010311"
+  },
+  {
+   "source_job_id": "011026038327",
+   "title": "Hiring For International Customer Service | VOICE Process#EASY Select",
+   "company": "Moon Consultants",
+   "location": "Pune",
+   "salary_text": "1.5-3.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T19:37:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-international-customer-service-voice-process-easy-select-moon-consultants-pimpri-chinchwad-pune-0-to-1-years-011026038327"
+  },
+  {
+   "source_job_id": "011026038281",
+   "title": "International Non Voice Process CHAT and EMAIL Immediate joiner",
+   "company": "Moon Consultants",
+   "location": "Pune",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T19:34:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-non-voice-process-chat-and-email-immediate-joiner-moon-consultants-pune-0-to-5-years-011026038281"
+  },
+  {
+   "source_job_id": "011026037872",
+   "title": "Walk-in || Back Office Executive",
+   "company": "Suma Soft",
+   "location": "Pune",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T19:04:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-suma-soft-pune-0-to-0-years-011026037872"
+  },
+  {
+   "source_job_id": "011026037806",
+   "title": "Walk-in || Back Office Executive",
+   "company": "Suma Soft",
+   "location": "Pune",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T19:00:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-suma-soft-pune-0-to-0-years-011026037806"
+  },
+  {
+   "source_job_id": "011026037673",
+   "title": "Walk-in || Back Office Executive",
+   "company": "Suma Soft",
+   "location": "Pune",
+   "salary_text": "50,000-2.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:54:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-suma-soft-pune-0-to-0-years-011026037673"
+  },
+  {
+   "source_job_id": "011026037052",
+   "title": "Hiring For International CHAT, EMAIL & NON-VOICE Process",
+   "company": "Moon Consultants",
+   "location": "Pune",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:45:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-international-chat-email-non-voice-process-moon-consultants-pune-0-to-5-years-011026037052"
+  },
+  {
+   "source_job_id": "011026036182",
+   "title": "International Customer Service | VOICE Process",
+   "company": "Moon Consultants",
+   "location": "Pune",
+   "salary_text": "3-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:34:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-customer-service-voice-process-moon-consultants-pimpri-chinchwad-pune-0-to-5-years-011026036182"
+  },
+  {
+   "source_job_id": "011026033165",
+   "title": "Myntra Process hiring Customer Service Executive(Blended Process)",
+   "company": "Ayka Communication",
+   "location": "Pune",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:01:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-myntra-process-hiring-customer-service-executive-blended-process-ayka-communication-mumbai-navi-mumbai-pune-0-to-5-years-011026033165"
+  },
+  {
+   "source_job_id": "011026032060",
+   "title": "Myntra Process hiring Customer Service Executive(Blended Process)",
+   "company": "Ayka Communication",
+   "location": "Pune",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:50:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-myntra-process-hiring-customer-service-executive-blended-process-ayka-communication-mumbai-navi-mumbai-pune-0-to-2-years-011026032060"
+  },
+  {
+   "source_job_id": "140526000226",
+   "title": "BPO- Back Office Executive / Customer Service Executive",
+   "company": "Suma Soft",
+   "location": "Pune",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-01T16:01:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bpo-back-office-executive-customer-service-executive-suma-soft-pune-0-to-1-years-140526000226"
+  },
+  {
+   "source_job_id": "011026019669",
+   "title": "Analyst",
+   "company": "eClerx",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T14:01:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-analyst-eclerx-services-ltd-pune-0-to-2-years-011026019669"
+  },
+  {
+   "source_job_id": "300926032637",
+   "title": "Flipkart Process hiring Customer Service Executive(Blended Process)",
+   "company": "Ayka Communication",
+   "location": "Pune",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T17:55:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-flipkart-process-hiring-customer-service-executive-blended-process-ayka-communication-mumbai-navi-mumbai-pune-0-to-2-years-300926032637"
+  },
+  {
+   "source_job_id": "300926032237",
+   "title": "Flipkart Process hiring Customer Service Executive(Blended Process)",
+   "company": "Ayka Communication",
+   "location": "Pune",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T17:48:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-flipkart-process-hiring-customer-service-executive-blended-process-ayka-communication-mumbai-navi-mumbai-pune-0-to-5-years-300926032237"
+  },
+  {
+   "source_job_id": "300926929768",
+   "title": "Content Moderator| Backend Professional",
+   "company": "Daydream Recruiters",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:45:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-moderator-backend-professional-daydream-private-limited-pune-0-to-5-years-300926929768"
+  },
+  {
+   "source_job_id": "290926030896",
+   "title": "Store Supervisor",
+   "company": "Electrolead",
+   "location": "Pune",
+   "salary_text": "3-3.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T20:09:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-store-supervisor-electrolead-pune-pvt-ltd-pune-0-to-1-years-290926030896"
+  },
+  {
+   "source_job_id": "290926030980",
+   "title": "Data Entry Operator",
+   "company": "Nine Down Town Wine Store",
+   "location": "Pune",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:19:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-operator-nine-down-town-wine-store-pune-0-to-2-years-290926030980"
+  },
+  {
+   "source_job_id": "290926030500",
+   "title": "Fresher Graduate",
+   "company": "ICE Data Services",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:07:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-graduate-ice-data-services-pune-0-to-2-years-290926030500"
+  },
+  {
+   "source_job_id": "290926020442",
+   "title": "Office Boy",
+   "company": "Thee House Of Real Estate Solutions Private Limite D",
+   "location": "Pune",
+   "salary_text": "2.16-2.4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:34:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-office-boy-thee-house-of-real-estate-solutions-private-limite-d-pune-0-to-5-years-290926020442"
+  },
+  {
+   "source_job_id": "290926014978",
+   "title": "Back Office Executive",
+   "company": "Fynbit Tech",
+   "location": "Pune",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T10:44:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-fynbit-tech-pune-0-to-2-years-290926014978"
+  },
+  {
+   "source_job_id": "280926030708",
+   "title": "Hiring For Freshers- Case Processing Executive",
+   "company": "AM Infoweb",
+   "location": "Pune",
+   "salary_text": "2-3.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T19:50:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-freshers-case-processing-executive-am-infoweb-pune-0-to-1-years-280926030708"
+  }
+ ]
+}

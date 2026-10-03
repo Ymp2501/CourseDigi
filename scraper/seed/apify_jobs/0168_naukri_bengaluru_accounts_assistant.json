@@ -1,0 +1,533 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "KJ0TI1pTXZO5ePfdQ",
+ "fetched_at": "2026-10-02T15:38:50.335Z",
+ "city": "bengaluru",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Bengaluru",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 50,
+ "items_dropped_pii": 2,
+ "cost_usd_est": 0.021,
+ "items": [
+  {
+   "source_job_id": "021026008948",
+   "title": "Admin & Accountant",
+   "company": "Leiton Pcb Solutions",
+   "location": "Bengaluru",
+   "salary_text": "2-4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T09:41:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-admin-accountant-leiton-pcb-solutions-bengaluru-0-to-2-years-021026008948"
+  },
+  {
+   "source_job_id": "011026036401",
+   "title": "Sales Executive",
+   "company": "BFH Enterprises Llp",
+   "location": "Bengaluru",
+   "salary_text": "2.4-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:37:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-bfh-enterprises-llp-bengaluru-0-to-5-years-011026036401"
+  },
+  {
+   "source_job_id": "011026020493",
+   "title": "Accounts Executive",
+   "company": "Srinivasa Earth Movers",
+   "location": "Bengaluru",
+   "salary_text": "2.5-4.25 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T14:35:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-executive-srinivasa-earth-movers-bengaluru-0-to-4-years-011026020493"
+  },
+  {
+   "source_job_id": "011026020449",
+   "title": "RBB-Personal Banker Classic",
+   "company": "Hdfc Bank",
+   "location": "Bengaluru",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T14:34:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-rbb-personal-banker-classic-hdfc-bank-limited-bengaluru-0-to-1-years-011026020449"
+  },
+  {
+   "source_job_id": "011026018577",
+   "title": "Accounts Officer",
+   "company": "Synmac Consultants Pvt. Ltd.",
+   "location": "Bengaluru",
+   "salary_text": "1.5-4.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T13:19:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-officer-synmac-consultants-pvt-ltd-chennai-bengaluru-delhi-ncr-0-to-5-years-011026018577"
+  },
+  {
+   "source_job_id": "011026018224",
+   "title": "Pharmacist",
+   "company": "Rhea Healthcare",
+   "location": "Bengaluru",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T13:08:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-rhea-healthcare-bengaluru-0-to-2-years-011026018224"
+  },
+  {
+   "source_job_id": "011026014289",
+   "title": "Sales Executive",
+   "company": "Reliance Retail",
+   "location": "Bengaluru",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T11:37:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-reliance-retail-bengaluru-0-to-6-years-011026014289"
+  },
+  {
+   "source_job_id": "300926036310",
+   "title": "Walk-in || Accountant",
+   "company": "Vignesh Travels",
+   "location": "Bengaluru",
+   "salary_text": "2.25-2.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T21:52:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-vignesh-travels-bengaluru-0-to-1-years-300926036310"
+  },
+  {
+   "source_job_id": "300926036304",
+   "title": "Immediately hiring freshers - Accountant role | Contractual -Bangalore",
+   "company": "Protiviti India",
+   "location": "Bengaluru",
+   "salary_text": "2.25-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-30T21:52:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-immediately-hiring-freshers-accountant-role-contractual-bangalore-protiviti-india-bengaluru-0-to-2-years-300926036304"
+  },
+  {
+   "source_job_id": "300926033391",
+   "title": "Finance Executive",
+   "company": "Citiustech",
+   "location": "Bengaluru",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T18:17:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-finance-executive-citiustech-mumbai-thane-bengaluru-0-to-1-years-300926033391"
+  },
+  {
+   "source_job_id": "050826022138",
+   "title": "Homeopathy Pharmacist",
+   "company": "TATA 1 MG",
+   "location": "Bengaluru",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:36:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-homeopathy-pharmacist-tata-1-mg-bengaluru-0-to-3-years-050826022138"
+  },
+  {
+   "source_job_id": "280926914280",
+   "title": "Finance Accountant (Fresher)",
+   "company": "QCS Dc Labs",
+   "location": "Bengaluru",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T15:07:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-finance-accountant-fresher-qcs-dc-labs-bengaluru-bengaluru-0-to-1-years-280926914280"
+  },
+  {
+   "source_job_id": "280926011255",
+   "title": "Pharmacist",
+   "company": "Gokula Education Foundation",
+   "location": "Bengaluru",
+   "salary_text": "2.75-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T13:27:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-gokula-education-foundation-bengaluru-0-to-1-years-280926011255"
+  },
+  {
+   "source_job_id": "160526014562",
+   "title": "Finance Executive",
+   "company": "SOBHA",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T12:24:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-finance-executive-sobha-bengaluru-0-to-5-years-160526014562"
+  },
+  {
+   "source_job_id": "280926001148",
+   "title": "Direct Banking Voice Process/ non Voice Process",
+   "company": "Creative Hands HR",
+   "location": "Bengaluru",
+   "salary_text": "2.75-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T09:30:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-direct-banking-voice-process-non-voice-process-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-280926001148"
+  },
+  {
+   "source_job_id": "250926026047",
+   "title": "Cashier",
+   "company": "CIEL HR",
+   "location": "Bengaluru",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:18:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-ciel-hr-chennai-bengaluru-0-to-3-years-250926026047"
+  },
+  {
+   "source_job_id": "250926016615",
+   "title": "Walk-in || Pharmacist",
+   "company": "Rhea Healthcare",
+   "location": "Bengaluru",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T13:43:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-rhea-healthcare-bengaluru-0-to-2-years-250926016615"
+  },
+  {
+   "source_job_id": "250926004384",
+   "title": "D-mart Hiring-B.com/M.com/MBA -Fresher-Hosakote",
+   "company": "DMart",
+   "location": "Bengaluru",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T11:27:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-d-mart-hiring-b-com-m-com-mba-fresher-hosakote-dmart-hosakote-bangalore-rural-bengaluru-0-to-1-years-250926004384"
+  },
+  {
+   "source_job_id": "240926028935",
+   "title": "Walk-in || Pharmacist Walk-in",
+   "company": "Rhea Healthcare",
+   "location": "Bengaluru",
+   "salary_text": "1-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T16:12:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-walk-in-rhea-healthcare-bengaluru-0-to-4-years-240926028935"
+  },
+  {
+   "source_job_id": "240926020517",
+   "title": "Pharmacist - Bangalore",
+   "company": "Vidpro Consultancy Services",
+   "location": "Bengaluru",
+   "salary_text": "1-3.5 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T13:36:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-bangalore-vidpro-consultancy-services-bangalore-rural-bengaluru-0-to-0-years-240926020517"
+  },
+  {
+   "source_job_id": "240926010895",
+   "title": "Finance Executive",
+   "company": "Hrxchange",
+   "location": "Bengaluru",
+   "salary_text": "2.25-2.75 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T09:28:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-finance-executive-hrxchange-bengaluru-0-to-0-years-240926010895"
+  },
+  {
+   "source_job_id": "230926935832",
+   "title": "Accountant",
+   "company": "Shathayu Ayurveda",
+   "location": "Bengaluru",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:46:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-shathayu-ayurveda-bengaluru-0-to-1-years-230926935832"
+  },
+  {
+   "source_job_id": "230926023077",
+   "title": "Pharmacist",
+   "company": "Oliva Skin & Hair Clinics",
+   "location": "Bengaluru",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T14:30:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-oliva-skin-hair-clinics-hyderabad-chennai-bengaluru-0-to-2-years-230926023077"
+  },
+  {
+   "source_job_id": "080726030961",
+   "title": "Retail Pharmacist",
+   "company": "Apollo Knowledge Ventures Limited",
+   "location": "Bengaluru",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T11:47:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-retail-pharmacist-apollo-knowledge-ventures-limited-bengaluru-0-to-3-years-080726030961"
+  },
+  {
+   "source_job_id": "220926941850",
+   "title": "Order To Cash Operations New Associate",
+   "company": "Accenture",
+   "location": "Bengaluru",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T17:29:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-order-to-cash-operations-new-associate-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-220926941850"
+  },
+  {
+   "source_job_id": "270626007792",
+   "title": "Pharmacist",
+   "company": "Kangaroo Care Hospital",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T13:06:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-kangaroo-care-hospital-bengaluru-0-to-5-years-270626007792"
+  },
+  {
+   "source_job_id": "220926913094",
+   "title": "D. Pharm Fresher - Pharmacist",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Bengaluru",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T12:54:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-d-pharm-fresher-pharmacist-hindco-recruitment-consultants-bengaluru-0-to-2-years-220926913094"
+  },
+  {
+   "source_job_id": "220926910279",
+   "title": "Wardrobe / Styling Assistant",
+   "company": "Happinesscue",
+   "location": "Bengaluru",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T12:25:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-wardrobe-styling-assistant-happinesscue-mumbai-delhi-ncr-bengaluru-0-to-3-years-220926910279"
+  },
+  {
+   "source_job_id": "220926910184",
+   "title": "Wardrobe / Styling Assistant",
+   "company": "Happinesscue",
+   "location": "Bengaluru",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T12:24:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-wardrobe-styling-assistant-happinesscue-mumbai-delhi-ncr-bengaluru-0-to-3-years-220926910184"
+  },
+  {
+   "source_job_id": "220926009668",
+   "title": "Pharmacist",
+   "company": "Rhea Healthcare",
+   "location": "Bengaluru",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T12:22:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-rhea-healthcare-bengaluru-0-to-3-years-220926009668"
+  },
+  {
+   "source_job_id": "210926918976",
+   "title": "Wardrobe / Styling Assistant",
+   "company": "Happinesscue",
+   "location": "Bengaluru",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T16:03:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-wardrobe-styling-assistant-happinesscue-mumbai-delhi-ncr-bengaluru-0-to-3-years-210926918976"
+  },
+  {
+   "source_job_id": "210926011990",
+   "title": "Retail Sales Associate",
+   "company": "MARKS & SPENCER (M&S)",
+   "location": "Bengaluru",
+   "salary_text": "1.5-3 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T13:29:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-marks-spencer-m-s-bengaluru-0-to-4-years-210926011990"
+  },
+  {
+   "source_job_id": "200926014490",
+   "title": "Accountant",
+   "company": "Cross Domain Solutions (CDS)",
+   "location": "Bengaluru",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-20T22:37:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-cross-domain-solutions-cds-bengaluru-0-to-2-years-200926014490"
+  },
+  {
+   "source_job_id": "190926012279",
+   "title": "Sales Executive",
+   "company": "Titan Paints Private Limited",
+   "location": "Bengaluru",
+   "salary_text": "3-6 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-19T09:59:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-titan-paints-private-limited-bengaluru-0-to-3-years-190926012279"
+  },
+  {
+   "source_job_id": "020826004827",
+   "title": "Pharmacist",
+   "company": "Star Health Services",
+   "location": "Bengaluru",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T18:00:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-star-health-services-bengaluru-0-to-2-years-020826004827"
+  },
+  {
+   "source_job_id": "180926023603",
+   "title": "Account Executive",
+   "company": "M/S Sapthagiri Centre For Speciality Surgery",
+   "location": "Bengaluru",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T15:59:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-m-s-sapthagiri-centre-for-speciality-surgery-bengaluru-0-to-3-years-180926023603"
+  },
+  {
+   "source_job_id": "180926020617",
+   "title": "Accounts Head",
+   "company": "Synmac Consultants Pvt. Ltd.",
+   "location": "Bengaluru",
+   "salary_text": "2-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T14:29:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-head-synmac-consultants-pvt-ltd-chennai-bengaluru-delhi-ncr-0-to-5-years-180926020617"
+  },
+  {
+   "source_job_id": "180926914880",
+   "title": "Medical Representative",
+   "company": "Medipharma Konnect",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T12:34:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-medical-representative-medi-pharma-konnect-mumbai-delhi-ncr-bengaluru-0-to-5-years-180926914880"
+  },
+  {
+   "source_job_id": "070926012568",
+   "title": "Pharmacist",
+   "company": "Apollo Knowledge Ventures Limited",
+   "location": "Bengaluru",
+   "salary_text": "1.5-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T10:51:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-apollo-knowledge-ventures-limited-hyderabad-chennai-bengaluru-0-to-5-years-070926012568"
+  },
+  {
+   "source_job_id": "040626013997",
+   "title": "Pharmacist",
+   "company": "Apollo Knowledge Ventures Limited",
+   "location": "Bengaluru",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T10:36:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-apollo-knowledge-ventures-limited-bengaluru-0-to-2-years-040626013997"
+  },
+  {
+   "source_job_id": "170926026812",
+   "title": "Pharmacist- Sarjapur",
+   "company": "Indira Ivf Hospital",
+   "location": "Bengaluru",
+   "salary_text": "1-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T16:05:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-sarjapur-indira-ivf-hospital-bengaluru-0-to-5-years-170926026812"
+  },
+  {
+   "source_job_id": "170926922852",
+   "title": "Accounts Executive",
+   "company": "Ricaptos",
+   "location": "Bengaluru",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T14:37:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-executive-ricaptos-bengaluru-0-to-1-years-170926922852"
+  },
+  {
+   "source_job_id": "160926045916",
+   "title": "Finance Executive",
+   "company": "Nestaway",
+   "location": "Bengaluru",
+   "salary_text": "2.5-3.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T19:26:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-finance-executive-nestaway-bengaluru-0-to-1-years-160926045916"
+  },
+  {
+   "source_job_id": "160926044856",
+   "title": "Finance Executive - Semi CA/ CMA/ MBA",
+   "company": "Corenza",
+   "location": "Bengaluru",
+   "salary_text": "5.5-6.5 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T18:41:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-finance-executive-semi-ca-cma-mba-corenza-bengaluru-0-to-6-years-160926044856"
+  },
+  {
+   "source_job_id": "300426023838",
+   "title": "Cashier",
+   "company": "Livspace",
+   "location": "Bengaluru",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T13:54:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-livspace-bengaluru-0-to-3-years-300426023838"
+  },
+  {
+   "source_job_id": "160926009144",
+   "title": "Account Executive",
+   "company": "Ampug Solutions",
+   "location": "Bengaluru",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T10:14:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-ampug-solutions-bengaluru-0-to-3-years-160926009144"
+  },
+  {
+   "source_job_id": "170826002283",
+   "title": "Account Executive",
+   "company": "Vishal Infrastructure Limited",
+   "location": "Bengaluru",
+   "salary_text": "50,000-2.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T00:30:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-vishal-infrastructure-limited-bengaluru-0-to-3-years-170826002283"
+  },
+  {
+   "source_job_id": "150926020259",
+   "title": "Sales Executive",
+   "company": "Agsar Paints",
+   "location": "Bengaluru",
+   "salary_text": "3.5-6 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-15T16:29:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-agsar-paints-hubballi-kolar-bengaluru-0-to-6-years-150926020259"
+  }
+ ]
+}

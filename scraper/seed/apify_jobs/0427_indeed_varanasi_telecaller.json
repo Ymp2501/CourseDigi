@@ -1,0 +1,149 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "QMzVTb9SI3QAVkCb8",
+ "fetched_at": "2026-10-02T15:39:17.853Z",
+ "city": "varanasi",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Varanasi",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 13,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0023,
+ "items": [
+  {
+   "source_job_id": "67077e37d5465f0e",
+   "title": "Telecaller",
+   "location": "Varanasi",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T08:54:45.651Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=67077e37d5465f0e"
+  },
+  {
+   "source_job_id": "c032e8d6e360d92a",
+   "title": "Field Sales Executive",
+   "location": "Varanasi",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T11:41:50.764Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c032e8d6e360d92a"
+  },
+  {
+   "source_job_id": "e0ad169bb8fa3bdb",
+   "title": "Senior Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Varanasi",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T09:26:44.224Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e0ad169bb8fa3bdb"
+  },
+  {
+   "source_job_id": "bcd03e3efe4b21e2",
+   "title": "Senior Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Varanasi",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T09:25:39.379Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bcd03e3efe4b21e2"
+  },
+  {
+   "source_job_id": "b580588eb38390ad",
+   "title": "Telecaller",
+   "location": "Varanasi",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T03:01:59.461Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b580588eb38390ad"
+  },
+  {
+   "source_job_id": "ae52ece66038890a",
+   "title": "Telecaller",
+   "location": "Varanasi",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T12:26:22.274Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ae52ece66038890a"
+  },
+  {
+   "source_job_id": "0eae277f7d1ed022",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Varanasi",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-30T05:57:21.908Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0eae277f7d1ed022"
+  },
+  {
+   "source_job_id": "137389a759869c70",
+   "title": "Telecaller",
+   "location": "Varanasi",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T07:53:45.888Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=137389a759869c70"
+  },
+  {
+   "source_job_id": "b9d20d68c5a12837",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Varanasi",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T15:49:17.864Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b9d20d68c5a12837"
+  },
+  {
+   "source_job_id": "5091bd3db0a53262",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Varanasi",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T14:05:43.237Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5091bd3db0a53262"
+  },
+  {
+   "source_job_id": "2133ecf7838b2778",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Varanasi",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-24T06:18:32.268Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2133ecf7838b2778"
+  },
+  {
+   "source_job_id": "d432af31c1acd242",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics International (P) Ltd.",
+   "location": "Varanasi",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-24T06:14:53.775Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d432af31c1acd242"
+  },
+  {
+   "source_job_id": "249fe84441303da1",
+   "title": "Telecaller",
+   "company": "JV financial and investment consultant Pvt Ltd",
+   "location": "Varanasi",
+   "salary_text": "₹5,000 - ₹8,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:22:32.824Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=249fe84441303da1"
+  }
+ ]
+}

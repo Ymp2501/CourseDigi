@@ -1,0 +1,79 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "dmBVQAEoS7ggQ6K1n",
+ "fetched_at": "2026-10-02T15:40:26.786Z",
+ "city": "varanasi",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Varanasi",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "030226016350",
+   "title": "Walk-in || Pre Primary Teacher",
+   "company": "Kidzee Varanasi Nadesar",
+   "location": "Varanasi",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T12:29:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pre-primary-teacher-kidzee-varanasi-nadesar-varanasi-0-to-5-years-030226016350"
+  },
+  {
+   "source_job_id": "170926031616",
+   "title": "Fresher Hiring Production Apprentice | Haier Appliances | Pune",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Varanasi",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T17:34:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-hiring-production-apprentice-haier-appliances-pune-talentcorp-solutions-pune-mirzapur-varanasi-banda-0-to-1-years-170926031616"
+  },
+  {
+   "source_job_id": "300926504260",
+   "title": "Home Tutor",
+   "company": "Jha Home Tuition",
+   "location": "Varanasi",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T17:28:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-home-tutor-jha-home-tuition-varanasi-0-to-4-years-300926504260"
+  },
+  {
+   "source_job_id": "250926504131",
+   "title": "Motion Graphics Designer",
+   "company": "Queuebuster",
+   "location": "Varanasi",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T20:37:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-motion-graphics-designer-queuebuster-pos-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-2-years-250926504131"
+  },
+  {
+   "source_job_id": "250926504094",
+   "title": "Deputy Manager - Training",
+   "company": "Axis Max Life Insurance",
+   "location": "Varanasi",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T20:37:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-deputy-manager-training-axis-max-life-insurance-limited-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-5-years-250926504094"
+  }
+ ]
+}

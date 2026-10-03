@@ -1,0 +1,54 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "nLcJCMYzZbfL6E8C5",
+ "fetched_at": "2026-10-02T15:38:26.995Z",
+ "city": "indore",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Indore",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 3,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0013,
+ "items": [
+  {
+   "source_job_id": "21d5623499efddbb",
+   "title": "Electrician - Level III",
+   "company": "Cummins",
+   "location": "Indore",
+   "posted_at": "2026-09-30T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=21d5623499efddbb"
+  },
+  {
+   "source_job_id": "04116f4f26b5d15e",
+   "title": "Maintenance Electrician",
+   "company": "White Cliff Tea Pvt Ltd",
+   "location": "Indore",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T10:48:03.395Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=04116f4f26b5d15e"
+  },
+  {
+   "source_job_id": "f0af6fe49dfabcb0",
+   "title": "Electrician",
+   "company": "Nailknack - Presson Nails",
+   "location": "Indore",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T11:42:44.153Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f0af6fe49dfabcb0"
+  }
+ ]
+}

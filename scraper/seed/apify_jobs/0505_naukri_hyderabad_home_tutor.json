@@ -1,0 +1,552 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "NWRZaWYNFGItv1DsH",
+ "fetched_at": "2026-10-02T15:47:05.925Z",
+ "city": "hyderabad",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Hyderabad",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 50,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.021,
+ "items": [
+  {
+   "source_job_id": "021026012709",
+   "title": "Walk-in || Cad Design Engineer",
+   "company": "Deepa Ai",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-02T17:48:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cad-design-engineer-deepa-ai-hyderabad-0-to-1-years-021026012709"
+  },
+  {
+   "source_job_id": "021026012672",
+   "title": "Admission Counsellor",
+   "company": "Conversehr Business Solutions",
+   "location": "Hyderabad",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T17:42:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-admission-counsellor-conversehr-business-solutions-hyderabad-0-to-3-years-021026012672"
+  },
+  {
+   "source_job_id": "061124015675",
+   "title": "Fresh Jobs IN Hyderabad!! Hurry UP APPLY NOW!!",
+   "company": "Meraki Organisation",
+   "location": "Hyderabad",
+   "salary_text": "3-6 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T16:49:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresh-jobs-in-hyderabad-hurry-up-apply-now-meraki-organisation-hyderabad-0-to-1-years-061124015675"
+  },
+  {
+   "source_job_id": "021026011687",
+   "title": "Product Sales Executive",
+   "company": "Urkp Technologies",
+   "location": "Hyderabad",
+   "salary_text": "96,000-1.8 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T15:44:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-product-sales-executive-urkp-technologies-hyderabad-0-to-3-years-021026011687"
+  },
+  {
+   "source_job_id": "021026011256",
+   "title": "social media marketing intern",
+   "company": "Infinity Spark India",
+   "location": "Hyderabad",
+   "salary_text": "60,000-66,000",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:45:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-marketing-intern-infinity-spark-india-hyderabad-0-to-1-years-021026011256"
+  },
+  {
+   "source_job_id": "021026011020",
+   "title": "Video Editor",
+   "company": "Wintech Services",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:08:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-wintech-services-hyderabad-0-to-1-years-021026011020"
+  },
+  {
+   "source_job_id": "021026010431",
+   "title": "Digital Marketing Executive",
+   "company": "Wintech Services",
+   "location": "Hyderabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:48:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-wintech-services-hyderabad-0-to-2-years-021026010431"
+  },
+  {
+   "source_job_id": "220626001289",
+   "title": "Welcome To Entrepreneurship ( Business Associate)",
+   "company": "Merida Hyderabad",
+   "location": "Hyderabad",
+   "salary_text": "3-6 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T07:59:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-welcome-to-entrepreneurship-business-associate-merida-hyderabad-hyderabad-0-to-1-years-220626001289"
+  },
+  {
+   "source_job_id": "011026038341",
+   "title": "Walk-in || AR Caller/Junior Analyst",
+   "company": "Data Marshall",
+   "location": "Hyderabad",
+   "salary_text": "2.25-2.75 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T19:38:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ar-caller-junior-analyst-data-marshall-hyderabad-0-to-0-years-011026038341"
+  },
+  {
+   "source_job_id": "011026936027",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-hyderabad-0-to-1-years-011026936027"
+  },
+  {
+   "source_job_id": "011026935922",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-hyderabad-0-to-1-years-011026935922"
+  },
+  {
+   "source_job_id": "011026935836",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "Hyderabad",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:30:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-hyderabad-0-to-1-years-011026935836"
+  },
+  {
+   "source_job_id": "011026035727",
+   "title": "Digital Marketing Executive",
+   "company": "Syncpedia Technologies",
+   "location": "Hyderabad",
+   "salary_text": "1.8-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:29:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-syncpedia-technologies-hyderabad-0-to-2-years-011026035727"
+  },
+  {
+   "source_job_id": "011026035435",
+   "title": "Human Resource Recruiter",
+   "company": "Axis Services",
+   "location": "Hyderabad",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:26:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-axis-services-hyderabad-0-to-1-years-011026035435"
+  },
+  {
+   "source_job_id": "011026935152",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "Hyderabad",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-hyderabad-0-to-5-years-011026935152"
+  },
+  {
+   "source_job_id": "011026024363",
+   "title": "Human Resource Executive",
+   "company": "Krishna Jewellers Pearls And Gems",
+   "location": "Hyderabad",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T16:17:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-executive-krishna-jewellers-pearls-and-gems-hyderabad-0-to-1-years-011026024363"
+  },
+  {
+   "source_job_id": "011026023608",
+   "title": "Human Resource Intern",
+   "company": "SAI Life Sciences",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T15:56:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-sai-life-sciences-hyderabad-0-to-1-years-011026023608"
+  },
+  {
+   "source_job_id": "011026023279",
+   "title": "Video Editor",
+   "company": "Nxtwave Disruptive Technologies",
+   "location": "Hyderabad",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T15:45:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-nxtwave-disruptive-technologies-hyderabad-0-to-6-years-011026023279"
+  },
+  {
+   "source_job_id": "011026023267",
+   "title": "Senior Video Editor",
+   "company": "Nxtwave Disruptive Technologies",
+   "location": "Hyderabad",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T15:45:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-senior-video-editor-nxtwave-disruptive-technologies-hyderabad-0-to-6-years-011026023267"
+  },
+  {
+   "source_job_id": "011026021106",
+   "title": "Digital Marketing Intern",
+   "company": "Keyblocks Strategy Consulting",
+   "location": "Hyderabad",
+   "salary_text": "1.2-1.8 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T14:53:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-intern-keyblocks-strategy-consulting-hyderabad-0-to-1-years-011026021106"
+  },
+  {
+   "source_job_id": "011026017742",
+   "title": "Hiring HR Recruiter || Experienced|| Attractive Incentives ||",
+   "company": "Axis Services",
+   "location": "Hyderabad",
+   "salary_text": "2-3.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T12:54:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-hr-recruiter-experienced-attractive-incentives-axis-services-hyderabad-0-to-1-years-011026017742"
+  },
+  {
+   "source_job_id": "011026017218",
+   "title": "HR Recruiter || Up To 25k Take Home + incentive || females",
+   "company": "Axis Services",
+   "location": "Hyderabad",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T12:40:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-recruiter-up-to-25k-take-home-incentive-females-axis-services-hyderabad-0-to-1-years-011026017218"
+  },
+  {
+   "source_job_id": "011026013151",
+   "title": "Claims Associate",
+   "company": "JoulestoWatts",
+   "location": "Hyderabad",
+   "salary_text": "50,000-1.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T11:03:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-claims-associate-joulestowatts-hyderabad-0-to-2-years-011026013151"
+  },
+  {
+   "source_job_id": "011026011608",
+   "title": "Freshers, Sal 18k To 30k net - US Voice Process",
+   "company": "Creative Hands HR",
+   "location": "Hyderabad",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T10:19:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-sal-18k-to-30k-net-us-voice-process-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-011026011608"
+  },
+  {
+   "source_job_id": "300926033692",
+   "title": "AI Search Optimization (AEO / GEO) Intern",
+   "company": "Nxtwave Disruptive Technologies",
+   "location": "Hyderabad",
+   "salary_text": "25,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T18:24:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ai-search-optimization-aeo-geo-intern-nxtwave-disruptive-technologies-hyderabad-0-to-1-years-300926033692"
+  },
+  {
+   "source_job_id": "300926033265",
+   "title": "Academic Counsellor",
+   "company": "Infinity learn",
+   "location": "Hyderabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T18:12:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-academic-counsellor-infinity-learn-hyderabad-0-to-3-years-300926033265"
+  },
+  {
+   "source_job_id": "300926930011",
+   "title": "Customer Support Chat & Voice Professional",
+   "company": "Daydream Recruiters",
+   "location": "Hyderabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:48:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-chat-voice-professional-daydream-hyderabad-0-to-5-years-300926930011"
+  },
+  {
+   "source_job_id": "300926929647",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Hyderabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:44:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-hyderabad-0-to-5-years-300926929647"
+  },
+  {
+   "source_job_id": "300926929567",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Hyderabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:43:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-private-limited-hyderabad-0-to-5-years-300926929567"
+  },
+  {
+   "source_job_id": "300926929378",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Hyderabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:41:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-hyderabad-0-to-5-years-300926929378"
+  },
+  {
+   "source_job_id": "300926028267",
+   "title": "Content Creator",
+   "company": "Orbit Staffing Innovision",
+   "location": "Hyderabad",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:25:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-creator-orbit-staffing-innovision-hyderabad-0-to-1-years-300926028267"
+  },
+  {
+   "source_job_id": "300926926829",
+   "title": "Business Trainee",
+   "company": "Invesco",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T15:58:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-trainee-invesco-hyderabad-pvt-ltd-hyderabad-0-to-1-years-300926926829"
+  },
+  {
+   "source_job_id": "300926926805",
+   "title": "Business Trainee",
+   "company": "Invesco",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T15:58:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-trainee-invesco-hyderabad-pvt-ltd-hyderabad-0-to-1-years-300926926805"
+  },
+  {
+   "source_job_id": "300926021713",
+   "title": "Marketing Graduate Trainee",
+   "company": "Taevas Life Sciences",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T14:58:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-marketing-graduate-trainee-taevas-life-sciences-hyderabad-0-to-1-years-300926021713"
+  },
+  {
+   "source_job_id": "300926020912",
+   "title": "Graphic Designer",
+   "company": "Siapublishers",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T14:44:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-graphic-designer-siapublishers-hyderabad-0-to-1-years-300926020912"
+  },
+  {
+   "source_job_id": "100726007631",
+   "title": "Sales Intern",
+   "company": "Anarock Property Consultants",
+   "location": "Hyderabad",
+   "salary_text": "15,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T14:31:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-intern-anarock-property-consultants-hyderabad-0-to-1-years-100726007631"
+  },
+  {
+   "source_job_id": "300926018236",
+   "title": "Digital Marketer",
+   "company": "CHK Blujay Technologies",
+   "location": "Hyderabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T14:11:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketer-chk-blujay-technologies-hyderabad-0-to-5-years-300926018236"
+  },
+  {
+   "source_job_id": "140524008425",
+   "title": "Shadow Teacher",
+   "company": "Early Autism Ventures",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T13:41:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-shadow-teacher-early-autism-ventures-hyderabad-0-to-1-years-140524008425"
+  },
+  {
+   "source_job_id": "300926012804",
+   "title": "Inside Sales Executive",
+   "company": "N-Labs. AI Private Ltd",
+   "location": "Hyderabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T12:51:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-inside-sales-executive-n-labs-ai-private-ltd-hyderabad-0-to-3-years-300926012804"
+  },
+  {
+   "source_job_id": "300926009688",
+   "title": "Recruitment Recruiter",
+   "company": "Winx Consulting",
+   "location": "Hyderabad",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T12:13:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruitment-recruiter-winx-consulting-hyderabad-0-to-5-years-300926009688"
+  },
+  {
+   "source_job_id": "300926007570",
+   "title": "Marketing Executive Intern",
+   "company": "Acuvate Software",
+   "location": "Hyderabad",
+   "salary_text": "10,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T11:50:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-marketing-executive-intern-acuvate-software-hyderabad-0-to-1-years-300926007570"
+  },
+  {
+   "source_job_id": "300926005087",
+   "title": "Videographer",
+   "company": "Bull Machines",
+   "location": "Hyderabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T11:15:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-videographer-bull-machines-vijayawada-hyderabad-bengaluru-0-to-3-years-300926005087"
+  },
+  {
+   "source_job_id": "180925022455",
+   "title": "Online Teacher - Part Time (Immediate Joining)",
+   "company": "PlanetSpark",
+   "location": "Hyderabad",
+   "salary_text": "5-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Part Time, Freelance/Homebased",
+   "posted_at": "2026-09-30T11:06:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-online-teacher-part-time-immediate-joining-planetspark-mumbai-hyderabad-chennai-0-to-5-years-180925022455"
+  },
+  {
+   "source_job_id": "300926002755",
+   "title": "Video Editor",
+   "company": "Riha Career Consultz",
+   "location": "Hyderabad",
+   "salary_text": "2.16-3.6 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T10:23:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-riha-career-consultz-hyderabad-0-to-3-years-300926002755"
+  },
+  {
+   "source_job_id": "300926002184",
+   "title": "D-Mart is Hiring- HR Officer-Hyderabad",
+   "company": "DMart",
+   "location": "Hyderabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T10:02:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-d-mart-is-hiring-hr-officer-hyderabad-dmart-hyderabad-0-to-3-years-300926002184"
+  },
+  {
+   "source_job_id": "300926000790",
+   "title": "Creative Content Manager",
+   "company": "Hadid Technologies",
+   "location": "Hyderabad",
+   "salary_text": "60,000-84,000",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T05:33:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-creative-content-manager-hadid-technologies-hyderabad-0-to-2-years-300926000790"
+  },
+  {
+   "source_job_id": "290926031277",
+   "title": "Assistant Physician cum CRC",
+   "company": "TRAINING ACADEMY FOR CARDIOVASCULAR PREVENTION",
+   "location": "Hyderabad",
+   "salary_text": "1.75-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T00:30:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-assistant-physician-crc-training-academy-for-cardiovascular-prevention-hyderabad-0-to-1-years-290926031277"
+  },
+  {
+   "source_job_id": "290926038255",
+   "title": "Digital Marketing Executive",
+   "company": "Sri Rishik Riyan Solutions Pvt Ltd",
+   "location": "Hyderabad",
+   "salary_text": "1.2-1.8 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T18:27:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-sri-rishik-riyan-solutions-pvt-ltd-hyderabad-0-to-3-years-290926038255"
+  },
+  {
+   "source_job_id": "290926034584",
+   "title": "Walk-in || Hiring For Non IT Hr recruiting",
+   "company": "Anya Systems",
+   "location": "Hyderabad",
+   "salary_text": "2-3.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:43:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-non-it-hr-recruiting-anya-systems-hyderabad-0-to-2-years-290926034584"
+  },
+  {
+   "source_job_id": "290926033670",
+   "title": "Research Associate",
+   "company": "Birla Institute Of Technology And Science",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:27:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-research-associate-birla-institute-of-technology-and-science-hyderabad-0-to-1-years-290926033670"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "T6qalmYWRIzCl9rxT",
+ "fetched_at": "2026-10-02T15:42:51.623Z",
+ "city": "guwahati",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Guwahati",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "50dbebd33b1fe65b",
+   "title": "Cashier",
+   "company": "The BIG Advantage",
+   "location": "Guwahati",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T06:22:26.357Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=50dbebd33b1fe65b"
+  },
+  {
+   "source_job_id": "08516e8c516a0b4a",
+   "title": "Data Entry Operator cum Account assistant",
+   "company": "Sarda Associates",
+   "location": "Guwahati",
+   "salary_text": "₹20,000 - ₹23,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:54:52.005Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=08516e8c516a0b4a"
+  }
+ ]
+}

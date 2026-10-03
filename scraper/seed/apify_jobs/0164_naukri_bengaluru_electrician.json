@@ -1,0 +1,271 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "1bePqlDNcLA5qcsuk",
+ "fetched_at": "2026-10-02T15:38:19.890Z",
+ "city": "bengaluru",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Bengaluru",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 23,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0102,
+ "items": [
+  {
+   "source_job_id": "300926016857",
+   "title": "Solar Technician",
+   "company": "EP Sunsol",
+   "location": "Bengaluru",
+   "salary_text": "1.8-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T13:46:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-technician-ep-sunsol-bengaluru-0-to-3-years-300926016857"
+  },
+  {
+   "source_job_id": "290926033251",
+   "title": "Solar Technician",
+   "company": "Sun Industrial Automation & Solutions",
+   "location": "Bengaluru",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:19:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-technician-sun-industrial-automation-solutions-chennai-bengaluru-0-to-1-years-290926033251"
+  },
+  {
+   "source_job_id": "130126035278",
+   "title": "Electrical Technician",
+   "company": "EFS Facilities Services",
+   "location": "Bengaluru",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-29T15:15:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-technician-efs-facilities-services-bengaluru-0-to-4-years-130126035278"
+  },
+  {
+   "source_job_id": "120326029880",
+   "title": "Technical Supervisor",
+   "company": "EFS Facilities Services",
+   "location": "Bengaluru",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T15:15:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-supervisor-efs-facilities-services-bengaluru-0-to-4-years-120326029880"
+  },
+  {
+   "source_job_id": "250926004613",
+   "title": "Walk-in || Telecom Technician",
+   "company": "Kored Infratech",
+   "location": "Bengaluru",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T11:34:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecom-technician-kored-infratech-bengaluru-0-to-5-years-250926004613"
+  },
+  {
+   "source_job_id": "250926000867",
+   "title": "Electrician",
+   "company": "My Home Constructions",
+   "location": "Bengaluru",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T07:21:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-my-home-constructions-hosakote-bengaluru-0-to-4-years-250926000867"
+  },
+  {
+   "source_job_id": "240926039095",
+   "title": "CCTV Technician/Electrician",
+   "company": "Tech Savvy",
+   "location": "Bengaluru",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T18:13:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cctv-technician-electrician-tech-savvy-bengaluru-0-to-2-years-240926039095"
+  },
+  {
+   "source_job_id": "240926022939",
+   "title": "Junior Technician",
+   "company": "Blue Star",
+   "location": "Bengaluru",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-24T14:57:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-technician-blue-star-bengaluru-0-to-1-years-240926022939"
+  },
+  {
+   "source_job_id": "230926042517",
+   "title": "Electrical Engineer | Electrical Engineering | Fresher",
+   "company": "Nova Technologies",
+   "location": "Bengaluru",
+   "salary_text": "4.5-6 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T19:59:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-electrical-engineering-fresher-nova-technologies-pune-bengaluru-delhi-ncr-0-to-1-years-230926042517"
+  },
+  {
+   "source_job_id": "220926049825",
+   "title": "Electrical Technician",
+   "company": "Akshaya Associates",
+   "location": "Bengaluru",
+   "salary_text": "1.5-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T19:35:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-technician-akshaya-associates-bengaluru-0-to-5-years-220926049825"
+  },
+  {
+   "source_job_id": "220926919269",
+   "title": "Trainee Engineer - Electrical - Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Bengaluru",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T14:20:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trainee-engineer-electrical-fresher-hindco-recruitment-consultants-bengaluru-0-to-1-years-220926919269"
+  },
+  {
+   "source_job_id": "210926018388",
+   "title": "Electrician",
+   "company": "Job Junction India",
+   "location": "Bengaluru",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T15:50:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-junction-india-bengaluru-0-to-1-years-210926018388"
+  },
+  {
+   "source_job_id": "180926015122",
+   "title": "Maintenance Technician",
+   "company": "Devyani International",
+   "location": "Bengaluru",
+   "salary_text": "3-3.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-19T00:30:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-maintenance-technician-devyani-international-bengaluru-0-to-5-years-180926015122"
+  },
+  {
+   "source_job_id": "180926915766",
+   "title": "Electrician",
+   "company": "Modern Energy Rental",
+   "location": "Bengaluru",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T12:47:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-modern-energy-rental-pvt-ltd-mumbai-delhi-ncr-bengaluru-0-to-1-years-180926915766"
+  },
+  {
+   "source_job_id": "160926032684",
+   "title": "Electrical Site Engineer",
+   "company": "Hiring Studis Karnataka",
+   "location": "Bengaluru",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T15:41:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-site-engineer-hiring-studis-karnataka-bengaluru-0-to-4-years-160926032684"
+  },
+  {
+   "source_job_id": "160926028900",
+   "title": "Quality Inspector",
+   "company": "Vision India Services",
+   "location": "Bengaluru",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-16T14:47:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-quality-inspector-vision-india-services-bengaluru-0-to-1-years-160926028900"
+  },
+  {
+   "source_job_id": "120926012568",
+   "title": "Walk-in || Machine Maintenance Engineer",
+   "company": "Yuto",
+   "location": "Bengaluru",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-12T14:37:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machine-maintenance-engineer-yuto-bengaluru-0-to-5-years-120926012568"
+  },
+  {
+   "source_job_id": "100926029439",
+   "title": "Solar Technician",
+   "company": "Firstmeridian Global Services",
+   "location": "Bengaluru",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T17:47:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-technician-firstmeridian-global-services-bengaluru-0-to-1-years-100926029439"
+  },
+  {
+   "source_job_id": "100926012174",
+   "title": "Cmm Engineer",
+   "company": "Accurate Sales & Services",
+   "location": "Bengaluru",
+   "salary_text": "1-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T11:14:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cmm-engineer-accurate-sales-services-bangalore-rural-bengaluru-0-to-1-years-100926012174"
+  },
+  {
+   "source_job_id": "100926011352",
+   "title": "Electrician",
+   "company": "Prime Tech Solutions",
+   "location": "Bengaluru",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T10:57:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-prime-tech-solutions-bengaluru-0-to-3-years-100926011352"
+  },
+  {
+   "source_job_id": "040926018903",
+   "title": "Production Associate",
+   "company": "Vision India Services",
+   "location": "Bengaluru",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-04T15:09:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-associate-vision-india-services-bengaluru-0-to-1-years-040926018903"
+  },
+  {
+   "source_job_id": "030926023210",
+   "title": "Helper Technician",
+   "company": "Job Junction India",
+   "location": "Bengaluru",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-03T15:57:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-helper-technician-junction-india-bengaluru-0-to-2-years-030926023210"
+  },
+  {
+   "source_job_id": "160926502911",
+   "title": "Field Application Engineer- Freshers",
+   "company": "Unified Globaltech India",
+   "location": "Bengaluru",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T17:28:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-application-engineer-freshers-unified-globaltech-i-private-limited-bengaluru-0-to-2-years-160926502911"
+  }
+ ]
+}

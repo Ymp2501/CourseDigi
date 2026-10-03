@@ -1,0 +1,105 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "J78H21HffSLa33gLs",
+ "fetched_at": "2026-10-02T15:35:10.283Z",
+ "city": "nagpur",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Nagpur",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 8,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0018,
+ "items": [
+  {
+   "source_job_id": "caa529c0f100f45b",
+   "title": "Back office executive",
+   "company": "Fun world kindergarten",
+   "location": "Nagpur",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher",
+   "posted_at": "2026-10-01T11:55:15.170Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=caa529c0f100f45b"
+  },
+  {
+   "source_job_id": "b6e94d1d7d2f617e",
+   "title": "Back Office Executive",
+   "location": "Nagpur",
+   "salary_text": "₹14,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-01T05:27:01.672Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b6e94d1d7d2f617e"
+  },
+  {
+   "source_job_id": "61a6a0170b8c32e7",
+   "title": "Back Office Assistant",
+   "company": "Trailblazer Incorporation",
+   "location": "Nagpur",
+   "salary_text": "₹3,000 - ₹5,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T09:47:20.624Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=61a6a0170b8c32e7"
+  },
+  {
+   "source_job_id": "12fce3c34a3542f5",
+   "title": "Back Office Executive",
+   "company": "TechToy",
+   "location": "Nagpur",
+   "salary_text": "₹10,638 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-30T08:49:26.128Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=12fce3c34a3542f5"
+  },
+  {
+   "source_job_id": "d7dc894828fefb3c",
+   "title": "Back Office Coordinator& Accountant",
+   "company": "UNISTRUC DESIGN HOUSE",
+   "location": "Nagpur",
+   "salary_text": "₹5,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T06:23:17.599Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d7dc894828fefb3c"
+  },
+  {
+   "source_job_id": "04ed376c76f6493a",
+   "title": "Back Office Support",
+   "company": "Sharp Analytical Solutions",
+   "location": "Nagpur",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T13:19:07.236Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=04ed376c76f6493a"
+  },
+  {
+   "source_job_id": "21b31fcf54cfa571",
+   "title": "Data Entry Operator",
+   "company": "Anukul Engineers",
+   "location": "Nagpur",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T08:05:10.589Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=21b31fcf54cfa571"
+  },
+  {
+   "source_job_id": "4d51b81779e8c718",
+   "title": "Back Office Executive",
+   "company": "West hub financials",
+   "location": "Nagpur",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T07:58:21.077Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4d51b81779e8c718"
+  }
+ ]
+}

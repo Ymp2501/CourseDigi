@@ -1,0 +1,141 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "s90DJW0gH6vrlk1Fy",
+ "fetched_at": "2026-10-02T15:35:26.587Z",
+ "city": "patna",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Patna",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 11,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0021,
+ "items": [
+  {
+   "source_job_id": "c5b404e54303f8bd",
+   "title": "Telecaller",
+   "company": "Realax servicon pvt Ltd",
+   "location": "Patna",
+   "salary_text": "₹12,560 - ₹34,295 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-02T12:48:56.482Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c5b404e54303f8bd"
+  },
+  {
+   "source_job_id": "3f5f9ed9472c8abe",
+   "title": "Hindi telecaller",
+   "company": "Realex Servicon Pvt Ltd",
+   "location": "Patna",
+   "salary_text": "₹15,000 - ₹32,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-02T10:41:12.879Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3f5f9ed9472c8abe"
+  },
+  {
+   "source_job_id": "a94c622b3ed3ee38",
+   "title": "Sales telecaller",
+   "company": "Realex Servicon Pvt Ltd",
+   "location": "Patna",
+   "salary_text": "₹15,000 - ₹50,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-02T09:46:23.161Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a94c622b3ed3ee38"
+  },
+  {
+   "source_job_id": "1ca8317d2f2222ab",
+   "title": "Sales telecaller",
+   "company": "Realex Servicon Pvt Ltd",
+   "location": "Patna",
+   "salary_text": "₹15,000 - ₹500,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time, Freelance",
+   "posted_at": "2026-10-02T08:55:41.283Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1ca8317d2f2222ab"
+  },
+  {
+   "source_job_id": "508ba960ead8a20a",
+   "title": "Sales Telecaller",
+   "company": "Realex Servicon Pvt Ltd",
+   "location": "Patna",
+   "salary_text": "₹15,000 - ₹50,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-02T07:43:19.388Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=508ba960ead8a20a"
+  },
+  {
+   "source_job_id": "a88e9f7f6f110c03",
+   "title": "Field Sales Executive",
+   "company": "onlineuniversities",
+   "location": "Patna",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T05:13:43.147Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a88e9f7f6f110c03"
+  },
+  {
+   "source_job_id": "f8bbfbc208a35db3",
+   "title": "Telecaller / Lead Management Executive",
+   "location": "Patna",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-26T16:36:37.077Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f8bbfbc208a35db3"
+  },
+  {
+   "source_job_id": "40eb249d56daa8fc",
+   "title": "Field Sales Executive",
+   "company": "Shree Balaji Tent Industry",
+   "location": "Patna",
+   "salary_text": "₹20,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T09:58:49.577Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=40eb249d56daa8fc"
+  },
+  {
+   "source_job_id": "ffe2ded38f0ac859",
+   "title": "Field Sales Executive",
+   "company": "DIGITAL WISEON PRIVATE LIMITED",
+   "location": "Patna",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T07:48:56.845Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ffe2ded38f0ac859"
+  },
+  {
+   "source_job_id": "2d4377356956bfef",
+   "title": "Telecaller, Hr excutive",
+   "company": "Realex Servicon Pvt Ltd",
+   "location": "Patna",
+   "salary_text": "₹20,456 - ₹31,330 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-20T06:48:39.008Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2d4377356956bfef"
+  },
+  {
+   "source_job_id": "4762e9be930cf368",
+   "title": "Telecalling Executive/ Telecaller",
+   "company": "NEXORA SOLUTIONS",
+   "location": "Patna",
+   "salary_text": "₹18,000 - ₹35,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-19T10:31:03.760Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4762e9be930cf368"
+  }
+ ]
+}

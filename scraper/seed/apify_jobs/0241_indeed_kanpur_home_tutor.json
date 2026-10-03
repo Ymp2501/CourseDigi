@@ -1,0 +1,47 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "6onQuM7V9pAGJQjF9",
+ "fetched_at": "2026-10-02T15:40:18.078Z",
+ "city": "kanpur",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Kanpur",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "8d1c0ffd78f0c45f",
+   "title": "Play school Counselor cum Nursery Teacher",
+   "company": "American Kidz play school",
+   "location": "UP (outside the city)",
+   "salary_text": "₹6,000 - ₹12,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T05:14:35.470Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8d1c0ffd78f0c45f"
+  },
+  {
+   "source_job_id": "ae2b7875bd093385",
+   "title": "Social Media Executive",
+   "company": "Swaparichay Studios",
+   "location": "UP (outside the city)",
+   "salary_text": "₹4,000 - ₹12,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:46:48.332Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ae2b7875bd093385"
+  }
+ ]
+}

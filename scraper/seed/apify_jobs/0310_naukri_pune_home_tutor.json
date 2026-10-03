@@ -1,0 +1,288 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "0ztosHycGJiPKHvvH",
+ "fetched_at": "2026-10-02T15:35:38.691Z",
+ "city": "pune",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Pune",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "021026013158",
+   "title": "Walk-in || Hr Executive And Recruiter",
+   "company": "Paramtech Cad Services",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T18:39:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-executive-and-recruiter-paramtech-cad-services-pune-0-to-3-years-021026013158"
+  },
+  {
+   "source_job_id": "021026011968",
+   "title": "Trainee Executive - Accounts & Admin",
+   "company": "Association of Indian Forging Industry (AIFI)",
+   "location": "Pune",
+   "salary_text": "1.75-2 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T16:20:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trainee-executive-accounts-admin-association-of-indian-forging-industry-aifi-pune-0-to-3-years-021026011968"
+  },
+  {
+   "source_job_id": "021026010455",
+   "title": "Walk-in || Video Editor",
+   "company": "Keyos",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:50:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-keyos-pune-0-to-3-years-021026010455"
+  },
+  {
+   "source_job_id": "011026036180",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:34:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-bhandara-pune-ahmednagar-0-to-3-years-011026036180"
+  },
+  {
+   "source_job_id": "011026936029",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "Pune",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-pune-0-to-1-years-011026936029"
+  },
+  {
+   "source_job_id": "011026935924",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "Pune",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-pune-0-to-1-years-011026935924"
+  },
+  {
+   "source_job_id": "011026935838",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "Pune",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:30:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-pune-0-to-1-years-011026935838"
+  },
+  {
+   "source_job_id": "011026935155",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "Pune",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-pune-0-to-5-years-011026935155"
+  },
+  {
+   "source_job_id": "011026028671",
+   "title": "HR Recruiter (Pune Urgent Hiring)",
+   "company": "Physio Care",
+   "location": "Pune",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T16:57:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-recruiter-pune-urgent-hiring-physio-care-pimpri-chinchwad-pune-0-to-3-years-011026028671"
+  },
+  {
+   "source_job_id": "011026028514",
+   "title": "Graphic and Web Designer Intern",
+   "company": "Technooyster",
+   "location": "Pune",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T16:53:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-graphic-and-web-designer-intern-technooyster-pune-0-to-1-years-011026028514"
+  },
+  {
+   "source_job_id": "190926019361",
+   "title": "Hiring: Preschool Teachers For Balewadi, Pune",
+   "company": "Wunderbar Kids",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T16:29:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-preschool-teachers-for-balewadi-pune-wunderbar-kids-pune-0-to-5-years-190926019361"
+  },
+  {
+   "source_job_id": "260826018168",
+   "title": "Walk-in || Hr Recruitment Trainee",
+   "company": "9HR India",
+   "location": "Pune",
+   "salary_text": "90,000-1 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T14:59:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-recruitment-trainee-9hr-india-pune-0-to-1-years-260826018168"
+  },
+  {
+   "source_job_id": "011026018716",
+   "title": "Growth And Marketing Lead",
+   "company": "Ryzics",
+   "location": "Pune",
+   "salary_text": "60,000-1.2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T13:23:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-growth-and-marketing-lead-ryzics-pune-0-to-1-years-011026018716"
+  },
+  {
+   "source_job_id": "011026018108",
+   "title": "Talent Acquisition Executive",
+   "company": "Khosla Electronics",
+   "location": "Pune",
+   "salary_text": "3.5-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T13:05:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-talent-acquisition-executive-khosla-electronics-kolkata-mumbai-pune-0-to-1-years-011026018108"
+  },
+  {
+   "source_job_id": "200726016804",
+   "title": "Jr. Recruitment Partner (Fresher) with Seventh Contact, Pune (Remote)",
+   "company": "Seventh Contact Hiring Solutions",
+   "location": "Pune",
+   "salary_text": "90,000-1.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T13:04:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-jr-recruitment-partner-fresher-with-seventh-contact-pune-remote-seventh-contact-hiring-solutions-pune-0-to-1-years-200726016804"
+  },
+  {
+   "source_job_id": "200826034583",
+   "title": "Talent Acquisition Intern",
+   "company": "BHS Corrugated India",
+   "location": "Pune",
+   "salary_text": "20,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T12:06:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-talent-acquisition-intern-bhs-corrugated-india-pune-0-to-1-years-200826034583"
+  },
+  {
+   "source_job_id": "011026013251",
+   "title": "Human Resource Intern",
+   "company": "Godrej Properties",
+   "location": "Pune",
+   "salary_text": "15,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T11:06:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-godrej-properties-pune-0-to-1-years-011026013251"
+  },
+  {
+   "source_job_id": "300926930012",
+   "title": "Customer Support Chat & Voice Professional",
+   "company": "Daydream Recruiters",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:48:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-chat-voice-professional-daydream-pune-0-to-5-years-300926930012"
+  },
+  {
+   "source_job_id": "300926929648",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:44:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-pune-0-to-5-years-300926929648"
+  },
+  {
+   "source_job_id": "300926929379",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:41:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-pune-0-to-5-years-300926929379"
+  },
+  {
+   "source_job_id": "300926929339",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:41:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-pune-0-to-5-years-300926929339"
+  },
+  {
+   "source_job_id": "300926026564",
+   "title": "Content Marketing Associate",
+   "company": "Futuristic Mobility",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T15:52:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-marketing-associate-futuristic-mobility-pune-0-to-2-years-300926026564"
+  },
+  {
+   "source_job_id": "300926018053",
+   "title": "Social Media Manager Intern",
+   "company": "AlgoDevelopers",
+   "location": "Pune",
+   "salary_text": "60,000-1.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T14:07:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-manager-intern-algodevelopers-pune-0-to-0-years-300926018053"
+  },
+  {
+   "source_job_id": "290626031805",
+   "title": "Publisher Specialist",
+   "company": "On Direct Marketing Services",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T13:38:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-publisher-specialist-on-direct-marketing-services-pune-0-to-3-years-290626031805"
+  },
+  {
+   "source_job_id": "300926013273",
+   "title": "Social Media Intern",
+   "company": "SRV Media",
+   "location": "Pune",
+   "salary_text": "10,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T12:53:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-intern-srv-media-pune-0-to-1-years-300926013273"
+  }
+ ]
+}

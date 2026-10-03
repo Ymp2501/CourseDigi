@@ -1,0 +1,155 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "bmYIJJhbPlIDMArCv",
+ "fetched_at": "2026-10-02T15:46:31.564Z",
+ "city": "hyderabad",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Hyderabad",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 12,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0058,
+ "items": [
+  {
+   "source_job_id": "280926026538",
+   "title": "Electrical Technician",
+   "company": "Ace Telecom",
+   "location": "Hyderabad",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T18:13:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-technician-ace-telecom-hyderabad-0-to-6-years-280926026538"
+  },
+  {
+   "source_job_id": "230926042669",
+   "title": "Electrical Engineer | Electrical Engineering | Fresher",
+   "company": "Nova Technologies",
+   "location": "Hyderabad",
+   "salary_text": "4.5-6.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T20:01:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-electrical-engineering-fresher-nova-technologies-kolkata-hyderabad-chennai-0-to-1-years-230926042669"
+  },
+  {
+   "source_job_id": "220926944461",
+   "title": "Trainee Engineer - Electrical - Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T17:44:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trainee-engineer-electrical-fresher-hindco-recruitment-consultants-hyderabad-0-to-1-years-220926944461"
+  },
+  {
+   "source_job_id": "210926019976",
+   "title": "Service Advisor",
+   "company": "Raam Autobahn",
+   "location": "Hyderabad",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T16:23:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-advisor-raam-autobahn-hyderabad-0-to-2-years-210926019976"
+  },
+  {
+   "source_job_id": "160926023153",
+   "title": "EV Electrical Technician",
+   "company": "BVG India",
+   "location": "Hyderabad",
+   "salary_text": "2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T13:43:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ev-electrical-technician-bvg-india-hyderabad-0-to-2-years-160926023153"
+  },
+  {
+   "source_job_id": "110926010933",
+   "title": "HVAC Site Engineer",
+   "company": "Arial Engineering Hvac (india)",
+   "location": "Hyderabad",
+   "salary_text": "2.5-4.75 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-11T13:11:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hvac-site-engineer-arial-engineering-hvac-india-pvt-ltd-hyderabad-0-to-4-years-110926010933"
+  },
+  {
+   "source_job_id": "110926009474",
+   "title": "Walk-in || Interior Designer",
+   "company": "PVR Interiors",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-11T12:33:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-interior-designer-pvr-interiors-hyderabad-0-to-1-years-110926009474"
+  },
+  {
+   "source_job_id": "110926007018",
+   "title": "Field Service Technician",
+   "company": "AE Telelink Systems",
+   "location": "Hyderabad",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-11T11:33:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-service-technician-ae-telelink-systems-vijayawada-hyderabad-0-to-4-years-110926007018"
+  },
+  {
+   "source_job_id": "100926018925",
+   "title": "Electrician",
+   "company": "Delta Elmech",
+   "location": "Hyderabad",
+   "salary_text": "1-6 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T13:45:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-delta-elmech-hyderabad-0-to-4-years-100926018925"
+  },
+  {
+   "source_job_id": "070926005478",
+   "title": "Electrician",
+   "company": "Bommidala Enterprises",
+   "location": "Hyderabad",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T12:17:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-bommidala-enterprises-hyderabad-kollur-shamshabad-0-to-7-years-070926005478"
+  },
+  {
+   "source_job_id": "030926030534",
+   "title": "Electrical/Mechanical (Field inspection & Testing Engineer)/Technician",
+   "company": "Powertest Asia",
+   "location": "Hyderabad",
+   "salary_text": "1.5-2.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-03T18:01:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-mechanical-field-inspection-testing-engineer-technician-powertest-asia-hyderabad-0-to-2-years-030926030534"
+  },
+  {
+   "source_job_id": "070926500022",
+   "title": "Assistant - Electrician",
+   "company": "Oxfordcaps",
+   "location": "Hyderabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T11:05:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-assistant-electrician-oxfordcaps-hyderabad-0-to-3-years-070926500022"
+  }
+ ]
+}

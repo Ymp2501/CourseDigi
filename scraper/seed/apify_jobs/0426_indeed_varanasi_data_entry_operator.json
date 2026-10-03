@@ -1,0 +1,42 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "to0PIcICkEgU2vhNa",
+ "fetched_at": "2026-10-02T15:38:58.564Z",
+ "city": "varanasi",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Varanasi",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "d02712702dfc83be",
+   "title": "Back Office Executive",
+   "location": "Varanasi",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T16:27:38.130Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d02712702dfc83be"
+  },
+  {
+   "source_job_id": "aa7d59b29f7e0c7c",
+   "title": "Back Office Executive – IT Experience",
+   "location": "Varanasi",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T10:25:40.950Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=aa7d59b29f7e0c7c"
+  }
+ ]
+}

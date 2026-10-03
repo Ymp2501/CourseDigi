@@ -1,0 +1,35 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "RO24bDpNEBFlPHm80",
+ "fetched_at": "2026-10-02T15:40:44.299Z",
+ "city": "ranchi",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Ranchi",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0011,
+ "items": [
+  {
+   "source_job_id": "d23029fb1fff913a",
+   "title": "Plumber",
+   "company": "Alam Hospital",
+   "location": "Ranchi",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-01T09:25:21.676Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d23029fb1fff913a"
+  }
+ ]
+}

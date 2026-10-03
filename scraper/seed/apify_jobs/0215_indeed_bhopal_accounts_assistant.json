@@ -1,0 +1,35 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "jEwrqfNJu3FdffVz5",
+ "fetched_at": "2026-10-02T15:36:13.120Z",
+ "city": "bhopal",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Bhopal",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0011,
+ "items": [
+  {
+   "source_job_id": "a1057db76d6e5849",
+   "title": "Accounts Assistant",
+   "company": "GLOBAL IMPEX PRIVATE LIMITED",
+   "location": "Bhopal",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T12:18:44.275Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a1057db76d6e5849"
+  }
+ ]
+}

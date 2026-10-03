@@ -1,0 +1,49 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "4LuY8Q38uKj6ZsOxY",
+ "fetched_at": "2026-10-02T15:40:34.036Z",
+ "city": "kanpur",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Kanpur",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0018,
+ "items": [
+  {
+   "source_job_id": "150926013036",
+   "title": "Solar panel Technician",
+   "company": "CIEL HR",
+   "location": "Kanpur",
+   "salary_text": "2.25-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T14:25:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-panel-technician-ciel-hr-kanpur-pune-jaipur-0-to-1-years-150926013036"
+  },
+  {
+   "source_job_id": "170926031482",
+   "title": "Fresher Hiring Production Apprentice | Haier Appliances | Pune",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Kanpur",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T17:30:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-hiring-production-apprentice-haier-appliances-pune-talentcorp-solutions-pune-unnao-kanpur-mainpuri-0-to-1-years-170926031482"
+  }
+ ]
+}

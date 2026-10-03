@@ -1,0 +1,182 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "kteek9WeVlscmJF55",
+ "fetched_at": "2026-10-02T15:34:21.598Z",
+ "city": "pune",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Pune",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 16,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0026,
+ "items": [
+  {
+   "source_job_id": "011616c625a9e19e",
+   "title": "iti electrician",
+   "company": "Aditya enterprises",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T03:03:02.771Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=011616c625a9e19e"
+  },
+  {
+   "source_job_id": "f5c3d3d38901db23",
+   "title": "Electrician ( Cantrol Panel)",
+   "company": "CRUTZ LEELA ENTERPRISES",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹23,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T11:55:00.362Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f5c3d3d38901db23"
+  },
+  {
+   "source_job_id": "3e65ff7f11842bca",
+   "title": "Site Electrician / Electrical Technician – Pune",
+   "company": "Apna Electrician",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-01T07:48:20.217Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3e65ff7f11842bca"
+  },
+  {
+   "source_job_id": "b1191e1bdefd89ce",
+   "title": "Electrician – Commercial & Industrial Projects",
+   "company": "Apna Electrician",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-01T07:44:39.821Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b1191e1bdefd89ce"
+  },
+  {
+   "source_job_id": "79858146210e6042",
+   "title": "Projectionist Cum Electrician",
+   "location": "Pune",
+   "salary_text": "₹15,384 - ₹18,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-01T07:11:43.048Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=79858146210e6042"
+  },
+  {
+   "source_job_id": "ea334e85fb92150b",
+   "title": "Projectionist Cum Electrician",
+   "location": "Pune",
+   "salary_text": "₹15,384 - ₹16,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-01T07:09:49.348Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ea334e85fb92150b"
+  },
+  {
+   "source_job_id": "a36a47e5595391e2",
+   "title": "Solar technician",
+   "company": "Oorjan Cleantech Private Limited",
+   "location": "Pune",
+   "salary_text": "₹250,000 - ₹360,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T13:24:39.311Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a36a47e5595391e2"
+  },
+  {
+   "source_job_id": "4c8ff3de485346e9",
+   "title": "Electrician - Level II",
+   "company": "Cummins",
+   "location": "Pune",
+   "posted_at": "2026-09-29T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4c8ff3de485346e9"
+  },
+  {
+   "source_job_id": "ca9ab449fefa3daa",
+   "title": "WELDER/FITTER/ELECTRICIAN",
+   "company": "THERMOTECH ENGINEERING (INDIA) PVT LTD",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T06:50:36.356Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ca9ab449fefa3daa"
+  },
+  {
+   "source_job_id": "2a5538e79ed400ad",
+   "title": "Electrician",
+   "company": "KEJE ELECTRIC COMPANY",
+   "location": "Pune",
+   "salary_text": "₹13,253 - ₹29,151 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T11:16:14.424Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2a5538e79ed400ad"
+  },
+  {
+   "source_job_id": "8658d0100fd028c6",
+   "title": "Electrician",
+   "company": "Hyperbaric technologies pvt ltd",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T10:16:52.467Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8658d0100fd028c6"
+  },
+  {
+   "source_job_id": "eb1e0e2ea1a2d001",
+   "title": "Solar technician",
+   "company": "VEDANTA POWER SOLUTION PVT. LTD.",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹40,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-24T12:04:51.318Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eb1e0e2ea1a2d001"
+  },
+  {
+   "source_job_id": "1d0d499c50764c21",
+   "title": "Electrician - Pune",
+   "company": "Drishti IAS",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1d0d499c50764c21"
+  },
+  {
+   "source_job_id": "c9f6f9a11534bcb0",
+   "title": "Electrician",
+   "company": "Warade PackTech Private Limited",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:11:18.273Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c9f6f9a11534bcb0"
+  },
+  {
+   "source_job_id": "a87ed33cc9e056d5",
+   "title": "Electrician -Electrical control Panel",
+   "company": "POWER EXCEL",
+   "location": "Pune",
+   "salary_text": "₹12,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Internship",
+   "posted_at": "2026-09-22T12:04:01.880Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a87ed33cc9e056d5"
+  },
+  {
+   "source_job_id": "bf1ba1ae9e3dc88f",
+   "title": "Electrician",
+   "company": "MORAYA CONSTRUCTION AND DEVELOPERS",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T09:22:25.909Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bf1ba1ae9e3dc88f"
+  }
+ ]
+}

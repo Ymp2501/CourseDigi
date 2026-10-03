@@ -1,0 +1,79 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "0TnSZ685oMIWdObof",
+ "fetched_at": "2026-10-02T15:40:36.229Z",
+ "city": "kanpur",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Kanpur",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "150926013036",
+   "title": "Solar panel Technician",
+   "company": "CIEL HR",
+   "location": "Kanpur",
+   "salary_text": "2.25-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T14:25:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-panel-technician-ciel-hr-kanpur-pune-jaipur-0-to-1-years-150926013036"
+  },
+  {
+   "source_job_id": "170926031482",
+   "title": "Fresher Hiring Production Apprentice | Haier Appliances | Pune",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Kanpur",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T17:30:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-hiring-production-apprentice-haier-appliances-pune-talentcorp-solutions-pune-unnao-kanpur-mainpuri-0-to-1-years-170926031482"
+  },
+  {
+   "source_job_id": "220926504684",
+   "title": "Plumber",
+   "company": "The Kisan Sahkari Chini Mills Ltd. Gajraula-hasanpur Amroha",
+   "location": "Kanpur",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T18:31:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-plumber-the-kisan-sahkari-chini-mills-ltd-gajraula-hasanpur-amroha-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-4-years-220926504684"
+  },
+  {
+   "source_job_id": "220926504669",
+   "title": "Machinist",
+   "company": "The Kisan Sahkari Chini Mills Ltd. Gajraula-hasanpur Amroha",
+   "location": "Kanpur",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T18:31:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machinist-the-kisan-sahkari-chini-mills-ltd-gajraula-hasanpur-amroha-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-4-years-220926504669"
+  },
+  {
+   "source_job_id": "220926504455",
+   "title": "Turner",
+   "company": "The Kisan Sahkari Chini Mills Ltd. Gajraula-hasanpur Amroha",
+   "location": "Kanpur",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T18:23:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-turner-the-kisan-sahkari-chini-mills-ltd-gajraula-hasanpur-amroha-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-4-years-220926504455"
+  }
+ ]
+}

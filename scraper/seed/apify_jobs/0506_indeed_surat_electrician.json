@@ -1,0 +1,74 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "O5kPlYQ7csMd18LGH",
+ "fetched_at": "2026-10-02T15:47:07.821Z",
+ "city": "surat",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Surat",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0015,
+ "items": [
+  {
+   "source_job_id": "574309805d5f139a",
+   "title": "Solar technician",
+   "company": "Shree Aadinath Corporation",
+   "location": "Surat",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-02T07:43:50.669Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=574309805d5f139a"
+  },
+  {
+   "source_job_id": "55e9cac935672e71",
+   "title": "Automation Electrician",
+   "company": "Hm technology",
+   "location": "Surat",
+   "salary_text": "₹9,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T08:14:03.670Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=55e9cac935672e71"
+  },
+  {
+   "source_job_id": "46cd575a0d91a228",
+   "title": "ITI Electrician",
+   "company": "Krigler Fragrance Private Limited",
+   "location": "GJ (outside the city)",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T11:18:25.884Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=46cd575a0d91a228"
+  },
+  {
+   "source_job_id": "159f23d717232ab9",
+   "title": "Electrician",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T10:08:54.592Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=159f23d717232ab9"
+  },
+  {
+   "source_job_id": "3d04499522d7f1cb",
+   "title": "Electrician",
+   "company": "Green Pearl Chemicals pvt. ltd.",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T04:52:48.867Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3d04499522d7f1cb"
+  }
+ ]
+}

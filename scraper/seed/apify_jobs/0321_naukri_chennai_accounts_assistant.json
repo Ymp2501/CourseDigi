@@ -1,0 +1,273 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "naVyMCVjkgjoh1yRj",
+ "fetched_at": "2026-10-02T15:38:00.003Z",
+ "city": "chennai",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Chennai",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 2,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "011026018577",
+   "title": "Accounts Officer",
+   "company": "Synmac Consultants Pvt. Ltd.",
+   "location": "Chennai",
+   "salary_text": "1.5-4.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T13:19:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-officer-synmac-consultants-pvt-ltd-chennai-bengaluru-delhi-ncr-0-to-5-years-011026018577"
+  },
+  {
+   "source_job_id": "011026013494",
+   "title": "Walk-in || Junior Accountant",
+   "company": "CYBERBOTS",
+   "location": "Chennai",
+   "salary_text": "1.75-2.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T11:13:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-accountant-cyberbots-chennai-0-to-2-years-011026013494"
+  },
+  {
+   "source_job_id": "300926036723",
+   "title": "Medical Representative",
+   "company": "Glad Drugs And Pharma",
+   "location": "Chennai",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T23:02:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-medical-representative-glad-drugs-and-pharma-chennai-0-to-5-years-300926036723"
+  },
+  {
+   "source_job_id": "300926010101",
+   "title": "Walk-in || Account Executive",
+   "company": "Med-pro Health Care Services",
+   "location": "Chennai",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T12:23:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-med-pro-health-care-services-chennai-0-to-1-years-300926010101"
+  },
+  {
+   "source_job_id": "290926030777",
+   "title": "Account Assistant",
+   "company": "Bannari Amman Food Products Pvt Ltd",
+   "location": "Chennai",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:14:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-assistant-bannari-amman-food-products-pvt-ltd-chennai-0-to-2-years-290926030777"
+  },
+  {
+   "source_job_id": "030926006907",
+   "title": "Account Executive",
+   "company": "4S Integrated Facility Management Services",
+   "location": "Chennai",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T09:59:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-4s-integrated-facility-management-services-tambaram-chennai-0-to-0-years-030926006907"
+  },
+  {
+   "source_job_id": "280926001148",
+   "title": "Direct Banking Voice Process/ non Voice Process",
+   "company": "Creative Hands HR",
+   "location": "Chennai",
+   "salary_text": "2.75-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T09:30:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-direct-banking-voice-process-non-voice-process-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-280926001148"
+  },
+  {
+   "source_job_id": "260926002569",
+   "title": "Accountant",
+   "company": "Lourds Forwarding",
+   "location": "Chennai",
+   "salary_text": "15,000-25,000",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T11:45:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-lourds-forwarding-chennai-0-to-3-years-260926002569"
+  },
+  {
+   "source_job_id": "250926026047",
+   "title": "Cashier",
+   "company": "CIEL HR",
+   "location": "Chennai",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:18:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-ciel-hr-chennai-bengaluru-0-to-3-years-250926026047"
+  },
+  {
+   "source_job_id": "240926039819",
+   "title": "Immediate Joiners For Accountant - Freshers Can apply",
+   "company": "Job Seeks 4u Consultancy Services",
+   "location": "Chennai",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T18:36:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-immediate-joiners-for-accountant-freshers-can-apply-seeks-4u-consultancy-services-chennai-0-to-4-years-240926039819"
+  },
+  {
+   "source_job_id": "240926031089",
+   "title": "Hospital Pharmacist",
+   "company": "Billroth Hospitals",
+   "location": "Chennai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:06:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hospital-pharmacist-billroth-hospitals-chennai-0-to-1-years-240926031089"
+  },
+  {
+   "source_job_id": "190826023797",
+   "title": "Walk-in || Cashier and Sales person",
+   "company": "Manpowergroup Services India",
+   "location": "Chennai",
+   "salary_text": "1.75-2.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T15:10:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-and-sales-person-manpowergroup-services-india-chennai-0-to-3-years-190826023797"
+  },
+  {
+   "source_job_id": "230926023077",
+   "title": "Pharmacist",
+   "company": "Oliva Skin & Hair Clinics",
+   "location": "Chennai",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T14:30:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-oliva-skin-hair-clinics-hyderabad-chennai-bengaluru-0-to-2-years-230926023077"
+  },
+  {
+   "source_job_id": "230926007073",
+   "title": "Hiring For Pharmacist - Chennai!!!",
+   "company": "Job Seeks 4u Consultancy Services",
+   "location": "Chennai",
+   "salary_text": "1.5-2.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T10:11:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-pharmacist-chennai-seeks-4u-consultancy-services-chennai-0-to-3-years-230926007073"
+  },
+  {
+   "source_job_id": "220926946455",
+   "title": "D. Pharm Fresher - Pharmacist",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Chennai",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T17:57:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-d-pharm-fresher-pharmacist-hindco-recruitment-consultants-chennai-0-to-2-years-220926946455"
+  },
+  {
+   "source_job_id": "220926021795",
+   "title": "Finance Executive (Warehouse)",
+   "company": "Burrito Restaurants",
+   "location": "Chennai",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T14:51:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-finance-executive-warehouse-burrito-restaurants-noida-ghaziabad-chennai-0-to-2-years-220926021795"
+  },
+  {
+   "source_job_id": "210926906968",
+   "title": "Admin/Accounts Executive",
+   "company": "Kaspon",
+   "location": "Chennai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T12:26:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-admin-accounts-executive-kaspontech-techworks-chennai-0-to-1-years-210926906968"
+  },
+  {
+   "source_job_id": "210926005795",
+   "title": "Steward",
+   "company": "United Foodbrands",
+   "location": "Chennai",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T11:58:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-steward-united-foodbrands-pune-chennai-mumbai-all-areas-0-to-4-years-210926005795"
+  },
+  {
+   "source_job_id": "190926020634",
+   "title": "Account Assistant",
+   "company": "Carris Pipes & Tubes",
+   "location": "Chennai",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-19T19:27:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-assistant-carris-pipes-tubes-pvt-ltd-chennai-tiruchirappalli-0-to-1-years-190926020634"
+  },
+  {
+   "source_job_id": "190926018701",
+   "title": "Walk-in || Urgent Hiring For Banking Operation Jobs in Chennai",
+   "company": "Trinity",
+   "location": "Chennai",
+   "salary_text": "2.75-5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-19T16:37:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-banking-operation-jobs-in-chennai-trinity-chennai-0-to-3-years-190926018701"
+  },
+  {
+   "source_job_id": "190926017252",
+   "title": "Retail Pharmacist",
+   "company": "Apollo Knowledge Ventures Limited",
+   "location": "Chennai",
+   "salary_text": "2.25-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-19T14:59:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-retail-pharmacist-apollo-knowledge-ventures-limited-puducherry-chennai-kanchipuram-0-to-5-years-190926017252"
+  },
+  {
+   "source_job_id": "190926016003",
+   "title": "Walk-in || Sales Executive",
+   "company": "Lalithaa Jewellery",
+   "location": "Chennai",
+   "salary_text": "2.5-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-19T13:33:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-lalithaa-jewellery-ambattur-chennai-0-to-5-years-190926016003"
+  },
+  {
+   "source_job_id": "190926015290",
+   "title": "Walk-in || Cashier",
+   "company": "Lalithaa Jewellery",
+   "location": "Chennai",
+   "salary_text": "2.5-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-19T12:51:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-lalithaa-jewellery-chennai-0-to-3-years-190926015290"
+  }
+ ]
+}

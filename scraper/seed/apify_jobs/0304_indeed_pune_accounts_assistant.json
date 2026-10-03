@@ -1,0 +1,188 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "uv3PXxAyrKt5UbBWs",
+ "fetched_at": "2026-10-02T15:34:33.451Z",
+ "city": "pune",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Pune",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 17,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0027,
+ "items": [
+  {
+   "source_job_id": "2f50857dff12be06",
+   "title": "Cashier",
+   "company": "Venus Data Products",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2f50857dff12be06"
+  },
+  {
+   "source_job_id": "497a293f21208510",
+   "title": "Cashier",
+   "company": "JCB Siddharth Auto Engineers Pvt. Ltd.",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T11:40:45.567Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=497a293f21208510"
+  },
+  {
+   "source_job_id": "d942c68ea963cbcc",
+   "title": "Audit & Account Assistant",
+   "company": "S K PARHAD AND ASSOCIATES",
+   "location": "Pune",
+   "salary_text": "₹5,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Internship",
+   "posted_at": "2026-10-01T08:28:33.663Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d942c68ea963cbcc"
+  },
+  {
+   "source_job_id": "0e1da3fce01ba475",
+   "title": "Cashier/Waiter",
+   "company": "The Impact Engine",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T09:45:43.107Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0e1da3fce01ba475"
+  },
+  {
+   "source_job_id": "70e50322c0a3c184",
+   "title": "Accounts Assistant",
+   "company": "ASMITA ENGINEERING EQUIPMENTS",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T05:04:14.582Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=70e50322c0a3c184"
+  },
+  {
+   "source_job_id": "af2c2cc5432b0428",
+   "title": "Accounts Assistant(Zoho Books)",
+   "company": "grace facility service",
+   "location": "MH (outside the city)",
+   "salary_text": "₹23,000 - ₹28,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T12:20:04.850Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=af2c2cc5432b0428"
+  },
+  {
+   "source_job_id": "2c018d5b35a0043f",
+   "title": "Cashier/Customer Service",
+   "company": "CT Pundole & Sons pvt.ltd",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T10:36:40.167Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2c018d5b35a0043f"
+  },
+  {
+   "source_job_id": "3c61c42f6bd594b3",
+   "title": "Cashier",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T07:27:13.257Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3c61c42f6bd594b3"
+  },
+  {
+   "source_job_id": "8b2c17026d092144",
+   "title": "Pharmacy Assistant",
+   "company": "PARAKH AGRO INDUSTRIES LTD",
+   "location": "Pune",
+   "salary_text": "₹28,586 - ₹34,070 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time, Internship, Freelance",
+   "posted_at": "2026-09-27T16:47:30.865Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8b2c17026d092144"
+  },
+  {
+   "source_job_id": "69819ce95725e876",
+   "title": "Audit & Account Assistant",
+   "company": "Mhetre Packaging Private Limited",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T09:04:38.315Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=69819ce95725e876"
+  },
+  {
+   "source_job_id": "d6398077b05b923e",
+   "title": "HR & Accounts Assistant",
+   "company": "ASBIM Consulting",
+   "location": "Pune",
+   "salary_text": "₹10,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T09:39:12.100Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d6398077b05b923e"
+  },
+  {
+   "source_job_id": "9066d5c5802b3370",
+   "title": "Accounts Assistant",
+   "company": "YASH GROUP OF INDUSTRIES",
+   "location": "Pune",
+   "posted_at": "2026-09-24T05:58:54.779Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9066d5c5802b3370"
+  },
+  {
+   "source_job_id": "f01abc47e7cd651c",
+   "title": "Account assistant",
+   "company": "A R CONSTRUCTIONS",
+   "location": "Pune",
+   "salary_text": "₹25,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:41:32.986Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f01abc47e7cd651c"
+  },
+  {
+   "source_job_id": "b22c936d96eff34e",
+   "title": "Accounts Assistant",
+   "company": "Zeus Numerix Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T10:42:20.982Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b22c936d96eff34e"
+  },
+  {
+   "source_job_id": "b13be0184f89336c",
+   "title": "Cashier",
+   "location": "Pune",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T12:00:10.306Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b13be0184f89336c"
+  },
+  {
+   "source_job_id": "72bb793f04565e60",
+   "title": "Accounts Assistant",
+   "company": "Adisthana Properties",
+   "location": "Pune",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Part-time",
+   "posted_at": "2026-09-21T10:47:30.029Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=72bb793f04565e60"
+  },
+  {
+   "source_job_id": "9e621202d8a2c072",
+   "title": "Accounts Assistant",
+   "company": "Shifastar Technologies",
+   "location": "Pune",
+   "posted_at": "2026-09-22T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9e621202d8a2c072"
+  }
+ ]
+}

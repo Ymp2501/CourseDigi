@@ -1,0 +1,35 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "Cd3rThCNiDj36mgTe",
+ "fetched_at": "2026-10-02T15:44:14.326Z",
+ "city": "agra",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Agra",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0011,
+ "items": [
+  {
+   "source_job_id": "343524f1ba226379",
+   "title": "Solar technician",
+   "location": "Agra",
+   "salary_text": "₹8,823 - ₹29,592 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T11:46:01.853Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=343524f1ba226379"
+  }
+ ]
+}

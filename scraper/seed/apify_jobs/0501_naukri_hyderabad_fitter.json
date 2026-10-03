@@ -1,0 +1,90 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "LC8H5TCKRDH0eQNg2",
+ "fetched_at": "2026-10-02T15:46:34.493Z",
+ "city": "hyderabad",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Hyderabad",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 6,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0034,
+ "items": [
+  {
+   "source_job_id": "260926006842",
+   "title": "Production Trainee / Production Technician- ITI Fitter",
+   "company": "Scoresoftlabsopc",
+   "location": "Hyderabad",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T16:22:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-production-technician-iti-fitter-scoresoftlabsopc-hyderabad-0-to-0-years-260926006842"
+  },
+  {
+   "source_job_id": "110926009474",
+   "title": "Walk-in || Interior Designer",
+   "company": "PVR Interiors",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-11T12:33:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-interior-designer-pvr-interiors-hyderabad-0-to-1-years-110926009474"
+  },
+  {
+   "source_job_id": "100926024695",
+   "title": "Welder",
+   "company": "Dishha Staffing Services",
+   "location": "Hyderabad",
+   "salary_text": "2.5-3.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T16:11:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-welder-dishha-staffing-services-hyderabad-0-to-5-years-100926024695"
+  },
+  {
+   "source_job_id": "070926005478",
+   "title": "Electrician",
+   "company": "Bommidala Enterprises",
+   "location": "Hyderabad",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T12:17:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-bommidala-enterprises-hyderabad-kollur-shamshabad-0-to-7-years-070926005478"
+  },
+  {
+   "source_job_id": "050926006066",
+   "title": "Mechanical Fitter",
+   "company": "CM Hydro Systems",
+   "location": "Hyderabad",
+   "salary_text": "1.75-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-05T09:47:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mechanical-fitter-cm-hydro-systems-hyderabad-0-to-1-years-050926006066"
+  },
+  {
+   "source_job_id": "020926020392",
+   "title": "Service Engineer",
+   "company": "D'genminds Talent Group",
+   "location": "Hyderabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-02T14:13:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-engineer-d-genminds-talent-group-hyderabad-0-to-2-years-020926020392"
+  }
+ ]
+}

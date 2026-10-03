@@ -1,0 +1,81 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "sGzgKvblzqpTlfYSm",
+ "fetched_at": "2026-10-02T15:35:50.032Z",
+ "city": "patna",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Patna",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "021026010510",
+   "title": "Non Voice Process Executive || International BPO ||",
+   "company": "Talent Acquaintance",
+   "location": "Patna",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:56:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-non-voice-process-executive-international-bpo-talent-acquaintance-siliguri-patna-surat-0-to-5-years-021026010510"
+  },
+  {
+   "source_job_id": "290926025748",
+   "title": "Data Entry Executive",
+   "company": "Crystree Solutions",
+   "location": "Patna",
+   "salary_text": "1.75-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T14:53:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-executive-campaignwala-patna-0-to-5-years-290926025748"
+  },
+  {
+   "source_job_id": "230926027559",
+   "title": "Process Associate",
+   "company": "Talent Acquaintance",
+   "location": "Patna",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T16:11:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-process-associate-talent-acquaintance-kolkata-patna-darjeeling-0-to-5-years-230926027559"
+  },
+  {
+   "source_job_id": "210926017445",
+   "title": "Civil Engineer, Accountant, Factory Manager For Ranchi, Jharkhand",
+   "company": "Alloys Consulting",
+   "location": "Patna",
+   "salary_text": "2.5-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T15:31:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-civil-engineer-accountant-factory-manager-for-ranchi-jharkhand-alloys-consulting-patna-ranchi-0-to-5-years-210926017445"
+  },
+  {
+   "source_job_id": "100926022956",
+   "title": "Data Entry Operator and Computer Operator",
+   "company": "DBS Enterprise",
+   "location": "Patna",
+   "salary_text": "1.25-6.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T15:29:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-operator-and-computer-operator-dbs-enterprise-bhagalpur-muzaffarpur-patna-0-to-5-years-100926022956"
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "CAL4QTDWDs9zz1lOP",
+ "fetched_at": "2026-10-02T15:38:18.232Z",
+ "city": "bengaluru",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Bengaluru",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "0a5cc978d73d82ce",
+   "title": "Content Creator & Social Media Executive",
+   "company": "Nexgen Image Gears - Videolinks",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹36,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T11:59:29.260Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0a5cc978d73d82ce"
+  },
+  {
+   "source_job_id": "5ab31f17ece233e3",
+   "title": "Social Media Executive",
+   "company": "ASDA INTERNATIONAL",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T04:52:49.779Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5ab31f17ece233e3"
+  },
+  {
+   "source_job_id": "3e7ea0c12588d392",
+   "title": "Social Media Executive",
+   "company": "Moshi Moshi Media",
+   "location": "Bengaluru",
+   "salary_text": "₹10,068 - ₹35,793 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T07:00:26.841Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3e7ea0c12588d392"
+  },
+  {
+   "source_job_id": "2867329f45b22714",
+   "title": "Boutique Tailor",
+   "company": "Vignesh Academy",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T15:04:37.960Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2867329f45b22714"
+  },
+  {
+   "source_job_id": "4026b6ec6cd83e1e",
+   "title": "Social Media Executive",
+   "company": "WudSpace",
+   "location": "Bengaluru",
+   "salary_text": "₹11,289 - ₹43,333 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T14:05:27.708Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4026b6ec6cd83e1e"
+  },
+  {
+   "source_job_id": "a314138e9bda323f",
+   "title": "Social Media Executive",
+   "company": "RDS Digital",
+   "location": "Bengaluru",
+   "salary_text": "₹28,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T11:10:00.544Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a314138e9bda323f"
+  },
+  {
+   "source_job_id": "78cade246726fd89",
+   "title": "Social Media Executive",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T04:41:35.313Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=78cade246726fd89"
+  },
+  {
+   "source_job_id": "c99e0947712c93bd",
+   "title": "Social Media Executive",
+   "company": "Interiosplash",
+   "location": "Bengaluru",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T12:44:40.797Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c99e0947712c93bd"
+  },
+  {
+   "source_job_id": "b55871330e4bc847",
+   "title": "Social Media Executive",
+   "company": "Interiosplash - Interior Design Experience Centre",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T12:38:09.794Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b55871330e4bc847"
+  },
+  {
+   "source_job_id": "e4f08aab3410ccca",
+   "title": "Social Media Executive",
+   "company": "EAST POINT GROUP OF INSTITUTIONS",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T07:55:19.046Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e4f08aab3410ccca"
+  },
+  {
+   "source_job_id": "792f56602c13a51b",
+   "title": "Brand Content Strategist & Social Media Executive",
+   "company": "Evode Private Limited",
+   "location": "Bengaluru",
+   "salary_text": "₹15,419 - ₹25,636 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T12:34:50.692Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=792f56602c13a51b"
+  },
+  {
+   "source_job_id": "9020ab41a7b95e6a",
+   "title": "Social Media Executive",
+   "company": "Urban Fusion Foods",
+   "location": "Bengaluru",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Internship",
+   "posted_at": "2026-09-25T05:31:51.353Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9020ab41a7b95e6a"
+  },
+  {
+   "source_job_id": "bac2e117e590afcf",
+   "title": "Social Media Executive",
+   "company": "Guideyu Services",
+   "location": "Bengaluru",
+   "salary_text": "₹30,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T12:12:36.140Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bac2e117e590afcf"
+  },
+  {
+   "source_job_id": "78ef9f9d05fc679d",
+   "title": "Social Media Executive",
+   "company": "Clupen Business Solutions",
+   "location": "Bengaluru",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-24T12:01:01.537Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=78ef9f9d05fc679d"
+  },
+  {
+   "source_job_id": "155d874cf7188554",
+   "title": "Social Media Executive",
+   "company": "Ratch AI",
+   "location": "Bengaluru",
+   "salary_text": "₹700,000 - ₹1,000,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T09:52:14.673Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=155d874cf7188554"
+  },
+  {
+   "source_job_id": "3bc63f5d485370f6",
+   "title": "Social Media Executive",
+   "company": "Kalaiworks",
+   "location": "Bengaluru",
+   "salary_text": "₹21,000 - ₹25,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-24T09:51:08.784Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3bc63f5d485370f6"
+  },
+  {
+   "source_job_id": "aecedb1669a0ca4a",
+   "title": "Social Media Executive",
+   "company": "Clini launch Research Institute",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹35,781 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T11:20:21.206Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=aecedb1669a0ca4a"
+  },
+  {
+   "source_job_id": "a17e503c52ea1273",
+   "title": "Tailors and garment checker",
+   "location": "Bengaluru",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-22T10:57:13.465Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a17e503c52ea1273"
+  },
+  {
+   "source_job_id": "26d89bcb883f69b1",
+   "title": "Sr. Social Media Executive",
+   "company": "RightTutor",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T11:05:39.165Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=26d89bcb883f69b1"
+  },
+  {
+   "source_job_id": "dc642ea72735906c",
+   "title": "Junior Social Media Executive",
+   "company": "Brimbus Production Pvt Ltd",
+   "location": "Bengaluru",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-21T07:15:27.202Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dc642ea72735906c"
+  }
+ ]
+}

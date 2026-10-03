@@ -1,0 +1,298 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "rKVqKTq8dPCMhtcwZ",
+ "fetched_at": "2026-10-02T15:43:12.066Z",
+ "city": "guwahati",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Guwahati",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "021026013158",
+   "title": "Walk-in || Hr Executive And Recruiter",
+   "company": "Paramtech Cad Services",
+   "location": "(outside the city)",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T18:39:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-executive-and-recruiter-paramtech-cad-services-pune-0-to-3-years-021026013158"
+  },
+  {
+   "source_job_id": "280324010531",
+   "title": "Electrician And Technician",
+   "company": "Prashanti Medical Services And Research Foundation",
+   "location": "(outside the city)",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T16:16:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-and-technician-prashanti-medical-services-and-research-foundation-ahmedabad-0-to-4-years-280324010531"
+  },
+  {
+   "source_job_id": "011026018595",
+   "title": "Iti Fitter",
+   "company": "PGP Glass",
+   "location": "(outside the city)",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-02T16:08:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-ansa-decoglass-pvt-ltd-surat-0-to-5-years-011026018595"
+  },
+  {
+   "source_job_id": "021026011131",
+   "title": "Walk-in || Production Trainee Tata Group Of Company",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:24:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-tata-group-of-company-talentcorp-solutions-pune-aurangabad-jamui-bhojpur-0-to-2-years-021026011131"
+  },
+  {
+   "source_job_id": "021026011112",
+   "title": "Walk-in || Production Trainee Tata Group Of Company",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:21:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-tata-group-of-company-talentcorp-solutions-pune-muzaffarpur-buxar-madhubani-0-to-2-years-021026011112"
+  },
+  {
+   "source_job_id": "021026011074",
+   "title": "Walk-in || Production Trainee Tata Group Of Company",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:16:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-tata-group-of-company-talentcorp-solutions-pune-darbhanga-saran-amravati-0-to-2-years-021026011074"
+  },
+  {
+   "source_job_id": "021026011026",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:09:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-sitapur-kannauj-hardoi-0-to-3-years-021026011026"
+  },
+  {
+   "source_job_id": "021026011014",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:06:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-katni-bhojpur-gopalganj-0-to-3-years-021026011014"
+  },
+  {
+   "source_job_id": "021026010997",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:04:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-bhopal-indore-jabalpur-0-to-3-years-021026010997"
+  },
+  {
+   "source_job_id": "021026010868",
+   "title": "CNC - Operator / Programmer",
+   "company": "Neelkanth Manpower Services Vadodara",
+   "location": "(outside the city)",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T13:45:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-operator-programmer-neelkanth-manpower-services-vadodara-vadodara-0-to-5-years-021026010868"
+  },
+  {
+   "source_job_id": "021026010566",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T13:03:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-patna-gaya-saran-0-to-3-years-021026010566"
+  },
+  {
+   "source_job_id": "021026010490",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:54:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-sangli-satara-solapur-0-to-3-years-021026010490"
+  },
+  {
+   "source_job_id": "021026010296",
+   "title": "Diploma Mechanical Engineer CNC/VMC Inspection & Machining",
+   "company": "Cair Euromatic Automation",
+   "location": "(outside the city)",
+   "salary_text": "1.8-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:32:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-diploma-mechanical-engineer-cnc-vmc-inspection-machining-cair-euromatic-automation-ahmedabad-0-to-2-years-021026010296"
+  },
+  {
+   "source_job_id": "021026010151",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:15:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-washim-jalna-akola-0-to-3-years-021026010151"
+  },
+  {
+   "source_job_id": "021026009598",
+   "title": "Fabrication helper",
+   "company": "Sakuntla",
+   "location": "(outside the city)",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T11:14:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fabrication-helper-shree-guru-gaurakhnath-scaffolding-sonipat-0-to-5-years-021026009598"
+  },
+  {
+   "source_job_id": "011026036226",
+   "title": "Machine Operator fresher Jobs in Dubai | UAE | Gulf",
+   "company": "Talentio Technologies",
+   "location": "(outside the city)",
+   "salary_text": "4-5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:35:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machine-operator-fresher-jobs-in-dubai-uae-gulf-talentio-technologies-chennai-thiruvananthapuram-dubai-0-to-3-years-011026036226"
+  },
+  {
+   "source_job_id": "011026036180",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:34:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-bhandara-pune-ahmednagar-0-to-3-years-011026036180"
+  },
+  {
+   "source_job_id": "011026036049",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-washim-akola-amravati-0-to-3-years-011026036049"
+  },
+  {
+   "source_job_id": "011026035501",
+   "title": "profiler",
+   "company": "Khemchand",
+   "location": "(outside the city)",
+   "salary_text": "1.75-2.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:27:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-profiler-khemchand-bhavnagar-madurai-bhusawal-0-to-2-years-011026035501"
+  },
+  {
+   "source_job_id": "210326001835",
+   "title": "Iti Technician",
+   "company": "BBR India",
+   "location": "(outside the city)",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T15:15:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-technician-bbr-india-bengaluru-0-to-2-years-210326001835"
+  },
+  {
+   "source_job_id": "011026021999",
+   "title": "Field Service Engineer",
+   "company": "BT Print",
+   "location": "(outside the city)",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T15:09:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-service-engineer-bt-print-kolkata-0-to-1-years-011026021999"
+  },
+  {
+   "source_job_id": "011026018972",
+   "title": "CNC Operator / CNC Setter / Quality Inspector / Helper / House Keeping",
+   "company": "Nexgen Techsoft Consulting Services",
+   "location": "(outside the city)",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T13:34:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-operator-cnc-setter-quality-inspector-helper-house-keeping-nexgen-techsoft-consulting-services-hosur-chennai-coimbatore-0-to-5-years-011026018972"
+  },
+  {
+   "source_job_id": "011026015228",
+   "title": "Cnc Operator",
+   "company": "Scale High Werks",
+   "location": "(outside the city)",
+   "salary_text": "2.04-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T12:03:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-operator-scale-high-werks-ambattur-0-to-5-years-011026015228"
+  },
+  {
+   "source_job_id": "011026014810",
+   "title": "Cnc Operator",
+   "company": "Micaply",
+   "location": "(outside the city)",
+   "salary_text": "2.5-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T11:51:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-operator-micaply-raisen-0-to-5-years-011026014810"
+  },
+  {
+   "source_job_id": "011026012500",
+   "title": "Shop Floor and Machine Operators",
+   "company": "Chemicals And Ferro Alloys",
+   "location": "(outside the city)",
+   "salary_text": "13,500",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T10:46:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-shop-floor-and-machine-operators-chemicals-and-ferro-alloys-dharwad-0-to-1-years-011026012500"
+  }
+ ]
+}

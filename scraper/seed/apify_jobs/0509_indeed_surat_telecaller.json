@@ -1,0 +1,205 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "fUsWRoWZJ3kcKiL2Q",
+ "fetched_at": "2026-10-02T15:47:16.121Z",
+ "city": "surat",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Surat",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 18,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0028,
+ "items": [
+  {
+   "source_job_id": "f1b84aa011fb5c08",
+   "title": "Field Sales Executive",
+   "company": "Badiya Brand",
+   "location": "Surat",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-02T05:02:42.460Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f1b84aa011fb5c08"
+  },
+  {
+   "source_job_id": "5c678e2b31a7831d",
+   "title": "Field Sales Executive",
+   "company": "Hm technology",
+   "location": "Surat",
+   "salary_text": "₹10,000 - ₹30,000 a month",
+   "employment_type": "Full-time, Freelance",
+   "posted_at": "2026-10-01T08:05:46.343Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5c678e2b31a7831d"
+  },
+  {
+   "source_job_id": "6d0d1a5b71e056ce",
+   "title": "field sales executive",
+   "company": "Onewill Consulting Group",
+   "location": "Surat",
+   "salary_text": "₹30,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T06:35:44.808Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6d0d1a5b71e056ce"
+  },
+  {
+   "source_job_id": "cc4be25c3215e365",
+   "title": "Field Sales Executive",
+   "company": "Raval Studio",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-30T13:05:42.495Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cc4be25c3215e365"
+  },
+  {
+   "source_job_id": "9bd2ef98cd9d1e43",
+   "title": "Field Sales Executive",
+   "company": "Innovazive Software PVT. LTD.",
+   "location": "Surat",
+   "salary_text": "₹12,000 - ₹14,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T05:48:37.968Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9bd2ef98cd9d1e43"
+  },
+  {
+   "source_job_id": "d5d753d935f8ae23",
+   "title": "TELECALLER / BUSINESS DEVELOPMENT EXECUTIVE",
+   "company": "TEC Industrial",
+   "location": "Surat",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-29T18:52:08.636Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d5d753d935f8ae23"
+  },
+  {
+   "source_job_id": "ff73840b188c6ed3",
+   "title": "TELECALLER / BUSINESS DEVELOPMENT EXECUTIVE",
+   "company": "TEC Industrial",
+   "location": "Surat",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-29T18:43:16.493Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ff73840b188c6ed3"
+  },
+  {
+   "source_job_id": "d5b7bc52395b2931",
+   "title": "Field Sales Executive",
+   "company": "SuperWork",
+   "location": "Surat",
+   "salary_text": "₹30,000 - ₹45,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T09:22:56.040Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d5b7bc52395b2931"
+  },
+  {
+   "source_job_id": "519dd436a309f2f6",
+   "title": "Field Sales Executive",
+   "location": "Surat",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T08:17:07.280Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=519dd436a309f2f6"
+  },
+  {
+   "source_job_id": "3fba8f24165cf26b",
+   "title": "Field sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Surat",
+   "salary_text": "₹30,512 - ₹40,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-29T07:00:44.944Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3fba8f24165cf26b"
+  },
+  {
+   "source_job_id": "ad078fb6ecf00a44",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Surat",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:00:02.499Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ad078fb6ecf00a44"
+  },
+  {
+   "source_job_id": "d9086227df917fc2",
+   "title": "Field Sales Executive",
+   "location": "Surat",
+   "salary_text": "₹20,512 - ₹50,178 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T11:29:26.816Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d9086227df917fc2"
+  },
+  {
+   "source_job_id": "027b175106a2bf21",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics international PVT LTD",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T13:10:25.075Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=027b175106a2bf21"
+  },
+  {
+   "source_job_id": "8abf55be1a1ca1f3",
+   "title": "Field Sales Executive",
+   "location": "Surat",
+   "salary_text": "₹22,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T07:25:52.855Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8abf55be1a1ca1f3"
+  },
+  {
+   "source_job_id": "45533017d9123a05",
+   "title": "Field Sales Executive",
+   "company": "suresh enterprise",
+   "location": "Surat",
+   "salary_text": "₹18,000 - ₹35,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-21T06:32:19.360Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=45533017d9123a05"
+  },
+  {
+   "source_job_id": "6ae6b6a4f7f0e7f8",
+   "title": "Telecaller Executive – Loan & Financial Services",
+   "company": "SL GROUP",
+   "location": "Surat",
+   "salary_text": "₹8,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T07:46:43.407Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6ae6b6a4f7f0e7f8"
+  },
+  {
+   "source_job_id": "7bdcabab0c4a0ddc",
+   "title": "Field Sales Executive",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T06:10:51.474Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7bdcabab0c4a0ddc"
+  },
+  {
+   "source_job_id": "a372aa7b597ee69f",
+   "title": "Field Sales Executive",
+   "company": "British Jewel",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T05:48:12.585Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a372aa7b597ee69f"
+  }
+ ]
+}

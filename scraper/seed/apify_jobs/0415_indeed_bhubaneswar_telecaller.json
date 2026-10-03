@@ -1,0 +1,89 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "AbjbezgCFAinhIKPV",
+ "fetched_at": "2026-10-02T15:37:04.078Z",
+ "city": "bhubaneswar",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Bhubaneswar",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0017,
+ "items": [
+  {
+   "source_job_id": "96451e55a466f1a0",
+   "title": "Inside Sales Executive / Telecaller",
+   "location": "Bhubaneswar",
+   "salary_text": "₹7,000 - ₹8,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T13:05:09.319Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=96451e55a466f1a0"
+  },
+  {
+   "source_job_id": "60482b1272fc71d3",
+   "title": "Telecaller – Sales & Customer Follow-up | Odisha",
+   "company": "team young indians",
+   "location": "Bhubaneswar",
+   "salary_text": "₹8,895 - ₹28,806 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T17:43:32.816Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=60482b1272fc71d3"
+  },
+  {
+   "source_job_id": "a16723d7772818be",
+   "title": "Telecaller / Telecalling Executive – Healthcare",
+   "location": "Bhubaneswar",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T08:11:32.170Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a16723d7772818be"
+  },
+  {
+   "source_job_id": "cdf124a4d70156ed",
+   "title": "Sr. Telecaller",
+   "company": "Sainaatech IT Solutions LLP",
+   "location": "Bhubaneswar",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T06:31:48.319Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cdf124a4d70156ed"
+  },
+  {
+   "source_job_id": "f924c2cddc1ef3bd",
+   "title": "Field Sales Executive",
+   "location": "Bhubaneswar",
+   "salary_text": "₹9,000 - ₹13,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T09:08:39.441Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f924c2cddc1ef3bd"
+  },
+  {
+   "source_job_id": "d4611eb8d2d7076c",
+   "title": "Real Estate Telecaller / Pre sales Executive",
+   "company": "ARYAS BAIBHAB CORP LLP",
+   "location": "Bhubaneswar",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T05:22:29.589Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d4611eb8d2d7076c"
+  },
+  {
+   "source_job_id": "fa3be34e8119c66c",
+   "title": "Telecaller – Real Estate",
+   "location": "Bhubaneswar",
+   "salary_text": "₹12,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T11:28:03.046Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fa3be34e8119c66c"
+  }
+ ]
+}

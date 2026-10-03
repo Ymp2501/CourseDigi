@@ -1,0 +1,195 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "Tn1N9jnIKtuuOhtjv",
+ "fetched_at": "2026-10-02T15:38:10.307Z",
+ "city": "bhopal",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Bhopal",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 16,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0074,
+ "items": [
+  {
+   "source_job_id": "021026010997",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Bhopal",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:04:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-bhopal-indore-jabalpur-0-to-3-years-021026010997"
+  },
+  {
+   "source_job_id": "300926904963",
+   "title": "Video Editor",
+   "company": "Collegetips",
+   "location": "Bhopal",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T11:11:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-collegetips-in-bhopal-0-to-1-years-300926904963"
+  },
+  {
+   "source_job_id": "290926931888",
+   "title": "Marketing Professional",
+   "company": "Collegetips",
+   "location": "Bhopal",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:42:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-marketing-professional-collegetips-in-bhopal-0-to-1-years-290926931888"
+  },
+  {
+   "source_job_id": "290926922735",
+   "title": "Social Media Marketing Manager",
+   "company": "Collegetips",
+   "location": "Bhopal",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T13:33:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-marketing-manager-collegetips-in-bhopal-0-to-1-years-290926922735"
+  },
+  {
+   "source_job_id": "250926930382",
+   "title": "Sales Officer",
+   "company": "Grihum Housing Finance",
+   "location": "Bhopal",
+   "salary_text": "50,000-2.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T17:20:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-officer-grihum-housing-finance-bhopal-0-to-5-years-250926930382"
+  },
+  {
+   "source_job_id": "240225001191",
+   "title": "Work From Home : Human Resource Associate : Females : Apply Now",
+   "company": "Outpace Consulting Services",
+   "location": "Bhopal",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T10:05:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-work-from-home-human-resource-associate-females-apply-now-outpace-consulting-services-bhopal-indore-jabalpur-0-to-3-years-240225001191"
+  },
+  {
+   "source_job_id": "210926016407",
+   "title": "Hiring | Multiple Teaching NON-Teaching Vacancies | DELHI NCR & Bhopal",
+   "company": "MN Nexus",
+   "location": "Bhopal",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T15:09:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-multiple-teaching-non-teaching-vacancies-delhi-ncr-bhopal-mn-nexus-noida-bhopal-gurugram-0-to-6-years-210926016407"
+  },
+  {
+   "source_job_id": "140926003617",
+   "title": "Digital Marketing Executive",
+   "company": "Group Name Worklinks Solutions Goa",
+   "location": "Bhopal",
+   "salary_text": "1.5-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-14T11:11:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-group-name-worklinks-solutions-goa-bhopal-0-to-5-years-140926003617"
+  },
+  {
+   "source_job_id": "100926028119",
+   "title": "Mis Executive",
+   "company": "Paniit Alumni Reach",
+   "location": "Bhopal",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T17:13:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mis-executive-paniit-alumni-reach-bhopal-indore-jabalpur-0-to-5-years-100926028119"
+  },
+  {
+   "source_job_id": "110826017787",
+   "title": "HR Field Recruiter",
+   "company": "Svatantra Microfin",
+   "location": "Bhopal",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T12:18:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-field-recruiter-svatantra-microfin-udaipur-bhopal-ajmer-0-to-3-years-110826017787"
+  },
+  {
+   "source_job_id": "030926026625",
+   "title": "Senior Resident/ Assistant Professor",
+   "company": "Pathfinders Global(P) Ltd",
+   "location": "Bhopal",
+   "salary_text": "15-30 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-03T17:06:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-senior-resident-assistant-professor-pathfinders-global-p-ltd-udaipur-bhopal-mathura-0-to-5-years-030926026625"
+  },
+  {
+   "source_job_id": "290926501266",
+   "title": "REELS CREATOR INTERN",
+   "company": "Techxr Innovations",
+   "location": "Bhopal",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:45:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-reels-creator-intern-techxr-bhopal-0-to-2-years-290926501266"
+  },
+  {
+   "source_job_id": "230926502750",
+   "title": "Founders Office Intern (Business Operations)",
+   "company": "Maverick Console Services",
+   "location": "Bhopal",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T16:53:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-founders-office-intern-business-operations-maverick-console-services-pvt-ltd-bhopal-0-to-2-years-230926502750"
+  },
+  {
+   "source_job_id": "230926501305",
+   "title": "Project Coordination & Business Operations Executive",
+   "company": "Maverick Console Services",
+   "location": "Bhopal",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T16:51:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-project-coordination-business-operations-executive-maverick-console-services-pvt-ltd-bhopal-0-to-1-years-230926501305"
+  },
+  {
+   "source_job_id": "180926500952",
+   "title": "Music Teacher",
+   "company": "Sanskaar Valley School",
+   "location": "Bhopal",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T17:47:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-music-teacher-sanskaar-valley-school-bhopal-0-to-4-years-180926500952"
+  },
+  {
+   "source_job_id": "160926501780",
+   "title": "SEO Intern",
+   "company": "Webodoctor",
+   "location": "Bhopal",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T17:26:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-seo-intern-webodoctor-bhopal-0-to-5-years-160926501780"
+  }
+ ]
+}

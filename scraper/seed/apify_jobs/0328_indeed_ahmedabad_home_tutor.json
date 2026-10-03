@@ -1,0 +1,183 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "2grgepVKCL79zp8Pu",
+ "fetched_at": "2026-10-02T15:38:57.489Z",
+ "city": "ahmedabad",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Ahmedabad",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 16,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0026,
+ "items": [
+  {
+   "source_job_id": "afd366a62914b451",
+   "title": "Meta Ads And Social Media Executive",
+   "company": "wolvescreata",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T10:50:51.152Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=afd366a62914b451"
+  },
+  {
+   "source_job_id": "07c68f9aefe92932",
+   "title": "Social Media Executive",
+   "company": "IAPL Institute",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T09:41:35.572Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=07c68f9aefe92932"
+  },
+  {
+   "source_job_id": "e416868349260484",
+   "title": "Fashion Tailor",
+   "location": "Ahmedabad",
+   "salary_text": "₹6,000 - ₹8,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T07:31:15.789Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e416868349260484"
+  },
+  {
+   "source_job_id": "f02b6050160f3be7",
+   "title": "Social Media Executive (Influencer Marketing)",
+   "company": "Rojgar group",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-26T10:35:08.093Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f02b6050160f3be7"
+  },
+  {
+   "source_job_id": "d9521e6e1881769d",
+   "title": "Social Media Executive",
+   "company": "Ajanta Bottle Pvt. Ltd.",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T10:28:35.028Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d9521e6e1881769d"
+  },
+  {
+   "source_job_id": "2ec502e60d8d546c",
+   "title": "Social Media Executive",
+   "company": "vishram managment group",
+   "location": "Ahmedabad",
+   "salary_text": "₹290,000 - ₹350,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T14:45:36.224Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2ec502e60d8d546c"
+  },
+  {
+   "source_job_id": "760d987f3441a5ab",
+   "title": "Social Media Executive",
+   "company": "IMI ADVERTISING",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T05:50:10.329Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=760d987f3441a5ab"
+  },
+  {
+   "source_job_id": "f464dde3117e88d4",
+   "title": "Social Media Executive",
+   "location": "Ahmedabad",
+   "salary_text": "₹290,000 - ₹350,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T19:15:22.621Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f464dde3117e88d4"
+  },
+  {
+   "source_job_id": "f6082b7d4f0f0388",
+   "title": "MID/Sr. Social Media Executive",
+   "company": "Moon Technolabs",
+   "location": "Ahmedabad",
+   "posted_at": "2026-09-23T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f6082b7d4f0f0388"
+  },
+  {
+   "source_job_id": "3f8a73fb9141da70",
+   "title": "Social Media Executive",
+   "company": "JP Infotech",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T11:59:04.255Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3f8a73fb9141da70"
+  },
+  {
+   "source_job_id": "d3d4c4a3e2e80940",
+   "title": "Social Media Executive",
+   "company": "Kayma Tech",
+   "location": "Ahmedabad",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T12:03:01.546Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d3d4c4a3e2e80940"
+  },
+  {
+   "source_job_id": "9b019edbc856c0f0",
+   "title": "Social Media Executive",
+   "company": "McPatel Foods Private Limited",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T11:31:37.202Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9b019edbc856c0f0"
+  },
+  {
+   "source_job_id": "b72187dbe42cdfe6",
+   "title": "DIGITAL MARKETING, SCIENTIFIC CREATIVE CONTENT & SOCIAL MEDIA EXECUTIVE",
+   "company": "Trexgen Pharmaceuticals Pvt. Ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-22T11:14:40.965Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b72187dbe42cdfe6"
+  },
+  {
+   "source_job_id": "dafe1310044d0069",
+   "title": "Social Media Executive",
+   "company": "Jain Hitax Craetion Pvt. Ltd.",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T07:04:34.580Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dafe1310044d0069"
+  },
+  {
+   "source_job_id": "8b3d5e87f382256c",
+   "title": "Social Media Executive",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T15:47:32.323Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8b3d5e87f382256c"
+  },
+  {
+   "source_job_id": "6408226c8ad6929e",
+   "title": "Social Media Executive",
+   "company": "Goalseek Shared Services Private Limited",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T10:00:59.357Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6408226c8ad6929e"
+  }
+ ]
+}

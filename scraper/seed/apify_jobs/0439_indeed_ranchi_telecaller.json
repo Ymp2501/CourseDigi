@@ -1,0 +1,74 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "xgrapZn7gNsNSMwaV",
+ "fetched_at": "2026-10-02T15:41:05.634Z",
+ "city": "ranchi",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Ranchi",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0015,
+ "items": [
+  {
+   "source_job_id": "64833878be3935f5",
+   "title": "Telecaller Executive",
+   "company": "kalam academy",
+   "location": "Ranchi",
+   "salary_text": "₹11,000 - ₹17,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-02T07:11:54.749Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=64833878be3935f5"
+  },
+  {
+   "source_job_id": "90dab6af2cc56ae6",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Ranchi",
+   "salary_text": "₹30,512 - ₹40,178 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-01T08:29:03.845Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=90dab6af2cc56ae6"
+  },
+  {
+   "source_job_id": "432c8884eb15c222",
+   "title": "Field Sales Executive",
+   "location": "Ranchi",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Part-time, Full-time",
+   "posted_at": "2026-09-28T23:43:16.864Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=432c8884eb15c222"
+  },
+  {
+   "source_job_id": "b19ec022db88cca3",
+   "title": "Field Sales Executive",
+   "company": "Primic Health Care",
+   "location": "Ranchi",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T06:07:41.282Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b19ec022db88cca3"
+  },
+  {
+   "source_job_id": "003717cbf901b83d",
+   "title": "Field Sales Executive",
+   "company": "Belluga Papers Private Limited",
+   "location": "Ranchi",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T11:56:46.475Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=003717cbf901b83d"
+  }
+ ]
+}

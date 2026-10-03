@@ -1,0 +1,45 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "AYXQhwIhKwtxb0n5V",
+ "fetched_at": "2026-10-02T15:34:21.277Z",
+ "city": "nagpur",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Nagpur",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "fff4d357609496cc",
+   "title": "EV-Technician",
+   "company": "CareVance Global LLP",
+   "location": "Nagpur",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T07:31:42.937Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fff4d357609496cc"
+  },
+  {
+   "source_job_id": "c78fe2c10fbea4eb",
+   "title": "Electrician",
+   "company": "Pragati Entreprises",
+   "location": "Nagpur",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-09-21T12:06:20.851Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c78fe2c10fbea4eb"
+  }
+ ]
+}

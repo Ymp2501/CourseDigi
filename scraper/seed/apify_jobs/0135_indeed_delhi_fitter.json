@@ -1,0 +1,94 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "h7kJvOrFB82C6i05U",
+ "fetched_at": "2026-10-02T15:34:23.759Z",
+ "city": "delhi",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Delhi",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0017,
+ "items": [
+  {
+   "source_job_id": "06e8c3a50439ddbf",
+   "title": "Electrician / Electrical Fitter",
+   "company": "SVAC Technologies",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T18:55:23.995Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=06e8c3a50439ddbf"
+  },
+  {
+   "source_job_id": "5115fc71d28ed9ca",
+   "title": "Plumber",
+   "company": "SManik Technologies Pvt. Ltd.",
+   "location": "Delhi",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T06:30:41.129Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5115fc71d28ed9ca"
+  },
+  {
+   "source_job_id": "8da2294c5e02c975",
+   "title": "Fitter",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T07:12:51.071Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8da2294c5e02c975"
+  },
+  {
+   "source_job_id": "3104915dff06ef5d",
+   "title": "Welder/Fitter",
+   "company": "KATHLEHO ELEVATORS INDIA PVT LTD",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T04:28:00.918Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3104915dff06ef5d"
+  },
+  {
+   "source_job_id": "cd0c9614536739b5",
+   "title": "Welder/Fitter",
+   "company": "KATHLEHO ELEVATORS INDIA PVT LTD",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T04:16:42.028Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cd0c9614536739b5"
+  },
+  {
+   "source_job_id": "8d1391044f6ca442",
+   "title": "Urgent: Need 15 Electricians, Plumbers & AC Technicians - Daily Pay",
+   "location": "Delhi",
+   "salary_text": "₹1 - ₹35,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-09-20T13:50:49.514Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8d1391044f6ca442"
+  },
+  {
+   "source_job_id": "505f332eacf9f5d0",
+   "title": "Fabrication welder and fitter",
+   "company": "Royal Arts",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹16,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-19T14:36:56.543Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=505f332eacf9f5d0"
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "B2ZcfbiFrIQQZL4aK",
+ "fetched_at": "2026-10-02T15:34:40.081Z",
+ "city": "delhi",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Delhi",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 19,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0086,
+ "items": [
+  {
+   "source_job_id": "250926024495",
+   "title": "IT Fitter",
+   "company": "Rapid Diagnostic",
+   "location": "Delhi",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:05:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-it-fitter-rapid-diagnostic-new-delhi-0-to-1-years-250926024495"
+  },
+  {
+   "source_job_id": "130623003449",
+   "title": "Fitter -Mechanical",
+   "company": "Schenck Rotec",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T15:15:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fitter-mechanical-schenck-rotec-noida-0-to-1-years-130623003449"
+  },
+  {
+   "source_job_id": "160926032328",
+   "title": "Walk-in || Router Machine Operator VMC, Buffing Polishing Man, Fitter cum welder",
+   "company": "Deep Service Solution",
+   "location": "(outside the city)",
+   "salary_text": "1.5-4.5 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T15:33:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-router-machine-operator-vmc-buffing-polishing-man-fitter-welder-deep-service-solution-greater-noida-0-to-6-years-160926032328"
+  },
+  {
+   "source_job_id": "150926034050",
+   "title": "Iti Fitter",
+   "company": "C Plus Placement",
+   "location": "(outside the city)",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-15T18:00:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-c-plus-placement-ghaziabad-0-to-4-years-150926034050"
+  },
+  {
+   "source_job_id": "150926017675",
+   "title": "Vehicle Dismantler",
+   "company": "Virat Scrappers",
+   "location": "(outside the city)",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-15T15:24:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-vehicle-dismantler-virat-scrappers-ghaziabad-loni-0-to-2-years-150926017675"
+  },
+  {
+   "source_job_id": "180325914723",
+   "title": "Walk-in || ITI Engineer (Mechanical Fitter)",
+   "company": "Neometrix Defence",
+   "location": "(outside the city)",
+   "salary_text": "2-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-14T12:11:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-engineer-mechanical-fitter-neometrix-defence-limited-noida-0-to-5-years-180325914723"
+  },
+  {
+   "source_job_id": "140926905755",
+   "title": "Jr Architect",
+   "company": "Kreatecube",
+   "location": "(outside the city)",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-14T12:11:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-jr-architect-kreatecube-gurugram-gurugram-0-to-2-years-140926905755"
+  },
+  {
+   "source_job_id": "110926023596",
+   "title": "Delhi Local Operations/Facility Manager Full Time (Salary 2.5 - 4 LPA)",
+   "company": "Final Quadrant Solutions",
+   "location": "Delhi",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-11T19:23:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-delhi-local-operations-facility-manager-full-time-salary-2-5-4-lpa-final-quadrant-solutions-new-delhi-0-to-3-years-110926023596"
+  },
+  {
+   "source_job_id": "100926929823",
+   "title": "Operator",
+   "company": "Modern Energy Rental",
+   "location": "Delhi",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T17:56:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operator-modern-energy-rental-pvt-ltd-mumbai-delhi-ncr-bengaluru-0-to-5-years-100926929823"
+  },
+  {
+   "source_job_id": "100926000121",
+   "title": "Fitter Technician",
+   "company": "Authentic Human Jobs Solution",
+   "location": "Delhi",
+   "salary_text": "4.5-5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-10T15:58:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fitter-technician-authentic-human-jobs-solution-new-delhi-0-to-3-years-100926000121"
+  },
+  {
+   "source_job_id": "090926000545",
+   "title": "X Ray Operator",
+   "company": "Hindustan Latex Family Planning Promotion Trust (HLFPPT)",
+   "location": "Delhi",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-09T05:04:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-x-ray-operator-hindustan-latex-family-planning-promotion-trust-hlfppt-bareilly-new-delhi-aligarh-0-to-3-years-090926000545"
+  },
+  {
+   "source_job_id": "080926016504",
+   "title": "Evaluation Engineer",
+   "company": "Cars24",
+   "location": "(outside the city)",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-8 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-08T13:07:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-evaluation-engineer-cars24-gurugram-0-to-8-years-080926016504"
+  },
+  {
+   "source_job_id": "080926016451",
+   "title": "Evaluation Engineer",
+   "company": "Cars24",
+   "location": "(outside the city)",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-8 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-08T13:06:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-evaluation-engineer-cars24-faridabad-0-to-8-years-080926016451"
+  },
+  {
+   "source_job_id": "070926019929",
+   "title": "Machine Operator | ITI Fitter | Diploma Mechanical- Faridabad sec 58 |",
+   "company": "Kive Consultancy",
+   "location": "(outside the city)",
+   "salary_text": "1-3 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T16:28:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machine-operator-iti-fitter-diploma-mechanical-faridabad-sec-58-kive-consultancy-faridabad-gurugram-0-to-4-years-070926019929"
+  },
+  {
+   "source_job_id": "070926016444",
+   "title": "Walk-in || Technical Support Executive - ITI/ Diploma/ Fitter",
+   "company": "H R Creations",
+   "location": "(outside the city)",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T16:07:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-support-executive-iti-diploma-fitter-h-r-creations-faridabad-0-to-2-years-070926016444"
+  },
+  {
+   "source_job_id": "040926009638",
+   "title": "Cnc Bending Operator",
+   "company": "Sr Jobs Solutions",
+   "location": "(outside the city)",
+   "salary_text": "1.5-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-04T10:17:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-bending-operator-sr-jobs-solutions-ghaziabad-0-to-3-years-040926009638"
+  },
+  {
+   "source_job_id": "220926504684",
+   "title": "Plumber",
+   "company": "The Kisan Sahkari Chini Mills Ltd. Gajraula-hasanpur Amroha",
+   "location": "(outside the city)",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T18:31:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-plumber-the-kisan-sahkari-chini-mills-ltd-gajraula-hasanpur-amroha-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-4-years-220926504684"
+  },
+  {
+   "source_job_id": "220926504669",
+   "title": "Machinist",
+   "company": "The Kisan Sahkari Chini Mills Ltd. Gajraula-hasanpur Amroha",
+   "location": "(outside the city)",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T18:31:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machinist-the-kisan-sahkari-chini-mills-ltd-gajraula-hasanpur-amroha-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-4-years-220926504669"
+  },
+  {
+   "source_job_id": "220926504455",
+   "title": "Turner",
+   "company": "The Kisan Sahkari Chini Mills Ltd. Gajraula-hasanpur Amroha",
+   "location": "(outside the city)",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T18:23:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-turner-the-kisan-sahkari-chini-mills-ltd-gajraula-hasanpur-amroha-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-4-years-220926504455"
+  }
+ ]
+}

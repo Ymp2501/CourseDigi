@@ -1,0 +1,297 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "o3hGYUcIEdMCoooqt",
+ "fetched_at": "2026-10-02T15:38:00.486Z",
+ "city": "bengaluru",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Bengaluru",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 27,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0037,
+ "items": [
+  {
+   "source_job_id": "3e15f616d759aee2",
+   "title": "Back Office Executive",
+   "location": "Bengaluru",
+   "salary_text": "₹19,000 - ₹42,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-02T08:00:07.880Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3e15f616d759aee2"
+  },
+  {
+   "source_job_id": "82c40cafbd503531",
+   "title": "Back office",
+   "location": "Bengaluru",
+   "salary_text": "₹19,000 - ₹42,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-02T07:54:42.510Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=82c40cafbd503531"
+  },
+  {
+   "source_job_id": "4758579d79331a77",
+   "title": "Back Office Customer Expert I| International",
+   "company": "TP",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4758579d79331a77"
+  },
+  {
+   "source_job_id": "836772077bff800f",
+   "title": "Back office Executive",
+   "company": "SGL LABS PVT LTD",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹19,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T11:02:00.069Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=836772077bff800f"
+  },
+  {
+   "source_job_id": "40b550983d64bfd1",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "DreamSoft IT Solutions Pvt. Ltd",
+   "location": "Bengaluru",
+   "salary_text": "₹11,683 - ₹33,954 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-10-01T04:59:48.555Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=40b550983d64bfd1"
+  },
+  {
+   "source_job_id": "5faf58087241780c",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Easy Solution Infosystems (P) Ltd.",
+   "location": "Bengaluru",
+   "salary_text": "₹11,723 - ₹33,979 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-09-30T04:59:41.703Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5faf58087241780c"
+  },
+  {
+   "source_job_id": "7ea808d4f2fbacfd",
+   "title": "Data Entry Operator (DEO)",
+   "company": "GetonCRM Solutions LLP",
+   "location": "Bengaluru",
+   "salary_text": "₹18,710 - ₹35,156 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time, Contractual / Temporary, Freelance",
+   "posted_at": "2026-09-30T04:48:13.975Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7ea808d4f2fbacfd"
+  },
+  {
+   "source_job_id": "5bd48919c1cf0f78",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Easy Solution Infosystems (P) Ltd.",
+   "location": "Bengaluru",
+   "salary_text": "₹16,000 - ₹33,000 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-09-29T05:02:50.954Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5bd48919c1cf0f78"
+  },
+  {
+   "source_job_id": "2484c79b890b1335",
+   "title": "Back office executive (Automobile)",
+   "company": "Amisol Global",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T08:33:43.560Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2484c79b890b1335"
+  },
+  {
+   "source_job_id": "485c4af5b86fcf56",
+   "title": "Back Office Sales Executive",
+   "company": "Ekana Integrated Solutions",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T06:11:39.574Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=485c4af5b86fcf56"
+  },
+  {
+   "source_job_id": "f4798b0f6bfcbedd",
+   "title": "Data Entry Operator/Computer Operator",
+   "location": "Bengaluru",
+   "salary_text": "₹11,000 - ₹14,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-28T04:34:08.727Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f4798b0f6bfcbedd"
+  },
+  {
+   "source_job_id": "f3dc180911c614a7",
+   "title": "Data Entry Operator (DEO)",
+   "company": "DreamSoft IT Solutions Pvt. Ltd",
+   "location": "Bengaluru",
+   "salary_text": "₹11,705 - ₹33,981 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-09-26T05:44:41.794Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f3dc180911c614a7"
+  },
+  {
+   "source_job_id": "1c7a16a560afd704",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Sujan Industries",
+   "location": "Bengaluru",
+   "salary_text": "₹17,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T04:25:26.546Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1c7a16a560afd704"
+  },
+  {
+   "source_job_id": "f4357f1df3ef2466",
+   "title": "Back Office (BO) & Collateral Specialist",
+   "company": "Lister Digital",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f4357f1df3ef2466"
+  },
+  {
+   "source_job_id": "6310ae1fe593ff43",
+   "title": "Back Office Executive",
+   "company": "V.S.T.Motors PVT LTD",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T07:02:21.977Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6310ae1fe593ff43"
+  },
+  {
+   "source_job_id": "e85c9e282638bda3",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Grazitti Interactive",
+   "location": "Bengaluru",
+   "salary_text": "₹15,047 - ₹38,947 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-25T04:58:33.018Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e85c9e282638bda3"
+  },
+  {
+   "source_job_id": "6ff872f46766c542",
+   "title": "Back Office Executive",
+   "company": "Sagacious Infosystems Pvt Ltd",
+   "location": "Bengaluru",
+   "salary_text": "₹10,734 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T12:30:24.301Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6ff872f46766c542"
+  },
+  {
+   "source_job_id": "159ee7cae072dc84",
+   "title": "Freshers _ B Com Graduates _ Back Office_ Working from Office",
+   "company": "Medi Assist Insurance TPA Private Limited",
+   "location": "Bengaluru",
+   "salary_text": "₹14,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-23T12:15:30.821Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=159ee7cae072dc84"
+  },
+  {
+   "source_job_id": "0eae9ecdea9e0a12",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Easy Solution Infosystems (P) Ltd.",
+   "location": "Bengaluru",
+   "salary_text": "₹11,723 - ₹33,979 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-09-23T04:56:31.086Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0eae9ecdea9e0a12"
+  },
+  {
+   "source_job_id": "fc2230e56aa6e599",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "DreamSoft IT Solutions Pvt. Ltd",
+   "location": "Bengaluru",
+   "salary_text": "₹11,683 - ₹33,954 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-09-23T04:51:10.214Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fc2230e56aa6e599"
+  },
+  {
+   "source_job_id": "d9e9103d2a78e22f",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "GetonCRM Solutions LLP",
+   "location": "Bengaluru",
+   "salary_text": "₹15,061 - ₹38,943 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-23T04:46:39.017Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d9e9103d2a78e22f"
+  },
+  {
+   "source_job_id": "d4a047e78332238f",
+   "title": "Store Keeper",
+   "company": "Vinsura Ventures Private Limited",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T13:19:40.717Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d4a047e78332238f"
+  },
+  {
+   "source_job_id": "782ddbe52b94f3d5",
+   "title": "Store Keeper",
+   "company": "Vinsura Ventures Private Limited",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T11:54:50.636Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=782ddbe52b94f3d5"
+  },
+  {
+   "source_job_id": "4ee4e156220a8ef2",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Grazitti Interactive",
+   "location": "Bengaluru",
+   "salary_text": "₹18,894 - ₹38,914 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-22T04:55:12.306Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4ee4e156220a8ef2"
+  },
+  {
+   "source_job_id": "6870868448265f6d",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "MVJ College of Engineering",
+   "location": "Bengaluru",
+   "salary_text": "₹16,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T04:33:52.659Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6870868448265f6d"
+  },
+  {
+   "source_job_id": "a87c1a045bdc399b",
+   "title": "Back Office Executive (Night Shift)- Kadubeesanahalli, Bangalore",
+   "company": "ANOLYTICS",
+   "location": "Bengaluru",
+   "salary_text": "₹22,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:39:17.085Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a87c1a045bdc399b"
+  },
+  {
+   "source_job_id": "44fd085ca5905b2e",
+   "title": "Data Entry Operator",
+   "company": "Shree anjani courier services pvt LTD",
+   "location": "Bengaluru",
+   "salary_text": "₹5,000 - ₹15,000 a month",
+   "employment_type": "Part-time",
+   "posted_at": "2026-09-19T13:38:58.579Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=44fd085ca5905b2e"
+  }
+ ]
+}

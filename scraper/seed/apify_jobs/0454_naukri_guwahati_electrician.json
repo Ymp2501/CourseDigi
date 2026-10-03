@@ -1,0 +1,296 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "VLrYMmwyKjYuqNE34",
+ "fetched_at": "2026-10-02T15:43:09.872Z",
+ "city": "guwahati",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Guwahati",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "021026013158",
+   "title": "Walk-in || Hr Executive And Recruiter",
+   "company": "Paramtech Cad Services",
+   "location": "(outside the city)",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T18:39:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-executive-and-recruiter-paramtech-cad-services-pune-0-to-3-years-021026013158"
+  },
+  {
+   "source_job_id": "280324010531",
+   "title": "Electrician And Technician",
+   "company": "Prashanti Medical Services And Research Foundation",
+   "location": "(outside the city)",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T16:16:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-and-technician-prashanti-medical-services-and-research-foundation-ahmedabad-0-to-4-years-280324010531"
+  },
+  {
+   "source_job_id": "021026011131",
+   "title": "Walk-in || Production Trainee Tata Group Of Company",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:24:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-tata-group-of-company-talentcorp-solutions-pune-aurangabad-jamui-bhojpur-0-to-2-years-021026011131"
+  },
+  {
+   "source_job_id": "021026011112",
+   "title": "Walk-in || Production Trainee Tata Group Of Company",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:21:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-tata-group-of-company-talentcorp-solutions-pune-muzaffarpur-buxar-madhubani-0-to-2-years-021026011112"
+  },
+  {
+   "source_job_id": "021026011074",
+   "title": "Walk-in || Production Trainee Tata Group Of Company",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:16:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-tata-group-of-company-talentcorp-solutions-pune-darbhanga-saran-amravati-0-to-2-years-021026011074"
+  },
+  {
+   "source_job_id": "021026011026",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:09:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-sitapur-kannauj-hardoi-0-to-3-years-021026011026"
+  },
+  {
+   "source_job_id": "021026011014",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:06:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-katni-bhojpur-gopalganj-0-to-3-years-021026011014"
+  },
+  {
+   "source_job_id": "021026010997",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:04:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-bhopal-indore-jabalpur-0-to-3-years-021026010997"
+  },
+  {
+   "source_job_id": "021026010653",
+   "title": "Diploma Engineer",
+   "company": "Aventar Placements",
+   "location": "(outside the city)",
+   "salary_text": "2.16-2.64 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T13:14:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-diploma-engineer-aventar-placements-chennai-0-to-5-years-021026010653"
+  },
+  {
+   "source_job_id": "021026010566",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T13:03:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-patna-gaya-saran-0-to-3-years-021026010566"
+  },
+  {
+   "source_job_id": "021026010490",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:54:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-sangli-satara-solapur-0-to-3-years-021026010490"
+  },
+  {
+   "source_job_id": "021026010484",
+   "title": "Electrician",
+   "company": "Clean Dexter",
+   "location": "(outside the city)",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:53:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-clean-dexter-udaipur-0-to-5-years-021026010484"
+  },
+  {
+   "source_job_id": "021026010151",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:15:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-washim-jalna-akola-0-to-3-years-021026010151"
+  },
+  {
+   "source_job_id": "021026009696",
+   "title": "Electrical Engineer",
+   "company": "Lawrence Consultany",
+   "location": "(outside the city)",
+   "salary_text": "1.8-6 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T11:27:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-lawrence-consultany-chennai-0-to-3-years-021026009696"
+  },
+  {
+   "source_job_id": "011026036180",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:34:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-bhandara-pune-ahmednagar-0-to-3-years-011026036180"
+  },
+  {
+   "source_job_id": "011026036049",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-washim-akola-amravati-0-to-3-years-011026036049"
+  },
+  {
+   "source_job_id": "011026035772",
+   "title": "Diploma Electrical Jobs in Dubai Airport",
+   "company": "Talentio Technologies",
+   "location": "(outside the city)",
+   "salary_text": "5.5-6.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:30:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-diploma-electrical-jobs-in-dubai-airport-talentio-technologies-dubai-kerala-tamilnadu-0-to-5-years-011026035772"
+  },
+  {
+   "source_job_id": "011026021999",
+   "title": "Field Service Engineer",
+   "company": "BT Print",
+   "location": "(outside the city)",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T15:09:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-service-engineer-bt-print-kolkata-0-to-1-years-011026021999"
+  },
+  {
+   "source_job_id": "011026019254",
+   "title": "field service engineer",
+   "company": "BT Print",
+   "location": "(outside the city)",
+   "salary_text": "15,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T13:45:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-service-engineer-bt-print-kolkata-0-to-1-years-011026019254"
+  },
+  {
+   "source_job_id": "011026012500",
+   "title": "Shop Floor and Machine Operators",
+   "company": "Chemicals And Ferro Alloys",
+   "location": "(outside the city)",
+   "salary_text": "13,500",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T10:46:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-shop-floor-and-machine-operators-chemicals-and-ferro-alloys-dharwad-0-to-1-years-011026012500"
+  },
+  {
+   "source_job_id": "261125023932",
+   "title": "Electrician",
+   "company": "Kopran",
+   "location": "(outside the city)",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T10:16:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-kopran-khopoli-0-to-5-years-261125023932"
+  },
+  {
+   "source_job_id": "011026011185",
+   "title": "Mst Electrician",
+   "company": "EFS Facilities Services",
+   "location": "(outside the city)",
+   "salary_text": "2-2.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T09:59:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mst-electrician-efs-facilities-services-sanjay-nagar-main-rd-0-to-2-years-011026011185"
+  },
+  {
+   "source_job_id": "300926036040",
+   "title": "Sales Manager - Rooftop Solar",
+   "company": "Pragati Energy",
+   "location": "(outside the city)",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T21:09:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-manager-rooftop-solar-pragati-energy-satna-0-to-5-years-300926036040"
+  },
+  {
+   "source_job_id": "300926035940",
+   "title": "Walk In Interview For emitec technologies India Pvt. Ltd.",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "1.5-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T20:54:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-walk-in-interview-for-emitec-technologies-india-pvt-ltd-talentcorp-solutions-pune-pune-nanded-ahmednagar-0-to-5-years-300926035940"
+  },
+  {
+   "source_job_id": "300926035769",
+   "title": "Walk-in || Production Jobs in Pune Freshers Hiring at Emitec technologies",
+   "company": "Talentcorp Solutions Pune",
+   "location": "(outside the city)",
+   "salary_text": "2.25-3.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T20:32:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-jobs-in-pune-freshers-hiring-at-emitec-technologies-talentcorp-solutions-pune-nashik-pune-ahmedabad-0-to-1-years-300926035769"
+  }
+ ]
+}

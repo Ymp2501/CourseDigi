@@ -1,0 +1,102 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "iEsV9hcfqmUqibmwv",
+ "fetched_at": "2026-10-02T15:39:31.505Z",
+ "city": "indore",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Indore",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0038,
+ "items": [
+  {
+   "source_job_id": "021026012320",
+   "title": "Accounts Executive / Accounts Assistant",
+   "company": "Malwa Infracon",
+   "location": "Indore",
+   "salary_text": "1.44-3 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T17:02:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-executive-accounts-assistant-malwa-infracon-indore-0-to-6-years-021026012320"
+  },
+  {
+   "source_job_id": "300926036669",
+   "title": "Accountant",
+   "company": "Investsmart Stock Brokers",
+   "location": "Indore",
+   "salary_text": "1.2-2.4 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T22:54:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-investsmart-stock-brokers-indore-0-to-6-years-300926036669"
+  },
+  {
+   "source_job_id": "270926003145",
+   "title": "Solar Sales Executive",
+   "company": "Tronexa Technologies",
+   "location": "Indore",
+   "salary_text": "1-4 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-27T20:35:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-sales-executive-tronexa-technologies-indore-0-to-6-years-270926003145"
+  },
+  {
+   "source_job_id": "230926934086",
+   "title": "D. Pharm Fresher - Pharmacist",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Indore",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:34:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-d-pharm-fresher-pharmacist-hindco-recruitment-consultants-indore-0-to-2-years-230926934086"
+  },
+  {
+   "source_job_id": "230926013621",
+   "title": "Accounts Associate",
+   "company": "Samkhya Corporate Services",
+   "location": "Indore",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T12:05:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-associate-samkhya-corporate-services-private-limited-indore-0-to-5-years-230926013621"
+  },
+  {
+   "source_job_id": "030225006234",
+   "title": "Account Officers",
+   "company": "DMart",
+   "location": "Indore",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-14T11:42:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-officers-dmart-indore-ujjain-khargone-0-to-0-years-030225006234"
+  },
+  {
+   "source_job_id": "110926024618",
+   "title": "Accountant",
+   "company": "Happybiz",
+   "location": "Indore",
+   "salary_text": "1.75-2.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-11T22:02:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-happybiz-indore-0-to-3-years-110926024618"
+  }
+ ]
+}

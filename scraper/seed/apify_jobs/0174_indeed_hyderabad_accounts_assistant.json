@@ -1,0 +1,102 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "21JyoRphQtoZjzV04",
+ "fetched_at": "2026-10-02T15:40:23.950Z",
+ "city": "hyderabad",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Hyderabad",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 8,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0018,
+ "items": [
+  {
+   "source_job_id": "80100d45c5ddba93",
+   "title": "Cashier",
+   "company": "food square",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T12:40:50.557Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=80100d45c5ddba93"
+  },
+  {
+   "source_job_id": "387c77fea10db64f",
+   "title": "Account Assistant",
+   "company": "Accor",
+   "location": "Hyderabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T10:42:26.894Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=387c77fea10db64f"
+  },
+  {
+   "source_job_id": "2e28cc96120a750c",
+   "title": "Cashier",
+   "company": "Gavins",
+   "location": "Hyderabad",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T12:31:34.191Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2e28cc96120a750c"
+  },
+  {
+   "source_job_id": "28b1d43bd7320832",
+   "title": "Accounts Assistant",
+   "company": "AV Designers & Interiors",
+   "location": "Hyderabad",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T12:22:18.745Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=28b1d43bd7320832"
+  },
+  {
+   "source_job_id": "e08b2f0e2532dd6d",
+   "title": "Pharmacy Assistant",
+   "location": "Hyderabad",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Part-time, Full-time",
+   "posted_at": "2026-09-24T06:09:46.474Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e08b2f0e2532dd6d"
+  },
+  {
+   "source_job_id": "a62a2cc2fb54c961",
+   "title": "Accounts Assistant",
+   "company": "Machint Solutions Pvt Ltd",
+   "location": "Hyderabad",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Part-time, Full-time, Contractual / Temporary",
+   "posted_at": "2026-09-22T12:26:59.630Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a62a2cc2fb54c961"
+  },
+  {
+   "source_job_id": "d6a5e1cb9b8d7ad2",
+   "title": "Account Assistant",
+   "company": "DELHI PUBLIC SCHOOL, KOLLUR",
+   "location": "Hyderabad",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T04:41:34.830Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d6a5e1cb9b8d7ad2"
+  },
+  {
+   "source_job_id": "7cc27d2233b22eba",
+   "title": "Pharmacy Assistant",
+   "location": "Hyderabad",
+   "salary_text": "₹8,000 - ₹15,000 a month",
+   "employment_type": "Part-time, Full-time",
+   "posted_at": "2026-09-20T06:44:22.024Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7cc27d2233b22eba"
+  }
+ ]
+}

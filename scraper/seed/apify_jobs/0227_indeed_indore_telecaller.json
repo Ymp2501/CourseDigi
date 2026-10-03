@@ -1,0 +1,162 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "tG8aAvIoXGcxseeMb",
+ "fetched_at": "2026-10-02T15:38:38.866Z",
+ "city": "indore",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Indore",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 14,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0024,
+ "items": [
+  {
+   "source_job_id": "5319620693a7828a",
+   "title": "Real Estate Sales Executive / Telecaller",
+   "company": "Brillsense Pvt Ltd",
+   "location": "MP (outside the city)",
+   "salary_text": "₹8,216 - ₹15,165 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T05:55:23.223Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5319620693a7828a"
+  },
+  {
+   "source_job_id": "108201b22b4e0d21",
+   "title": "Field Sales Executive",
+   "location": "Indore",
+   "salary_text": "₹15,000 - ₹24,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T03:09:02.836Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=108201b22b4e0d21"
+  },
+  {
+   "source_job_id": "12ea7f2546ff32ab",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Indore",
+   "salary_text": "₹25,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T12:51:14.462Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=12ea7f2546ff32ab"
+  },
+  {
+   "source_job_id": "5cba0f7970aa5e6e",
+   "title": "Telecaller – Fresher",
+   "company": "Technotoil",
+   "location": "Indore",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T09:53:00.711Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5cba0f7970aa5e6e"
+  },
+  {
+   "source_job_id": "7b4c7c7fb2938f51",
+   "title": "Senior Telecaller",
+   "company": "Choice Equity Broking Pvt. Ltd",
+   "location": "Indore",
+   "salary_text": "₹9,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T05:41:38.724Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7b4c7c7fb2938f51"
+  },
+  {
+   "source_job_id": "ce38df7180704488",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Indore",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T08:55:09.456Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ce38df7180704488"
+  },
+  {
+   "source_job_id": "46f99f4203300db4",
+   "title": "Telecaller Sales Executive",
+   "company": "visko.group",
+   "location": "Indore",
+   "salary_text": "₹15,000 - ₹23,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T05:34:45.170Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=46f99f4203300db4"
+  },
+  {
+   "source_job_id": "c5626ec1827bb0bc",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "MP (outside the city)",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T05:09:51.317Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c5626ec1827bb0bc"
+  },
+  {
+   "source_job_id": "22872ea0a709d688",
+   "title": "Field sales executive",
+   "company": "SMART WORK MART",
+   "location": "Indore",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T17:21:00.229Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=22872ea0a709d688"
+  },
+  {
+   "source_job_id": "5d67e20785f32677",
+   "title": "Field Sales Executive – Adhesives",
+   "company": "R.K Traders",
+   "location": "Indore",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T10:37:52.751Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5d67e20785f32677"
+  },
+  {
+   "source_job_id": "000266a8867ce549",
+   "title": "Telecaller",
+   "company": "Visko Groups",
+   "location": "Indore",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T16:58:31.948Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=000266a8867ce549"
+  },
+  {
+   "source_job_id": "51413ee592f103a3",
+   "title": "Field Sales Executive – Pharma B2B | Indore",
+   "company": "ListApp Technologies",
+   "location": "Indore",
+   "salary_text": "₹8,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T14:15:45.093Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=51413ee592f103a3"
+  },
+  {
+   "source_job_id": "d8a48884b001647d",
+   "title": "Field Sales Executive",
+   "company": "Visko Groups",
+   "location": "Indore",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T17:14:24.874Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d8a48884b001647d"
+  },
+  {
+   "source_job_id": "145ecfd078085b3b",
+   "title": "Field Sales Executive",
+   "company": "Bharat Foods, Kandla",
+   "location": "Indore",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-21T08:47:43.509Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=145ecfd078085b3b"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "mMS8CVOaeceolYQI1",
+ "fetched_at": "2026-10-02T15:35:08.450Z",
+ "city": "delhi",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Delhi",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 16,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0026,
+ "items": [
+  {
+   "source_job_id": "684c08a543362ca8",
+   "title": "Cashier",
+   "company": "EMPEDGES",
+   "location": "DL (outside the city)",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-01T07:17:08.499Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=684c08a543362ca8"
+  },
+  {
+   "source_job_id": "ab8a57e16b57b9ec",
+   "title": "Accounts Assistant",
+   "company": "Jupitor Glass Works",
+   "location": "Delhi",
+   "salary_text": "₹8,280 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T11:03:57.060Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ab8a57e16b57b9ec"
+  },
+  {
+   "source_job_id": "f5cfce6a64e8dc6d",
+   "title": "Accounts Assistant",
+   "company": "Skillbee India private limited",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T13:10:55.591Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f5cfce6a64e8dc6d"
+  },
+  {
+   "source_job_id": "abac404e34d11e54",
+   "title": "Cashier/Sales Assistant",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T07:26:08.410Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=abac404e34d11e54"
+  },
+  {
+   "source_job_id": "4c66b52ca6620d8a",
+   "title": "Account Assistant",
+   "company": "Parking Hawker",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T10:25:08.182Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4c66b52ca6620d8a"
+  },
+  {
+   "source_job_id": "335ba62cc493eaf4",
+   "title": "Cashier",
+   "company": "sharman jain sweets",
+   "location": "Delhi",
+   "salary_text": "₹16,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T06:13:47.355Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=335ba62cc493eaf4"
+  },
+  {
+   "source_job_id": "0906c3730a68f1e1",
+   "title": "Accounts Assistant",
+   "location": "Delhi",
+   "salary_text": "₹14,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T06:05:01.265Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0906c3730a68f1e1"
+  },
+  {
+   "source_job_id": "e759b366ccd428c3",
+   "title": "Accounts Assistant",
+   "company": "UKS Global Logistics Pvt. Ltd.",
+   "location": "Delhi",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:13:01.896Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e759b366ccd428c3"
+  },
+  {
+   "source_job_id": "8b1bd039896c53e1",
+   "title": "Audit & Accounts Assistant",
+   "company": "KDMG & Associates",
+   "location": "Delhi",
+   "employment_type": "Permanent, Full-time, Internship",
+   "posted_at": "2026-09-22T19:02:42.696Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8b1bd039896c53e1"
+  },
+  {
+   "source_job_id": "c8207c6a11b709ac",
+   "title": "Accounts Assistant",
+   "company": "Samraj Polytex Limited",
+   "location": "Delhi",
+   "salary_text": "₹14,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T09:01:39.551Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c8207c6a11b709ac"
+  },
+  {
+   "source_job_id": "d87ace91485dd300",
+   "title": "Cashier cum Accountant",
+   "company": "Triumph Auto Parts Distributors Pvt Ltd",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T09:59:19.266Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d87ace91485dd300"
+  },
+  {
+   "source_job_id": "5cef6531f66867a7",
+   "title": "Accounts Assistant",
+   "company": "Affection Infradevelopers Pvt Ltd",
+   "location": "Delhi",
+   "salary_text": "₹40,000 - ₹60,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:13:17.134Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5cef6531f66867a7"
+  },
+  {
+   "source_job_id": "0c6fb5b6868dfa13",
+   "title": "Account Assistant / Executive",
+   "company": "Halwasiya Development Pvt. Ltd.",
+   "location": "Delhi",
+   "salary_text": "₹35,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T03:45:42.511Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0c6fb5b6868dfa13"
+  },
+  {
+   "source_job_id": "33d99e45e13b6242",
+   "title": "Accounts Assistant",
+   "location": "Delhi",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time, Internship",
+   "posted_at": "2026-09-19T09:55:40.162Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=33d99e45e13b6242"
+  },
+  {
+   "source_job_id": "bf0401fbc025611f",
+   "title": "Audit & Account Assistant",
+   "company": "VINAY PANDEY AND CO.",
+   "location": "Delhi",
+   "salary_text": "₹5,000 - ₹12,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time, Internship",
+   "posted_at": "2026-09-19T09:27:19.675Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bf0401fbc025611f"
+  },
+  {
+   "source_job_id": "6a60e5212f24309c",
+   "title": "Accounts Assistant",
+   "company": "CE Comfort Engineer PVT LTD",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-19T04:59:06.993Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6a60e5212f24309c"
+  }
+ ]
+}

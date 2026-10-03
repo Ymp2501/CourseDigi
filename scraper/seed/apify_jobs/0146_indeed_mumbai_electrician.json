@@ -1,0 +1,248 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "EzKLHDgIkzTanWa8c",
+ "fetched_at": "2026-10-02T15:35:58.214Z",
+ "city": "mumbai",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Mumbai",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 23,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0033,
+ "items": [
+  {
+   "source_job_id": "70f7cc3874fd5c42",
+   "title": "Solar technician and Field Coordinator",
+   "company": "AARUSHEE SOLAR ENERGY LLP",
+   "location": "Mumbai",
+   "salary_text": "₹8,800 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T06:29:18.151Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=70f7cc3874fd5c42"
+  },
+  {
+   "source_job_id": "9de2df853338c27c",
+   "title": "Electrician",
+   "company": "Stamp IT Robotai & Solutions Pvt. Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹200,000 - ₹300,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T06:49:05.527Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9de2df853338c27c"
+  },
+  {
+   "source_job_id": "eee18170691df1fa",
+   "title": "MST (Electrician)",
+   "company": "officebing",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T07:41:31.117Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eee18170691df1fa"
+  },
+  {
+   "source_job_id": "3c0168c0b0032cbc",
+   "title": "Electrician (Night Shift)",
+   "company": "Narsee Monjee Institute of Management Studies",
+   "location": "Mumbai",
+   "posted_at": "2026-09-29T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3c0168c0b0032cbc"
+  },
+  {
+   "source_job_id": "b90ad9e94eec119d",
+   "title": "Electrician (Night Shift)",
+   "company": "SHRI VILE PARLE KELAVANI MANDAL",
+   "location": "Mumbai",
+   "posted_at": "2026-09-29T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b90ad9e94eec119d"
+  },
+  {
+   "source_job_id": "75d4f14a538dbd77",
+   "title": "Electrician",
+   "company": "OMG Auto Mould Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T03:56:13.210Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=75d4f14a538dbd77"
+  },
+  {
+   "source_job_id": "953e1c68c3b90419",
+   "title": "Electrician",
+   "company": "shree engineering co",
+   "location": "Mumbai",
+   "salary_text": "₹17,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T16:21:46.396Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=953e1c68c3b90419"
+  },
+  {
+   "source_job_id": "473a0d27ac07bfc3",
+   "title": "Opening for Electrician In Hotel Industry",
+   "company": "Hotel Mumbai House",
+   "location": "Mumbai",
+   "salary_text": "₹15,072 - ₹22,431 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T08:54:04.378Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=473a0d27ac07bfc3"
+  },
+  {
+   "source_job_id": "f0ec563e681fed22",
+   "title": "Electrician",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T05:49:35.241Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f0ec563e681fed22"
+  },
+  {
+   "source_job_id": "da37d07abe3e8346",
+   "title": "Electrician",
+   "company": "Zenith Industrial Rubber Products",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-28T05:40:52.240Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=da37d07abe3e8346"
+  },
+  {
+   "source_job_id": "26b69d1189c641a2",
+   "title": "Electrician",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Internship",
+   "posted_at": "2026-09-28T05:08:16.152Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=26b69d1189c641a2"
+  },
+  {
+   "source_job_id": "b1c310f7d9e14752",
+   "title": "Electrician",
+   "company": "Savannah Serenity Pvt.Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T08:51:52.150Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b1c310f7d9e14752"
+  },
+  {
+   "source_job_id": "f862b60ba48798f2",
+   "title": "Electrician",
+   "company": "MAX SPARE Limited",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T07:51:50.290Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f862b60ba48798f2"
+  },
+  {
+   "source_job_id": "d137f78e63cefc9a",
+   "title": "EV-Technician",
+   "company": "CareVance Global LLP",
+   "location": "Mumbai",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T10:31:06.254Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d137f78e63cefc9a"
+  },
+  {
+   "source_job_id": "04b43caec364bfc7",
+   "title": "iti electrician",
+   "location": "MH (outside the city)",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T04:47:11.008Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=04b43caec364bfc7"
+  },
+  {
+   "source_job_id": "bdf69520541ac2a8",
+   "title": "School Electrician",
+   "company": "New Horizon Group Of School",
+   "location": "MH (outside the city)",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T11:58:20.822Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bdf69520541ac2a8"
+  },
+  {
+   "source_job_id": "3fa6b802aa53216f",
+   "title": "ITI electrician - Fresher",
+   "company": "Inter Gold India Private Limited",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹14,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T07:20:04.250Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3fa6b802aa53216f"
+  },
+  {
+   "source_job_id": "828a949eaea67448",
+   "title": "iti electrician",
+   "company": "Absolute Motion Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹18,000 - ₹23,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-23T06:40:56.920Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=828a949eaea67448"
+  },
+  {
+   "source_job_id": "528bd6a545344921",
+   "title": "Maintenance Electrician, Dronagiri Uran",
+   "location": "Mumbai",
+   "salary_text": "₹16,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T06:33:04.148Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=528bd6a545344921"
+  },
+  {
+   "source_job_id": "eeb81930ff53f8f5",
+   "title": "Electrician",
+   "company": "SPC Machines",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T06:56:22.679Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eeb81930ff53f8f5"
+  },
+  {
+   "source_job_id": "112b011f50684db9",
+   "title": "Site Electrician",
+   "company": "Sheth Creators Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹400,000 - ₹500,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T08:48:14.713Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=112b011f50684db9"
+  },
+  {
+   "source_job_id": "fd34e3029f772b4b",
+   "title": "Electrician - Yogi Executive",
+   "company": "Yogi Hotels Pvt Ltd",
+   "location": "MH (outside the city)",
+   "salary_text": "₹8,695 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T07:42:07.729Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fd34e3029f772b4b"
+  },
+  {
+   "source_job_id": "a6ddceb4e1dc3376",
+   "title": "Electrician",
+   "company": "International Industrial Springs",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a6ddceb4e1dc3376"
+  }
+ ]
+}

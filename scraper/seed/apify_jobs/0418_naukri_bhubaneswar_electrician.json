@@ -1,0 +1,47 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "3ytUqWrifA8Xll4i5",
+ "fetched_at": "2026-10-02T15:37:55.099Z",
+ "city": "bhubaneswar",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Bhubaneswar",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0018,
+ "items": [
+  {
+   "source_job_id": "230926932541",
+   "title": "Trainee Engineer - Electrical - Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Bhubaneswar",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:18:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trainee-engineer-electrical-fresher-hindco-recruitment-consultants-bhubaneswar-0-to-1-years-230926932541"
+  },
+  {
+   "source_job_id": "090526002600",
+   "title": "ATO-Electrician",
+   "company": "C.V. Raman Global University ( A Unit Of Society Raman Education)",
+   "location": "Bhubaneswar",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T12:32:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ato-electrician-c-v-raman-global-university-a-unit-of-society-raman-education-bhubaneswar-0-to-3-years-090526002600"
+  }
+ ]
+}

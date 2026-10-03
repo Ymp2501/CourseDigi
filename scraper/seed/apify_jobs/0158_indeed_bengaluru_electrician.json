@@ -1,0 +1,191 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "fU7UAROAVSZafxlP1",
+ "fetched_at": "2026-10-02T15:37:55.337Z",
+ "city": "bengaluru",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Bengaluru",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 17,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0027,
+ "items": [
+  {
+   "source_job_id": "327eb7a79346ef1a",
+   "title": "Electrician-Immediate joiner",
+   "company": "Machine House Technologies",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T09:08:07.087Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=327eb7a79346ef1a"
+  },
+  {
+   "source_job_id": "8ca46f3f6d6aa6fa",
+   "title": "Maintenance (Electrician & Plumbing)",
+   "company": "BLR BREWING CO.",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T08:42:39.428Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8ca46f3f6d6aa6fa"
+  },
+  {
+   "source_job_id": "ae6d287257bf8e7d",
+   "title": "Technician / Electrician",
+   "company": "Actis Technologies",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T12:08:32.158Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ae6d287257bf8e7d"
+  },
+  {
+   "source_job_id": "5ad965b175424060",
+   "title": "Electrician",
+   "company": "KANVA SRI SAI HOSPITAL",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T11:48:37.938Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5ad965b175424060"
+  },
+  {
+   "source_job_id": "fe4ad8c33b5e2117",
+   "title": "Solar technician",
+   "company": "SUN INDUSTRIAL AUTOMATION AND SOLUTIONS",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T11:59:42.746Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fe4ad8c33b5e2117"
+  },
+  {
+   "source_job_id": "0604db049732f418",
+   "title": "Car Electrician",
+   "company": "Bosch Car Service - EZYMan Business Services LLP",
+   "location": "Bengaluru",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T06:42:06.171Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0604db049732f418"
+  },
+  {
+   "source_job_id": "d8623cfec7f9cbe0",
+   "title": "Electrician",
+   "company": "KM ASSOCIATES",
+   "location": "Bengaluru",
+   "employment_type": "Permanent, Full-time, Contractual / Temporary",
+   "posted_at": "2026-09-29T04:39:45.755Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d8623cfec7f9cbe0"
+  },
+  {
+   "source_job_id": "55c32d784b60f8d1",
+   "title": "Electrician and plumber",
+   "company": "House Construct",
+   "location": "Bengaluru",
+   "salary_text": "₹40,000 - ₹70,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T12:19:07.021Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=55c32d784b60f8d1"
+  },
+  {
+   "source_job_id": "5021af627c4dcaa9",
+   "title": "Electrician & Freezer Technician",
+   "company": "Ceekay Group Pvt Ltd",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T08:05:24.246Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5021af627c4dcaa9"
+  },
+  {
+   "source_job_id": "b2fdd82b4e9e4d20",
+   "title": "Electrician",
+   "company": "Adarsh Group",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T10:38:38.050Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b2fdd82b4e9e4d20"
+  },
+  {
+   "source_job_id": "26b388c97afcd4bc",
+   "title": "Electrician",
+   "company": "Adarsh Group",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T10:37:11.620Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=26b388c97afcd4bc"
+  },
+  {
+   "source_job_id": "2c830b626ae202b8",
+   "title": "Electrician",
+   "company": "Naaya studio",
+   "location": "Bengaluru",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T06:37:58.525Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2c830b626ae202b8"
+  },
+  {
+   "source_job_id": "6d1cdc32a49c89bf",
+   "title": "Industrial Electrician",
+   "company": "Transline Conveyors Private Limited",
+   "location": "Bengaluru",
+   "salary_text": "₹275,000 - ₹300,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T06:14:54.610Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6d1cdc32a49c89bf"
+  },
+  {
+   "source_job_id": "1fc7f3748ffa58a3",
+   "title": "Electrician",
+   "company": "svenska hotels",
+   "location": "Bengaluru",
+   "salary_text": "₹16,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T05:24:36.211Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1fc7f3748ffa58a3"
+  },
+  {
+   "source_job_id": "0104422c5022ee8c",
+   "title": "Electrician",
+   "company": "Kaveri Plasto Containers Pvt. Ltd.",
+   "location": "Bengaluru",
+   "salary_text": "₹22,000 - ₹24,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T10:10:15.993Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0104422c5022ee8c"
+  },
+  {
+   "source_job_id": "2a7b2fd398e5fa41",
+   "title": "Electrician",
+   "company": "Bharathy hospital",
+   "location": "Bengaluru",
+   "salary_text": "₹8,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:42:50.658Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2a7b2fd398e5fa41"
+  },
+  {
+   "source_job_id": "be45c40a4c29bff1",
+   "title": "Electrician",
+   "company": "VAKIL HOUSING DEVELOPMENT CORP PVT LTD",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T08:10:16.076Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=be45c40a4c29bff1"
+  }
+ ]
+}

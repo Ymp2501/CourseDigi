@@ -1,0 +1,37 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "9y5CPKgIdrl8BAysa",
+ "fetched_at": "2026-10-02T15:41:28.999Z",
+ "city": "ranchi",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Ranchi",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "090926023617",
+   "title": "Requirement electrical supervisor",
+   "company": "An MNC company of meters",
+   "location": "Ranchi",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-09T15:19:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-requirement-electrical-supervisor-an-mnc-company-of-meters-jamshedpur-ranchi-0-to-2-years-090926023617"
+  }
+ ]
+}

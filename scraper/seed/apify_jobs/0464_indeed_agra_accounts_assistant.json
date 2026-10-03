@@ -1,0 +1,44 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "tZ3blpGlIkniqdKsi",
+ "fetched_at": "2026-10-02T15:44:39.944Z",
+ "city": "agra",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Agra",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "6822db83ba5aee69",
+   "title": "Cashier",
+   "company": "Online Dimple Collection",
+   "location": "Agra",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T12:02:51.623Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6822db83ba5aee69"
+  },
+  {
+   "source_job_id": "0cd8c427b7703b0f",
+   "title": "Cashier/ billing executive",
+   "company": "A Womans Place",
+   "location": "Agra",
+   "salary_text": "₹12,999 - ₹19,999 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T14:51:15.140Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0cd8c427b7703b0f"
+  }
+ ]
+}

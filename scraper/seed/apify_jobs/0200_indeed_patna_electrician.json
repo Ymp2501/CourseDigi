@@ -1,0 +1,45 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "QhdDIk8nwcXw0b2Xd",
+ "fetched_at": "2026-10-02T15:34:22.107Z",
+ "city": "patna",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Patna",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "6060e64c58e178a4",
+   "title": "EV-Technician",
+   "company": "CareVance Global LLP",
+   "location": "Patna",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T09:01:50.108Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6060e64c58e178a4"
+  },
+  {
+   "source_job_id": "83ee8f4adbc3fc20",
+   "title": "iti electrician",
+   "company": "Engineer & engineers Private Limited",
+   "location": "Patna",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T02:32:57.053Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=83ee8f4adbc3fc20"
+  }
+ ]
+}

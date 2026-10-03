@@ -1,0 +1,37 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "qrY9qqm76LrpESGIf",
+ "fetched_at": "2026-10-02T15:45:40.387Z",
+ "city": "agra",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Agra",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "220926021110",
+   "title": "Assistant Accountant",
+   "company": "Favourite Fruit Preservation Private Limited",
+   "location": "Agra",
+   "salary_text": "1.25-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T14:44:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-assistant-accountant-favourite-fruit-preservation-private-limited-agra-0-to-1-years-220926021110"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "JKKTneRyYg8UdynLt",
+ "fetched_at": "2026-10-02T15:40:23.512Z",
+ "city": "varanasi",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Varanasi",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 3,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0022,
+ "items": [
+  {
+   "source_job_id": "011026915919",
+   "title": "Accountant",
+   "company": "Abhi Resource Management",
+   "location": "Varanasi",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T12:19:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-abhi-resource-management-varanasi-0-to-7-years-011026915919"
+  },
+  {
+   "source_job_id": "170926033674",
+   "title": "Pharmacist",
+   "company": "Shobhit Mediworld Llp",
+   "location": "Varanasi",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T18:20:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-shobhit-mediworld-llp-varanasi-0-to-3-years-170926033674"
+  },
+  {
+   "source_job_id": "080926502231",
+   "title": "Service Staff Cashier",
+   "company": "Gravity Infra Promoters",
+   "location": "Varanasi",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-08T14:03:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-staff-cashier-gravity-infra-promoters-private-limited-varanasi-0-to-3-years-080926502231"
+  }
+ ]
+}

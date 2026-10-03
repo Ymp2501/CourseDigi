@@ -394,6 +394,9 @@ Added 2026-09-29/30 for the 10 new cities (owner decision 2026-09-29, see "Legal
 costs are in `seed/apify_jobs/MANIFEST.md`; the format and importer are described in README.md ("Apify job seed").
 Agra was added on 2026-10-01 with the same method (Indeed + Naukri, 12 runs, about $0.03; files 0122–0133).
 An ad listed in several cities is counted once, so a few multi-city Naukri ads moved from Varanasi / Kolkata to Agra.
+A deeper collection for all cities except Jaipur and Lucknow followed on 2026-10-02/03 (Indeed up to 100 per query group,
+Naukri 50 for Delhi, Mumbai, Bengaluru, Hyderabad, Patna, Bhopal, Indore and Kanpur, 25 elsewhere; 228 runs, about $1.27;
+files 0134–0517). 22 items whose employer was a private person's name were removed after a hand review.
 
 ## Method
 

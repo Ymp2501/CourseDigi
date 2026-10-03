@@ -1,0 +1,270 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "DJHmHtiXJ3khcxrGj",
+ "fetched_at": "2026-10-02T15:35:04.999Z",
+ "city": "delhi",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Delhi",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0035,
+ "items": [
+  {
+   "source_job_id": "615c4f266589daf3",
+   "title": "Data Entry Operator (DEO)",
+   "company": "chawla jewellers pvt ltd",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T13:57:16.030Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=615c4f266589daf3"
+  },
+  {
+   "source_job_id": "7bc27ade302c75b6",
+   "title": "Store Keeper",
+   "company": "Feastary Hospitality LLP",
+   "location": "Delhi",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-01T12:12:08.362Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7bc27ade302c75b6"
+  },
+  {
+   "source_job_id": "563de5234670fb5e",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Bizfoc Business Solution Pvt Ltd",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-01T11:17:53.501Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=563de5234670fb5e"
+  },
+  {
+   "source_job_id": "3e034220fa84bce1",
+   "title": "Data Entry Operator (DEO)",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-01T11:15:44.540Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3e034220fa84bce1"
+  },
+  {
+   "source_job_id": "e789009d59404b02",
+   "title": "Accountant & Data Entry Operator",
+   "company": "PGM & Associates",
+   "location": "Delhi",
+   "salary_text": "₹6,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T08:25:37.464Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e789009d59404b02"
+  },
+  {
+   "source_job_id": "e0a6aee7373e44a0",
+   "title": "Accountant, Data Entry Operator",
+   "company": "PGM & Associates",
+   "location": "Delhi",
+   "salary_text": "₹6,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T08:24:48.183Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e0a6aee7373e44a0"
+  },
+  {
+   "source_job_id": "d6c782fae53d681e",
+   "title": "E-commerce Data Entry Operator / Listing Executive",
+   "company": "Florence Footwear And Components",
+   "location": "Delhi",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-30T12:11:55.571Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d6c782fae53d681e"
+  },
+  {
+   "source_job_id": "9063453bd6470824",
+   "title": "Store Keeper",
+   "company": "casaro creamery",
+   "location": "Delhi",
+   "salary_text": "₹19,000 - ₹21,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T10:42:35.024Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9063453bd6470824"
+  },
+  {
+   "source_job_id": "6eb986375131112d",
+   "title": "Back Office Operation Executive",
+   "company": "Sales Team Leader",
+   "location": "Delhi",
+   "salary_text": "₹12,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T10:10:39.681Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6eb986375131112d"
+  },
+  {
+   "source_job_id": "32a255db204ad49f",
+   "title": "Back Office Operation Executive",
+   "company": "Cruzen Digital",
+   "location": "Delhi",
+   "salary_text": "₹12,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T10:08:56.603Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=32a255db204ad49f"
+  },
+  {
+   "source_job_id": "81dcc634b991e289",
+   "title": "Back Office Executive",
+   "company": "Cruzen india Pvt Ltd",
+   "location": "Delhi",
+   "salary_text": "₹12,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T10:06:19.369Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=81dcc634b991e289"
+  },
+  {
+   "source_job_id": "21ac7ab85112d1f5",
+   "title": "MUTUAL FUND BACK OFFICE EXECUTIVE",
+   "location": "DL (outside the city)",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T07:22:13.861Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=21ac7ab85112d1f5"
+  },
+  {
+   "source_job_id": "e3f9840ca2260604",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "kprm",
+   "location": "Delhi",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T12:13:12.418Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e3f9840ca2260604"
+  },
+  {
+   "source_job_id": "b5f97d95141de116",
+   "title": "Store Keeper / Store Manager",
+   "company": "YAVI COSMETICS PRIVATE LIMITED",
+   "location": "Delhi",
+   "salary_text": "₹9,273 - ₹29,131 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T09:38:19.376Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b5f97d95141de116"
+  },
+  {
+   "source_job_id": "173a596fb2b98315",
+   "title": "Back Office Executive",
+   "company": "Astute Insurance surveyor & loss assessors pvt ltd",
+   "location": "DL (outside the city)",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-26T07:04:37.130Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=173a596fb2b98315"
+  },
+  {
+   "source_job_id": "c61066696317f287",
+   "title": "Store Keeper",
+   "company": "MODINDIA Infratech Solutions & Technics",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T04:57:18.754Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c61066696317f287"
+  },
+  {
+   "source_job_id": "6cddca831425a00b",
+   "title": "Back Office Executive",
+   "location": "Delhi",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T12:07:53.234Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6cddca831425a00b"
+  },
+  {
+   "source_job_id": "bec6e8727725f7f0",
+   "title": "Back Office Executive",
+   "company": "CAPITAL SPINDLES INDIA PVT LTD.",
+   "location": "DL (outside the city)",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T05:05:14.006Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bec6e8727725f7f0"
+  },
+  {
+   "source_job_id": "485592c9b6c1b6b2",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Good Luck Financial Inclusion Pvt Ltd",
+   "location": "Delhi",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T11:37:20.374Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=485592c9b6c1b6b2"
+  },
+  {
+   "source_job_id": "705a9d157f9f5cb5",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "CBSL Group",
+   "location": "Delhi",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T10:17:36.589Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=705a9d157f9f5cb5"
+  },
+  {
+   "source_job_id": "7ad0c9e3f81bec71",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Energos",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T09:05:47.495Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7ad0c9e3f81bec71"
+  },
+  {
+   "source_job_id": "3fd082c31f0aa455",
+   "title": "Data Entry Operator (DEO)",
+   "company": "CBSL Group",
+   "location": "DL (outside the city)",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:37:07.739Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3fd082c31f0aa455"
+  },
+  {
+   "source_job_id": "e104fa6af7cd39f1",
+   "title": "Back office executive",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹17,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T12:22:58.595Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e104fa6af7cd39f1"
+  },
+  {
+   "source_job_id": "2250b0bb11395b32",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Franchise AVS",
+   "location": "Delhi",
+   "salary_text": "₹5,000 - ₹7,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T07:10:07.809Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2250b0bb11395b32"
+  },
+  {
+   "source_job_id": "bb77d93e9a33b2cd",
+   "title": "Back Office Assistant",
+   "company": "Prism Biomed Pvt Ltd",
+   "location": "Delhi",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-18T16:46:19.284Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bb77d93e9a33b2cd"
+  }
+ ]
+}

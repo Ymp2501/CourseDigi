@@ -1,0 +1,955 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "CPEjo1Gun8R45a4Wj",
+ "fetched_at": "2026-10-02T15:36:02.128Z",
+ "city": "mumbai",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Mumbai",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 94,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0104,
+ "items": [
+  {
+   "source_job_id": "32224601f3380bc8",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Uber Inc",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T13:32:14.170Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=32224601f3380bc8"
+  },
+  {
+   "source_job_id": "502383e988b33abe",
+   "title": "Back Office Executive",
+   "company": "Dcodetec IT Pvt Ltd",
+   "location": "MH (outside the city)",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-02T10:14:11.320Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=502383e988b33abe"
+  },
+  {
+   "source_job_id": "7c621c1c617454d9",
+   "title": "Back Office Executive – Excel & Dispatch",
+   "company": "RK Pharma",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T10:11:31.639Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7c621c1c617454d9"
+  },
+  {
+   "source_job_id": "380e48bbd4da42b3",
+   "title": "Back Office Job",
+   "company": "Admin Executive",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹32,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T07:03:30.387Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=380e48bbd4da42b3"
+  },
+  {
+   "source_job_id": "03c4f92f98370bb5",
+   "title": "Back Office Executive",
+   "company": "MAN INVESTMENT SERVICES PRIVATE LIMITED",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T06:56:04.026Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=03c4f92f98370bb5"
+  },
+  {
+   "source_job_id": "c95bc4c1ca034b50",
+   "title": "Back Office Customer Expert I| Domestic",
+   "company": "TP",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c95bc4c1ca034b50"
+  },
+  {
+   "source_job_id": "038e74d1a242d0ca",
+   "title": "Back Office Customer Expert I| International",
+   "company": "TP",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=038e74d1a242d0ca"
+  },
+  {
+   "source_job_id": "9d4bb85fab97eb0a",
+   "title": "Back Office Customer Expert I| Domestic_Ghansoli",
+   "company": "TP",
+   "location": "MH (outside the city)",
+   "posted_at": "2026-10-01T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9d4bb85fab97eb0a"
+  },
+  {
+   "source_job_id": "bfdb7afbe3251dda",
+   "title": "Back Office - Listed Derivatives, Clearing, Reconciliations - APAC/EMEA",
+   "company": "FIS",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bfdb7afbe3251dda"
+  },
+  {
+   "source_job_id": "c1125c7eab57b135",
+   "title": "Back Office Assistant",
+   "company": "Gandhi automation pvt ltd",
+   "location": "Mumbai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-01T11:19:36.431Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c1125c7eab57b135"
+  },
+  {
+   "source_job_id": "852020b39450a2da",
+   "title": "Tally Data Entry Operator",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹17,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T10:16:26.311Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=852020b39450a2da"
+  },
+  {
+   "source_job_id": "1f14e90dff2f2079",
+   "title": "Back Office Executive",
+   "company": "One Step Away llp",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T09:39:38.797Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1f14e90dff2f2079"
+  },
+  {
+   "source_job_id": "03ce1c7582eaec02",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Trupti Treats",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T07:10:10.811Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=03ce1c7582eaec02"
+  },
+  {
+   "source_job_id": "80622a241865d449",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Cirkit Electro Components Pvt. Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹14,000 - ₹16,500 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T07:01:18.206Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=80622a241865d449"
+  },
+  {
+   "source_job_id": "d3277dfa29534cf9",
+   "title": "Back Office / Front Office",
+   "company": "ACE HIRING INDIA",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T06:50:52.552Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d3277dfa29534cf9"
+  },
+  {
+   "source_job_id": "b6981ee774eb4753",
+   "title": "BACK OFFICE (B.PHARMA & D.PHARMA)",
+   "company": "Careclub pharmaceuticals LLP",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T10:49:56.360Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b6981ee774eb4753"
+  },
+  {
+   "source_job_id": "0bf6528128f71002",
+   "title": "Back Office Executive",
+   "company": "Girik shipping Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T10:26:08.616Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0bf6528128f71002"
+  },
+  {
+   "source_job_id": "5cb7b7013da4996c",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Sanket Transport LLP",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T10:04:56.165Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5cb7b7013da4996c"
+  },
+  {
+   "source_job_id": "1ffee6b060da45ec",
+   "title": "Store Keeper",
+   "company": "MR Square Infra",
+   "location": "Mumbai",
+   "salary_text": "₹150,000 - ₹300,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T09:16:22.079Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1ffee6b060da45ec"
+  },
+  {
+   "source_job_id": "0bfa18fcf15a7308",
+   "title": "Back Office Executive",
+   "company": "Girik shipping Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T07:57:04.547Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0bfa18fcf15a7308"
+  },
+  {
+   "source_job_id": "ea0caeaa0829a54c",
+   "title": "Customer Service Representative - Back Office",
+   "company": "City Lift India Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T05:05:48.048Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ea0caeaa0829a54c"
+  },
+  {
+   "source_job_id": "a80b1e7194c6c844",
+   "title": "Back Office Executive",
+   "company": "RI Workflow LLP",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T03:47:21.300Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a80b1e7194c6c844"
+  },
+  {
+   "source_job_id": "238d8a66a6ef8c00",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Cygnuss Agro",
+   "location": "Mumbai",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T12:57:55.488Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=238d8a66a6ef8c00"
+  },
+  {
+   "source_job_id": "598907126f9635ee",
+   "title": "Data Entry Operator (DEO)",
+   "company": "PRC Transline",
+   "location": "Mumbai",
+   "salary_text": "₹20,058 - ₹22,243 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T12:19:26.346Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=598907126f9635ee"
+  },
+  {
+   "source_job_id": "174b7fde52da3d7d",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Panch Industries",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹22,523 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T12:16:47.609Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=174b7fde52da3d7d"
+  },
+  {
+   "source_job_id": "fdbbfde2a2c65c3b",
+   "title": "BACK OFFICE (B.PHARMA & D.PHARMA)",
+   "company": "Careclub pharmaceuticals LLP",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T11:47:35.148Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fdbbfde2a2c65c3b"
+  },
+  {
+   "source_job_id": "4e6f810abbef107f",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Datamark BPO Services Ltd",
+   "location": "MH (outside the city)",
+   "salary_text": "₹14,000 - ₹16,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-29T11:34:06.816Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4e6f810abbef107f"
+  },
+  {
+   "source_job_id": "9bafd528c966f446",
+   "title": "Rotational shift Only ( Data Entry Operator) excel knowledge important",
+   "company": "Prompt Personnel Private Limited",
+   "location": "Mumbai",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-29T11:24:39.149Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9bafd528c966f446"
+  },
+  {
+   "source_job_id": "e287e6d377244a3a",
+   "title": "Data Entry Operator (SAMPLE ENTRY)",
+   "company": "Geo Chem Laboratories Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹14,700 - ₹15,540 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T10:24:50.851Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e287e6d377244a3a"
+  },
+  {
+   "source_job_id": "77d503b2ed5f8005",
+   "title": "Back Office Assistant",
+   "location": "Mumbai",
+   "salary_text": "₹8,086 - ₹10,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T10:16:21.777Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=77d503b2ed5f8005"
+  },
+  {
+   "source_job_id": "eb49dfa2f992444a",
+   "title": "Back Office Assistant",
+   "location": "Mumbai",
+   "salary_text": "₹8,086 - ₹10,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T09:55:09.389Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eb49dfa2f992444a"
+  },
+  {
+   "source_job_id": "528acc74ea8fe0a1",
+   "title": "Back Office Assistant",
+   "company": "Vertex Engineers & Associates",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T09:18:50.679Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=528acc74ea8fe0a1"
+  },
+  {
+   "source_job_id": "6247ba77454b9258",
+   "title": "Back Office Executive",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-29T08:34:40.543Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6247ba77454b9258"
+  },
+  {
+   "source_job_id": "c23a93e9d43901ef",
+   "title": "Back Office Executive – Logistics & Admin MULUND MUMBAI",
+   "company": "Creative Computers",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹26,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T07:59:21.899Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c23a93e9d43901ef"
+  },
+  {
+   "source_job_id": "0e11d0134d7b332c",
+   "title": "Back Office Executive- Palghar",
+   "company": "Netway Home Products",
+   "location": "MH (outside the city)",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T07:22:25.284Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0e11d0134d7b332c"
+  },
+  {
+   "source_job_id": "2fe7c0661a875515",
+   "title": "Data Entry Operator",
+   "company": "DATAMARK BPO SERVICE",
+   "location": "MH (outside the city)",
+   "salary_text": "₹13,800 - ₹16,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-29T05:26:15.276Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2fe7c0661a875515"
+  },
+  {
+   "source_job_id": "4fe7d384a59b9291",
+   "title": "Data Entry Operator",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T04:52:20.936Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4fe7d384a59b9291"
+  },
+  {
+   "source_job_id": "b6c876139ddbfe2d",
+   "title": "Senior Back Office Executive",
+   "location": "Mumbai",
+   "salary_text": "₹35,000 - ₹70,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T09:41:49.557Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b6c876139ddbfe2d"
+  },
+  {
+   "source_job_id": "7b7635edf67f0b9c",
+   "title": "Back Office Executive , Billing & Marketing",
+   "company": "Unique Healthcare & Medical Services Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T08:14:15.878Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7b7635edf67f0b9c"
+  },
+  {
+   "source_job_id": "c5dbba93fa8c18f3",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Jay Precision Products India Private Limited",
+   "location": "Mumbai",
+   "salary_text": "₹14,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T06:04:49.113Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c5dbba93fa8c18f3"
+  },
+  {
+   "source_job_id": "e1fda0fc5dccb346",
+   "title": "Data Entry Operator (DEO)",
+   "company": "KC Jewellery Mfg LLP",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹16,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-28T05:37:05.866Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e1fda0fc5dccb346"
+  },
+  {
+   "source_job_id": "62cea6fc88c38282",
+   "title": "Back Office Assistant",
+   "company": "GM solutions",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T15:14:05.014Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=62cea6fc88c38282"
+  },
+  {
+   "source_job_id": "802dad9dbea3989d",
+   "title": "Sales Assistant/back office",
+   "company": "Mangalam Traders",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T10:19:18.105Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=802dad9dbea3989d"
+  },
+  {
+   "source_job_id": "2dbb5bd3cf635967",
+   "title": "Store Keeper",
+   "company": "AP Jobs India",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T08:30:15.218Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2dbb5bd3cf635967"
+  },
+  {
+   "source_job_id": "2b28881036eba64c",
+   "title": "Back Office Assistant",
+   "location": "MH (outside the city)",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T05:37:42.538Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2b28881036eba64c"
+  },
+  {
+   "source_job_id": "1ac8e4e3c2d7e350",
+   "title": "Project Operations Coordinator – Back Office",
+   "company": "Meta Branding",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-25T05:35:25.762Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1ac8e4e3c2d7e350"
+  },
+  {
+   "source_job_id": "8c30485b86bf6b32",
+   "title": "MIS Executive/back office",
+   "company": "MAX SPARE Limited",
+   "location": "MH (outside the city)",
+   "salary_text": "₹18,000 - ₹21,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T04:24:33.570Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8c30485b86bf6b32"
+  },
+  {
+   "source_job_id": "7fbfa72f6cca1f5d",
+   "title": "Back Office Executive",
+   "company": "Earthmint",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T18:11:33.159Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7fbfa72f6cca1f5d"
+  },
+  {
+   "source_job_id": "287b1987f50c069c",
+   "title": "Back Office Executive",
+   "company": "Seawind Solution",
+   "location": "Mumbai",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher",
+   "posted_at": "2026-09-24T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=287b1987f50c069c"
+  },
+  {
+   "source_job_id": "084fbe80cc7d9e75",
+   "title": "Back Office- Operations Executive",
+   "company": "MAS Marine Services (I) Pvt. Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T13:40:18.610Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=084fbe80cc7d9e75"
+  },
+  {
+   "source_job_id": "a739765bf4a84ad9",
+   "title": "Data Entry Operator",
+   "company": "MAERSK",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a739765bf4a84ad9"
+  },
+  {
+   "source_job_id": "2eb8544c1d79afeb",
+   "title": "Data Entry Operator/Computer Operator",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time, Internship",
+   "posted_at": "2026-09-24T11:33:30.221Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2eb8544c1d79afeb"
+  },
+  {
+   "source_job_id": "45845a95a2eed761",
+   "title": "Store Keeper",
+   "company": "Jaydeep Group.",
+   "location": "Mumbai",
+   "salary_text": "₹35,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T10:27:21.247Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=45845a95a2eed761"
+  },
+  {
+   "source_job_id": "b8c8913d2990e0c6",
+   "title": "Back Office Executive",
+   "company": "Infobahn Technical solutions india pvt.limited",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T10:01:48.394Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b8c8913d2990e0c6"
+  },
+  {
+   "source_job_id": "f6ebb843002628d9",
+   "title": "Accountant & Data Entry Operator",
+   "company": "Karmshil Enterprise",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T09:26:58.021Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f6ebb843002628d9"
+  },
+  {
+   "source_job_id": "a318f5c64c162b03",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Luxary Cinema",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T08:44:57.955Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a318f5c64c162b03"
+  },
+  {
+   "source_job_id": "c41cd3112ca584b4",
+   "title": "Back Office Executive",
+   "company": "Trustwell Management Services Private Limited",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T06:52:04.012Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c41cd3112ca584b4"
+  },
+  {
+   "source_job_id": "3b268d3301700555",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Alisped",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Contractual / Temporary, Internship",
+   "posted_at": "2026-09-24T04:54:14.799Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3b268d3301700555"
+  },
+  {
+   "source_job_id": "626596c23f2d9ad3",
+   "title": "Back Office Assistant",
+   "company": "Roswalt Realty",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T11:32:10.203Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=626596c23f2d9ad3"
+  },
+  {
+   "source_job_id": "61de18de7cf75757",
+   "title": "Back Office Executive",
+   "location": "Mumbai",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-23T11:09:06.294Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=61de18de7cf75757"
+  },
+  {
+   "source_job_id": "b463b28a9649455e",
+   "title": "Admin Executive / Data Entry / Back Office",
+   "company": "Eminence Analytical Pvt. Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-23T07:42:24.117Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b463b28a9649455e"
+  },
+  {
+   "source_job_id": "a6c37405e672c7d0",
+   "title": "Data Entry Operator (Warehouse / Delivery Godown)",
+   "company": "Pappytect Solutions Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T06:58:29.002Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a6c37405e672c7d0"
+  },
+  {
+   "source_job_id": "7946bea798e455ed",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Pappytect Solutions Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T06:56:39.383Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7946bea798e455ed"
+  },
+  {
+   "source_job_id": "427dc770864f76b1",
+   "title": "Accountant & Data Entry Operator",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T18:05:07.256Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=427dc770864f76b1"
+  },
+  {
+   "source_job_id": "32778acf3ba00da6",
+   "title": "Back Office Executive",
+   "company": "Dcodetec IT Pvt Ltd",
+   "location": "MH (outside the city)",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-22T16:36:03.078Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=32778acf3ba00da6"
+  },
+  {
+   "source_job_id": "da916d7037ffef9e",
+   "title": "Back Office Operation Executive",
+   "company": "Nextgen Infratech Solutions LLP",
+   "location": "Mumbai",
+   "salary_text": "₹22,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T14:04:56.932Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=da916d7037ffef9e"
+  },
+  {
+   "source_job_id": "577c1bcb13344997",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "IG INTERNATIONAL PVT. LTD.",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T12:11:40.314Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=577c1bcb13344997"
+  },
+  {
+   "source_job_id": "4a01529cd15d21b9",
+   "title": "Data Entry Operator (DEO)",
+   "company": "ACS Hydraulics Private Limited",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher",
+   "posted_at": "2026-09-22T12:10:23.479Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4a01529cd15d21b9"
+  },
+  {
+   "source_job_id": "ef5d6cd7db8a30d2",
+   "title": "Back Office Executive",
+   "company": "Mantry HealthCare",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T11:24:10.127Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ef5d6cd7db8a30d2"
+  },
+  {
+   "source_job_id": "e6f205392dcdbae5",
+   "title": "Back Office Assistant",
+   "company": "ASIAD STEELS",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T10:55:00.228Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e6f205392dcdbae5"
+  },
+  {
+   "source_job_id": "b0ed307a102576ff",
+   "title": "Computer Operator/Data Entry Operator",
+   "location": "Mumbai",
+   "salary_text": "₹30,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T09:45:43.533Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b0ed307a102576ff"
+  },
+  {
+   "source_job_id": "7002d40703e19138",
+   "title": "Freshers - Back Office",
+   "company": "GM Infotech",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹16,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T09:35:15.232Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7002d40703e19138"
+  },
+  {
+   "source_job_id": "ba861bbcd684d71d",
+   "title": "Back Office Executive",
+   "company": "Jeevandeep Edumedia Pvt Ltd",
+   "location": "Mumbai",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-22T08:35:50.879Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ba861bbcd684d71d"
+  },
+  {
+   "source_job_id": "276e7f0de6a818a9",
+   "title": "Back Office Executive",
+   "company": "Stainox Alloys Pvt. Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T06:46:23.746Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=276e7f0de6a818a9"
+  },
+  {
+   "source_job_id": "8d2cc75f88947618",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Tiara Diamonds",
+   "location": "MH (outside the city)",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T06:14:44.755Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8d2cc75f88947618"
+  },
+  {
+   "source_job_id": "e6fd40c69826c477",
+   "title": "Back Office Coordinator",
+   "company": "VR Automation",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T05:23:32.249Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e6fd40c69826c477"
+  },
+  {
+   "source_job_id": "4d4ea7b7cce8e01c",
+   "title": "Back Office Executive",
+   "company": "T3Cogno Private Limited",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T15:46:38.771Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4d4ea7b7cce8e01c"
+  },
+  {
+   "source_job_id": "40b2d8ec24ff7fb2",
+   "title": "Data Entry Operator",
+   "company": "Kamats India",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T13:10:27.649Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=40b2d8ec24ff7fb2"
+  },
+  {
+   "source_job_id": "528011dcd44e4913",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Roswalt Buildcon Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T12:51:30.658Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=528011dcd44e4913"
+  },
+  {
+   "source_job_id": "d88f059dee414727",
+   "title": "Back Office Associate",
+   "company": "Sharp Skill Gurukul",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T10:12:39.361Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d88f059dee414727"
+  },
+  {
+   "source_job_id": "6fb97f721324d0b0",
+   "title": "BACK OFFICE",
+   "company": "Street Neon India Pvt. Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-21T09:20:38.260Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6fb97f721324d0b0"
+  },
+  {
+   "source_job_id": "3f3a1165afb6eacf",
+   "title": "Data Entry Operator",
+   "company": "DATAMARK BPO SERVICE",
+   "location": "Mumbai",
+   "salary_text": "₹13,800 - ₹16,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-21T07:37:33.222Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3f3a1165afb6eacf"
+  },
+  {
+   "source_job_id": "91b6d01687008a45",
+   "title": "Store Keeper",
+   "company": "STEELTECH ENGINEERING COMPANY",
+   "location": "Mumbai",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T06:51:28.225Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=91b6d01687008a45"
+  },
+  {
+   "source_job_id": "9c18698b9b7c00c1",
+   "title": "Data Entry Operator (DEO)",
+   "company": "TheKnowledgeHive",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T06:11:23.792Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9c18698b9b7c00c1"
+  },
+  {
+   "source_job_id": "55ced3d84a243551",
+   "title": "Data Processor [ Back office]",
+   "company": "Neural IT",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-21T03:34:20.253Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=55ced3d84a243551"
+  },
+  {
+   "source_job_id": "2b0942a0e7190dc6",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Harsha Enterprises",
+   "location": "Mumbai",
+   "salary_text": "₹8,500 - ₹10,500 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-20T05:22:53.100Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2b0942a0e7190dc6"
+  },
+  {
+   "source_job_id": "f1d5c9b9735fde06",
+   "title": "Back Office Data Entry Operator",
+   "company": "Medi check Health services Pvt. Ltd",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T11:38:27.173Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f1d5c9b9735fde06"
+  },
+  {
+   "source_job_id": "aaad17f496153536",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Kokan Kala Va Shikshan Vikas Sanstha",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T09:49:29.461Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=aaad17f496153536"
+  },
+  {
+   "source_job_id": "c4ffb61c5d6ddc0f",
+   "title": "Back Office Executive",
+   "company": "Valour Alloys Inc.",
+   "location": "Mumbai",
+   "salary_text": "₹10,730 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T09:24:35.078Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c4ffb61c5d6ddc0f"
+  },
+  {
+   "source_job_id": "f8a63e3411b73226",
+   "title": "Store Keeper",
+   "company": "vinjoh Healthcare Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T09:20:26.584Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f8a63e3411b73226"
+  },
+  {
+   "source_job_id": "021de7774f99cde7",
+   "title": "Back Office Executive",
+   "company": "UNIQUO",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-19T07:44:26.888Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=021de7774f99cde7"
+  },
+  {
+   "source_job_id": "ab5e0753ca766903",
+   "title": "Back Office Administration Executive - Platinum Hospitals Thane",
+   "company": "Platinum Hospitals Pvt Ltd.",
+   "location": "MH (outside the city)",
+   "salary_text": "₹25,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T07:20:01.681Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ab5e0753ca766903"
+  },
+  {
+   "source_job_id": "66088f9ba9f42e63",
+   "title": "Officer - Marketing Back Office / Order Processing",
+   "company": "Goldiam International Ltd",
+   "location": "Mumbai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T04:18:32.423Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=66088f9ba9f42e63"
+  },
+  {
+   "source_job_id": "db4d46aa8a85c6e6",
+   "title": "Data Entry Operator - SAP B1",
+   "company": "Raj Borax",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=db4d46aa8a85c6e6"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "vtlwh9nLamfII4I0E",
+ "fetched_at": "2026-10-02T15:43:54.952Z",
+ "city": "guwahati",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Guwahati",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 8,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0042,
+ "items": [
+  {
+   "source_job_id": "021026009974",
+   "title": "Sales Executive",
+   "company": "Veniu Solutions",
+   "location": "Guwahati",
+   "salary_text": "1.44-3.6 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T11:54:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-veniu-solutions-guwahati-0-to-1-years-021026009974"
+  },
+  {
+   "source_job_id": "190825024049",
+   "title": "Work From Home : Human Resource Associate : Females : Apply Now",
+   "company": "Outpace Consulting Services",
+   "location": "Guwahati",
+   "salary_text": "50,000-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T10:04:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-work-from-home-human-resource-associate-females-apply-now-outpace-consulting-services-guwahati-kochi-gwalior-0-to-2-years-190825024049"
+  },
+  {
+   "source_job_id": "170926018081",
+   "title": "Executive-Individual Giving & Fundraising -WWF India",
+   "company": "World Wide Fund",
+   "location": "Guwahati",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T12:30:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-executive-individual-giving-fundraising-wwf-india-world-wide-fund-guwahati-delhi-ncr-0-to-1-years-170926018081"
+  },
+  {
+   "source_job_id": "120926015281",
+   "title": "Product Photographer And Videographer",
+   "company": "Sankalp Saakaar Enterprises",
+   "location": "Guwahati",
+   "salary_text": "1.5-2.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-12T18:15:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-product-photographer-and-videographer-sankalp-saakaar-enterprises-guwahati-0-to-5-years-120926015281"
+  },
+  {
+   "source_job_id": "090926031071",
+   "title": "French Interpreters/Translators",
+   "company": "International Philanthropic Foundation",
+   "location": "Guwahati",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-09T17:41:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-french-interpreters-translators-international-philanthropic-foundation-guwahati-0-to-3-years-090926031071"
+  },
+  {
+   "source_job_id": "210926502322",
+   "title": "Intern - Monitor Evaluation & Learning",
+   "company": "The Hans Foundation (THF)",
+   "location": "Guwahati",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T15:51:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-intern-monitor-evaluation-learning-the-hans-foundation-guwahati-0-to-1-years-210926502322"
+  },
+  {
+   "source_job_id": "160926500045",
+   "title": "Pharmacist",
+   "company": "The Hans Foundation (THF)",
+   "location": "Guwahati",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T14:45:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-the-hans-foundation-guwahati-silchar-dibrugarh-tezpur-nagaon-0-to-3-years-160926500045"
+  },
+  {
+   "source_job_id": "070926502429",
+   "title": "Field Intern",
+   "company": "Stemz Healthcare",
+   "location": "Guwahati",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T14:32:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-intern-stemz-guwahati-0-to-2-years-070926502429"
+  }
+ ]
+}

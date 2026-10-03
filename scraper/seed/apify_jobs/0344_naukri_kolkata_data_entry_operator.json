@@ -1,0 +1,276 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "HOArDFlKgI1pWoayR",
+ "fetched_at": "2026-10-02T15:40:51.005Z",
+ "city": "kolkata",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Kolkata",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 2,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "021026013079",
+   "title": "Swiggy Process hiring Customer Service Executive(Voice/Chat Process)",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T18:27:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-swiggy-process-hiring-customer-service-executive-voice-chat-process-ayka-communication-kolkata-hyderabad-bengaluru-0-to-2-years-021026013079"
+  },
+  {
+   "source_job_id": "021026013057",
+   "title": "Swiggy Process hiring Customer Service Executive(Voice/Chat Process)",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T18:23:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-swiggy-process-hiring-customer-service-executive-voice-chat-process-ayka-communication-kolkata-hyderabad-bengaluru-0-to-5-years-021026013057"
+  },
+  {
+   "source_job_id": "021026012126",
+   "title": "Customer Support Representative",
+   "company": "Talent Acquaintance",
+   "location": "Kolkata",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T16:37:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-representative-talent-acquaintance-bhubaneswar-kolkata-tseminyu-0-to-5-years-021026012126"
+  },
+  {
+   "source_job_id": "021026011756",
+   "title": "Technical Support Analyst",
+   "company": "Talent Acquaintance",
+   "location": "Kolkata",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T15:53:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-support-analyst-talent-acquaintance-kolkata-bhopal-visakhapatnam-0-to-5-years-021026011756"
+  },
+  {
+   "source_job_id": "021026010290",
+   "title": "Chat Support Executive",
+   "company": "Talent Acquaintance",
+   "location": "Kolkata",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:31:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-support-executive-talent-acquaintance-bhubaneswar-kolkata-ahmedabad-0-to-5-years-021026010290"
+  },
+  {
+   "source_job_id": "011026038331",
+   "title": "Customer Retention Executive",
+   "company": "Talents Villa Staffing Solution",
+   "location": "Kolkata",
+   "salary_text": "2.5-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T19:37:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-retention-executive-talents-villa-staffing-solution-kolkata-0-to-3-years-011026038331"
+  },
+  {
+   "source_job_id": "011026031013",
+   "title": "Myntra Process hiring Customer Service Executive(Blended Process)",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:36:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-myntra-process-hiring-customer-service-executive-blended-process-ayka-communication-kolkata-hyderabad-bengaluru-0-to-2-years-011026031013"
+  },
+  {
+   "source_job_id": "011026030829",
+   "title": "Myntra Process hiring Customer Service Executive(Blended Process)",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:32:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-myntra-process-hiring-customer-service-executive-blended-process-ayka-communication-kolkata-hyderabad-bengaluru-0-to-5-years-011026030829"
+  },
+  {
+   "source_job_id": "300926033421",
+   "title": "Flipkart Process hiring Customer Service Executive(Blended Process)",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T18:17:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-flipkart-process-hiring-customer-service-executive-blended-process-ayka-communication-kolkata-hyderabad-bengaluru-0-to-2-years-300926033421"
+  },
+  {
+   "source_job_id": "300926033304",
+   "title": "Flipkart Process hiring Customer Service Executive(Blended Process)",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T18:14:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-flipkart-process-hiring-customer-service-executive-blended-process-ayka-communication-kolkata-hyderabad-bengaluru-0-to-5-years-300926033304"
+  },
+  {
+   "source_job_id": "300926032899",
+   "title": "Customer Service || Chat & Voice || Sal Upto 3.5LPA",
+   "company": "Humalife Healthcare",
+   "location": "Kolkata",
+   "salary_text": "1-5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T18:02:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-chat-voice-sal-upto-3-5lpa-humalife-healthcare-kolkata-0-to-4-years-300926032899"
+  },
+  {
+   "source_job_id": "300926030491",
+   "title": "Customer Care Executive",
+   "company": "Aneja's Training & Placement Services",
+   "location": "Kolkata",
+   "salary_text": "2.75-4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T17:00:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-aneja-s-training-placement-services-kolkata-chandigarh-0-to-2-years-300926030491"
+  },
+  {
+   "source_job_id": "300926929771",
+   "title": "Content Moderator| Backend Professional",
+   "company": "Daydream Recruiters",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:45:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-moderator-backend-professional-daydream-private-limited-kolkata-0-to-5-years-300926929771"
+  },
+  {
+   "source_job_id": "300926027699",
+   "title": "Tele Caller",
+   "company": "Suraksha Diagnostics",
+   "location": "Kolkata",
+   "salary_text": "1.25-2.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:12:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-caller-suraksha-diagnostics-kolkata-rajarhat-0-to-2-years-300926027699"
+  },
+  {
+   "source_job_id": "290926032205",
+   "title": "Data Entry Executive",
+   "company": "Crystree Solutions",
+   "location": "Kolkata",
+   "salary_text": "2-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Part Time, Permanent",
+   "posted_at": "2026-09-29T16:51:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-executive-campaignwala-kolkata-0-to-4-years-290926032205"
+  },
+  {
+   "source_job_id": "280926025857",
+   "title": "Customer Service || Chat & Voice || Sal Upto 3.5LPA",
+   "company": "Humalife Healthcare",
+   "location": "Kolkata",
+   "salary_text": "1.5-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T18:05:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-chat-voice-sal-upto-3-5lpa-humalife-healthcare-kolkata-0-to-3-years-280926025857"
+  },
+  {
+   "source_job_id": "260926008469",
+   "title": "Flipkart Process hiring Customer Service Executive.",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T18:38:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-flipkart-process-hiring-customer-service-executive-ayka-communication-kolkata-hyderabad-bengaluru-0-to-2-years-260926008469"
+  },
+  {
+   "source_job_id": "260926008413",
+   "title": "Flipkart Process hiring Customer Service Executive.",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T18:32:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-flipkart-process-hiring-customer-service-executive-ayka-communication-kolkata-hyderabad-bengaluru-0-to-5-years-260926008413"
+  },
+  {
+   "source_job_id": "190226028248",
+   "title": "Walk-in || Data Processing Associate",
+   "company": "Intelligent Image Management",
+   "location": "Kolkata",
+   "salary_text": "1-1.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Freelance/Homebased",
+   "posted_at": "2026-09-26T11:11:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-processing-associate-intelligent-image-management-kolkata-0-to-1-years-190226028248"
+  },
+  {
+   "source_job_id": "250926034274",
+   "title": "Amazon process hiring Customer Support Executive(Voice & Chat).",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T18:14:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-amazon-process-hiring-customer-support-executive-voice-chat-ayka-communication-kolkata-hyderabad-bengaluru-0-to-5-years-250926034274"
+  },
+  {
+   "source_job_id": "250926033376",
+   "title": "Amazon International process hiring Customer Support Executive.",
+   "company": "Ayka Communication",
+   "location": "Kolkata",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T18:07:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-amazon-international-process-hiring-customer-support-executive-ayka-communication-kolkata-hyderabad-bengaluru-0-to-2-years-250926033376"
+  },
+  {
+   "source_job_id": "190926012948",
+   "title": "Sales Back Office Intern",
+   "company": "Lux Industries",
+   "location": "Kolkata",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:14:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-back-office-intern-lux-industries-kolkata-0-to-1-years-190926012948"
+  },
+  {
+   "source_job_id": "240926936941",
+   "title": "Back Office Executive | Leading Digital Marketing Co.",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Kolkata",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:55:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-leading-digital-marketing-co-hindco-recruitment-consultants-kolkata-0-to-3-years-240926936941"
+  }
+ ]
+}

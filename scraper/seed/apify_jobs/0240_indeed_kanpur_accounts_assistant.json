@@ -1,0 +1,63 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "mJNyBJxWFMGfePBQh",
+ "fetched_at": "2026-10-02T15:40:16.266Z",
+ "city": "kanpur",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Kanpur",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "f1430143a97ca0e9",
+   "title": "Cashier",
+   "company": "Sarthak Enterprises",
+   "location": "UP (outside the city)",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T13:55:01.212Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f1430143a97ca0e9"
+  },
+  {
+   "source_job_id": "a34b5a3a3e3aeeac",
+   "title": "Billing Cashier",
+   "company": "Mankan",
+   "location": "UP (outside the city)",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T08:27:09.395Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a34b5a3a3e3aeeac"
+  },
+  {
+   "source_job_id": "b06513d5ce57a8d0",
+   "title": "Senior Cashier",
+   "company": "Arsha infra developers",
+   "location": "UP (outside the city)",
+   "posted_at": "2026-09-26T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b06513d5ce57a8d0"
+  },
+  {
+   "source_job_id": "5f9ff6789cae2a30",
+   "title": "Cashier",
+   "company": "Professional Scholl of Indian Banking",
+   "location": "UP (outside the city)",
+   "salary_text": "₹13,000 - ₹16,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T13:56:56.669Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5f9ff6789cae2a30"
+  }
+ ]
+}

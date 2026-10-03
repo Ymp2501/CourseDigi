@@ -1,0 +1,289 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "xqLHztpK2YymepagK",
+ "fetched_at": "2026-10-02T15:35:55.948Z",
+ "city": "nagpur",
+ "source": "naukri",
+ "query": "telecaller, field sales executive",
+ "location": "Nagpur",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "170926022916",
+   "title": "Relationship officer in Sales Nagpur location (Off-Role)",
+   "company": "Axis Bank",
+   "location": "Nagpur",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T00:30:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-relationship-officer-in-sales-nagpur-location-off-role-axis-bank-nagpur-0-to-5-years-170926022916"
+  },
+  {
+   "source_job_id": "011026035845",
+   "title": "Field Sales Officer",
+   "company": "Aludecor Lamination",
+   "location": "Nagpur",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:30:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-officer-aludecor-lamination-nagpur-0-to-5-years-011026035845"
+  },
+  {
+   "source_job_id": "011026035083",
+   "title": "Sales Executive",
+   "company": "Chemax Techno Services",
+   "location": "Nagpur",
+   "salary_text": "3.6-5.4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:22:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-chemax-techno-services-nagpur-0-to-5-years-011026035083"
+  },
+  {
+   "source_job_id": "011026017553",
+   "title": "Back Office TeleCaller",
+   "company": "M/S Tuv Austria (india)",
+   "location": "Nagpur",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T12:49:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-telecaller-m-s-tuv-austria-india-nagpur-0-to-2-years-011026017553"
+  },
+  {
+   "source_job_id": "300926032206",
+   "title": "Field Sales Executive",
+   "company": "Crystal Furnitech",
+   "location": "Nagpur",
+   "salary_text": "1.25-1.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T17:47:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-crystal-furnitech-nagpur-0-to-1-years-300926032206"
+  },
+  {
+   "source_job_id": "300926929746",
+   "title": "Customer Support | Freshers | Telecom process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Nagpur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:45:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-freshers-telecom-process-professional-daydream-nagpur-0-to-5-years-300926929746"
+  },
+  {
+   "source_job_id": "300926929044",
+   "title": "Freshers - Customer Support",
+   "company": "Daydream Recruiters",
+   "location": "Nagpur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:38:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-customer-support-daydream-private-limited-nagpur-0-to-5-years-300926929044"
+  },
+  {
+   "source_job_id": "300926928869",
+   "title": "Customer Support Voice Fresher",
+   "company": "Daydream Recruiters",
+   "location": "Nagpur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:36:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-voice-fresher-daydream-private-limited-nagpur-0-to-5-years-300926928869"
+  },
+  {
+   "source_job_id": "300926928599",
+   "title": "Voice process - Freshers",
+   "company": "Daydream Recruiters",
+   "location": "Nagpur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:33:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-voice-process-freshers-daydream-private-limited-nagpur-0-to-5-years-300926928599"
+  },
+  {
+   "source_job_id": "300926003018",
+   "title": "Sales Officer",
+   "company": "Sisco Research Laboratories (SRL)",
+   "location": "Nagpur",
+   "salary_text": "1.75-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T10:30:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-officer-sisco-research-laboratories-srl-nagpur-0-to-4-years-300926003018"
+  },
+  {
+   "source_job_id": "100826004854",
+   "title": "Customer Care Associate-Freshers",
+   "company": "Shoppers Stop",
+   "location": "Nagpur",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T13:19:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-associate-freshers-shoppers-stop-nagpur-0-to-1-years-100826004854"
+  },
+  {
+   "source_job_id": "260926007466",
+   "title": "Hiring!! Multinational Customer Support Executive - US @40k @Ahmedabad",
+   "company": "Gautam Consultancy",
+   "location": "Nagpur",
+   "salary_text": "1.5-4.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T17:09:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-multinational-customer-support-executive-us-40k-ahmedabad-gautam-consultancy-nagpur-ahmedabad-0-to-5-years-260926007466"
+  },
+  {
+   "source_job_id": "260926002619",
+   "title": "Sales Executive (Field sales)",
+   "company": "Rama Panels",
+   "location": "Nagpur",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T11:48:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-field-sales-rama-panels-nagpur-0-to-2-years-260926002619"
+  },
+  {
+   "source_job_id": "250926037972",
+   "title": "Work from Home",
+   "company": "Angel Consultants",
+   "location": "Nagpur",
+   "salary_text": "1-2.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T23:04:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-work-from-home-angel-consultants-nagpur-0-to-5-years-250926037972"
+  },
+  {
+   "source_job_id": "250926036946",
+   "title": "Field Sales Executive | Hdfc Bank Home Loan -On-Roll | Maharashtra",
+   "company": "Prior Hr Services Pune",
+   "location": "Nagpur",
+   "salary_text": "2.25-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T20:21:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-hdfc-bank-home-loan-on-roll-maharashtra-prior-hr-services-pune-kolhapur-nagpur-nashik-pune-akola-amravati-0-to-5-years-250926036946"
+  },
+  {
+   "source_job_id": "250926030000",
+   "title": "Field Sales Executive",
+   "company": "Solarsquare Energy",
+   "location": "Nagpur",
+   "salary_text": "4-6.5 Lacs",
+   "experience_text": "0-10 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T17:09:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-solarsquare-energy-kolhapur-nagpur-chhatrapati-sambhajinagar-0-to-10-years-250926030000"
+  },
+  {
+   "source_job_id": "250926006006",
+   "title": "Field Sales Executive",
+   "company": "IndiaMART",
+   "location": "Nagpur",
+   "salary_text": "4-5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T12:03:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-indiamart-nagpur-nashik-pune-0-to-3-years-250926006006"
+  },
+  {
+   "source_job_id": "240926037236",
+   "title": "Walk in Drive At Nagpur : Customer Support Executive - Upto 4.5LPA",
+   "company": "Arise Solutions",
+   "location": "Nagpur",
+   "salary_text": "2-4.75 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T17:57:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-walk-in-drive-at-nagpur-customer-support-executive-upto-4-5lpa-arise-solutions-nagpur-wardha-0-to-4-years-240926037236"
+  },
+  {
+   "source_job_id": "240926020141",
+   "title": "Hiring For Fresher - BPO - International Process @ Ahmedabad UPTO 40k",
+   "company": "Arise Solutions",
+   "location": "Nagpur",
+   "salary_text": "3.25-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T13:22:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-fresher-bpo-international-process-ahmedabad-upto-40k-arise-solutions-nagpur-0-to-5-years-240926020141"
+  },
+  {
+   "source_job_id": "230926043967",
+   "title": "AI-Focused Marketing & Business Development Intern / Fresher",
+   "company": "delaPlex",
+   "location": "Nagpur",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T22:05:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ai-focused-marketing-business-development-intern-fresher-delaplex-limited-nagpur-0-to-1-years-230926043967"
+  },
+  {
+   "source_job_id": "230926934475",
+   "title": "Any Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Nagpur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:38:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-any-fresher-hindco-recruitment-consultants-nagpur-0-to-1-years-230926934475"
+  },
+  {
+   "source_job_id": "230926934382",
+   "title": "Customer Care Executive",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Nagpur",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:37:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-hindco-recruitment-consultants-nagpur-0-to-3-years-230926934382"
+  },
+  {
+   "source_job_id": "230926934181",
+   "title": "Customer Support Executive",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Nagpur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:35:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-hindco-recruitment-consultants-nagpur-0-to-1-years-230926934181"
+  },
+  {
+   "source_job_id": "230926933599",
+   "title": "Bsc - Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Nagpur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:29:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bsc-fresher-hindco-recruitment-consultants-nagpur-0-to-5-years-230926933599"
+  },
+  {
+   "source_job_id": "230926933336",
+   "title": "Telecaller - Malayalam",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Nagpur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:27:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecaller-malayalam-hindco-recruitment-consultants-nagpur-0-to-1-years-230926933336"
+  }
+ ]
+}

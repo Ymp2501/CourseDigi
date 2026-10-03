@@ -1,0 +1,83 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "iLz4Q5VfOK96JRN3D",
+ "fetched_at": "2026-10-02T15:42:49.515Z",
+ "city": "guwahati",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Guwahati",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 6,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0016,
+ "items": [
+  {
+   "source_job_id": "991667152dad8142",
+   "title": "Telecaller/ Customer Care Manager/ Field sales executive",
+   "location": "Guwahati",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T04:04:14.661Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=991667152dad8142"
+  },
+  {
+   "source_job_id": "f97aa15a0d63b84e",
+   "title": "Telecaller/ Customer Care Manager/ Field sales executive",
+   "location": "Guwahati",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T15:46:53.303Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f97aa15a0d63b84e"
+  },
+  {
+   "source_job_id": "f971627d4d54cd4b",
+   "title": "Field Sales Executive",
+   "company": "Xeotec E-services Pvt Ltd",
+   "location": "Guwahati",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-30T09:55:37.811Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f971627d4d54cd4b"
+  },
+  {
+   "source_job_id": "81aa131bc6696ba4",
+   "title": "Field Sales Executive",
+   "company": "Bukalo India Pvt Ltd",
+   "location": "Guwahati",
+   "salary_text": "₹30,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T10:18:05.183Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=81aa131bc6696ba4"
+  },
+  {
+   "source_job_id": "780cd9bea09c14a6",
+   "title": "Field Sales Executive",
+   "location": "Guwahati",
+   "salary_text": "₹12,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-28T14:16:32.190Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=780cd9bea09c14a6"
+  },
+  {
+   "source_job_id": "26ac18f0f93bf775",
+   "title": "Field Sales Executive (IT)",
+   "company": "OTECHNONIX INDIA PRIVATE LIMITED",
+   "location": "Guwahati",
+   "salary_text": "₹10,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T08:05:50.102Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=26ac18f0f93bf775"
+  }
+ ]
+}

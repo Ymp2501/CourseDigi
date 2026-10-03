@@ -1,0 +1,96 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "Jr1K7Bwkeanr5m7Mv",
+ "fetched_at": "2026-10-02T15:35:08.992Z",
+ "city": "pune",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Pune",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0017,
+ "items": [
+  {
+   "source_job_id": "da24d02e4c5609bd",
+   "title": "Social Media Executive",
+   "location": "Pune",
+   "salary_text": "₹10,068 - ₹35,793 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-01T06:42:02.233Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=da24d02e4c5609bd"
+  },
+  {
+   "source_job_id": "885b1bc98c04da54",
+   "title": "Social Media Executive- Ad Agency Pune",
+   "company": "Pink Sky HR Services",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T08:09:36.898Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=885b1bc98c04da54"
+  },
+  {
+   "source_job_id": "471cac460cf0118d",
+   "title": "Social Media Executive",
+   "company": "BHARTIYA JAIN SANGHATANA",
+   "location": "Pune",
+   "salary_text": "₹20,068 - ₹40,793 a month",
+   "employment_type": "Contractual / Temporary",
+   "posted_at": "2026-09-29T04:36:07.078Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=471cac460cf0118d"
+  },
+  {
+   "source_job_id": "5324180358e37f8b",
+   "title": "Social Media Executive",
+   "company": "FlairList",
+   "location": "Pune",
+   "salary_text": "₹250,000 - ₹800,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T10:08:32.093Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5324180358e37f8b"
+  },
+  {
+   "source_job_id": "94a338c1951d48df",
+   "title": "Social Media Executive",
+   "company": "Get Social",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T04:50:16.863Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=94a338c1951d48df"
+  },
+  {
+   "source_job_id": "a1c28d84a973a239",
+   "title": "Social Media Executive",
+   "company": "BRYT BAZAAR",
+   "location": "Pune",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T14:49:10.057Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a1c28d84a973a239"
+  },
+  {
+   "source_job_id": "655cd07a77d14782",
+   "title": "Marketing and Social Media Executive",
+   "company": "Teonox",
+   "location": "Pune",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T07:38:50.918Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=655cd07a77d14782"
+  }
+ ]
+}

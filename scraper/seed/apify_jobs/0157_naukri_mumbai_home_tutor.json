@@ -1,0 +1,551 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "r2Luwh1sMXwZnAaKB",
+ "fetched_at": "2026-10-02T15:37:08.748Z",
+ "city": "mumbai",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Mumbai",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 50,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.021,
+ "items": [
+  {
+   "source_job_id": "021026013406",
+   "title": "Human Resource Intern",
+   "company": "Incred",
+   "location": "Mumbai",
+   "salary_text": "7,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T19:22:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-incred-financial-services-mumbai-suburban-0-to-1-years-021026013406"
+  },
+  {
+   "source_job_id": "021026010521",
+   "title": "Digital Marketer",
+   "company": "Compcraft",
+   "location": "Mumbai",
+   "salary_text": "1.8-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:58:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketer-compcraft-mumbai-0-to-2-years-021026010521"
+  },
+  {
+   "source_job_id": "011026038649",
+   "title": "Walk-in || Recruiter Specialist",
+   "company": "Mappy Global Resources",
+   "location": "Mumbai",
+   "salary_text": "1.5-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T20:12:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-mappy-global-resources-mumbai-all-areas-0-to-5-years-011026038649"
+  },
+  {
+   "source_job_id": "011026936043",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "Mumbai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-mumbai-suburban-0-to-1-years-011026936043"
+  },
+  {
+   "source_job_id": "011026936042",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "Mumbai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-navi-mumbai-0-to-1-years-011026936042"
+  },
+  {
+   "source_job_id": "011026936041",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "Mumbai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-mumbai-all-areas-0-to-1-years-011026936041"
+  },
+  {
+   "source_job_id": "011026936026",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "Mumbai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-mumbai-0-to-1-years-011026936026"
+  },
+  {
+   "source_job_id": "011026935943",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "Mumbai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-mumbai-suburban-0-to-1-years-011026935943"
+  },
+  {
+   "source_job_id": "011026935941",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "Mumbai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-navi-mumbai-0-to-1-years-011026935941"
+  },
+  {
+   "source_job_id": "011026935940",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "Mumbai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-mumbai-all-areas-0-to-1-years-011026935940"
+  },
+  {
+   "source_job_id": "011026935921",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "Mumbai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-mumbai-0-to-1-years-011026935921"
+  },
+  {
+   "source_job_id": "011026935861",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "Mumbai",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-mumbai-suburban-0-to-1-years-011026935861"
+  },
+  {
+   "source_job_id": "011026935860",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "Mumbai",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-navi-mumbai-0-to-1-years-011026935860"
+  },
+  {
+   "source_job_id": "011026935858",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "Mumbai",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-mumbai-all-areas-0-to-1-years-011026935858"
+  },
+  {
+   "source_job_id": "011026935835",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "Mumbai",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:30:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-mumbai-0-to-1-years-011026935835"
+  },
+  {
+   "source_job_id": "011026935172",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "Mumbai",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-mumbai-suburban-0-to-5-years-011026935172"
+  },
+  {
+   "source_job_id": "011026935171",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "Mumbai",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-navi-mumbai-0-to-5-years-011026935171"
+  },
+  {
+   "source_job_id": "011026935169",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "Mumbai",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-mumbai-all-areas-0-to-5-years-011026935169"
+  },
+  {
+   "source_job_id": "011026935150",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "Mumbai",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-mumbai-0-to-5-years-011026935150"
+  },
+  {
+   "source_job_id": "011026033300",
+   "title": "Social Media Intern",
+   "company": "Join Ventures",
+   "location": "Mumbai",
+   "salary_text": "15,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:03:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-intern-join-ventures-mumbai-0-to-1-years-011026033300"
+  },
+  {
+   "source_job_id": "110725013831",
+   "title": "Non It Recruiter",
+   "company": "Omam Consultants",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:57:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-non-it-recruiter-omam-consultants-mumbai-all-areas-0-to-5-years-110725013831"
+  },
+  {
+   "source_job_id": "011026030483",
+   "title": "Digital Media Intern",
+   "company": "Creativemarque",
+   "location": "Mumbai",
+   "salary_text": "60,000-1.2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:24:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-media-intern-creativemarque-mumbai-0-to-1-years-011026030483"
+  },
+  {
+   "source_job_id": "011026027354",
+   "title": "Vodafone (Social Media - Email / Chat / Inbound) Graduate | Upto 20K",
+   "company": "Credicus Business Services",
+   "location": "Mumbai",
+   "salary_text": "1.5-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T16:38:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-vodafone-social-media-email-chat-inbound-graduate-upto-20k-credicus-business-services-mumbai-thane-navi-mumbai-0-to-3-years-011026027354"
+  },
+  {
+   "source_job_id": "011026023906",
+   "title": "Marketing Associate",
+   "company": "Fluid AI",
+   "location": "Mumbai",
+   "salary_text": "3-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T16:05:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-marketing-associate-fluid-ai-mumbai-0-to-5-years-011026023906"
+  },
+  {
+   "source_job_id": "011026022674",
+   "title": "Social media intern and graphic designer",
+   "company": "Akreations Hair And Beyond Luxury Salon",
+   "location": "Mumbai",
+   "salary_text": "2.4-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T15:28:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-intern-and-graphic-designer-akreations-hair-and-beyond-luxury-salon-mumbai-0-to-2-years-011026022674"
+  },
+  {
+   "source_job_id": "210325008947",
+   "title": "Urgent Hiring For HR recruiter",
+   "company": "First Solution",
+   "location": "Mumbai",
+   "salary_text": "1-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T15:17:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-hr-recruiter-first-solution-mumbai-suburban-bhayandar-0-to-5-years-210325008947"
+  },
+  {
+   "source_job_id": "011026018108",
+   "title": "Talent Acquisition Executive",
+   "company": "Khosla Electronics",
+   "location": "Mumbai",
+   "salary_text": "3.5-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T13:05:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-talent-acquisition-executive-khosla-electronics-kolkata-mumbai-pune-0-to-1-years-011026018108"
+  },
+  {
+   "source_job_id": "011026017925",
+   "title": "Marketing Intern",
+   "company": "Talent Progress",
+   "location": "Mumbai",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T12:59:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-marketing-intern-talent-progress-mumbai-suburban-0-to-1-years-011026017925"
+  },
+  {
+   "source_job_id": "011026015794",
+   "title": "Social Media Executive",
+   "company": "Shimmers Cosmetics",
+   "location": "Mumbai",
+   "salary_text": "1-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T12:18:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-executive-shimmers-cosmetics-mumbai-0-to-5-years-011026015794"
+  },
+  {
+   "source_job_id": "011026014336",
+   "title": "Social media Escalations-Airoli /Jui Nagr - Salary upto 4.5 lakhs-Bank",
+   "company": "HY Fly Consultancy",
+   "location": "Mumbai",
+   "salary_text": "4-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T11:39:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-escalations-airoli-jui-nagr-salary-upto-4-5-lakhs-bank-hy-fly-consultancy-mumbai-thane-navi-mumbai-0-to-5-years-011026014336"
+  },
+  {
+   "source_job_id": "300926036162",
+   "title": "Talent Acquisition Specialist",
+   "company": "Talentstack",
+   "location": "Mumbai",
+   "salary_text": "1-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T21:29:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-talent-acquisition-specialist-talentstack-mumbai-mumbai-suburban-0-to-5-years-300926036162"
+  },
+  {
+   "source_job_id": "300926036011",
+   "title": "Senior Recruitment Consultant",
+   "company": "Talentstack",
+   "location": "Mumbai",
+   "salary_text": "1.25-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T21:04:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-senior-recruitment-consultant-talentstack-mumbai-mumbai-suburban-0-to-5-years-300926036011"
+  },
+  {
+   "source_job_id": "280826004329",
+   "title": "Executive, Sales",
+   "company": "Asiapower Recruitment Consultants",
+   "location": "Mumbai",
+   "salary_text": "2.75-7.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T18:43:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-executive-sales-asiapower-recruitment-consultants-mumbai-suburban-mumbai-all-areas-0-to-5-years-280826004329"
+  },
+  {
+   "source_job_id": "300926030321",
+   "title": "Human Resource Apprentice",
+   "company": "Atos",
+   "location": "Mumbai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:56:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-apprentice-atos-mumbai-0-to-1-years-300926030321"
+  },
+  {
+   "source_job_id": "300926930007",
+   "title": "Customer Support Chat & Voice Professional",
+   "company": "Daydream Recruiters",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:48:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-chat-voice-professional-daydream-mumbai-all-areas-0-to-5-years-300926930007"
+  },
+  {
+   "source_job_id": "300926930005",
+   "title": "Customer Support Chat & Voice Professional",
+   "company": "Daydream Recruiters",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:48:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-chat-voice-professional-daydream-mumbai-suburban-0-to-5-years-300926930005"
+  },
+  {
+   "source_job_id": "300926930002",
+   "title": "Customer Support Chat & Voice Professional",
+   "company": "Daydream Recruiters",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:48:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-chat-voice-professional-daydream-navi-mumbai-0-to-5-years-300926930002"
+  },
+  {
+   "source_job_id": "300926930001",
+   "title": "Customer Support Chat & Voice Professional",
+   "company": "Daydream Recruiters",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:48:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-chat-voice-professional-daydream-mumbai-0-to-5-years-300926930001"
+  },
+  {
+   "source_job_id": "300926929645",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:44:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-mumbai-all-areas-0-to-5-years-300926929645"
+  },
+  {
+   "source_job_id": "300926929643",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:44:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-mumbai-suburban-0-to-5-years-300926929643"
+  },
+  {
+   "source_job_id": "300926929642",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:44:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-navi-mumbai-0-to-5-years-300926929642"
+  },
+  {
+   "source_job_id": "300926929641",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:44:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-mumbai-0-to-5-years-300926929641"
+  },
+  {
+   "source_job_id": "300926929376",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:41:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-mumbai-all-areas-0-to-5-years-300926929376"
+  },
+  {
+   "source_job_id": "300926929375",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:41:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-mumbai-suburban-0-to-5-years-300926929375"
+  },
+  {
+   "source_job_id": "300926929374",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:41:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-navi-mumbai-0-to-5-years-300926929374"
+  },
+  {
+   "source_job_id": "300926929373",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:41:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-mumbai-0-to-5-years-300926929373"
+  },
+  {
+   "source_job_id": "300926022527",
+   "title": "Social Media Executive",
+   "company": "Kidloland",
+   "location": "Mumbai",
+   "salary_text": "1-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T15:06:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-executive-kidloland-mumbai-thane-0-to-1-years-300926022527"
+  },
+  {
+   "source_job_id": "300926013139",
+   "title": "Program Advisor",
+   "company": "Yangpoo",
+   "location": "Mumbai",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T12:52:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-program-advisor-yangpoo-mumbai-0-to-3-years-300926013139"
+  },
+  {
+   "source_job_id": "180925022455",
+   "title": "Online Teacher - Part Time (Immediate Joining)",
+   "company": "PlanetSpark",
+   "location": "Mumbai",
+   "salary_text": "5-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Part Time, Freelance/Homebased",
+   "posted_at": "2026-09-30T11:06:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-online-teacher-part-time-immediate-joining-planetspark-mumbai-hyderabad-chennai-0-to-5-years-180925022455"
+  },
+  {
+   "source_job_id": "300926903972",
+   "title": "Trust & Safety New Associate",
+   "company": "Accenture",
+   "location": "Mumbai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T10:55:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trust-safety-new-associate-accenture-solutions-pvt-ltd-navi-mumbai-0-to-1-years-300926903972"
+  }
+ ]
+}

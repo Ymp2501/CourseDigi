@@ -1,0 +1,294 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "DgcPya1gBgzKozGHX",
+ "fetched_at": "2026-10-02T15:41:31.715Z",
+ "city": "kolkata",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Kolkata",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "011026936031",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "Kolkata",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-kolkata-0-to-1-years-011026936031"
+  },
+  {
+   "source_job_id": "011026935928",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "Kolkata",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-kolkata-0-to-1-years-011026935928"
+  },
+  {
+   "source_job_id": "011026935841",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "Kolkata",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:30:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-kolkata-0-to-1-years-011026935841"
+  },
+  {
+   "source_job_id": "011026935159",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "Kolkata",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-kolkata-0-to-5-years-011026935159"
+  },
+  {
+   "source_job_id": "011026018108",
+   "title": "Talent Acquisition Executive",
+   "company": "Khosla Electronics",
+   "location": "Kolkata",
+   "salary_text": "3.5-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T13:05:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-talent-acquisition-executive-khosla-electronics-kolkata-mumbai-pune-0-to-1-years-011026018108"
+  },
+  {
+   "source_job_id": "011026000379",
+   "title": "Video Editor + Motion Graphics Designer",
+   "company": "The Great Indian Studio",
+   "location": "Kolkata",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T02:57:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-motion-graphics-designer-the-great-indian-studio-kolkata-0-to-3-years-011026000379"
+  },
+  {
+   "source_job_id": "300926030803",
+   "title": "Marketing Associate",
+   "company": "Insightstap Solutions",
+   "location": "Kolkata",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T17:09:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-marketing-associate-insightstap-solutions-kolkata-0-to-2-years-300926030803"
+  },
+  {
+   "source_job_id": "300926930016",
+   "title": "Customer Support Chat & Voice Professional",
+   "company": "Daydream Recruiters",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:48:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-chat-voice-professional-daydream-kolkata-0-to-5-years-300926930016"
+  },
+  {
+   "source_job_id": "300926929650",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:44:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-kolkata-0-to-5-years-300926929650"
+  },
+  {
+   "source_job_id": "300926929381",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:41:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-kolkata-0-to-5-years-300926929381"
+  },
+  {
+   "source_job_id": "300926018033",
+   "title": "Sales Executive",
+   "company": "AF Technologies Web",
+   "location": "Kolkata",
+   "salary_text": "1.56-1.8 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T14:06:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-af-technologies-web-kolkata-0-to-2-years-300926018033"
+  },
+  {
+   "source_job_id": "300926009697",
+   "title": "Digital Marketing Executive",
+   "company": "Bitnextro Solutions",
+   "location": "Kolkata",
+   "salary_text": "96,000-1.2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T12:14:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-bitnextro-solutions-kolkata-0-to-1-years-300926009697"
+  },
+  {
+   "source_job_id": "290926020390",
+   "title": "Strategy & Innovation Associate",
+   "company": "IAC Patrons Foundation",
+   "location": "Kolkata",
+   "salary_text": "5-7 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:33:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-strategy-innovation-associate-iac-patrons-foundation-kolkata-0-to-2-years-290926020390"
+  },
+  {
+   "source_job_id": "210826024250",
+   "title": "Associate 2",
+   "company": "KPMG India",
+   "location": "Kolkata",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T10:00:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-associate-2-kpmg-india-kolkata-0-to-1-years-210826024250"
+  },
+  {
+   "source_job_id": "290926000565",
+   "title": "Walkin Interview _ Associate Recruiter | Kolkata",
+   "company": "Human Before Resource",
+   "location": "Kolkata",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T04:35:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-walkin-interview-associate-recruiter-kolkata-human-before-resource-kolkata-rajarhat-newtown-0-to-5-years-290926000565"
+  },
+  {
+   "source_job_id": "280926032606",
+   "title": "Accounting & Admin - Internship",
+   "company": "Pikosky Partners",
+   "location": "Kolkata",
+   "salary_text": "1.2-2.4 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T23:51:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounting-admin-internship-pikosky-partners-kolkata-0-to-1-years-280926032606"
+  },
+  {
+   "source_job_id": "280926030018",
+   "title": "Digital Marketing Specialist",
+   "company": "6 Livo Technologies",
+   "location": "Kolkata",
+   "salary_text": "2.4-4.2 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T19:03:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-specialist-6-livo-technologies-kolkata-0-to-4-years-280926030018"
+  },
+  {
+   "source_job_id": "260926008694",
+   "title": "HR Consultant",
+   "company": "CAREER POINT",
+   "location": "Kolkata",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T19:08:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-consultant-career-point-kolkata-0-to-1-years-260926008694"
+  },
+  {
+   "source_job_id": "260926008665",
+   "title": "Executive _Digital Marketing",
+   "company": "CAREER POINT",
+   "location": "Kolkata",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T19:03:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-executive-digital-marketing-career-point-kolkata-0-to-1-years-260926008665"
+  },
+  {
+   "source_job_id": "260926008604",
+   "title": "Business Development Executive – Finance & Stock Market Sales",
+   "company": "GK House Of Edtech",
+   "location": "Kolkata",
+   "salary_text": "4-8 Lacs",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T18:57:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-development-executive-finance-stock-market-sales-house-of-edtech-kolkata-0-to-7-years-260926008604"
+  },
+  {
+   "source_job_id": "250926036575",
+   "title": "SEO Executive / Digital Marketing Executive (For Kolkata Office Only)",
+   "company": "A Us Based Digital Marketing Company",
+   "location": "Kolkata",
+   "salary_text": "1.25-2.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T19:38:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-seo-executive-digital-marketing-executive-for-kolkata-office-only-a-us-based-digital-marketing-company-kolkata-0-to-3-years-250926036575"
+  },
+  {
+   "source_job_id": "250926033086",
+   "title": "Digital Marketing Associate",
+   "company": "Sdsr Consultancy Services Llp",
+   "location": "Kolkata",
+   "salary_text": "2.5-7.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T17:58:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-associate-sdsr-consultancy-services-llp-kolkata-0-to-5-years-250926033086"
+  },
+  {
+   "source_job_id": "250926025004",
+   "title": "Digital Marketing Specialist",
+   "company": "MPR Consultants",
+   "location": "Kolkata",
+   "salary_text": "2.4-3.6 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:07:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-specialist-mpr-consultants-kolkata-0-to-6-years-250926025004"
+  },
+  {
+   "source_job_id": "250926010587",
+   "title": "Inside Sales Executive",
+   "company": "Infinity learn",
+   "location": "Kolkata",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T12:54:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-inside-sales-executive-infinity-learn-kolkata-hyderabad-bengaluru-0-to-4-years-250926010587"
+  },
+  {
+   "source_job_id": "240926040253",
+   "title": "Front Office Executive",
+   "company": "Al-Hiraa",
+   "location": "Kolkata",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T18:52:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-front-office-executive-al-hiraa-kolkata-0-to-2-years-240926040253"
+  }
+ ]
+}

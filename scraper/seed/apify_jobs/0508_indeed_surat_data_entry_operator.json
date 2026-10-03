@@ -1,0 +1,218 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "f7wpdXSGTZkYaJCqV",
+ "fetched_at": "2026-10-02T15:47:12.481Z",
+ "city": "surat",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Surat",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "6377dba20038ba4c",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Navi Hygiene & Healthcare Pvt Ltd.",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-02T12:11:46.028Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6377dba20038ba4c"
+  },
+  {
+   "source_job_id": "4e5781a262bc33fc",
+   "title": "Manager - Back office sales",
+   "company": "Dharma Jewels",
+   "location": "Surat",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-02T08:21:52.060Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4e5781a262bc33fc"
+  },
+  {
+   "source_job_id": "11fd599144380d81",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Bhuguard Climate Pvt. Ltd.",
+   "location": "Surat",
+   "salary_text": "₹10,500 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T08:13:57.726Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=11fd599144380d81"
+  },
+  {
+   "source_job_id": "9928554d98dabcac",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Northern star engineering",
+   "location": "Surat",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Internship",
+   "posted_at": "2026-10-02T04:26:29.781Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9928554d98dabcac"
+  },
+  {
+   "source_job_id": "0fdcc82de648b7e1",
+   "title": "Back Office Assistant",
+   "company": "Northern star engineering",
+   "location": "Surat",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T12:28:53.038Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0fdcc82de648b7e1"
+  },
+  {
+   "source_job_id": "cc2be103d6bc60cb",
+   "title": "Back Office Executive",
+   "company": "SDAFPL",
+   "location": "GJ (outside the city)",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T11:04:59.103Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cc2be103d6bc60cb"
+  },
+  {
+   "source_job_id": "0806ab713c8b7036",
+   "title": "Back Office Assistant",
+   "company": "aarti Enterprise",
+   "location": "Surat",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-30T09:24:02.696Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0806ab713c8b7036"
+  },
+  {
+   "source_job_id": "4abb5beb17769a3d",
+   "title": "Data Entry Operator",
+   "company": "Prov Foods",
+   "location": "Surat",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T13:19:17.433Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4abb5beb17769a3d"
+  },
+  {
+   "source_job_id": "a4dc0be52c28b9f4",
+   "title": "Back Office Executive",
+   "company": "Rewa Realtors",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹17,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T10:24:50.448Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a4dc0be52c28b9f4"
+  },
+  {
+   "source_job_id": "99a480b283c000b7",
+   "title": "Back Office Assistant",
+   "company": "Flexpro Electricals",
+   "location": "Surat",
+   "salary_text": "₹14,000 - ₹16,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T11:37:48.457Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=99a480b283c000b7"
+  },
+  {
+   "source_job_id": "66927658de9a0220",
+   "title": "MIS Executive/ Data Entry Operator",
+   "company": "Careerlink HR Solution LLP",
+   "location": "Surat",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T05:21:56.793Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=66927658de9a0220"
+  },
+  {
+   "source_job_id": "dcc428f5d08fa2c8",
+   "title": "Store Keepers Projects sites",
+   "company": "Arriance Infra",
+   "location": "Surat",
+   "posted_at": "2026-09-25T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dcc428f5d08fa2c8"
+  },
+  {
+   "source_job_id": "fe4566748aef8eb4",
+   "title": "Back Office Assistant",
+   "location": "Surat",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-25T07:06:11.161Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fe4566748aef8eb4"
+  },
+  {
+   "source_job_id": "b201c33e695e88e6",
+   "title": "Back Office Executive",
+   "company": "Facets Jewels",
+   "location": "Surat",
+   "salary_text": "₹11,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T12:13:52.890Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b201c33e695e88e6"
+  },
+  {
+   "source_job_id": "529068a396455a01",
+   "title": "Urgent Requirement for Back Office Executive (Jewellery Industry)",
+   "company": "KIRAN JEWELS INDIA",
+   "location": "Surat",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T11:02:34.506Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=529068a396455a01"
+  },
+  {
+   "source_job_id": "15339cdb8a6a1f7d",
+   "title": "Back Office Executive",
+   "location": "Surat",
+   "salary_text": "₹8,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-09-24T04:15:56.235Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=15339cdb8a6a1f7d"
+  },
+  {
+   "source_job_id": "31bbc36964f4ac3b",
+   "title": "Back Office Executive",
+   "company": "VIJAY TRADING CORPORATION",
+   "location": "Surat",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T09:18:55.380Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=31bbc36964f4ac3b"
+  },
+  {
+   "source_job_id": "69ef510e0b3376f6",
+   "title": "Back Office Executive",
+   "location": "Surat",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T07:19:13.035Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=69ef510e0b3376f6"
+  },
+  {
+   "source_job_id": "a6cd167a85f5d26e",
+   "title": "Back Office Executive",
+   "company": "Jewelone",
+   "location": "Surat",
+   "salary_text": "₹13,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T05:28:12.824Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a6cd167a85f5d26e"
+  },
+  {
+   "source_job_id": "d898f14564377845",
+   "title": "Back Office Executive",
+   "company": "Risen",
+   "location": "Surat",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T16:43:26.250Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d898f14564377845"
+  }
+ ]
+}

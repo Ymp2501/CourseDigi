@@ -1,0 +1,217 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "0McsjQplhWsNSwURH",
+ "fetched_at": "2026-10-02T15:37:58.541Z",
+ "city": "bengaluru",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Bengaluru",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "bc47a124b6fcf9b6",
+   "title": "Plumber",
+   "company": "ARTO PRECAST CONCRETE",
+   "location": "Bengaluru",
+   "salary_text": "₹300,000 - ₹500,000 a year",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-01T11:02:14.399Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bc47a124b6fcf9b6"
+  },
+  {
+   "source_job_id": "01300456615ae965",
+   "title": "Fitter",
+   "company": "SVS Glaze Fabs",
+   "location": "Bengaluru",
+   "salary_text": "₹35,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T11:02:05.865Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=01300456615ae965"
+  },
+  {
+   "source_job_id": "55c32d784b60f8d1",
+   "title": "Electrician and plumber",
+   "company": "House Construct",
+   "location": "Bengaluru",
+   "salary_text": "₹40,000 - ₹70,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T12:19:07.021Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=55c32d784b60f8d1"
+  },
+  {
+   "source_job_id": "e660733710f39bc4",
+   "title": "CNC Operator",
+   "company": "Vista",
+   "location": "Bengaluru",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T11:29:20.365Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e660733710f39bc4"
+  },
+  {
+   "source_job_id": "a3d4f18b49c2ea73",
+   "title": "Fitter",
+   "company": "SVS Glaze Fabs",
+   "location": "Bengaluru",
+   "salary_text": "₹35,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T17:20:22.327Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a3d4f18b49c2ea73"
+  },
+  {
+   "source_job_id": "8677fda5f46d7735",
+   "title": "Mechanical Fitter",
+   "company": "Smart Hire4u",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-25T14:20:51.778Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8677fda5f46d7735"
+  },
+  {
+   "source_job_id": "895d7f2729ed03de",
+   "title": "Cnc operator",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹19,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T15:23:34.756Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=895d7f2729ed03de"
+  },
+  {
+   "source_job_id": "3da38924916e00c9",
+   "title": "CNC Operator - HOMAG CNC Machine",
+   "company": "NY Estilo Designs",
+   "location": "Bengaluru",
+   "salary_text": "₹35,000 - ₹45,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T11:04:32.545Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3da38924916e00c9"
+  },
+  {
+   "source_job_id": "a04bf99d20747ea7",
+   "title": "Plumber",
+   "company": "Adarsh Group",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T10:48:24.037Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a04bf99d20747ea7"
+  },
+  {
+   "source_job_id": "5ad2a3fbfac9ad21",
+   "title": "Plumber/Pipefitter",
+   "company": "Hammer and Nail",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹32,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T11:53:21.498Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5ad2a3fbfac9ad21"
+  },
+  {
+   "source_job_id": "3f2c728eea400126",
+   "title": "CNC Operator",
+   "company": "EPH",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T11:26:33.181Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3f2c728eea400126"
+  },
+  {
+   "source_job_id": "1213d04237da1211",
+   "title": "Fitter",
+   "location": "Bengaluru",
+   "salary_text": "₹12,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T06:46:24.997Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1213d04237da1211"
+  },
+  {
+   "source_job_id": "130d5e3a43d1b205",
+   "title": "CNC Operator",
+   "company": "Transteel Seating technologies",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T10:27:11.365Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=130d5e3a43d1b205"
+  },
+  {
+   "source_job_id": "6db12b72bb91f7d1",
+   "title": "ITI Fitters / Diploma Engineers (Electrical & Mechanical)",
+   "company": "Platinus Technologies",
+   "location": "Bengaluru",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T07:53:13.356Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6db12b72bb91f7d1"
+  },
+  {
+   "source_job_id": "cfe53097f62cd4f2",
+   "title": "CNC Operator",
+   "company": "Vision Stencils Pvt Ltd",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-22T05:12:01.017Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cfe53097f62cd4f2"
+  },
+  {
+   "source_job_id": "9f116a6250f55492",
+   "title": "Ship fitter",
+   "location": "Bengaluru",
+   "salary_text": "₹9,266 - ₹29,087 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-19T12:55:07.699Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9f116a6250f55492"
+  },
+  {
+   "source_job_id": "c2b3ef8743807077",
+   "title": "CNC Operator",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T11:55:51.973Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c2b3ef8743807077"
+  },
+  {
+   "source_job_id": "556c930b48b0bc83",
+   "title": "CNC Operator",
+   "location": "Bengaluru",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T09:54:15.465Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=556c930b48b0bc83"
+  },
+  {
+   "source_job_id": "d1cf769885bb93b9",
+   "title": "Tool Room Die Fitter",
+   "location": "Bengaluru",
+   "employment_type": "Permanent, Full-time, Contractual / Temporary",
+   "posted_at": "2026-09-19T06:01:39.017Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d1cf769885bb93b9"
+  },
+  {
+   "source_job_id": "f1fabcc3c1b92ca0",
+   "title": "Full Day/Half Day Plumber",
+   "company": "Raheja Reaidency Apartment Owners Association. Ebony Block",
+   "location": "Bengaluru",
+   "salary_text": "₹13,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Part-time, Contractual / Temporary, Freelance",
+   "posted_at": "2026-09-19T05:56:52.181Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f1fabcc3c1b92ca0"
+  }
+ ]
+}

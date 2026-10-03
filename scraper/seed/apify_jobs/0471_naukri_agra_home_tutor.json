@@ -1,0 +1,122 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "CasZIAdtcnbp2n4Ex",
+ "fetched_at": "2026-10-02T15:45:43.188Z",
+ "city": "agra",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Agra",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 10,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.005,
+ "items": [
+  {
+   "source_job_id": "300926008520",
+   "title": "HR",
+   "company": "Gguaranteed Placement",
+   "location": "Agra",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T12:03:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-gguaranteed-placement-agra-0-to-1-years-300926008520"
+  },
+  {
+   "source_job_id": "280926030513",
+   "title": "Human Resource Recruiter",
+   "company": "AICS Consultancy Service Private Limited",
+   "location": "Agra",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T19:34:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-aics-consultancy-service-private-limited-agra-0-to-5-years-280926030513"
+  },
+  {
+   "source_job_id": "120726003252",
+   "title": "Executive/Senior/Lead Talent Acquisition",
+   "company": "Taj Consultancy Service",
+   "location": "Agra",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T11:16:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-executive-senior-lead-talent-acquisition-taj-consultancy-service-agra-0-to-5-years-120726003252"
+  },
+  {
+   "source_job_id": "240926020026",
+   "title": "IT Recruiter",
+   "company": "Walking Tree",
+   "location": "Agra",
+   "salary_text": "1-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T13:19:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-it-recruiter-walking-tree-noida-agra-0-to-5-years-240926020026"
+  },
+  {
+   "source_job_id": "240926017765",
+   "title": "Content Writer",
+   "company": "Raghunandan Capital",
+   "location": "Agra",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T12:22:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-writer-raghunandan-capital-agra-0-to-1-years-240926017765"
+  },
+  {
+   "source_job_id": "160926046713",
+   "title": "Video Editor",
+   "company": "Sampatti Bajaar",
+   "location": "Agra",
+   "salary_text": "1-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T20:32:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-sampatti-bajaar-agra-0-to-5-years-160926046713"
+  },
+  {
+   "source_job_id": "100926013382",
+   "title": "Inside Sales Associate",
+   "company": "Oswaal Books",
+   "location": "Agra",
+   "salary_text": "2.5-5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T11:45:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-inside-sales-associate-oswaal-books-agra-0-to-4-years-100926013382"
+  },
+  {
+   "source_job_id": "250926504131",
+   "title": "Motion Graphics Designer",
+   "company": "Queuebuster",
+   "location": "Agra",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T20:37:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-motion-graphics-designer-queuebuster-pos-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-2-years-250926504131"
+  },
+  {
+   "source_job_id": "250926504094",
+   "title": "Deputy Manager - Training",
+   "company": "Axis Max Life Insurance",
+   "location": "Agra",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T20:37:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-deputy-manager-training-axis-max-life-insurance-limited-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-5-years-250926504094"
+  }
+ ]
+}

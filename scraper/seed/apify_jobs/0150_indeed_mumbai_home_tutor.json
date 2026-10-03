@@ -1,0 +1,555 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "trbzzXeIhahfamjdV",
+ "fetched_at": "2026-10-02T15:36:17.786Z",
+ "city": "mumbai",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Mumbai",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 54,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0064,
+ "items": [
+  {
+   "source_job_id": "9f46970f2836033d",
+   "title": "Social Media Executive",
+   "company": "Franchise Alpha",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T09:09:33.034Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9f46970f2836033d"
+  },
+  {
+   "source_job_id": "afad0627f60196b0",
+   "title": "Social Media Executive",
+   "company": "the vfx institute",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-02T06:10:23.368Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=afad0627f60196b0"
+  },
+  {
+   "source_job_id": "86a640c2a1da45b2",
+   "title": "Social Media Executive",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-01T17:38:09.575Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=86a640c2a1da45b2"
+  },
+  {
+   "source_job_id": "22ab059fcdb404c7",
+   "title": "Social Media Executive",
+   "company": "Infomap Solutions Private Limited",
+   "location": "Mumbai",
+   "salary_text": "₹40,000 - ₹55,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T12:38:28.202Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=22ab059fcdb404c7"
+  },
+  {
+   "source_job_id": "25c03647c6f3a359",
+   "title": "Social media executive | Virar",
+   "company": "Cosmos Consulting",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T08:44:09.547Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=25c03647c6f3a359"
+  },
+  {
+   "source_job_id": "7ddffeca2d856154",
+   "title": "Social Media Executive",
+   "company": "Prime Semiconductors LLP",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T12:23:19.078Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7ddffeca2d856154"
+  },
+  {
+   "source_job_id": "9d232e8bfb6049b9",
+   "title": "Social Media Executive",
+   "company": "Gautam Singhania Global School",
+   "location": "MH (outside the city)",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T11:42:00.996Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9d232e8bfb6049b9"
+  },
+  {
+   "source_job_id": "5808a07b6d5afe64",
+   "title": "Senior Social Media Executive",
+   "company": "Armsprime Media Private Limited",
+   "location": "Mumbai",
+   "salary_text": "₹360,000 - ₹500,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T08:38:22.446Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5808a07b6d5afe64"
+  },
+  {
+   "source_job_id": "cb11ffd10579eda7",
+   "title": "Social Media Executive",
+   "company": "Eazr",
+   "location": "Mumbai",
+   "salary_text": "₹8,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T06:31:29.670Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cb11ffd10579eda7"
+  },
+  {
+   "source_job_id": "09920fb20fb63953",
+   "title": "Social Media Executive",
+   "company": "Valeo Nutra",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T16:51:36.596Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=09920fb20fb63953"
+  },
+  {
+   "source_job_id": "2c6009bdf354ae56",
+   "title": "Social Media Executive (Content Creator)",
+   "company": "Houzeo India Private Limited",
+   "location": "MH (outside the city)",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T14:57:27.324Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2c6009bdf354ae56"
+  },
+  {
+   "source_job_id": "5b644a9b17e67f77",
+   "title": "Social Media Executive",
+   "company": "88 Digital Company",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T11:04:31.862Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5b644a9b17e67f77"
+  },
+  {
+   "source_job_id": "690fd6df13d3e658",
+   "title": "Sr. Social Media Executive",
+   "company": "AGADH DESIGN",
+   "location": "Mumbai",
+   "salary_text": "₹45,000 - ₹60,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T10:33:57.627Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=690fd6df13d3e658"
+  },
+  {
+   "source_job_id": "7112ffa189fa4f30",
+   "title": "Social Media Executive",
+   "company": "Sunjeet Communications Pvt Ltd (located in Fort, near C.S.T)",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T10:07:16.993Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7112ffa189fa4f30"
+  },
+  {
+   "source_job_id": "6f8ccdb77c87cf34",
+   "title": "Social Media Executive",
+   "company": "Eazr",
+   "location": "Mumbai",
+   "salary_text": "₹8,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T08:58:39.913Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6f8ccdb77c87cf34"
+  },
+  {
+   "source_job_id": "6fe0908ec3a1529e",
+   "title": "Social Media Executive",
+   "company": "KFCB (Konkan Fincap Co-operative Bank)",
+   "location": "Mumbai",
+   "salary_text": "₹8,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T08:56:39.021Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6fe0908ec3a1529e"
+  },
+  {
+   "source_job_id": "37cedf5ba0bfb8ce",
+   "title": "Social Media Executive",
+   "company": "Sirius Pharmaceuticals Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹8,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T08:52:37.832Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=37cedf5ba0bfb8ce"
+  },
+  {
+   "source_job_id": "fb173b44005261bb",
+   "title": "Social Media Executive",
+   "company": "Olevea Nxt",
+   "location": "Mumbai",
+   "salary_text": "₹27,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T08:20:30.078Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fb173b44005261bb"
+  },
+  {
+   "source_job_id": "8145f7c403b01120",
+   "title": "Social Media Executive",
+   "company": "JB HOME STORE PVT. LTD.",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:19:35.080Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8145f7c403b01120"
+  },
+  {
+   "source_job_id": "3c0ab186638a76b2",
+   "title": "Social Media Executive",
+   "company": "FreshBox Media Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T12:21:12.213Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3c0ab186638a76b2"
+  },
+  {
+   "source_job_id": "e4a31eb9b8015681",
+   "title": "Tailor master",
+   "company": "karyan textiles",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T10:16:00.168Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e4a31eb9b8015681"
+  },
+  {
+   "source_job_id": "3e9f7a2dd01f49fe",
+   "title": "Social Media Executive- Andheri- Ad agency",
+   "company": "Pink Sky HR Services",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T07:49:03.110Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3e9f7a2dd01f49fe"
+  },
+  {
+   "source_job_id": "19cc576d00608c16",
+   "title": "Social Media Executive",
+   "company": "Expertrons",
+   "location": "Mumbai",
+   "salary_text": "₹300,000 - ₹480,000 a year",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T05:43:52.790Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=19cc576d00608c16"
+  },
+  {
+   "source_job_id": "f16c0f712a6e60fc",
+   "title": "Social Media Executive",
+   "company": "Blu Diamonds",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T10:07:51.179Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f16c0f712a6e60fc"
+  },
+  {
+   "source_job_id": "dd391d3229c0c022",
+   "title": "Social Media Executive",
+   "company": "16th Audio Private Limited",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-27T06:59:16.772Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dd391d3229c0c022"
+  },
+  {
+   "source_job_id": "cd20c597859fa543",
+   "title": "Uniform Room Attendant & Tailor",
+   "company": "Marriott International",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cd20c597859fa543"
+  },
+  {
+   "source_job_id": "d28c23dbfdf2da85",
+   "title": "Social Media Executive (Hospitality Background Only)",
+   "company": "GUPTA TRADERS",
+   "location": "Mumbai",
+   "salary_text": "₹40,000 - ₹45,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T10:16:49.677Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d28c23dbfdf2da85"
+  },
+  {
+   "source_job_id": "8ac560663ca22ed1",
+   "title": "Social Media Executive",
+   "company": "HouseIt",
+   "location": "Mumbai",
+   "salary_text": "₹22,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T07:12:16.480Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8ac560663ca22ed1"
+  },
+  {
+   "source_job_id": "840675d5ffdf3a2e",
+   "title": "Tailor master",
+   "location": "Mumbai",
+   "employment_type": "Contractual / Temporary",
+   "posted_at": "2026-09-25T09:19:55.105Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=840675d5ffdf3a2e"
+  },
+  {
+   "source_job_id": "495357b075e5c002",
+   "title": "Social Media Executive",
+   "company": "Janata Book Mfg. Depot",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹45,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T08:26:07.099Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=495357b075e5c002"
+  },
+  {
+   "source_job_id": "38c4792c05bced63",
+   "title": "Social Media Executive",
+   "company": "Vedanta Resources",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T05:42:03.168Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=38c4792c05bced63"
+  },
+  {
+   "source_job_id": "ea88b0d6ca89a3b6",
+   "title": "Junior Social Media Executive",
+   "company": "CHENAB IMPEX PVT. LTD.",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T11:24:14.860Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ea88b0d6ca89a3b6"
+  },
+  {
+   "source_job_id": "2c000c71569a4790",
+   "title": "Social Media Executive",
+   "company": "GRT",
+   "location": "Mumbai",
+   "salary_text": "₹450,000 - ₹500,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T08:22:46.192Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2c000c71569a4790"
+  },
+  {
+   "source_job_id": "22864b8d58a27a1d",
+   "title": "Social Media Executive (Data)",
+   "company": "Besttt Co.",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T06:23:22.934Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=22864b8d58a27a1d"
+  },
+  {
+   "source_job_id": "70eb8f4616ed4a38",
+   "title": "Social Media Executive",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T05:29:32.476Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=70eb8f4616ed4a38"
+  },
+  {
+   "source_job_id": "739a017edbe9574d",
+   "title": "Social Media Executive",
+   "company": "Business Cafe",
+   "location": "Mumbai",
+   "salary_text": "₹14,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T12:35:18.369Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=739a017edbe9574d"
+  },
+  {
+   "source_job_id": "4d0fd34fd411659c",
+   "title": "Social Media Executive",
+   "location": "Mumbai",
+   "salary_text": "₹10,065 - ₹35,781 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T11:45:50.548Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4d0fd34fd411659c"
+  },
+  {
+   "source_job_id": "a302dfc0adc8a292",
+   "title": "Social Media Executive",
+   "company": "Bee Online Communication Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T09:25:03.135Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a302dfc0adc8a292"
+  },
+  {
+   "source_job_id": "9492eb008d2482fc",
+   "title": "Social Media Executive",
+   "company": "Tute Consult",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T08:55:59.872Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9492eb008d2482fc"
+  },
+  {
+   "source_job_id": "6e57f5730bc51234",
+   "title": "Social Media Executive",
+   "company": "Ignite Life",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T07:21:00.269Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6e57f5730bc51234"
+  },
+  {
+   "source_job_id": "2bb617d6b0619d15",
+   "title": "Social Media Executive",
+   "company": "Abstract Digital World Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹28,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T06:25:11.038Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2bb617d6b0619d15"
+  },
+  {
+   "source_job_id": "dd2deee24828b949",
+   "title": "Social Media Executive",
+   "company": "Loyalie IT Solutions",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:40:33.967Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dd2deee24828b949"
+  },
+  {
+   "source_job_id": "50f7e3ab84ac426a",
+   "title": "Social Media Executive",
+   "company": "Ami Polymer Pvt. Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹100,001 - ₹550,001 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:22:19.647Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=50f7e3ab84ac426a"
+  },
+  {
+   "source_job_id": "a672f90cdf8ac4f1",
+   "title": "Graphic Designer & Social Media Executive",
+   "company": "Buckaroo",
+   "location": "Mumbai",
+   "salary_text": "₹21,000 - ₹26,000 a month",
+   "employment_type": "Full-time, Contractual / Temporary",
+   "posted_at": "2026-09-22T13:00:44.611Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a672f90cdf8ac4f1"
+  },
+  {
+   "source_job_id": "714629d30feba7d7",
+   "title": "Social Media Executive",
+   "company": "evolvenowmedia",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T10:18:17.719Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=714629d30feba7d7"
+  },
+  {
+   "source_job_id": "762730a96ce3d378",
+   "title": "Social Media Executive",
+   "company": "IT Craft Technologies Pvt. Ltd",
+   "location": "MH (outside the city)",
+   "salary_text": "₹9,172 - ₹12,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T06:19:46.413Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=762730a96ce3d378"
+  },
+  {
+   "source_job_id": "5ec5204410572602",
+   "title": "Social Media Executive",
+   "location": "Mumbai",
+   "salary_text": "₹10,065 - ₹35,781 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T06:19:14.209Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5ec5204410572602"
+  },
+  {
+   "source_job_id": "5378f8f841be6647",
+   "title": "Social Media Executive",
+   "company": "Nelson Infotech",
+   "location": "Mumbai",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T12:36:04.118Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5378f8f841be6647"
+  },
+  {
+   "source_job_id": "babd7f88738677c5",
+   "title": "Social Media Executive",
+   "location": "Mumbai",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T12:20:43.166Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=babd7f88738677c5"
+  },
+  {
+   "source_job_id": "1548639badcc1587",
+   "title": "Social Media Executive",
+   "company": "STATTimes Marketing and Communication Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹21,860 - ₹28,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T12:04:29.987Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1548639badcc1587"
+  },
+  {
+   "source_job_id": "ed527eeda465eb1e",
+   "title": "Social Media Executive",
+   "company": "Grahaam Studio",
+   "location": "Mumbai",
+   "salary_text": "₹8,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-21T07:17:08.237Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ed527eeda465eb1e"
+  },
+  {
+   "source_job_id": "7a031fec4b1f07b2",
+   "title": "Sr. Social Media Executive",
+   "company": "Trivoli Digital Pvt. Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:55:02.352Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7a031fec4b1f07b2"
+  },
+  {
+   "source_job_id": "bd4b479c45be9012",
+   "title": "PR Executive and Social media Executive",
+   "company": "SSterling Workforce Enterprises Private Limited",
+   "location": "Mumbai",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T11:22:15.645Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bd4b479c45be9012"
+  },
+  {
+   "source_job_id": "fa885a29d3ccdb04",
+   "title": "Social Media Executive",
+   "company": "The entertainment factory",
+   "location": "Mumbai",
+   "salary_text": "₹8,000 - ₹25,000 a month",
+   "employment_type": "Full-time, Internship",
+   "posted_at": "2026-09-19T09:03:24.877Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fa885a29d3ccdb04"
+  }
+ ]
+}

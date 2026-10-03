@@ -1,0 +1,114 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "Cj3X35K99KcAyn1rr",
+ "fetched_at": "2026-10-02T15:42:08.965Z",
+ "city": "ranchi",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Ranchi",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 8,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0042,
+ "items": [
+  {
+   "source_job_id": "021026010925",
+   "title": "Sales Executive",
+   "company": "Sipracare",
+   "location": "Ranchi",
+   "salary_text": "1.2-2.4 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T13:53:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-sipracare-ranchi-0-to-1-years-021026010925"
+  },
+  {
+   "source_job_id": "070526025526",
+   "title": "Veterinary Doctor",
+   "company": "GVK Emergency Management and Research Institute (GVK EMRI)",
+   "location": "Ranchi",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T16:49:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-veterinary-doctor-gvk-emergency-management-and-research-institute-gvk-emri-dehradun-ranchi-0-to-1-years-070526025526"
+  },
+  {
+   "source_job_id": "210726018285",
+   "title": "Walk-in || Prt Teacher",
+   "company": "Springdales School",
+   "location": "Ranchi",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T10:31:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-prt-teacher-springdales-school-ranchi-0-to-2-years-210726018285"
+  },
+  {
+   "source_job_id": "290125028843",
+   "title": "Work From Home : Human Resource Associate : Females : Apply Now",
+   "company": "Outpace Consulting Services",
+   "location": "Ranchi",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T10:04:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-work-from-home-human-resource-associate-females-apply-now-outpace-consulting-services-jamshedpur-ranchi-raipur-0-to-3-years-290125028843"
+  },
+  {
+   "source_job_id": "220926017857",
+   "title": "Walk-in || Receptionist",
+   "company": "Divya Arogyam Health Clinic",
+   "location": "Ranchi",
+   "salary_text": "1-1.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T14:02:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-receptionist-divya-arogyam-health-clinic-ranchi-0-to-2-years-220926017857"
+  },
+  {
+   "source_job_id": "200926009216",
+   "title": "Admission Counsellor",
+   "company": "Piers Edu (opc)",
+   "location": "Ranchi",
+   "salary_text": "1.75-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-20T12:22:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-admission-counsellor-piers-edu-opc-ranchi-0-to-2-years-200926009216"
+  },
+  {
+   "source_job_id": "040926000122",
+   "title": "Graphic Designer",
+   "company": "Media Express",
+   "location": "Ranchi",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-04T00:44:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-graphic-designer-media-express-ranchi-0-to-2-years-040926000122"
+  },
+  {
+   "source_job_id": "290926501464",
+   "title": "Higher Education Content Strategist",
+   "company": "FormsADDA",
+   "location": "Ranchi",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:45:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-higher-education-content-strategist-formsadda-ranchi-0-to-5-years-290926501464"
+  }
+ ]
+}

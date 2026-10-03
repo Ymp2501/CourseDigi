@@ -1,0 +1,57 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "TeCbbKIEuvNOVyekO",
+ "fetched_at": "2026-10-02T15:43:52.949Z",
+ "city": "guwahati",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Guwahati",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 3,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0022,
+ "items": [
+  {
+   "source_job_id": "021026012092",
+   "title": "Medical Representative",
+   "company": "CAREER POINT",
+   "location": "Guwahati",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T16:33:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-medical-representative-career-point-guwahati-bhubaneswar-kolkata-0-to-1-years-021026012092"
+  },
+  {
+   "source_job_id": "240926015680",
+   "title": "Account Executive",
+   "company": "Firefox Enterprise Llp",
+   "location": "Guwahati",
+   "salary_text": "1-2.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-24T11:36:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-firefox-enterprise-llp-guwahati-0-to-3-years-240926015680"
+  },
+  {
+   "source_job_id": "160926500045",
+   "title": "Pharmacist",
+   "company": "The Hans Foundation (THF)",
+   "location": "Guwahati",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T14:45:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-the-hans-foundation-guwahati-silchar-dibrugarh-tezpur-nagaon-0-to-3-years-160926500045"
+  }
+ ]
+}

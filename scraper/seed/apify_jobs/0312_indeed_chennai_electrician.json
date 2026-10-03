@@ -1,0 +1,369 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "w3LCjWp9VSzyfIhKe",
+ "fetched_at": "2026-10-02T15:36:13.581Z",
+ "city": "chennai",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Chennai",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 35,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0045,
+ "items": [
+  {
+   "source_job_id": "6b2d4c02843b1963",
+   "title": "MEP ( Mechanical, Electrician, plumbing ) Technician",
+   "company": "Manju Groups",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-02T13:06:56.993Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6b2d4c02843b1963"
+  },
+  {
+   "source_job_id": "c022516fc678b6eb",
+   "title": "MEP (Mechanical, Electrician, plumbing) Technician",
+   "company": "Manju Groups",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-02T13:03:27.184Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c022516fc678b6eb"
+  },
+  {
+   "source_job_id": "45e09b763161fea8",
+   "title": "Electrician",
+   "company": "Specsmakers Opticians Private Limited",
+   "location": "Chennai",
+   "salary_text": "₹250,000 - ₹400,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T13:33:48.352Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=45e09b763161fea8"
+  },
+  {
+   "source_job_id": "8e8180c9be6a66d3",
+   "title": "Apprentice Electrician",
+   "company": "Profenaa Technologies Madurai",
+   "location": "Chennai",
+   "salary_text": "₹8,086 - ₹20,695 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Contractual / Temporary, Internship",
+   "posted_at": "2026-10-01T09:27:15.459Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8e8180c9be6a66d3"
+  },
+  {
+   "source_job_id": "1cfc5c0712d5b6bf",
+   "title": "Plumber/ Electrician",
+   "company": "Saveetha Dental College & hospitals, SIMATS UNIVERSITY",
+   "location": "Chennai",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-01T04:59:31.414Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1cfc5c0712d5b6bf"
+  },
+  {
+   "source_job_id": "9459643d9cc65757",
+   "title": "SOLAR TECHNICIAN",
+   "company": "EL Sol Power Solutions Pvt Ltd",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T12:05:09.781Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9459643d9cc65757"
+  },
+  {
+   "source_job_id": "e919ccab3832ed9b",
+   "title": "Electrician and plumber",
+   "location": "Chennai",
+   "salary_text": "₹8,086 - ₹34,577 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time, Contractual / Temporary, Internship, Freelance",
+   "posted_at": "2026-09-30T11:36:04.162Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e919ccab3832ed9b"
+  },
+  {
+   "source_job_id": "de128266e413ed16",
+   "title": "Electrician",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T06:41:23.793Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=de128266e413ed16"
+  },
+  {
+   "source_job_id": "d92a6c1e0bfe4b22",
+   "title": "Electrician",
+   "company": "ENERGY ELECTRICALS",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T04:59:34.301Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d92a6c1e0bfe4b22"
+  },
+  {
+   "source_job_id": "3bd669eab7f5b007",
+   "title": "Electricians/ Technicians",
+   "company": "Desirous Global Consulting",
+   "location": "Chennai",
+   "salary_text": "₹180,000 - ₹250,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3bd669eab7f5b007"
+  },
+  {
+   "source_job_id": "f1076da271bfbf72",
+   "title": "Electrician",
+   "company": "India's Most Trusted & Integrated Facility Management company",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T09:35:45.081Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f1076da271bfbf72"
+  },
+  {
+   "source_job_id": "79c46dfeb7d3ee49",
+   "title": "Electrician",
+   "company": "Logos construction",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-29T09:29:56.863Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=79c46dfeb7d3ee49"
+  },
+  {
+   "source_job_id": "b438cf856518315a",
+   "title": "Electrician",
+   "company": "SRM prime hospital",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-28T09:08:21.013Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b438cf856518315a"
+  },
+  {
+   "source_job_id": "5450149c3db2a157",
+   "title": "Urgent Hiring – Construction Electrician",
+   "company": "P.Manickam & Co.",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-28T07:57:37.536Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5450149c3db2a157"
+  },
+  {
+   "source_job_id": "6b0dfd50c5576d1f",
+   "title": "Electrician",
+   "company": "SRI RAMACHANDRA HOSPITAL",
+   "location": "Chennai",
+   "salary_text": "₹14,000 - ₹16,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-26T08:14:35.609Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6b0dfd50c5576d1f"
+  },
+  {
+   "source_job_id": "a37aa15f93813fe6",
+   "title": "Electrician",
+   "company": "Dr. Mehta's Hospitals",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹28,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-25T09:20:01.058Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a37aa15f93813fe6"
+  },
+  {
+   "source_job_id": "10f74af33d0b4fa4",
+   "title": "Electrician",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T09:16:35.615Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=10f74af33d0b4fa4"
+  },
+  {
+   "source_job_id": "1d25ce8786b99005",
+   "title": "Maintenance Electrician",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹28,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-25T06:46:40.885Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1d25ce8786b99005"
+  },
+  {
+   "source_job_id": "e15227e36585bf33",
+   "title": "Electrician",
+   "company": "Lotusmepsolutions Pvt Ltd",
+   "location": "Chennai",
+   "salary_text": "₹18,696 - ₹39,151 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-25T03:06:14.561Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e15227e36585bf33"
+  },
+  {
+   "source_job_id": "6df3ccc0c7022aec",
+   "title": "Electrician",
+   "company": "Kauvery Hospital",
+   "location": "Chennai",
+   "employment_type": "Permanent",
+   "posted_at": "2026-09-24T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6df3ccc0c7022aec"
+  },
+  {
+   "source_job_id": "3087928fe6efa692",
+   "title": "Germany Work Permit Jobs - Electricians Needed",
+   "company": "Insha Education Solutions",
+   "location": "Chennai",
+   "salary_text": "₹150,001 - ₹250,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T11:16:26.970Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3087928fe6efa692"
+  },
+  {
+   "source_job_id": "8f8091d1f3c40c31",
+   "title": "C License Electrician",
+   "company": "SRES",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-24T04:42:48.727Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8f8091d1f3c40c31"
+  },
+  {
+   "source_job_id": "a31879570855a2e6",
+   "title": "Electrician – C License Holder",
+   "location": "Chennai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T08:59:44.551Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a31879570855a2e6"
+  },
+  {
+   "source_job_id": "db4d1b3d1cc3fefe",
+   "title": "Electrician",
+   "company": "Velammal Nexus Group of Schools",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹27,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T07:47:02.370Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=db4d1b3d1cc3fefe"
+  },
+  {
+   "source_job_id": "12215d80220bad12",
+   "title": "Senior Automotive Electrician",
+   "company": "BAB Leather Product International",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T06:41:21.704Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=12215d80220bad12"
+  },
+  {
+   "source_job_id": "14a1c52d5d3b5af0",
+   "title": "Electrician",
+   "company": "PRASHANTH MULTISPECIALITY HOSPITAL",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T05:40:26.023Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=14a1c52d5d3b5af0"
+  },
+  {
+   "source_job_id": "98513ebeb4617aad",
+   "title": "Electrician",
+   "company": "Geetham Veg",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T10:44:42.257Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=98513ebeb4617aad"
+  },
+  {
+   "source_job_id": "a192cca8cc17c483",
+   "title": "Electrician",
+   "company": "Rankraze",
+   "location": "Chennai",
+   "salary_text": "₹25,694 - ₹35,146 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T10:01:19.147Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a192cca8cc17c483"
+  },
+  {
+   "source_job_id": "d95fe18f321f209c",
+   "title": "Licensed Electrician",
+   "company": "Vinayaka Missions Research Foundation",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T09:28:46.049Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d95fe18f321f209c"
+  },
+  {
+   "source_job_id": "48a556c641c382c8",
+   "title": "Senior Automotive Electrician",
+   "company": "BAB Leather international",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T08:55:11.734Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=48a556c641c382c8"
+  },
+  {
+   "source_job_id": "6975e1a16e6a1273",
+   "title": "Electrician",
+   "company": "Imperial Automotive",
+   "location": "Chennai",
+   "salary_text": "₹16,000 - ₹22,000 a month",
+   "employment_type": "Full-time, Contractual / Temporary",
+   "posted_at": "2026-09-22T06:34:39.124Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6975e1a16e6a1273"
+  },
+  {
+   "source_job_id": "31c161e4df4f23d5",
+   "title": "Electrician",
+   "company": "Dr. Humayun Speciality Hospital Pvt Ltd",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T04:13:17.246Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=31c161e4df4f23d5"
+  },
+  {
+   "source_job_id": "89f59ac3df3e31b1",
+   "title": "Electrician",
+   "company": "Sree Sumangala Metals & Industries Pvt Ltd",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T05:10:34.274Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=89f59ac3df3e31b1"
+  },
+  {
+   "source_job_id": "eb770b28d2d531be",
+   "title": "Electrician/Plumber/ Driver 4-8 years",
+   "company": "StepsStone Promoters Pvt Ltd",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T13:43:19.113Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eb770b28d2d531be"
+  },
+  {
+   "source_job_id": "df8f6aa6ead2b621",
+   "title": "Maintenance Electrician",
+   "company": "Mechatronics Control Equipments India",
+   "location": "Chennai",
+   "salary_text": "₹22,500 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-19T11:19:02.741Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=df8f6aa6ead2b621"
+  }
+ ]
+}

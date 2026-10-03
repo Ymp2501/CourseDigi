@@ -1,0 +1,267 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "Nm2DPHmPAzUHyA8f0",
+ "fetched_at": "2026-10-02T15:35:59.992Z",
+ "city": "mumbai",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Mumbai",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0035,
+ "items": [
+  {
+   "source_job_id": "b287d9bbf71cbc71",
+   "title": "Fitter",
+   "company": "Samrudhdi Health Equipments pvt. ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-02T11:49:56.077Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b287d9bbf71cbc71"
+  },
+  {
+   "source_job_id": "d6df0443789ee156",
+   "title": "ITI Fitter",
+   "company": "Semon Engg Industries Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-02T05:50:29.645Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d6df0443789ee156"
+  },
+  {
+   "source_job_id": "be6c7058fca5767c",
+   "title": "Plumber/Pipefitter",
+   "company": "Terna Hospital",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-01T13:45:30.188Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=be6c7058fca5767c"
+  },
+  {
+   "source_job_id": "bc27c512682cf958",
+   "title": "iti fitter",
+   "company": "MECH MASTER ENGINEERING & TECHNOLOGY",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T12:58:10.530Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bc27c512682cf958"
+  },
+  {
+   "source_job_id": "a1ca7bfc0f0487ff",
+   "title": "CNC Operator",
+   "company": "NUDES Architectures",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-30T10:19:41.680Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a1ca7bfc0f0487ff"
+  },
+  {
+   "source_job_id": "7d710ebdbf6b49dc",
+   "title": "Plumber",
+   "company": "China Gate Restaurants Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T13:04:59.187Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7d710ebdbf6b49dc"
+  },
+  {
+   "source_job_id": "464dec6f042b4757",
+   "title": "ENGINE FITTER",
+   "company": "Tangar Ship Management",
+   "location": "Mumbai",
+   "posted_at": "2026-09-03T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=464dec6f042b4757"
+  },
+  {
+   "source_job_id": "c29d088f3530a38a",
+   "title": "Crane Maintenance Fitter",
+   "company": "BRIGHT TECH INDUSTRIALS INDIA PVT LTD",
+   "location": "MH (outside the city)",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T04:46:14.466Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c29d088f3530a38a"
+  },
+  {
+   "source_job_id": "61ddcee86a815d0f",
+   "title": "Assembly Fitter",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹34,000 a month",
+   "employment_type": "Full-time, Contractual / Temporary",
+   "posted_at": "2026-09-27T18:49:12.464Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=61ddcee86a815d0f"
+  },
+  {
+   "source_job_id": "f580f8725681664d",
+   "title": "Fitter and Turner",
+   "company": "Fay industries",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹29,254 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T11:17:04.445Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f580f8725681664d"
+  },
+  {
+   "source_job_id": "6c5366f1c1b21deb",
+   "title": "Plumber",
+   "location": "Mumbai",
+   "salary_text": "₹18,000 - ₹32,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-26T08:09:16.038Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6c5366f1c1b21deb"
+  },
+  {
+   "source_job_id": "a1f4d37b09eed2b8",
+   "title": "Fitter",
+   "company": "VINSAK INDIA",
+   "location": "Mumbai",
+   "posted_at": "2026-09-25T13:11:18.611Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a1f4d37b09eed2b8"
+  },
+  {
+   "source_job_id": "711afd979685632e",
+   "title": "CNC Operator – Furniture Manufacturing",
+   "company": "SM Talent & HR Consulting",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T10:06:22.635Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=711afd979685632e"
+  },
+  {
+   "source_job_id": "76c893625080a6ef",
+   "title": "iti fitter",
+   "company": "MAX SPARE Limited",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T09:21:37.672Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=76c893625080a6ef"
+  },
+  {
+   "source_job_id": "0f8c347570736cd8",
+   "title": "Fitter",
+   "location": "MH (outside the city)",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T04:49:47.654Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0f8c347570736cd8"
+  },
+  {
+   "source_job_id": "ccea451996651f28",
+   "title": "ITI fitter",
+   "company": "Aerochamp Aviatio International Pvt. Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T08:17:13.488Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ccea451996651f28"
+  },
+  {
+   "source_job_id": "0d3102ab6d548b2d",
+   "title": "Iti fitter",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹14,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T05:14:35.822Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0d3102ab6d548b2d"
+  },
+  {
+   "source_job_id": "572a3f2d78a84920",
+   "title": "Assembly Fitter",
+   "company": "Stamp IT Robotai & Solutions Pvt. Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹200,000 - ₹300,000 a year",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-23T04:59:49.455Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=572a3f2d78a84920"
+  },
+  {
+   "source_job_id": "19aafc44d6d889ba",
+   "title": "Mechanical Fitter",
+   "company": "Electrolab",
+   "location": "Mumbai",
+   "posted_at": "2026-09-22T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=19aafc44d6d889ba"
+  },
+  {
+   "source_job_id": "0f933a23f01ce14c",
+   "title": "ITI Fitter",
+   "company": "K-Lon Tekno Polymer Pvt Ltd",
+   "location": "MH (outside the city)",
+   "salary_text": "₹16,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-22T07:16:54.318Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0f933a23f01ce14c"
+  },
+  {
+   "source_job_id": "539af1ec94cf72c1",
+   "title": "ITI FITTER",
+   "company": "Precious Alloys Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T05:47:45.561Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=539af1ec94cf72c1"
+  },
+  {
+   "source_job_id": "8134dcf10ea83490",
+   "title": "Plumber Technician",
+   "company": "New Horizon Institute of Technology & Management",
+   "location": "Mumbai",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-21T09:14:50.088Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8134dcf10ea83490"
+  },
+  {
+   "source_job_id": "c9323b704989ec06",
+   "title": "Assembly turner and fitter",
+   "company": "SPC Machines",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-21T06:52:02.133Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c9323b704989ec06"
+  },
+  {
+   "source_job_id": "1b556d5e92e73402",
+   "title": "CNC Operator",
+   "company": "The Innovation Story",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T11:48:55.332Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1b556d5e92e73402"
+  },
+  {
+   "source_job_id": "5bdb790d9a0c9a32",
+   "title": "Assembly Fitter",
+   "company": "Accupack Engineering Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹22,000 - ₹24,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T06:49:44.334Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5bdb790d9a0c9a32"
+  }
+ ]
+}

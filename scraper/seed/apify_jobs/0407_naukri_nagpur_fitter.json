@@ -1,0 +1,90 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "7LtyVvC1pnnVYmN7l",
+ "fetched_at": "2026-10-02T15:35:26.033Z",
+ "city": "nagpur",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Nagpur",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 6,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0034,
+ "items": [
+  {
+   "source_job_id": "210926023956",
+   "title": "Technician To Expert Technician",
+   "company": "Renew",
+   "location": "Nagpur",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-21T17:24:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technician-to-expert-technician-renew-nagpur-dholera-0-to-6-years-210926023956"
+  },
+  {
+   "source_job_id": "200926008963",
+   "title": "Walk-in || Production Trainee Jobs in Pune | Freshers Hiring at KIML",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Nagpur",
+   "salary_text": "2.5-3.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-20T11:34:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-jobs-in-pune-freshers-hiring-at-kiml-talentcorp-solutions-pune-chandrapur-nagpur-wardha-0-to-3-years-200926008963"
+  },
+  {
+   "source_job_id": "170926030341",
+   "title": "Fresher Hiring Production Apprentice | Haier Appliances | Pune",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Nagpur",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T17:02:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-hiring-production-apprentice-haier-appliances-pune-talentcorp-solutions-pune-nagpur-bhandara-wardha-0-to-1-years-170926030341"
+  },
+  {
+   "source_job_id": "070926014675",
+   "title": "Walk-in || Production Trainee Tata Group Of Company",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Nagpur",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T15:47:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainee-tata-group-of-company-talentcorp-solutions-pune-nagpur-gadchiroli-wardha-0-to-2-years-070926014675"
+  },
+  {
+   "source_job_id": "280926503049",
+   "title": "ITI Welder, Turner & Fitter",
+   "company": "Kapilansh Dhatu Udyog",
+   "location": "Nagpur",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:33:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-welder-turner-fitter-kapilansh-dhatu-udyog-pvt-ltd-nagpur-0-to-2-years-280926503049"
+  },
+  {
+   "source_job_id": "070926500060",
+   "title": "Fitter - Mechanical Assembly",
+   "company": "Spacewood Office Solutions",
+   "location": "Nagpur",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-07T11:05:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fitter-mechanical-assembly-spacewood-office-solutions-nagpur-0-to-3-years-070926500060"
+  }
+ ]
+}

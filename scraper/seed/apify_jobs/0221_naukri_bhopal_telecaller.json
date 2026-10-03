@@ -1,0 +1,325 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "Zajd7yeTNOQ8PpOR1",
+ "fetched_at": "2026-10-02T15:37:55.977Z",
+ "city": "bhopal",
+ "source": "naukri",
+ "query": "telecaller, field sales executive",
+ "location": "Bhopal",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 28,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0122,
+ "items": [
+  {
+   "source_job_id": "021026011265",
+   "title": "Sales Executive",
+   "company": "GOVINDAH nutrition",
+   "location": "Bhopal",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:46:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-govindah-nutrition-bhopal-indore-0-to-3-years-021026011265"
+  },
+  {
+   "source_job_id": "300926033060",
+   "title": "Hdfc Sales Officer || Bhopal",
+   "company": "Profex Tech",
+   "location": "Bhopal",
+   "salary_text": "2-2.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T18:07:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hdfc-sales-officer-bhopal-profex-tech-betul-balaghat-pipariya-bhopal-seoni-chhindwara-hoshangabad-0-to-5-years-300926033060"
+  },
+  {
+   "source_job_id": "300926008232",
+   "title": "Business Development Executive",
+   "company": "Phonepe",
+   "location": "Bhopal",
+   "salary_text": "50,000-2.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T11:57:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-development-executive-phonepe-bhopal-indore-jabalpur-0-to-2-years-300926008232"
+  },
+  {
+   "source_job_id": "290926027809",
+   "title": "Customer Support Executive",
+   "company": "Ritu Placements",
+   "location": "Bhopal",
+   "salary_text": "2.25-3.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T15:13:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-ritu-placements-kolkata-bhopal-patna-agra-jaipur-delhi-ncr-0-to-5-years-290926027809"
+  },
+  {
+   "source_job_id": "180425015726",
+   "title": "Business Development Associate - Freshers Hiring- CTC 6.5-7.5 LPA",
+   "company": "PlanetSpark",
+   "location": "Bhopal",
+   "salary_text": "6.5-7.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T10:57:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-development-associate-freshers-hiring-ctc-6-5-7-5-lpa-planetspark-bhopal-agra-gurugram-0-to-3-years-180425015726"
+  },
+  {
+   "source_job_id": "280926012730",
+   "title": "Sales Executive",
+   "company": "Kolonizer Real Business Solutions",
+   "location": "Bhopal",
+   "salary_text": "1.8-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T14:23:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-kolonizer-real-business-solutions-bhopal-0-to-5-years-280926012730"
+  },
+  {
+   "source_job_id": "280926009148",
+   "title": "Hiring For customer support executive (Salary UPTO 38K )-Ahmedabad",
+   "company": "Jobdunia Services",
+   "location": "Bhopal",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T12:31:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-customer-support-executive-salary-upto-38k-ahmedabad-jobdunia-services-bhopal-gwalior-jabalpur-0-to-5-years-280926009148"
+  },
+  {
+   "source_job_id": "260926002725",
+   "title": "Sales Manager",
+   "company": "Midex Vashi Marketing",
+   "location": "Bhopal",
+   "salary_text": "1.5-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T11:56:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-manager-midex-vashi-marketing-bhopal-0-to-5-years-260926002725"
+  },
+  {
+   "source_job_id": "250926930382",
+   "title": "Sales Officer",
+   "company": "Grihum Housing Finance",
+   "location": "Bhopal",
+   "salary_text": "50,000-2.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T17:20:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-officer-grihum-housing-finance-bhopal-0-to-5-years-250926930382"
+  },
+  {
+   "source_job_id": "230926000158",
+   "title": "Work from Home",
+   "company": "Angel Consultants",
+   "location": "Bhopal",
+   "salary_text": "1.5-2.525 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T00:48:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-work-from-home-angel-consultants-bhopal-0-to-5-years-230926000158"
+  },
+  {
+   "source_job_id": "220926047986",
+   "title": "Sales Executive",
+   "company": "Wonder Cement",
+   "location": "Bhopal",
+   "salary_text": "1-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T18:19:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-wonder-cement-bhopal-pohri-0-to-2-years-220926047986"
+  },
+  {
+   "source_job_id": "150926024117",
+   "title": "Field Officer",
+   "company": "Paradise Recruitment Consultant",
+   "location": "Bhopal",
+   "salary_text": "3-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-15T17:05:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-officer-paradise-recruitment-consultant-kolhapur-bhopal-pune-0-to-3-years-150926024117"
+  },
+  {
+   "source_job_id": "120926012245",
+   "title": "Bulk Hiring - BPO Job (Customer Support Executive)",
+   "company": "Aim Placement Services",
+   "location": "Bhopal",
+   "salary_text": "2-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-12T14:07:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bulk-hiring-bpo-customer-support-executive-aim-placement-services-bhubaneswar-kolkata-bhopal-indore-jabalpur-pune-ranchi-raipur-0-to-5-years-120926012245"
+  },
+  {
+   "source_job_id": "100926035056",
+   "title": "International BPO/Fresher/CSE/Customer care/us process voice/chat.",
+   "company": "Ritu Placements",
+   "location": "Bhopal",
+   "salary_text": "2.5-3.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T20:42:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-bpo-fresher-cse-customer-care-us-process-voice-chat-ritu-placements-kota-kolkata-bhopal-lucknow-ranchi-jaipur-0-to-5-years-100926035056"
+  },
+  {
+   "source_job_id": "100926023851",
+   "title": "Hiring Freshers & Experienced | Customer Service Associate | Bhopal",
+   "company": "Sutherland",
+   "location": "Bhopal",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T15:50:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-freshers-experienced-customer-service-associate-bhopal-sutherland-bhopal-0-to-1-years-100926023851"
+  },
+  {
+   "source_job_id": "100926023542",
+   "title": "Customer Relationship Officer",
+   "company": "Corporate Stalwarts",
+   "location": "Bhopal",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T15:44:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-relationship-officer-corporate-stalwarts-bhopal-indore-ujjain-0-to-1-years-100926023542"
+  },
+  {
+   "source_job_id": "020926036429",
+   "title": "Bulk Hiring !!Field Sales Executive!!Apply Now",
+   "company": "Tsmnewindia",
+   "location": "Bhopal",
+   "salary_text": "4-4.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-09T09:24:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bulk-hiring-field-sales-executive-apply-now-tsmnewindia-varanasi-bhopal-indore-0-to-2-years-020926036429"
+  },
+  {
+   "source_job_id": "080926028295",
+   "title": "Hiring Freshers & Experienced | Chat & Email Support | Bhopal",
+   "company": "Sutherland",
+   "location": "Bhopal",
+   "salary_text": "15,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-08T16:57:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-freshers-experienced-chat-email-support-bhopal-sutherland-bhopal-0-to-1-years-080926028295"
+  },
+  {
+   "source_job_id": "080926027942",
+   "title": "Urgent Hiring | Customer Support | Bhopal | Freshers",
+   "company": "Sutherland",
+   "location": "Bhopal",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-08T16:51:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-customer-support-bhopal-freshers-sutherland-bhopal-0-to-1-years-080926027942"
+  },
+  {
+   "source_job_id": "060926003995",
+   "title": "Field Sales Executive",
+   "company": "Roboferocia Innovations",
+   "location": "Bhopal",
+   "salary_text": "2.5-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-06T17:22:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-roboferocia-innovations-bhopal-indore-khandwa-0-to-5-years-060926003995"
+  },
+  {
+   "source_job_id": "060926003169",
+   "title": "Sales Executive",
+   "company": "Bajaj Capital",
+   "location": "Bhopal",
+   "salary_text": "1.75-2.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-06T12:28:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-bajaj-capital-bhopal-0-to-3-years-060926003169"
+  },
+  {
+   "source_job_id": "020926023447",
+   "title": "Medical Representative - Metabolic Care Division",
+   "company": "Wings Biotech",
+   "location": "Bhopal",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-02T15:29:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-medical-representative-metabolic-care-division-wings-biotech-bhopal-mumbai-0-to-5-years-020926023447"
+  },
+  {
+   "source_job_id": "020926019968",
+   "title": "Sales Executive",
+   "company": "Rojgar Mantra Placement Services",
+   "location": "Bhopal",
+   "salary_text": "1-1.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-02T13:58:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-rojgar-mantra-placement-services-bhopal-0-to-2-years-020926019968"
+  },
+  {
+   "source_job_id": "011026501288",
+   "title": "Telecaller",
+   "company": "Insignia Web & Marketing",
+   "location": "Bhopal",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T15:39:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecaller-insignia-web-and-marketing-pvt-ltd-bhopal-0-to-3-years-011026501288"
+  },
+  {
+   "source_job_id": "280926501372",
+   "title": "sales executive",
+   "company": "Techxr Innovations",
+   "location": "Bhopal",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:29:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-techxr-bhopal-0-to-2-years-280926501372"
+  },
+  {
+   "source_job_id": "280926501198",
+   "title": "Sales Officer LAP",
+   "company": "AU Small Finance Bank",
+   "location": "Bhopal",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:28:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-officer-lap-au-financiers-india-limited-bhopal-0-to-6-years-280926501198"
+  },
+  {
+   "source_job_id": "150926500648",
+   "title": "Sales Officer LAP",
+   "company": "AU Small Finance Bank",
+   "location": "Bhopal",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-15T12:21:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-officer-lap-au-financiers-india-limited-bhopal-0-to-3-years-150926500648"
+  },
+  {
+   "source_job_id": "140926503249",
+   "title": "Sales Executive",
+   "company": "Vellko Media",
+   "location": "Bhopal",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-14T16:14:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-vellko-media-bhopal-0-to-2-years-140926503249"
+  }
+ ]
+}

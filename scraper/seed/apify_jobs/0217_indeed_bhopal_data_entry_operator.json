@@ -1,0 +1,75 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "mq7zo2jbd6s4YmU5i",
+ "fetched_at": "2026-10-02T15:37:01.405Z",
+ "city": "bhopal",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Bhopal",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0015,
+ "items": [
+  {
+   "source_job_id": "b82d7f4ba4ad0433",
+   "title": "Back Office Executive",
+   "company": "TCN Trustify",
+   "location": "Bhopal",
+   "salary_text": "₹8,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-30T07:36:32.130Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b82d7f4ba4ad0433"
+  },
+  {
+   "source_job_id": "b63786725aaa8506",
+   "title": "Data Entry Operator cum Office Assistant",
+   "location": "Bhopal",
+   "salary_text": "₹11,731 - ₹33,990 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time, Freelance",
+   "posted_at": "2026-09-27T03:38:36.582Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b63786725aaa8506"
+  },
+  {
+   "source_job_id": "d6159c550a64e722",
+   "title": "Back office Intern",
+   "company": "Unstoppable Welfare Society",
+   "location": "Bhopal",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-24T08:35:57.844Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d6159c550a64e722"
+  },
+  {
+   "source_job_id": "5fb43cd3a9071a7e",
+   "title": "Data Entry Operator",
+   "company": "Punjab Dairy Center",
+   "location": "Bhopal",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T08:46:06.977Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5fb43cd3a9071a7e"
+  },
+  {
+   "source_job_id": "3f040e552b49ad68",
+   "title": "Back Office Executive",
+   "location": "Bhopal",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-22T05:37:08.812Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3f040e552b49ad68"
+  }
+ ]
+}

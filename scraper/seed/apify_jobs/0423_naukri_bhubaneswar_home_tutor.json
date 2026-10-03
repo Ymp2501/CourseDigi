@@ -1,0 +1,277 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "6rjt0L1pt7NDOEnTB",
+ "fetched_at": "2026-10-02T15:38:39.518Z",
+ "city": "bhubaneswar",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Bhubaneswar",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 24,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0106,
+ "items": [
+  {
+   "source_job_id": "300926930030",
+   "title": "Customer Support Chat & Voice Professional",
+   "company": "Daydream Recruiters",
+   "location": "Bhubaneswar",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:48:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-chat-voice-professional-daydream-bhubaneswar-0-to-5-years-300926930030"
+  },
+  {
+   "source_job_id": "300926929663",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Bhubaneswar",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:44:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-bhubaneswar-0-to-5-years-300926929663"
+  },
+  {
+   "source_job_id": "300926929398",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Bhubaneswar",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:41:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-bhubaneswar-0-to-5-years-300926929398"
+  },
+  {
+   "source_job_id": "260926009117",
+   "title": "Front Office Manager",
+   "company": "MBS Facility Management Services",
+   "location": "Bhubaneswar",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Freelance/Homebased",
+   "posted_at": "2026-09-26T20:29:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-front-office-manager-mbs-facility-management-services-bhubaneswar-0-to-3-years-260926009117"
+  },
+  {
+   "source_job_id": "250926029989",
+   "title": "BDM cum Trainer",
+   "company": "Safelance Life Services",
+   "location": "Bhubaneswar",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T17:09:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bdm-trainer-safelance-life-services-bhubaneswar-0-to-3-years-250926029989"
+  },
+  {
+   "source_job_id": "230926933734",
+   "title": "Digital Marketing Intern",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Bhubaneswar",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:30:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-intern-hindco-recruitment-consultants-bhubaneswar-0-to-1-years-230926933734"
+  },
+  {
+   "source_job_id": "230926933719",
+   "title": "Digital Marketing Trainee / Intern",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Bhubaneswar",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:30:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-trainee-intern-hindco-recruitment-consultants-bhubaneswar-0-to-2-years-230926933719"
+  },
+  {
+   "source_job_id": "230926933434",
+   "title": "SEO Intern",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Bhubaneswar",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:28:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-seo-intern-hindco-recruitment-consultants-bhubaneswar-0-to-1-years-230926933434"
+  },
+  {
+   "source_job_id": "230926933243",
+   "title": "Part-Time HR Intern - Job Posting",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Bhubaneswar",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:26:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-part-time-hr-intern-posting-hindco-recruitment-consultants-bhubaneswar-0-to-1-years-230926933243"
+  },
+  {
+   "source_job_id": "230926932838",
+   "title": "SEO Executive",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Bhubaneswar",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-23T17:21:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-seo-executive-hindco-recruitment-consultants-bhubaneswar-0-to-2-years-230926932838"
+  },
+  {
+   "source_job_id": "220926031714",
+   "title": "Data Analyst - Odia Speaker (India)",
+   "company": "Peroptyx",
+   "location": "Bhubaneswar",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Part Time, Freelance/Homebased",
+   "posted_at": "2026-09-22T15:49:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-analyst-odia-speaker-india-peroptyx-bhubaneswar-0-to-5-years-220926031714"
+  },
+  {
+   "source_job_id": "220926000079",
+   "title": "Sales Executive",
+   "company": "Shree Durga Medicine Store",
+   "location": "Bhubaneswar",
+   "salary_text": "1-1.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T00:25:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-shree-durga-medicine-store-bhubaneswar-0-to-2-years-220926000079"
+  },
+  {
+   "source_job_id": "190926020894",
+   "title": "Digital Ad Sales Manager - Odisha.News | Bhubaneswar",
+   "company": "Paperboat Labs",
+   "location": "Bhubaneswar",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-19T20:53:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-ad-sales-manager-odisha-news-bhubaneswar-paperboat-labs-bhubaneswar-0-to-3-years-190926020894"
+  },
+  {
+   "source_job_id": "180926023185",
+   "title": "Social Media Manager",
+   "company": "Airace",
+   "location": "Bhubaneswar",
+   "salary_text": "2.5-4.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T15:46:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-manager-airace-technologies-bhubaneswar-0-to-3-years-180926023185"
+  },
+  {
+   "source_job_id": "180926014273",
+   "title": "Content Writer",
+   "company": "Airace",
+   "location": "Bhubaneswar",
+   "salary_text": "2.5-4.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-18T12:22:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-writer-airace-technologies-bhubaneswar-0-to-3-years-180926014273"
+  },
+  {
+   "source_job_id": "170926025680",
+   "title": "Medical Officer",
+   "company": "GVK Emergency Management and Research Institute (GVK EMRI)",
+   "location": "Bhubaneswar",
+   "salary_text": "4-9 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-17T15:33:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-medical-officer-gvk-emergency-management-and-research-institute-gvk-emri-bhubaneswar-0-to-6-years-170926025680"
+  },
+  {
+   "source_job_id": "120926009533",
+   "title": "Video Editor & Graphic Designer",
+   "company": "Allodermis Health Care",
+   "location": "Bhubaneswar",
+   "salary_text": "2.5-4.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-12T11:13:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-graphic-designer-allodermis-health-care-bhubaneswar-0-to-3-years-120926009533"
+  },
+  {
+   "source_job_id": "040926018077",
+   "title": "AI Graphic Designer/ Image Generator",
+   "company": "Grand Bazaar",
+   "location": "Bhubaneswar",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Part Time, Freelance/Homebased",
+   "posted_at": "2026-09-04T14:44:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ai-graphic-designer-image-generator-grand-bazaar-bhubaneswar-0-to-4-years-040926018077"
+  },
+  {
+   "source_job_id": "030926025803",
+   "title": "Product Visualization Engineer",
+   "company": "Airace",
+   "location": "Bhubaneswar",
+   "salary_text": "2-7 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-03T16:56:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-product-visualization-engineer-airace-technologies-bhubaneswar-0-to-5-years-030926025803"
+  },
+  {
+   "source_job_id": "290926502677",
+   "title": "Social Media Marketing Intern",
+   "company": "Qtonix Software",
+   "location": "Bhubaneswar",
+   "salary_text": "6,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:47:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-marketing-intern-qtonix-software-pvt-ltd-bhubaneswar-0-to-1-years-290926502677"
+  },
+  {
+   "source_job_id": "280926501516",
+   "title": "Pre-sales (Email Marketing) Executive",
+   "company": "Qtonix Software",
+   "location": "Bhubaneswar",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:29:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pre-sales-email-marketing-executive-qtonix-software-pvt-ltd-bhubaneswar-0-to-3-years-280926501516"
+  },
+  {
+   "source_job_id": "140926503275",
+   "title": "Digital Marketing Internship",
+   "company": "Daya Consultancy Services",
+   "location": "Bhubaneswar",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-14T16:19:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-internship-daya-consultancy-services-bhubaneswar-0-to-1-years-140926503275"
+  },
+  {
+   "source_job_id": "100926503755",
+   "title": "Functional Nutritionist Intern",
+   "company": "Hbplus Fit",
+   "location": "Bhubaneswar",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-10T17:37:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-functional-nutritionist-intern-h-b-bhubaneswar-0-to-3-years-100926503755"
+  },
+  {
+   "source_job_id": "040926503264",
+   "title": "Design - Intern",
+   "company": "Iserveu",
+   "location": "Bhubaneswar",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-04T16:26:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-design-intern-iserveu-bhubaneswar-0-to-1-years-040926503264"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "bVrMusUTz7gomAh4x",
+ "fetched_at": "2026-10-03T14:19:04.682Z",
+ "city": "surat",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Surat",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "260926007561",
+   "title": "Solar Plant O&M Technician / Engineer",
+   "company": "Solarcare",
+   "location": "Surat",
+   "salary_text": "1.44-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T17:17:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-plant-o-m-technician-engineer-solarcare-surat-0-to-1-years-260926007561"
+  },
+  {
+   "source_job_id": "250926925444",
+   "title": "Trainee Engineer - Electrical - Fresher",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-25T16:11:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trainee-engineer-electrical-fresher-hindco-recruitment-consultants-surat-0-to-1-years-250926925444"
+  },
+  {
+   "source_job_id": "190626018811",
+   "title": "Electrical Engineer",
+   "company": "Staffing Mart Surat",
+   "location": "Surat",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-20T20:14:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-staffing-mart-surat-valsad-vapi-daman-diu-ankleshwar-surat-vadodara-0-to-2-years-190626018811"
+  },
+  {
+   "source_job_id": "200926014025",
+   "title": "Iti Technician",
+   "company": "Staffing Mart Surat",
+   "location": "Surat",
+   "salary_text": "1.5-3.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-20T19:58:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-technician-staffing-mart-surat-valsad-navsari-bhusawal-ahmedabad-boisar-surat-0-to-3-years-200926014025"
+  },
+  {
+   "source_job_id": "160926037567",
+   "title": "Walk-in || Electrical Technician",
+   "company": "Astek",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-16T16:24:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-technician-astek-surat-0-to-5-years-160926037567"
+  }
+ ]
+}

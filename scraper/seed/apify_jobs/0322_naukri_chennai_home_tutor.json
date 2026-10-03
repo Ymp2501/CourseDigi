@@ -1,0 +1,294 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "W978xytKwFuIVfkM4",
+ "fetched_at": "2026-10-02T15:38:01.753Z",
+ "city": "chennai",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Chennai",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "021026013610",
+   "title": "Digital Marketing Internship Avadi WFO",
+   "company": "Social Kong",
+   "location": "Chennai",
+   "salary_text": "60,000-66,000",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T20:10:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-internship-avadi-wfo-social-kong-chennai-0-to-1-years-021026013610"
+  },
+  {
+   "source_job_id": "021026013246",
+   "title": "Physiotherapist",
+   "company": "VECURA WELLNESS PRIVATE LIMITED",
+   "location": "Chennai",
+   "salary_text": "1-1.75 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T18:51:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-physiotherapist-vecura-wellness-private-limited-chennai-0-to-0-years-021026013246"
+  },
+  {
+   "source_job_id": "171125021560",
+   "title": "Looking For Ambitious Freshers !! Bba/mba/pgdm/b.com/b.tech Apply !!!",
+   "company": "Meraki Organisation",
+   "location": "Chennai",
+   "salary_text": "3-6 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T17:07:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-looking-for-ambitious-freshers-bba-mba-pgdm-b-com-b-tech-apply-meraki-organisation-chennai-0-to-1-years-171125021560"
+  },
+  {
+   "source_job_id": "021026000104",
+   "title": "English Trainer",
+   "company": "Oasis India",
+   "location": "Chennai",
+   "salary_text": "3.12-3.36 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T00:15:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-english-trainer-oasis-india-chennai-0-to-4-years-021026000104"
+  },
+  {
+   "source_job_id": "011026036251",
+   "title": "Digital Marketing Executive",
+   "company": "Malayala Manorama",
+   "location": "Chennai",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:35:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-malayala-manorama-chennai-0-to-2-years-011026036251"
+  },
+  {
+   "source_job_id": "011026936030",
+   "title": "Human Resource Intern",
+   "company": "Bonito Designs",
+   "location": "Chennai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:33:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-bonito-designs-chennai-0-to-1-years-011026936030"
+  },
+  {
+   "source_job_id": "011026935926",
+   "title": "CSR Intern - Community Outreach & Program Support",
+   "company": "Anika Industries",
+   "location": "Chennai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:31:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-csr-intern-community-outreach-program-support-anika-industries-chennai-0-to-1-years-011026935926"
+  },
+  {
+   "source_job_id": "011026935839",
+   "title": "Operations Coordinator - Projects (CSR)",
+   "company": "Anika Industries",
+   "location": "Chennai",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:30:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-coordinator-projects-csr-anika-industries-chennai-0-to-1-years-011026935839"
+  },
+  {
+   "source_job_id": "011026035820",
+   "title": "HR Recruiter (Female) job openings in Chennai",
+   "company": "Talentio Technologies",
+   "location": "Chennai",
+   "salary_text": "1.75-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:30:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-recruiter-female-openings-in-chennai-talentio-technologies-tambaram-chennai-0-to-5-years-011026035820"
+  },
+  {
+   "source_job_id": "011026935158",
+   "title": "Recruiter Specialist",
+   "company": "The House of Abhinandan Lodha",
+   "location": "Chennai",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:23:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-specialist-the-house-of-abhinandan-lodha-chennai-0-to-5-years-011026935158"
+  },
+  {
+   "source_job_id": "011026931855",
+   "title": "Executive / Sr. Executive – Sales & Business Development",
+   "company": "Friday Code",
+   "location": "Chennai",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:48:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-executive-sr-executive-sales-business-development-friday-code-private-limited-chennai-0-to-3-years-011026931855"
+  },
+  {
+   "source_job_id": "011026931814",
+   "title": "Content & Creative Strategy Professional",
+   "company": "Friday Code",
+   "location": "Chennai",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:47:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-creative-strategy-professional-friday-code-private-limited-chennai-0-to-3-years-011026931814"
+  },
+  {
+   "source_job_id": "011026031055",
+   "title": "Urgent Hiring!! - Tamil Voice Process (For Women) - Needed Freshers",
+   "company": "Ethics Development Support",
+   "location": "Chennai",
+   "salary_text": "1.75-2.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T17:37:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-tamil-voice-process-for-women-needed-freshers-ethics-development-support-tambaram-chennai-0-to-1-years-011026031055"
+  },
+  {
+   "source_job_id": "261125933557",
+   "title": "Telephonic Counsellor",
+   "company": "GVK Emergency Management and Research Institute (GVK EMRI)",
+   "location": "Chennai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T16:49:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telephonic-counsellor-gvk-emergency-management-and-research-institute-gvk-emri-chennai-0-to-1-years-261125933557"
+  },
+  {
+   "source_job_id": "011026024151",
+   "title": "Video Editor",
+   "company": "Nagalakshmi",
+   "location": "Chennai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T16:13:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-nagalakshmi-chennai-0-to-5-years-011026024151"
+  },
+  {
+   "source_job_id": "011026024039",
+   "title": "Digital Marketing Executive",
+   "company": "Insakal Services",
+   "location": "Chennai",
+   "salary_text": "1.56-2.04 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T16:10:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-insakal-services-chennai-0-to-1-years-011026024039"
+  },
+  {
+   "source_job_id": "011026012570",
+   "title": "HR Recruiter || Work From Home",
+   "company": "Takecare Manpower Services",
+   "location": "Chennai",
+   "salary_text": "1-1.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T10:48:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-recruiter-work-from-home-takecare-manpower-services-chennai-0-to-2-years-011026012570"
+  },
+  {
+   "source_job_id": "110125004527",
+   "title": "Work from Home tutor - CTC(4-5 LPA)",
+   "company": "PlanetSpark",
+   "location": "Chennai",
+   "salary_text": "4-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Part Time, Freelance/Homebased",
+   "posted_at": "2026-10-01T10:46:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-work-from-home-tutor-ctc-4-5-lpa-planetspark-chennai-0-to-5-years-110125004527"
+  },
+  {
+   "source_job_id": "011026011608",
+   "title": "Freshers, Sal 18k To 30k net - US Voice Process",
+   "company": "Creative Hands HR",
+   "location": "Chennai",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T10:19:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-sal-18k-to-30k-net-us-voice-process-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-011026011608"
+  },
+  {
+   "source_job_id": "011026010900",
+   "title": "Associate - People Operations & Market Research",
+   "company": "Protechsoft Technologies",
+   "location": "Chennai",
+   "salary_text": "5-8 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T09:42:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-associate-people-operations-market-research-protechsoft-technologies-chennai-0-to-1-years-011026010900"
+  },
+  {
+   "source_job_id": "300926035919",
+   "title": "Interior Sales Executive",
+   "company": "Urban Walls",
+   "location": "Chennai",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T20:52:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-interior-sales-executive-urban-walls-chennai-0-to-6-years-300926035919"
+  },
+  {
+   "source_job_id": "300926034444",
+   "title": "Content Writer",
+   "company": "iOPEX",
+   "location": "Chennai",
+   "salary_text": "1-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T18:50:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-writer-iopex-chennai-0-to-5-years-300926034444"
+  },
+  {
+   "source_job_id": "300926930015",
+   "title": "Customer Support Chat & Voice Professional",
+   "company": "Daydream Recruiters",
+   "location": "Chennai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:48:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-chat-voice-professional-daydream-chennai-0-to-5-years-300926930015"
+  },
+  {
+   "source_job_id": "300926929649",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Chennai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:44:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-chennai-0-to-5-years-300926929649"
+  },
+  {
+   "source_job_id": "300926929380",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Chennai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:41:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-chennai-0-to-5-years-300926929380"
+  }
+ ]
+}

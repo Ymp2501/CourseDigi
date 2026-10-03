@@ -1,0 +1,45 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "fhDap6eUiwen0oXc6",
+ "fetched_at": "2026-10-02T15:39:54.836Z",
+ "city": "kanpur",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Kanpur",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "ca23df65ef154ac4",
+   "title": "Electrician",
+   "location": "UP (outside the city)",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T12:15:02.430Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ca23df65ef154ac4"
+  },
+  {
+   "source_job_id": "6d4a37b1c7f7a476",
+   "title": "Electrician",
+   "company": "ganpati infrastructure development company",
+   "location": "UP (outside the city)",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-28T07:22:46.993Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6d4a37b1c7f7a476"
+  }
+ ]
+}

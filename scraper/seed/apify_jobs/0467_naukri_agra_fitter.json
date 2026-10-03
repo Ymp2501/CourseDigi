@@ -1,0 +1,57 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "hQLOF1nylbVQ7D3mg",
+ "fetched_at": "2026-10-02T15:45:03.260Z",
+ "city": "agra",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Agra",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 3,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0022,
+ "items": [
+  {
+   "source_job_id": "220926504684",
+   "title": "Plumber",
+   "company": "The Kisan Sahkari Chini Mills Ltd. Gajraula-hasanpur Amroha",
+   "location": "Agra",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T18:31:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-plumber-the-kisan-sahkari-chini-mills-ltd-gajraula-hasanpur-amroha-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-4-years-220926504684"
+  },
+  {
+   "source_job_id": "220926504669",
+   "title": "Machinist",
+   "company": "The Kisan Sahkari Chini Mills Ltd. Gajraula-hasanpur Amroha",
+   "location": "Agra",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T18:31:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machinist-the-kisan-sahkari-chini-mills-ltd-gajraula-hasanpur-amroha-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-4-years-220926504669"
+  },
+  {
+   "source_job_id": "220926504455",
+   "title": "Turner",
+   "company": "The Kisan Sahkari Chini Mills Ltd. Gajraula-hasanpur Amroha",
+   "location": "Agra",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-22T18:23:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-turner-the-kisan-sahkari-chini-mills-ltd-gajraula-hasanpur-amroha-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-4-years-220926504455"
+  }
+ ]
+}

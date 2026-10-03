@@ -1,0 +1,115 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "nPq8ljDbPPO6fPizx",
+ "fetched_at": "2026-10-02T15:40:18.871Z",
+ "city": "kolkata",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Kolkata",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 9,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0019,
+ "items": [
+  {
+   "source_job_id": "60942f60677fc82a",
+   "title": "Pharmacy Assistant",
+   "company": "New Town Nursing Home Diagnostic Co. Pvt. Ltd.",
+   "location": "Kolkata",
+   "salary_text": "₹8,086 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-30T13:46:19.909Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=60942f60677fc82a"
+  },
+  {
+   "source_job_id": "109a9c69b77720bf",
+   "title": "Accounts Assistant",
+   "company": "GREENO BAGS",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-09-30T11:30:05.092Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=109a9c69b77720bf"
+  },
+  {
+   "source_job_id": "555e80d72f75fe03",
+   "title": "Store Cashier",
+   "company": "Kaligodam",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T11:45:23.422Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=555e80d72f75fe03"
+  },
+  {
+   "source_job_id": "ebe3acac017b8fc3",
+   "title": "Accounts Assistant",
+   "company": "Haque & Associates",
+   "location": "Kolkata",
+   "salary_text": "₹8,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T07:25:25.076Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ebe3acac017b8fc3"
+  },
+  {
+   "source_job_id": "c603e218270f76d4",
+   "title": "Accounts Assistant",
+   "company": "HumanLink India",
+   "location": "Kolkata",
+   "salary_text": "₹13,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T07:15:19.375Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c603e218270f76d4"
+  },
+  {
+   "source_job_id": "080d673b3a49680b",
+   "title": "Accounts Assistant",
+   "company": "Accor",
+   "location": "Kolkata",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-29T06:19:02.766Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=080d673b3a49680b"
+  },
+  {
+   "source_job_id": "9d93fd78da71292e",
+   "title": "Accounts Assistant",
+   "company": "SHEFIELD CONSTRUCTION",
+   "location": "Kolkata",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-23T08:08:45.382Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9d93fd78da71292e"
+  },
+  {
+   "source_job_id": "2df0e47e0f00f1b7",
+   "title": "Pharmacy Assistant",
+   "company": "myMD Healthcare Pvt Ltd",
+   "location": "Kolkata",
+   "salary_text": "₹14,000 - ₹16,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-09-22T13:25:02.960Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2df0e47e0f00f1b7"
+  },
+  {
+   "source_job_id": "1fe36bb3102eb75b",
+   "title": "Accounts Assistant",
+   "company": "Nikkon Ferro Private Limited",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-09-19T12:23:44.326Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1fe36bb3102eb75b"
+  }
+ ]
+}

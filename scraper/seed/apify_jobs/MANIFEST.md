@@ -208,3 +208,271 @@ Format of every `*.json`: `coursedigi.apify_jobs.v1`, one file per actor run (se
 | 0133_naukri_agra_home_tutor.json | JgkOKNQmZnXZMusE9 | naukri | 11 | 10 | $0.0054 |
 
 Agra estimated spend: **$0.029**.
+
+# Deeper collection (2026-10-02/03, owner decision: up to $1.50)
+
+Same actors, queries, fields and redaction as above; Indeed limit 100 per query group, Naukri 50 (8 big cities) or 25. Five parallel workers (A-E). After conversion, 22 items whose employer was a private person's name were removed by hand review (counted in `items_dropped_pii`).
+
+## Deeper collection, worker A (2026-10-02)
+
+| file | run | city | board | items fetched | kept | est. cost |
+|---|---|---|---|---|---|---|
+| 0134_indeed_delhi_electrician.json | 5Rq4d9o6ZWwUoTJkW | delhi | indeed | 14 | 14 | $0.0024 |
+| 0135_indeed_delhi_fitter.json | h7kJvOrFB82C6i05U | delhi | indeed | 7 | 7 | $0.0017 |
+| 0136_indeed_delhi_telecaller.json | wgUbRZcNDfav9pQNX | delhi | indeed | 56 | 56 | $0.0066 |
+| 0137_indeed_delhi_home_tutor.json | qaibwzjviu8LuyJrr | delhi | indeed | 30 | 30 | $0.0040 |
+| 0138_naukri_delhi_fitter.json | B2ZcfbiFrIQQZL4aK | delhi | naukri | 19 | 19 | $0.0086 |
+| 0139_naukri_delhi_accounts_assistant.json | a8Z409yU3R9855BIp | delhi | naukri | 50 | 50 | $0.0210 |
+| 0140_indeed_delhi_data_entry_operator.json | DJHmHtiXJ3khcxrGj | delhi | indeed | 25 | 25 | $0.0035 |
+| 0141_indeed_delhi_accounts_assistant.json | mMS8CVOaeceolYQI1 | delhi | indeed | 16 | 16 | $0.0026 |
+| 0142_naukri_delhi_electrician.json | HVsPN4bLknJbY1HMJ | delhi | naukri | 16 | 16 | $0.0074 |
+| 0143_naukri_delhi_data_entry_operator.json | G84DRDBoeTYvKND4L | delhi | naukri | 50 | 50 | $0.0210 |
+| 0144_naukri_delhi_home_tutor.json | 1bGfML82Su3Kc2PbX | delhi | naukri | 50 | 50 | $0.0210 |
+| 0145_naukri_delhi_telecaller.json | jL03BudcnSoofRSFM | delhi | naukri | 50 | 50 | $0.0210 |
+| 0146_indeed_mumbai_electrician.json | EzKLHDgIkzTanWa8c | mumbai | indeed | 23 | 23 | $0.0033 |
+| 0147_indeed_mumbai_fitter.json | Nm2DPHmPAzUHyA8f0 | mumbai | indeed | 25 | 25 | $0.0035 |
+| 0148_indeed_mumbai_data_entry_operator.json | CPEjo1Gun8R45a4Wj | mumbai | indeed | 94 | 94 | $0.0104 |
+| 0149_indeed_mumbai_telecaller.json | f8OwAcLWj2L8wuPSH | mumbai | indeed | 72 | 72 | $0.0082 |
+| 0150_indeed_mumbai_home_tutor.json | trbzzXeIhahfamjdV | mumbai | indeed | 54 | 54 | $0.0064 |
+| 0151_naukri_mumbai_electrician.json | uO1X2JZuwrvNtiJlv | mumbai | naukri | 22 | 22 | $0.0098 |
+| 0152_indeed_mumbai_accounts_assistant.json | SgnYdVziQLg5RN8Xx | mumbai | indeed | 55 | 55 | $0.0065 |
+| 0153_naukri_mumbai_fitter.json | nG4LgsEDVM0k27vgU | mumbai | naukri | 19 | 19 | $0.0086 |
+| 0154_naukri_mumbai_data_entry_operator.json | Wxt6GPjEua4kMQZri | mumbai | naukri | 50 | 50 | $0.0210 |
+| 0155_naukri_mumbai_telecaller.json | RD0YuFPdMnMHdYCjR | mumbai | naukri | 50 | 50 | $0.0210 |
+| 0156_naukri_mumbai_accounts_assistant.json | FBtRWi9MunyOJeNmQ | mumbai | naukri | 50 | 50 | $0.0210 |
+| 0157_naukri_mumbai_home_tutor.json | r2Luwh1sMXwZnAaKB | mumbai | naukri | 50 | 50 | $0.0210 |
+| 0158_indeed_bengaluru_electrician.json | fU7UAROAVSZafxlP1 | bengaluru | indeed | 17 | 17 | $0.0027 |
+| 0159_indeed_bengaluru_fitter.json | 0McsjQplhWsNSwURH | bengaluru | indeed | 20 | 20 | $0.0030 |
+| 0160_indeed_bengaluru_data_entry_operator.json | o3hGYUcIEdMCoooqt | bengaluru | indeed | 27 | 27 | $0.0037 |
+| 0161_indeed_bengaluru_telecaller.json | VNfDVQve77Z1nDhul | bengaluru | indeed | 44 | 44 | $0.0054 |
+| 0162_indeed_bengaluru_accounts_assistant.json | G6uk4Aj4L8bg8fYL2 | bengaluru | indeed | 14 | 14 | $0.0024 |
+| 0163_indeed_bengaluru_home_tutor.json | CAL4QTDWDs9zz1lOP | bengaluru | indeed | 20 | 20 | $0.0030 |
+| 0164_naukri_bengaluru_electrician.json | 1bePqlDNcLA5qcsuk | bengaluru | naukri | 23 | 23 | $0.0102 |
+| 0165_naukri_bengaluru_fitter.json | ZpId69HMNLfxGFVlf | bengaluru | naukri | 26 | 26 | $0.0114 |
+| 0166_naukri_bengaluru_telecaller.json | HeVMHCV5vr6IhdVzU | bengaluru | naukri | 50 | 50 | $0.0210 |
+| 0167_naukri_bengaluru_data_entry_operator.json | ZZObSkHcws5nOP4CT | bengaluru | naukri | 50 | 50 | $0.0210 |
+| 0168_naukri_bengaluru_accounts_assistant.json | KJ0TI1pTXZO5ePfdQ | bengaluru | naukri | 50 | 50 | $0.0210 |
+| 0169_naukri_bengaluru_home_tutor.json | PjqEJiHh7dXLsv4gl | bengaluru | naukri | 50 | 50 | $0.0210 |
+| 0170_indeed_hyderabad_electrician.json | OB2qXpC8nh1QZppgl | hyderabad | indeed | 15 | 15 | $0.0025 |
+| 0171_indeed_hyderabad_fitter.json | UXesHCmtFKBArPWwz | hyderabad | indeed | 13 | 13 | $0.0023 |
+| 0172_indeed_hyderabad_data_entry_operator.json | rTvbv28cpcpSN11vl | hyderabad | indeed | 12 | 12 | $0.0022 |
+| 0173_indeed_hyderabad_telecaller.json | Y143kEaQzq2ybLoF5 | hyderabad | indeed | 27 | 27 | $0.0037 |
+| 0174_indeed_hyderabad_accounts_assistant.json | 21JyoRphQtoZjzV04 | hyderabad | indeed | 8 | 8 | $0.0018 |
+| 0175_indeed_hyderabad_home_tutor.json | 0hKcePFVpu11yBqtA | hyderabad | indeed | 7 | 7 | $0.0017 |
+
+Worker A estimated spend: **$0.402**.
+
+## Deeper collection, worker B (2026-10-02)
+
+| file | run | city | board | items fetched | kept | est. cost |
+|---|---|---|---|---|---|---|
+| 0200_indeed_patna_electrician.json | QhdDIk8nwcXw0b2Xd | patna | indeed | 2 | 2 | $0.0012 |
+| 0201_indeed_patna_data_entry_operator.json | QVeo5Dte6EQPq56pC | patna | indeed | 25 | 25 | $0.0035 |
+| 0202_indeed_patna_accounts_assistant.json | hdnCNzkcm9VubogyK | patna | indeed | 2 | 2 | $0.0012 |
+| 0203_indeed_patna_home_tutor.json | kvT8DcvNzEQc1B5Zw | patna | indeed | 3 | 3 | $0.0013 |
+| 0204_naukri_patna_electrician.json | yGJIiNJOpAVE2Xnbu | patna | naukri | 1 | 1 | $0.0014 |
+| 0205_naukri_patna_accounts_assistant.json | itaN63AaGYxkGH5CH | patna | naukri | 4 | 4 | $0.0026 |
+| 0206_naukri_patna_home_tutor.json | aBoQjOfZLq7E8UE1h | patna | naukri | 7 | 7 | $0.0038 |
+| 0207_indeed_patna_fitter.json | kAzm3Xt7JkTEnn6Nj | patna | indeed | 0 | 0 | $0.0010 |
+| 0208_indeed_patna_telecaller.json | s90DJW0gH6vrlk1Fy | patna | indeed | 11 | 11 | $0.0021 |
+| 0209_naukri_patna_fitter.json | 4gbzxq8cghUfoDiiQ | patna | naukri | 2 | 2 | $0.0018 |
+| 0210_naukri_patna_telecaller.json | ETrX9gpXZy2WjMUht | patna | naukri | 16 | 16 | $0.0074 |
+| 0211_naukri_patna_data_entry_operator.json | sGzgKvblzqpTlfYSm | patna | naukri | 5 | 5 | $0.0030 |
+| 0212_indeed_bhopal_electrician.json | SsWm1XJMYQw6T2U5J | bhopal | indeed | 0 | 0 | $0.0010 |
+| 0213_indeed_bhopal_fitter.json | RWycMaLAgFL3SmTey | bhopal | indeed | 0 | 0 | $0.0010 |
+| 0214_indeed_bhopal_telecaller.json | cN0QSHFhgWInSYS9m | bhopal | indeed | 12 | 12 | $0.0022 |
+| 0215_indeed_bhopal_accounts_assistant.json | jEwrqfNJu3FdffVz5 | bhopal | indeed | 1 | 1 | $0.0011 |
+| 0216_indeed_bhopal_home_tutor.json | hRacc5W1RTK5mxC8p | bhopal | indeed | 2 | 2 | $0.0012 |
+| 0217_indeed_bhopal_data_entry_operator.json | mq7zo2jbd6s4YmU5i | bhopal | indeed | 5 | 5 | $0.0015 |
+| 0218_naukri_bhopal_electrician.json | wfxwWX9rGVLuZoHhP | bhopal | naukri | 1 | 1 | $0.0014 |
+| 0219_naukri_bhopal_fitter.json | XTiOrnTG8WZkcMDC0 | bhopal | naukri | 1 | 1 | $0.0014 |
+| 0220_naukri_bhopal_data_entry_operator.json | GeSJQTmozVjvrKDmD | bhopal | naukri | 12 | 12 | $0.0058 |
+| 0221_naukri_bhopal_telecaller.json | Zajd7yeTNOQ8PpOR1 | bhopal | naukri | 28 | 28 | $0.0122 |
+| 0222_naukri_bhopal_accounts_assistant.json | UgSFHTwDTIwVVtnBe | bhopal | naukri | 2 | 2 | $0.0018 |
+| 0223_naukri_bhopal_home_tutor.json | Tn1N9jnIKtuuOhtjv | bhopal | naukri | 16 | 16 | $0.0074 |
+| 0224_indeed_indore_electrician.json | nLcJCMYzZbfL6E8C5 | indore | indeed | 3 | 3 | $0.0013 |
+| 0225_indeed_indore_fitter.json | RSoJrJgOUq0p1Fiva | indore | indeed | 2 | 2 | $0.0012 |
+| 0226_indeed_indore_data_entry_operator.json | ammsoeXfEDtkG6WNO | indore | indeed | 12 | 12 | $0.0022 |
+| 0227_indeed_indore_telecaller.json | tG8aAvIoXGcxseeMb | indore | indeed | 14 | 14 | $0.0024 |
+| 0228_indeed_indore_accounts_assistant.json | EtYHtTHfDdFb0cgcD | indore | indeed | 4 | 4 | $0.0014 |
+| 0229_indeed_indore_home_tutor.json | i0vcIafJkLOsdLnWg | indore | indeed | 6 | 6 | $0.0016 |
+| 0230_naukri_indore_electrician.json | hWdsKWbdCtcYBqC0v | indore | naukri | 3 | 3 | $0.0022 |
+| 0231_naukri_indore_fitter.json | htl5XHFhtPiHk13QD | indore | naukri | 4 | 4 | $0.0026 |
+| 0232_naukri_indore_data_entry_operator.json | SHt2mdJ3V0OTCvIvP | indore | naukri | 36 | 36 | $0.0154 |
+| 0233_naukri_indore_telecaller.json | u4UafEInOI06PFuz6 | indore | naukri | 50 | 50 | $0.0210 |
+| 0234_naukri_indore_accounts_assistant.json | iEsV9hcfqmUqibmwv | indore | naukri | 7 | 7 | $0.0038 |
+| 0235_naukri_indore_home_tutor.json | s7949pMfPsR6Lt1Rj | indore | naukri | 34 | 34 | $0.0146 |
+| 0236_indeed_kanpur_electrician.json | fhDap6eUiwen0oXc6 | kanpur | indeed | 2 | 2 | $0.0012 |
+| 0237_indeed_kanpur_fitter.json | tAR7ZwzmqbXeOXQcE | kanpur | indeed | 0 | 0 | $0.0010 |
+| 0238_indeed_kanpur_data_entry_operator.json | nQey3ZQDcbF7ckdvJ | kanpur | indeed | 9 | 9 | $0.0019 |
+| 0239_indeed_kanpur_telecaller.json | wP3OAh8oANvidy60x | kanpur | indeed | 24 | 24 | $0.0034 |
+| 0240_indeed_kanpur_accounts_assistant.json | mJNyBJxWFMGfePBQh | kanpur | indeed | 4 | 4 | $0.0014 |
+| 0241_indeed_kanpur_home_tutor.json | 6onQuM7V9pAGJQjF9 | kanpur | indeed | 2 | 2 | $0.0012 |
+| 0242_naukri_kanpur_electrician.json | 4LuY8Q38uKj6ZsOxY | kanpur | naukri | 2 | 2 | $0.0018 |
+| 0243_naukri_kanpur_fitter.json | 0TnSZ685oMIWdObof | kanpur | naukri | 5 | 5 | $0.0030 |
+| 0244_naukri_kanpur_data_entry_operator.json | l8dgeq16iQ1EyxuNZ | kanpur | naukri | 4 | 4 | $0.0026 |
+| 0245_naukri_kanpur_telecaller.json | qMUsFf2Z8oiXFFPuz | kanpur | naukri | 21 | 21 | $0.0094 |
+| 0246_naukri_kanpur_accounts_assistant.json | xDeiYXJ7L7pyEog6b | kanpur | naukri | 1 | 1 | $0.0014 |
+| 0247_naukri_kanpur_home_tutor.json | VayArVJwllfgaV5qE | kanpur | naukri | 12 | 12 | $0.0058 |
+
+Worker B estimated spend: **$0.172**.
+
+## Deeper collection, worker C (2026-10-02)
+
+| file | run | city | board | items fetched | kept | est. cost |
+|---|---|---|---|---|---|---|
+| 0300_indeed_pune_electrician.json | kteek9WeVlscmJF55 | pune | indeed | 16 | 16 | $0.0026 |
+| 0301_indeed_pune_fitter.json | 2sfafeuNMyUXI1Nd5 | pune | indeed | 14 | 14 | $0.0024 |
+| 0302_indeed_pune_data_entry_operator.json | Ya4qybIanGJ6vKEUm | pune | indeed | 53 | 53 | $0.0063 |
+| 0303_indeed_pune_telecaller.json | VVnbkgQaKztmco546 | pune | indeed | 33 | 33 | $0.0043 |
+| 0304_indeed_pune_accounts_assistant.json | uv3PXxAyrKt5UbBWs | pune | indeed | 17 | 17 | $0.0027 |
+| 0305_naukri_pune_telecaller.json | pGhwqKorkTLhyUrrX | pune | naukri | 25 | 25 | $0.0110 |
+| 0306_naukri_pune_accounts_assistant.json | xVOasHXDeIfNDwMas | pune | naukri | 25 | 24 | $0.0110 |
+| 0307_indeed_pune_home_tutor.json | Jr1K7Bwkeanr5m7Mv | pune | indeed | 7 | 7 | $0.0017 |
+| 0308_naukri_pune_electrician.json | 8wYgebwSSYktQfCEF | pune | naukri | 25 | 25 | $0.0110 |
+| 0309_naukri_pune_fitter.json | xL51oo2gThpXzmOGN | pune | naukri | 25 | 25 | $0.0110 |
+| 0310_naukri_pune_home_tutor.json | 0ztosHycGJiPKHvvH | pune | naukri | 25 | 25 | $0.0110 |
+| 0311_naukri_pune_data_entry_operator.json | TD0tFMv0w0YrTK6Xc | pune | naukri | 25 | 25 | $0.0110 |
+| 0312_indeed_chennai_electrician.json | w3LCjWp9VSzyfIhKe | chennai | indeed | 35 | 35 | $0.0045 |
+| 0313_indeed_chennai_telecaller.json | F9Nn728dHnpi0QeSn | chennai | indeed | 51 | 51 | $0.0061 |
+| 0314_indeed_chennai_fitter.json | DTSwt9ogL2cGQ3HLb | chennai | indeed | 39 | 39 | $0.0049 |
+| 0315_indeed_chennai_data_entry_operator.json | dNlCAMdXFnQzdChlJ | chennai | indeed | 23 | 23 | $0.0033 |
+| 0316_indeed_chennai_accounts_assistant.json | WftvE1oU9yGYbXmGr | chennai | indeed | 31 | 31 | $0.0041 |
+| 0317_indeed_chennai_home_tutor.json | 0wh5B0pzfHfFvOhrC | chennai | indeed | 11 | 11 | $0.0021 |
+| 0318_naukri_chennai_electrician.json | up1ZY4fRpaFlbGJpS | chennai | naukri | 25 | 25 | $0.0110 |
+| 0319_naukri_chennai_fitter.json | N5BJ7dRX7kVpHbffn | chennai | naukri | 21 | 21 | $0.0094 |
+| 0320_naukri_chennai_data_entry_operator.json | i1Ve5H59btXv0Lskf | chennai | naukri | 25 | 25 | $0.0110 |
+| 0321_naukri_chennai_accounts_assistant.json | naVyMCVjkgjoh1yRj | chennai | naukri | 25 | 23 | $0.0110 |
+| 0322_naukri_chennai_home_tutor.json | W978xytKwFuIVfkM4 | chennai | naukri | 25 | 25 | $0.0110 |
+| 0323_naukri_chennai_telecaller.json | OeeCpbqI7X6V1iqa6 | chennai | naukri | 25 | 25 | $0.0110 |
+| 0324_indeed_ahmedabad_electrician.json | BrLZEnoTLYRiUxTNh | ahmedabad | indeed | 12 | 12 | $0.0022 |
+| 0325_indeed_ahmedabad_fitter.json | O9QhQIDaRvtJam0IG | ahmedabad | indeed | 28 | 28 | $0.0038 |
+| 0326_indeed_ahmedabad_accounts_assistant.json | o5Y0anSTMdvafB6hl | ahmedabad | indeed | 15 | 15 | $0.0025 |
+| 0327_indeed_ahmedabad_telecaller.json | k2K6DgIWe0gJnqQzf | ahmedabad | indeed | 47 | 47 | $0.0057 |
+| 0328_indeed_ahmedabad_home_tutor.json | 2grgepVKCL79zp8Pu | ahmedabad | indeed | 16 | 16 | $0.0026 |
+| 0329_indeed_ahmedabad_data_entry_operator.json | g1cC4Y7RiumxHEUtp | ahmedabad | indeed | 43 | 43 | $0.0053 |
+| 0330_naukri_ahmedabad_electrician.json | I3t1AVFCFA171Dbka | ahmedabad | naukri | 12 | 12 | $0.0058 |
+| 0331_naukri_ahmedabad_fitter.json | 3Epmkar7BEHL14MgI | ahmedabad | naukri | 17 | 17 | $0.0078 |
+| 0332_naukri_ahmedabad_data_entry_operator.json | 7zZ89iOIPx7gRlAPI | ahmedabad | naukri | 25 | 25 | $0.0110 |
+| 0333_naukri_ahmedabad_telecaller.json | kPJ62hP9rMgqfJjZC | ahmedabad | naukri | 25 | 25 | $0.0110 |
+| 0334_naukri_ahmedabad_home_tutor.json | 4SNujzrOIPnWTWNcb | ahmedabad | naukri | 25 | 25 | $0.0110 |
+| 0335_naukri_ahmedabad_accounts_assistant.json | rCvhMo2Jnd6YBKV28 | ahmedabad | naukri | 25 | 25 | $0.0110 |
+| 0336_indeed_kolkata_electrician.json | QbjF3mqPZZo5inAfk | kolkata | indeed | 6 | 6 | $0.0016 |
+| 0337_indeed_kolkata_fitter.json | W5aGOd0fSBHhm49Cz | kolkata | indeed | 6 | 6 | $0.0016 |
+| 0338_indeed_kolkata_data_entry_operator.json | dsVz4q7IohVlRF94z | kolkata | indeed | 35 | 35 | $0.0045 |
+| 0339_indeed_kolkata_telecaller.json | Qbaqfi30DPeKygPmY | kolkata | indeed | 34 | 34 | $0.0044 |
+| 0340_indeed_kolkata_accounts_assistant.json | nPq8ljDbPPO6fPizx | kolkata | indeed | 9 | 9 | $0.0019 |
+| 0341_indeed_kolkata_home_tutor.json | cKmnVULBELiW4R6c7 | kolkata | indeed | 10 | 10 | $0.0020 |
+| 0342_naukri_kolkata_electrician.json | G1BtN9RS0wqiwjeDT | kolkata | naukri | 7 | 7 | $0.0038 |
+| 0343_naukri_kolkata_fitter.json | YbCpmUX3Qyk7ymNFE | kolkata | naukri | 3 | 3 | $0.0022 |
+| 0344_naukri_kolkata_data_entry_operator.json | HOArDFlKgI1pWoayR | kolkata | naukri | 25 | 24 | $0.0110 |
+| 0345_naukri_kolkata_telecaller.json | aec4ifLXSlhMjUP4x | kolkata | naukri | 25 | 25 | $0.0110 |
+| 0346_naukri_kolkata_accounts_assistant.json | pu3xvviGyFGCznUyU | kolkata | naukri | 21 | 21 | $0.0094 |
+| 0347_naukri_kolkata_home_tutor.json | DgcPya1gBgzKozGHX | kolkata | naukri | 25 | 25 | $0.0110 |
+
+Worker C estimated spend: **$0.320**.
+
+## Deeper collection, worker D (2026-10-02)
+
+| file | run | city | board | items fetched | kept | est. cost |
+|---|---|---|---|---|---|---|
+| 0400_indeed_nagpur_electrician.json | AYXQhwIhKwtxb0n5V | nagpur | indeed | 2 | 2 | $0.0012 |
+| 0401_indeed_nagpur_fitter.json | R7YlvJFDcRNOn0am8 | nagpur | indeed | 3 | 3 | $0.0013 |
+| 0402_indeed_nagpur_telecaller.json | 3LPvjuAtzkSs2EPlx | nagpur | indeed | 10 | 9 | $0.0020 |
+| 0403_indeed_nagpur_accounts_assistant.json | 5yqnwmnzKYLxR6SLK | nagpur | indeed | 4 | 4 | $0.0014 |
+| 0404_indeed_nagpur_home_tutor.json | 3abUfrYEprnHBVaQk | nagpur | indeed | 2 | 2 | $0.0012 |
+| 0405_naukri_nagpur_electrician.json | u8ava3mA5rOmZlkx8 | nagpur | naukri | 6 | 6 | $0.0034 |
+| 0406_indeed_nagpur_data_entry_operator.json | J78H21HffSLa33gLs | nagpur | indeed | 8 | 8 | $0.0018 |
+| 0407_naukri_nagpur_fitter.json | 7LtyVvC1pnnVYmN7l | nagpur | naukri | 6 | 6 | $0.0034 |
+| 0408_naukri_nagpur_data_entry_operator.json | Woh7zqQoYcBOblJxi | nagpur | naukri | 25 | 24 | $0.0110 |
+| 0409_naukri_nagpur_telecaller.json | xqLHztpK2YymepagK | nagpur | naukri | 25 | 25 | $0.0110 |
+| 0410_naukri_nagpur_accounts_assistant.json | 88aiDedeNOSAUj0WK | nagpur | naukri | 10 | 10 | $0.0050 |
+| 0411_naukri_nagpur_home_tutor.json | 7ddxNtl6Hi9fc3Ugz | nagpur | naukri | 25 | 25 | $0.0110 |
+| 0412_indeed_bhubaneswar_electrician.json | riRforYQqT77yhos8 | bhubaneswar | indeed | 4 | 4 | $0.0014 |
+| 0413_indeed_bhubaneswar_fitter.json | 5efcVA8yAZW2XiI2t | bhubaneswar | indeed | 4 | 4 | $0.0014 |
+| 0414_indeed_bhubaneswar_data_entry_operator.json | 8fCO0N2YZUAmHeuOU | bhubaneswar | indeed | 15 | 15 | $0.0025 |
+| 0415_indeed_bhubaneswar_telecaller.json | AbjbezgCFAinhIKPV | bhubaneswar | indeed | 7 | 7 | $0.0017 |
+| 0416_indeed_bhubaneswar_accounts_assistant.json | IdvuDw6mDaZ4Rtbm8 | bhubaneswar | indeed | 0 | 0 | $0.0010 |
+| 0417_indeed_bhubaneswar_home_tutor.json | eGpYJDSDHkBovnQ8t | bhubaneswar | indeed | 0 | 0 | $0.0010 |
+| 0418_naukri_bhubaneswar_electrician.json | 3ytUqWrifA8Xll4i5 | bhubaneswar | naukri | 2 | 2 | $0.0018 |
+| 0419_naukri_bhubaneswar_fitter.json | 1hdFrUlZKq4stsDYi | bhubaneswar | naukri | 2 | 2 | $0.0018 |
+| 0420_naukri_bhubaneswar_data_entry_operator.json | x5vTz43GYhDSBwjmn | bhubaneswar | naukri | 24 | 24 | $0.0106 |
+| 0421_naukri_bhubaneswar_telecaller.json | K87WOtOpavrkAKMG5 | bhubaneswar | naukri | 25 | 25 | $0.0110 |
+| 0422_naukri_bhubaneswar_accounts_assistant.json | PRKlS9GI6TaRYhncb | bhubaneswar | naukri | 5 | 5 | $0.0030 |
+| 0423_naukri_bhubaneswar_home_tutor.json | 6rjt0L1pt7NDOEnTB | bhubaneswar | naukri | 24 | 24 | $0.0106 |
+| 0424_indeed_varanasi_electrician.json | Rc6cbISpO21zj81Ne | varanasi | indeed | 1 | 1 | $0.0011 |
+| 0425_indeed_varanasi_fitter.json | eGdtrM8eNF4CjCW00 | varanasi | indeed | 0 | 0 | $0.0010 |
+| 0426_indeed_varanasi_data_entry_operator.json | to0PIcICkEgU2vhNa | varanasi | indeed | 2 | 2 | $0.0012 |
+| 0427_indeed_varanasi_telecaller.json | QMzVTb9SI3QAVkCb8 | varanasi | indeed | 13 | 13 | $0.0023 |
+| 0428_indeed_varanasi_accounts_assistant.json | O9h0x3ACTlNClC9e0 | varanasi | indeed | 0 | 0 | $0.0010 |
+| 0429_indeed_varanasi_home_tutor.json | OkBRDa0btz5M9Ar9T | varanasi | indeed | 0 | 0 | $0.0010 |
+| 0430_naukri_varanasi_electrician.json | HyCKgjDrGzVf0mKzJ | varanasi | naukri | 2 | 2 | $0.0018 |
+| 0431_naukri_varanasi_fitter.json | Bi0d5PA3IUjIevaWy | varanasi | naukri | 5 | 5 | $0.0030 |
+| 0432_naukri_varanasi_data_entry_operator.json | lXeQyNuPaBUB4emrH | varanasi | naukri | 3 | 3 | $0.0022 |
+| 0433_naukri_varanasi_telecaller.json | gxnsFcTIMeYz5QHh3 | varanasi | naukri | 11 | 11 | $0.0054 |
+| 0434_naukri_varanasi_accounts_assistant.json | JKKTneRyYg8UdynLt | varanasi | naukri | 3 | 3 | $0.0022 |
+| 0435_naukri_varanasi_home_tutor.json | dmBVQAEoS7ggQ6K1n | varanasi | naukri | 5 | 5 | $0.0030 |
+| 0436_indeed_ranchi_electrician.json | SzV0o9LseTgArLXg5 | ranchi | indeed | 0 | 0 | $0.0010 |
+| 0437_indeed_ranchi_fitter.json | RO24bDpNEBFlPHm80 | ranchi | indeed | 1 | 1 | $0.0011 |
+| 0438_indeed_ranchi_data_entry_operator.json | 09GgySasL2C4VFtRd | ranchi | indeed | 0 | 0 | $0.0010 |
+| 0439_indeed_ranchi_telecaller.json | xgrapZn7gNsNSMwaV | ranchi | indeed | 5 | 5 | $0.0015 |
+| 0440_indeed_ranchi_accounts_assistant.json | 5wRWjuG1mqNXUbw0K | ranchi | indeed | 0 | 0 | $0.0010 |
+| 0441_indeed_ranchi_home_tutor.json | DFe9IKjoPabxWJuSf | ranchi | indeed | 0 | 0 | $0.0010 |
+| 0442_naukri_ranchi_electrician.json | 9y5CPKgIdrl8BAysa | ranchi | naukri | 1 | 1 | $0.0014 |
+| 0443_naukri_ranchi_fitter.json | BWwRhY7942F3yofmt | ranchi | naukri | 3 | 3 | $0.0022 |
+| 0444_naukri_ranchi_data_entry_operator.json | FYbSfvBaD5Vfdh5QL | ranchi | naukri | 8 | 8 | $0.0042 |
+| 0445_naukri_ranchi_telecaller.json | Ar0epLu88ovzVfyDn | ranchi | naukri | 25 | 25 | $0.0110 |
+| 0446_naukri_ranchi_accounts_assistant.json | 01vjzVHUfDgXeC9NS | ranchi | naukri | 4 | 4 | $0.0026 |
+| 0447_naukri_ranchi_home_tutor.json | Cj3X35K99KcAyn1rr | ranchi | naukri | 8 | 8 | $0.0042 |
+| 0448_indeed_guwahati_electrician.json | FMKdWrdxLCP3gvWzk | guwahati | indeed | 3 | 3 | $0.0013 |
+| 0449_indeed_guwahati_fitter.json | yxCS4S8bZTuoUQz6m | guwahati | indeed | 2 | 2 | $0.0012 |
+| 0450_indeed_guwahati_data_entry_operator.json | qZKTbvyq7dSqZjr7I | guwahati | indeed | 4 | 4 | $0.0014 |
+| 0451_indeed_guwahati_telecaller.json | iLz4Q5VfOK96JRN3D | guwahati | indeed | 6 | 6 | $0.0016 |
+| 0452_indeed_guwahati_accounts_assistant.json | T6qalmYWRIzCl9rxT | guwahati | indeed | 2 | 2 | $0.0012 |
+| 0453_indeed_guwahati_home_tutor.json | jB5fOemLYCanXlyoQ | guwahati | indeed | 2 | 2 | $0.0012 |
+| 0454_naukri_guwahati_electrician.json | VLrYMmwyKjYuqNE34 | guwahati | naukri | 25 | 25 | $0.0110 |
+| 0455_naukri_guwahati_fitter.json | rKVqKTq8dPCMhtcwZ | guwahati | naukri | 25 | 25 | $0.0110 |
+| 0456_naukri_guwahati_data_entry_operator.json | BOTXFaI6HydiJonUN | guwahati | naukri | 2 | 2 | $0.0018 |
+| 0457_naukri_guwahati_telecaller.json | C09NFIwyZvsYSkYe8 | guwahati | naukri | 20 | 19 | $0.0090 |
+| 0458_naukri_guwahati_accounts_assistant.json | TeCbbKIEuvNOVyekO | guwahati | naukri | 3 | 3 | $0.0022 |
+| 0459_naukri_guwahati_home_tutor.json | vtlwh9nLamfII4I0E | guwahati | naukri | 8 | 8 | $0.0042 |
+| 0460_indeed_agra_electrician.json | Cd3rThCNiDj36mgTe | agra | indeed | 1 | 1 | $0.0011 |
+| 0461_indeed_agra_fitter.json | EbOBu5z7zfHHPd9ee | agra | indeed | 0 | 0 | $0.0010 |
+| 0462_indeed_agra_data_entry_operator.json | fmG4zFAhRUYdNz9nq | agra | indeed | 8 | 8 | $0.0018 |
+| 0463_indeed_agra_telecaller.json | gYBomrjWfizA3iGob | agra | indeed | 5 | 5 | $0.0015 |
+| 0464_indeed_agra_accounts_assistant.json | tZ3blpGlIkniqdKsi | agra | indeed | 2 | 2 | $0.0012 |
+| 0465_indeed_agra_home_tutor.json | GZLDdrHsGg8dzFx5e | agra | indeed | 0 | 0 | $0.0010 |
+| 0466_naukri_agra_electrician.json | KrfUf0WmYTi5NB5y9 | agra | naukri | 1 | 1 | $0.0014 |
+| 0467_naukri_agra_fitter.json | hQLOF1nylbVQ7D3mg | agra | naukri | 3 | 3 | $0.0022 |
+| 0468_naukri_agra_data_entry_operator.json | 8c4J9pTeHH8nAIox6 | agra | naukri | 3 | 3 | $0.0022 |
+| 0469_naukri_agra_telecaller.json | Q4lRXjdX1PG5SPtjJ | agra | naukri | 19 | 18 | $0.0086 |
+| 0470_naukri_agra_accounts_assistant.json | qrY9qqm76LrpESGIf | agra | naukri | 1 | 1 | $0.0014 |
+| 0471_naukri_agra_home_tutor.json | CasZIAdtcnbp2n4Ex | agra | naukri | 10 | 9 | $0.0050 |
+
+Worker D estimated spend: **$0.234**.
+
+## Deeper collection, worker E (2026-10-02)
+
+| file | run | city | board | items fetched | kept | est. cost |
+|---|---|---|---|---|---|---|
+| 0500_naukri_hyderabad_electrician.json | bmYIJJhbPlIDMArCv | hyderabad | naukri | 12 | 12 | $0.0058 |
+| 0501_naukri_hyderabad_fitter.json | LC8H5TCKRDH0eQNg2 | hyderabad | naukri | 6 | 6 | $0.0034 |
+| 0502_naukri_hyderabad_data_entry_operator.json | 1cz5HDV9NOktyvLtw | hyderabad | naukri | 50 | 46 | $0.0210 |
+| 0503_naukri_hyderabad_telecaller.json | mK6S3Jjesg3XPDskM | hyderabad | naukri | 50 | 50 | $0.0210 |
+| 0504_naukri_hyderabad_accounts_assistant.json | qv2okbLSgU2qWwKKr | hyderabad | naukri | 42 | 42 | $0.0178 |
+| 0505_naukri_hyderabad_home_tutor.json | NWRZaWYNFGItv1DsH | hyderabad | naukri | 50 | 50 | $0.0210 |
+| 0506_indeed_surat_electrician.json | O5kPlYQ7csMd18LGH | surat | indeed | 5 | 5 | $0.0015 |
+| 0507_indeed_surat_fitter.json | lHgNnXlQoQVHct8ym | surat | indeed | 6 | 6 | $0.0016 |
+| 0508_indeed_surat_data_entry_operator.json | f7wpdXSGTZkYaJCqV | surat | indeed | 20 | 20 | $0.0030 |
+| 0509_indeed_surat_telecaller.json | fUsWRoWZJ3kcKiL2Q | surat | indeed | 18 | 18 | $0.0028 |
+| 0510_indeed_surat_accounts_assistant.json | UD8A892LGvSP164XV | surat | indeed | 7 | 7 | $0.0017 |
+| 0511_indeed_surat_home_tutor.json | WZ6RGeUBzxkFUZtzs | surat | indeed | 10 | 10 | $0.0020 |
+| 0512_naukri_surat_electrician.json | bVrMusUTz7gomAh4x | surat | naukri | 5 | 5 | $0.0030 |
+| 0513_naukri_surat_fitter.json | zG3fu8MMq8BV6onMU | surat | naukri | 7 | 7 | $0.0038 |
+| 0514_naukri_surat_data_entry_operator.json | hctCS4dggDDBgq35d | surat | naukri | 24 | 24 | $0.0106 |
+| 0515_naukri_surat_telecaller.json | ctj2LqqS5KFNBaGe5 | surat | naukri | 25 | 23 | $0.0110 |
+| 0516_naukri_surat_accounts_assistant.json | c0hXx5xVNFJUk1GyZ | surat | naukri | 6 | 6 | $0.0034 |
+| 0517_naukri_surat_home_tutor.json | nUrPYg2QvvajQnf6w | surat | naukri | 25 | 25 | $0.0110 |
+
+Worker E estimated spend: **$0.145**.
+
