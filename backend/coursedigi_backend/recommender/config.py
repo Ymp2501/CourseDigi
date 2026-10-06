@@ -194,6 +194,11 @@ class RecConfig:
     # Owner decision 2026-10-01: when the budget covers it, a paid course with a certificate that is at least as
     # well recognised as the best free option is picked over it (the free one stays listed as the alternative).
     prefer_paid_within_budget: bool = True
+    # "learn a skill": a long multi-skill programme (>= this many skills and more than this many hours) only counts
+    # for its MAIN skills (those it teaches at its deepest level) — e.g. a 1-year ITI COPA is not a path to
+    # "internet and email", only to computer basics / Word / Excel (owner decision 2026-10-06)
+    skill_broad_min_skills: int = 4
+    skill_broad_min_hours: float = 150
     # ---- minimum readiness (see RECOMMENDER.md §5 "Readiness top-up")
     # default training hours a path should reach, by the role's min_qualification (roles.yaml
     # `min_training_hours` overrides per role)

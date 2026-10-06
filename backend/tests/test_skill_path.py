@@ -473,3 +473,32 @@ def test_shapes_match_web_types(sp_client):
     ):
         errs = ts.check(sp_client.post("/skill-roadmap/preview", json=body).json(), "SkillRoadmap")
         assert not errs, errs[:10]
+
+
+def test_long_programme_counts_only_for_its_main_skills():
+    from coursedigi_backend.recommender.skill_path import side_skill_of_programme
+    from coursedigi_backend.recommender.snapshot import Bi, CourseDef
+
+    cfg = RecConfig()
+    copa = CourseDef(
+        id="copa", title=Bi("COPA", "COPA"), provider="ITI", url="https://x/copa", cost_inr=4000, total_hours=1200,
+        languages=("hi", "en"), device="computer",
+        skills=("computer_basics", "ms_word", "excel_basic", "internet_email"),
+        skill_depth=(("computer_basics", "advanced"), ("excel_basic", "advanced"), ("internet_email", "intermediate"), ("ms_word", "advanced")),
+    )
+    assert side_skill_of_programme(copa, "internet_email", cfg)          # a side topic of a 1-year course
+    assert not side_skill_of_programme(copa, "excel_basic", cfg)         # one of its main subjects
+    short = CourseDef(**{**copa.__dict__, "id": "short", "total_hours": 60})
+    assert not side_skill_of_programme(short, "internet_email", cfg)     # short courses are never excluded
+
+
+def test_side_topic():
+    from coursedigi_backend.recommender.skill_path import side_topic
+    from coursedigi_backend.recommender.snapshot import Bi, CourseDef
+
+    de = CourseDef(
+        id="de", title=Bi("Data entry", "डेटा एंट्री"), provider="P", url="https://x/de", cost_inr=2779, total_hours=12,
+        languages=("hi",), device="computer", skills=("data_entry", "internet_email"),
+        skill_depth=(("data_entry", "intermediate"), ("internet_email", "basic")),
+    )
+    assert side_topic(de, "internet_email") and not side_topic(de, "data_entry")

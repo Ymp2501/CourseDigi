@@ -70,6 +70,18 @@ def validate(a: SkillAnswers, cfg: RecConfig) -> None:
             raise RecommendationError(f"invalid {name}: {value!r}")
 
 
+def side_topic(c: CourseDef, skill_id: str) -> bool:
+    """skill_id is not one of c's main subjects (c teaches some other skill more deeply)."""
+    return DEPTHS.index(c.depth(skill_id)) < max(DEPTHS.index(c.depth(s)) for s in c.skills)
+
+
+def side_skill_of_programme(c: CourseDef, skill_id: str, cfg: RecConfig) -> bool:
+    """True when c is a long multi-skill programme and skill_id is only a side topic of it (not taught at its deepest level)."""
+    if len(c.skills) < cfg.skill_broad_min_skills or c.total_hours <= cfg.skill_broad_min_hours:
+        return False
+    return side_topic(c, skill_id)
+
+
 def _recog(c: CourseDef) -> int:
     return RECOGNITION_RANK.get(c.recognition or "completion", 3)
 
@@ -187,7 +199,10 @@ def skill_roadmap(snap: Snapshot, skill_id: str, answers: SkillAnswers | Mapping
 
     # ---- 1. one course per needed depth
     for i, depth in enumerate(needed):
-        at_depth = [c for c in snap.courses_by_skill.get(skill_id, []) if c.depth(skill_id) == depth and c.id not in chosen_ids]
+        at_depth = [
+            c for c in snap.courses_by_skill.get(skill_id, [])
+            if c.depth(skill_id) == depth and c.id not in chosen_ids and not side_skill_of_programme(c, skill_id, cfg)
+        ]
         pool = [c for c in at_depth if usable(c, ea, cfg)]
         if a.device == "phone" and any(not course_allowed(c, ea) for c in at_depth):
             device_limited = True
@@ -219,6 +234,7 @@ def skill_roadmap(snap: Snapshot, skill_id: str, answers: SkillAnswers | Mapping
             paid = [
                 c for c in pool
                 if 0 < c.cost_inr <= budget_left and has_certificate(c) and _recog(c) <= _recog(pick)
+                and not side_topic(c, skill_id)  # paying for a course where this skill is only a side topic: no
                 and max(c.total_hours, cfg.min_effort_hours) <= cfg.paid_upgrade_max_effort_ratio * max(pick.total_hours, cfg.min_effort_hours)
             ]
             if paid:
@@ -269,7 +285,10 @@ def skill_roadmap(snap: Snapshot, skill_id: str, answers: SkillAnswers | Mapping
             for p in tier:
                 if p in taught:
                     continue
-                cands = [c for c in snap.courses_by_skill.get(p, []) if c.id not in chosen_ids and usable(c, ea, cfg)]
+                cands = [
+                    c for c in snap.courses_by_skill.get(p, [])
+                    if c.id not in chosen_ids and usable(c, ea, cfg) and not side_skill_of_programme(c, p, cfg)
+                ]
                 if not cands:
                     prereqs_missing.append(p)
                     continue
