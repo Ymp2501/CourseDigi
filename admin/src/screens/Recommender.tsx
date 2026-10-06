@@ -12,7 +12,7 @@ const DEFAULTS: Answers = {
 const LABELS: Record<string, string> = {
   class12: 'Class 12', iti: 'ITI', diploma: 'Diploma', graduate: 'Graduate', engineering: 'Engineering', postgraduate: 'Postgraduate',
   other: 'Other', lt5: 'under 5 h/week', '5to10': '5–10 h/week', '10to20': '10–20 h/week', '20plus': '20+ h/week',
-  '0': '₹0 (free only)', '1000': 'up to ₹1,000', '5000': 'up to ₹5,000', more: 'more than ₹5,000',
+  '0': '₹0 (free only)', '2000': 'up to ₹2,000', '5000': 'up to ₹5,000', '10000': 'up to ₹10,000', more: 'more than ₹10,000',
   shared_computer: 'shared computer', own_computer: 'own computer',
 };
 const lab = (v: string) => LABELS[v] ?? v.replace(/_/g, ' ');

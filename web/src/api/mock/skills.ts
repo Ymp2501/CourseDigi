@@ -35,7 +35,7 @@ export const ALL_COURSES: Course[] = [...COURSES, ...fieldExtras, ...(data.cours
 const BY_ID = new Map(ALL_COURSES.map((c) => [c.id, c]));
 const ROLE_TITLE = new Map(listRoleSummaries().map((r) => [r.id, r.title]));
 const DEPTHS: SkillDepth[] = ['basic', 'intermediate', 'advanced'];
-const BUDGET = { '0': 0, '1000': 1000, '5000': 5000, more: Infinity } as const;
+const BUDGET = { '0': 0, '2000': 2000, '5000': 5000, '10000': 10000, more: Infinity } as const;
 const RECOGNISED = new Set(['government', 'industry', 'university']);
 
 const coursesOf = (s: SkillDef) => [...new Set([...s.basic, ...s.intermediate, ...s.advanced])].map((id) => BY_ID.get(id)).filter((c): c is Course => !!c);

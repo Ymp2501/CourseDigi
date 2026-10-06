@@ -46,7 +46,7 @@ const ENGLISH_RANK: Record<EnglishLevel, number> = { low: 0, medium: 1, high: 2 
 const LEVEL_RANK: Record<Level, number> = { low: 0, medium: 1, high: 2 };
 /** A conservative point inside each answer range. */
 export const WEEKLY_HOURS: Record<Hours, number> = { lt5: 3, '5to10': 7, '10to20': 15, '20plus': 20 };
-const BUDGET_INR = { '0': 0, '1000': 1000, '5000': 5000, more: Infinity } as const;
+const BUDGET_INR = { '0': 0, '2000': 2000, '5000': 5000, '10000': 10000, more: Infinity } as const;
 const RECOGNITION_BONUS = { government: 6, industry: 5, university: 4, completion: 0 } as const;
 
 const fill = (b: Bilingual, city?: City): Bilingual => ({

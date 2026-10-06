@@ -1198,3 +1198,7 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
 .crash-detail { margin-top: 1rem; color: var(--muted, #b8c2dc); font-size: .85rem; }
 .crash-detail summary { cursor: pointer; }
 .crash-detail code { display: block; margin-top: .5rem; white-space: pre-wrap; word-break: break-word; opacity: .9; }
+
+/* Portal course links: the site has no page for this one course, so say what to do there */
+.open-portal { display: inline-flex; flex-direction: column; align-items: flex-end; gap: .2rem; text-align: right; max-width: 22rem; }
+.open-portal__hint { font-size: .8rem; color: var(--muted); line-height: 1.35; }

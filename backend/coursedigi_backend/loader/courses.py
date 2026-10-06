@@ -118,6 +118,12 @@ def parse_course(raw: Any, default_source: str) -> ParsedCourse:
     cn_en, cn_hi = bilingual(raw.get("cost_note"), "cost_note", required=False)
     cr_en, cr_hi = bilingual(raw.get("credential"), "credential", required=False)
     wp_en, wp_hi = bilingual(raw.get("why_paid"), "why_paid", required=False)
+    # link_kind: course (default; url opens the course) | portal (url is a site; link_hint says what to do there)
+    link_kind = raw.get("link_kind") or "course"
+    if link_kind not in ("course", "portal"):
+        warnings.append(f"unknown link_kind {link_kind!r} -> course")
+        link_kind = "course"
+    lh_en, lh_hi = bilingual(raw.get("link_hint"), "link_hint", required=False)
     total_hours = opt_float(raw.get("total_hours"), "total_hours")
     if total_hours == 0:
         total_hours = None
@@ -159,6 +165,8 @@ def parse_course(raw: Any, default_source: str) -> ParsedCourse:
         recognition=recognition,
         free_alternative_id=None,  # set after reference validation
         why_paid_en=wp_en, why_paid_hi=wp_hi,
+        link_kind=link_kind if link_kind != "course" else None,
+        link_hint_en=lh_en, link_hint_hi=lh_hi,
         level=level,
         skill_depth=skill_depth or None,
         description=(str(raw["description"]) if raw.get("description") else None),

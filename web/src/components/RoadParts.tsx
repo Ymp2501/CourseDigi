@@ -96,7 +96,7 @@ function StepCard({ step, n, state, next }: { step: Step; n: number; state: Step
               </div>
             )}
           </CourseMore>
-          <OpenCourse url={c.url} provider={c.provider} />
+          <OpenCourse course={c} />
         </div>
       </article>
     </li>

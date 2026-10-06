@@ -110,6 +110,8 @@ class CourseDef:
     free_alternative_id: str | None = None
     why_paid: Bi | None = None
     level: int = 1
+    link_kind: str | None = None  # None = url opens the course; "portal" = a site (see link_hint)
+    link_hint: Bi | None = None
     mode: str | None = None  # online | in_person | blended ; None = online
     schedule_hours_per_week: float | None = None  # centre timetable (in_person / blended)
     # how cost_inr (the total) is made up — CONTRACT §3 "Cost detail"; paid courses only
@@ -310,6 +312,8 @@ def load_snapshot(session: Session, cfg: "RecConfig | None" = None) -> Snapshot:
             free_alternative_id=c.free_alternative_id,
             why_paid=Bi.of(c.why_paid_en, c.why_paid_hi) if (c.why_paid_en or c.why_paid_hi) else None,
             level=c.level,
+            link_kind=c.link_kind,
+            link_hint=Bi.of(c.link_hint_en, c.link_hint_hi) if (c.link_hint_en or c.link_hint_hi) else None,
             mode=c.mode,
             schedule_hours_per_week=c.schedule_hours_per_week,
             cost_type=c.cost_type, cost_estimate=c.cost_estimate, monthly_inr=c.monthly_inr,

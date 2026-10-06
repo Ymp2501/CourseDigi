@@ -48,14 +48,23 @@ export function CourseMore({ course, children }: { course: Facts; children?: Rea
   );
 }
 
-/** "Open course ↗" — the spoken name says whose site it opens and that it leaves CourseDigi. */
-export function OpenCourse({ url, provider, className }: { url: string; provider: string; className?: string }) {
-  const { t } = useI18n();
-  return (
-    <a className={`text-link${className ? ` ${className}` : ''}`} href={url} target="_blank" rel="noopener noreferrer">
-      {t('course.open')}
-      <span className="visually-hidden"> {t('course.openSr', { provider })} {t('common.newTab')}</span>
+/** "Open course ↗" — the spoken name says whose site it opens and that it leaves CourseDigi.
+ * Portal links (no page for this one course, e.g. Skill India) say "Go to the website" plus what to do there. */
+export function OpenCourse({ course, className }: { course: Pick<Course, 'url' | 'provider' | 'linkKind' | 'linkHint'>; className?: string }) {
+  const { t, pick } = useI18n();
+  const portal = course.linkKind === 'portal';
+  const link = (
+    <a className={`text-link${className ? ` ${className}` : ''}`} href={course.url} target="_blank" rel="noopener noreferrer">
+      {t(portal ? 'course.openPortal' : 'course.open')}
+      <span className="visually-hidden"> {t('course.openSr', { provider: course.provider })} {t('common.newTab')}</span>
       <span aria-hidden="true" className="ext">↗</span>
     </a>
+  );
+  if (!portal || !course.linkHint) return link;
+  return (
+    <span className="open-portal">
+      {link}
+      <span className="open-portal__hint">{pick(course.linkHint)}</span>
+    </span>
   );
 }

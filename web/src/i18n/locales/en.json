@@ -240,7 +240,8 @@
   "course": {
     "more": "More details",
     "open": "Open course",
-    "openSr": "on the {provider} website (leaves CourseDigi)"
+    "openSr": "on the {provider} website (leaves CourseDigi)",
+    "openPortal": "Go to the website"
   },
   "cta": {
     "start": "Get my personal roadmap"
@@ -486,14 +487,15 @@
       }
     },
     "budget": {
-      "title": "How much can you spend on courses in total over the next 6 months?",
-      "help": "₹0 is completely fine — most good courses are free.",
-      "short": "Budget (6 months)",
+      "title": "How much can you spend on courses in total?",
+      "help": "₹0 is fine — we will show free courses only. A bigger budget lets us include good paid courses with certificates.",
+      "short": "Budget",
       "opt": {
         "0": "₹0 — free courses only",
-        "1000": "Up to ₹1,000",
+        "2000": "Up to ₹2,000",
         "5000": "Up to ₹5,000",
-        "more": "More than ₹5,000"
+        "10000": "Up to ₹10,000",
+        "more": "More than ₹10,000"
       }
     },
     "interests": {

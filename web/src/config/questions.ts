@@ -63,7 +63,7 @@ export const QUESTIONS: readonly Question[] = [
   { id: 'cityId', kind: 'city' },
   { id: 'relocation', kind: 'single', options: ['city', 'state', 'india'] },
   { id: 'hours', kind: 'single', options: ['lt5', '5to10', '10to20', '20plus'] },
-  { id: 'budget', kind: 'single', options: ['0', '1000', '5000', 'more'] },
+  { id: 'budget', kind: 'single', options: ['0', '2000', '5000', '10000', 'more'] },
   { id: 'interests', kind: 'multi', options: ['computers', 'people', 'numbers', 'teaching', 'field'], skippable: true },
 ];
 

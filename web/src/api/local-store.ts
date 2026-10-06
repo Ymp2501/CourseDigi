@@ -65,11 +65,20 @@ export function canSaveLocally(): boolean {
   }
 }
 
+/** Budget bands changed on 2026-10-06 (0 / 2,000 / 5,000 / 10,000 / more): the old "up to ₹1,000" becomes "up to ₹2,000". */
+function upgradeBudgets(doc: LocalData | null): LocalData | null {
+  for (const plan of doc?.profile.plans ?? []) {
+    const ans = plan.answers as { budget?: string };
+    if (ans.budget === '1000') ans.budget = '2000';
+  }
+  return doc;
+}
+
 /** Reads the v2 key, else the v1 key (upgraded, then moved to v2 when the browser lets us). Throws if storage is blocked. */
 function readDoc(a: Area, key: string, legacyKey: string): LocalData | null {
-  const now = migrateDoc(readRaw(a, key));
+  const now = upgradeBudgets(migrateDoc(readRaw(a, key)));
   if (now) return now;
-  const old = migrateDoc(readRaw(a, legacyKey));
+  const old = upgradeBudgets(migrateDoc(readRaw(a, legacyKey)));
   if (!old) return null;
   quiet(() => {
     writeRaw(a, key, JSON.stringify(a === 'local' ? old : { profile: old.profile }));

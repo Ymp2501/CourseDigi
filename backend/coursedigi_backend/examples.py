@@ -29,7 +29,7 @@ PERSONAS: dict[str, dict[str, Any]] = {
         "about": "ITI electrician, uses a cyber-cafe computer, Jaipur, can move within Rajasthan, up to Rs 1,000",
         "answers": {
             "qualification": "iti", "trade": "electrician", "skills": ["electrical_wiring", "electrical_basics", "wiring"], "english": "low",
-            "device": "shared_computer", "cityId": "jaipur", "relocation": "state", "hours": "10to20", "budget": "1000",
+            "device": "shared_computer", "cityId": "jaipur", "relocation": "state", "hours": "10to20", "budget": "2000",
             "interests": ["field"],
         },
     },
@@ -46,7 +46,7 @@ PERSONAS: dict[str, dict[str, Any]] = {
         "answers": {
             "qualification": "graduate", "subject": "education", "teachingQuals": ["bed"], "skills": [],
             "english": "medium", "device": "phone", "cityId": "lucknow", "relocation": "city", "hours": "5to10",
-            "budget": "1000", "interests": ["teaching"],
+            "budget": "2000", "interests": ["teaching"],
         },
     },
     "engineering_grad_anywhere": {

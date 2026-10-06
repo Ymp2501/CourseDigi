@@ -152,10 +152,10 @@ await test('plans: create a 2nd (skill) plan, rename, save answers, delete — p
   assert.equal(s.loadActive().data.profile.plans[1].answers.goal, 'certificate');
   s.updateCourseStatus('excel-gl', 'finished');
   // saving the job answers without a plan id goes to "my job plan" (p1), not the skill plan
-  const r = s.saveAnswers({ ...V1_ANSWERS, budget: '1000' });
+  const r = s.saveAnswers({ ...V1_ANSWERS, budget: '10000' });
   assert.equal(r.planId, 'p1');
   p = s.loadActive().data.profile;
-  assert.equal(p.plans[0].answers.budget, '1000');
+  assert.equal(p.plans[0].answers.budget, '10000');
   s.deletePlan('p1');
   p = s.loadActive().data.profile;
   assert.deepEqual(p.plans.map((x) => x.id), [plan.id]);
@@ -177,6 +177,17 @@ await test('guest v2: plans work in the tab even when sessionStorage is blocked 
   const a = s.loadActive();
   assert.equal(a.kind, 'guest');
   assert.equal(a.data.profile.plans.length, 1);
+});
+
+await test('old budget band "1000" reads back as "2000" (bands changed 2026-10-06); others unchanged', async () => {
+  const doc = { profile: { schemaVersion: 2, isGuest: false, yearOfBirth: 1998, createdAt: '2026-09-01T10:00:00.000Z', plans: [
+    { id: 'p1', kind: 'job', title: 'Job', answers: { qualification: 'iti', budget: '1000' }, createdAt: '2026-09-01T10:00:00.000Z' },
+    { id: 'p2', kind: 'skill', skillId: 'excel_basic', title: 'Excel', answers: { budget: '5000' }, createdAt: '2026-09-01T10:00:00.000Z' },
+  ] }, progress: { courses: [] } };
+  const s = await freshStore(new MemStorage({ 'cd.profile.v2': JSON.stringify(doc) }), new MemStorage());
+  const plans = s.loadActive().data.profile.plans;
+  assert.equal(plans[0].answers.budget, '2000');
+  assert.equal(plans[1].answers.budget, '5000');
 });
 
 console.log(`All ${passed} migration tests passed.`);

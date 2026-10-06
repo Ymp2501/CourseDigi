@@ -201,6 +201,10 @@ class Course(Base):
     free_alternative_id: Mapped[Optional[str]] = mapped_column(COURSE_ID, nullable=True)
     why_paid_en: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
     why_paid_hi: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
+    # NULL = the url opens the course itself; "portal" = a site where link_hint says what to do (migration 0011)
+    link_kind: Mapped[Optional[str]] = mapped_column(String(16), nullable=True)
+    link_hint_en: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
+    link_hint_hi: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
     level: Mapped[int] = mapped_column(Integer, default=1)
     # how deep the course teaches each of its skills: {skill_id: basic|intermediate|advanced} (migration 0010).
     # NULL / missing skill = inferred from level + total_hours (recommender/snapshot.py infer_depth)

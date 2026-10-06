@@ -14,7 +14,7 @@ export function CourseCard({ course: c, headingRef }: { course: FieldCourse; hea
       <CourseMore course={c}>
         {c.skills.length > 0 && <div><dt>{t('fields.skills')}</dt><dd>{c.skills.slice(0, 4).map(pick).join(' · ')}</dd></div>}
       </CourseMore>
-      <OpenCourse url={c.url} provider={c.provider} className="ccard__link" />
+      <OpenCourse course={c} className="ccard__link" />
       </div>
     </article>
   );

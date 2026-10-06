@@ -27,7 +27,7 @@ export const SKILL_STEPS: readonly SkillStep[] = [
     id: 'time',
     fields: [
       { key: 'hours', ns: 'q', options: ['lt5', '5to10', '10to20', '20plus'] },
-      { key: 'budget', ns: 'q', options: ['0', '1000', '5000', 'more'] },
+      { key: 'budget', ns: 'q', options: ['0', '2000', '5000', '10000', 'more'] },
     ],
   },
 ];

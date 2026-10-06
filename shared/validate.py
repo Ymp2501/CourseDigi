@@ -468,6 +468,16 @@ def validate_courses(doc, skills, fields, empty_fields_ok=frozenset()):
         courses[cid] = c
         check_bilingual(f"{where}.title", c.get("title"), allow_same_en=True)
         check_bilingual(f"{where}.credential", c.get("credential"))
+        lk = c.get("link_kind")
+        if lk is not None and lk not in ("course", "portal"):
+            err(f"{where}: link_kind must be course or portal, got {lk!r}")
+        if lk == "portal":
+            if c.get("link_hint") is None:
+                err(f"{where}: link_kind portal needs a link_hint {{en, hi}}")
+            else:
+                check_bilingual(f"{where}.link_hint", c.get("link_hint"))
+        elif c.get("link_hint") is not None:
+            check_bilingual(f"{where}.link_hint", c.get("link_hint"))
         check_bilingual(f"{where}.cost_note", c.get("cost_note"), optional=True)
         if not isinstance(c.get("provider"), str) or not c["provider"].strip():
             err(f"{where}: provider missing")

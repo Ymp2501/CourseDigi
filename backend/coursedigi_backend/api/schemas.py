@@ -30,7 +30,7 @@ EnglishLevel = Literal["low", "medium", "high"]
 Device = Literal["phone", "shared_computer", "own_computer"]
 Relocation = Literal["city", "state", "india"]
 Hours = Literal["lt5", "5to10", "10to20", "20plus"]
-Budget = Literal["0", "1000", "5000", "more"]
+Budget = Literal["0", "2000", "5000", "10000", "more", "1000"]  # "1000": old band, still accepted
 Interest = Literal["computers", "people", "numbers", "teaching", "field"]
 
 
@@ -149,6 +149,9 @@ class Course(Camel):
     financial_aid: Optional[bool] = None
     audit_free: Optional[bool] = None
     cost_note: Optional[Bilingual] = None
+    # "portal": url is a website, not the course page; link_hint says what to do there
+    link_kind: Optional[Literal["portal"]] = None
+    link_hint: Optional[Bilingual] = None
     total_hours: int | float
     languages: list[Literal["hi", "en"]]
     device: Literal["phone", "computer"]

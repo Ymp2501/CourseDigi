@@ -74,7 +74,7 @@ export type EnglishLevel = 'low' | 'medium' | 'high';
 export type Device = 'phone' | 'shared_computer' | 'own_computer';
 export type Relocation = 'city' | 'state' | 'india';
 export type Hours = 'lt5' | '5to10' | '10to20' | '20plus';
-export type Budget = '0' | '1000' | '5000' | 'more';
+export type Budget = '0' | '2000' | '5000' | '10000' | 'more';
 export type Interest = 'computers' | 'people' | 'numbers' | 'teaching' | 'field';
 
 export interface Answers {
@@ -189,6 +189,9 @@ export interface Course {
   /** Can be watched free, without the certificate. */
   auditFree?: boolean;
   costNote?: Bilingual;
+  /** "portal": url is a website, not the course page itself; linkHint says what to do there. */
+  linkKind?: 'portal';
+  linkHint?: Bilingual;
   totalHours: number;
   languages: Lang[];
   device: 'phone' | 'computer';

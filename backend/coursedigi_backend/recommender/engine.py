@@ -963,6 +963,10 @@ def course_json(c: CourseDef, why_paid: Bi | None = None, free_alt_id: str | Non
     }
     if c.cost_note is not None:
         out["costNote"] = c.cost_note.json()
+    if c.link_kind == "portal":
+        out["linkKind"] = "portal"
+        if c.link_hint is not None:
+            out["linkHint"] = c.link_hint.json()
     if why_paid is not None:
         out["whyPaid"] = why_paid.json()
     if free_alt_id:

@@ -113,6 +113,8 @@ courses:
     title: {en: "...", hi: "..."}    # hi may equal en if no Hindi title exists
     provider: "NPTEL"
     url: "https://..."
+    # link_kind: portal              # optional: url is a website, not the course page (default: course)
+    # link_hint: {en: "...", hi: "..."}  # required with portal: what to search / click on that site
     cost_inr: 0                      # total cost for the learner; 0 = free (audit/free cert). null = unknown
     cost_note: {en: "...", hi: "..."}   # optional, e.g. "free to learn, ₹1,000 for exam certificate"
     # how cost_inr is made up (paid courses only; required by validate.py when cost_inr > 0 — see "Cost detail" below)

@@ -704,3 +704,28 @@ def test_paid_course_with_certificate_preferred_when_budget_allows(snap):
     # a paid course without a certificate never replaces a free one
     plain = _with(snap, free, _course("zz_paid", ["computer_basics"], 20, cost=2000, recognition="industry"), drop_skill="computer_basics")
     assert [c.id for c in plan_path(plain, gap, set(), Answers.from_web(base_answers(budget="5000")), CFG).courses] == ["zz_free"]
+
+
+def test_new_budget_bands():
+    """2026-10-06 bands: 0 / 2000 / 5000 / 10000 / more; "1000" (old band) is still accepted."""
+    assert CFG.budget_cap_inr["2000"] == 2000 and CFG.budget_cap_inr["10000"] == 10000
+    assert CFG.budget_cap_inr["1000"] == 1000 and math.isinf(CFG.budget_cap_inr["more"])
+
+
+def test_budget_2000_vs_10000(snap):
+    # tally_nsdc_paid costs 3000: out of reach at 2000, picked at 10000
+    low = recommend(snap, base_answers(qualification="graduate", subject="commerce", budget="2000"), "accounts_assistant")
+    high = recommend(snap, base_answers(qualification="graduate", subject="commerce", budget="10000"), "accounts_assistant")
+    assert "tally_nsdc_paid" not in step_ids(low) and low["totalCostInr"] <= 2000
+    assert "tally_nsdc_paid" in step_ids(high)
+
+
+def test_portal_link_in_course_json():
+    from coursedigi_backend.recommender.engine import course_json
+    from coursedigi_backend.recommender.snapshot import Bi
+
+    hint = Bi('Search for "General Duty Assistant".', '"जनरल ड्यूटी असिस्टेंट" खोजें।')
+    portal = _course("zz_portal", ["computer_basics"], 10, link_kind="portal", link_hint=hint)
+    out = course_json(portal)
+    assert out["linkKind"] == "portal" and out["linkHint"] == hint.json()
+    assert "linkKind" not in course_json(_course("zz_plain", ["computer_basics"], 10))
