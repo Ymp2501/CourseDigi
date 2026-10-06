@@ -8,6 +8,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, Spark } from '../components/Icons'
 import { CountUp, WordReveal } from '../components/Motion';
 import { CityScene } from '../components/CityScene';
 import { Showcase3D } from '../components/Showcase3D';
+import { City3D } from '../components/City3D';
 import { StepArt } from '../components/StepArt';
 import { Aurora } from '../components/Aurora';
 import { useHeroFlag } from '../components/PageHero';
@@ -99,7 +100,7 @@ export default function Landing() {
         </div>
       </section>
 
-      {wide ? <section className="section"><Showcase3D /></section> : <CityScene />}
+      {wide ? <section className="section">{CITY_PREVIEW ? <City3D /> : <Showcase3D />}</section> : <CityScene />}
 
       <div className="zone">
       <section className="shell section" aria-labelledby="how">
@@ -218,6 +219,9 @@ function StatsPanel({ stats }: { stats: SiteStats }) {
     </section>
   );
 }
+
+// Prototype under review: ?anim=city (before the #) shows the living 3D city instead of the phone showcase.
+const CITY_PREVIEW = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('anim') === 'city';
 
 /** Laptops and bigger (≥ 64rem): the 3D showcase; phones and tablets: the city drive. */
 function useWide() {

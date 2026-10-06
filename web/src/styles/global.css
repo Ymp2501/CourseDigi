@@ -1477,3 +1477,11 @@ html[data-hero] .banners { background: transparent; }
 .s3d__n { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--surface-2); color: var(--ink); }
 .s3d__cap.is-on .s3d__n { background: var(--marigold); color: var(--on-marigold); }
 .s3d--still * { transition: none !important; animation: none !important; }
+
+/* ---- Living 3D city (laptops; components/City3D.tsx + lib/city3d.ts) ---- */
+.c3d {
+  position: relative; height: 40rem; overflow: hidden; border-radius: var(--r-card); box-shadow: var(--shadow);
+  background: linear-gradient(#6fa8ff, #bcd7ff 55%, #fde7c8 80%);
+}
+.c3d canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 0.6s ease; }
+.c3d.is-ready canvas { opacity: var(--fade, 1); transition: none; }
