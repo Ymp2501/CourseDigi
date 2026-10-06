@@ -1,6 +1,7 @@
-/* CourseDigi — "Midnight & marigold" visual system (layout and components derived from the "Lumora" template).
-   Dark everywhere: midnight/navy page bands (#070b1a / #0b1026 / #0e1533) with soft blue glows and a still grain;
-   content cards stay LIGHT (white / #eef3ff, dark text) and float on the dark with blue-tinted shadows.
+/* CourseDigi — visual system (layout and components derived from the "Lumora" template).
+   Theme v5 "Daybreak" (2026-10-06, see the block at the END of this file): light pages, white cards, a sky-to-sunrise
+   hero; the night-city drive and the lit road keep their night. The rules below were written for the earlier
+   "Midnight & marigold" theme (dark bands, light cards) and are re-toned by that final block.
    Tokens are contextual: :root is the dark context; `.lt` and the card/control classes below re-token to the
    light context, and `.dark` re-tokens back (a dark panel inside a light card). Components only use tokens.
    One warm spark, marigold, for primary buttons, the Job finale and small highlights.
@@ -1202,3 +1203,95 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
 /* Portal course links: the site has no page for this one course, so say what to do there */
 .open-portal { display: inline-flex; flex-direction: column; align-items: flex-end; gap: .2rem; text-align: right; max-width: 22rem; }
 .open-portal__hint { font-size: .8rem; color: var(--muted); line-height: 1.35; }
+
+/* =====================================================================================================
+   Theme v5 "Daybreak" (owner decision 2026-10-06): the whole site is light — pale sky pages, white cards, a
+   sky-to-sunrise hero, navy text, blue structure and the marigold spark. Only the night-city drive keeps its
+   night (a picture inside the page) and the roadmap keeps its lit road. This block re-tokens the old dark
+   context, so everything above that reads tokens follows; the rest are the few hard-coded dark details.
+   Contrast (WCAG AA): --fg 17.4:1, --muted 7.6:1, --link 6.5:1 on #f3f6fc; focus ring --blue-deep ≥3:1.
+   ===================================================================================================== */
+:root, .dark {
+  --night: #ffffff;
+  --night-2: #f3f6fc;
+  --night-3: #eaf0fb;
+  --bg: #f3f6fc;
+  --fg: #0b1220;
+  --ink: #0b1220;
+  --muted: #465170;
+  --line: #dbe3f4;
+  --line-strong: #6f7b99;
+  --surface: #e9effb;
+  --surface-2: #dce5fa;
+  --link: var(--blue-deep);
+  --focus: var(--blue-deep);
+  --focus-gap: #ffffff;
+  --danger-text: var(--danger);
+  --stars: none;
+  --grain-s: none;
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.06), 0 12px 28px -14px rgba(47, 107, 255, 0.28), 0 0 0 1px #dbe3f4;
+  --shadow-hi: 0 2px 4px rgba(15, 23, 42, 0.08), 0 20px 40px -16px rgba(47, 107, 255, 0.38), 0 0 0 1px #c7d4f2;
+  --shadow-glass: 0 1px 2px rgba(15, 23, 42, 0.06), 0 12px 28px -16px rgba(47, 107, 255, 0.28);
+  --glass: rgba(255, 255, 255, 0.96);
+  --glass-solid: #ffffff;
+  --glow: radial-gradient(circle 18rem at var(--gx, -40rem) var(--gy, -40rem), rgba(47, 107, 255, 0.09), transparent 72%);
+}
+.lhero, .phero { --muted: #3d4864; }
+body { background: var(--bg); }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  html[data-glow] body { background: var(--glow) fixed, var(--bg); }
+}
+.zone { background: var(--night-2); }
+.zone--alt { background: radial-gradient(44rem 28rem at 8% 100%, rgba(255, 176, 32, 0.07), transparent 70%), var(--night-3); }
+
+/* bands: a white header, the sunrise hero, a pale footer */
+.header { background: #ffffff; }
+.header::before, html[data-hero] .header::before { background: none; }
+html[data-hero] .banners { background: transparent; }
+.lhero, .phero { background: linear-gradient(180deg, #e3edff 0%, #f1f5ff 55%, #fff4e0 100%); }
+.phero, .lhero, html:not([data-hero]) .header { box-shadow: 0 1px 0 #d3def5, 0 18px 40px -26px rgba(47, 107, 255, 0.45); }
+.header__link[aria-current='page'] { box-shadow: inset 0 -2px 0 var(--blue); }
+.footer { background: linear-gradient(180deg, #eaf0fb, #fff4e0); box-shadow: 0 -1px 0 #d3def5; }
+.menu { background: #ffffff; }
+
+/* the moving aurora becomes a faint sky wash */
+.aur { background: transparent; }
+.aur__mesh { opacity: 0.32; }
+.aur__rays, .aur__grain { opacity: 0.18; }
+.lhero__mark, .footer__mark { color: rgba(47, 107, 255, 0.1); }
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .lhero__mark, .footer__mark { background: linear-gradient(90deg, rgba(47, 107, 255, 0.16), rgba(255, 176, 32, 0.14)); color: transparent; -webkit-background-clip: text; background-clip: text; }
+}
+.lhero__bar { background: linear-gradient(var(--line), var(--line)) no-repeat var(--gutter) 0 / calc(100% - 2 * var(--gutter)) 1px; }
+@media (min-width: 64rem) {
+  .hcard { background: rgba(255, 255, 255, 0.82); border: 1px solid #dbe3f4; box-shadow: var(--shadow-glass); }
+}
+.hcard__tile { background: radial-gradient(circle at 30% 20%, #ffffff, #e3ebff 70%); box-shadow: inset 0 0 0 1px #dbe3f4; }
+.hcard__dots .is-on { background: var(--blue); }
+
+/* by the numbers: a white panel, deep-blue numbers */
+.npanel { background: #ffffff; box-shadow: var(--shadow); }
+.nums__big { color: var(--blue-deep); }
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .nums__big { background: linear-gradient(100deg, var(--blue-deep), #0e7490); color: transparent; -webkit-background-clip: text; background-clip: text; }
+}
+.frow__badge { color: var(--blue-deep); }
+
+/* translucent-on-dark details, now tinted for a light page */
+.more--block { background: #ffffff; box-shadow: inset 0 0 0 1px var(--line); }
+.tabs { background: #ffffff; box-shadow: inset 0 0 0 1px var(--line); }
+.tabs__tab:hover { background: var(--surface); }
+.jchip { border-color: #c7d4f2; background: #ffffff; }
+.jchip:hover { background: var(--surface); }
+.skel__item { background: #ffffff; box-shadow: inset 0 0 0 1px var(--line); }
+
+/* the night-city drive keeps its night: a picture inside the page */
+.cs, .cs__caps {
+  --night: #070b1a; --night-2: #0b1026; --night-3: #0e1533;
+  --fg: #e6ecff; --ink: #ffffff; --muted: #b4c0e6; --line: rgba(255, 255, 255, 0.14); --line-strong: rgba(255, 255, 255, 0.55);
+  --surface: rgba(255, 255, 255, 0.08); --surface-2: rgba(255, 255, 255, 0.16); --link: #8fb4ff; --focus: var(--cyan); --focus-gap: #070b1a;
+  color: var(--fg);
+}
+.city { border-radius: var(--r-card); overflow: hidden; }
+/* the roadmap's lit road keeps its night tiles */
+.gate { background: linear-gradient(#13225e, #070b1a); }

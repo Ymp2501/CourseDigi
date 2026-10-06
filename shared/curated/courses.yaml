@@ -9,6 +9,8 @@ courses:
     title: {en: "Digital literacy (PMGDISHA)", hi: "डिजिटल साक्षरता (PMGDISHA)"}
     provider: "PMGDISHA – MeitY / CSC"
     url: "https://www.pmgdisha.in/"
+    link_kind: portal
+    link_hint: {en: "Visit your nearest Common Service Centre (CSC) and ask if PMGDISHA enrolment is open.", hi: "अपने पास के कॉमन सर्विस सेंटर (CSC) जाएँ और पूछें कि PMGDISHA में दाख़िला चल रहा है या नहीं।"}
     cost_inr: null
     cost_note: {en: "Was free for rural households; 2026 sources say the main phase has ended, so current availability is unknown", hi: "ग्रामीण परिवारों के लिए मुफ़्त था; 2026 की जानकारी के अनुसार मुख्य चरण ख़त्म हो चुका है, अभी उपलब्धता पक्की नहीं"}
     total_hours: 20
@@ -28,7 +30,7 @@ courses:
     source_url: "https://www.pmgdisha.in/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: 20-hour free course with NIELIT certificate; the active phase has concluded. cost_inr set to null (availability unknown) so the recommender skips it until someone confirms fresh enrolment at a CSC."
+    notes: "Verified via search: 20-hour free course with NIELIT certificate; the active phase has concluded. cost_inr set to null (availability unknown) so the recommender skips it until someone confirms fresh enrolment at a CSC. 2026-10-06 link fix: Enrolment happens at CSCs, not online; added a link_hint. Site loads but shows almost no content (fetched)."
   - id: "nielit_ccc"
     title: {en: "Course on Computer Concepts (CCC)", hi: "कंप्यूटर कॉन्सेप्ट्स कोर्स (CCC)"}
     provider: "NIELIT"
@@ -58,12 +60,12 @@ courses:
   - id: "nielit_bcc"
     title: {en: "Basic Computer Course (BCC)", hi: "बेसिक कंप्यूटर कोर्स (BCC)"}
     provider: "NIELIT"
-    url: "https://www.nielit.gov.in/content/short-term-courses"
-    cost_inr: 500
-    cost_note: {en: "Rounded estimate — confirm the current fee with the provider", hi: "मोटा अंदाज़ा — ताज़ा फ़ीस संस्थान से पक्का करें"}
+    url: "https://www.nielit.in/content/basic-computer-course-bcc"
+    cost_inr: 531
+    cost_note: {en: "Exam fee ₹450 + 18% GST (from the NIELIT course page, 2026-10-06)", hi: "परीक्षा फ़ीस ₹450 + 18% GST (NIELIT के कोर्स पेज से, 2026-10-06)"}
     cost_type: "one_time"
-    cost_estimate: true
-    total_hours: 40
+    cost_estimate: false
+    total_hours: 36
     languages: ["hi", "en"]
     device: "computer"
     mode: "online"
@@ -80,7 +82,7 @@ courses:
     source_url: "https://www.nielit.gov.in/content/short-term-courses"
     verified: false
     verified_at: null
-    notes: "From prior knowledge: NIELIT BCC is a ~40-hour basic course. Fee and hours are estimates; URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge: NIELIT BCC is a ~40-hour basic course. Fee and hours are estimates; URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the short-term-courses list to the BCC course page (fetched: 36 h, exam fee Rs 450 + GST)."
   - id: "nielit_o_level"
     title: {en: "'O' Level (IT) — one-year foundation in IT", hi: "'ओ' लेवल (IT) — IT में एक साल का फ़ाउंडेशन"}
     provider: "NIELIT"
@@ -111,6 +113,8 @@ courses:
     title: {en: "Digital literacy and digital safety short courses", hi: "डिजिटल साक्षरता और डिजिटल सुरक्षा के छोटे कोर्स"}
     provider: "Skill India Digital Hub"
     url: "https://www.skillindiadigital.gov.in/courses#sidh_digital_literacy"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, open Skill Courses and search \"digital literacy\"; pick a free online course.", hi: "स्किल इंडिया डिजिटल पर स्किल कोर्सेज़ खोलें और \"digital literacy\" खोजें; कोई मुफ़्त ऑनलाइन कोर्स चुनें।"}
     cost_inr: 0
     cost_note: null
     total_hours: 10
@@ -130,11 +134,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "SIDH is verified (free courses, NCVET-verified certificates). The specific digital-literacy course was not individually confirmed; search 'digital literacy' on SIDH. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "SIDH is verified (free courses, NCVET-verified certificates). The specific digital-literacy course was not individually confirmed; search 'digital literacy' on SIDH. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: Specific course not confirmed; url now the Skill Courses page (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#sidh_digital_literacy."
   - id: "isea_cyber_awareness"
     title: {en: "Cyber security awareness (ISEA)", hi: "साइबर सुरक्षा जागरूकता (ISEA)"}
     provider: "ISEA – MeitY"
-    url: "https://www.isea.gov.in/"
+    url: "https://isea.gov.in/digitalnaagrik/"
+    link_kind: portal
+    link_hint: {en: "Open Progression Pathways and start the free course that fits you, e.g. for teens or small business owners.", hi: "प्रोग्रेशन पाथवे खोलें और अपने लिए सही मुफ़्त कोर्स शुरू करें, जैसे किशोरों या छोटे कारोबारियों वाला।"}
     cost_inr: 0
     cost_note: null
     total_hours: 5
@@ -154,7 +160,7 @@ courses:
     source_url: "https://www.isea.gov.in/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge: MeitY's Information Security Education & Awareness project publishes free awareness material in Hindi and English. Not verified this session; hours estimated."
+    notes: "From prior knowledge: MeitY's Information Security Education & Awareness project publishes free awareness material in Hindi and English. Not verified this session; hours estimated. 2026-10-06 link fix: url changed from the ISEA homepage to the Cyber Aware Digital Naagrik programme page (fetched) with a link_hint. Old url: https://www.isea.gov.in/."
   - id: "ai_for_all"
     title: {en: "AI for All — 4-hour introduction to AI", hi: "AI for All — AI का 4 घंटे का परिचय"}
     provider: "Intel & CBSE (AI for All)"
@@ -206,7 +212,9 @@ courses:
   - id: "british_council_learnenglish"
     title: {en: "LearnEnglish — free lessons and practice", hi: "LearnEnglish — मुफ़्त अंग्रेज़ी पाठ और अभ्यास"}
     provider: "British Council"
-    url: "https://learnenglish.britishcouncil.org/"
+    url: "https://learnenglish.britishcouncil.org/free-resources"
+    link_kind: portal
+    link_hint: {en: "Open Free resources, pick your English level, and do the free grammar, vocabulary and listening lessons.", hi: "फ़्री रिसोर्सेज़ खोलें, अपना अंग्रेज़ी लेवल चुनें, और मुफ़्त ग्रामर, शब्दावली और सुनने वाले पाठ करें।"}
     cost_inr: 0
     cost_note: null
     total_hours: 40
@@ -226,7 +234,7 @@ courses:
     source_url: "https://learnenglish.britishcouncil.org/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: free British Council self-access English website/app. Hours estimated; no certificate (EnglishScore test certificate is separately paid)."
+    notes: "Verified via search: free British Council self-access English website/app. Hours estimated; no certificate (EnglishScore test certificate is separately paid). 2026-10-06 link fix: The entry is the free LearnEnglish lessons, not one course; url changed to the Free resources page (fetched) with a link_hint. Old url: https://learnenglish.britishcouncil.org/."
   - id: "swayam_communication_skills"
     title: {en: "Communication skills (SWAYAM)", hi: "कम्युनिकेशन स्किल्स (SWAYAM)"}
     provider: "SWAYAM"
@@ -350,7 +358,7 @@ courses:
   - id: "khan_academy_hindi_maths"
     title: {en: "Maths in Hindi (Class 6–8 bridge and more)", hi: "हिंदी में गणित (कक्षा 6–8 ब्रिज और आगे)"}
     provider: "Khan Academy"
-    url: "https://hi.khanacademy.org/math"
+    url: "https://hi.khanacademy.org/math/ncert-class-7"
     cost_inr: 0
     cost_note: null
     total_hours: 40
@@ -370,7 +378,7 @@ courses:
     source_url: "https://hi.khanacademy.org/math"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: free Hindi maths site and app. Hours estimated for percentages/profit-loss/measurement units."
+    notes: "Verified via search: free Hindi maths site and app. Hours estimated for percentages/profit-loss/measurement units. 2026-10-06 link fix: url changed from the maths subject page to the Hindi Class 7 maths course (fetched); Class 6 and 8 are linked from there."
   - id: "khan_academy_statistics"
     title: {en: "Statistics and probability", hi: "सांख्यिकी और प्रायिकता"}
     provider: "Khan Academy"
@@ -422,7 +430,9 @@ courses:
   - id: "parivahan_driving_licence"
     title: {en: "Learner's licence to driving licence (two-wheeler)", hi: "लर्नर लाइसेंस से ड्राइविंग लाइसेंस (दोपहिया)"}
     provider: "Parivahan Sewa (Sarathi) – MoRTH / State RTO"
-    url: "https://sarathi.parivahan.gov.in/"
+    url: "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do"
+    link_kind: portal
+    link_hint: {en: "Choose your state, then open Learner Licence and apply for a new learner licence.", hi: "अपना राज्य चुनें, फिर लर्नर लाइसेंस खोलें और नए लर्नर लाइसेंस के लिए आवेदन करें।"}
     cost_inr: 1000
     cost_note: {en: "Rough total of learner's licence, driving test and licence fees; varies by state. Practice riding is extra if you use a driving school", hi: "लर्नर लाइसेंस, ड्राइविंग टेस्ट और लाइसेंस फ़ीस का मोटा जोड़; राज्य के हिसाब से बदलता है। ड्राइविंग स्कूल लें तो अलग खर्च"}
     cost_type: "one_time"
@@ -444,11 +454,11 @@ courses:
     source_url: "https://sarathi.parivahan.gov.in/"
     verified: false
     verified_at: null
-    notes: "Not a course: the official licence process (online learner's test on road rules, then RTO driving test). Fees and hours are rough estimates; not verified this session."
+    notes: "Not a course: the official licence process (online learner's test on road rules, then RTO driving test). Fees and hours are rough estimates; not verified this session. 2026-10-06 link fix: Official licence process, not a course; url changed to the Sarathi state-selection page (fetched) with a link_hint. Old url: https://sarathi.parivahan.gov.in/."
   - id: "spoken_libreoffice_writer"
     title: {en: "LibreOffice Writer (Word-like documents) — Hindi available", hi: "LibreOffice Writer (Word जैसे डॉक्यूमेंट) — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/#spoken_libreoffice_writer"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=LibreOffice+Suite+Writer+6.3&search_language=Hindi"
     cost_inr: 0
     cost_note: {en: "Free videos; online certificate test may have a small fee", hi: "वीडियो मुफ़्त; ऑनलाइन सर्टिफ़िकेट टेस्ट की छोटी फ़ीस हो सकती है"}
     total_hours: 8
@@ -468,11 +478,11 @@ courses:
     source_url: "https://spoken-tutorial.org/"
     verified: false
     verified_at: null
-    notes: "Spoken Tutorial platform verified (free, Hindi, IIT Bombay certificates). This specific course not individually confirmed; hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "Spoken Tutorial platform verified (free, Hindi, IIT Bombay certificates). This specific course not individually confirmed; hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Spoken Tutorial homepage to the Hindi series page (fetched; tutorials listed)."
   - id: "spoken_libreoffice_calc"
     title: {en: "LibreOffice Calc (Excel-like spreadsheets) — Hindi available", hi: "LibreOffice Calc (एक्सेल जैसी स्प्रेडशीट) — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/#spoken_libreoffice_calc"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=LibreOffice+Suite+Calc+6.3&search_language=Hindi"
     cost_inr: 0
     cost_note: {en: "Free videos; online certificate test may have a small fee", hi: "वीडियो मुफ़्त; ऑनलाइन सर्टिफ़िकेट टेस्ट की छोटी फ़ीस हो सकती है"}
     total_hours: 10
@@ -492,11 +502,11 @@ courses:
     source_url: "https://spoken-tutorial.org/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: LibreOffice Calc course exists with IIT Bombay certificate after online test; Hindi supported. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "Verified via search: LibreOffice Calc course exists with IIT Bombay certificate after online test; Hindi supported. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Spoken Tutorial homepage to the Hindi series page (fetched; tutorials listed)."
   - id: "spoken_libreoffice_impress"
     title: {en: "LibreOffice Impress (presentations)", hi: "LibreOffice Impress (प्रेजेंटेशन)"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/#spoken_libreoffice_impress"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=LibreOffice+Suite+Impress+6.3&search_language=Hindi"
     cost_inr: 0
     cost_note: null
     total_hours: 5
@@ -516,7 +526,7 @@ courses:
     source_url: "https://spoken-tutorial.org/"
     verified: false
     verified_at: null
-    notes: "Not individually confirmed; hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "Not individually confirmed; hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Spoken Tutorial homepage to the Hindi series page (fetched; tutorials listed)."
   - id: "gl_excel_beginners"
     title: {en: "Excel for Beginners", hi: "शुरुआती लोगों के लिए एक्सेल"}
     provider: "Great Learning Academy"
@@ -592,7 +602,7 @@ courses:
   - id: "ms_learn_power_bi_analyst"
     title: {en: "Power BI data analyst learning catalog", hi: "Power BI डेटा एनालिस्ट लर्निंग कैटलॉग"}
     provider: "Microsoft Learn"
-    url: "https://learn.microsoft.com/power-bi/learning-catalog/learning-catalog-data-analyst"
+    url: "https://learn.microsoft.com/en-us/training/courses/pl-300t00"
     cost_inr: 0
     cost_note: null
     total_hours: 30
@@ -612,7 +622,7 @@ courses:
     source_url: "https://learn.microsoft.com/power-bi/learning-catalog/learning-catalog-data-analyst"
     verified: false
     verified_at: null
-    notes: "Catalog page seen in search results. Hours are an estimate for the core modules; exam (PL-300) is separately paid and optional."
+    notes: "Catalog page seen in search results. Hours are an estimate for the core modules; exam (PL-300) is separately paid and optional. 2026-10-06 link fix: url changed from the learning catalog to the PL-300 course page, which lists the free self-paced learning paths (fetched)."
   - id: "google_workspace_training"
     title: {en: "Google Workspace training (Sheets, Docs, Forms)", hi: "Google Workspace ट्रेनिंग (शीट, डॉक्स, फ़ॉर्म)"}
     provider: "Google"
@@ -688,7 +698,7 @@ courses:
   - id: "cisco_intro_cybersecurity"
     title: {en: "Introduction to Cybersecurity", hi: "साइबर सुरक्षा का परिचय"}
     provider: "Cisco Networking Academy"
-    url: "https://www.netacad.com/#cisco_intro_cybersecurity"
+    url: "https://www.netacad.com/courses/introduction-to-cybersecurity"
     cost_inr: 0
     cost_note: null
     total_hours: 6
@@ -708,11 +718,11 @@ courses:
     source_url: "https://www.netacad.com/"
     verified: false
     verified_at: null
-    notes: "Free and 6 hours confirmed via search, but the exact course URL was not seen. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "Free and 6 hours confirmed via search, but the exact course URL was not seen. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the NetAcad homepage to the course page (fetched)."
   - id: "cisco_linux_unhatched"
     title: {en: "Linux Unhatched", hi: "लिनक्स अनहैच्ड (शुरुआत)"}
     provider: "Cisco Networking Academy / NDG"
-    url: "https://www.netacad.com/#cisco_linux_unhatched"
+    url: "https://www.netacad.com/courses/linux-unhatched"
     cost_inr: 0
     cost_note: null
     total_hours: 8
@@ -732,7 +742,7 @@ courses:
     source_url: "https://www.netacad.com/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge; not verified this session. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge; not verified this session. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the NetAcad homepage to the course page (fetched)."
   - id: "google_it_support_coursera"
     title: {en: "Google IT Support Professional Certificate", hi: "Google IT सपोर्ट प्रोफ़ेशनल सर्टिफ़िकेट"}
     provider: "Google (via Coursera)"
@@ -767,7 +777,9 @@ courses:
   - id: "ibm_skillsbuild_it_support"
     title: {en: "IT Support learning plan", hi: "IT सपोर्ट लर्निंग प्लान"}
     provider: "IBM SkillsBuild"
-    url: "https://skillsbuild.org/#ibm_skillsbuild_it_support"
+    url: "https://skillsbuild.org/learning-catalog#ibm_skillsbuild_it_support"
+    link_kind: portal
+    link_hint: {en: "Sign up free, then in the learning catalog open \"IT & Cloud\" and start the beginner courses.", hi: "मुफ़्त साइन अप करें, फिर लर्निंग कैटलॉग में \"IT & Cloud\" खोलें और शुरुआती कोर्स शुरू करें।"}
     cost_inr: 0
     cost_note: null
     total_hours: 40
@@ -787,14 +799,14 @@ courses:
     source_url: "https://skillsbuild.org/"
     verified: false
     verified_at: null
-    notes: "Search confirmed IBM SkillsBuild offers a free IT support path; exact URL and hours not confirmed. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "Search confirmed IBM SkillsBuild offers a free IT support path; exact URL and hours not confirmed. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: The old role pages (adult-learners/explore-learning/...) now just show the catalogue (fetched); url changed to the catalogue with a link_hint. Old url: https://skillsbuild.org/#ibm_skillsbuild_it_support."
   - id: "aws_cloud_practitioner_essentials"
     title: {en: "AWS Cloud Practitioner Essentials", hi: "AWS क्लाउड प्रैक्टिशनर एसेंशियल्स"}
     provider: "AWS Skill Builder"
-    url: "https://skillbuilder.aws/"
+    url: "https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7"
     cost_inr: 0
     cost_note: null
-    total_hours: 6
+    total_hours: 13
     languages: ["en"]
     device: "computer"
     mode: "online"
@@ -811,7 +823,7 @@ courses:
     source_url: "https://skillbuilder.aws/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge: free ~6-hour digital course. Not verified this session. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge: free ~6-hour digital course. Not verified this session. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Skill Builder homepage to the course link given on AWS's own Cloud Practitioner page (course page fetched; free sign-in needed to start). AWS now lists the course as 12 h 45 min."
   - id: "ms_learn_azure_fundamentals"
     title: {en: "Azure Fundamentals (AZ-900) learning path", hi: "Azure फ़ंडामेंटल्स (AZ-900) लर्निंग पाथ"}
     provider: "Microsoft Learn"
@@ -867,7 +879,7 @@ courses:
   - id: "bharatskills_copa_content"
     title: {en: "COPA trade e-books, videos and mock tests (free)", hi: "COPA ट्रेड की ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)"}
     provider: "Bharat Skills (DGT)"
-    url: "https://bharatskills.gov.in/#bharatskills_copa_content"
+    url: "https://bharatskills.gov.in/Home/StudyMaterial?var=JIxDimHuy9umQFlgP7QPkA%3D%3D&Default=YES"
     cost_inr: 0
     cost_note: null
     total_hours: 100
@@ -887,7 +899,7 @@ courses:
     source_url: "https://bharatskills.gov.in/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Bharat Skills verified via search: free NSQF curriculum, study material, videos and mock tests for ITI trades in Hindi and English. Hours are an estimate for self-study; no certificate without ITI admission."
+    notes: "Bharat Skills verified via search: free NSQF curriculum, study material, videos and mock tests for ITI trades in Hindi and English. Hours are an estimate for self-study; no certificate without ITI admission. 2026-10-06 link fix: url changed from the Bharat Skills homepage to the COPA study-material page (fetched: e-books, question bank, videos)."
   - id: "nptel_software_testing"
     title: {en: "Software Testing (IIIT Bangalore)", hi: "सॉफ़्टवेयर टेस्टिंग (IIIT बैंगलोर)"}
     provider: "NPTEL"
@@ -963,7 +975,7 @@ courses:
   - id: "tau_api_testing"
     title: {en: "API testing courses (Postman / REST Assured)", hi: "API टेस्टिंग कोर्स (Postman / REST Assured)"}
     provider: "Test Automation University (Applitools)"
-    url: "https://testautomationu.applitools.com/"
+    url: "https://testautomationu.applitools.com/exploring-service-apis-through-test-automation/"
     cost_inr: 0
     cost_note: null
     total_hours: 5
@@ -983,11 +995,13 @@ courses:
     source_url: "https://testautomationu.applitools.com/"
     verified: false
     verified_at: null
-    notes: "TAU verified as free; specific API course not confirmed. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "TAU verified as free; specific API course not confirmed. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the TAU homepage to the Postman API-testing course (fetched). REST Assured course: testautomationu.applitools.com/automating-your-api-tests-with-rest-assured/"
   - id: "istqb_foundation"
     title: {en: "ISTQB Certified Tester Foundation Level (exam)", hi: "ISTQB सर्टिफ़ाइड टेस्टर फ़ाउंडेशन लेवल (परीक्षा)"}
     provider: "ISTQB (via Indian Testing Board)"
-    url: "https://www.istqb.org/"
+    url: "https://www.istqb.in/"
+    link_kind: portal
+    link_hint: {en: "This is the Indian Testing Board. Use Enrol to book the Foundation Level exam; study the free syllabus first.", hi: "यह इंडियन टेस्टिंग बोर्ड की साइट है। फ़ाउंडेशन लेवल परीक्षा के लिए Enrol से बुकिंग करें; पहले मुफ़्त सिलेबस पढ़ें।"}
     cost_inr: null
     cost_note: null
     total_hours: 40
@@ -1007,11 +1021,13 @@ courses:
     source_url: "https://www.istqb.org/"
     verified: false
     verified_at: null
-    notes: "Exam fee in India not confirmed (believed to be several thousand rupees) — cost left null. Not verified this session. 2026-09-24 re-check: no official ITB/Pearson VUE page showing the India exam fee was found; an unofficial site (istqb.guru) quotes about ₹6,844 incl. GST - not used, cost left null."
+    notes: "Exam fee in India not confirmed (believed to be several thousand rupees) — cost left null. Not verified this session. 2026-09-24 re-check: no official ITB/Pearson VUE page showing the India exam fee was found; an unofficial site (istqb.guru) quotes about ₹6,844 incl. GST - not used, cost left null. 2026-10-06 link fix: url changed from istqb.org to the Indian Testing Board site (fetched), where Indian candidates book the exam; added a link_hint. Old url: https://www.istqb.org/."
   - id: "pmkvy_domestic_data_entry"
     title: {en: "Domestic data entry operator (Skill India job-role course)", hi: "डोमेस्टिक डाटा एंट्री ऑपरेटर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_domestic_data_entry"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_domestic_data_entry"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Domestic Data Entry Operator\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"डोमेस्टिक डेटा एंट्री ऑपरेटर\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -1031,11 +1047,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-09-29: device set to computer - centre course whose training is computer work (practice on a computer is needed; the centre provides one in class)."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-09-29: device set to computer - centre course whose training is computer work (practice on a computer is needed; the centre provides one in class). 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_domestic_data_entry."
   - id: "pmkvy_crm_domestic_voice"
     title: {en: "Customer care executive – domestic voice (CRM) (Skill India job-role course)", hi: "कस्टमर केयर एग्ज़ीक्यूटिव – डोमेस्टिक वॉइस (CRM) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_crm_domestic_voice"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_crm_domestic_voice"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"CRM Domestic Voice\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"सीआरएम डोमेस्टिक वॉइस\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -1055,11 +1073,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_crm_domestic_voice."
   - id: "pmkvy_crm_non_voice"
     title: {en: "Customer care executive – non-voice (chat/email) (Skill India job-role course)", hi: "कस्टमर केयर एग्ज़ीक्यूटिव – नॉन-वॉइस (चैट/ईमेल) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_crm_non_voice"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_crm_non_voice"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"CRM Domestic Non-Voice\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"सीआरएम डोमेस्टिक नॉन-वॉइस\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -1079,7 +1099,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-09-29: device set to computer - centre course whose training is computer work (practice on a computer is needed; the centre provides one in class)."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-09-29: device set to computer - centre course whose training is computer work (practice on a computer is needed; the centre provides one in class). 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_crm_non_voice."
   - id: "coursera_customer_service_fundamentals"
     title: {en: "Customer Service Fundamentals", hi: "कस्टमर सर्विस की बुनियादी बातें"}
     provider: "Knowledge Accelerators (via Coursera)"
@@ -1155,7 +1175,9 @@ courses:
   - id: "pmkvy_retail_sales_associate"
     title: {en: "Retail sales associate (Skill India job-role course)", hi: "रिटेल सेल्स एसोसिएट (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_retail_sales_associate"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_retail_sales_associate"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Retail Sales Associate\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"रिटेल सेल्स एसोसिएट\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -1175,11 +1197,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_retail_sales_associate."
   - id: "pmkvy_retail_team_member"
     title: {en: "Retail trainee / store operations assistant (Skill India job-role course)", hi: "रिटेल ट्रेनी / स्टोर ऑपरेशन असिस्टेंट (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_retail_team_member"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_retail_team_member"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Retail Trainee Associate\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"रिटेल ट्रेनी एसोसिएट\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
@@ -1199,11 +1223,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_retail_team_member."
   - id: "pmkvy_field_sales"
     title: {en: "Field sales executive / distributor salesman (Skill India job-role course)", hi: "फ़ील्ड सेल्स एग्ज़ीक्यूटिव / डिस्ट्रीब्यूटर सेल्समैन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_field_sales"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_field_sales"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Field Sales Executive\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"फ़ील्ड सेल्स एग्ज़ीक्यूटिव\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
@@ -1223,7 +1249,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_field_sales."
   - id: "hubspot_inbound_sales"
     title: {en: "Inbound Sales certification", hi: "इनबाउंड सेल्स सर्टिफ़िकेशन"}
     provider: "HubSpot Academy"
@@ -1275,7 +1301,9 @@ courses:
   - id: "flipkart_seller_learning"
     title: {en: "Flipkart Seller Hub learning", hi: "Flipkart सेलर हब लर्निंग"}
     provider: "Flipkart"
-    url: "https://seller.flipkart.com/"
+    url: "https://seller.flipkart.com/sell-online/help-and-support"
+    link_kind: portal
+    link_hint: {en: "Register as a Flipkart seller, then use the Learning Center in Seller Hub for free lessons and webinars.", hi: "फ़्लिपकार्ट पर सेलर के रूप में रजिस्टर करें, फिर सेलर हब के लर्निंग सेंटर में मुफ़्त पाठ और वेबिनार देखें।"}
     cost_inr: 0
     cost_note: null
     total_hours: 8
@@ -1295,7 +1323,7 @@ courses:
     source_url: "https://seller.flipkart.com/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge: free seller learning resources. Not verified; URL is the seller portal home. Hours estimated."
+    notes: "From prior knowledge: free seller learning resources. Not verified; URL is the seller portal home. Hours estimated. 2026-10-06 link fix: Lessons are inside Seller Hub after sign-up; url changed to the page the homepage links as Learning Center (homepage fetched) with a link_hint. Old url: https://seller.flipkart.com/."
   - id: "learnvern_tally_prime_hindi"
     title: {en: "Tally Prime course in Hindi (with GST)", hi: "टैली प्राइम कोर्स हिंदी में (GST के साथ)"}
     provider: "LearnVern"
@@ -1349,7 +1377,9 @@ courses:
   - id: "pmkvy_accounts_executive"
     title: {en: "Accounts executive / accounts assistant (Tally) (Skill India job-role course)", hi: "अकाउंट्स एग्ज़ीक्यूटिव / अकाउंट्स असिस्टेंट (टैली) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_accounts_executive"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_accounts_executive"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Accounts Executive\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"अकाउंट्स एग्ज़ीक्यूटिव\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -1369,7 +1399,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-09-29: device set to computer - centre course whose training is computer work (practice on a computer is needed; the centre provides one in class)."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-09-29: device set to computer - centre course whose training is computer work (practice on a computer is needed; the centre provides one in class). 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_accounts_executive."
   - id: "gl_gst_fundamentals"
     title: {en: "GST Fundamentals", hi: "GST की बुनियादी बातें"}
     provider: "Great Learning Academy"
@@ -1447,7 +1477,9 @@ courses:
   - id: "irdai_agent_training"
     title: {en: "Insurance agent pre-licensing training + IRDAI exam (IC-38)", hi: "बीमा एजेंट प्री-लाइसेंसिंग ट्रेनिंग + IRDAI परीक्षा (IC-38)"}
     provider: "Insurance Institute of India / IRDAI"
-    url: "https://www.insuranceinstituteofindia.com/"
+    url: "https://www.insuranceinstituteofindia.com/e-book"
+    link_kind: portal
+    link_hint: {en: "Join an insurer or agency for the 15-hour training; they book your IC-38 exam. Read the free IC-38 e-book here.", hi: "15 घंटे की ट्रेनिंग के लिए किसी बीमा कंपनी या एजेंसी से जुड़ें; वही IC-38 परीक्षा बुक करते हैं। यहाँ मुफ़्त IC-38 ई-बुक पढ़ें।"}
     cost_inr: 1000
     cost_note: {en: "Roughly ₹150–500 for online training plus ₹500–800 exam fee; many insurers pay this for their agents", hi: "ऑनलाइन ट्रेनिंग ₹150–500 और परीक्षा ₹500–800 के आसपास; कई बीमा कंपनियाँ अपने एजेंट का ख़र्च उठाती हैं"}
     cost_type: "one_time"
@@ -1469,7 +1501,7 @@ courses:
     source_url: "https://www.insuranceinstituteofindia.com/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: 50 hours training (25 for graduates) + III exam; fee ranges as noted. cost_inr is a rounded total."
+    notes: "Verified via search: 50 hours training (25 for graduates) + III exam; fee ranges as noted. cost_inr is a rounded total. 2026-10-06 link fix: No direct sign-up page; url changed from the III homepage to the IC-38 e-book page (fetched) with a link_hint. Old url: https://www.insuranceinstituteofindia.com/."
   - id: "iibf_bc_bf"
     title: {en: "Certificate Examination for Business Correspondents/Facilitators", hi: "बिज़नेस कॉरेस्पॉन्डेंट/फ़ैसिलिटेटर सर्टिफ़िकेट परीक्षा"}
     provider: "IIBF"
@@ -1499,7 +1531,9 @@ courses:
   - id: "pmkvy_bc_bf"
     title: {en: "Business correspondent & business facilitator (Skill India job-role course)", hi: "बिज़नेस कॉरेस्पॉन्डेंट और बिज़नेस फ़ैसिलिटेटर (बैंक मित्र) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_bc_bf"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_bc_bf"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Business Correspondent\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"बिज़नेस कॉरेस्पॉन्डेंट\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
@@ -1519,11 +1553,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_bc_bf."
   - id: "pmkvy_life_insurance_agent"
     title: {en: "Life insurance agent (Skill India job-role course)", hi: "जीवन बीमा एजेंट (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_life_insurance_agent"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_life_insurance_agent"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Life Insurance Agent\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"लाइफ़ इंश्योरेंस एजेंट\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 120
@@ -1543,11 +1579,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_life_insurance_agent."
   - id: "pmkvy_microfinance_executive"
     title: {en: "Microfinance / loan field executive (Skill India job-role course)", hi: "माइक्रोफ़ाइनेंस / लोन फ़ील्ड एग्ज़ीक्यूटिव (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_microfinance_executive"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_microfinance_executive"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Microfinance Executive\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"माइक्रोफ़ाइनेंस एग्ज़ीक्यूटिव\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
@@ -1567,11 +1605,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_microfinance_executive."
   - id: "pmkvy_gda"
     title: {en: "General duty assistant (HSS/Q5101) (Skill India job-role course)", hi: "जनरल ड्यूटी असिस्टेंट (HSS/Q5101) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_gda"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_gda"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"General Duty Assistant\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"जनरल ड्यूटी असिस्टेंट\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 400
@@ -1591,11 +1631,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. QP code HSS/Q5101 confirmed via search (NSQF level 4); implementations list 240–420 hours."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. QP code HSS/Q5101 confirmed via search (NSQF level 4); implementations list 240–420 hours. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_gda."
   - id: "pmkvy_home_health_aide"
     title: {en: "Home health aide (Skill India job-role course)", hi: "होम हेल्थ एड (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_home_health_aide"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_home_health_aide"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Home Health Aide\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"होम हेल्थ एड\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -1615,11 +1657,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_home_health_aide."
   - id: "pmkvy_phlebotomy"
     title: {en: "Phlebotomy technician (Skill India job-role course)", hi: "फ़्लेबोटॉमी टेक्नीशियन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_phlebotomy"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_phlebotomy"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Phlebotomy Technician\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"फ़्लेबोटॉमी टेक्नीशियन\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -1639,11 +1683,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_phlebotomy."
   - id: "pmkvy_pharmacy_assistant"
     title: {en: "Pharmacy assistant (Skill India job-role course)", hi: "फ़ार्मेसी असिस्टेंट (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_pharmacy_assistant"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_pharmacy_assistant"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Pharmacy Assistant\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"फ़ार्मेसी असिस्टेंट\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -1663,7 +1709,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_pharmacy_assistant."
   - id: "ignou_cgda"
     title: {en: "Certificate in General Duty Assistance (CGDA)", hi: "जनरल ड्यूटी असिस्टेंस सर्टिफ़िकेट (CGDA)"}
     provider: "IGNOU (School of Health Sciences)"
@@ -1743,7 +1789,9 @@ courses:
   - id: "redcross_first_aid"
     title: {en: "First aid training (Indian Red Cross Society)", hi: "प्राथमिक चिकित्सा ट्रेनिंग (इंडियन रेड क्रॉस सोसाइटी)"}
     provider: "Indian Red Cross Society"
-    url: "https://www.indianredcross.org/"
+    url: "https://www.indianredcross.org/ircs/program/firstaid/"
+    link_kind: portal
+    link_hint: {en: "Contact the Red Cross branch in your state or district and ask for the next first-aid training batch.", hi: "अपने राज्य या ज़िले की रेड क्रॉस शाखा से संपर्क करें और अगले फ़र्स्ट-एड ट्रेनिंग बैच के बारे में पूछें।"}
     cost_inr: null
     cost_note: null
     total_hours: 16
@@ -1763,7 +1811,7 @@ courses:
     source_url: "https://www.indianredcross.org/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge: in-person first-aid courses at state/district branches. Fee and hours vary by branch — cost null. Not verified this session. 2026-09-24 re-check: IRCS first-aid page confirms a 16-hour Standard First Aid programme but shows no fee - cost left null (fees vary by branch)."
+    notes: "From prior knowledge: in-person first-aid courses at state/district branches. Fee and hours vary by branch — cost null. Not verified this session. 2026-09-24 re-check: IRCS first-aid page confirms a 16-hour Standard First Aid programme but shows no fee - cost left null (fees vary by branch). 2026-10-06 link fix: Courses run at state/district branches; url changed from the homepage to the First Aid programme page (fetched) with a link_hint. Old url: https://www.indianredcross.org/."
   - id: "aapc_cpc"
     title: {en: "Certified Professional Coder (CPC) — medical coding", hi: "सर्टिफ़ाइड प्रोफ़ेशनल कोडर (CPC) — मेडिकल कोडिंग"}
     provider: "AAPC (with Indian training partners)"
@@ -1843,7 +1891,7 @@ courses:
   - id: "diksha_nishtha_ecce"
     title: {en: "NISHTHA – Early Childhood Care and Education (ECCE)", hi: "निष्ठा – प्रारंभिक बाल्यावस्था देखभाल और शिक्षा (ECCE)"}
     provider: "NCERT / DIKSHA"
-    url: "https://diksha.gov.in/#diksha_nishtha_ecce"
+    url: "https://learning.diksha.gov.in/diksha/course.php?id=1125&section=2374"
     cost_inr: 0
     cost_note: null
     total_hours: 30
@@ -1863,11 +1911,11 @@ courses:
     source_url: "https://diksha.gov.in/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: free NISHTHA ECCE course on DIKSHA in Hindi and English; runs in yearly windows (2026 enrolment closed 31 Aug, course closes 15 Sep) — check next window. Hours estimated."
+    notes: "Verified via search: free NISHTHA ECCE course on DIKSHA in Hindi and English; runs in yearly windows (2026 enrolment closed 31 Aug, course closes 15 Sep) — check next window. Hours estimated. 2026-10-06 link fix: url changed to the NISHTHA ECCE English course link listed by CIET-NCERT for 2026-27 cycle 1 (opens after DIKSHA login). Hindi link: id=1126&section=2373. Links change each cycle."
   - id: "diksha_nishtha_fln"
     title: {en: "NISHTHA – Foundational Literacy and Numeracy (FLN)", hi: "निष्ठा – बुनियादी साक्षरता और संख्या ज्ञान (FLN)"}
     provider: "NCERT / DIKSHA"
-    url: "https://diksha.gov.in/#diksha_nishtha_fln"
+    url: "https://learning.diksha.gov.in/diksha/course.php?id=1127&section=2372"
     cost_inr: 0
     cost_note: null
     total_hours: 30
@@ -1887,7 +1935,7 @@ courses:
     source_url: "https://diksha.gov.in/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: free NISHTHA FLN course on DIKSHA; yearly windows. Hours estimated."
+    notes: "Verified via search: free NISHTHA FLN course on DIKSHA; yearly windows. Hours estimated. 2026-10-06 link fix: url changed to the NISHTHA FLN English course link listed by CIET-NCERT for 2026-27 cycle 1 (opens after DIKSHA login). Hindi link: id=1128&section=2371. Links change each cycle."
   - id: "ignou_dece"
     title: {en: "Diploma in Early Childhood Care and Education (DECE)", hi: "प्रारंभिक बाल्यावस्था देखभाल और शिक्षा डिप्लोमा (DECE)"}
     provider: "IGNOU"
@@ -1943,7 +1991,7 @@ courses:
   - id: "coursera_foundations_teaching"
     title: {en: "Foundations of Teaching for Learning: Introduction", hi: "पढ़ाने की बुनियाद: परिचय"}
     provider: "Commonwealth Education Trust (via Coursera)"
-    url: "https://www.coursera.org/#coursera_foundations_teaching"
+    url: "https://www.coursera.org/learn/teaching"
     cost_inr: 0
     cost_note: {en: "Free to audit on Coursera; certificate is paid (financial aid available)", hi: "Coursera पर ऑडिट मुफ़्त; सर्टिफ़िकेट पेड है (फ़ाइनेंशियल एड मिल सकती है)"}
     total_hours: 10
@@ -1963,11 +2011,11 @@ courses:
     source_url: "https://www.coursera.org/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge; not verified. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge; not verified. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Coursera homepage to the course page (fetched)."
   - id: "google_educator_training"
     title: {en: "Google for Education teacher training (Classroom, Meet)", hi: "Google for Education शिक्षक ट्रेनिंग (Classroom, Meet)"}
     provider: "Google for Education"
-    url: "https://edu.google.com/"
+    url: "https://skillshop.exceedlms.com/student/path/61209-fundamentals-training"
     cost_inr: 0
     cost_note: null
     total_hours: 10
@@ -1987,11 +2035,13 @@ courses:
     source_url: "https://edu.google.com/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge: free Teacher Center training; certification exam is paid. Not verified. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge: free Teacher Center training; certification exam is paid. Not verified. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Google for Education homepage to the Fundamentals Training course (fetched)."
   - id: "khan_academy_for_tutors"
     title: {en: "School maths & science content for tutors (Hindi)", hi: "ट्यूटर के लिए स्कूल गणित और विज्ञान (हिंदी)"}
     provider: "Khan Academy"
     url: "https://hi.khanacademy.org/"
+    link_kind: portal
+    link_hint: {en: "Open Courses, pick the class and subject you will teach, and revise its units.", hi: "कोर्सेज़ खोलें, जो कक्षा और विषय आप पढ़ाएँगे उसे चुनें, और उसकी यूनिट दोहराएँ।"}
     cost_inr: 0
     cost_note: null
     total_hours: 60
@@ -2011,7 +2061,7 @@ courses:
     source_url: "https://hi.khanacademy.org/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Hindi Khan Academy site verified via search (classes 1–12 content). Hours estimated for revising the subjects you will teach."
+    notes: "Hindi Khan Academy site verified via search (classes 1–12 content). Hours estimated for revising the subjects you will teach. 2026-10-06 link fix: The entry covers many subjects, so it stays on the Hindi homepage with a link_hint."
   - id: "hsrt_fnb_service"
     title: {en: "Hunar Se Rozgar Tak – F&B service steward (6 weeks)", hi: "हुनर से रोज़गार तक – F&B सर्विस स्टीवर्ड (6 हफ़्ते)"}
     provider: "Ministry of Tourism / IHMs"
@@ -2063,7 +2113,9 @@ courses:
   - id: "pmkvy_fnb_steward"
     title: {en: "Food & beverage service steward (Skill India job-role course)", hi: "फ़ूड एंड बेवरेज सर्विस स्टीवर्ड (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_fnb_steward"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_fnb_steward"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Food and Beverage Service Steward\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"फ़ूड एंड बेवरेज सर्विस स्टीवर्ड\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -2083,11 +2135,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_fnb_steward."
   - id: "pmkvy_commis_chef"
     title: {en: "Commis chef / multi-cuisine cook (Skill India job-role course)", hi: "कमी शेफ़ / मल्टी-क्विज़ीन कुक (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_commis_chef"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_commis_chef"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Commis Chef\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"कॉमी शेफ़\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 360
@@ -2107,11 +2161,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_commis_chef."
   - id: "pmkvy_room_attendant"
     title: {en: "Room attendant (housekeeping) (Skill India job-role course)", hi: "रूम अटेंडेंट (हाउसकीपिंग) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_room_attendant"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_room_attendant"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Room Attendant\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"रूम अटेंडेंट\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
@@ -2131,11 +2187,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_room_attendant."
   - id: "pmkvy_front_office_associate"
     title: {en: "Front office associate (hotel) (Skill India job-role course)", hi: "फ़्रंट ऑफ़िस एसोसिएट (होटल) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_front_office_associate"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_front_office_associate"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Front Office Associate\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"फ़्रंट ऑफ़िस एसोसिएट\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -2155,7 +2213,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_front_office_associate."
   - id: "fssai_fostac_basic_catering"
     title: {en: "FoSTaC – Basic Catering (food safety)", hi: "FoSTaC – बेसिक कैटरिंग (खाद्य सुरक्षा)"}
     provider: "FSSAI"
@@ -2263,7 +2321,9 @@ courses:
   - id: "pmkvy_warehouse_picker"
     title: {en: "Warehouse picker / packer (Skill India job-role course)", hi: "वेयरहाउस पिकर / पैकर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_warehouse_picker"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_warehouse_picker"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Warehouse Picker\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"वेयरहाउस पिकर\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 200
@@ -2283,11 +2343,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_warehouse_picker."
   - id: "pmkvy_forklift_operator"
     title: {en: "Forklift operator (Skill India job-role course)", hi: "फोर्कलिफ्ट ऑपरेटर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_forklift_operator"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_forklift_operator"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Forklift Operator\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"फ़ोर्कलिफ़्ट ऑपरेटर\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 200
@@ -2307,11 +2369,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_forklift_operator."
   - id: "pmkvy_delivery_associate"
     title: {en: "Last-mile delivery associate (Skill India job-role course)", hi: "लास्ट-माइल डिलीवरी एसोसिएट (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_delivery_associate"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_delivery_associate"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Delivery Associate\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"डिलीवरी एसोसिएट\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 150
@@ -2331,11 +2395,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_delivery_associate."
   - id: "pmkvy_inventory_clerk"
     title: {en: "Inventory clerk / store keeper (Skill India job-role course)", hi: "इन्वेंटरी क्लर्क / स्टोर कीपर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_inventory_clerk"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_inventory_clerk"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Inventory Clerk\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"इन्वेंटरी क्लर्क\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
@@ -2355,7 +2421,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_inventory_clerk."
   - id: "coursera_supply_chain_logistics"
     title: {en: "Supply Chain Logistics", hi: "सप्लाई चेन लॉजिस्टिक्स"}
     provider: "Rutgers University (via Coursera)"
@@ -2411,7 +2477,7 @@ courses:
   - id: "bharatskills_electrician_content"
     title: {en: "Electrician trade e-books, videos and mock tests (free)", hi: "इलेक्ट्रीशियन ट्रेड ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)"}
     provider: "Bharat Skills (DGT)"
-    url: "https://bharatskills.gov.in/#bharatskills_electrician_content"
+    url: "https://bharatskills.gov.in/Home/StudyMaterial?var=WSdYV6aWadK8jUuNKxoBWg%3D%3D&Default=YES"
     cost_inr: 0
     cost_note: null
     total_hours: 150
@@ -2431,11 +2497,13 @@ courses:
     source_url: "https://bharatskills.gov.in/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: free Electrician study material in Hindi and English with mock tests. Self-study hours estimated; practical skill still needs a workshop."
+    notes: "Verified via search: free Electrician study material in Hindi and English with mock tests. Self-study hours estimated; practical skill still needs a workshop. 2026-10-06 link fix: url changed from the Bharat Skills homepage to the Electrician study-material page (fetched)."
   - id: "pmkvy_assistant_electrician"
     title: {en: "Assistant electrician (Skill India job-role course)", hi: "असिस्टेंट इलेक्ट्रीशियन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_assistant_electrician"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_assistant_electrician"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Assistant Electrician\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"असिस्टेंट इलेक्ट्रीशियन\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -2455,7 +2523,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_assistant_electrician."
   - id: "nios_electrical_technician"
     title: {en: "NIOS vocational: Electrical technician / house wiring & appliance repair", hi: "NIOS वोकेशनल: इलेक्ट्रिकल टेक्नीशियन / घरेलू वायरिंग और उपकरण मरम्मत"}
     provider: "NIOS"
@@ -2511,7 +2579,9 @@ courses:
   - id: "lnt_csti_electrical"
     title: {en: "L&T CSTI – Electrical (construction) trade", hi: "L&T CSTI – इलेक्ट्रिकल (कंस्ट्रक्शन) ट्रेड"}
     provider: "L&T Construction Skills Training Institutes"
-    url: "https://www.lntsustainability.com/skill-building#lnt_csti_electrical"
+    url: "https://www.lntsustainability.com/people/skill-building#lnt_csti_electrical"
+    link_kind: portal
+    link_hint: {en: "Find the nearest L&T CSTI and visit in the first week of a month for the electrical entrance test.", hi: "पास का L&T CSTI ढूँढें और इलेक्ट्रिकल के प्रवेश टेस्ट के लिए महीने के पहले हफ़्ते में जाएँ।"}
     cost_inr: 0
     cost_note: {en: "Free training; some centres also give food, stay or a stipend", hi: "ट्रेनिंग मुफ़्त; कुछ सेंटर खाना, रहना या स्टाइपेंड भी देते हैं"}
     total_hours: 360
@@ -2531,11 +2601,13 @@ courses:
     source_url: "https://www.lntsustainability.com/skill-building"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: free 1–3 month courses with food, stay, safety gear and stipend at 10 CSTIs. Hours estimated (80% practical)."
+    notes: "Verified via search: free 1–3 month courses with food, stay, safety gear and stipend at 10 CSTIs. Hours estimated (80% practical). 2026-10-06 link fix: No per-trade page; url changed to L&T's current Skill Building page (fetched) with a link_hint. Admission week from search results. Old url: https://www.lntsustainability.com/skill-building#lnt_csti_electrical."
   - id: "nise_suryamitra"
     title: {en: "Suryamitra solar PV skill programme (residential)", hi: "सूर्यमित्र सोलर PV कौशल कार्यक्रम (आवासीय)"}
     provider: "NISE – MNRE"
     url: "https://suryamitra.nise.res.in/"
+    link_kind: portal
+    link_hint: {en: "Check the list of training centres on this site and apply to one near you when a batch opens.", hi: "इस साइट पर ट्रेनिंग सेंटरों की सूची देखें और बैच खुलने पर अपने पास वाले सेंटर में आवेदन करें।"}
     cost_inr: 0
     cost_note: {en: "Free, including boarding and lodging (about 90 days)", hi: "मुफ़्त — रहना-खाना भी (लगभग 90 दिन)"}
     total_hours: 600
@@ -2555,7 +2627,7 @@ courses:
     source_url: "https://suryamitra.nise.res.in/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: 600-hour free residential programme, 30 seats per batch, certificate after assessment. Language of instruction assumed local/Hindi + English."
+    notes: "Verified via search: 600-hour free residential programme, 30 seats per batch, certificate after assessment. Language of instruction assumed local/Hindi + English. 2026-10-06 link fix: Programme site (fetched); training happens at partner centres, so added a link_hint."
   - id: "nielit_solar_pv_installer"
     title: {en: "Solar PV installer (Suryamitra) – NIELIT short-term", hi: "सोलर PV इंस्टॉलर (सूर्यमित्र) – NIELIT शॉर्ट-टर्म"}
     provider: "NIELIT"
@@ -2609,7 +2681,9 @@ courses:
   - id: "pmkvy_ac_technician"
     title: {en: "Field technician – air conditioner (Skill India job-role course)", hi: "फ़ील्ड टेक्नीशियन – एयर कंडीशनर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_ac_technician"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_ac_technician"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Field Technician - Air Conditioner\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"फ़ील्ड टेक्नीशियन - एयर कंडीशनर\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -2629,7 +2703,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_ac_technician."
   - id: "iti_rac"
     title: {en: "ITI – Refrigeration & air-conditioner technician (2 years)", hi: "ITI – रेफ़्रिजरेशन और AC टेक्नीशियन (2 साल)"}
     provider: "DGT / ITIs"
@@ -2687,7 +2761,9 @@ courses:
   - id: "pmkvy_home_appliance_technician"
     title: {en: "Field technician – home appliances (washing machine, RO, microwave) (Skill India job-role course)", hi: "फ़ील्ड टेक्नीशियन – घरेलू उपकरण (वॉशिंग मशीन, RO, माइक्रोवेव) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_home_appliance_technician"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_home_appliance_technician"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Field Technician - Other Home Appliances\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"फ़ील्ड टेक्नीशियन - अदर होम अप्लायंसेज़\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -2707,7 +2783,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_home_appliance_technician."
   - id: "iti_electronics_mechanic"
     title: {en: "ITI – Electronics mechanic (2 years)", hi: "ITI – इलेक्ट्रॉनिक्स मैकेनिक (2 साल)"}
     provider: "DGT / ITIs"
@@ -2765,7 +2841,9 @@ courses:
   - id: "pmkvy_cctv_technician"
     title: {en: "CCTV installation technician (Skill India job-role course)", hi: "CCTV इंस्टॉलेशन टेक्नीशियन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_cctv_technician"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_cctv_technician"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"CCTV Installation Technician\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"सीसीटीवी इंस्टॉलेशन टेक्नीशियन\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
@@ -2785,7 +2863,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_cctv_technician."
   - id: "iti_fitter"
     title: {en: "ITI – Fitter trade (2 years)", hi: "ITI – फ़िटर ट्रेड (2 साल)"}
     provider: "DGT / ITIs"
@@ -2817,7 +2895,7 @@ courses:
   - id: "bharatskills_fitter_content"
     title: {en: "Fitter trade e-books, videos and mock tests (free)", hi: "फ़िटर ट्रेड ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)"}
     provider: "Bharat Skills (DGT)"
-    url: "https://bharatskills.gov.in/#bharatskills_fitter_content"
+    url: "https://bharatskills.gov.in/Home/StudyMaterial?var=HIryMME3UqmQNYriQLEEFA%3D%3D"
     cost_inr: 0
     cost_note: null
     total_hours: 150
@@ -2837,7 +2915,7 @@ courses:
     source_url: "https://bharatskills.gov.in/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: Fitter study material in Hindi and English with mock tests. Self-study hours estimated."
+    notes: "Verified via search: Fitter study material in Hindi and English with mock tests. Self-study hours estimated. 2026-10-06 link fix: url changed from the Bharat Skills homepage to the Fitter study-material page (fetched)."
   - id: "iti_welder"
     title: {en: "ITI – Welder trade (1 year)", hi: "ITI – वेल्डर ट्रेड (1 साल)"}
     provider: "DGT / ITIs"
@@ -2869,7 +2947,7 @@ courses:
   - id: "bharatskills_welder_content"
     title: {en: "Welder trade e-books, videos and mock tests (free)", hi: "वेल्डर ट्रेड ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)"}
     provider: "Bharat Skills (DGT)"
-    url: "https://bharatskills.gov.in/#bharatskills_welder_content"
+    url: "https://bharatskills.gov.in/Home/StudyMaterial?var=vNuH8QjfGrhOzGTIvfa6cA%3D%3D&Default=YES"
     cost_inr: 0
     cost_note: null
     total_hours: 100
@@ -2889,7 +2967,7 @@ courses:
     source_url: "https://bharatskills.gov.in/"
     verified: false
     verified_at: null
-    notes: "Bharat Skills verified as hosting free trade material; Welder-specific content not individually confirmed. Hours estimated."
+    notes: "Bharat Skills verified as hosting free trade material; Welder-specific content not individually confirmed. Hours estimated. 2026-10-06 link fix: url changed from the Bharat Skills homepage to the Welder study-material page (fetched)."
   - id: "iti_machinist"
     title: {en: "ITI – Machinist trade (2 years)", hi: "ITI – मशीनिस्ट ट्रेड (2 साल)"}
     provider: "DGT / ITIs"
@@ -2921,7 +2999,9 @@ courses:
   - id: "pmkvy_fitter_assembly"
     title: {en: "Fitter – mechanical assembly (Skill India job-role course)", hi: "फ़िटर – मैकेनिकल असेंबली (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_fitter_assembly"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_fitter_assembly"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Fitter - Mechanical Assembly\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"फ़िटर - मैकेनिकल असेंबली\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -2941,11 +3021,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_fitter_assembly."
   - id: "pmkvy_cnc_operator"
     title: {en: "CNC operator – turning / VMC (Skill India job-role course)", hi: "CNC ऑपरेटर – टर्निंग / VMC (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_cnc_operator"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_cnc_operator"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"CNC Operator\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"सीएनसी ऑपरेटर\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -2965,11 +3047,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_cnc_operator."
   - id: "pmkvy_welder"
     title: {en: "Welding technician (arc / MIG) (Skill India job-role course)", hi: "वेल्डिंग टेक्नीशियन (आर्क / MIG) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_welder"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_welder"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Welding Technician\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"वेल्डिंग टेक्नीशियन\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -2989,11 +3073,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_welder."
   - id: "pmkvy_assembly_operator"
     title: {en: "Assembly / production line operator (Skill India job-role course)", hi: "असेंबली / प्रोडक्शन लाइन ऑपरेटर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_assembly_operator"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_assembly_operator"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Assembly Operator\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"असेंबली ऑपरेटर\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
@@ -3013,7 +3099,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_assembly_operator."
   - id: "msme_tc_cnc_turning"
     title: {en: "Certificate course in CNC turning", hi: "CNC टर्निंग सर्टिफ़िकेट कोर्स"}
     provider: "MSME Technology Centre (Tool Room), Rohtak"
@@ -3093,7 +3179,7 @@ courses:
   - id: "nptel_quality_control"
     title: {en: "Quality control and improvement (NPTEL)", hi: "क्वालिटी कंट्रोल और सुधार (NPTEL)"}
     provider: "NPTEL"
-    url: "https://nptel.ac.in/courses#nptel_quality_control"
+    url: "https://nptel.ac.in/courses/110101150"
     cost_inr: 0
     cost_note: {en: "Free to learn; optional proctored exam about ₹1,000 for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए परीक्षा लगभग ₹1,000 (वैकल्पिक)"}
     total_hours: 30
@@ -3113,7 +3199,7 @@ courses:
     source_url: "https://nptel.ac.in/courses"
     verified: false
     verified_at: null
-    notes: "From prior knowledge that NPTEL runs quality-control courses; specific course not verified. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge that NPTEL runs quality-control courses; specific course not verified. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the NPTEL catalogue to the course page: Quality Control and Improvement with MINITAB, IIT Bombay (fetched)."
   - id: "iti_mmv"
     title: {en: "ITI – Mechanic motor vehicle (2 years)", hi: "ITI – मैकेनिक मोटर व्हीकल (2 साल)"}
     provider: "DGT / ITIs"
@@ -3253,7 +3339,9 @@ courses:
   - id: "pmkvy_2w_technician"
     title: {en: "Two-wheeler service technician (Skill India job-role course)", hi: "टू-व्हीलर सर्विस टेक्नीशियन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_2w_technician"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_2w_technician"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Two Wheeler Service Technician\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"टू-व्हीलर सर्विस टेक्नीशियन\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -3273,11 +3361,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_2w_technician."
   - id: "pmkvy_4w_technician"
     title: {en: "Automotive (car) service technician (Skill India job-role course)", hi: "ऑटोमोटिव (कार) सर्विस टेक्नीशियन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_4w_technician"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_4w_technician"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Automotive Service Technician\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"ऑटोमोटिव सर्विस टेक्नीशियन\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 400
@@ -3297,11 +3387,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_4w_technician."
   - id: "pmkvy_ev_technician"
     title: {en: "EV / e-rickshaw service technician (Skill India job-role course)", hi: "EV / ई-रिक्शा सर्विस टेक्नीशियन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_ev_technician"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_ev_technician"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"EV Service Technician\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"ईवी सर्विस टेक्नीशियन\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -3321,11 +3413,11 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_ev_technician."
   - id: "nptel_electric_vehicles"
     title: {en: "Electric Vehicles (NPTEL)", hi: "इलेक्ट्रिक वाहन (NPTEL)"}
     provider: "NPTEL"
-    url: "https://nptel.ac.in/courses#nptel_electric_vehicles"
+    url: "https://nptel.ac.in/courses/108106170"
     cost_inr: 0
     cost_note: {en: "Free to learn; optional proctored exam about ₹1,000 for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए परीक्षा लगभग ₹1,000 (वैकल्पिक)"}
     total_hours: 30
@@ -3345,7 +3437,7 @@ courses:
     source_url: "https://nptel.ac.in/courses"
     verified: false
     verified_at: null
-    notes: "From prior knowledge (IIT Delhi / IIT Madras EV courses); specific course not verified. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge (IIT Delhi / IIT Madras EV courses); specific course not verified. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the NPTEL catalogue to the course page: Fundamentals of Electric Vehicles: Technology and Economics, IIT Madras (fetched; videos open, the last exam run was 2020). The IIT Delhi EV course is already listed as em_nptel_ev_dynamics_drives."
   - id: "nios_four_wheeler"
     title: {en: "NIOS vocational: Four-wheeler technician", hi: "NIOS वोकेशनल: फ़ोर-व्हीलर टेक्नीशियन"}
     provider: "NIOS"
@@ -3375,7 +3467,9 @@ courses:
   - id: "lnt_csti_construction"
     title: {en: "L&T CSTI – Formwork, bar bending, masonry, scaffolding", hi: "L&T CSTI – सेंटरिंग, सरिया, चिनाई, स्कैफ़ोल्डिंग"}
     provider: "L&T Construction Skills Training Institutes"
-    url: "https://www.lntsustainability.com/skill-building#lnt_csti_construction"
+    url: "https://www.lntsustainability.com/people/skill-building#lnt_csti_construction"
+    link_kind: portal
+    link_hint: {en: "Find the nearest L&T CSTI and visit in the first week of a month for the formwork, bar bending or masonry entrance test.", hi: "पास का L&T CSTI ढूँढें और फ़ॉर्मवर्क, बार बेंडिंग या चिनाई के प्रवेश टेस्ट के लिए महीने के पहले हफ़्ते में जाएँ।"}
     cost_inr: 0
     cost_note: {en: "Free training; some centres also give food, stay or a stipend", hi: "ट्रेनिंग मुफ़्त; कुछ सेंटर खाना, रहना या स्टाइपेंड भी देते हैं"}
     total_hours: 360
@@ -3395,11 +3489,13 @@ courses:
     source_url: "https://www.lntsustainability.com/skill-building"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: free 1–3 month trade courses with food, stay and stipend. Hours estimated."
+    notes: "Verified via search: free 1–3 month trade courses with food, stay and stipend. Hours estimated. 2026-10-06 link fix: No per-trade page; url changed to L&T's current Skill Building page (fetched) with a link_hint. Admission week from search results. Old url: https://www.lntsustainability.com/skill-building#lnt_csti_construction."
   - id: "lnt_csti_plumbing"
     title: {en: "L&T CSTI – Plumbing and sanitary", hi: "L&T CSTI – प्लंबिंग और सैनिटरी"}
     provider: "L&T Construction Skills Training Institutes"
-    url: "https://www.lntsustainability.com/skill-building#lnt_csti_plumbing"
+    url: "https://www.lntsustainability.com/people/skill-building#lnt_csti_plumbing"
+    link_kind: portal
+    link_hint: {en: "Find the nearest L&T CSTI and visit in the first week of a month for the plumbing entrance test.", hi: "पास का L&T CSTI ढूँढें और प्लंबिंग के प्रवेश टेस्ट के लिए महीने के पहले हफ़्ते में जाएँ।"}
     cost_inr: 0
     cost_note: {en: "Free training; some centres also give food, stay or a stipend", hi: "ट्रेनिंग मुफ़्त; कुछ सेंटर खाना, रहना या स्टाइपेंड भी देते हैं"}
     total_hours: 360
@@ -3419,7 +3515,7 @@ courses:
     source_url: "https://www.lntsustainability.com/skill-building"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search (Plumbing & Sanitary is one of the listed trades). Hours estimated."
+    notes: "Verified via search (Plumbing & Sanitary is one of the listed trades). Hours estimated. 2026-10-06 link fix: No per-trade page; url changed to L&T's current Skill Building page (fetched) with a link_hint. Admission week from search results. Old url: https://www.lntsustainability.com/skill-building#lnt_csti_plumbing."
   - id: "iti_plumber"
     title: {en: "ITI – Plumber trade (1 year)", hi: "ITI – प्लंबर ट्रेड (1 साल)"}
     provider: "DGT / ITIs"
@@ -3451,7 +3547,9 @@ courses:
   - id: "pmkvy_plumber"
     title: {en: "Plumber (general) (Skill India job-role course)", hi: "प्लंबर (जनरल) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_plumber"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_plumber"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Plumber (General)\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"प्लंबर (जनरल)\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
@@ -3471,11 +3569,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_plumber."
   - id: "pmkvy_construction_trades"
     title: {en: "Bar bender / mason / shuttering carpenter (Skill India job-role course)", hi: "सरिया बाँधने वाला / राजमिस्त्री / सेंटरिंग कारीगर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_construction_trades"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_construction_trades"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and a course like \"Bar Bender\", \"Mason\" or \"Shuttering Carpenter\", then pick a centre.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और \"बार बेंडर\", \"मेसन\" या \"शटरिंग कारपेंटर\" जैसा कोर्स चुनें, फिर सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
@@ -3495,7 +3595,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_construction_trades."
   - id: "nios_plumbing"
     title: {en: "NIOS vocational: Plumbing", hi: "NIOS वोकेशनल: प्लंबिंग"}
     provider: "NIOS"
@@ -3610,7 +3710,7 @@ courses:
   - id: "autodesk_autocad_learning"
     title: {en: "AutoCAD self-paced learning", hi: "AutoCAD सेल्फ़-पेस्ड लर्निंग"}
     provider: "Autodesk"
-    url: "https://www.autodesk.com/learn"
+    url: "https://www.autodesk.com/learn/ondemand/collection/get-started-with-autocad"
     cost_inr: 0
     cost_note: null
     total_hours: 30
@@ -3630,7 +3730,7 @@ courses:
     source_url: "https://www.autodesk.com/learn"
     verified: false
     verified_at: null
-    notes: "From prior knowledge: free Autodesk tutorials; free education licence for students. URL not verified this session. Hours estimated."
+    notes: "From prior knowledge: free Autodesk tutorials; free education licence for students. URL not verified this session. Hours estimated. 2026-10-06 link fix: url changed from autodesk.com/learn to the Get started with AutoCAD collection (fetched, 13 items)."
   - id: "rseti_mobile_repair"
     title: {en: "Mobile phone repair (RSETI, free residential)", hi: "मोबाइल फ़ोन रिपेयर (RSETI, मुफ़्त आवासीय)"}
     provider: "RSETI (bank-sponsored, MoRD)"
@@ -3658,7 +3758,9 @@ courses:
   - id: "pmkvy_mobile_hardware_repair"
     title: {en: "Mobile phone hardware repair technician (ELE/Q8104) (Skill India job-role course)", hi: "मोबाइल फ़ोन हार्डवेयर रिपेयर टेक्नीशियन (ELE/Q8104) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_mobile_hardware_repair"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_mobile_hardware_repair"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Mobile Phone Hardware Repair Technician\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"मोबाइल फ़ोन हार्डवेयर रिपेयर टेक्नीशियन\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 400
@@ -3678,7 +3780,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. QP ELE/Q8104 (ESSCI, NSQF 4) confirmed via search; model curriculum lists 400 hours (later versions up to 600)."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. QP ELE/Q8104 (ESSCI, NSQF 4) confirmed via search; model curriculum lists 400 hours (later versions up to 600). 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_mobile_hardware_repair."
   - id: "nielit_mobile_hardware"
     title: {en: "Mobile phone hardware – NIELIT short-term (200 h)", hi: "मोबाइल फ़ोन हार्डवेयर – NIELIT शॉर्ट-टर्म (200 घंटे)"}
     provider: "NIELIT"
@@ -3708,7 +3810,9 @@ courses:
   - id: "pmkvy_fibre_splicer"
     title: {en: "Optical fibre splicer (TEL/Q6400) (Skill India job-role course)", hi: "ऑप्टिकल फ़ाइबर स्प्लाइसर (TEL/Q6400) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_fibre_splicer"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_fibre_splicer"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Optical Fibre Splicer\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"ऑप्टिकल फ़ाइबर स्प्लाइसर\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
@@ -3728,11 +3832,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. QP TEL/Q6400 (Telecom SSC) confirmed via search; hours not found."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. QP TEL/Q6400 (Telecom SSC) confirmed via search; hours not found. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_fibre_splicer."
   - id: "pmkvy_telecom_tower_technician"
     title: {en: "Telecom tower technician (Skill India job-role course)", hi: "टेलीकॉम टावर टेक्नीशियन (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_telecom_tower_technician"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_telecom_tower_technician"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Telecom Tower Technician\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"टेलीकॉम टावर टेक्नीशियन\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -3752,11 +3858,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_telecom_tower_technician."
   - id: "tssc_learning_portal"
     title: {en: "Telecom Sector Skill Council e-learning", hi: "टेलीकॉम सेक्टर स्किल काउंसिल ई-लर्निंग"}
     provider: "Telecom Sector Skill Council"
-    url: "https://learning.tsscindia.com/"
+    url: "https://telcolearning.com/"
+    link_kind: portal
+    link_hint: {en: "Sign up free, open View All Courses and pick a telecom course such as Broadband Technician.", hi: "मुफ़्त साइन अप करें, View All Courses खोलें और ब्रॉडबैंड टेक्नीशियन जैसा कोई टेलीकॉम कोर्स चुनें।"}
     cost_inr: null
     cost_note: null
     total_hours: 20
@@ -3776,7 +3884,7 @@ courses:
     source_url: "https://learning.tsscindia.com/"
     verified: false
     verified_at: null
-    notes: "Portal seen in search results; courses, cost and hours not confirmed (cost null). 2026-09-24 re-check: learning.tsscindia.com could not be retrieved (all scraping engines failed); cost still unknown."
+    notes: "Portal seen in search results; courses, cost and hours not confirmed (cost null). 2026-09-24 re-check: learning.tsscindia.com could not be retrieved (all scraping engines failed); cost still unknown. 2026-10-06 link fix: learning.tsscindia.com could not be reached earlier; TSSC's e-learning now runs at telcolearning.com (fetched, free courses). Added a link_hint. Old url: https://learning.tsscindia.com/."
   - id: "rseti_beauty_parlour"
     title: {en: "Beauty parlour management (RSETI, free residential)", hi: "ब्यूटी पार्लर मैनेजमेंट (RSETI, मुफ़्त आवासीय)"}
     provider: "RSETI (bank-sponsored, MoRD)"
@@ -3805,6 +3913,8 @@ courses:
     title: {en: "Beauty culture (Jan Shikshan Sansthan)", hi: "ब्यूटी कल्चर (जन शिक्षण संस्थान)"}
     provider: "Jan Shikshan Sansthan – MSDE"
     url: "https://jss.gov.in/#jss_beauty_culture"
+    link_kind: portal
+    link_hint: {en: "Find the Jan Shikshan Sansthan in your district and ask about its next beauty culture batch, or register on this site.", hi: "अपने ज़िले का जन शिक्षण संस्थान ढूँढें और अगले ब्यूटी कल्चर बैच के बारे में पूछें, या इस साइट पर रजिस्टर करें।"}
     cost_inr: 0
     cost_note: {en: "Free or nominal fee at the district JSS", hi: "ज़िले के JSS में मुफ़्त या नाममात्र फ़ीस"}
     total_hours: 240
@@ -3824,11 +3934,13 @@ courses:
     source_url: "https://jss.gov.in/"
     verified: false
     verified_at: null
-    notes: "JSS verified via search (free NSQF-aligned courses, 2–6 months, tailoring and beauty culture). Portal URL came from a search summary — not opened; hours estimated."
+    notes: "JSS verified via search (free NSQF-aligned courses, 2–6 months, tailoring and beauty culture). Portal URL came from a search summary — not opened; hours estimated. 2026-10-06 link fix: No per-course page; courses run at district JSS centres. Added a link_hint (site fetched). Old url: https://jss.gov.in/#jss_beauty_culture."
   - id: "pmkvy_beauty_therapist"
     title: {en: "Assistant beauty therapist (Skill India job-role course)", hi: "असिस्टेंट ब्यूटी थेरेपिस्ट (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_beauty_therapist"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_beauty_therapist"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Assistant Beauty Therapist\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"असिस्टेंट ब्यूटी थेरेपिस्ट\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -3848,11 +3960,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_beauty_therapist."
   - id: "pmkvy_hair_stylist"
     title: {en: "Assistant hair stylist (Skill India job-role course)", hi: "असिस्टेंट हेयर स्टाइलिस्ट (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_hair_stylist"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_hair_stylist"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Assistant Hair Stylist\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"असिस्टेंट हेयर स्टाइलिस्ट\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -3872,11 +3986,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_hair_stylist."
   - id: "pmkvy_makeup_artist"
     title: {en: "Make-up artist (bridal/party) (Skill India job-role course)", hi: "मेकअप आर्टिस्ट (दुल्हन/पार्टी) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_makeup_artist"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_makeup_artist"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Makeup Artist\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"मेकअप आर्टिस्ट\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 240
@@ -3896,7 +4012,7 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_makeup_artist."
   - id: "nios_beauty_culture"
     title: {en: "NIOS vocational: Beauty culture / hair care", hi: "NIOS वोकेशनल: ब्यूटी कल्चर / हेयर केयर"}
     provider: "NIOS"
@@ -3926,7 +4042,9 @@ courses:
   - id: "usha_silai_school"
     title: {en: "Usha Silai School – tailoring training (community schools)", hi: "उषा सिलाई स्कूल – सिलाई ट्रेनिंग (गाँव/मोहल्ले के स्कूल)"}
     provider: "Usha International (CSR)"
-    url: "https://ushasilaischool.com/"
+    url: "https://ushasilaischool.com/contact-us/"
+    link_kind: portal
+    link_hint: {en: "Call or email Usha Silai School to find a Silai School or partner NGO near you.", hi: "अपने पास का सिलाई स्कूल या पार्टनर NGO जानने के लिए उषा सिलाई स्कूल को फ़ोन या ईमेल करें।"}
     cost_inr: 0
     cost_note: {en: "Teacher training is free; local Usha Silai Schools may charge a small fee to learners", hi: "टीचर की ट्रेनिंग मुफ़्त; मोहल्ले के उषा सिलाई स्कूल सीखने वालों से छोटी फ़ीस ले सकते हैं"}
     total_hours: 60
@@ -3946,11 +4064,13 @@ courses:
     source_url: "https://ushasilaischool.com/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: 33,000+ community sewing schools; free 7–10 day residential training for women who then run schools. Learner hours estimated."
+    notes: "Verified via search: 33,000+ community sewing schools; free 7–10 day residential training for women who then run schools. Learner hours estimated. 2026-10-06 link fix: Training runs at community schools; url changed from the homepage to the contact page (fetched) with a link_hint. Old url: https://ushasilaischool.com/."
   - id: "jss_tailoring"
     title: {en: "Cutting and tailoring (Jan Shikshan Sansthan)", hi: "कटिंग और टेलरिंग (जन शिक्षण संस्थान)"}
     provider: "Jan Shikshan Sansthan – MSDE"
     url: "https://jss.gov.in/#jss_tailoring"
+    link_kind: portal
+    link_hint: {en: "Find the Jan Shikshan Sansthan in your district and ask about its next tailoring batch, or register on this site.", hi: "अपने ज़िले का जन शिक्षण संस्थान ढूँढें और अगले सिलाई बैच के बारे में पूछें, या इस साइट पर रजिस्टर करें।"}
     cost_inr: 0
     cost_note: {en: "Free or nominal fee at the district JSS", hi: "ज़िले के JSS में मुफ़्त या नाममात्र फ़ीस"}
     total_hours: 300
@@ -3970,7 +4090,7 @@ courses:
     source_url: "https://jss.gov.in/"
     verified: false
     verified_at: null
-    notes: "JSS verified via search; portal URL from search summary, not opened. Hours estimated."
+    notes: "JSS verified via search; portal URL from search summary, not opened. Hours estimated. 2026-10-06 link fix: No per-course page; courses run at district JSS centres. Added a link_hint (site fetched). Old url: https://jss.gov.in/#jss_tailoring."
   - id: "rseti_tailoring"
     title: {en: "Tailoring / dress designing (RSETI, free residential)", hi: "सिलाई / ड्रेस डिज़ाइनिंग (RSETI, मुफ़्त आवासीय)"}
     provider: "RSETI (bank-sponsored, MoRD)"
@@ -4050,7 +4170,9 @@ courses:
   - id: "pmkvy_sewing_machine_operator"
     title: {en: "Sewing machine operator (AMH/Q0301) (Skill India job-role course)", hi: "सिलाई मशीन ऑपरेटर (AMH/Q0301) (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_sewing_machine_operator"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_sewing_machine_operator"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Sewing Machine Operator\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"सिलाई मशीन ऑपरेटर\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 285
@@ -4070,11 +4192,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. QP AMH/Q0301 with 285 hours confirmed via ATDC search result."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. QP AMH/Q0301 with 285 hours confirmed via ATDC search result. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_sewing_machine_operator."
   - id: "pmkvy_self_employed_tailor"
     title: {en: "Self-employed tailor (Skill India job-role course)", hi: "स्व-रोज़गार टेलर (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_self_employed_tailor"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_self_employed_tailor"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Self Employed Tailor\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"सेल्फ़ एम्प्लॉयड टेलर\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 300
@@ -4094,11 +4218,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_self_employed_tailor."
   - id: "atdc_sewing_operator"
     title: {en: "ATDC sponsored course – sewing machine operator", hi: "ATDC प्रायोजित कोर्स – सिलाई मशीन ऑपरेटर"}
     provider: "Apparel Training & Design Centre (AEPC)"
     url: "https://atdcindia.co.in/atdc-sponsored-courses/"
+    link_kind: portal
+    link_hint: {en: "Contact your nearest ATDC centre and ask when the next free Sewing Machine Operator batch starts.", hi: "अपने पास के ATDC सेंटर से संपर्क करें और पूछें कि अगला मुफ़्त सिलाई मशीन ऑपरेटर बैच कब शुरू होगा।"}
     cost_inr: null
     cost_note: null
     total_hours: 285
@@ -4118,7 +4244,7 @@ courses:
     source_url: "https://atdcindia.co.in/atdc-sponsored-courses/"
     verified: false
     verified_at: null
-    notes: "Course (285 h) and sponsored-course page confirmed via search; whether the learner pays is not confirmed (cost null). ATDC's paid diplomas cost ₹30,000–47,500. 2026-09-24 re-check: ATDC sponsored-courses page says 'Course Fee as per the Common Norms notification' and 285 h for Sewing Machine Operator, but does not say whether the learner pays - cost left null."
+    notes: "Course (285 h) and sponsored-course page confirmed via search; whether the learner pays is not confirmed (cost null). ATDC's paid diplomas cost ₹30,000–47,500. 2026-09-24 re-check: ATDC sponsored-courses page says 'Course Fee as per the Common Norms notification' and 285 h for Sewing Machine Operator, but does not say whether the learner pays - cost left null. 2026-10-06 link fix: No per-course page; this sponsored-courses list is the most specific page (fetched). Added a link_hint."
   - id: "iti_sewing_technology"
     title: {en: "ITI – Sewing technology (1 year)", hi: "ITI – सिलाई तकनीक (1 साल)"}
     provider: "DGT / ITIs"
@@ -4229,7 +4355,7 @@ courses:
   - id: "hubspot_content_marketing"
     title: {en: "Content Marketing certification", hi: "कंटेंट मार्केटिंग सर्टिफ़िकेशन"}
     provider: "HubSpot Academy"
-    url: "https://academy.hubspot.com/"
+    url: "https://academy.hubspot.com/courses/content-marketing"
     cost_inr: 0
     cost_note: null
     total_hours: 6
@@ -4249,11 +4375,13 @@ courses:
     source_url: "https://academy.hubspot.com/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge; HubSpot Academy free courses verified generally, this one not individually. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge; HubSpot Academy free courses verified generally, this one not individually. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the HubSpot Academy homepage to the course page (fetched)."
   - id: "meta_blueprint"
     title: {en: "Meta Blueprint free courses (Facebook & Instagram ads)", hi: "Meta Blueprint मुफ़्त कोर्स (फ़ेसबुक और इंस्टाग्राम विज्ञापन)"}
     provider: "Meta"
-    url: "https://www.facebookblueprint.com/"
+    url: "https://www.facebook.com/business/learn"
+    link_kind: portal
+    link_hint: {en: "Open Get started under self-guided courses and pick the free Facebook and Instagram ads courses.", hi: "सेल्फ़-गाइडेड कोर्स में Get started खोलें और फ़ेसबुक व इंस्टाग्राम विज्ञापन के मुफ़्त कोर्स चुनें।"}
     cost_inr: 0
     cost_note: {en: "Courses free; optional certification exams cost about US$99–150", hi: "कोर्स मुफ़्त; वैकल्पिक सर्टिफ़िकेशन परीक्षा लगभग US$99–150"}
     total_hours: 8
@@ -4273,11 +4401,11 @@ courses:
     source_url: "https://www.facebookblueprint.com/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: 100+ free courses of 15–45 min each. Hours estimated for a beginner set."
+    notes: "Verified via search: 100+ free courses of 15–45 min each. Hours estimated for a beginner set. 2026-10-06 link fix: facebookblueprint.com now lives at facebook.com/business/learn (fetched); url changed and link_hint added. Old url: https://www.facebookblueprint.com/."
   - id: "skillshop_google_ads_search"
     title: {en: "Google Ads Search certification", hi: "Google Ads सर्च सर्टिफ़िकेशन"}
     provider: "Google Skillshop"
-    url: "https://skillshop.withgoogle.com/googleads/"
+    url: "https://skillshop.docebosaas.com/learn/dashboard/channel/43"
     cost_inr: 0
     cost_note: null
     total_hours: 5
@@ -4297,11 +4425,11 @@ courses:
     source_url: "https://skillshop.withgoogle.com/googleads/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: free training and exam (~4 h study), certificate valid 1 year."
+    notes: "Verified via search: free training and exam (~4 h study), certificate valid 1 year. 2026-10-06 link fix: url changed from the Skillshop Google Ads hub to its Google Ads Search channel, linked from skillshop.withgoogle.com/googleads (hub fetched; channel not fetched, may need sign-in)."
   - id: "semrush_seo_fundamentals"
     title: {en: "SEO fundamentals (Semrush Academy)", hi: "SEO की बुनियादी बातें (Semrush अकादमी)"}
     provider: "Semrush Academy"
-    url: "https://www.semrush.com/academy/"
+    url: "https://www.semrush.com/academy/courses/seo-fundamentals-course-with-greg-gifford"
     cost_inr: 0
     cost_note: null
     total_hours: 4
@@ -4321,7 +4449,7 @@ courses:
     source_url: "https://www.semrush.com/academy/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge: free SEO courses. Not verified this session. (HubSpot's SEO certification was retired in June 2026 per search, so it is not listed.) URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge: free SEO courses. Not verified this session. (HubSpot's SEO certification was retired in June 2026 per search, so it is not listed.) URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Semrush Academy homepage to the course page (fetched). The page now shows the renamed course SEO Essentials with Semrush."
   - id: "canva_design_school"
     title: {en: "Canva Design School — Graphic Design Basics", hi: "Canva डिज़ाइन स्कूल — ग्राफ़िक डिज़ाइन की बुनियादी बातें"}
     provider: "Canva"
@@ -4373,7 +4501,7 @@ courses:
   - id: "spoken_gimp"
     title: {en: "GIMP image editing (Photoshop-like) — Hindi available", hi: "GIMP इमेज एडिटिंग (Photoshop जैसा) — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/#spoken_gimp"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=GIMP&search_language=Hindi"
     cost_inr: 0
     cost_note: null
     total_hours: 10
@@ -4393,11 +4521,11 @@ courses:
     source_url: "https://spoken-tutorial.org/"
     verified: false
     verified_at: null
-    notes: "Spoken Tutorial platform verified; GIMP series from prior knowledge. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "Spoken Tutorial platform verified; GIMP series from prior knowledge. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Spoken Tutorial homepage to the Hindi series page (fetched; tutorials listed)."
   - id: "spoken_inkscape"
     title: {en: "Inkscape vector design (Illustrator/Corel-like) — Hindi available", hi: "Inkscape वेक्टर डिज़ाइन (Illustrator/Corel जैसा) — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/#spoken_inkscape"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Inkscape&search_language=Hindi"
     cost_inr: 0
     cost_note: null
     total_hours: 10
@@ -4417,7 +4545,7 @@ courses:
     source_url: "https://spoken-tutorial.org/"
     verified: false
     verified_at: null
-    notes: "Spoken Tutorial platform verified; Inkscape series from prior knowledge. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "Spoken Tutorial platform verified; Inkscape series from prior knowledge. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Spoken Tutorial homepage to the Hindi series page (fetched; tutorials listed)."
   - id: "davinci_resolve_training"
     title: {en: "DaVinci Resolve beginner's guide + free certification exam", hi: "DaVinci Resolve शुरुआती गाइड + मुफ़्त सर्टिफ़िकेशन परीक्षा"}
     provider: "Blackmagic Design"
@@ -4469,7 +4597,7 @@ courses:
   - id: "coursera_calarts_graphic_design"
     title: {en: "Graphic Design Specialization (CalArts)", hi: "ग्राफ़िक डिज़ाइन स्पेशलाइज़ेशन (CalArts)"}
     provider: "CalArts (via Coursera)"
-    url: "https://www.coursera.org/#coursera_calarts_graphic_design"
+    url: "https://www.coursera.org/specializations/graphic-design"
     cost_inr: 12300
     cost_note: {en: "The ₹ price is shown at Coursera checkout (international list price about $49 a month) and may differ from this estimate", hi: "₹ में असली कीमत Coursera चेकआउट पर दिखती है (विदेश में लगभग $49 महीना) और इस अनुमान से अलग हो सकती है"}
     cost_type: "subscription"
@@ -4496,7 +4624,7 @@ courses:
     source_url: "https://www.coursera.org/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge; hours rough estimates; not verified. URL is the provider's catalogue/search page; exact course page not confirmed. Cost: cost_inr = ₹4,100/month (about $49 at ~₹84 per $; the India price is not verified) × 3 months (total_hours at Coursera's ~10 h/week, rounded up to whole months); range 2–4 months. 'Enroll for free' starts a 7-day free trial, then monthly billing."
+    notes: "From prior knowledge; hours rough estimates; not verified. URL is the provider's catalogue/search page; exact course page not confirmed. Cost: cost_inr = ₹4,100/month (about $49 at ~₹84 per $; the India price is not verified) × 3 months (total_hours at Coursera's ~10 h/week, rounded up to whole months); range 2–4 months. 'Enroll for free' starts a 7-day free trial, then monthly billing. 2026-10-06 link fix: url changed from the Coursera homepage to the specialization page (fetched)."
   - id: "iti_dtp_operator"
     title: {en: "ITI – Desktop publishing operator (1 year)", hi: "ITI – डेस्कटॉप पब्लिशिंग ऑपरेटर (1 साल)"}
     provider: "DGT / ITIs"
@@ -4528,7 +4656,7 @@ courses:
   - id: "typing_practice_hindi_english"
     title: {en: "Typing tutor practice — Hindi (Unicode/Inscript) and English", hi: "टाइपिंग अभ्यास — हिंदी (यूनिकोड/इनस्क्रिप्ट) और अंग्रेज़ी"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/#typing_practice_hindi_english"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=KTouch&search_language=Hindi"
     cost_inr: 0
     cost_note: null
     total_hours: 30
@@ -4548,7 +4676,7 @@ courses:
     source_url: "https://spoken-tutorial.org/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge (Spoken Tutorial has typing-tutor series); not verified. Hours = practice time to reach ~30 wpm. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge (Spoken Tutorial has typing-tutor series); not verified. Hours = practice time to reach ~30 wpm. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Spoken Tutorial homepage to the KTouch typing-tutor series in Hindi (fetched: 3 tutorials). Spoken Tutorial has no Hindi Inscript typing series; KTouch is the closest match."
   - id: "fcc_responsive_web_design"
     title: {en: "Responsive Web Design certification", hi: "रिस्पॉन्सिव वेब डिज़ाइन सर्टिफ़िकेशन"}
     provider: "freeCodeCamp"
@@ -4576,7 +4704,7 @@ courses:
   - id: "fcc_javascript"
     title: {en: "JavaScript certification", hi: "JavaScript सर्टिफ़िकेशन"}
     provider: "freeCodeCamp"
-    url: "https://www.freecodecamp.org/learn#fcc_javascript"
+    url: "https://www.freecodecamp.org/learn/javascript-v9/"
     cost_inr: 0
     cost_note: null
     total_hours: 300
@@ -4596,11 +4724,11 @@ courses:
     source_url: "https://www.freecodecamp.org/learn"
     verified: false
     verified_at: null
-    notes: "freeCodeCamp verified as free; exact JS certification URL/version not confirmed. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "freeCodeCamp verified as free; exact JS certification URL/version not confirmed. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from /learn to the current JavaScript Certification page (fetched)."
   - id: "fcc_frontend_libraries"
     title: {en: "Front End Development Libraries (React) certification", hi: "फ़्रंट-एंड लाइब्रेरी (React) सर्टिफ़िकेशन"}
     provider: "freeCodeCamp"
-    url: "https://www.freecodecamp.org/learn#fcc_frontend_libraries"
+    url: "https://www.freecodecamp.org/learn/front-end-development-libraries-v9/"
     cost_inr: 0
     cost_note: null
     total_hours: 300
@@ -4620,7 +4748,7 @@ courses:
     source_url: "https://www.freecodecamp.org/learn"
     verified: false
     verified_at: null
-    notes: "From prior knowledge; not verified. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge; not verified. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from /learn to the current Front-End Development Libraries Certification page (fetched)."
   - id: "cs50x"
     title: {en: "CS50x: Introduction to Computer Science", hi: "CS50x: कंप्यूटर साइंस का परिचय"}
     provider: "Harvard University"
@@ -4648,7 +4776,7 @@ courses:
   - id: "spoken_html"
     title: {en: "HTML (web pages) — Hindi available", hi: "HTML (वेब पेज) — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/#spoken_html"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=HTML&search_language=English"
     cost_inr: 0
     cost_note: null
     total_hours: 8
@@ -4668,11 +4796,11 @@ courses:
     source_url: "https://spoken-tutorial.org/"
     verified: false
     verified_at: null
-    notes: "Spoken Tutorial platform verified; HTML series from prior knowledge. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "Spoken Tutorial platform verified; HTML series from prior knowledge. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Spoken Tutorial homepage to the HTML series page (fetched: 14 tutorials). The series is English-only now; no Hindi version listed."
   - id: "spoken_php_mysql"
     title: {en: "PHP and MySQL — Hindi available", hi: "PHP और MySQL — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/#spoken_php_mysql"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=PHP+and+MySQL&search_language=Hindi"
     cost_inr: 0
     cost_note: null
     total_hours: 15
@@ -4692,11 +4820,11 @@ courses:
     source_url: "https://spoken-tutorial.org/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge; not verified. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge; not verified. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Spoken Tutorial homepage to the Hindi series page (fetched; tutorials listed)."
   - id: "spoken_python"
     title: {en: "Python — Hindi available", hi: "Python — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/#spoken_python"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Python+3.4.3&search_language=Hindi"
     cost_inr: 0
     cost_note: null
     total_hours: 15
@@ -4716,11 +4844,11 @@ courses:
     source_url: "https://spoken-tutorial.org/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge; not verified. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge; not verified. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Spoken Tutorial homepage to the Hindi series page (fetched; tutorials listed)."
   - id: "spoken_java"
     title: {en: "Java — Hindi available", hi: "Java — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/#spoken_java"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Java&search_language=Hindi"
     cost_inr: 0
     cost_note: null
     total_hours: 15
@@ -4740,11 +4868,11 @@ courses:
     source_url: "https://spoken-tutorial.org/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge; not verified. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge; not verified. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Spoken Tutorial homepage to the Hindi series page (fetched; tutorials listed)."
   - id: "spoken_linux"
     title: {en: "Linux — Hindi available", hi: "Linux — हिंदी में उपलब्ध"}
     provider: "Spoken Tutorial, IIT Bombay"
-    url: "https://spoken-tutorial.org/#spoken_linux"
+    url: "https://spoken-tutorial.org/tutorial-search/?search_foss=Linux+New&search_language=English"
     cost_inr: 0
     cost_note: null
     total_hours: 8
@@ -4764,11 +4892,11 @@ courses:
     source_url: "https://spoken-tutorial.org/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge; not verified. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge; not verified. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Spoken Tutorial homepage to the Linux New series page (fetched: 20 tutorials, English only; Hindi Linux is no longer listed). That page links the older free Linux series."
   - id: "learn_wordpress"
     title: {en: "Learn WordPress (official free courses)", hi: "WordPress सीखें (आधिकारिक मुफ़्त कोर्स)"}
     provider: "WordPress.org"
-    url: "https://learn.wordpress.org/"
+    url: "https://learn.wordpress.org/course/beginner-wordpress-user/"
     cost_inr: 0
     cost_note: null
     total_hours: 15
@@ -4788,11 +4916,11 @@ courses:
     source_url: "https://learn.wordpress.org/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge; not verified this session. Hours estimated."
+    notes: "From prior knowledge; not verified this session. Hours estimated. 2026-10-06 link fix: url changed from the Learn WordPress homepage to the Beginner WordPress User course (fetched)."
   - id: "github_skills"
     title: {en: "GitHub Skills (hands-on Git courses)", hi: "GitHub Skills (Git के प्रैक्टिकल कोर्स)"}
     provider: "GitHub"
-    url: "https://skills.github.com/"
+    url: "https://github.com/skills/introduction-to-github"
     cost_inr: 0
     cost_note: null
     total_hours: 5
@@ -4812,11 +4940,13 @@ courses:
     source_url: "https://skills.github.com/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge; not verified this session. Hours estimated."
+    notes: "From prior knowledge; not verified this session. Hours estimated. 2026-10-06 link fix: url changed from the GitHub Skills homepage to the first course, Introduction to GitHub (fetched)."
   - id: "ibm_skillsbuild_web_dev"
     title: {en: "Web Developer learning plan", hi: "वेब डेवलपर लर्निंग प्लान"}
     provider: "IBM SkillsBuild"
-    url: "https://skillsbuild.org/#ibm_skillsbuild_web_dev"
+    url: "https://skillsbuild.org/learning-catalog#ibm_skillsbuild_web_dev"
+    link_kind: portal
+    link_hint: {en: "Sign up free, then in the learning catalog open \"Software Development\" and start the beginner courses.", hi: "मुफ़्त साइन अप करें, फिर लर्निंग कैटलॉग में \"Software Development\" खोलें और शुरुआती कोर्स शुरू करें।"}
     cost_inr: 0
     cost_note: null
     total_hours: 40
@@ -4836,7 +4966,7 @@ courses:
     source_url: "https://skillsbuild.org/"
     verified: false
     verified_at: null
-    notes: "Search confirmed IBM SkillsBuild has a free web-development path (HTML, CSS, JS); exact URL/hours not confirmed. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "Search confirmed IBM SkillsBuild has a free web-development path (HTML, CSS, JS); exact URL/hours not confirmed. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: The old role pages (adult-learners/explore-learning/...) now just show the catalogue (fetched); url changed to the catalogue with a link_hint. Old url: https://skillsbuild.org/#ibm_skillsbuild_web_dev."
   - id: "meta_frontend_coursera"
     title: {en: "Meta Front-End Developer Professional Certificate", hi: "Meta फ़्रंट-एंड डेवलपर प्रोफ़ेशनल सर्टिफ़िकेट"}
     provider: "Meta (via Coursera)"
@@ -4871,7 +5001,7 @@ courses:
   - id: "nptel_programming_java"
     title: {en: "Programming in Java (NPTEL)", hi: "Java प्रोग्रामिंग (NPTEL)"}
     provider: "NPTEL"
-    url: "https://nptel.ac.in/courses#nptel_programming_java"
+    url: "https://nptel.ac.in/courses/106105191"
     cost_inr: 0
     cost_note: {en: "Free to learn; optional proctored exam about ₹1,000 for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए परीक्षा लगभग ₹1,000 (वैकल्पिक)"}
     total_hours: 36
@@ -4891,7 +5021,7 @@ courses:
     source_url: "https://nptel.ac.in/courses"
     verified: false
     verified_at: null
-    notes: "From prior knowledge (IIT Kharagpur course); not verified. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge (IIT Kharagpur course); not verified. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the NPTEL catalogue to the course page: Programming in Java, IIT Kharagpur (fetched)."
   - id: "nptel_joy_of_computing_python"
     title: {en: "The Joy of Computing using Python", hi: "Python के साथ कंप्यूटिंग का आनंद"}
     provider: "NPTEL"
@@ -4974,7 +5104,9 @@ courses:
   - id: "ibm_skillsbuild_data_analyst"
     title: {en: "Data Analyst learning plan", hi: "डेटा एनालिस्ट लर्निंग प्लान"}
     provider: "IBM SkillsBuild"
-    url: "https://skillsbuild.org/adult-learners/explore-learning/data-analyst"
+    url: "https://skillsbuild.org/learning-catalog#ibm_skillsbuild_data_analyst"
+    link_kind: portal
+    link_hint: {en: "Sign up free, then in the learning catalog open \"Data & Analytics\" and start the beginner courses.", hi: "मुफ़्त साइन अप करें, फिर लर्निंग कैटलॉग में \"Data & Analytics\" खोलें और शुरुआती कोर्स शुरू करें।"}
     cost_inr: 0
     cost_note: null
     total_hours: 40
@@ -4994,7 +5126,7 @@ courses:
     source_url: "https://skillsbuild.org/adult-learners/explore-learning/data-analyst"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: free data-analyst learning with digital credentials. Hours estimated."
+    notes: "Verified via search: free data-analyst learning with digital credentials. Hours estimated. 2026-10-06 link fix: The old role pages (adult-learners/explore-learning/...) now just show the catalogue (fetched); url changed to the catalogue with a link_hint. Old url: https://skillsbuild.org/adult-learners/explore-learning/data-analyst."
   - id: "kaggle_python"
     title: {en: "Python (Kaggle Learn)", hi: "Python (Kaggle Learn)"}
     provider: "Kaggle"
@@ -5022,7 +5154,7 @@ courses:
   - id: "kaggle_pandas_sql"
     title: {en: "Pandas and Intro to SQL (Kaggle Learn)", hi: "Pandas और SQL परिचय (Kaggle Learn)"}
     provider: "Kaggle"
-    url: "https://www.kaggle.com/learn"
+    url: "https://www.kaggle.com/learn/pandas"
     cost_inr: 0
     cost_note: null
     total_hours: 8
@@ -5042,11 +5174,11 @@ courses:
     source_url: "https://www.kaggle.com/learn"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: free micro-courses (1–7 h each) with certificates; catalogue URL used for both."
+    notes: "Verified via search: free micro-courses (1–7 h each) with certificates; catalogue URL used for both. 2026-10-06 link fix: url changed from the Kaggle Learn catalogue to the Pandas course (fetched). Intro to SQL: kaggle.com/learn/intro-to-sql"
   - id: "nptel_python_data_science"
     title: {en: "Python for Data Science (NPTEL)", hi: "डेटा साइंस के लिए Python (NPTEL)"}
     provider: "NPTEL"
-    url: "https://nptel.ac.in/courses#nptel_python_data_science"
+    url: "https://nptel.ac.in/courses/106106212"
     cost_inr: 0
     cost_note: {en: "Free to learn; optional proctored exam about ₹1,000 for the certificate", hi: "सीखना मुफ़्त; सर्टिफ़िकेट के लिए परीक्षा लगभग ₹1,000 (वैकल्पिक)"}
     total_hours: 12
@@ -5066,11 +5198,13 @@ courses:
     source_url: "https://nptel.ac.in/courses"
     verified: false
     verified_at: null
-    notes: "From prior knowledge (IIT Madras 4-week course); not verified. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge (IIT Madras 4-week course); not verified. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the NPTEL catalogue to the course page: Python for Data Science, IIT Madras (fetched)."
   - id: "futureskills_prime"
     title: {en: "FutureSkills Prime (MeitY–nasscom) digital courses", hi: "FutureSkills Prime (MeitY–nasscom) डिजिटल कोर्स"}
     provider: "nasscom FutureSkills Prime"
     url: "https://www.futureskillsprime.in/"
+    link_kind: portal
+    link_hint: {en: "Sign up free, take the Competency Diagnostic test, then pick a free course it suggests.", hi: "मुफ़्त साइन अप करें, कॉम्पिटेंसी डायग्नॉस्टिक टेस्ट दें, फिर उसके सुझाए किसी मुफ़्त कोर्स को चुनें।"}
     cost_inr: 0
     cost_note: {en: "Many foundation courses free; eligible learners can get up to ₹12,000 government incentive after certification", hi: "कई शुरुआती कोर्स मुफ़्त; सर्टिफ़िकेशन के बाद योग्य लोगों को ₹12,000 तक सरकारी प्रोत्साहन"}
     total_hours: 20
@@ -5090,7 +5224,7 @@ courses:
     source_url: "https://www.futureskillsprime.in/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: free content + incentive programme. Specific course and hours not confirmed."
+    notes: "Verified via search: free content + incentive programme. Specific course and hours not confirmed. 2026-10-06 link fix: Entry covers several courses; homepage kept (fetched) with a link_hint."
   - id: "manage_daesi"
     title: {en: "Diploma in Agricultural Extension Services for Input Dealers (DAESI)", hi: "कृषि इनपुट डीलरों के लिए कृषि विस्तार सेवा डिप्लोमा (DAESI)"}
     provider: "MANAGE (Ministry of Agriculture)"
@@ -5194,7 +5328,9 @@ courses:
   - id: "pmkvy_dairy_farm_supervisor"
     title: {en: "Dairy farmer / dairy farm supervisor (Skill India job-role course)", hi: "डेयरी किसान / डेयरी फ़ार्म सुपरवाइज़र (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_dairy_farm_supervisor"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_dairy_farm_supervisor"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Dairy Farmer\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"डेयरी फ़ार्मर\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 200
@@ -5214,11 +5350,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_dairy_farm_supervisor."
   - id: "pmkvy_agri_extension"
     title: {en: "Agriculture extension service provider (Skill India job-role course)", hi: "कृषि विस्तार सेवा प्रदाता (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_agri_extension"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_agri_extension"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Agriculture Extension Service Provider\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"एग्रीकल्चर एक्सटेंशन सर्विस प्रोवाइडर\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 200
@@ -5238,11 +5376,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_agri_extension."
   - id: "kvk_training"
     title: {en: "Krishi Vigyan Kendra (KVK) short trainings", hi: "कृषि विज्ञान केंद्र (KVK) की छोटी ट्रेनिंग"}
     provider: "ICAR – Krishi Vigyan Kendras"
     url: "https://kvk.icar.gov.in/"
+    link_kind: portal
+    link_hint: {en: "Find the Krishi Vigyan Kendra in your district and ask about its upcoming trainings.", hi: "अपने ज़िले का कृषि विज्ञान केंद्र ढूँढें और आने वाली ट्रेनिंग के बारे में पूछें।"}
     cost_inr: 0
     cost_note: {en: "Usually free or very low cost at the district KVK", hi: "ज़िले के KVK में आमतौर पर मुफ़्त या बहुत कम फ़ीस"}
     total_hours: 30
@@ -5262,11 +5402,13 @@ courses:
     source_url: "https://kvk.icar.gov.in/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge: every district has a KVK running short farmer/youth trainings. Not verified this session; URL and hours uncertain."
+    notes: "From prior knowledge: every district has a KVK running short farmer/youth trainings. Not verified this session; URL and hours uncertain. 2026-10-06 link fix: Trainings run at district KVKs; kept the KVK portal (fetch failed this time) and added a link_hint."
   - id: "pmkvy_security_guard"
     title: {en: "Unarmed security guard (Skill India job-role course)", hi: "बिना हथियार सिक्योरिटी गार्ड (स्किल इंडिया जॉब-रोल कोर्स)"}
     provider: "Skill India / NSDC (PMKVY training centres)"
-    url: "https://www.skillindiadigital.gov.in/courses#pmkvy_security_guard"
+    url: "https://www.skillindiadigital.gov.in/training-centres#pmkvy_security_guard"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Unarmed Security Guard\", then pick a training centre near you.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"अनआर्म्ड सिक्योरिटी गार्ड\" चुनें, फिर अपने पास का ट्रेनिंग सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free when a government-funded (PMKVY/state scheme) batch is available at a centre near you; fee-based batches of the same course also exist", hi: "पास के सेंटर पर सरकारी (PMKVY/राज्य योजना) बैच हो तो मुफ़्त; इसी कोर्स के फ़ीस वाले बैच भी होते हैं"}
     total_hours: 160
@@ -5286,11 +5428,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure."
+    notes: "Skill India job-role (NSQF qualification pack) delivered at training centres under PMKVY/state schemes. Not individually verified this session: confirm current QP version, notional hours and nearby centres on Skill India Digital Hub. Hours are a rounded typical figure. 2026-10-06 link fix: No per-course page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#pmkvy_security_guard."
   - id: "psara_guard_training"
     title: {en: "PSARA security guard training (100 h classroom + 60 h field)", hi: "PSARA सिक्योरिटी गार्ड ट्रेनिंग (100 घंटे क्लास + 60 घंटे फ़ील्ड)"}
     provider: "State-approved security training institutes"
-    url: "https://www.skillindiadigital.gov.in/courses#psara_guard_training"
+    url: "https://www.skillindiadigital.gov.in/training-centres#psara_guard_training"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, choose your state and the course \"Unarmed Security Guard\", or ask a PSARA-licensed security agency.", hi: "स्किल इंडिया डिजिटल पर अपना राज्य और कोर्स \"अनआर्म्ड सिक्योरिटी गार्ड\" चुनें, या PSARA लाइसेंस वाली सिक्योरिटी एजेंसी से पूछें।"}
     cost_inr: null
     cost_note: null
     total_hours: 160
@@ -5310,11 +5454,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "160-hour PSARA requirement verified via search. There is no single national provider page and fees vary — cost null. URL points to SIDH as a starting search."
+    notes: "160-hour PSARA requirement verified via search. There is no single national provider page and fees vary — cost null. URL points to SIDH as a starting search. 2026-10-06 link fix: No single provider page; url changed to the Skill India Digital centre finder (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#psara_guard_training."
   - id: "sidh_front_office_reception"
     title: {en: "Front office / receptionist short course", hi: "फ़्रंट ऑफ़िस / रिसेप्शनिस्ट शॉर्ट कोर्स"}
     provider: "Skill India Digital Hub"
     url: "https://www.skillindiadigital.gov.in/courses#sidh_front_office_reception"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, open Skill Courses and search \"front office\"; pick a free online course.", hi: "स्किल इंडिया डिजिटल पर स्किल कोर्सेज़ खोलें और \"front office\" खोजें; कोई मुफ़्त ऑनलाइन कोर्स चुनें।"}
     cost_inr: 0
     cost_note: null
     total_hours: 30
@@ -5334,11 +5480,13 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "SIDH verified as free platform; a specific receptionist course was not confirmed — search 'front office' on SIDH. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "SIDH verified as free platform; a specific receptionist course was not confirmed — search 'front office' on SIDH. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: Specific course not confirmed; url now the Skill Courses page (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#sidh_front_office_reception."
   - id: "sidh_office_administration"
     title: {en: "Office administration / office assistant short course", hi: "ऑफ़िस एडमिनिस्ट्रेशन / ऑफ़िस असिस्टेंट शॉर्ट कोर्स"}
     provider: "Skill India Digital Hub"
     url: "https://www.skillindiadigital.gov.in/courses#sidh_office_administration"
+    link_kind: portal
+    link_hint: {en: "On Skill India Digital, open Skill Courses and search \"office assistant\"; pick a free online course.", hi: "स्किल इंडिया डिजिटल पर स्किल कोर्सेज़ खोलें और \"office assistant\" खोजें; कोई मुफ़्त ऑनलाइन कोर्स चुनें।"}
     cost_inr: 0
     cost_note: null
     total_hours: 30
@@ -5358,11 +5506,11 @@ courses:
     source_url: "https://www.skillindiadigital.gov.in/courses"
     verified: false
     verified_at: null
-    notes: "SIDH verified as free platform; specific course not confirmed — search 'office assistant' on SIDH. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "SIDH verified as free platform; specific course not confirmed — search 'office assistant' on SIDH. Hours estimated. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: Specific course not confirmed; url now the Skill Courses page (fetched) with a link_hint. Old url: https://www.skillindiadigital.gov.in/courses#sidh_office_administration."
   - id: "coursera_recruiting_hiring"
     title: {en: "Recruiting, Hiring, and Onboarding Employees", hi: "भर्ती, चयन और नए कर्मचारी को जोड़ना"}
     provider: "University of Minnesota (via Coursera)"
-    url: "https://www.coursera.org/#coursera_recruiting_hiring"
+    url: "https://www.coursera.org/learn/recruiting-hiring-onboarding-employees"
     cost_inr: 0
     cost_note: {en: "Free to audit on Coursera; certificate is paid (financial aid available)", hi: "Coursera पर ऑडिट मुफ़्त; सर्टिफ़िकेट पेड है (फ़ाइनेंशियल एड मिल सकती है)"}
     total_hours: 15
@@ -5382,11 +5530,11 @@ courses:
     source_url: "https://www.coursera.org/"
     verified: false
     verified_at: null
-    notes: "From prior knowledge; not verified. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "From prior knowledge; not verified. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Coursera homepage to the course page (fetched)."
   - id: "gl_hr_payroll_basics"
     title: {en: "HR and payroll basics (free course)", hi: "HR और पेरोल की बुनियादी बातें (मुफ़्त कोर्स)"}
     provider: "Great Learning Academy"
-    url: "https://www.mygreatlearning.com/academy"
+    url: "https://www.mygreatlearning.com/academy/learn-for-free/courses/human-resource-management"
     cost_inr: 0
     cost_note: {en: "Course content free; the certificate needs a fee", hi: "कोर्स मुफ़्त; सर्टिफ़िकेट के लिए फ़ीस लगती है"}
     total_hours: 3
@@ -5406,11 +5554,13 @@ courses:
     source_url: "https://www.mygreatlearning.com/academy"
     verified: false
     verified_at: null
-    notes: "Great Learning Academy verified as free platform; this course not confirmed. URL is the provider's catalogue/search page; exact course page not confirmed."
+    notes: "Great Learning Academy verified as free platform; this course not confirmed. URL is the provider's catalogue/search page; exact course page not confirmed. 2026-10-06 link fix: url changed from the Great Learning Academy catalogue to the free Human Resource Management course (fetched; 2.25 h). It covers recruitment and rewards, not TDS/payroll in depth."
   - id: "ddugky_residential"
     title: {en: "DDU-GKY residential job-role training with placement", hi: "DDU-GKY आवासीय जॉब-रोल ट्रेनिंग (नौकरी के साथ)"}
     provider: "DDU-GKY – Ministry of Rural Development"
-    url: "https://ddugky.gov.in/"
+    url: "https://kaushalpanjee.nic.in/"
+    link_kind: portal
+    link_hint: {en: "Register on Kaushal Panjee, then use \"Training Centre Near Me\" to pick a trade and centre.", hi: "कौशल पंजी पर रजिस्टर करें, फिर \"Training Centre Near Me\" से ट्रेड और सेंटर चुनें।"}
     cost_inr: 0
     cost_note: {en: "Free for youth from poor rural households, with food and stay for residential courses; placement in ₹10,000+/month jobs", hi: "ग़रीब ग्रामीण परिवारों के युवाओं के लिए मुफ़्त, आवासीय कोर्स में रहना-खाना भी; ₹10,000+/महीने की नौकरी में प्लेसमेंट"}
     total_hours: 576
@@ -5430,11 +5580,13 @@ courses:
     source_url: "https://ddugky.gov.in/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: free residential training, 100% placement support, ages 15/18–35 (women up to 45). Specific trade decides the job skills; hours are a typical 3-month estimate. URL from search summary."
+    notes: "Verified via search: free residential training, 100% placement support, ages 15/18–35 (women up to 45). Specific trade decides the job skills; hours are a typical 3-month estimate. URL from search summary. 2026-10-06 link fix: url changed from ddugky.gov.in to Kaushal Panjee, DDU-GKY's registration and centre-finder site (loads; content not readable by fetch). Added a link_hint. Old url: https://ddugky.gov.in/."
   - id: "jss_computer_basics"
     title: {en: "Computer basics (Jan Shikshan Sansthan)", hi: "कंप्यूटर की बुनियादी जानकारी (जन शिक्षण संस्थान)"}
     provider: "Jan Shikshan Sansthan – MSDE"
     url: "https://jss.gov.in/#jss_computer_basics"
+    link_kind: portal
+    link_hint: {en: "Find the Jan Shikshan Sansthan in your district and ask about its next computer batch, or register on this site.", hi: "अपने ज़िले का जन शिक्षण संस्थान ढूँढें और अगले कंप्यूटर बैच के बारे में पूछें, या इस साइट पर रजिस्टर करें।"}
     cost_inr: 0
     cost_note: {en: "Free or nominal fee at the district JSS", hi: "ज़िले के JSS में मुफ़्त या नाममात्र फ़ीस"}
     total_hours: 120
@@ -5454,7 +5606,7 @@ courses:
     source_url: "https://jss.gov.in/"
     verified: false
     verified_at: null
-    notes: "JSS verified as offering free NSQF-aligned courses; computer course at a given JSS not confirmed. Hours estimated. 2026-09-29: device set to computer - centre course whose training is computer work (practice on a computer is needed; the centre provides one in class)."
+    notes: "JSS verified as offering free NSQF-aligned courses; computer course at a given JSS not confirmed. Hours estimated. 2026-09-29: device set to computer - centre course whose training is computer work (practice on a computer is needed; the centre provides one in class). 2026-10-06 link fix: No per-course page; courses run at district JSS centres. Added a link_hint (site fetched). Old url: https://jss.gov.in/#jss_computer_basics."
   - id: "rseti_computer_hardware"
     title: {en: "Computer hardware & DTP (RSETI, free)", hi: "कंप्यूटर हार्डवेयर और DTP (RSETI, मुफ़्त)"}
     provider: "RSETI (bank-sponsored, MoRD)"

@@ -1904,6 +1904,8 @@ courses:
     title: {en: "21st Century Employability Skills (Wadhwani Skilling)", hi: "21वीं सदी के रोज़गार कौशल (वाधवानी स्किलिंग)"}
     provider: "Wadhwani Foundation"
     url: "https://skilling.wadhwanifoundation.org/"
+    link_kind: portal
+    link_hint: {en: "Click Get Started, sign up free, and open \"21st Century Employability Skills\".", hi: "Get Started पर क्लिक करें, मुफ़्त साइन अप करें, और \"21st Century Employability Skills\" खोलें।"}
     cost_inr: 0
     cost_note: {en: "Free virtual course", hi: "मुफ़्त ऑनलाइन कोर्स"}
     total_hours: null
@@ -1923,7 +1925,7 @@ courses:
     source_url: "https://skilling.wadhwanifoundation.org/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Guest landing page lists this free course with online certification and says it has 700+ hours of mobile video content; course duration and languages not shown. 2026-09-24 re-check: no official page with course hours or languages found (only a partner social-media post saying English and Hindi) - left null."
+    notes: "Guest landing page lists this free course with online certification and says it has 700+ hours of mobile video content; course duration and languages not shown. 2026-09-24 re-check: no official page with course hours or languages found (only a partner social-media post saying English and Hindi) - left null. 2026-10-06 link fix: No public course page (a SWAYAM Plus copy returns 404); page fetched and link_hint added."
   - id: "web_alison_basics_touch_typing"
     title: {en: "Basics of Touch Typing", hi: "टच टाइपिंग की बुनियादी बातें"}
     provider: "Alison (publisher: Apex Learning)"
