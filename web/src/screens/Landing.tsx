@@ -7,6 +7,7 @@ import { Chip, Eyebrow } from '../components/Bits';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Spark } from '../components/Icons';
 import { CountUp, WordReveal } from '../components/Motion';
 import { CityScene } from '../components/CityScene';
+import { Showcase3D } from '../components/Showcase3D';
 import { StepArt } from '../components/StepArt';
 import { Aurora } from '../components/Aurora';
 import { useHeroFlag } from '../components/PageHero';
@@ -32,6 +33,7 @@ const CARD = ['city', 'free', 'lang'] as const;
 export default function Landing() {
   const { t, num } = useI18n();
   const { status, storageBlocked } = useSession();
+  const wide = useWide();
   const [stepsRef, stepsIn] = useReveal<HTMLOListElement>();
   const howRef = useRef<HTMLHeadingElement>(null);
   useHeroFlag();
@@ -97,7 +99,7 @@ export default function Landing() {
         </div>
       </section>
 
-      <CityScene />
+      {wide ? <section className="section"><Showcase3D /></section> : <CityScene />}
 
       <div className="zone">
       <section className="shell section" aria-labelledby="how">
@@ -215,4 +217,17 @@ function StatsPanel({ stats }: { stats: SiteStats }) {
       </div>
     </section>
   );
+}
+
+/** Laptops and bigger (≥ 64rem): the 3D showcase; phones and tablets: the city drive. */
+function useWide() {
+  const q = '(min-width: 64rem)';
+  const [wide, setWide] = useState(() => typeof window !== 'undefined' && window.matchMedia(q).matches);
+  useEffect(() => {
+    const m = window.matchMedia(q);
+    const on = () => setWide(m.matches);
+    m.addEventListener('change', on);
+    return () => m.removeEventListener('change', on);
+  }, []);
+  return wide;
 }

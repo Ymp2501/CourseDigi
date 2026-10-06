@@ -1319,3 +1319,161 @@ html[data-hero] .banners { background: transparent; }
 .gate { background: linear-gradient(#13225e, #070b1a); }
 .cs__office { background: linear-gradient(#ffffff, #e3ebff); box-shadow: 0 0 0 calc(var(--sh) * 0.003) #9fb1d8, 0 calc(var(--sh) * 0.02) calc(var(--sh) * 0.06) rgba(47, 107, 255, 0.25); }
 .city[data-js] .cs__caps { background: rgba(255, 255, 255, 0.94); border-top: 0; box-shadow: 0 0 0 1px #dbe3f4, 0 18px 40px -16px rgba(47, 107, 255, 0.35); }
+
+/* ---------- Showcase 3D: laptops' landing animation (components/Showcase3D.tsx) ----------
+   Pure CSS 3D. The JS timeline adds cumulative classes is-1 … is-9 on .s3d; each part transitions to its place for
+   the stages reached. --mx/--my (−0.5…0.5) tilt the world with the mouse. Phones get the city drive instead. */
+.s3d-wrap { position: relative; margin-inline: auto; max-width: var(--shell); padding-inline: var(--gutter); --mx: 0; --my: 0; }
+.s3d {
+  position: relative; height: 40rem; overflow: hidden; border-radius: var(--r-card); perspective: 1500px; perspective-origin: 50% 40%;
+  background: radial-gradient(60rem 30rem at 70% 0%, #dbe8ff, transparent 70%), radial-gradient(50rem 30rem at 0% 100%, #fff1d9, transparent 70%), linear-gradient(#f7faff, #eef3fd);
+  box-shadow: var(--shadow);
+}
+.s3d__orb { position: absolute; border-radius: 50%; filter: blur(40px); opacity: 0.55; animation: s3d-drift 14s ease-in-out infinite alternate; }
+.s3d__orb--a { width: 22rem; height: 22rem; left: 8%; top: 12%; background: #b9d0ff; }
+.s3d__orb--b { width: 18rem; height: 18rem; right: 10%; top: 4%; background: #ffe0a6; animation-duration: 17s; }
+.s3d__orb--c { width: 16rem; height: 16rem; right: 30%; bottom: -4rem; background: #b8f0f7; animation-duration: 12s; }
+@keyframes s3d-drift { to { translate: 3rem -2rem; } }
+.s3d__floor {
+  position: absolute; left: -20%; right: -20%; bottom: -14rem; height: 30rem; transform: rotateX(78deg); transform-origin: 50% 0;
+  background-image: linear-gradient(rgba(47, 107, 255, 0.13) 1px, transparent 1px), linear-gradient(90deg, rgba(47, 107, 255, 0.13) 1px, transparent 1px);
+  background-size: 64px 64px; -webkit-mask-image: radial-gradient(closest-side, #000, transparent); mask-image: radial-gradient(closest-side, #000, transparent);
+}
+.s3d__world {
+  position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform-style: preserve-3d;
+  transform: rotateX(calc(var(--my) * -10deg)) rotateY(calc(var(--mx) * 14deg)); transition: transform 0.6s var(--ease), opacity 0.6s ease;
+  animation: s3d-float 6s ease-in-out infinite alternate;
+}
+@keyframes s3d-float { from { translate: 0 -6px; } to { translate: 0 8px; } }
+.s3d.is-fading .s3d__world { opacity: 0; }
+.s3d.is-fading .s3d__world * { transition: none !important; }
+
+/* the phone: 250 × 510, 14 px thick */
+.s3d__phone {
+  position: absolute; left: -125px; top: -255px; width: 250px; height: 510px; transform-style: preserve-3d; opacity: 0;
+  transform: translate3d(-180px, 80px, -500px) rotateY(48deg) rotateX(14deg);
+  transition: transform 1.3s cubic-bezier(.2, .8, .2, 1), opacity 0.8s ease;
+}
+.is-1 .s3d__phone { opacity: 1; transform: translate3d(-20px, 0, 60px) rotateY(-18deg) rotateX(6deg) rotateZ(2deg); }
+.is-4 .s3d__phone { transform: translate3d(-120px, 0, 30px) rotateY(16deg) rotateX(6deg) rotateZ(-1deg); }
+.is-5 .s3d__phone { transform: translate3d(-330px, 10px, -40px) rotateY(30deg) rotateX(6deg) rotateZ(-2deg); }
+.is-8 .s3d__phone { transform: translate3d(-370px, 20px, -140px) rotateY(36deg) rotateX(6deg) rotateZ(-3deg); }
+.s3d__front, .s3d__back { position: absolute; inset: 0; border-radius: 38px; backface-visibility: hidden; }
+.s3d__front { transform: translateZ(7px); background: #0b1220; box-shadow: inset 0 0 0 2px #2b3550, inset 0 0 0 4px #0b1220; overflow: hidden; }
+.s3d__back { transform: rotateY(180deg) translateZ(7px); background: linear-gradient(135deg, #3a4566, #1b2236); }
+.s3d__edge { position: absolute; background: linear-gradient(#55607e, #2b3550); }
+.s3d__edge--l, .s3d__edge--r { width: 14px; height: 470px; top: 20px; left: calc(50% - 7px); }
+.s3d__edge--l { transform: rotateY(-90deg) translateZ(125px); }
+.s3d__edge--r { transform: rotateY(90deg) translateZ(125px); background: linear-gradient(#8a95b3, #4a5576); }
+.s3d__edge--t, .s3d__edge--b { height: 14px; width: 210px; left: 20px; top: calc(50% - 7px); }
+.s3d__edge--t { transform: rotateX(90deg) translateZ(255px); }
+.s3d__edge--b { transform: rotateX(-90deg) translateZ(255px); }
+.s3d__notch { position: absolute; z-index: 2; left: 50%; top: 14px; width: 74px; height: 20px; margin-left: -37px; border-radius: 12px; background: #0b1220; }
+.s3d__screen { position: absolute; inset: 9px; border-radius: 30px; overflow: hidden; background: linear-gradient(#ffffff, #f2f6ff); color: #0b1220; font-size: 13px; }
+.s3d__sheen {
+  position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+  background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.35) 45%, transparent 60%) no-repeat; background-size: 250% 100%;
+  animation: s3d-sheen 5s ease-in-out infinite; mix-blend-mode: screen;
+}
+@keyframes s3d-sheen { 0%, 40% { background-position: 120% 0; } 80%, 100% { background-position: -60% 0; } }
+.s3d__qs, .s3d__rm, .s3d__js { position: absolute; inset: 0; padding: 44px 18px 18px; transition: opacity 0.5s ease, transform 0.6s var(--ease); }
+.s3d__brand { font-weight: 700; font-size: 14px; margin-bottom: 12px; } .s3d__brand span { color: var(--marigold); }
+.s3d__prog { height: 6px; border-radius: 3px; background: #e3ebff; margin-bottom: 18px; overflow: hidden; }
+.s3d__prog span { display: block; height: 100%; width: 34%; border-radius: inherit; background: linear-gradient(90deg, var(--blue), var(--cyan)); transition: width 0.6s var(--ease); }
+.is-2 .s3d__prog span { width: 67%; } .is-3 .s3d__prog span { width: 100%; }
+.s3d__qtitle { margin: 0 0 10px; font-weight: 700; font-size: 16px; line-height: 1.3; }
+.s3d__opt { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; padding: 10px 12px; border-radius: 12px; border: 1px solid #c7d4f2; background: #fff; font-weight: 600; transition: background-color 0.3s, border-color 0.3s, transform 0.3s; }
+.s3d__radio { flex: none; width: 14px; height: 14px; border-radius: 50%; border: 2px solid #6f7b99; transition: border 0.3s; }
+.is-2 .s3d__opt--pick1, .is-3 .s3d__opt--pick2 { background: var(--blue-soft); border-color: var(--blue); transform: scale(1.03); }
+.is-2 .s3d__opt--pick1 .s3d__radio, .is-3 .s3d__opt--pick2 .s3d__radio { border: 4px solid var(--blue); }
+.s3d__opt--pick2 { transition-delay: 0.6s; } .s3d__opt--pick2 .s3d__radio { transition-delay: 0.6s; }
+.s3d__q2, .s3d__q2opts { display: none; }
+.is-3 .s3d__qs > .s3d__qtitle:not(.s3d__q2), .is-3 .s3d__qs > .s3d__opt { display: none; }
+.is-3 .s3d__q2, .is-3 .s3d__q2opts { display: block; animation: s3d-in 0.4s var(--ease) both; }
+@keyframes s3d-in { from { opacity: 0; transform: translateY(12px); } }
+.s3d__rm, .s3d__js { opacity: 0; transform: translateX(30px); }
+.is-4 .s3d__qs { opacity: 0; transform: translateX(-30px); }
+.is-4 .s3d__rm { opacity: 1; transform: none; }
+.is-8 .s3d__rm { opacity: 0; } .is-8 .s3d__js { opacity: 1; transform: none; }
+.s3d__rmtitle { margin: 0; font-weight: 700; font-size: 20px; } .s3d__rmsub { margin: 4px 0 14px; color: #465170; }
+.s3d__ring { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; font-weight: 700; }
+.s3d__ring svg { width: 46px; height: 46px; transform: rotate(-90deg); fill: none; stroke-width: 4; }
+.s3d__ring circle { stroke: #e3ebff; } .s3d__ring .s3d__ringv { stroke: var(--green, #0e9f5b); stroke: #12a150; stroke-dasharray: 95; stroke-dashoffset: 95; stroke-linecap: round; transition: stroke-dashoffset 2.2s ease; }
+.is-7 .s3d__ringv { stroke-dashoffset: 0; }
+.s3d__ghost { height: 58px; margin-bottom: 10px; border-radius: 14px; background: #e9effb; box-shadow: inset 0 0 0 1px #dbe3f4; transition: opacity 0.4s; }
+.is-5 .s3d__ghost { opacity: 0.35; }
+.s3d__js { display: grid; place-content: center; text-align: center; gap: 10px; }
+.s3d__party { font-size: 64px; }
+
+/* the course cards: hidden inside the phone, then fanned out in space */
+.s3d__card {
+  position: absolute; left: -160px; top: -48px; width: 320px; display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 18px;
+  background: #fff; color: #0b1220; box-shadow: 0 0 0 1px #dbe3f4, 0 30px 50px -24px rgba(29, 78, 216, 0.45); opacity: 0;
+  transform: translate3d(-150px, var(--gy, 0px), 0) rotateY(24deg) scale(0.5);
+  transition: transform 1.1s cubic-bezier(.2, .9, .25, 1.1), opacity 0.5s ease, box-shadow 0.4s;
+}
+.s3d__card--0 { --gy: 60px; } .s3d__card--1 { --gy: 0px; transition-delay: 0.18s; } .s3d__card--2 { --gy: -60px; transition-delay: 0.36s; }
+.is-5 .s3d__card { opacity: 1; }
+.is-5 .s3d__card--0 { transform: translate3d(-20px, 130px, 60px) rotateY(-14deg) rotateZ(-2deg); }
+.is-5 .s3d__card--1 { transform: translate3d(110px, 5px, 130px) rotateY(-18deg); }
+.is-5 .s3d__card--2 { transform: translate3d(280px, -150px, 190px) rotateY(-22deg) rotateZ(2deg); }
+.is-8 .s3d__card { opacity: 0; transform: translate3d(140px, 0, 40px) rotateY(-14deg) scale(0.5); transition-duration: 0.7s, 0.5s, 0.3s; }
+.is-8 .s3d__card--0 { transition-delay: 0s; } .is-8 .s3d__card--1 { transition-delay: 0.08s; } .is-8 .s3d__card--2 { transition-delay: 0.16s; }
+.is-9 .s3d__card { display: none; } /* faded out by now; drop them so their planes stop slicing the job card shadow */
+.s3d__step { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--marigold); color: var(--on-marigold); font-weight: 700; }
+.s3d__cbody { flex: 1; min-width: 0; }
+.s3d__ctitle { margin: 0; font-weight: 700; font-size: 16px; } .s3d__cby { margin: 2px 0 8px; color: #465170; font-size: 13px; }
+.s3d__chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.s3d__chip { padding: 2px 9px; border-radius: 99px; font-size: 12px; font-weight: 700; background: #eef3ff; color: #1e3a8a; }
+.s3d__chip--free { background: var(--free-bg); color: var(--free-fg); }
+.s3d__chip--paid, .s3d__chip--pay { background: var(--warn-bg); color: var(--warn-fg); }
+.s3d__chip--cert { background: #f3e8ff; color: #5b21b6; }
+.s3d__tick { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #12a150; transform: scale(0); transition: transform 0.5s cubic-bezier(.2, 1.6, .4, 1); }
+.s3d__tick svg { width: 16px; height: 16px; fill: none; stroke: #fff; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.is-7 .s3d__tick { transform: scale(1); }
+.is-7 .s3d__card { box-shadow: 0 0 0 2px #12a150, 0 30px 50px -24px rgba(18, 161, 80, 0.45); }
+.is-7 .s3d__card--0, .is-7 .s3d__card--0 .s3d__tick { transition-delay: 0s; }
+.is-7 .s3d__card--1, .is-7 .s3d__card--1 .s3d__tick { transition-delay: 0.7s; }
+.is-7 .s3d__card--2, .is-7 .s3d__card--2 .s3d__tick { transition-delay: 1.4s; }
+/* the marigold path behind the cards */
+.s3d__path { position: absolute; left: -210px; top: -230px; width: 640px; height: 420px; max-width: none; overflow: visible; transform: translateZ(30px) rotateY(-16deg); }
+.s3d__path path { fill: none; stroke: var(--marigold); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 10 12; opacity: 0; filter: drop-shadow(0 0 6px rgba(255, 176, 32, 0.7)); }
+.is-6 .s3d__path path { opacity: 1; animation: s3d-dash 1.2s linear infinite; transition: opacity 0.6s; }
+.is-8 .s3d__path { display: none; } /* even hidden, its plane would slice the job card in 3D */
+@keyframes s3d-dash { to { stroke-dashoffset: -44; } }
+
+/* the job post */
+.s3d__job { transform-style: preserve-3d; /* badge + confetti get their own layers, so their animated size is never clipped to the card */
+  position: absolute; left: -190px; top: -110px; width: 380px; padding: 22px 24px; border-radius: 22px; background: #fff; color: #0b1220;
+  box-shadow: 0 0 0 1px #dbe3f4, 0 40px 70px -30px rgba(29, 78, 216, 0.55); opacity: 0;
+  transform: translate3d(140px, 0, 140px) rotateY(-14deg) scale(0.4); transition: transform 0.9s cubic-bezier(.2, 1.3, .3, 1), opacity 0.4s ease;
+}
+.is-8 .s3d__job { opacity: 1; transform: translate3d(110px, -10px, 150px) rotateY(-12deg); transition-delay: 0.35s; }
+.s3d__job > p, .s3d__job > .s3d__chips { transform: translateZ(1px); } /* lift text off the card face: no z-fighting */
+.s3d__jkick { margin: 0; color: #465170; font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; }
+.s3d__jtitle { margin: 4px 0; font-weight: 700; font-size: 24px; } .s3d__jmeta { margin: 0 0 12px; color: #465170; }
+.s3d__hired {
+  position: absolute; right: -18px; top: -20px; padding: 8px 16px; border-radius: 99px; font-weight: 800; font-size: 18px;
+  background: linear-gradient(125deg, #ffd27a, var(--marigold) 45%, #f59e0b); color: var(--on-marigold); box-shadow: 0 10px 30px -8px rgba(255, 176, 32, 0.9);
+  transform: translateZ(24px) scale(0) rotate(-12deg); transition: transform 0.55s cubic-bezier(.2, 1.7, .4, 1); white-space: nowrap;
+}
+.is-9 .s3d__hired { transform: translateZ(24px) scale(1) rotate(-6deg); }
+.s3d__confetti { position: absolute; right: 20px; top: -14px; transform: translateZ(12px); transform-style: preserve-3d; }
+.s3d__confetti i { position: absolute; width: 9px; height: 13px; border-radius: 2px; background: var(--c); opacity: 0; }
+.is-9 .s3d__confetti i { animation: s3d-pop 1.6s var(--d) cubic-bezier(.15, .7, .3, 1) both; }
+@keyframes s3d-pop { 0% { opacity: 1; transform: translate(0, 0) rotate(0); } 60% { opacity: 1; transform: translate(var(--x), var(--y)) rotate(calc(var(--r) * 0.6)); } 100% { opacity: 0; transform: translate(var(--x), calc(var(--y) + 40px)) rotate(var(--r)); } }
+
+/* controls + captions */
+.s3d__pause {
+  position: absolute; z-index: 3; top: 1rem; right: calc(var(--gutter) + 1rem); display: grid; place-items: center; width: 2.75rem; height: 2.75rem;
+  border-radius: 50%; border: 1px solid #c7d4f2; background: rgba(255, 255, 255, 0.9); color: #0b1220; cursor: pointer;
+}
+.s3d__pause:hover { background: #fff; }
+.s3d__pause svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }
+.s3d-wrap:not([data-running]) :is(.s3d__world, .s3d__orb, .s3d__sheen, .s3d__path path) { animation-play-state: paused; }
+.s3d__caps { list-style: none; margin: 1rem auto 0; padding: 0; display: flex; justify-content: center; gap: 0.5rem; }
+.s3d__cap { display: flex; align-items: center; gap: 0.625rem; padding: 0.5rem 1rem 0.5rem 0.5rem; border-radius: var(--r-pill); color: var(--muted); font-weight: 600; transition: background-color 0.3s, color 0.3s; }
+.s3d__cap.is-on { background: #fff; color: var(--ink); box-shadow: var(--shadow); }
+.s3d__n { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--surface-2); color: var(--ink); }
+.s3d__cap.is-on .s3d__n { background: var(--marigold); color: var(--on-marigold); }
+.s3d--still * { transition: none !important; animation: none !important; }
