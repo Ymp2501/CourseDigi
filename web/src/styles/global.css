@@ -1297,7 +1297,17 @@ html[data-hero] .banners { background: transparent; }
 .cs__win--n { fill: #dbe6fb; opacity: 0.8; }
 .cs__metro { border-top-color: #7b8db8; background: linear-gradient(#8b9cc6, #7486b3) 0 0 / 100% calc(var(--sh) * 0.012) no-repeat, repeating-linear-gradient(90deg, transparent 0 calc(var(--sw) * 0.08), #7486b3 calc(var(--sw) * 0.08) calc(var(--sw) * 0.09)); }
 .cs__train { background: repeating-linear-gradient(90deg, #ffffff 0 7px, #2f6bff 7px 11px); box-shadow: none; }
-.cs__ground { background: radial-gradient(60% 45% at 50% 0%, rgba(255, 214, 140, 0.35), transparent 75%), linear-gradient(#dfe6f2, #c9d2e3 70%); }
+/* the ground starts in the skyline's own haze colour and fades to the street, so sky and street read as one picture */
+.cs__ground {
+  background: radial-gradient(60% 40% at 50% 0%, rgba(255, 214, 140, 0.3), transparent 75%),
+    linear-gradient(#a3b3d8, #bfcbe5 12%, #d6deee 34%, #cbd4e5 75%, #bcc6db);
+}
+.cs__ground::before {
+  /* a strip of distant low-rise blocks along the horizon, under the metro */
+  content: ''; position: absolute; left: 0; right: 0; top: 0; height: calc(var(--sh) * 0.05);
+  background: repeating-linear-gradient(90deg, #95a6cf 0 3.2%, #a9b8dc 3.2% 5%, #8d9fca 5% 8.6%, #a3b3d8 8.6% 10%);
+  -webkit-mask-image: linear-gradient(#000 30%, transparent); mask-image: linear-gradient(#000 30%, transparent); opacity: 0.85;
+}
 .cs__edge--glow { opacity: 0.2; }
 .cs__near { fill: #7d8fb8; stroke: rgba(255, 255, 255, 0.5); }
 .cs__lamp { background: linear-gradient(#8fa0c8, #5c6d99); }
