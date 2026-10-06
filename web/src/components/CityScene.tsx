@@ -182,7 +182,7 @@ export function CityScene() {
             {ROADS.map((r, i) => (
               <svg key={i} className={`cs__roadsvg cs__roadsvg--${i ? 'd' : 'm'}`} viewBox="0 0 1000 1000" preserveAspectRatio="none" focusable="false">
                 <defs>
-                  <linearGradient id={`csa${i}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#1c2d78" /><stop offset=".75" stopColor="#0f1846" /></linearGradient>
+                  <linearGradient id={`csa${i}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#a9b3c9" /><stop offset=".75" stopColor="#6b7590" /></linearGradient>
                   <linearGradient id={`cse${i}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#2f6bff" /><stop offset=".7" stopColor="#22d3ee" /></linearGradient>
                 </defs>
                 <path d={r.fill} fill={`url(#csa${i})`} />
