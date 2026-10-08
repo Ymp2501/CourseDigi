@@ -36,6 +36,7 @@ const ROUTES: Array<[string, Screen, { footer?: boolean }?]> = [
   ['/fields', lazyRetry(() => import('./screens/Fields')), { footer: true }],
   ['/fields/:fieldId', lazyRetry(() => import('./screens/FieldCourses')), { footer: true }],
   ['/jobs', lazyRetry(() => import('./screens/Jobs')), { footer: true }],
+  ['/founder', lazyRetry(() => import('./screens/Founder')), { footer: true }],
 ];
 const NotFound = lazyRetry(() => import('./screens/NotFound'));
 

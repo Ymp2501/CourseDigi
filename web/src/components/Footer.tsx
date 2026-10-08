@@ -21,6 +21,7 @@ export function Footer({ full }: { full?: boolean }) {
             <li><Link to="/fields">{t('menu.courses')}</Link></li>
             <li><Link to="/jobs">{t('menu.jobs')}</Link></li>
             <li><Link to="/privacy">{t('menu.privacy')}</Link></li>
+            <li><Link to="/founder">{t('footer.founder')}</Link></li>
           </ul>
           <p className="footer__small">{t('footer.note')}</p>
         </div>
@@ -55,6 +56,7 @@ export function Footer({ full }: { full?: boolean }) {
             <ul className="footer__links">
               <li><Link to="/fields">{t('menu.courses')}</Link></li>
               <li><Link to="/jobs">{t('menu.jobs')}</Link></li>
+              <li><Link to="/founder">{t('footer.founder')}</Link></li>
             </ul>
           </div>
           <div>
