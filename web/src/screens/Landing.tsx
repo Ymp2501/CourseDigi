@@ -15,12 +15,24 @@ import { Link } from '../lib/router';
 import { reducedMotion, useLive, useReveal } from '../lib/useReveal';
 import { getFields, getStats, isMockApi, type FieldSummary, type SiteStats } from '../api';
 
-// Stats panel: live numbers from GET /stats (hybrid mode). Mock mode shows these rough demo numbers
-// instead, so the landing page never downloads the mock engine.
+// Stats panel: live numbers from GET /stats (hybrid mode). Until they arrive (the free API host sleeps and can take
+// up to a minute to wake), and in mock mode, this snapshot of the real numbers shows, so the panel is never empty.
+// Refresh it from GET /stats when the data changes a lot (last: 2026-10-08).
 const STAT_KEYS = ['courses', 'skills', 'jobCities', 'jobPosts'] as const;
-const DEMO_STATS: SiteStats = {
-  courses: 470, freeCourses: 350, paidCourses: 120, hindiCourses: 200, skills: 210, roles: 75, fields: 24, jobCities: 20, jobPosts: 1800,
+const SNAPSHOT_STATS: SiteStats = {
+  courses: 586, freeCourses: 431, paidCourses: 155, hindiCourses: 216, skills: 210, roles: 80, fields: 24, jobCities: 21, jobPosts: 3080,
 };
+/** Keep asking while the API wakes up: a few tries a few seconds apart, then give up quietly. */
+async function patiently<T>(load: () => Promise<T>, tries = 6): Promise<T> {
+  for (let i = 1; ; i++) {
+    try {
+      return await load();
+    } catch (e) {
+      if (i >= tries) throw e;
+      await new Promise((r) => setTimeout(r, 4000 * i));
+    }
+  }
+}
 const STEPS = ['answer', 'roadmap', 'learn', 'job'] as const;
 const STEP_TAGS = { answer: 2, roadmap: 1, learn: 1, job: 1 } as const;
 // Six featured rows → real field ids (shared/taxonomy/roles.yaml; the mock data uses the same ids).
@@ -40,12 +52,12 @@ export default function Landing() {
   // Hybrid mode: real course counts per field, and a row whose id the back end doesn't know links to the index.
   // (Mock mode skips this so the landing page never downloads the mock engine.)
   const [fields, setFields] = useState<Map<string, FieldSummary> | null>(null);
-  const [stats, setStats] = useState<SiteStats | null>(isMockApi ? DEMO_STATS : null);
+  const [stats, setStats] = useState<SiteStats>(SNAPSHOT_STATS);
   useEffect(() => {
     if (isMockApi) return;
     let alive = true;
-    getFields().then((fs) => alive && setFields(new Map(fs.map((f) => [f.id, f]))), () => undefined);
-    getStats().then((st) => alive && setStats(st), () => undefined);
+    patiently(getFields).then((fs) => alive && setFields(new Map(fs.map((f) => [f.id, f]))), () => undefined);
+    patiently(getStats).then((st) => alive && setStats(st), () => undefined);
     return () => {
       alive = false;
     };
@@ -76,7 +88,7 @@ export default function Landing() {
             <p className="lead" data-rv="">{t('landing.lead')}</p>
             <p className="trust" data-rv="">
               <span className="trust__stars" aria-hidden="true"><Spark /><Spark /><Spark /></span>
-              {stats ? t('landing.trust', { courses: num(stats.courses), hindi: num(stats.hindiCourses) }) : t('landing.trustPlain')}
+              {t('landing.trust', { courses: num(stats.courses), hindi: num(stats.hindiCourses) })}
             </p>
             <div className="actions" data-rv="">
               {status === 'none' ? (
@@ -93,7 +105,7 @@ export default function Landing() {
           <HeroCard />
         </div>
         <div className="shell lhero__bar" aria-hidden="true">
-          <span>{stats ? t('landing.bar.cities', { n: num(stats.jobCities) }) : t('landing.bar.citiesPlain')}</span>
+          <span>{t('landing.bar.cities', { n: num(stats.jobCities) })}</span>
           <span className="lhero__bar-mid">{t('landing.bar.lang')}</span>
           <span>{t('landing.bar.scroll')} ↓</span>
         </div>
@@ -154,13 +166,13 @@ export default function Landing() {
           })}
         </ol>
         <p data-rv="">
-          <Link to="/fields" className="text-link">{(stats ? t('landing.fieldsMore', { n: num(stats.fields) }) : t('landing.fieldsAll'))} <ArrowRight /></Link>
+          <Link to="/fields" className="text-link">{t('landing.fieldsMore', { n: num(stats.fields) })} <ArrowRight /></Link>
         </p>
       </section>
       </div>
 
       <div className="zone">
-      {stats && <StatsPanel stats={stats} />}
+      <StatsPanel stats={stats} />
       </div>
     </>
   );
