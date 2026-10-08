@@ -1,11 +1,13 @@
 // #/founder: "From the founder's desk": a short letter on a paper card with a pinned photo and a handwritten
 // signature, then the journey so far and what's next. Plain text in both languages (i18n keys founder.*).
 // The handwriting fonts (Caveat, Kalam for Devanagari) are only loaded on this page.
-// Background: a wooden desk in morning window light with chai, a pen, a pencil and a plant: all CSS + inline SVG.
+// Background: a real 3D desk (Desk3D) in morning window light with chai, a plant, a pen, a pencil and a notebook.
+// While it loads, or without WebGL, a drawn CSS + SVG desk (DeskProps) shows instead.
 import { useEffect } from 'react';
 import { useI18n } from '../i18n';
 import { PageTitle } from '../components/PageTitle';
 import { Eyebrow } from '../components/Bits';
+import { Desk3D } from '../components/Desk3D';
 
 // Set to the photo's path (e.g. '/founder.jpg' in web/public) once it's added; until then the initials show.
 const PHOTO: string | undefined = undefined;
@@ -24,6 +26,7 @@ export default function Founder() {
 
   return (
     <div className="desk">
+      <Desk3D />
       <DeskProps />
       <section className="shell narrow page founder">
         <Eyebrow>{t('founder.eyebrow')}</Eyebrow>

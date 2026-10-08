@@ -1545,7 +1545,7 @@ html[data-hero] .banners { background: transparent; }
 
 /* the founder page's wooden desk: planks + grain (SVG noise stretched sideways), window light, a soft vignette */
 .desk {
-  position: relative; overflow: hidden; isolation: isolate;
+  position: relative; overflow: clip; isolation: isolate; /* clip, not hidden: the sticky 3D canvas needs the page to be its scroller */
   background:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='700'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.004 0.16' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.32 0 0 0 0 0.17 0 0 0 0 0.07 1.3 0 0 0 -0.42'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"),
     repeating-linear-gradient(180deg, transparent 0 238px, rgba(60, 28, 8, 0.4) 238px 240px, rgba(255, 220, 170, 0.12) 240px 241px, transparent 241px 480px),
@@ -1594,3 +1594,9 @@ html[data-hero] .banners { background: transparent; }
   .desk__chai { bottom: 3rem; }
   .desk__plant { bottom: 2rem; }
 }
+/* the 3D desk: a viewport-high canvas that sticks while the desk scrolls; fades in over the drawn desk */
+.desk__gl { position: sticky; top: 0; height: 100vh; margin-bottom: -100vh; z-index: 0; pointer-events: none; }
+.desk__gl canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 0.8s ease; }
+.desk.is-3d .desk__gl canvas { opacity: 1; }
+.desk.is-3d .desk__props { display: none; }
+.desk.is-3d::before, .desk.is-3d::after { display: none; }
