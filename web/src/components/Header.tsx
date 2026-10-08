@@ -7,7 +7,7 @@ import { LangSwitch } from './LangSwitch';
 import { useSession } from '../store/session';
 
 /** Short links shown in the header from 48rem up (on phones they are in the menu). "My plans" once there is a profile. */
-const NAV: Array<[string, string]> = [['/fields', 'nav.courses'], ['/jobs', 'nav.jobs']];
+const NAV: Array<[string, string]> = [['/fields', 'nav.courses'], ['/jobs', 'nav.jobs'], ['/founder', 'nav.founder']];
 const NAV_PLANS: [string, string] = ['/plans', 'nav.plans'];
 
 /** Dark midnight band with a faint aurora glow — the one element every page shares. */

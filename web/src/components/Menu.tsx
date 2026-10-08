@@ -46,10 +46,10 @@ export function Menu({ onClose }: { onClose(): void }) {
   const browse: Array<[string, string]> = [['/skills', 'menu.skills'], ['/fields', 'menu.courses'], ['/jobs', 'menu.jobs']];
   const links: Array<[string, string]> =
     session.status === 'adult'
-      ? [['/plans', 'menu.plans'], ['/progress', 'menu.progress'], ...browse, ['/settings', 'menu.settings'], ['/privacy', 'menu.privacy']]
+      ? [['/plans', 'menu.plans'], ['/progress', 'menu.progress'], ...browse, ['/settings', 'menu.settings'], ['/privacy', 'menu.privacy'], ['/founder', 'footer.founder']]
       : session.status === 'guest'
-        ? [['/plans', 'menu.plans'], ...browse, ['/start-over', 'startOver.cta'], ['/privacy', 'menu.privacy']]
-        : [['/', 'menu.home'], ['/start', 'menu.getStarted'], ...browse, ['/privacy', 'menu.privacy']];
+        ? [['/plans', 'menu.plans'], ...browse, ['/start-over', 'startOver.cta'], ['/privacy', 'menu.privacy'], ['/founder', 'footer.founder']]
+        : [['/', 'menu.home'], ['/start', 'menu.getStarted'], ...browse, ['/privacy', 'menu.privacy'], ['/founder', 'footer.founder']];
 
   return (
     <div id="site-menu" className="menu dark" role="dialog" aria-modal="true" aria-labelledby="menu-title" ref={ref}>
