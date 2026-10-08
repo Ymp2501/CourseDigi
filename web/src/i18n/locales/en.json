@@ -1025,5 +1025,89 @@
     "n1": "More cities.",
     "n2": "More courses in emerging fields like AI tools.",
     "n3": "Job posts from LinkedIn."
+  },
+  "gamify": {
+    "streakTitle": "Study streak",
+    "dayOne": "day in a row",
+    "dayMany": "days in a row",
+    "status": {
+      "done": "Done for today. Come back tomorrow to keep it going!",
+      "pending": "Study today to keep your streak going.",
+      "savedOne": "Welcome back! Study today and a streak freeze will cover the day you missed.",
+      "savedMany": "Welcome back! Study today and {n} streak freezes will cover the days you missed.",
+      "broken": "Your streak ended. Study today to start a new one!",
+      "none": "Study today to start your first streak."
+    },
+    "weekLabel": "The last 7 days",
+    "day": {
+      "studied": "studied",
+      "frozen": "covered by a streak freeze",
+      "missed": "missed",
+      "today": "not yet today"
+    },
+    "studied": "I studied today",
+    "studiedDone": "Studied today ✓",
+    "freezes": "Streak freezes: {n} of {max}",
+    "freezesHelp": "A streak freeze covers a day you miss, so your streak doesn't break. You earn one for every 7 days you study (you can keep 2).",
+    "best": "Best: {n}",
+    "readyTitle": "How ready you are",
+    "readyFor": "ready for {job}",
+    "readyHelp": "Goes up as you finish the courses on your roadmap. A course you're doing counts a little too.",
+    "badgesTitle": "Badges",
+    "badgesCount": "{n} of {total} earned",
+    "earnedOn": "Earned {date}",
+    "badge": {
+      "first_start": {
+        "name": "First step",
+        "how": "Start your first course."
+      },
+      "first_finish": {
+        "name": "Course finished",
+        "how": "Finish a course."
+      },
+      "streak_3": {
+        "name": "3-day streak",
+        "how": "Study 3 days in a row."
+      },
+      "streak_7": {
+        "name": "Week warrior",
+        "how": "Study 7 days in a row."
+      },
+      "streak_30": {
+        "name": "30-day champion",
+        "how": "Study 30 days in a row."
+      },
+      "halfway": {
+        "name": "Halfway there",
+        "how": "Get 50% ready for a job."
+      },
+      "plan_done": {
+        "name": "Roadmap complete",
+        "how": "Finish every course on a roadmap."
+      },
+      "certificate": {
+        "name": "Certified",
+        "how": "Add a certificate link to a finished course."
+      }
+    },
+    "remindTitle": "Daily reminder",
+    "remindBody": "Pick a time and add a daily study reminder to your phone's calendar. It will remind you every day at that time.",
+    "remindTime": "Reminder time",
+    "remindIcs": "Add to my calendar",
+    "remindGoogle": "Add to Google Calendar",
+    "remindNote": "Remove it any time from your calendar app. CourseDigi can't send notifications itself yet.",
+    "remindEvent": "Study time – CourseDigi 📚",
+    "remindEventBody": "Keep your streak going! Open your progress page and tap “I studied today”.",
+    "nice": "Nice!",
+    "cel": {
+      "finished": "Course finished!",
+      "finishedBody": "You're now {pct}% ready for {job}.",
+      "finishedPlain": "One step closer to your goal.",
+      "streak": "{n} days in a row!",
+      "streakOne": "Day 1 of your streak!",
+      "streakBody": "Come back tomorrow to keep it going.",
+      "badge": "New badge: {name}",
+      "badges": "{n} new badges!"
+    }
   }
 }

@@ -16,9 +16,10 @@
 // which the UI explains ("your browser isn't letting us save — you can continue as guest").
 import {
   ApiError, type Answers, type CheckinAnswer, type CourseProgress, type CourseStatus, type JobPlan, type LocalData, type Outcome,
-  type Plan, type Profile, type ProgressData, type SkillAnswers, type SkillPlan, type StopReason, type Bilingual,
+  type Plan, type Profile, type ProgressData, type SkillAnswers, type SkillPlan, type StopReason, type Bilingual, type BadgeId,
 } from './types';
 import { isHttpUrl } from '../lib/validate';
+import { emptyLog, logStudy as addStudyDay } from '../lib/streak';
 import { SCHEMA_VERSION, currentJobPlan, migrateDoc, newPlanId } from './plan-utils';
 
 export const PROFILE_KEY = 'cd.profile.v2';
@@ -271,11 +272,15 @@ export function getProgress(): ProgressData {
   return kind === 'adult' ? data.progress : { courses: [] };
 }
 
+/** Today counts as a study day (streaks). Updating a course also counts, unless it was to stop or reset it. */
+const studied = (p: ProgressData) => void (p.study = addStudyDay(p.study ?? emptyLog()));
+
 export const updateCourseStatus = (courseId: string, status: CourseStatus, stopReason?: StopReason) =>
   updateAdult((p) => {
     const c = upsertCourse(p, courseId);
     c.status = status;
     c.stopReason = status === 'stopped' ? stopReason : undefined;
+    if (status === 'in_progress' || status === 'finished') studied(p);
   });
 
 export const submitWeeklyCheckin = (courseId: string, answer: CheckinAnswer, stopReason?: StopReason) =>
@@ -284,7 +289,23 @@ export const submitWeeklyCheckin = (courseId: string, answer: CheckinAnswer, sto
     c.status = answer === 'finished' ? 'finished' : answer === 'stopped' ? 'stopped' : 'in_progress';
     c.stopReason = answer === 'stopped' ? stopReason : undefined;
     c.lastCheckinAt = new Date().toISOString();
+    if (answer !== 'stopped') studied(p);
   });
+
+/** "I studied today". */
+export const logStudyToday = () => updateAdult(studied);
+
+/** Saves badges not yet earned (with today's date); returns the progress and which ones are new. */
+export function awardBadges(ids: BadgeId[]): { progress: ProgressData; added: BadgeId[] } {
+  let added: BadgeId[] = [];
+  const progress = updateAdult((p) => {
+    const log = (p.study ??= emptyLog());
+    added = ids.filter((id) => !log.badges.some((b) => b.id === id));
+    const at = new Date().toISOString();
+    log.badges.push(...added.map((id) => ({ id, at })));
+  });
+  return { progress, added };
+}
 
 export const submitCertificate = (courseId: string, url: string) =>
   updateAdult((p) => {

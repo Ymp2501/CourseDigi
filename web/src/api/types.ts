@@ -390,9 +390,20 @@ export interface Outcome {
   submittedAt?: string;
 }
 
+export type BadgeId = 'first_start' | 'first_finish' | 'streak_3' | 'streak_7' | 'streak_30' | 'halfway' | 'plan_done' | 'certificate';
+
+/** Study days for the streak (local dates "YYYY-MM-DD"), days covered by a streak freeze, and badges earned. */
+export interface StudyLog {
+  days: string[];
+  frozen: string[];
+  badges: { id: BadgeId; at: string }[];
+}
+
 export interface ProgressData {
   courses: CourseProgress[];
   outcome?: Outcome;
+  /** Added with streaks (2026-10); missing in older saved data. */
+  study?: StudyLog;
 }
 
 /** Everything saved on this device for an adult (the "Download my data" file holds this). */

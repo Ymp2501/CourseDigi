@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "typecheck": "tsc -p .",
     "check:i18n": "node scripts/check-i18n.mjs",
-    "test:migration": "node scripts/test-migration.mjs"
+    "test:migration": "node scripts/test-migration.mjs",
+    "test:streak": "node scripts/test-streak.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from 'react';
+import { useCallback, useState, type FormEvent } from 'react';
 import { useI18n } from '../i18n';
 import { useSession } from '../store/session';
 import { useAsync } from '../lib/useAsync';
@@ -16,6 +16,8 @@ import { CourseChips, CourseMore } from '../components/CourseMeta';
 import { Skeleton } from '../components/Skeleton';
 import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
 import { ArrowRight } from '../components/Icons';
+import { BADGE_ICON, BadgeGrid, CelebrationPop, ReadyMeters, ReminderCard, StreakCard, type Celebration } from '../components/Gamify';
+import { emptyLog, qualifyingBadges, readiness, streakInfo } from '../lib/streak';
 
 const STATUSES: CourseStatus[] = ['not_started', 'in_progress', 'finished', 'stopped'];
 const STOP_REASONS: StopReason[] = ['too_hard', 'no_time', 'no_device', 'lost_interest', 'got_job'];
@@ -35,6 +37,11 @@ function ProgressView() {
   const titleOf = usePlanTitle();
   const paths = usePlanPaths(session.plans);
   const prog = useAsync(() => api.getProgress(), []);
+  const { t: tr, pick } = useI18n();
+  const [celebs, setCelebs] = useState<Celebration[]>([]);
+  const [studyBusy, setStudyBusy] = useState(false);
+  const [studyErr, setStudyErr] = useState<string>();
+  const closeCeleb = useCallback(() => setCelebs((q) => q.slice(1)), []);
 
   if (!session.plans.length)
     return (
@@ -57,9 +64,56 @@ function ProgressView() {
 
   const byId = new Map(progress.courses.map((c) => [c.courseId, c]));
   const finished = [...unique].filter((id) => byId.get(id)?.status === 'finished').length;
-  const update = (p: ProgressData) => prog.setData(p);
   const recent = (x: PlanPath) => x.plan.id === session.profile?.lastPlanId ? 0 : 1;
   const groups = [...paths.data].sort((a, b) => recent(a) - recent(b));
+  const ready = paths.data.filter((g) => g.status === 'ready' && g.steps.length);
+  const jobName = (g: PlanPath) => (g.aim ? pick(g.aim) : titleOf(g.plan));
+  const readyRows = (by: Map<string, typeof progress.courses[number]>) =>
+    ready.filter((g) => g.plan.kind === 'job').map((g) => ({ id: g.plan.id, job: jobName(g), pct: Math.round(readiness(g.steps, by) * 100) }));
+  const info = streakInfo(progress.study ?? emptyLog());
+
+  // After every change: award new badges and line up the celebrations (a finished course, a streak, new badges).
+  const update = async (p: ProgressData, studiedNow = false) => {
+    prog.setData(p);
+    const by = new Map(p.courses.map((c) => [c.courseId, c]));
+    const rows = readyRows(by);
+    const planDone = ready.some((g) => g.steps.every((st) => by.get(st.course.id)?.status === 'finished'));
+    const st = streakInfo(p.study ?? emptyLog());
+    const queue: Celebration[] = [];
+    const newlyDone = p.courses.find((c) => c.status === 'finished' && byId.get(c.courseId)?.status !== 'finished');
+    if (newlyDone) {
+      const g = ready.find((x) => x.plan.kind === 'job' && x.steps.some((s) => s.course.id === newlyDone.courseId));
+      const pct = g ? Math.round(readiness(g.steps, by) * 100) : 0;
+      queue.push({ icon: '🎉', title: tr('gamify.cel.finished'), body: g ? tr('gamify.cel.finishedBody', { pct, job: jobName(g) }) : tr('gamify.cel.finishedPlain') });
+    } else if (studiedNow) {
+      queue.push({ icon: '🔥', title: tr(st.current === 1 ? 'gamify.cel.streakOne' : 'gamify.cel.streak', { n: st.current }), body: tr('gamify.cel.streakBody') });
+    }
+    try {
+      const { progress: p2, added } = await api.awardBadges(qualifyingBadges(p.courses, st.best, rows.map((r) => r.pct / 100), planDone));
+      if (added.length) {
+        prog.setData(p2);
+        // one pop-up for all new badges, so a single tap never shows a string of them
+        const names = added.map((id) => tr(`gamify.badge.${id}.name`));
+        queue.push(added.length === 1
+          ? { icon: BADGE_ICON[added[0]], title: tr('gamify.cel.badge', { name: names[0] }), body: tr(`gamify.badge.${added[0]}.how`) }
+          : { icon: added.map((id) => BADGE_ICON[id]).join(''), title: tr('gamify.cel.badges', { n: added.length }), body: names.join(' · ') });
+      }
+    } catch {
+      /* badges are a bonus: never block the real update */
+    }
+    if (queue.length) setCelebs((q) => [...q, ...queue]);
+  };
+  const studiedToday = async () => {
+    setStudyBusy(true);
+    setStudyErr(undefined);
+    try {
+      await update(await api.logStudyToday(), true);
+    } catch (e) {
+      setStudyErr(tr(errorMessageKey(e)));
+    } finally {
+      setStudyBusy(false);
+    }
+  };
 
   return (
     <>
@@ -69,6 +123,13 @@ function ProgressView() {
         <span style={{ width: `${unique.size ? (finished / unique.size) * 100 : 0}%` }} />
       </div>
       {paths.data.length > 1 && <p className="muted pgroup__help">{t('progress.shared')}</p>}
+
+      <div className="gamify">
+        <StreakCard info={info} busy={studyBusy} onStudied={studiedToday} />
+        <ReadyMeters rows={readyRows(byId)} />
+      </div>
+      {studyErr && <div role="alert"><FieldError>{studyErr}</FieldError></div>}
+      <BadgeGrid log={progress.study} />
 
       {unique.size > 0 && finished === unique.size && (
         <div className="card card--accent stack">
@@ -108,16 +169,19 @@ function ProgressView() {
         );
       })}
 
+      <ReminderCard />
+
       <div className="card card--soft stack">
         <p>{t('progress.gotJobAlready')}</p>
         <PillLink to="/outcome" variant="light">{t('progress.outcomeCta')}</PillLink>
       </div>
     </section>
+    {celebs[0] && <CelebrationPop key={celebs.length + celebs[0].title} c={celebs[0]} onClose={closeCeleb} />}
     </>
   );
 }
 
-function CourseProgressCard({ idPrefix, n, step, progress, onUpdate }: { idPrefix: string; n: number; step: RoadmapStep; progress: CourseProgress; onUpdate(p: ProgressData): void }) {
+function CourseProgressCard({ idPrefix, n, step, progress, onUpdate }: { idPrefix: string; n: number; step: RoadmapStep; progress: CourseProgress; onUpdate(p: ProgressData): unknown }) {
   const { t, pick, date } = useI18n();
   const c = step.course;
   const [pendingStop, setPendingStop] = useState(false);

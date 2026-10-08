@@ -13,7 +13,7 @@
 import { isChunkError, reloadForNewRelease } from '../lib/lazyRetry';
 import * as store from './local-store';
 import type {
-  Answers, Bilingual, CheckinAnswer, City, CourseStatus, FieldCourseFilters, FieldCourses, FieldSummary, JobCity, JobQuery, JobsPage, SiteStats,
+  Answers, BadgeId, Bilingual, CheckinAnswer, City, CourseStatus, FieldCourseFilters, FieldCourses, FieldSummary, JobCity, JobQuery, JobsPage, SiteStats,
   Outcome, ProgressData, Roadmap, RoleSummary, SkillAnswers, SkillCatalog, SkillRoadmap, SkillsConfig, StopReason,
 } from './types';
 
@@ -102,6 +102,8 @@ export const openPlanSync = store.openPlan;
 export const getProgress: () => Promise<ProgressData> = promised(store.getProgress);
 export const updateCourseStatus: (courseId: string, status: CourseStatus, stopReason?: StopReason) => Promise<ProgressData> = promised(store.updateCourseStatus);
 export const submitWeeklyCheckin: (courseId: string, answer: CheckinAnswer, stopReason?: StopReason) => Promise<ProgressData> = promised(store.submitWeeklyCheckin);
+export const logStudyToday: () => Promise<ProgressData> = promised(store.logStudyToday);
+export const awardBadges: (ids: BadgeId[]) => Promise<{ progress: ProgressData; added: BadgeId[] }> = promised(store.awardBadges);
 export const submitCertificate: (courseId: string, url: string) => Promise<ProgressData> = promised(store.submitCertificate);
 export const submitOutcome: (outcome: Outcome) => Promise<Outcome> = promised(store.submitOutcome);
 
