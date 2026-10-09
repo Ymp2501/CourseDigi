@@ -1,5 +1,5 @@
 // #/founder: "From the founder's desk": a short letter on a paper card with a pinned photo and a handwritten
-// signature, then the journey so far and what's next. Plain text in both languages (i18n keys founder.*).
+// signature, then the vision and mission statements. Plain text in both languages (i18n keys founder.*).
 // The handwriting fonts (Caveat, Kalam for Devanagari) are only loaded on this page.
 // Background: a real 3D desk (Desk3D) in morning window light with chai, a plant, a pen, a pencil and a notebook.
 // While it loads, or without WebGL, a drawn CSS + SVG desk (DeskProps) shows instead.
@@ -57,23 +57,16 @@ export default function Founder() {
         </article>
 
         <div className="founder__more">
-          <div className="founder__card">
-            <h2 className="founder__h">{t('founder.journey')}</h2>
-            <ol className="founder__timeline">
-              {(['j1', 'j2'] as const).map((k) => (
-                <li key={k}>
-                  <span className="founder__when">{t(`founder.${k}d`)}</span>
-                  <span>{t(`founder.${k}`)}</span>
-                </li>
-              ))}
-            </ol>
-          </div>
-          <div className="founder__card founder__card--note">
-            <h2 className="founder__h">{t('founder.next')}</h2>
-            <ul className="founder__next">
-              {(['n1', 'n2', 'n3'] as const).map((k) => <li key={k}>{t(`founder.${k}`)}</li>)}
-            </ul>
-          </div>
+          <section className="founder__card founder__card--vision" aria-labelledby="f-vision">
+            <span className="founder__icon" aria-hidden="true">🔭</span>
+            <h2 id="f-vision" className="founder__h">{t('founder.visionLabel')}</h2>
+            <p className="founder__statement">{t('founder.vision')}</p>
+          </section>
+          <section className="founder__card founder__card--note" aria-labelledby="f-mission">
+            <span className="founder__icon" aria-hidden="true">🎯</span>
+            <h2 id="f-mission" className="founder__h">{t('founder.missionLabel')}</h2>
+            <p className="founder__statement">{t('founder.mission')}</p>
+          </section>
         </div>
       </section>
     </div>
