@@ -1654,3 +1654,54 @@ html[data-hero] .banners { background: transparent; }
 .founder__icon { display: block; font-size: 1.75rem; margin-bottom: 0.4rem; }
 .founder__statement { margin: 0; font-size: 1.1rem; line-height: 1.65; color: #1d2433; }
 .founder__card--vision { border-top: 4px solid var(--blue, #2f6bff); box-shadow: 0 18px 36px -18px rgba(40, 18, 4, 0.55); }
+/* header: the streak link */
+.header__streak { display: inline-flex; align-items: center; gap: 0.3rem; }
+.header__count { display: inline-grid; place-items: center; min-width: 1.5rem; height: 1.5rem; padding: 0 0.4rem; border-radius: 99px; background: linear-gradient(135deg, #ffb020, #f97316); color: #1b1300; font-size: 0.8rem; font-weight: 800; }
+
+/* progress page: a warm, softly patterned backdrop with drifting colour blobs */
+.pbg { position: relative; isolation: isolate; overflow: clip; padding-bottom: 2rem;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(47, 107, 255, 0.09) 1px, transparent 1.5px) 0 0 / 22px 22px,
+    linear-gradient(180deg, #fff8ec 0%, #f4f7ff 45%, #eefaf6 100%); }
+.pbg__blob { position: absolute; z-index: -1; border-radius: 50%; filter: blur(60px); opacity: 0.55; pointer-events: none; animation: pbg-drift 18s ease-in-out infinite alternate; }
+.pbg__blob--a { width: 28rem; height: 28rem; left: -8rem; top: 4rem; background: #ffd58a; }
+.pbg__blob--b { width: 24rem; height: 24rem; right: -6rem; top: 22rem; background: #a9c4ff; animation-delay: -6s; }
+.pbg__blob--c { width: 26rem; height: 26rem; left: 20%; bottom: -8rem; background: #a7f0d2; animation-delay: -12s; }
+@keyframes pbg-drift { to { transform: translate(3rem, -2rem) scale(1.08); } }
+@media (prefers-reduced-motion: reduce) { .pbg__blob { animation: none; } }
+.pbg .card { backdrop-filter: blur(2px); }
+
+/* hero art: the mountain trail */
+.climb-art { width: 100%; height: auto; overflow: visible; }
+.climb-art__sun { animation: ca-glow 4s ease-in-out infinite alternate; transform-origin: 160px 34px; }
+@keyframes ca-glow { to { transform: scale(1.12); } }
+.climb-art__trail { animation: ca-dash 2.5s linear infinite; }
+@keyframes ca-dash { to { stroke-dashoffset: -18; } }
+.climb-art__me { offset-path: path('M20 150 C 60 140, 52 120, 82 112 S 96 80, 112 44'); animation: ca-climb 6s ease-in-out infinite; }
+@keyframes ca-climb { 0% { offset-distance: 0%; } 70%, 100% { offset-distance: 92%; } }
+.climb-art__flag path { transform-origin: 112px 24px; animation: ca-wave 1.6s ease-in-out infinite alternate; }
+@keyframes ca-wave { to { transform: scaleX(0.82) skewY(4deg); } }
+.climb-art__spark { transform-box: fill-box; transform-origin: center; animation: ca-twinkle 2.4s ease-in-out infinite; }
+@keyframes ca-twinkle { 0%, 100% { opacity: 0.2; transform: scale(0.6); } 50% { opacity: 1; transform: scale(1.1); } }
+@media (prefers-reduced-motion: reduce) { .climb-art * { animation: none !important; } .climb-art__me { offset-distance: 55%; } }
+
+/* streak: progress ring to the next goal around the flame */
+.streak__ring { position: relative; display: grid; place-items: center; width: 4.6rem; height: 4.6rem; flex: none; }
+.streak__ring svg { position: absolute; inset: 0; transform: rotate(-90deg); }
+.streak__ring circle { fill: none; stroke-width: 6; stroke-linecap: round; }
+.streak__ringbg { stroke: #ffe7bd; }
+.streak__ringfg { stroke: #f97316; transition: stroke-dasharray 0.8s ease; }
+.streak.is-done .streak__ringbg { stroke: #cdeedd; } .streak.is-done .streak__ringfg { stroke: #16a34a; }
+.streak__ring .streak__flame { font-size: 2.2rem; }
+.streak__goal { margin: -0.4rem 0 0; font-size: 0.9rem; color: var(--muted); font-weight: 600; }
+
+/* readiness trail */
+.ready__trail { padding-top: 0.6rem; }
+.trail { display: block; width: 100%; height: auto; overflow: visible; }
+.trail__done { transition: stroke-dasharray 0.9s ease; }
+
+/* earned badges catch the light now and then */
+.badge.is-earned { position: relative; overflow: hidden; }
+.badge.is-earned::after { content: ''; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.75) 50%, transparent 65%) no-repeat; background-size: 250% 100%; animation: badge-shine 5s ease-in-out infinite; pointer-events: none; }
+@keyframes badge-shine { 0%, 60% { background-position: 150% 0; } 100% { background-position: -60% 0; } }
+@media (prefers-reduced-motion: reduce) { .badge.is-earned::after { animation: none; display: none; } }

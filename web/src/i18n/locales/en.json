@@ -47,7 +47,9 @@
     "courses": "Courses",
     "jobs": "Jobs",
     "plans": "My plans",
-    "founder": "Founder"
+    "founder": "Founder",
+    "streak": "My streak",
+    "streakN": "My streak: {n} days in a row"
   },
   "footer": {
     "tagline": "Your personal course roadmap, based on the jobs in your city.",
@@ -1103,6 +1105,7 @@
       "streakBody": "Come back tomorrow to keep it going.",
       "badge": "New badge: {name}",
       "badges": "{n} new badges!"
-    }
+    },
+    "nextGoal": "Next goal: {m} days in a row ({n} to go)"
   }
 }

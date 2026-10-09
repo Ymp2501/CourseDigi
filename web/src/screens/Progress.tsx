@@ -16,7 +16,7 @@ import { CourseChips, CourseMore } from '../components/CourseMeta';
 import { Skeleton } from '../components/Skeleton';
 import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
 import { ArrowRight } from '../components/Icons';
-import { BADGE_ICON, BadgeGrid, CelebrationPop, ReadyMeters, ReminderCard, StreakCard, type Celebration } from '../components/Gamify';
+import { BADGE_ICON, BadgeGrid, ClimbArt, CelebrationPop, ReadyMeters, ReminderCard, StreakCard, type Celebration } from '../components/Gamify';
 import { emptyLog, qualifyingBadges, readiness, streakInfo } from '../lib/streak';
 
 const STATUSES: CourseStatus[] = ['not_started', 'in_progress', 'finished', 'stopped'];
@@ -117,7 +117,11 @@ function ProgressView() {
 
   return (
     <>
-    <PageHero narrow eyebrow={t('progress.eyebrow')} title={t('progress.title')} lead={t('progress.summary', { done: finished, total: unique.size })} />
+    <PageHero narrow eyebrow={t('progress.eyebrow')} title={t('progress.title')} lead={t('progress.summary', { done: finished, total: unique.size })} art={<ClimbArt />} />
+    <div className="pbg">
+    <span className="pbg__blob pbg__blob--a" aria-hidden="true" />
+    <span className="pbg__blob pbg__blob--b" aria-hidden="true" />
+    <span className="pbg__blob pbg__blob--c" aria-hidden="true" />
     <section className="shell narrow page">
       <div className="progress__bar" aria-hidden="true">
         <span style={{ width: `${unique.size ? (finished / unique.size) * 100 : 0}%` }} />
@@ -176,6 +180,7 @@ function ProgressView() {
         <PillLink to="/outcome" variant="light">{t('progress.outcomeCta')}</PillLink>
       </div>
     </section>
+    </div>
     {celebs[0] && <CelebrationPop key={celebs.length + celebs[0].title} c={celebs[0]} onClose={closeCeleb} />}
     </>
   );
