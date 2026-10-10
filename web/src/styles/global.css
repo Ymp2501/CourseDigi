@@ -1491,8 +1491,8 @@ html[data-hero] .banners { background: transparent; }
 /* ---- 3D phone (laptops; components/Phone3D.tsx + lib/phone3d.ts) — the aurora shows while the scene loads ---- */
 .p3d {
   position: relative; height: 40rem; overflow: hidden; border-radius: var(--r-card); box-shadow: var(--shadow);
-  background: radial-gradient(40% 50% at 30% 30%, #a6c1ff, transparent 70%), radial-gradient(35% 45% at 70% 70%, #a3ecf3, transparent 70%),
-    radial-gradient(30% 40% at 82% 22%, #ffd08a, transparent 70%), #f4f7ff;
+  background: radial-gradient(40% 50% at 30% 30%, #2a2f86, transparent 70%), radial-gradient(35% 45% at 70% 70%, #0d4a6a, transparent 70%),
+    radial-gradient(22% 30% at 82% 22%, rgba(242, 158, 46, 0.45), transparent 70%), linear-gradient(#05081a, #0e0f2e);
 }
 .p3d canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 0.6s ease; }
 .p3d.is-ready canvas { opacity: var(--fade, 1); transition: none; }
@@ -1705,3 +1705,4 @@ html[data-hero] .banners { background: transparent; }
 .badge.is-earned::after { content: ''; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.75) 50%, transparent 65%) no-repeat; background-size: 250% 100%; animation: badge-shine 5s ease-in-out infinite; pointer-events: none; }
 @keyframes badge-shine { 0%, 60% { background-position: 150% 0; } 100% { background-position: -60% 0; } }
 @media (prefers-reduced-motion: reduce) { .badge.is-earned::after { animation: none; display: none; } }
+.show__title { text-align: center; margin-inline: auto; }

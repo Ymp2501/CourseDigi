@@ -48,7 +48,7 @@ export function Header() {
             </Link>
           ))}
           <Link to="/progress" className="header__link header__streak" aria-current={path === '/progress' ? 'page' : undefined} aria-label={streak ? t('nav.streakN', { n: streak }) : undefined}>
-            <span aria-hidden="true">🔥</span> {t('nav.streak')}
+            {t('nav.streak')}
             {!!streak && <span className="header__count" aria-hidden="true">{streak}</span>}
           </Link>
         </nav>

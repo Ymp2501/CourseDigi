@@ -111,7 +111,12 @@ export default function Landing() {
         </div>
       </section>
 
-      {wide ? <section className="section"><Phone3D /></section> : <CityScene />}
+      <section className="section show" aria-labelledby="show-title">
+        <div className="shell" data-rv="words">
+          <h2 id="show-title" className="sec-title show__title"><WordReveal text={t('landing.showTitle')} /></h2>
+        </div>
+        {wide ? <Phone3D /> : <CityScene />}
+      </section>
 
       <div className="zone">
       <section className="shell section" aria-labelledby="how">

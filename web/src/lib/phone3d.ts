@@ -164,12 +164,13 @@ export function createPhone(host: HTMLElement, texts: PhoneTexts, opts: PhoneOpt
       vec3 blob(vec3 col, vec2 p, vec3 c, float r, float k){ vec2 d = (vUv - p) * vec2(1.9, 1.0); return mix(col, c, k * exp(-dot(d,d) / (r*r))); }
       void main(){
         float t = uT * 0.12;
-        vec3 col = mix(vec3(0.957,0.969,1.0), vec3(0.992,0.965,0.925), vUv.y * 0.3 + 0.2);
-        col = blob(col, vec2(0.30 + 0.10*sin(t*1.3), 0.70 + 0.08*cos(t*1.1)), vec3(0.40,0.58,1.00), 0.26, 0.85);
-        col = blob(col, vec2(0.68 + 0.09*cos(t*0.9), 0.32 + 0.10*sin(t*1.4)), vec3(0.30,0.86,0.94), 0.24, 0.75);
-        col = blob(col, vec2(0.80 + 0.07*sin(t*1.7), 0.78 + 0.06*cos(t*0.8)), vec3(1.00,0.76,0.36), 0.20, 0.85);
-        col = blob(col, vec2(0.16 + 0.06*cos(t*1.2), 0.24 + 0.07*sin(t*1.6)), vec3(0.97,0.60,0.70), 0.20, 0.7);
-        col = blob(col, vec2(0.50 + 0.12*sin(t*0.7), 0.52 + 0.05*cos(t*1.9)), vec3(0.66,0.56,1.00), 0.22, 0.45);
+        // deep midnight: navy rising to indigo, with soft glows of indigo, blue, marigold, cyan and plum
+        vec3 col = mix(vec3(0.020,0.031,0.090), vec3(0.055,0.059,0.180), vUv.y);
+        col = blob(col, vec2(0.30 + 0.10*sin(t*1.3), 0.70 + 0.08*cos(t*1.1)), vec3(0.20,0.24,0.72), 0.30, 0.75);
+        col = blob(col, vec2(0.68 + 0.09*cos(t*0.9), 0.32 + 0.10*sin(t*1.4)), vec3(0.06,0.42,0.62), 0.26, 0.55);
+        col = blob(col, vec2(0.82 + 0.07*sin(t*1.7), 0.80 + 0.06*cos(t*0.8)), vec3(0.95,0.62,0.18), 0.16, 0.45);
+        col = blob(col, vec2(0.14 + 0.06*cos(t*1.2), 0.22 + 0.07*sin(t*1.6)), vec3(0.42,0.18,0.55), 0.22, 0.55);
+        col = blob(col, vec2(0.50 + 0.12*sin(t*0.7), 0.50 + 0.05*cos(t*1.9)), vec3(0.16,0.20,0.55), 0.28, 0.4);
         // a little grain so the gradient never bands
         float n = fract(sin(dot(gl_FragCoord.xy, vec2(12.9898,78.233))) * 43758.5453);
         gl_FragColor = vec4(col + (n - 0.5) / 255.0 * 2.0, 1.0);
@@ -181,10 +182,31 @@ export function createPhone(host: HTMLElement, texts: PhoneTexts, opts: PhoneOpt
   aurora.renderOrder = -1;
   scene.add(aurora);
 
+  // ---- stars twinkling over the midnight backdrop ----
+  const STARS = 160;
+  const starPos = new Float32Array(STARS * 3), starPh = new Float32Array(STARS);
+  for (let i = 0; i < STARS; i++) {
+    const r = (n: number) => { const x = Math.sin(i * 12.9898 + n * 78.233) * 43758.5453; return x - Math.floor(x); };
+    starPos.set([(r(1) - 0.5) * 110, (r(2) - 0.5) * 58, -28 + r(3) * 2], i * 3);
+    starPh[i] = r(4) * Math.PI * 2;
+  }
+  const starGeo = keep(new THREE.BufferGeometry());
+  starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
+  starGeo.setAttribute('aPh', new THREE.BufferAttribute(starPh, 1));
+  const starMat = keep(new THREE.ShaderMaterial({
+    uniforms: { uT: { value: 0 }, uPx: { value: renderer.getPixelRatio() } },
+    vertexShader: 'attribute float aPh; uniform float uT; uniform float uPx; varying float vA; void main(){ vA = 0.35 + 0.65 * (0.5 + 0.5 * sin(uT * 1.6 + aPh)); gl_PointSize = (1.4 + 1.6 * fract(aPh * 3.7)) * uPx; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: 'varying float vA; void main(){ float d = length(gl_PointCoord - 0.5); if (d > 0.5) discard; gl_FragColor = vec4(vec3(1.0, 0.97, 0.9), vA * (1.0 - d * 2.0)); }',
+    transparent: true, depthWrite: false,
+  }));
+  const stars = new THREE.Points(starGeo, starMat);
+  stars.renderOrder = -1;
+  scene.add(stars);
+
   // ---- frosted glass shapes drifting at different depths ----
   const glassMat = keep(new THREE.MeshPhysicalMaterial({
     color: '#ffffff', metalness: 0, roughness: 0.3, transmission: 1, thickness: 2.2, ior: 1.45,
-    attenuationColor: new THREE.Color('#d6e4ff'), attenuationDistance: 8, clearcoat: 1, clearcoatRoughness: 0.15,
+    attenuationColor: new THREE.Color('#b9c8ff'), attenuationDistance: 10, clearcoat: 1, clearcoatRoughness: 0.15,
     iridescence: 0.35, iridescenceIOR: 1.3, envMapIntensity: 1.1,
   }));
   const shapes = [
@@ -594,6 +616,8 @@ export function createPhone(host: HTMLElement, texts: PhoneTexts, opts: PhoneOpt
     world.rotation.set(pointer.sy * 0.18, pointer.sx * 0.32, 0);
     world.position.y = Math.sin(t * 1.1) * 0.12;
     auroraMat.uniforms.uT.value = t + 40;
+    starMat.uniforms.uT.value = t;
+    stars.position.set(-pointer.sx * 3.4, pointer.sy * 2.2, 0);
     aurora.position.set(-pointer.sx * 3, pointer.sy * 2, -30);
     shapes.forEach((s, i) => {
       s.m.position.set(s.base.x - pointer.sx * (2 + i * 0.3), s.base.y + Math.sin(t * 0.6 + s.ph) * 0.7 + pointer.sy * 1.2, s.base.z);
