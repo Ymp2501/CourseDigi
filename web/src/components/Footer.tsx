@@ -4,6 +4,7 @@ import { useSession } from '../store/session';
 import { PillLink } from './PillButton';
 import { WordReveal } from './Motion';
 import { Aurora } from './Aurora';
+import { cloudEnabled } from '../lib/cloud';
 
 /** Landing: the midnight footer with the word-reveal call to action, link columns and the giant watermark.
  *  Every other page: a slim row of links (the page's own button is its one call to action). */
@@ -23,7 +24,7 @@ export function Footer({ full }: { full?: boolean }) {
             <li><Link to="/privacy">{t('menu.privacy')}</Link></li>
             <li><Link to="/founder">{t('footer.founder')}</Link></li>
           </ul>
-          <p className="footer__small">{t('footer.note')}</p>
+          <p className="footer__small">{t(cloudEnabled ? 'footer.noteAcct' : 'footer.note')}</p>
         </div>
       </footer>
     );
@@ -65,7 +66,7 @@ export function Footer({ full }: { full?: boolean }) {
               <li><Link to="/privacy">{t('menu.privacy')}</Link></li>
             </ul>
           </div>
-          <p className="footer__small">{t('footer.note')}</p>
+          <p className="footer__small">{t(cloudEnabled ? 'footer.noteAcct' : 'footer.note')}</p>
         </div>
       </div>
       <p className="footer__mark" aria-hidden="true" data-px="">CourseDigi</p>

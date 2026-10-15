@@ -81,7 +81,7 @@ export const getSkillRoadmap = call('getSkillRoadmap');
 
 // ---------- the learner's data, on this device ----------
 // Synchronous: used by the session store on start-up (no loading flash on the landing page).
-export { loadActive, canSaveLocally, createProfile, startGuest, getMyData, eraseAll, PROFILE_KEY } from './local-store';
+export { loadActive, canSaveLocally, createProfile, startGuest, getMyData, eraseAll, onAdultSaved, replaceAdultDoc, PROFILE_KEY } from './local-store';
 export type { Active, NewPlan } from './local-store';
 export { currentJobPlan, latestPlan } from './plan-utils';
 

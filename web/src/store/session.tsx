@@ -43,6 +43,8 @@ interface SessionValue {
   openPlan(planId: string): void;
   /** Deletes everything on this device and goes back to "no profile". */
   eraseAll(): void;
+  /** Re-reads the profile from this device's storage (after an online account replaced it). */
+  reload(): void;
 }
 
 const SessionContext = createContext<SessionValue | null>(null);
@@ -107,6 +109,8 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     setState((s) => ({ status: 'none', profile: null, storageBlocked: s.storageBlocked }));
   }, []);
 
+  const reload = useCallback(() => setState(initial()), []);
+
   const jobPlan = useMemo(() => api.currentJobPlan(state.profile), [state.profile]);
   const value = useMemo<SessionValue>(
     () => ({
@@ -132,8 +136,9 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       deletePlan,
       openPlan,
       eraseAll,
+      reload,
     }),
-    [state, jobPlan, pendingYear, intent, createAccount, startGuest, saveAnswers, selectRole, createPlan, saveSkillAnswers, renamePlan, deletePlan, openPlan, eraseAll],
+    [state, jobPlan, pendingYear, intent, createAccount, startGuest, saveAnswers, selectRole, createPlan, saveSkillAnswers, renamePlan, deletePlan, openPlan, eraseAll, reload],
   );
 
   return <SessionContext.Provider value={value}>{children}</SessionContext.Provider>;

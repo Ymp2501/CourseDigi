@@ -13,6 +13,7 @@ import { Pill, PillLink } from '../components/PillButton';
 import { FieldError } from '../components/Form';
 import { AnswerSummary } from '../components/AnswerSummary';
 import { ErrorState, errorMessageKey } from '../components/StateView';
+import { useAccount } from '../store/account';
 
 export default function SettingsScreen() {
   return (
@@ -37,6 +38,7 @@ function downloadJson(data: LocalData) {
 
 function SettingsView() {
   const { t, pick, num, date } = useI18n();
+  const account = useAccount();
   const session = useSession();
   const { notify } = useFlash();
   const [confirming, setConfirming] = useState(false);
@@ -95,7 +97,7 @@ function SettingsView() {
 
   return (
     <>
-    <PageHero narrow eyebrow={t('settings.eyebrow')} title={t('settings.title')} lead={t('settings.lead')} />
+    <PageHero narrow eyebrow={t('settings.eyebrow')} title={t('settings.title')} lead={t(account.user ? 'settings.leadAcct' : 'settings.lead')} />
     <section className="shell narrow page">
 
       <section className="card card--soft" aria-labelledby="s-details">

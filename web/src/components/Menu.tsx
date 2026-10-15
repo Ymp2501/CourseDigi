@@ -3,6 +3,7 @@
 import { useEffect, useRef } from 'react';
 import { useI18n } from '../i18n';
 import { useSession } from '../store/session';
+import { useAccount } from '../store/account';
 import { ArrowUpRight, X } from './Icons';
 import { LangSwitch } from './LangSwitch';
 import { Aurora } from './Aurora';
@@ -44,12 +45,15 @@ export function Menu({ onClose }: { onClose(): void }) {
   // No sign-in, so no log out. Adults: their pages. Guests: plans + start over. Nobody: get started.
   // Everyone also gets the browse pages (learn a skill, courses by field, recent jobs).
   const browse: Array<[string, string]> = [['/skills', 'menu.skills'], ['/fields', 'menu.courses'], ['/jobs', 'menu.jobs']];
+  const account = useAccount();
+  const accountLink: Array<[string, string]> = account.enabled ? [['/account', account.user ? 'menu.account' : 'menu.signIn']] : [];
   const links: Array<[string, string]> =
     session.status === 'adult'
       ? [['/plans', 'menu.plans'], ['/progress', 'menu.progress'], ...browse, ['/settings', 'menu.settings'], ['/privacy', 'menu.privacy'], ['/founder', 'footer.founder']]
       : session.status === 'guest'
         ? [['/plans', 'menu.plans'], ...browse, ['/start-over', 'startOver.cta'], ['/privacy', 'menu.privacy'], ['/founder', 'footer.founder']]
         : [['/', 'menu.home'], ['/start', 'menu.getStarted'], ...browse, ['/privacy', 'menu.privacy'], ['/founder', 'footer.founder']];
+  links.splice(1, 0, ...accountLink);
 
   return (
     <div id="site-menu" className="menu dark" role="dialog" aria-modal="true" aria-labelledby="menu-title" ref={ref}>

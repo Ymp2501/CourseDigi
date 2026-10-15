@@ -9,6 +9,7 @@ import { Pill, PillLink } from '../components/PillButton';
 
 import { ChoiceGroup, FieldError, TextField } from '../components/Form';
 import { StateView, errorMessageKey } from '../components/StateView';
+import { useAccount } from '../store/account';
 
 export default function OutcomeScreen() {
   return (
@@ -22,6 +23,7 @@ type YesNo = 'yes' | 'no';
 
 function OutcomeView() {
   const { t, pick } = useI18n();
+  const account = useAccount();
   const { query } = useLocation();
   const roles = useAsync(() => api.listRoles(), []);
   const [interview, setInterview] = useState<YesNo | undefined>(query.get('from') === 'job' ? 'yes' : undefined);
@@ -86,7 +88,7 @@ function OutcomeView() {
 
   return (
     <>
-    <PageHero narrow eyebrow={t('outcome.eyebrow')} title={t('outcome.title')} lead={t('outcome.lead')} />
+    <PageHero narrow eyebrow={t('outcome.eyebrow')} title={t('outcome.title')} lead={t(account.user ? 'outcome.leadAcct' : 'outcome.lead')} />
     <section className="shell narrow page">
       <form noValidate onSubmit={submit} className="stack panel">
         <ChoiceGroup legend={<span className="h3">{t('outcome.interview')}</span>} type="radio" name="interview" className="choices--segmented" value={interview} onChange={(v) => setInterview(v as YesNo)} options={yesNo} error={errors.interview} />

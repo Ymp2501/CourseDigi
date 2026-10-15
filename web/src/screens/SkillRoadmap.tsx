@@ -17,11 +17,13 @@ import { ArrowRight, Check } from '../components/Icons';
 import { ErrorState, StateView } from '../components/StateView';
 import { Skeleton } from '../components/Skeleton';
 import { Road, Tabs, totalCostText } from '../components/RoadParts';
+import { useAccount } from '../store/account';
 
 const NO_PROGRESS: ProgressData = { courses: [] };
 
 export default function SkillRoadmapView({ plan }: { plan: SkillPlan }) {
   const { t, pick, num } = useI18n();
+  const account = useAccount();
   const session = useSession();
   const { isGuest } = session;
   const wide = useMedia('(min-width: 48rem)');
@@ -83,7 +85,7 @@ export default function SkillRoadmapView({ plan }: { plan: SkillPlan }) {
           <p>{t('roadmap.guestTrack')}</p>
         ) : (
           <>
-            <p><strong>{t('roadmap.trackTitle')}</strong> {t('skillPath.trackBody')}</p>
+            <p><strong>{t('roadmap.trackTitle')}</strong> {t(account.user ? 'skillPath.trackBodyAcct' : 'skillPath.trackBody')}</p>
             <PillLink to="/progress" arrow>{t('roadmap.trackCta')}</PillLink>
           </>
         )}

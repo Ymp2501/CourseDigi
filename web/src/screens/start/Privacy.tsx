@@ -9,6 +9,7 @@ import { Pill, PillLink } from '../../components/PillButton';
 import { BackButton, Eyebrow } from '../../components/Bits';
 import { FieldError } from '../../components/Form';
 import { StateView, errorMessageKey } from '../../components/StateView';
+import { cloudEnabled } from '../../lib/cloud';
 
 /**
  * Plain-language notice for the device-only account model. During "Get started" it ends with ONE
@@ -75,14 +76,20 @@ export default function Privacy() {
         </>
       )}
       <PageTitle>{t('privacy.title')}</PageTitle>
-      <p className="lead">{t(creating ? (minor ? 'privacy.leadMinor' : 'privacy.lead') : 'privacy.leadReadOnly')}</p>
+      <p className="lead">{t(creating ? (minor ? 'privacy.leadMinor' : 'privacy.lead') : 'privacy.leadReadOnly') + (cloudEnabled && creating ? ` ${t('privacy.leadAcct')}` : '')}</p>
       <div className="cards">
         {sections.map((s) => (
           <section key={s} className="card card--soft">
             <h2 className="h3">{t(`privacy.${s}.title`)}</h2>
-            <p>{t(`privacy.${s}.body`)}</p>
+            <p>{t(cloudEnabled && s === 'where' ? 'privacy.where.bodyAcct' : `privacy.${s}.body`)}</p>
           </section>
         ))}
+        {cloudEnabled && (
+          <section className="card card--soft">
+            <h2 className="h3">{t('privacy.accountTitle')}</h2>
+            <p>{t('privacy.accountBody')}</p>
+          </section>
+        )}
       </div>
       {creating ? (
         <div className="stack">

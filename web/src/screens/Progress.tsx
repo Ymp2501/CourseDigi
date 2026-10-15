@@ -18,6 +18,7 @@ import { ErrorState, StateView, errorMessageKey } from '../components/StateView'
 import { ArrowRight } from '../components/Icons';
 import { BADGE_ICON, BadgeGrid, ClimbArt, CelebrationPop, ReadyMeters, ReminderCard, StreakCard, type Celebration } from '../components/Gamify';
 import { emptyLog, qualifyingBadges, readiness, streakInfo } from '../lib/streak';
+import { useAccount } from '../store/account';
 
 const STATUSES: CourseStatus[] = ['not_started', 'in_progress', 'finished', 'stopped'];
 const STOP_REASONS: StopReason[] = ['too_hard', 'no_time', 'no_device', 'lost_interest', 'got_job'];
@@ -42,6 +43,7 @@ function ProgressView() {
   const [studyBusy, setStudyBusy] = useState(false);
   const [studyErr, setStudyErr] = useState<string>();
   const closeCeleb = useCallback(() => setCelebs((q) => q.slice(1)), []);
+  const account = useAccount();
 
   if (!session.plans.length)
     return (
@@ -134,6 +136,13 @@ function ProgressView() {
       </div>
       {studyErr && <div role="alert"><FieldError>{studyErr}</FieldError></div>}
       <BadgeGrid log={progress.study} />
+      {account.enabled && !account.user && (
+        <div className="card card--soft stack save-online">
+          <h2 className="h3">☁️ {t('account.cardTitle')}</h2>
+          <p>{t('account.cardBody')}</p>
+          <PillLink to="/account" arrow>{t('menu.signIn')}</PillLink>
+        </div>
+      )}
 
       {unique.size > 0 && finished === unique.size && (
         <div className="card card--accent stack">

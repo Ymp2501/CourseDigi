@@ -40,7 +40,9 @@
     "courses": "Courses by field",
     "jobs": "Recent job posts",
     "plans": "My plans",
-    "skills": "Learn a skill"
+    "skills": "Learn a skill",
+    "signIn": "Save progress online (sign in)",
+    "account": "My online account"
   },
   "nav": {
     "label": "Browse",
@@ -59,7 +61,8 @@
     "colStart": "Start",
     "colData": "Your data",
     "colExplore": "Explore",
-    "founder": "From the founder"
+    "founder": "From the founder",
+    "noteAcct": "Free and paid courses. No password: your answers stay on your phone unless you choose to save them online."
   },
   "offline": {
     "title": "You're offline.",
@@ -614,7 +617,8 @@
     "trackCta": "Start tracking progress",
     "guestTrack": "In guest mode progress isn't saved. You can still open and do every course.",
     "answersTitle": "Your answers",
-    "answersHelp": "Change any answer — your roadmap updates by itself."
+    "answersHelp": "Change any answer — your roadmap updates by itself.",
+    "trackBodyAcct": "Note your progress on each course. It is saved on this phone and in your online account."
   },
   "progress": {
     "eyebrow": "My progress",
@@ -692,7 +696,8 @@
       "title": "Thank you!",
       "body": "Your answer is saved on this phone. Keep going — you're on the right path.",
       "job": "Congratulations! Your answer is saved on this phone."
-    }
+    },
+    "leadAcct": "For your own record — it is saved on this phone and in your online account."
   },
   "notFound": {
     "title": "Page not found",
@@ -751,7 +756,8 @@
     },
     "where": {
       "title": "Where it is saved",
-      "body": "Only on this phone, in this browser. We (CourseDigi) do not keep a copy."
+      "body": "Only on this phone, in this browser. We (CourseDigi) do not keep a copy.",
+      "bodyAcct": "On this phone, in this browser. If you choose to make an online account (optional), a copy is also kept in your account so you can use it on another phone. Nobody else can see it."
     },
     "internetOn": {
       "title": "What is sent over the internet",
@@ -778,7 +784,10 @@
     "parentConsent": "My parent or guardian has read this and agrees to it.",
     "parentRequired": "Please ask your parent or guardian to read this and agree, then tick the box. Or continue as a guest below.",
     "agreeParent": "We agree — create my account",
-    "guestHint": "Can't ask a parent or guardian right now? Continue as a guest: you'll still see your roadmap, but nothing is saved and it disappears when you close this tab."
+    "guestHint": "Can't ask a parent or guardian right now? Continue as a guest: you'll still see your roadmap, but nothing is saved and it disappears when you close this tab.",
+    "accountTitle": "If you make an online account (optional)",
+    "accountBody": "We save your email, your answers, plans and course progress in your account (stored with Supabase, in Mumbai, India), so you can use them on any phone. Only you can see your data. You can sign out (it is removed from that phone) or delete the account and everything in it at any time from “My online account”. Under 18: only with a parent or guardian's agreement. If you tick the research box, we may email you after 1 and 3 months; nothing else, ever.",
+    "leadAcct": "Later, you can choose to also save it online with just your email."
   },
   "settings": {
     "eyebrow": "My data",
@@ -811,7 +820,8 @@
       "done": "All your data has been deleted from this phone."
     },
     "plans": "Saved plans",
-    "noJobPlan": "You haven't made a job plan yet."
+    "noJobPlan": "You haven't made a job plan yet.",
+    "leadAcct": "Everything CourseDigi saved about you is on this page. It is on this phone and in your online account; only you can see it."
   },
   "cost": {
     "total": "₹{amount} total",
@@ -964,7 +974,8 @@
       "basic": "Basic",
       "intermediate": "Intermediate",
       "advanced": "Advanced"
-    }
+    },
+    "trackBodyAcct": "Note your progress on each course. It is saved on this phone and in your online account, and counts in all your plans."
   },
   "plans": {
     "eyebrow": "My plans",
@@ -1108,5 +1119,52 @@
       "badges": "{n} new badges!"
     },
     "nextGoal": "Next goal: {m} days in a row ({n} to go)"
+  },
+  "account": {
+    "eyebrow": "Online account",
+    "title": "Save your progress online",
+    "titleIn": "Your online account",
+    "offTitle": "Online accounts are coming soon",
+    "offBody": "For now, your plans and progress are saved on this phone only.",
+    "lead": "Sign in with just your email. No password.",
+    "w1": "Keep your roadmap, progress and streak if you change or lose your phone.",
+    "w2": "Use CourseDigi on more than one phone or computer.",
+    "w3": "Your data stays private: only you can see it.",
+    "emailLabel": "Your email",
+    "emailHint": "We'll send a 6-digit code to this email. We never show it to anyone or send you ads.",
+    "consent": "I agree to CourseDigi saving my email, plans and progress in my online account (see “How we look after your data”).",
+    "consentParent": "I am under 18, and my parent or guardian agrees to CourseDigi saving my email, plans and progress in an online account.",
+    "needConsent": "Please tick the box to agree first.",
+    "needParent": "Please ask your parent or guardian, then tick the box.",
+    "research": "Help improve CourseDigi: you may email me after 1 and 3 months to ask how my job search went.",
+    "researchHint": "Optional. Your answers are linked to your roadmap only to learn what works; you can turn this off any time.",
+    "sendCode": "Send me a code",
+    "noPassword": "New here? This also creates your account.",
+    "codeSent": "We sent a 6-digit code to {email}. It can take a minute. Check your spam folder too.",
+    "codeLabel": "6-digit code",
+    "codeHint": "Type the code from the email.",
+    "verify": "Sign in",
+    "resend": "Send the code again",
+    "resendIn": "Send again in {n}s",
+    "otherEmail": "Use a different email",
+    "synced": "Saved online · last saved {date}",
+    "syncing": "Saving…",
+    "syncReady": "Signed in. Your progress will be saved online.",
+    "syncFailed": "Couldn't save online just now. We'll try again on your next change.",
+    "noProfileYet": "Your account is ready. Answer a few questions to make your first roadmap.",
+    "signOut": "Sign out",
+    "outConfirm": "Signing out removes your plans and progress from this phone. They stay safe in your online account; sign in again to get them back.",
+    "delete": "Delete my account",
+    "deleteConfirm": "This permanently deletes your online account and everything saved in it. Your data on this phone stays until you delete it in “My data”.",
+    "deleteYes": "Yes, delete my account",
+    "cardTitle": "Don't lose your streak",
+    "cardBody": "Right now your progress is only on this phone. Sign in with your email to keep it safe, even on a new phone.",
+    "err": {
+      "bad_email": "Please check the email address.",
+      "bad_code": "That code didn't work. Check it, or send a new one.",
+      "too_many": "Too many tries. Please wait a minute and try again.",
+      "offline": "You're offline. Connect to the internet and try again.",
+      "server": "Something went wrong on our side. Please try again."
+    }
   }
 }

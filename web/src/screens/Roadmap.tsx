@@ -24,6 +24,7 @@ import { ErrorState, StateView, errorMessageKey } from '../components/StateView'
 import { Skeleton } from '../components/Skeleton';
 import { FieldError } from '../components/Form';
 import { Road, Tabs, totalCostText } from '../components/RoadParts';
+import { useAccount } from '../store/account';
 
 const SkillRoadmap = lazyRetry(() => import('./SkillRoadmap'));
 const NO_PROGRESS: ProgressData = { courses: [] };
@@ -67,6 +68,7 @@ function PlanSwitch({ planId }: { planId?: string }) {
 
 function RoadmapView({ plan }: { plan: JobPlan }) {
   const { t, pick, num } = useI18n();
+  const account = useAccount();
   const session = useSession();
   const { isGuest } = session;
   const { answers } = plan;
@@ -164,7 +166,7 @@ function RoadmapView({ plan }: { plan: JobPlan }) {
           </>
         ) : (
           <>
-            <p><strong>{t('roadmap.trackTitle')}</strong> {t('roadmap.trackBody')}</p>
+            <p><strong>{t('roadmap.trackTitle')}</strong> {t(account.user ? 'roadmap.trackBodyAcct' : 'roadmap.trackBody')}</p>
             <PillLink to="/progress" arrow>{t('roadmap.trackCta')}</PillLink>
           </>
         )}

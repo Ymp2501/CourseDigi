@@ -125,8 +125,22 @@ function newProfile(yearOfBirth: number, isGuest: boolean): Profile {
   return { schemaVersion: SCHEMA_VERSION, isGuest, yearOfBirth, plans: [], createdAt: new Date().toISOString() };
 }
 
-function saveAdult(data: LocalData): void {
+// Listeners told after every successful save of the adult profile (online accounts sync it: lib/cloud.ts).
+const savedListeners = new Set<(d: LocalData) => void>();
+export function onAdultSaved(fn: (d: LocalData) => void): () => void {
+  savedListeners.add(fn);
+  return () => void savedListeners.delete(fn);
+}
+
+function saveAdult(data: LocalData, notify = true): void {
   writeRaw('local', PROFILE_KEY, JSON.stringify(data));
+  if (notify) savedListeners.forEach((fn) => quiet(() => fn(data)));
+}
+
+/** Replaces this device's profile with `data` (after merging with an online account). Throws ApiError('storage'). */
+export function replaceAdultDoc(data: LocalData): void {
+  clearGuest();
+  saveAdult({ ...data, profile: { ...data.profile, isGuest: false } }, false);
 }
 
 function saveGuest(data: LocalData): void {
