@@ -404,6 +404,31 @@ def has_certificate(c: CourseDef) -> bool:
     return c.credential is not None and not _NO_CERT.match(c.credential.en or "")
 
 
+# Why a paid course is clearly better than a free one (strongest first). See paid_edge().
+PAID_EDGES = ("recognition", "adds_certificate", "hindi", "paid_choice")
+
+
+def paid_edge(p: CourseDef, free: CourseDef, prefer_hi: bool, cfg: RecConfig) -> str | None:
+    """Why the paid course `p` should replace the free course `free` (same skills), or None.
+    A paid course never wins with a less recognised certificate, and never by dropping a certificate.
+      recognition       its certificate is better recognised (government > industry > university > completion)
+      adds_certificate  it gives a certificate and the free course gives none
+      hindi             it is taught in Hindi, the learner prefers Hindi and the free course is English-only
+      paid_choice       prefer_paid_within_budget: an equally recognised course with a certificate (owner decision)
+    Coverage and effort limits are the caller's job."""
+    if _recog(p) < _recog(free):
+        return "recognition"
+    if _recog(p) > _recog(free):
+        return None
+    if has_certificate(p) and not has_certificate(free):
+        return "adds_certificate"
+    if prefer_hi and "hi" in p.languages and "hi" not in free.languages and (has_certificate(p) or not has_certificate(free)):
+        return "hindi"
+    if cfg.prefer_paid_within_budget and has_certificate(p):
+        return "paid_choice"
+    return None
+
+
 def centre_rate(c: CourseDef, cfg: RecConfig) -> float | None:
     """Hours per week set by the centre's timetable for in-person / blended courses, else None."""
     mode = c.mode or "online"
@@ -539,24 +564,24 @@ def plan_path(
         paid = [c for c in cands if 0 < c.cost_inr <= budget_left]
         if not free and not paid:
             break
-        # A paid course may replace the best free course *for the same skills* only if its
-        # recognition is strictly better, it covers at least as much, and it is not far more work.
-        # With prefer_paid_within_budget, an equally recognised paid course that gives a certificate qualifies too.
+        # A paid course may replace the best free course *for the same skills* only when it is clearly better
+        # (paid_edge: better-recognised certificate, a certificate where the free one has none, Hindi for a
+        # Hindi learner, or — owner decision — an equally recognised certificate), it covers at least as much,
+        # and it is not far more work.
         upgrades: list[tuple[CourseDef, CourseDef, str]] = []
         for p in paid:
             rivals = [c for c in free if new(c) & new(p)]
             if rivals:
                 rival = min(rivals, key=key)
-                better = _recog(p) < _recog(rival)
-                chosen_paid = cfg.prefer_paid_within_budget and has_certificate(p) and _recog(p) <= _recog(rival)
+                edge = paid_edge(p, rival, prefer_hi, cfg)
                 if (
-                    (better or chosen_paid)
+                    edge is not None
                     and value(p) >= value(rival)
                     and effort(p) <= cfg.paid_upgrade_max_effort_ratio * effort(rival)
                 ):
-                    upgrades.append((p, rival, "recognition" if better else "paid_choice"))
+                    upgrades.append((p, rival, edge))
         if upgrades:
-            pick, rival, kind = min(upgrades, key=lambda pr: (pr[2] != "recognition", key(pr[0])))
+            pick, rival, kind = min(upgrades, key=lambda pr: (PAID_EDGES.index(pr[2]), key(pr[0])))
             why_kind[pick.id] = (kind, rival)
             free_alt[pick.id] = rival
             note(f"pick {pick.id} (paid Rs{pick.cost_inr}, {kind} over free {rival.id})")
@@ -711,6 +736,10 @@ def plan_path(
         kind, extra = why_kind.get(c.id, ("no_free", [s for s in c.skills if s in gap_set]))
         if kind == "recognition":
             why_paid[c.id] = T.why_paid_recognition(c.cost_inr, c.recognition, extra.title)
+        elif kind == "adds_certificate":
+            why_paid[c.id] = T.why_paid_adds_certificate(c.cost_inr, c.recognition, extra.title)
+        elif kind == "hindi":
+            why_paid[c.id] = T.why_paid_hindi(c.cost_inr, extra.title)
         elif kind == "paid_choice":
             why_paid[c.id] = T.why_paid_choice(c.cost_inr, c.recognition, extra.title)
         elif kind == "prerequisite":

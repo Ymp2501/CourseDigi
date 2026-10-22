@@ -3,13 +3,15 @@
 //  - the goal sets how deep the path goes: basics → basic; confident → + intermediate; certificate → + advanced
 //    (and prefers courses whose certificate is recognised);
 //  - "fairly confident" skips the basic level; "never tried" adds the skill's prerequisite course first;
-//  - each level picks one course: fits the budget (free first), the device, then the language;
+//  - each level picks one course: fits the budget (free first, paid only when clearly better: ./paid.ts), the
+//    device, then the language;
 //  - a level with nothing affordable is left out and goalReached becomes false.
 import { ApiError, type Bilingual, type Course, type SkillAnswers, type SkillCatalog, type SkillDepth, type SkillRoadmap, type SkillRoadmapStep } from '../types';
 import { COURSES, WEEKLY_HOURS, listRoleSummaries } from './engine';
 import fieldsData from './fixtures/fields.json';
 import data from './fixtures/skill-paths.json';
 import { budgetInr } from '../../lib/budget';
+import { bestUpgrade, whyPaid } from './paid';
 
 interface SkillDef {
   id: string;
@@ -96,9 +98,22 @@ export function buildSkillRoadmap(skillId: string, a: Required<SkillAnswers>): S
     (a.language !== 'any' && !c.languages.includes(a.language) ? 30 : 0) +
     (wantCert && last && !RECOGNISED.has(c.recognition) ? 60 : 0) +
     c.totalHours / 10;
-  const pick = (ids: string[], last: boolean): Course | undefined =>
-    ids.map((id) => BY_ID.get(id)).filter((c): c is Course => !!c && !used.has(c.id) && c.costInr <= budgetLeft)
-      .sort((x, y) => score(x, last) - score(y, last))[0];
+  // Free first; a paid course within the budget replaces the free pick only when it is clearly better (./paid.ts).
+  const upgraded = new Map<string, { why: Bilingual; free: Course }>();
+  const pick = (ids: string[], last: boolean): Course | undefined => {
+    const order = (c: Course) => score(c, last);
+    const open = ids.map((id) => BY_ID.get(id)).filter((c): c is Course => !!c && !used.has(c.id) && c.costInr <= budgetLeft)
+      .sort((x, y) => order(x) - order(y));
+    const onDevice = (c: Course) => !phoneOnly || c.device === 'phone';
+    const free = open.find((c) => c.costInr === 0 && onDevice(c));
+    if (!free) return open[0]; // no free course for this phone: the best of what is left (paid, or a computer course)
+    const fits = (c: Course) =>
+      onDevice(c) && (a.language === 'any' || c.languages.includes(a.language) || !free.languages.includes(a.language));
+    const up = bestUpgrade(open.filter((c) => c.costInr > 0 && fits(c)), free, a.language === 'hi', order);
+    if (!up) return free;
+    upgraded.set(up.p.id, { why: whyPaid(up.edge, up.p, free), free });
+    return up.p;
+  };
 
   const chosen: Array<{ course: Course; depth: SkillDepth }> = [];
   let reached = true;
@@ -128,9 +143,10 @@ export function buildSkillRoadmap(skillId: string, a: Required<SkillAnswers>): S
   }
 
   const steps: SkillRoadmapStep[] = chosen.map(({ course, depth }, i) => {
-    const alt = course.freeAlternativeId ? BY_ID.get(course.freeAlternativeId) : undefined;
+    const up = upgraded.get(course.id);
+    const alt = up?.free ?? (course.freeAlternativeId ? BY_ID.get(course.freeAlternativeId) : undefined);
     return {
-      course,
+      course: up && !course.whyPaid ? { ...course, whyPaid: up.why } : course,
       depth,
       weeks: Math.max(1, Math.ceil(course.totalHours / weeklyHours)),
       after: i > 0 ? [chosen[i - 1].course.title] : [],

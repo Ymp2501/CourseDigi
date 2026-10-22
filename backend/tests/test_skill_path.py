@@ -278,7 +278,8 @@ def test_certificate_goal_paid_within_budget_beats_free(sp_snap):
     assert r["totalCostInr"] == 3000 and r["goalReached"] is True
     step = r["steps"][0]
     assert step["freeAlternative"]["id"] == "ex_adv_nptel"
-    assert "fits your budget" in step["course"]["whyPaid"]["en"]
+    # 2026-10-22: a government certificate over a university one is a clear edge, and the reason says so
+    assert "trusted more" in step["course"]["whyPaid"]["en"]
 
 
 def test_certificate_goal_free_when_budget_too_small(sp_snap):
@@ -287,11 +288,16 @@ def test_certificate_goal_free_when_budget_too_small(sp_snap):
     assert r["totalCostInr"] == 0 and r["goalReached"] is True
 
 
-def test_certificate_goal_free_first_when_switched_off(sp_snap):
+def test_certificate_goal_better_certificate_wins_even_when_switched_off(sp_snap):
+    # 2026-10-22: with the owner's "paid by choice" rule off, a paid course still wins when it is clearly better —
+    # here a government certificate over the free university one ...
     cfg = RecConfig(prefer_paid_within_budget=False)
     r = skill_roadmap(sp_snap, "excel_basic", ans(level="confident", goal="certificate", device="own_computer", budget="more"), cfg)
-    assert ids(r) == ["ex_adv_nptel"]  # free university certificate beats the paid government one
-    assert r["totalCostInr"] == 0
+    assert ids(r) == ["ex_adv_paid_gov"]
+    assert "trusted more" in r["steps"][0]["course"]["whyPaid"]["en"]
+    # ... and with no budget the free one is used
+    r = skill_roadmap(sp_snap, "excel_basic", ans(level="confident", goal="certificate", device="own_computer", budget="0"), cfg)
+    assert ids(r) == ["ex_adv_nptel"] and r["totalCostInr"] == 0
 
 
 # ============================================================ prerequisites

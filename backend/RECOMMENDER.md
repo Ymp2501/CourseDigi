@@ -244,13 +244,20 @@ Share across several cities = Σ postings_with_skill / Σ postings_total over th
    already had wiring and safety was sent to a 300-hour, level-1, in-person "Assistant electrician" course just
    to pick up "workplace safety"; that course now costs 300 × 0.8 × 2 (below level) × 2 (in person) effort,
    and (with the implied-skills rules) workplace safety is not a gap for ITI graduates at all.
-   * **free first**: the best free course is taken, *unless* a paid course that fits the remaining budget has
-     **strictly better recognition** than the best free course covering the same skills, covers at least as
-     much value, and is at most `paid_upgrade_max_effort_ratio` (3×) the effort — then the paid course is
-     taken and that free course becomes its `freeAlternative`;
-     With `prefer_paid_within_budget` (on by default; owner decision 2026-10-01) a paid course with a
-     certificate and **equal or better** recognition also qualifies (`whyPaid`: "fits your budget … the free
-     option is …"); a ₹0 budget still only ever gets free courses;
+   * **free first**: the best free course is taken, *unless* a paid course that fits the remaining budget is
+     **clearly better** than the best free course covering the same skills (`engine.paid_edge`, owner decision
+     2026-10-22), covers at least as much value, and is at most `paid_upgrade_max_effort_ratio` (3×) the
+     effort — then the paid course is taken and that free course becomes its `freeAlternative`. Clearly better,
+     strongest first (the strongest reason wins when several paid courses qualify; each has its own `whyPaid`):
+     1. `recognition` — its certificate is better recognised (government > industry > university > completion);
+     2. `adds_certificate` — it gives a certificate and the free course gives none;
+     3. `hindi` — it is taught in Hindi, the learner prefers Hindi (English low/medium; skill mode: language
+        "hi") and the free course is English-only — and it does not drop a certificate the free one has;
+     4. `paid_choice` — with `prefer_paid_within_budget` (on by default; owner decision 2026-10-01, kept on
+        2026-10-22) an equally recognised paid course with a certificate (`whyPaid`: "fits your budget … the
+        free option is …").
+     A paid course never wins with a less recognised certificate than the free one. A ₹0 budget still only
+     ever gets free courses; the web's offline mock (`web/src/api/mock/paid.ts`) follows the same rules;
    * a paid course is also taken when **no free course** within the constraints teaches what is left.
    * **long-course penalty**: a course longer than `long_course_share` (50 %) of the role's training budget
      (below) costs `long_course_factor` (3×) the effort when up to `max_swap_courses` (2) shorter courses
@@ -325,9 +332,9 @@ advanced; else intermediate.
    past the goal, one course at their level (note says so).
 2. **One course per depth** in the range, from recommendable courses teaching the skill at that depth that are
    `usable` (job-mode rule: phone → phone courses; long full-time centre courses need 10+ h/week). Free first; a
-   paid course when no free course fits that depth and it is within the budget left, or (with
-   `prefer_paid_within_budget`) when a paid course with a certificate, at least as well recognised as the free
-   pick and at most 3× its hours, fits the budget left (`whyPaid` like job mode; `freeAlternative` = the free rival or the curated `free_alternative_id` when usable). Then: language
+   paid course when no free course fits that depth and it is within the budget left, or when a paid course that
+   is clearly better than the free pick (`paid_edge`, as in job mode §5a) and at most 3× its hours fits the
+   budget left (`whyPaid` like job mode; `freeAlternative` = the free rival or the curated `free_alternative_id` when usable). Then: language
    (hi/any → Hindi when available, en → English), device fit (computer learners → computer courses), online
    before centre, fewer hours (floored at `min_effort_hours`), better recognition, fewer skills (focused courses).
    For `certificate`, the LAST depth is chosen among courses that carry a certificate (credential present and not

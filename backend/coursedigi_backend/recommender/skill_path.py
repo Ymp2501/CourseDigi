@@ -29,7 +29,8 @@ from typing import Any, Mapping
 from . import text as T
 from .config import RECOGNITION_RANK, RecConfig, budget_cap
 from .engine import (
-    MODE_RANK, Answers, RecommendationError, centre_rate, course_allowed, course_json, has_certificate, schedule_blocked, usable,
+    MODE_RANK, PAID_EDGES, Answers, RecommendationError, centre_rate, course_allowed, course_json, has_certificate, paid_edge,
+    schedule_blocked, usable,
 )
 from .snapshot import DEPTHS, Bi, CourseDef, Snapshot, skill_group
 
@@ -231,17 +232,22 @@ def skill_roadmap(snap: Snapshot, skill_id: str, answers: SkillAnswers | Mapping
             over = over or over2
             if pick is not None and pick.cost_inr > 0:
                 why = ("no_free", None)
-        if pick is not None and pick.cost_inr == 0 and cfg.prefer_paid_within_budget:
-            # The budget covers a paid course with a certificate, as well recognised and not far more work: take it.
-            paid = [
-                c for c in pool
-                if 0 < c.cost_inr <= budget_left and has_certificate(c) and _recog(c) <= _recog(pick)
+        if pick is not None and pick.cost_inr == 0:
+            # A paid course within budget that is clearly better than the free pick (engine.paid_edge) and not far
+            # more work replaces it; the free one is shown as the alternative.
+            free_pick = pick
+            upgrades = [
+                (edge, c) for c in pool
+                if 0 < c.cost_inr <= budget_left
                 and not side_topic(c, skill_id)  # paying for a course where this skill is only a side topic: no
-                and max(c.total_hours, cfg.min_effort_hours) <= cfg.paid_upgrade_max_effort_ratio * max(pick.total_hours, cfg.min_effort_hours)
+                and max(c.total_hours, cfg.min_effort_hours) <= cfg.paid_upgrade_max_effort_ratio * max(free_pick.total_hours, cfg.min_effort_hours)
+                and (edge := paid_edge(c, free_pick, a.language == "hi", cfg)) is not None
+                and not (last and want_cert and has_certificate(free_pick) and not has_certificate(c))
             ]
-            if paid:
-                rival, pick = pick, min(paid, key=lambda c: rank(c, cert_step=last and want_cert))
-                why = ("paid_choice", rival)
+            if upgrades:
+                edge, pick = min(upgrades, key=lambda ec: (PAID_EDGES.index(ec[0]), rank(ec[1], cert_step=last and want_cert)))
+                rival = free_pick
+                why = (edge, rival)
         if pick is None and a.device == "phone":
             # like the job roadmap: rather than an empty step, offer a computer course (CSC centre / cyber café)
             computer_pool = [c for c in at_depth if usable(c, ea_computer, cfg)]
@@ -330,6 +336,12 @@ def skill_roadmap(snap: Snapshot, skill_id: str, answers: SkillAnswers | Mapping
                 why_paid = c.why_paid
             elif kind == "paid_choice" and pk.free_rival is not None:
                 why_paid = T.why_paid_choice(c.cost_inr, c.recognition, pk.free_rival.title)
+            elif kind == "recognition" and pk.free_rival is not None:
+                why_paid = T.why_paid_recognition(c.cost_inr, c.recognition, pk.free_rival.title)
+            elif kind == "adds_certificate" and pk.free_rival is not None:
+                why_paid = T.why_paid_adds_certificate(c.cost_inr, c.recognition, pk.free_rival.title)
+            elif kind == "hindi" and pk.free_rival is not None:
+                why_paid = T.why_paid_hindi(c.cost_inr, pk.free_rival.title)
             elif kind == "certificate" and pk.free_rival is not None:
                 why_paid = T.why_paid_recognition(c.cost_inr, c.recognition, pk.free_rival.title)
             elif kind == "certificate":

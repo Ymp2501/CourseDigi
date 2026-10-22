@@ -688,7 +688,7 @@ def test_paid_course_with_certificate_preferred_when_budget_allows(snap):
     from coursedigi_backend.recommender.snapshot import Bi
 
     cert = Bi("Certificate", "सर्टिफ़िकेट")
-    free = _course("zz_free", ["computer_basics"], 10, recognition="industry")
+    free = _course("zz_free", ["computer_basics"], 10, recognition="industry", credential=cert)
     paid = _course("zz_paid", ["computer_basics"], 20, cost=2000, recognition="industry", credential=cert)
     s2 = _with(snap, free, paid, drop_skill="computer_basics")
     gap = ["computer_basics"]
@@ -704,6 +704,50 @@ def test_paid_course_with_certificate_preferred_when_budget_allows(snap):
     # a paid course without a certificate never replaces a free one
     plain = _with(snap, free, _course("zz_paid", ["computer_basics"], 20, cost=2000, recognition="industry"), drop_skill="computer_basics")
     assert [c.id for c in plan_path(plain, gap, set(), Answers.from_web(base_answers(budget="5000")), CFG).courses] == ["zz_free"]
+
+
+def test_paid_wins_only_when_clearly_better(snap):
+    """2026-10-22: a paid course within budget replaces a free one for a better-recognised certificate, for a
+    certificate where the free course gives none, or for Hindi when the learner prefers Hindi; never with a less
+    recognised certificate."""
+    from coursedigi_backend.recommender.snapshot import Bi
+
+    cert = Bi("Certificate", "सर्टिफ़िकेट")
+    gap = ["computer_basics"]
+    off = RecConfig(prefer_paid_within_budget=False)  # isolate the "clearly better" rules from the owner's paid choice
+
+    def path(free, paid, cfg=off, **ans):
+        s2 = _with(snap, free, paid, drop_skill="computer_basics")
+        return plan_path(s2, gap, set(), Answers.from_web(base_answers(budget="5000", **ans)), cfg)
+
+    # better recognition
+    out = path(_course("zz_free", gap, 10, credential=cert), _course("zz_paid", gap, 20, cost=900, recognition="government", credential=cert))
+    assert [c.id for c in out.courses] == ["zz_paid"] and "trusted more" in out.why_paid["zz_paid"].en
+    # a certificate where the free course has none
+    out = path(_course("zz_free", gap, 10), _course("zz_paid", gap, 20, cost=900, credential=cert))
+    assert [c.id for c in out.courses] == ["zz_paid"] and "gives none" in out.why_paid["zz_paid"].en
+    assert out.free_alt["zz_paid"].id == "zz_free"
+    # Hindi for a learner who prefers Hindi (english=medium), not for one who doesn't
+    from dataclasses import replace
+
+    en_free = replace(_course("zz_free", gap, 10, credential=cert), languages=("en",))
+    hi_paid = replace(_course("zz_paid", gap, 20, cost=900, credential=cert), languages=("hi",))
+    out = path(en_free, hi_paid, english="medium")
+    assert [c.id for c in out.courses] == ["zz_paid"] and "taught in Hindi" in out.why_paid["zz_paid"].en
+    assert [c.id for c in path(en_free, hi_paid, english="high").courses] == ["zz_free"]
+    # never a less recognised certificate, even in Hindi and even with the owner's paid choice on
+    gov_free = replace(_course("zz_free", gap, 10, recognition="government", credential=cert), languages=("en",))
+    worse = replace(_course("zz_paid", gap, 20, cost=900, recognition="industry", credential=cert), languages=("hi",))
+    assert [c.id for c in path(gov_free, worse, cfg=CFG, english="medium").courses] == ["zz_free"]
+    # not clearly better -> free (with the owner's paid choice off)
+    out = path(_course("zz_free", gap, 10, credential=cert), _course("zz_paid", gap, 20, cost=900, credential=cert))
+    assert [c.id for c in out.courses] == ["zz_free"]
+    # far more work -> free
+    out = path(_course("zz_free", gap, 10), _course("zz_paid", gap, 200, cost=900, credential=cert))
+    assert [c.id for c in out.courses] == ["zz_free"]
+    # over budget -> free
+    out = path(_course("zz_free", gap, 10), _course("zz_paid", gap, 20, cost=9000, credential=cert))
+    assert [c.id for c in out.courses] == ["zz_free"]
 
 
 def test_new_budget_bands():
@@ -755,3 +799,27 @@ def test_budget_cap_values():
     assert budget_cap(CFG, "more") == math.inf
     assert budget_cap(CFG, "1000") == 1000  # old band
     assert budget_cap(CFG, None) is None and budget_cap(CFG, "abc") is None
+
+
+def test_paid_edge_rules():
+    from dataclasses import replace
+
+    from coursedigi_backend.recommender.engine import paid_edge
+    from coursedigi_backend.recommender.snapshot import Bi
+
+    cert = Bi("Certificate", "सर्टिफ़िकेट")
+    none = Bi("No certificate", "कोई सर्टिफ़िकेट नहीं")
+    off = RecConfig(prefer_paid_within_budget=False)
+    free = _course("f", ["x"], 10, credential=cert)
+    paid = _course("p", ["x"], 10, cost=500, credential=cert)
+    assert paid_edge(replace(paid, recognition="industry"), free, False, off) == "recognition"
+    assert paid_edge(paid, replace(free, recognition="industry"), True, CFG) is None  # never a worse certificate
+    assert paid_edge(paid, replace(free, credential=None), False, off) == "adds_certificate"
+    assert paid_edge(paid, replace(free, credential=none), False, off) == "adds_certificate"  # "No certificate" = none
+    hi_paid, en_free = replace(paid, languages=("hi",)), replace(free, languages=("en",))
+    assert paid_edge(hi_paid, en_free, True, off) == "hindi"
+    assert paid_edge(hi_paid, en_free, False, off) is None
+    assert paid_edge(replace(hi_paid, credential=None), en_free, True, off) is None  # Hindi, but loses the certificate
+    assert paid_edge(paid, free, False, off) is None
+    assert paid_edge(paid, free, False, CFG) == "paid_choice"
+    assert paid_edge(replace(paid, credential=None), free, False, CFG) is None

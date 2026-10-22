@@ -12,6 +12,7 @@ import coursesData from './fixtures/courses.json';
 import skillsData from './fixtures/skills.json';
 import citiesData from './fixtures/cities.json';
 import { budgetInr } from '../../lib/budget';
+import { bestUpgrade, whyPaid } from './paid';
 
 type Level = 'high' | 'medium' | 'low';
 interface RoleDef {
@@ -151,8 +152,11 @@ function planCourses(role: RoleDef, need: string[], have: Set<string>, a: Answer
     choose(paid);
   }
 
-  // 2. Greedy cover of the remaining needed skills, free courses only.
+  // 2. Greedy cover of the remaining needed skills: the best free course, unless a paid one within the budget is
+  //    clearly better (./paid.ts) and teaches at least the same still-needed skills.
   const missing: string[] = [];
+  const upgraded = new Map<string, { why: Bilingual; free: Course }>();
+  const preferHi = a.english === 'low' || a.english === 'medium';
   for (const skill of need) {
     if (covered.has(skill)) continue;
     const candidates = COURSES.filter((c) => c.costInr === 0 && c.skills.includes(skill));
@@ -168,7 +172,18 @@ function planCourses(role: RoleDef, need: string[], have: Set<string>, a: Answer
       c.skills.filter((s) => need.includes(s) && !covered.has(s)).length * 8 +
       // Avoid off-topic courses (e.g. a sales course just for "talking to customers" in an IT role).
       c.skills.filter((s) => !role.requiredSkills.includes(s)).length * 3;
-    choose(candidates.reduce((best, c) => (score(c) < score(best) ? c : best)));
+    const free = candidates.reduce((best, c) => (score(c) < score(best) ? c : best));
+    const wanted = free.skills.filter((s) => need.includes(s) && !covered.has(s));
+    const paidOk = COURSES.filter(
+      (c) => c.costInr > 0 && c.costInr <= budgetLeft && fitsDevice(c) && (!lowEnglish || c.languages.includes('hi'))
+        && wanted.every((s) => c.skills.includes(s)),
+    );
+    const up = bestUpgrade(paidOk, free, preferHi, score);
+    if (up) {
+      budgetLeft -= up.p.costInr;
+      upgraded.set(up.p.id, { why: whyPaid(up.edge, up.p, free), free });
+      choose(up.p);
+    } else choose(free);
   }
 
   // 3. Prerequisites. Skip one if the user already has its skills or another chosen course
@@ -219,7 +234,7 @@ function planCourses(role: RoleDef, need: string[], have: Set<string>, a: Answer
       en: `We couldn't find a free course yet for: ${missing.map((s) => skillRef(s).name.en).join(', ')}.`,
     });
   }
-  return { ordered, edges, notes };
+  return { ordered, edges, notes, upgraded };
 }
 
 export function buildRoadmap(a: Answers, requestedRoleId?: string): Roadmap {
@@ -235,12 +250,13 @@ export function buildRoadmap(a: Answers, requestedRoleId?: string): Roadmap {
   const held = skillsHeld(a);
   const have = role.requiredSkills.filter((s) => held.has(s));
   const need = role.requiredSkills.filter((s) => !held.has(s));
-  const { ordered, edges, notes } = planCourses(role, need, held, a);
+  const { ordered, edges, notes, upgraded } = planCourses(role, need, held, a);
 
   const steps: RoadmapStep[] = ordered.map((c) => {
-    const alt = c.freeAlternativeId ? COURSE_BY_ID.get(c.freeAlternativeId) : undefined;
+    const up = upgraded.get(c.id);
+    const alt = up?.free ?? (c.freeAlternativeId ? COURSE_BY_ID.get(c.freeAlternativeId) : undefined);
     return {
-      course: c,
+      course: up && !c.whyPaid ? { ...c, whyPaid: up.why } : c,
       weeks: Math.max(1, Math.ceil(c.totalHours / weeklyHours)),
       after: edges.filter(([, after]) => after === c.id).map(([before]) => COURSE_BY_ID.get(before)!.title),
       freeAlternative: c.costInr > 0 && alt ? { id: alt.id, title: alt.title } : undefined,

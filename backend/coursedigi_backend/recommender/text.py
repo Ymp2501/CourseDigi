@@ -321,10 +321,27 @@ def why_paid_recognition(cost: int, recognition: str | None, free_title: Bi) -> 
 def why_paid_choice(cost: int, recognition: str | None, free_title: Bi) -> Bi:
     r = RECOGNITION.get(recognition or "completion", RECOGNITION["completion"])
     return Bi(
-        f"Costs ₹{rupees(cost)} and fits your budget. It is a structured course with a {r.en} certificate. "
+        f"Costs ₹{rupees(cost)} and fits your budget. It is a structured course with {_a(r.en)} {r.en} certificate. "
         f"If you would rather not pay, the free option is \"{free_title.en}\".",
         f"इसकी फ़ीस ₹{rupees(cost)} है और यह आपके बजट में है। यह {r.hi} सर्टिफ़िकेट वाला व्यवस्थित कोर्स है। "
         f"अगर पैसे नहीं लगाने हैं, तो मुफ़्त विकल्प \"{free_title.hi}\" है।",
+    )
+
+
+def why_paid_adds_certificate(cost: int, recognition: str | None, free_title: Bi) -> Bi:
+    r = RECOGNITION.get(recognition or "completion", RECOGNITION["completion"])
+    return Bi(
+        f"Costs ₹{rupees(cost)}. It gives {_a(r.en)} {r.en} certificate you can show employers; the free option "
+        f"(\"{free_title.en}\") gives none.",
+        f"इसकी फ़ीस ₹{rupees(cost)} है। इससे {r.hi} सर्टिफ़िकेट मिलता है जो आप नौकरी देने वालों को दिखा सकते हैं; "
+        f"मुफ़्त विकल्प (\"{free_title.hi}\") से कोई सर्टिफ़िकेट नहीं मिलता।",
+    )
+
+
+def why_paid_hindi(cost: int, free_title: Bi) -> Bi:
+    return Bi(
+        f"Costs ₹{rupees(cost)}. It is taught in Hindi; the free option (\"{free_title.en}\") is only in English.",
+        f"इसकी फ़ीस ₹{rupees(cost)} है। यह हिन्दी में पढ़ाया जाता है; मुफ़्त विकल्प (\"{free_title.hi}\") सिर्फ़ अंग्रेज़ी में है।",
     )
 
 
@@ -345,7 +362,7 @@ def why_paid_prerequisite(cost: int, course: Bi) -> Bi:
 def why_paid_topup(cost: int, recognition: str | None) -> Bi:
     r = RECOGNITION.get(recognition or "completion", RECOGNITION["completion"])
     return Bi(
-        f"Costs ₹{rupees(cost)}; it adds a {r.en} certificate and deeper practice for this job, and fits your budget.",
+        f"Costs ₹{rupees(cost)}; it adds {_a(r.en)} {r.en} certificate and deeper practice for this job, and fits your budget.",
         f"इसकी फ़ीस ₹{rupees(cost)} है; इससे {r.hi} सर्टिफ़िकेट और इस नौकरी की गहरी प्रैक्टिस मिलती है, और यह आपके बजट में है।",
     )
 
@@ -466,6 +483,6 @@ def why_paid_skill_level(cost: int, skill: Bi, depth: str) -> Bi:
 def why_paid_skill_certificate(cost: int, recognition: str | None) -> Bi:
     r = RECOGNITION.get(recognition or "completion", RECOGNITION["completion"])
     return Bi(
-        f"Costs ₹{rupees(cost)}; you wanted a certificate and no free course with one fits your answers. It gives a {r.en} certificate.",
+        f"Costs ₹{rupees(cost)}; you wanted a certificate and no free course with one fits your answers. It gives {_a(r.en)} {r.en} certificate.",
         f"इसकी फ़ीस ₹{rupees(cost)} है; आपको सर्टिफ़िकेट चाहिए था और सर्टिफ़िकेट वाला कोई मुफ़्त कोर्स आपके जवाबों के हिसाब से नहीं मिला। इससे {r.hi} सर्टिफ़िकेट मिलता है।",
     )
