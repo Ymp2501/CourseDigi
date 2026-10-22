@@ -683,27 +683,30 @@ def test_blocked_nice_or_demand_skill_is_small_penalty(snap):
 
 
 def test_paid_course_with_certificate_preferred_when_budget_allows(snap):
-    """Owner decision 2026-10-01: an equally recognised paid course with a certificate beats the free one
-    when the budget covers it; the free one becomes the listed alternative."""
+    """Owner decision 2026-10-01, switched off by default on 2026-10-22: when ON, an equally recognised paid course
+    with a certificate beats the free one when the budget covers it; the free one becomes the listed alternative."""
     from coursedigi_backend.recommender.snapshot import Bi
+
+    ON = RecConfig(prefer_paid_within_budget=True)
+    assert CFG.prefer_paid_within_budget is False
 
     cert = Bi("Certificate", "सर्टिफ़िकेट")
     free = _course("zz_free", ["computer_basics"], 10, recognition="industry", credential=cert)
     paid = _course("zz_paid", ["computer_basics"], 20, cost=2000, recognition="industry", credential=cert)
     s2 = _with(snap, free, paid, drop_skill="computer_basics")
     gap = ["computer_basics"]
-    rich = plan_path(s2, gap, set(), Answers.from_web(base_answers(budget="5000")), CFG)
+    rich = plan_path(s2, gap, set(), Answers.from_web(base_answers(budget="5000")), ON)
     assert [c.id for c in rich.courses] == ["zz_paid"]
     assert rich.free_alt["zz_paid"].id == "zz_free"
     assert "fits your budget" in rich.why_paid["zz_paid"].en and rich.why_paid["zz_paid"].hi
     # no budget, or the rule switched off -> the free course
-    poor = plan_path(s2, gap, set(), Answers.from_web(base_answers(budget="0")), CFG)
+    poor = plan_path(s2, gap, set(), Answers.from_web(base_answers(budget="0")), ON)
     assert [c.id for c in poor.courses] == ["zz_free"]
-    off = plan_path(s2, gap, set(), Answers.from_web(base_answers(budget="5000")), RecConfig(prefer_paid_within_budget=False))
+    off = plan_path(s2, gap, set(), Answers.from_web(base_answers(budget="5000")), CFG)  # the default
     assert [c.id for c in off.courses] == ["zz_free"]
     # a paid course without a certificate never replaces a free one
     plain = _with(snap, free, _course("zz_paid", ["computer_basics"], 20, cost=2000, recognition="industry"), drop_skill="computer_basics")
-    assert [c.id for c in plan_path(plain, gap, set(), Answers.from_web(base_answers(budget="5000")), CFG).courses] == ["zz_free"]
+    assert [c.id for c in plan_path(plain, gap, set(), Answers.from_web(base_answers(budget="5000")), ON).courses] == ["zz_free"]
 
 
 def test_paid_wins_only_when_clearly_better(snap):
@@ -821,5 +824,7 @@ def test_paid_edge_rules():
     assert paid_edge(hi_paid, en_free, False, off) is None
     assert paid_edge(replace(hi_paid, credential=None), en_free, True, off) is None  # Hindi, but loses the certificate
     assert paid_edge(paid, free, False, off) is None
-    assert paid_edge(paid, free, False, CFG) == "paid_choice"
-    assert paid_edge(replace(paid, credential=None), free, False, CFG) is None
+    assert paid_edge(paid, free, False, CFG) is None  # rule 4 is off by default (owner, 2026-10-22)
+    on = RecConfig(prefer_paid_within_budget=True)
+    assert paid_edge(paid, free, False, on) == "paid_choice"
+    assert paid_edge(replace(paid, credential=None), free, False, on) is None

@@ -34,16 +34,17 @@ test('Hindi for a Hindi learner, keeping the certificate', () => {
   assert.equal(paidEdge(hi, en, true), 'hindi');
   assert.equal(paidEdge({ ...hi, credential: { en: 'No certificate', hi: '-' } }, en, true), null);
 });
-test('owner rule: equally recognised with a certificate', () => {
-  assert.equal(paidEdge(paid, free, false), 'paid_choice');
-  assert.equal(paidEdge({ ...paid, credential: { en: 'No certificate', hi: '-' } }, free, false), null);
+test('equally good paid course does not win (owner switched rule 4 off, 2026-10-22)', () => {
+  assert.equal(paidEdge(paid, free, false), null);
 });
 test('far more work never wins', () => assert.equal(bestUpgrade([{ ...paid, totalHours: 200, recognition: 'government' }], free, false, () => 0), undefined));
 test('strongest reason first', () => {
-  const up = bestUpgrade([{ ...paid, id: 'a' }, { ...paid, id: 'b', recognition: 'government' }], free, false, () => 0);
+  const noCert = { ...free, credential: { en: 'No certificate', hi: '-' } };
+  // 'a' only adds a certificate; 'b' has a better-recognised one: b wins even though a comes first in the order
+  const up = bestUpgrade([{ ...paid, id: 'a' }, { ...paid, id: 'b', recognition: 'government' }], noCert, false, (c) => (c.id === 'a' ? 0 : 1));
   assert.equal(up.p.id, 'b');
   assert.equal(up.edge, 'recognition');
-  assert.match(whyPaid(up.edge, up.p, free).en, /trusted more/);
+  assert.match(whyPaid(up.edge, up.p, noCert).en, /trusted more/);
 });
 test('mock roadmap: no paid course at ₹0, totals stay within the budget', () => {
   const a = { qualification: 'graduate', subject: 'commerce', skills: [], english: 'medium', device: 'own_computer', cityId: 'lucknow', relocation: 'city', hours: '5to10', interests: [] };

@@ -253,9 +253,9 @@ Share across several cities = Σ postings_with_skill / Σ postings_total over th
      2. `adds_certificate` — it gives a certificate and the free course gives none;
      3. `hindi` — it is taught in Hindi, the learner prefers Hindi (English low/medium; skill mode: language
         "hi") and the free course is English-only — and it does not drop a certificate the free one has;
-     4. `paid_choice` — with `prefer_paid_within_budget` (on by default; owner decision 2026-10-01, kept on
-        2026-10-22) an equally recognised paid course with a certificate (`whyPaid`: "fits your budget … the
-        free option is …").
+     4. `paid_choice` — only with `prefer_paid_within_budget` (owner decision 2026-10-01; **off by default
+        since 2026-10-22**): an equally recognised paid course with a certificate (`whyPaid`: "fits your
+        budget … the free option is …").
      A paid course never wins with a less recognised certificate than the free one. A ₹0 budget still only
      ever gets free courses; the web's offline mock (`web/src/api/mock/paid.ts`) follows the same rules;
    * a paid course is also taken when **no free course** within the constraints teaches what is left.

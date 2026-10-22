@@ -194,9 +194,10 @@ class RecConfig:
     )
     non_hindi_factor: float = 1.3  # English-only course when Hindi is preferred (english=medium)
     paid_upgrade_max_effort_ratio: float = 3.0  # a better-recognised paid course may cost at most this much more effort
-    # Owner decision 2026-10-01: when the budget covers it, a paid course with a certificate that is at least as
-    # well recognised as the best free option is picked over it (the free one stays listed as the alternative).
-    prefer_paid_within_budget: bool = True
+    # Owner decision 2026-10-01 (switched OFF by the owner 2026-10-22): when on, a paid course with a certificate
+    # that is only as well recognised as the best free option is picked over it whenever the budget covers it.
+    # Off: a paid course replaces a free one only when it is clearly better (engine.paid_edge).
+    prefer_paid_within_budget: bool = False
     # "learn a skill": a long multi-skill programme (>= this many skills and more than this many hours) only counts
     # for its MAIN skills (those it teaches at its deepest level) — e.g. a 1-year ITI COPA is not a path to
     # "internet and email", only to computer basics / Word / Excel (owner decision 2026-10-06)

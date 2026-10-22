@@ -4,13 +4,13 @@
 //   recognition       its certificate is better recognised (government > industry > university > completion)
 //   adds_certificate  it gives a certificate and the free course gives none
 //   hindi             it is taught in Hindi, the learner prefers Hindi and the free course is English-only
-//   paid_choice       an equally recognised course with a certificate (owner decision 2026-10-01)
+//   paid_choice       an equally recognised course with a certificate (owner decision 2026-10-01; OFF since 2026-10-22)
 // Callers also check: it teaches at least what the free one would, and is at most 3× the hours.
 import type { Bilingual, Course } from '../types';
 
 export type PaidEdge = 'recognition' | 'adds_certificate' | 'hindi' | 'paid_choice';
 export const PAID_EDGES: readonly PaidEdge[] = ['recognition', 'adds_certificate', 'hindi', 'paid_choice'];
-const PREFER_PAID_WITHIN_BUDGET = true;
+const PREFER_PAID_WITHIN_BUDGET = false; // owner switched this off 2026-10-22 (back end: prefer_paid_within_budget)
 const RANK = { government: 0, industry: 1, university: 2, completion: 3 } as const;
 const rank = (c: Course) => RANK[c.recognition] ?? 3;
 export const MAX_EFFORT_RATIO = 3;
