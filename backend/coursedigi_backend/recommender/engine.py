@@ -17,7 +17,7 @@ from typing import Any, Iterable, Mapping
 from . import text as T
 from .catalog import recent_jobs, role_search_phrase, roadmap_jobs, search_links
 from ..cost_detail import cost_json
-from .config import DEVICE_RANK, ENGLISH_RANK, QUAL_RANK, RECOGNITION_RANK, TRADES_BY_QUALIFICATION, RecConfig
+from .config import DEVICE_RANK, ENGLISH_RANK, QUAL_RANK, RECOGNITION_RANK, TRADES_BY_QUALIFICATION, RecConfig, budget_cap
 from .snapshot import Bi, CityDef, CourseDef, RoleDef, Snapshot
 
 QUALIFICATIONS = set(QUAL_RANK)
@@ -90,8 +90,9 @@ def validate(snap: Snapshot, a: Answers, cfg: RecConfig) -> None:
         ("device", a.device, set(DEVICE_RANK)),
         ("relocation", a.relocation, RELOCATION),
         ("hours", a.hours, set(cfg.weekly_hours)),
-        ("budget", a.budget, set(cfg.budget_cap_inr)),
     ]
+    if budget_cap(cfg, a.budget) is None:
+        raise RecommendationError(f"invalid budget: {a.budget!r}")
     if a.subject is not None:
         checks.append(("subject", a.subject, SUBJECTS))
     for name, value, allowed in checks:
@@ -442,7 +443,7 @@ def plan_path(
     trace: bool = False,
 ) -> Plan:
     weekly = cfg.weekly_hours.get(a.hours, 7)
-    budget_left = cfg.budget_cap_inr.get(a.budget, 0)
+    budget_left = budget_cap(cfg, a.budget) or 0
     prefer_hi = a.english in ("low", "medium")
     role_field = role.field if role is not None else None
     gap_set = set(gap)

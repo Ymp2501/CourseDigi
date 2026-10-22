@@ -18,11 +18,13 @@ import { ErrorState, StateView } from '../components/StateView';
 import { Skeleton } from '../components/Skeleton';
 import { Road, Tabs, totalCostText } from '../components/RoadParts';
 import { useAccount } from '../store/account';
+import { useBudgetLabel } from '../components/BudgetSlider';
 
 const NO_PROGRESS: ProgressData = { courses: [] };
 
 export default function SkillRoadmapView({ plan }: { plan: SkillPlan }) {
   const { t, pick, num } = useI18n();
+  const budgetLabel = useBudgetLabel();
   const account = useAccount();
   const session = useSession();
   const { isGuest } = session;
@@ -141,7 +143,7 @@ export default function SkillRoadmapView({ plan }: { plan: SkillPlan }) {
               <div key={f.key} className="summary__row">
                 <dt>{label}</dt>
                 <dd>
-                  <span>{v ? t(skillText(f, `opt.${v}`)) : t('common.notAnswered')}</span>
+                  <span>{!v ? t('common.notAnswered') : f.key === 'budget' ? budgetLabel(v) : t(skillText(f, `opt.${v}`))}</span>
                   <a className="summary__edit" href={`#${startUrl(i + 1, true)}`} aria-label={t('common.editThis', { what: label })}>{t('common.edit')}</a>
                 </dd>
               </div>

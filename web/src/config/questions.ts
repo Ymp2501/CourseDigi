@@ -4,9 +4,10 @@
 //   q.<id>.opt.<option>, and q.<id>.desc.<option> when `described` is true (or the option is in `hints`).
 // A question with `variant` uses q.<id>.title_<variant> / q.<id>.help_<variant> instead.
 import type { Answers } from '../api/types';
+import { isBudget } from '../lib/budget';
 
 export type QuestionId = keyof Answers;
-export type QuestionKind = 'single' | 'multi' | 'skills' | 'city';
+export type QuestionKind = 'single' | 'multi' | 'skills' | 'city' | 'budget';
 
 export interface Question {
   id: QuestionId;
@@ -63,7 +64,8 @@ export const QUESTIONS: readonly Question[] = [
   { id: 'cityId', kind: 'city' },
   { id: 'relocation', kind: 'single', options: ['city', 'state', 'india'] },
   { id: 'hours', kind: 'single', options: ['lt5', '5to10', '10to20', '20plus'] },
-  { id: 'budget', kind: 'single', options: ['0', '2000', '5000', '10000', 'more'] },
+  // a slider of amounts (lib/budget.ts), not a list of options
+  { id: 'budget', kind: 'budget' },
   { id: 'interests', kind: 'multi', options: ['computers', 'people', 'numbers', 'teaching', 'field'], skippable: true },
 ];
 
@@ -88,6 +90,7 @@ export function sanitizeAnswers(a: Answers): Answers {
   const out: Answers = { ...a };
   for (const q of QUESTIONS) {
     if (q.showIf && !q.showIf(a)) delete out[q.id];
+    else if (q.kind === 'budget' && out[q.id] !== undefined && !isBudget(out[q.id])) delete out[q.id];
     else if (q.optionsFor && typeof out[q.id] === 'string' && !q.optionsFor(a).includes(out[q.id] as string)) delete out[q.id];
   }
   return out;

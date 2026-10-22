@@ -9,6 +9,7 @@ import { ApiError, type Bilingual, type Course, type SkillAnswers, type SkillCat
 import { COURSES, WEEKLY_HOURS, listRoleSummaries } from './engine';
 import fieldsData from './fixtures/fields.json';
 import data from './fixtures/skill-paths.json';
+import { budgetInr } from '../../lib/budget';
 
 interface SkillDef {
   id: string;
@@ -35,7 +36,6 @@ export const ALL_COURSES: Course[] = [...COURSES, ...fieldExtras, ...(data.cours
 const BY_ID = new Map(ALL_COURSES.map((c) => [c.id, c]));
 const ROLE_TITLE = new Map(listRoleSummaries().map((r) => [r.id, r.title]));
 const DEPTHS: SkillDepth[] = ['basic', 'intermediate', 'advanced'];
-const BUDGET = { '0': 0, '2000': 2000, '5000': 5000, '10000': 10000, more: Infinity } as const;
 const RECOGNISED = new Set(['government', 'industry', 'university']);
 
 const coursesOf = (s: SkillDef) => [...new Set([...s.basic, ...s.intermediate, ...s.advanced])].map((id) => BY_ID.get(id)).filter((c): c is Course => !!c);
@@ -78,7 +78,7 @@ export function buildSkillRoadmap(skillId: string, a: Required<SkillAnswers>): S
   if (!group || !skill) throw new ApiError('not_found');
 
   const weeklyHours = WEEKLY_HOURS[a.hours];
-  let budgetLeft: number = BUDGET[a.budget];
+  let budgetLeft: number = budgetInr(a.budget);
   const phoneOnly = a.device === 'phone';
   const wantCert = a.goal === 'certificate';
   const notes: Bilingual[] = [];

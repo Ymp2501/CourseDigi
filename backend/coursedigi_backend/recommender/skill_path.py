@@ -27,7 +27,7 @@ from dataclasses import dataclass
 from typing import Any, Mapping
 
 from . import text as T
-from .config import RECOGNITION_RANK, RecConfig
+from .config import RECOGNITION_RANK, RecConfig, budget_cap
 from .engine import (
     MODE_RANK, Answers, RecommendationError, centre_rate, course_allowed, course_json, has_certificate, schedule_blocked, usable,
 )
@@ -64,10 +64,12 @@ class SkillAnswers:
 def validate(a: SkillAnswers, cfg: RecConfig) -> None:
     for name, value, allowed in (
         ("level", a.level, LEVEL_START), ("goal", a.goal, GOAL_TARGET), ("device", a.device, DEVICES),
-        ("language", a.language, LANGUAGES), ("hours", a.hours, cfg.weekly_hours), ("budget", a.budget, cfg.budget_cap_inr),
+        ("language", a.language, LANGUAGES), ("hours", a.hours, cfg.weekly_hours),
     ):
         if value not in allowed:
             raise RecommendationError(f"invalid {name}: {value!r}")
+    if budget_cap(cfg, a.budget) is None:
+        raise RecommendationError(f"invalid budget: {a.budget!r}")
 
 
 def side_topic(c: CourseDef, skill_id: str) -> bool:
@@ -153,7 +155,7 @@ def skill_roadmap(snap: Snapshot, skill_id: str, answers: SkillAnswers | Mapping
     ea_computer = Answers(device="shared_computer", hours=a.hours, budget=a.budget, english="high")
     computer_fallback: list[CourseDef] = []  # phone learners: computer courses used where no phone course fits
     weekly = cfg.weekly_hours[a.hours]
-    budget_left = cfg.budget_cap_inr[a.budget]
+    budget_left = budget_cap(cfg, a.budget) or 0
     want_lang = "en" if a.language == "en" else "hi"
     strict_lang = a.language in ("hi", "en")
     primary_device = "phone" if a.device == "phone" else "computer"

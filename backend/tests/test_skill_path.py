@@ -415,7 +415,7 @@ def test_skill_roadmap_endpoint_errors(sp_client):
     assert r.status_code == 404 and r.json()["code"] == "not_found"
     assert post({"skillId": "empty_skill", "answers": ans()}).status_code == 404
     for bad in (ans(level="expert"), ans(goal="job"), ans(device="tablet"), ans(language="fr"), ans(hours="all"),
-                ans(budget="100"), {"level": "none", "goal": "basics"}):
+                ans(budget="a lot"), {"level": "none", "goal": "basics"}):
         r = post({"skillId": "excel_basic", "answers": bad})
         assert r.status_code == 422 and r.json()["code"] == "validation", bad
     assert post({"answers": ans()}).status_code == 422
@@ -502,3 +502,9 @@ def test_side_topic():
         skill_depth=(("data_entry", "intermediate"), ("internet_email", "basic")),
     )
     assert side_topic(de, "internet_email") and not side_topic(de, "data_entry")
+
+
+def test_exact_budget_amounts_are_accepted(sp_snap):
+    # any whole number of rupees is a valid budget for a skill path too
+    r = skill_roadmap(sp_snap, "excel_basic", ans(goal="confident", language="hi", budget="1500"))
+    assert r["steps"]

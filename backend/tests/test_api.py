@@ -221,3 +221,10 @@ def test_roadmap_preview_trade(client):
     for bad in ("astronaut", "mechanical", ""):
         r = client.post("/roadmap/preview", json={"answers": {**a, "trade": bad}})
         assert r.status_code == 200 and r.json() == plain
+
+
+def test_api_accepts_exact_budget_amounts(client):
+    r = client.post("/roadmap/preview", json={"answers": base_answers(qualification="graduate", subject="commerce", budget="3500"), "roleId": "accounts_assistant"})
+    assert r.status_code == 200
+    bad = client.post("/roadmap/preview", json={"answers": base_answers(qualification="graduate", subject="commerce", budget="35.5"), "roleId": "accounts_assistant"})
+    assert bad.status_code in (400, 422)

@@ -6,9 +6,9 @@ Optional fields that are absent are omitted (TS `field?: T`), never sent as null
 """
 from __future__ import annotations
 
-from typing import Literal, Optional
+from typing import Annotated, Literal, Optional
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, StringConstraints
 from pydantic.alias_generators import to_camel
 
 
@@ -30,7 +30,8 @@ EnglishLevel = Literal["low", "medium", "high"]
 Device = Literal["phone", "shared_computer", "own_computer"]
 Relocation = Literal["city", "state", "india"]
 Hours = Literal["lt5", "5to10", "10to20", "20plus"]
-Budget = Literal["0", "2000", "5000", "10000", "more", "1000"]  # "1000": old band, still accepted
+# rupees for 6 months as digits ("0", "1500", "7500"; the web slider) or "more" (no limit). Older band values fit too.
+Budget = Annotated[str, StringConstraints(pattern=r"^(\d{1,7}|more)$")]
 Interest = Literal["computers", "people", "numbers", "teaching", "field"]
 
 

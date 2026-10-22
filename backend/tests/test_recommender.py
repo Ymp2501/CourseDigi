@@ -729,3 +729,29 @@ def test_portal_link_in_course_json():
     out = course_json(portal)
     assert out["linkKind"] == "portal" and out["linkHint"] == hint.json()
     assert "linkKind" not in course_json(_course("zz_plain", ["computer_basics"], 10))
+
+
+# ------------------------------------------------------------------ budget slider: exact rupee amounts (2026-10-22)
+
+
+def test_exact_budget_amount_is_the_cap(snap):
+    # the paid Tally course costs exactly 3,000: one rupee short -> the free one; exactly enough -> the paid one
+    short = recommend(snap, base_answers(qualification="graduate", subject="commerce", budget="2999"), "accounts_assistant")
+    assert "tally_free_yt" in step_ids(short) and short["totalCostInr"] == 0
+    enough = recommend(snap, base_answers(qualification="graduate", subject="commerce", budget="3000"), "accounts_assistant")
+    assert "tally_nsdc_paid" in step_ids(enough) and enough["totalCostInr"] == 3000
+
+
+@pytest.mark.parametrize("bad", ["-5", "1e5", "12345678", "3,000", " 500", "lots", ""])
+def test_bad_budget_amounts_are_rejected(snap, bad):
+    with pytest.raises(RecommendationError, match="budget"):
+        recommend(snap, base_answers(budget=bad or "x"))
+
+
+def test_budget_cap_values():
+    from coursedigi_backend.recommender.config import budget_cap
+    assert budget_cap(CFG, "0") == 0
+    assert budget_cap(CFG, "7500") == 7500
+    assert budget_cap(CFG, "more") == math.inf
+    assert budget_cap(CFG, "1000") == 1000  # old band
+    assert budget_cap(CFG, None) is None and budget_cap(CFG, "abc") is None

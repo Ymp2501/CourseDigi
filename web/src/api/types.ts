@@ -74,7 +74,8 @@ export type EnglishLevel = 'low' | 'medium' | 'high';
 export type Device = 'phone' | 'shared_computer' | 'own_computer';
 export type Relocation = 'city' | 'state' | 'india';
 export type Hours = 'lt5' | '5to10' | '10to20' | '20plus';
-export type Budget = '0' | '2000' | '5000' | '10000' | 'more';
+/** Rupees for the next 6 months, as digits ("0", "1500", "7500" — the budget slider), or "more" (no limit). See lib/budget.ts. */
+export type Budget = string;
 export type Interest = 'computers' | 'people' | 'numbers' | 'teaching' | 'field';
 
 export interface Answers {

@@ -14,6 +14,7 @@ import { PageTitle } from '../components/PageTitle';
 import { Pill } from '../components/PillButton';
 import { BackButton, Eyebrow } from '../components/Bits';
 import { ChoiceGroup, FieldError } from '../components/Form';
+import { BudgetSlider } from '../components/BudgetSlider';
 import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
 import { Skeleton } from '../components/Skeleton';
 import { JobSwitch } from '../components/FlowSwitch';
@@ -121,7 +122,13 @@ function SkillQuestions({ skillId }: { skillId: string }) {
     else navigate(plan ? `/plans/${encodeURIComponent(plan.id)}` : '/skills');
   };
 
-  const field = (f: SkillField, legend: JSX.Element | string, hint?: string) => (
+  const pickValue = (f: SkillField, v: string) => {
+    setDraft((d) => ({ ...d, [f.key]: v }));
+    setErrors((er) => ({ ...er, [f.key]: undefined }));
+  };
+  const field = (f: SkillField, legend: JSX.Element | string, hint?: string) => f.key === 'budget' ? (
+    <BudgetSlider key={f.key} legend={legend} hint={hint} name={f.key} value={draft[f.key]} onChange={(v) => pickValue(f, v)} error={errors[f.key]} />
+  ) : (
     <ChoiceGroup
       key={f.key}
       legend={legend}

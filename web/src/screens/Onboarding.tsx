@@ -19,6 +19,7 @@ import { BackButton, Eyebrow } from '../components/Bits';
 import { SkillSwitch } from '../components/FlowSwitch';
 import { ChoiceGroup, FieldError, type ChoiceOption } from '../components/Form';
 import { CityPicker } from '../components/CityPicker';
+import { BudgetSlider } from '../components/BudgetSlider';
 import { ErrorState, StateView, errorMessageKey } from '../components/StateView';
 
 type Value = string | string[] | undefined;
@@ -77,6 +78,7 @@ function QuestionScreen({ qid }: { qid: string }) {
   const validate = (): string | undefined => {
     if (q.kind === 'single' && !value) return t('onboarding.pickOne');
     if (q.kind === 'city' && !value) return t('city.required');
+    if (q.kind === 'budget' && !value) return t('onboarding.pickOne');
     if (q.id === 'teachingQuals' && (!Array.isArray(value) || !value.length)) return t('onboarding.pickAtLeastOne');
   };
 
@@ -209,6 +211,9 @@ function QuestionInput({ q, answers, help, title, value, error, onChange }: { q:
       </fieldset>
     );
   }
+
+  if (q.kind === 'budget')
+    return <BudgetSlider legend={title} hint={help} name={q.id} value={value as string | undefined} onChange={onChange} error={error} />;
 
   let options: ChoiceOption[];
   if (q.kind === 'skills') {

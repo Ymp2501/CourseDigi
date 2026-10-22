@@ -2,6 +2,7 @@
 // (time and money). Visible text: skillQ.<key>.title / .help / .short / .opt.<option>; device, hours and budget
 // reuse the job flow's q.<key>.* texts and values, so both flows ask them the same way.
 import type { SkillAnswers } from '../api/types';
+import { isBudget } from '../lib/budget';
 
 export type SkillKey = keyof SkillAnswers;
 
@@ -27,7 +28,7 @@ export const SKILL_STEPS: readonly SkillStep[] = [
     id: 'time',
     fields: [
       { key: 'hours', ns: 'q', options: ['lt5', '5to10', '10to20', '20plus'] },
-      { key: 'budget', ns: 'q', options: ['0', '2000', '5000', '10000', 'more'] },
+      { key: 'budget', ns: 'q', options: [] }, // a slider of amounts (lib/budget.ts)
     ],
   },
 ];
@@ -36,7 +37,7 @@ export const SKILL_FIELDS: readonly SkillField[] = SKILL_STEPS.flatMap((s) => s.
 
 const valid = (f: SkillField, a: SkillAnswers) => {
   const v = a[f.key];
-  return typeof v === 'string' && f.options.includes(v);
+  return typeof v === 'string' && (f.key === 'budget' ? isBudget(v) : f.options.includes(v));
 };
 
 /** Index of the first step with a missing answer, or -1 when every step is answered. */

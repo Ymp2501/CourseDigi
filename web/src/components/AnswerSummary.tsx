@@ -5,10 +5,12 @@ import { useAsync } from '../lib/useAsync';
 import * as api from '../api';
 import type { Answers } from '../api';
 import { visibleQuestions, type Question } from '../config/questions';
+import { useBudgetLabel } from './BudgetSlider';
 
 /** returnTo 'plan': edits that job plan (planId) and comes back to #/plans/:planId; 'settings': "my job plan". */
 export function AnswerSummary({ answers, returnTo, planId }: { answers: Answers; returnTo: 'plan' | 'settings'; planId?: string }) {
   const { t, pick } = useI18n();
+  const budgetLabel = useBudgetLabel();
   // Names for skill ids and the city id. If these fail we still show something readable.
   const extra = useAsync(
     () => Promise.all([api.getSkillsConfig(), answers.cityId ? api.getCity(answers.cityId) : Promise.resolve(null)]),
@@ -32,6 +34,7 @@ export function AnswerSummary({ answers, returnTo, planId }: { answers: Answers;
       }
       return v.map((o) => t(`q.${q.id}.opt.${o}`)).join(', ');
     }
+    if (q.kind === 'budget') return budgetLabel(v);
     return t(`q.${q.id}.opt.${v}`);
   };
 

@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 import os
 from dataclasses import dataclass, field, fields, replace
 from functools import lru_cache
@@ -149,7 +150,9 @@ class RecConfig:
     overqualification_penalty: float = 0.1
     weeks_horizon: int = 52  # weeks beyond this score 0 on "time to job-ready"
     weekly_hours: dict[str, int] = field(default_factory=lambda: {"lt5": 3, "5to10": 7, "10to20": 14, "20plus": 20})
-    # web budget bands (2026-10-06): 0 / up to 2,000 / 5,000 / 10,000 / more; "1000" = the old band, still accepted
+    # Budget for courses, 6 months. Since 2026-10-22 the web sends the exact amount from a slider ("0", "1500",
+    # "7500", …, rupees as digits) or "more" (no limit). The named entries are the older band values, still
+    # accepted; any other whole number of rupees is its own cap (see budget_cap()).
     budget_cap_inr: dict[str, float] = field(default_factory=lambda: {
         "0": 0, "2000": 2000, "5000": 5000, "10000": 10000, "more": math.inf, "1000": 1000,
     })
@@ -259,3 +262,17 @@ class RecConfig:
             if k in overrides:
                 overrides[k] = tuple(overrides[k])
         return replace(base, **overrides)
+
+
+_RUPEES = re.compile(r"^\d{1,7}$")
+
+
+def budget_cap(cfg: "RecConfig", value: str | None) -> float | None:
+    """The spending cap in rupees for a budget answer ("0", "1500", "more", …), or None if it isn't valid."""
+    if value is None:
+        return None
+    if value in cfg.budget_cap_inr:
+        return cfg.budget_cap_inr[value]
+    if _RUPEES.match(value):
+        return float(int(value))
+    return None

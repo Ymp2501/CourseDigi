@@ -72,7 +72,7 @@
    Controls take the light text tokens but keep the focus colour of where they sit (their ring is drawn outside). */
 .lt, .card, .scard, .ccard, .jcard, .step__card, .panel, .jobbox, .filters--jobs, .why-links,
 .notes li, .safety, .banner, .combo__list, .callout, .stile,
-.choice, .toggle, .input {
+.choice, .toggle, .input, .budget__box {
   --fg: #0b1220;
   --ink: #0b1220;
   --muted: #465170;         /* ≥6.9:1 on white, ≥6.3:1 on #eef3ff, ≥5.9:1 on #e3ebff */
@@ -778,6 +778,43 @@ html[data-hero] .banners .banner { margin-top: 0.5rem; }
 .choices--segmented .choices__list { flex-direction: row; flex-wrap: wrap; }
 .choices--segmented .choice { flex: 1 1 8rem; align-items: center; }
 fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
+
+/* Budget slider (components/BudgetSlider.tsx) */
+.budget__box { margin-top: 0.75rem; padding: 1rem 1rem 0.875rem; border: 1px solid var(--line-strong); border-radius: var(--r-control); background: var(--card); }
+.budget__amount { margin: 0 0 0.75rem; font-size: 1.625rem; font-weight: 700; line-height: 1.2; color: var(--blue-ink); font-variant-numeric: tabular-nums; }
+.budget__box.is-free .budget__amount { color: var(--free-fg); }
+.budget__track { --thumb: 2rem; position: relative; padding-bottom: 2rem; }
+.budget__range {
+  -webkit-appearance: none; appearance: none; display: block; width: 100%; height: var(--thumb); margin: 0;
+  background: transparent; cursor: pointer; touch-action: pan-y;
+}
+.budget__range::-webkit-slider-runnable-track {
+  height: 0.625rem; border-radius: var(--r-pill);
+  background: linear-gradient(90deg, var(--marigold) 0 calc(var(--p) * 100%), var(--blue-soft) calc(var(--p) * 100%));
+  box-shadow: inset 0 0 0 1px rgba(29, 78, 216, 0.25);
+}
+.budget__range::-moz-range-track { height: 0.625rem; border-radius: var(--r-pill); background: var(--blue-soft); box-shadow: inset 0 0 0 1px rgba(29, 78, 216, 0.25); }
+.budget__range::-moz-range-progress { height: 0.625rem; border-radius: var(--r-pill); background: var(--marigold); }
+.budget__range::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none; width: var(--thumb); height: var(--thumb); margin-top: calc((0.625rem - var(--thumb)) / 2);
+  border-radius: 50%; background: #fff; border: 3px solid var(--blue-deep); box-shadow: 0 4px 12px -2px rgba(29, 78, 216, 0.55);
+  transition: transform 0.15s ease;
+}
+.budget__range::-moz-range-thumb { width: var(--thumb); height: var(--thumb); box-sizing: border-box; border-radius: 50%; background: #fff; border: 3px solid var(--blue-deep); box-shadow: 0 4px 12px -2px rgba(29, 78, 216, 0.55); }
+.budget__range:active::-webkit-slider-thumb { transform: scale(1.12); }
+.budget__range:focus-visible { outline: none; }
+.budget__range:focus-visible::-webkit-slider-thumb { outline: 3px solid var(--focus); outline-offset: 2px; }
+.budget__range:focus-visible::-moz-range-thumb { outline: 3px solid var(--focus); outline-offset: 2px; }
+.budget__ticks { position: absolute; left: 0; right: 0; bottom: 0; height: 1.75rem; }
+.budget__tick {
+  position: absolute; top: 0; left: calc(var(--t) * (100% - var(--thumb)) + var(--thumb) / 2); transform: translateX(-50%);
+  padding: 0.25rem 0.125rem; border: 0; background: none; font: inherit; font-size: 0.875rem; color: var(--muted); white-space: nowrap; cursor: pointer;
+}
+.budget__tick:first-child { left: 0; transform: none; }
+.budget__tick:last-child { left: auto; right: 0; transform: none; }
+.budget__tick.is-on { color: var(--blue-ink); font-weight: 700; }
+@media (max-width: 30rem) { .budget__tick--wide { display: none; } }
+.budget__tip { margin: 0.5rem 0 0; padding-top: 0.75rem; border-top: 1px solid var(--line); color: var(--muted); }
 
 /* City combobox */
 .combo { position: relative; }
