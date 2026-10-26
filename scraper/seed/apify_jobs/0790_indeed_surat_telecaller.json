@@ -1,0 +1,130 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "BHY7gjbSiT5SzKwaw",
+ "fetched_at": "2026-10-26T14:17:22.831Z",
+ "city": "surat",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Surat",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 12,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.0022,
+ "items": [
+  {
+   "source_job_id": "5b57b60052e394ab",
+   "title": "Field Sales Executive",
+   "company": "Reliable Solution",
+   "location": "Surat",
+   "salary_text": "₹10,000 - ₹50,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-15T05:01:03.274Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5b57b60052e394ab"
+  },
+  {
+   "source_job_id": "19705dfc62bbafdf",
+   "title": "Field Sales Executive",
+   "company": "Aspire Business Global Services",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T10:44:03.038Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=19705dfc62bbafdf"
+  },
+  {
+   "source_job_id": "0a970c06884dd1c7",
+   "title": "Field Sales Executive",
+   "location": "Surat",
+   "salary_text": "₹18,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T06:10:43.462Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0a970c06884dd1c7"
+  },
+  {
+   "source_job_id": "c284ff746f31278a",
+   "title": "Field Sales Executive",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T17:44:48.782Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c284ff746f31278a"
+  },
+  {
+   "source_job_id": "7cca0a1c98992171",
+   "title": "Field Sales Executive",
+   "company": "COPYHART FINANCE SERVICES",
+   "location": "Surat",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T10:23:01.124Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7cca0a1c98992171"
+  },
+  {
+   "source_job_id": "aeff876d3470ff62",
+   "title": "E-commerce Client Acquisition Executive | Telecaller – E-commerce Services",
+   "location": "Surat",
+   "salary_text": "₹5,000 - ₹16,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time, Contractual / Temporary, Internship, Freelance",
+   "posted_at": "2026-10-26T08:22:35.334Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=aeff876d3470ff62"
+  },
+  {
+   "source_job_id": "e40748e2e53401ad",
+   "title": "Field Sales Executive",
+   "company": "WHITE ROCK",
+   "location": "Surat",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T05:08:48.662Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e40748e2e53401ad"
+  },
+  {
+   "source_job_id": "d531ccba5411e05a",
+   "title": "Field Sales Executive",
+   "location": "Surat",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T05:42:16.794Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d531ccba5411e05a"
+  },
+  {
+   "source_job_id": "20c59731b88852e6",
+   "title": "Telecaller Executive",
+   "company": "Bitrix Infotech",
+   "location": "Surat",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=20c59731b88852e6"
+  },
+  {
+   "source_job_id": "960c79f26e13e8a1",
+   "title": "Telecaller",
+   "company": "Kirnoday Energy Pvt. Ltd.",
+   "location": "Surat",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-13T12:28:03.157Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=960c79f26e13e8a1"
+  },
+  {
+   "source_job_id": "d99addb36a7d20e3",
+   "title": "Receptionist cum telecaller",
+   "company": "SWEC Education and Immigration Services",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T12:44:04.339Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d99addb36a7d20e3"
+  }
+ ]
+}

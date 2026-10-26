@@ -1,0 +1,288 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "H7K41x5Prh5RbWhtd",
+ "fetched_at": "2026-10-26T14:15:36.767Z",
+ "city": "pune",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Pune",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 60,
+  "sort": "f"
+ },
+ "items_fetched": 24,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0106,
+ "items": [
+  {
+   "source_job_id": "230926042517",
+   "title": "Electrical Engineer | Electrical Engineering | Fresher",
+   "company": "Nova Technologies",
+   "location": "Pune",
+   "salary_text": "4.5-6 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T19:32:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-electrical-engineering-fresher-nova-technologies-pune-bengaluru-delhi-ncr-0-to-1-years-230926042517"
+  },
+  {
+   "source_job_id": "221026033084",
+   "title": "Walk-in || Technician Trainee",
+   "company": "Integrated Personnel Services",
+   "location": "Pune",
+   "salary_text": "50,000-2 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-22T18:33:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technician-trainee-integrated-personnel-services-pune-0-to-0-years-221026033084"
+  },
+  {
+   "source_job_id": "221026033027",
+   "title": "Walk-in || Technician",
+   "company": "Integrated Personnel Services",
+   "location": "Pune",
+   "salary_text": "1-2.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T18:31:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technician-integrated-personnel-services-pune-0-to-0-years-221026033027"
+  },
+  {
+   "source_job_id": "110626027842",
+   "title": "Electrician",
+   "company": "S G Controls",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T16:18:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-s-g-controls-pune-0-to-5-years-110626027842"
+  },
+  {
+   "source_job_id": "161026019107",
+   "title": "Walk-in || Mega Job Fair 2026 | Mass Hiring Drive | Multiple Companies | Pune",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "1.5-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T15:10:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mega-fair-2026-mass-hiring-drive-multiple-companies-pune-talentcorp-solutions-pune-beed-parbhani-pune-0-to-4-years-161026019107"
+  },
+  {
+   "source_job_id": "151026031422",
+   "title": "walk in drive For MY car pune",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "1.5-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T18:19:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-walk-in-drive-for-my-car-pune-talentcorp-solutions-pune-beed-parbhani-pune-0-to-4-years-151026031422"
+  },
+  {
+   "source_job_id": "130126036485",
+   "title": "Iti Electrician (immediate joiner)",
+   "company": "Emphire Hr Services Opc Pune",
+   "location": "Pune",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T11:09:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-electrician-immediate-joiner-emphire-hr-services-opc-pune-pune-0-to-4-years-130126036485"
+  },
+  {
+   "source_job_id": "131026017473",
+   "title": "Walk-in || Production Operator / Machine Operator Bharat Forge Ltd.",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T12:43:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-operator-machine-operator-bharat-forge-ltd-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-3-years-131026017473"
+  },
+  {
+   "source_job_id": "100826024127",
+   "title": "Production Testing Technician",
+   "company": "Actin Technologies",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T07:59:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-testing-technician-actin-technologies-pune-0-to-5-years-100826024127"
+  },
+  {
+   "source_job_id": "121026010555",
+   "title": "ITI / Diploma Apprentice Trainee - Pune",
+   "company": "AUO Mobility Solutions",
+   "location": "Pune",
+   "salary_text": "3-3.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-12T14:26:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-diploma-apprentice-trainee-pune-auo-mobility-solutions-pune-0-to-0-years-121026010555"
+  },
+  {
+   "source_job_id": "101026014697",
+   "title": "Electrician",
+   "company": "Yash Electrical Service",
+   "location": "Pune",
+   "salary_text": "1.75-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-10T17:02:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-yash-electrical-service-south-goa-pune-mumbai-all-areas-0-to-5-years-101026014697"
+  },
+  {
+   "source_job_id": "091026028241",
+   "title": "Graduate Trainee Engineer Solar Roof Top",
+   "company": "Techb Energy",
+   "location": "Pune",
+   "salary_text": "50,000-1.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T17:10:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-graduate-trainee-engineer-solar-roof-top-techb-energy-pune-0-to-1-years-091026028241"
+  },
+  {
+   "source_job_id": "071026021503",
+   "title": "UPS 1phase Service Engineer",
+   "company": "Novateur Electrical & Digital Systems",
+   "location": "Pune",
+   "salary_text": "1.25-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-07T12:56:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ups-1phase-service-engineer-novateur-electrical-digital-systems-new-delhi-pune-hazaribag-0-to-1-years-071026021503"
+  },
+  {
+   "source_job_id": "051026008082",
+   "title": "Service Engineer",
+   "company": "Whitelion",
+   "location": "Pune",
+   "salary_text": "2.25-3.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T12:33:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-engineer-whitelion-pune-0-to-2-years-051026008082"
+  },
+  {
+   "source_job_id": "031026007133",
+   "title": "Sales and Service Engineer-Pune",
+   "company": "Ss Ventures",
+   "location": "Pune",
+   "salary_text": "2-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-03T16:22:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-and-service-engineer-pune-spinoff-technopark-limited-pune-0-to-3-years-031026007133"
+  },
+  {
+   "source_job_id": "031026003019",
+   "title": "Walk-in || techncian",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "1.5-4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-03T11:06:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-techncian-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-2-years-031026003019"
+  },
+  {
+   "source_job_id": "011026036180",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T18:34:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-bhandara-pune-ahmednagar-0-to-3-years-011026036180"
+  },
+  {
+   "source_job_id": "300926035940",
+   "title": "Walk In Interview For emitec technologies India Pvt. Ltd.",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "1.5-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T20:54:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-walk-in-interview-for-emitec-technologies-india-pvt-ltd-talentcorp-solutions-pune-pune-nanded-ahmednagar-0-to-5-years-300926035940"
+  },
+  {
+   "source_job_id": "300926035769",
+   "title": "Walk-in || Production Jobs in Pune Freshers Hiring at Emitec technologies",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "2.25-3.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T20:32:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-jobs-in-pune-freshers-hiring-at-emitec-technologies-talentcorp-solutions-pune-nashik-pune-ahmedabad-0-to-1-years-300926035769"
+  },
+  {
+   "source_job_id": "300926035611",
+   "title": "walk in interview For Emitec technologies",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Pune",
+   "salary_text": "1.5-4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T20:15:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-walk-in-interview-for-emitec-technologies-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-2-years-300926035611"
+  },
+  {
+   "source_job_id": "280926017361",
+   "title": "Atm Service Engineer",
+   "company": "Perto",
+   "location": "Pune",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T16:25:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-atm-service-engineer-perto-mumbai-dharashiv-nashik-pune-wardha-0-to-2-years-280926017361"
+  },
+  {
+   "source_job_id": "150926013036",
+   "title": "Solar panel Technician",
+   "company": "CIEL HR",
+   "location": "Pune",
+   "salary_text": "2.25-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T14:25:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-panel-technician-ciel-hr-kanpur-pune-jaipur-0-to-1-years-150926013036"
+  },
+  {
+   "source_job_id": "260926003973",
+   "title": "Machine & Mould Maintenance Engineer",
+   "company": "Kumar Elastomech",
+   "location": "Pune",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T13:04:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machine-mould-maintenance-engineer-kumar-elastomech-pune-chhatrapati-sambhajinagar-0-to-5-years-260926003973"
+  },
+  {
+   "source_job_id": "221026505056",
+   "title": "Electrician",
+   "company": "Johnson Lifts",
+   "location": "Pune",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T16:18:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-johnson-lifts-pvt-ltd-pune-0-to-6-years-221026505056"
+  }
+ ]
+}

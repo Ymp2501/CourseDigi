@@ -1,0 +1,25 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "rg4ElkvXrk6nJRZ6s",
+ "fetched_at": "2026-10-26T14:21:24.969Z",
+ "city": "indore",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Indore",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 0,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.001,
+ "items": []
+}

@@ -1,0 +1,284 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "2KrZetom3xw65RoRq",
+ "fetched_at": "2026-10-26T14:18:29.004Z",
+ "city": "surat",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Surat",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "240926012359",
+   "title": "Career Opportunity For Freshers!!! APPLY NOW",
+   "company": "WIT Management",
+   "location": "Surat",
+   "salary_text": "3-6.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T18:36:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-career-opportunity-for-freshers-apply-now-wit-management-surat-0-to-2-years-240926012359"
+  },
+  {
+   "source_job_id": "231026028648",
+   "title": "BBA/MBA/BCOM/BHM/BCA - Hiring Freshers For Management Profiles",
+   "company": "Infinium Inc",
+   "location": "Surat",
+   "salary_text": "3-7 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T17:13:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bba-mba-bcom-bhm-bca-hiring-freshers-for-management-profiles-infinium-inc-surat-0-to-2-years-231026028648"
+  },
+  {
+   "source_job_id": "221026027487",
+   "title": "Internship Trainee",
+   "company": "Actum Technologies Llp",
+   "location": "Surat",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-internship-trainee-actum-technologies-llp-surat-0-to-1-years-221026027487"
+  },
+  {
+   "source_job_id": "211026016856",
+   "title": "Walk-in || Graphic Designer",
+   "company": "Aarsh Lifestyle",
+   "location": "Surat",
+   "salary_text": "2-5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T16:12:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-graphic-designer-aarsh-lifestyle-surat-0-to-2-years-211026016856"
+  },
+  {
+   "source_job_id": "191026013137",
+   "title": "Digital Marketing & Lead Generation Specialist",
+   "company": "Paccific Nextgen Realty Llp",
+   "location": "Surat",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T17:09:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-lead-generation-specialist-paccific-nextgen-realty-llp-surat-0-to-6-years-191026013137"
+  },
+  {
+   "source_job_id": "300926031043",
+   "title": "Relationship Manager",
+   "company": "Pivotdive",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-18T00:33:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-relationship-manager-pivotdive-gandhinagar-ahmedabad-surat-0-to-1-years-300926031043"
+  },
+  {
+   "source_job_id": "011026005445",
+   "title": "Social Media Intern",
+   "company": "Solyug Energy",
+   "location": "Surat",
+   "salary_text": "1.25-1.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T13:09:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-intern-solyug-energy-surat-0-to-1-years-011026005445"
+  },
+  {
+   "source_job_id": "121026017166",
+   "title": "Sign Language Interpreter",
+   "company": "Dr Reddys Foundation (DRF)",
+   "location": "Surat",
+   "salary_text": "2-3.75 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-12T16:57:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sign-language-interpreter-dr-reddys-foundation-drf-indore-surat-0-to-4-years-121026017166"
+  },
+  {
+   "source_job_id": "081026935349",
+   "title": "Consultant - Marketing",
+   "company": "English For India",
+   "location": "Surat",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T16:59:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-consultant-marketing-english-for-india-surat-0-to-2-years-081026935349"
+  },
+  {
+   "source_job_id": "071026943907",
+   "title": "Freshers- Blended Process",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:35:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-blended-process-daydream-surat-0-to-1-years-071026943907"
+  },
+  {
+   "source_job_id": "071026943634",
+   "title": "Social Media Process - Fresher",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:33:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-fresher-daydream-surat-0-to-5-years-071026943634"
+  },
+  {
+   "source_job_id": "071026943294",
+   "title": "Freshers Blended Process",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:31:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-blended-process-daydream-surat-0-to-5-years-071026943294"
+  },
+  {
+   "source_job_id": "071026943224",
+   "title": "Social Media Process - Fresher",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:31:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-fresher-daydream-surat-0-to-1-years-071026943224"
+  },
+  {
+   "source_job_id": "071026941958",
+   "title": "Senior Advisor Customer Service Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:23:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-senior-advisor-customer-service-voice-process-daydream-surat-0-to-5-years-071026941958"
+  },
+  {
+   "source_job_id": "071026941420",
+   "title": "Customer Service Blended Advisor",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:21:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-blended-advisor-daydream-surat-0-to-5-years-071026941420"
+  },
+  {
+   "source_job_id": "071026939685",
+   "title": "Digital Marketing Blended Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:12:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-blended-process-professional-daydream-surat-0-to-5-years-071026939685"
+  },
+  {
+   "source_job_id": "071026939614",
+   "title": "Customer Support Blended Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:11:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-blended-process-professional-daydream-surat-0-to-5-years-071026939614"
+  },
+  {
+   "source_job_id": "071026936427",
+   "title": "Freshers - Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:52:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-voice-process-daydream-surat-0-to-1-years-071026936427"
+  },
+  {
+   "source_job_id": "071026932924",
+   "title": "Senior Advisor Digital Marketing Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:31:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-senior-advisor-digital-marketing-voice-process-daydream-surat-0-to-5-years-071026932924"
+  },
+  {
+   "source_job_id": "051026909571",
+   "title": "HR Executive (Female)",
+   "company": "Atharv Consultants",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T12:43:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-executive-female-atharv-consultants-surat-0-to-1-years-051026909571"
+  },
+  {
+   "source_job_id": "051026908746",
+   "title": "HR Executive (Fresher)",
+   "company": "Atharv Consultants",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T12:38:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-executive-fresher-atharv-consultants-surat-0-to-1-years-051026908746"
+  },
+  {
+   "source_job_id": "190926013433",
+   "title": "A Great Opportunity Awaits! | Graduate Freshers Can Apply Now",
+   "company": "WIT Management",
+   "location": "Surat",
+   "salary_text": "3-6 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-04T12:53:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-a-great-opportunity-awaits-graduate-freshers-can-apply-now-wit-management-surat-0-to-2-years-190926013433"
+  },
+  {
+   "source_job_id": "300926930023",
+   "title": "Customer Support Chat & Voice Professional",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:48:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-chat-voice-professional-daydream-surat-0-to-5-years-300926930023"
+  },
+  {
+   "source_job_id": "300926929657",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:44:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-surat-0-to-5-years-300926929657"
+  },
+  {
+   "source_job_id": "300926929387",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:41:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-surat-0-to-5-years-300926929387"
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "ag1UWtxvV0hTBZdfX",
+ "fetched_at": "2026-10-26T14:16:26.883Z",
+ "city": "chennai",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Chennai",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 50,
+  "datePosted": "14"
+ },
+ "items_fetched": 19,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0029,
+ "items": [
+  {
+   "source_job_id": "be85f9ec52c2e09d",
+   "title": "Social Media Executive",
+   "company": "Acropolis analytics",
+   "location": "Chennai",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Freelance",
+   "posted_at": "2026-10-25T15:48:18.257Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=be85f9ec52c2e09d"
+  },
+  {
+   "source_job_id": "8eaa9dac09db4d31",
+   "title": "Social Media Executive (SMM) | Content Creator & Brand Promotion",
+   "company": "Softlogic Systems",
+   "location": "Chennai",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-15T11:44:42.057Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8eaa9dac09db4d31"
+  },
+  {
+   "source_job_id": "b4caee824b7dce9a",
+   "title": "Social media executive",
+   "company": "Signa Tech services private Limited",
+   "location": "Chennai",
+   "salary_text": "₹10,000 - ₹36,000 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-10-16T09:56:16.460Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b4caee824b7dce9a"
+  },
+  {
+   "source_job_id": "b29030b45eba7620",
+   "title": "Social Media Executive",
+   "company": "SBA Info Solutions Private Limited",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹36,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-18T01:50:14.842Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b29030b45eba7620"
+  },
+  {
+   "source_job_id": "68f69cf806b6b404",
+   "title": "Social Media Executive",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Student job, Part-time, Fresher, Full-time, Internship",
+   "posted_at": "2026-10-26T08:33:04.922Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=68f69cf806b6b404"
+  },
+  {
+   "source_job_id": "87ae92aa8b135dee",
+   "title": "Video Editor cum Social Media Executive",
+   "company": "Srivin",
+   "location": "Chennai",
+   "salary_text": "₹14,000 - ₹24,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T13:53:06.551Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=87ae92aa8b135dee"
+  },
+  {
+   "source_job_id": "736f363b9dfd3f73",
+   "title": "Social Media Executive",
+   "company": "sanco business services",
+   "location": "Chennai",
+   "salary_text": "₹7,000 - ₹18,000 a month",
+   "employment_type": "Part-time, Full-time",
+   "posted_at": "2026-10-15T11:34:36.564Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=736f363b9dfd3f73"
+  },
+  {
+   "source_job_id": "5e2643458e660d86",
+   "title": "Social Media Executive",
+   "company": "Vedita Ventures",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T10:07:13.885Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5e2643458e660d86"
+  },
+  {
+   "source_job_id": "e9ae7920e9a4ec1d",
+   "title": "Social Media Executive",
+   "company": "WeeQub Technologies",
+   "location": "Chennai",
+   "salary_text": "₹8,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Internship",
+   "posted_at": "2026-10-17T11:43:52.004Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e9ae7920e9a4ec1d"
+  },
+  {
+   "source_job_id": "23ffb3b784af3438",
+   "title": "Social Media Executive",
+   "company": "Muviereck Technologies Private Limited",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹36,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-19T15:34:24.638Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=23ffb3b784af3438"
+  },
+  {
+   "source_job_id": "c2c8c3a555cb3661",
+   "title": "Social Media Executive",
+   "company": "Ionixx Technologies Pvt Ltd",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-15T17:28:06.539Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c2c8c3a555cb3661"
+  },
+  {
+   "source_job_id": "41a1f84d2b2a65cc",
+   "title": "Content Creator & Social Media Executive",
+   "company": "Silvervista",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T12:07:03.195Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=41a1f84d2b2a65cc"
+  },
+  {
+   "source_job_id": "370810d56907d72a",
+   "title": "Social Media Executive",
+   "company": "Zalya's closet",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T06:58:35.801Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=370810d56907d72a"
+  },
+  {
+   "source_job_id": "770e746d21e8380c",
+   "title": "Social Media Executive",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-20T06:04:29.273Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=770e746d21e8380c"
+  },
+  {
+   "source_job_id": "e5250b16e7ae4174",
+   "title": "Social Media Executive",
+   "company": "Moonstruck by Karthik Srinivasan",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T09:50:31.999Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e5250b16e7ae4174"
+  },
+  {
+   "source_job_id": "a92c315469f4b60e",
+   "title": "Social Media Executive",
+   "company": "VR Enterprises",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T13:08:36.560Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a92c315469f4b60e"
+  },
+  {
+   "source_job_id": "2757ab69b6d40275",
+   "title": "Nursery Teacher / KG Teacher / Preprimary Teacher",
+   "company": "Vagisha Vidhyalaya School",
+   "location": "Chennai",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T07:10:27.143Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2757ab69b6d40275"
+  },
+  {
+   "source_job_id": "11c47aaa6f7b38c6",
+   "title": "Hiring Tailors",
+   "company": "SWIPE PAGES PUBLICATION",
+   "location": "Chennai",
+   "salary_text": "₹9,600 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T01:37:07.811Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=11c47aaa6f7b38c6"
+  },
+  {
+   "source_job_id": "d122b4f8da133eca",
+   "title": "Tailor master",
+   "company": "Paramparaa Dhotis",
+   "location": "Chennai",
+   "salary_text": "₹19,469 - ₹24,565 a month",
+   "employment_type": "Permanent, Full-time, Volunteer",
+   "posted_at": "2026-10-15T07:39:46.187Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d122b4f8da133eca"
+  }
+ ]
+}

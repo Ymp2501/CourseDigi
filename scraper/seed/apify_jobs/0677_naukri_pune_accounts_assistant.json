@@ -1,0 +1,388 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "UNWWJyf0LZxj3RIgg",
+ "fetched_at": "2026-10-26T14:18:55.367Z",
+ "city": "pune",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Pune",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 45,
+  "sort": "f"
+ },
+ "items_fetched": 35,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.015,
+ "items": [
+  {
+   "source_job_id": "231026031569",
+   "title": "Hospital Pharmacist",
+   "company": "Meadowlark Healthcare",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T18:32:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hospital-pharmacist-meadowlark-healthcare-pune-0-to-5-years-231026031569"
+  },
+  {
+   "source_job_id": "231026020814",
+   "title": "Junior Accountant",
+   "company": "A C V K And Associates Llp",
+   "location": "Pune",
+   "salary_text": "1.25-1.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T13:15:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-accountant-a-c-v-k-and-associates-llp-pune-0-to-1-years-231026020814"
+  },
+  {
+   "source_job_id": "221026034501",
+   "title": "Sales Executive",
+   "company": "Jewell Master",
+   "location": "Pune",
+   "salary_text": "1.2-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T19:33:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-jewell-master-pune-0-to-3-years-221026034501"
+  },
+  {
+   "source_job_id": "180926013066",
+   "title": "Accountant",
+   "company": "SP Consultancy & Enterprises",
+   "location": "Pune",
+   "salary_text": "2.25-3.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T16:45:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-sp-consultancy-enterprises-pune-0-to-1-years-180926013066"
+  },
+  {
+   "source_job_id": "191026012288",
+   "title": "Accountant",
+   "company": "Disha Services",
+   "location": "Pune",
+   "salary_text": "1.25-5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T16:35:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-disha-services-pune-0-to-2-years-191026012288"
+  },
+  {
+   "source_job_id": "161026015314",
+   "title": "Account Executive",
+   "company": "Nikita Distributors",
+   "location": "Pune",
+   "salary_text": "2.25-3.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T13:03:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-nikita-distributors-pune-0-to-1-years-161026015314"
+  },
+  {
+   "source_job_id": "141026041016",
+   "title": "Sales Executive",
+   "company": "Life Space Property Solution",
+   "location": "Pune",
+   "salary_text": "2.5-6 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T21:50:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-life-space-property-solution-pune-0-to-3-years-141026041016"
+  },
+  {
+   "source_job_id": "141026023162",
+   "title": "Fashion Consultant",
+   "company": "MARKS & SPENCER (M&S)",
+   "location": "Pune",
+   "salary_text": "2-2.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T13:16:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fashion-consultant-marks-spencer-m-s-pune-ahmedabad-mumbai-all-areas-0-to-3-years-141026023162"
+  },
+  {
+   "source_job_id": "131026036172",
+   "title": "Account Executive",
+   "company": "Allstate India Private Limited",
+   "location": "Pune",
+   "salary_text": "1-4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T16:18:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-allstate-india-private-limited-pune-0-to-2-years-131026036172"
+  },
+  {
+   "source_job_id": "131026013944",
+   "title": "Account Executive",
+   "company": "Ligionest Technologies",
+   "location": "Pune",
+   "salary_text": "2-4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T11:23:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-ligionest-technologies-pune-0-to-2-years-131026013944"
+  },
+  {
+   "source_job_id": "131026011005",
+   "title": "Back Office cum cashier - M.G Road, Camp,  Pune (outlet/showroom)",
+   "company": "Gangar Eyenation",
+   "location": "Pune",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T10:04:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-cashier-m-g-road-camp-pune-outlet-showroom-gangar-eyenation-pune-0-to-5-years-131026011005"
+  },
+  {
+   "source_job_id": "190826010906",
+   "title": "Account Executive",
+   "company": "SP Consultancy & Enterprises",
+   "location": "Pune",
+   "salary_text": "2.25-3.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-12T17:27:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-sp-consultancy-enterprises-pune-0-to-1-years-190826010906"
+  },
+  {
+   "source_job_id": "121026009664",
+   "title": "Account Executive",
+   "company": "Star Job Solution Pune",
+   "location": "Pune",
+   "salary_text": "3.25-8.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-12T13:56:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-star-solution-pune-pune-0-to-5-years-121026009664"
+  },
+  {
+   "source_job_id": "121026005216",
+   "title": "Account Executive",
+   "company": "Narayans Rreamedys",
+   "location": "Pune",
+   "salary_text": "1.5-2.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-12T11:45:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-narayans-rreamedys-pune-0-to-2-years-121026005216"
+  },
+  {
+   "source_job_id": "121026003821",
+   "title": "Account Executive",
+   "company": "Elasticrun",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-12T11:10:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-elasticrun-pune-0-to-2-years-121026003821"
+  },
+  {
+   "source_job_id": "101026013943",
+   "title": "Accounts Executive",
+   "company": "Caaprmaykumar",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-10T16:07:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-executive-caaprmaykumar-pune-0-to-2-years-101026013943"
+  },
+  {
+   "source_job_id": "091026026601",
+   "title": "Executive-Finance",
+   "company": "Crisil",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T16:22:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-executive-finance-crisil-limited-pune-0-to-2-years-091026026601"
+  },
+  {
+   "source_job_id": "071026047583",
+   "title": "Field Recruiter (Only Male candidates)",
+   "company": "Dry Fruit House",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T15:14:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-recruiter-only-male-candidates-dry-fruit-house-pune-chennai-bengaluru-0-to-2-years-071026047583"
+  },
+  {
+   "source_job_id": "081026029082",
+   "title": "Cashier Operations",
+   "company": "Life Time Success Vision",
+   "location": "Pune",
+   "salary_text": "3.5-5.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T16:08:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-operations-life-time-success-vision-jalgaon-dhule-nashik-pune-ahmednagar-nandurbar-chhatrapati-sambhajinagar-mumbai-all-areas-0-to-1-years-081026029082"
+  },
+  {
+   "source_job_id": "170725039065",
+   "title": "Accountant",
+   "company": "Primus",
+   "location": "Pune",
+   "salary_text": "3.5-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T00:30:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-primus-pune-chhatrapati-sambhajinagar-mumbai-all-areas-0-to-5-years-170725039065"
+  },
+  {
+   "source_job_id": "071026030944",
+   "title": "Junior Accountant",
+   "company": "Infedis Infotech",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:20:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-accountant-infedis-infotech-pune-0-to-3-years-071026030944"
+  },
+  {
+   "source_job_id": "071026021821",
+   "title": "Account Executive",
+   "company": "Pentawis Innovations",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T13:03:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-pentawis-innovations-hyderabad-pune-delhi-ncr-0-to-3-years-071026021821"
+  },
+  {
+   "source_job_id": "061026006538",
+   "title": "Account Executive",
+   "company": "Aapjimini Techsoft",
+   "location": "Pune",
+   "salary_text": "2-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T11:32:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-aapjimini-techsoft-pune-0-to-5-years-061026006538"
+  },
+  {
+   "source_job_id": "051026016350",
+   "title": "Female Fresher Accountant",
+   "company": "Owi Pharmaceuticals",
+   "location": "Pune",
+   "salary_text": "1.5-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T14:38:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-female-fresher-accountant-owi-pharmaceuticals-pune-0-to-2-years-051026016350"
+  },
+  {
+   "source_job_id": "051026007831",
+   "title": "Sales Executive",
+   "company": "Tuoren Medical",
+   "location": "Pune",
+   "salary_text": "3-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T12:30:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-tuoren-medical-device-india-pvt-ltd-pune-0-to-5-years-051026007831"
+  },
+  {
+   "source_job_id": "021026012027",
+   "title": "Account Executive",
+   "company": "Cybernetics Software",
+   "location": "Pune",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T16:27:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-cybernetics-software-pune-0-to-2-years-021026012027"
+  },
+  {
+   "source_job_id": "011026022068",
+   "title": "Account Executive",
+   "company": "Offshore Accounting & Taxation Services",
+   "location": "Pune",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T15:11:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-offshore-accounting-taxation-services-pune-0-to-1-years-011026022068"
+  },
+  {
+   "source_job_id": "300926036253",
+   "title": "Immediately hiring freshers - Accountant role | Contractual- Pune",
+   "company": "Protiviti India",
+   "location": "Pune",
+   "salary_text": "2.25-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-30T21:42:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-immediately-hiring-freshers-accountant-role-contractual-pune-protiviti-india-pune-0-to-2-years-300926036253"
+  },
+  {
+   "source_job_id": "190826037444",
+   "title": "Apprentice Junior Officer - Fresher - Pune",
+   "company": "Saraswat Bank",
+   "location": "Pune",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T20:00:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-junior-officer-fresher-pune-saraswat-bank-pune-0-to-2-years-190826037444"
+  },
+  {
+   "source_job_id": "290926020513",
+   "title": "Junior Accountant {PTP}",
+   "company": "Rubicon Skills Development",
+   "location": "Pune",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:36:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-accountant-ptp-rubicon-skills-development-pune-0-to-0-years-290926020513"
+  },
+  {
+   "source_job_id": "280926022591",
+   "title": "Finance Executive",
+   "company": "Ample Softech System",
+   "location": "Pune",
+   "salary_text": "4-9 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:30:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-finance-executive-ample-softech-system-nagpur-pune-mumbai-all-areas-0-to-4-years-280926022591"
+  },
+  {
+   "source_job_id": "261026502194",
+   "title": "Account Executive",
+   "company": "Scooter.ai",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T16:37:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-scooter-ai-pune-0-to-3-years-261026502194"
+  },
+  {
+   "source_job_id": "211026500879",
+   "title": "Sales Executive",
+   "company": "Trust Systems and Software (TSSIPL)",
+   "location": "Pune",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T16:09:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-trust-systems-amp-amp-amp-software-i-pvt-ltd-pune-0-to-5-years-211026500879"
+  },
+  {
+   "source_job_id": "071026503132",
+   "title": "GSA - Front Office Professional",
+   "company": "Marriott",
+   "location": "Pune",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:09:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-gsa-front-office-professional-marriott-pune-0-to-3-years-071026503132"
+  }
+ ]
+}

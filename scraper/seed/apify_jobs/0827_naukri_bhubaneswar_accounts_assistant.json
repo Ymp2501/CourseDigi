@@ -1,0 +1,58 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "GzzaRPujAWck7qRfg",
+ "fetched_at": "2026-10-26T14:21:17.026Z",
+ "city": "bhubaneswar",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Bhubaneswar",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 3,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0022,
+ "items": [
+  {
+   "source_job_id": "101026013876",
+   "title": "Junior Accountant",
+   "company": "Mantra Interiors",
+   "location": "Bhubaneswar",
+   "salary_text": "1-1.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-10T16:01:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-accountant-mantra-interiors-bhubaneswar-0-to-2-years-101026013876"
+  },
+  {
+   "source_job_id": "220926000079",
+   "title": "Sales Executive",
+   "company": "Shree Durga Medicine Store",
+   "location": "Bhubaneswar",
+   "salary_text": "1-1.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T17:23:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-shree-durga-medicine-store-bhubaneswar-0-to-2-years-220926000079"
+  },
+  {
+   "source_job_id": "021026012092",
+   "title": "Medical Representative",
+   "company": "CAREER POINT",
+   "location": "Bhubaneswar",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T16:33:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-medical-representative-career-point-guwahati-bhubaneswar-kolkata-0-to-1-years-021026012092"
+  }
+ ]
+}

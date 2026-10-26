@@ -1,0 +1,296 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "TsO6o62Wys9BD6hyA",
+ "fetched_at": "2026-10-26T14:15:39.825Z",
+ "city": "surat",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Surat",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "261026027626",
+   "title": "Guest Relations & Reservation Executive - Freshers Welcome | Surat",
+   "company": "Venus Hr Consultancy Surat",
+   "location": "Surat",
+   "salary_text": "2.5-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T18:24:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-guest-relations-reservation-executive-freshers-welcome-surat-venus-hr-consultancy-surat-surat-0-to-3-years-261026027626"
+  },
+  {
+   "source_job_id": "241026002803",
+   "title": "Home Loan Login Executive",
+   "company": "Gevariya Capital Finance",
+   "location": "Surat",
+   "salary_text": "1.5-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T09:57:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-home-loan-login-executive-gevariya-capital-finance-surat-0-to-5-years-241026002803"
+  },
+  {
+   "source_job_id": "221026012877",
+   "title": "Home Loan Officer",
+   "company": "Gevariya Capital Finance",
+   "location": "Surat",
+   "salary_text": "1.8-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T11:24:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-home-loan-officer-gevariya-capital-finance-surat-0-to-3-years-221026012877"
+  },
+  {
+   "source_job_id": "201026008460",
+   "title": "Receptionist",
+   "company": "TEN Turtle Global",
+   "location": "Surat",
+   "salary_text": "1.44-2.4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-20T12:56:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-receptionist-10turtle-surat-0-to-4-years-201026008460"
+  },
+  {
+   "source_job_id": "120126009987",
+   "title": "Duty Manager",
+   "company": "CIEL HR",
+   "location": "Surat",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T10:32:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-duty-manager-ciel-hr-pune-gurugram-surat-0-to-7-years-120126009987"
+  },
+  {
+   "source_job_id": "190926016357",
+   "title": "Collection Supervisor",
+   "company": "Chetan Cars",
+   "location": "Surat",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-17T14:16:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-collection-supervisor-chetan-cars-surat-0-to-2-years-190926016357"
+  },
+  {
+   "source_job_id": "171026009864",
+   "title": "Back Office Executive",
+   "company": "Siddhivinayak Infrastructure",
+   "location": "Surat",
+   "salary_text": "1.75-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-17T11:14:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-siddhivinayak-infrastructure-surat-0-to-1-years-171026009864"
+  },
+  {
+   "source_job_id": "151026014901",
+   "title": "Sales Coordinator",
+   "company": "Greenleaf Envirotech",
+   "location": "Surat",
+   "salary_text": "2.4-3.6 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T11:49:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-coordinator-greenleaf-envirotech-surat-0-to-4-years-151026014901"
+  },
+  {
+   "source_job_id": "141026026233",
+   "title": "Walk-in || Back Office (Diamond)",
+   "company": "International Gemological Institute",
+   "location": "Surat",
+   "salary_text": "1-2.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T14:10:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-diamond-international-gemological-institute-surat-0-to-0-years-141026026233"
+  },
+  {
+   "source_job_id": "131026049208",
+   "title": "Back Office Coordinator(Part time)",
+   "company": "Aswani Industries Private Ltd(Ascolite)",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T23:19:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-coordinator-part-time-aswani-industries-private-ltd-ascolite-surat-0-to-1-years-131026049208"
+  },
+  {
+   "source_job_id": "121026005520",
+   "title": "Administration Executive and Office Assistant",
+   "company": "Coreehs",
+   "location": "Surat",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-12T11:54:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-administration-executive-and-office-assistant-coreehs-surat-0-to-5-years-121026005520"
+  },
+  {
+   "source_job_id": "101026012580",
+   "title": "Sales Coordinator",
+   "company": "Shivanaa Homes",
+   "location": "Surat",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-10T14:09:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-coordinator-shivanaa-homes-surat-0-to-5-years-101026012580"
+  },
+  {
+   "source_job_id": "081026938433",
+   "title": "Back Office Assistant",
+   "company": "Elitist Software Solutions Llp",
+   "location": "Surat",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T17:22:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-assistant-elitist-software-solutions-llp-surat-0-to-2-years-081026938433"
+  },
+  {
+   "source_job_id": "081026930519",
+   "title": "Back Office Support Associate _International Process",
+   "company": "Precise Talent Hunt",
+   "location": "Surat",
+   "salary_text": "3.25-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T16:25:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-support-associate-international-process-precise-talent-hunt-surat-0-to-5-years-081026930519"
+  },
+  {
+   "source_job_id": "071026945270",
+   "title": "BPO- International Customer Support @ 40k CTC",
+   "company": "Arise Solutions",
+   "location": "Surat",
+   "salary_text": "3-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:48:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bpo-international-customer-support-40k-ctc-arise-solutions-kolkata-gandhinagar-indore-ahmedabad-surat-bengaluru-vadodara-0-to-5-years-071026945270"
+  },
+  {
+   "source_job_id": "071026945246",
+   "title": "International Customer support_ Non Voice Process@  up To  40K CTC",
+   "company": "Arise Solutions",
+   "location": "Surat",
+   "salary_text": "3-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:48:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-customer-support-non-voice-process-up-to-40k-ctc-arise-solutions-gandhinagar-shillong-indore-jabalpur-jamnagar-ahmedabad-rajkot-surat-vadodara-0-to-5-years-071026945246"
+  },
+  {
+   "source_job_id": "071026944485",
+   "title": "International Customer support_ Non Voice Process@  up To  40K CTC",
+   "company": "Arise Solutions",
+   "location": "Surat",
+   "salary_text": "3-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:40:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-customer-support-non-voice-process-up-to-40k-ctc-arise-solutions-surat-0-to-5-years-071026944485"
+  },
+  {
+   "source_job_id": "071026944386",
+   "title": "BPO- International Customer Support @ 40k CTC",
+   "company": "Arise Solutions",
+   "location": "Surat",
+   "salary_text": "3-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:39:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bpo-international-customer-support-40k-ctc-arise-solutions-surat-0-to-5-years-071026944386"
+  },
+  {
+   "source_job_id": "071026944141",
+   "title": "INTL Customer Support Back Office WFH After 6 Months",
+   "company": "Arise Solutions",
+   "location": "Surat",
+   "salary_text": "2.25-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:37:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-intl-customer-support-back-office-wfh-after-6-months-arise-solutions-surat-0-to-5-years-071026944141"
+  },
+  {
+   "source_job_id": "071026943908",
+   "title": "BPO/KPO-Chat Support/Back Office Executive- Salary up To 40K/Month",
+   "company": "Arise Solutions",
+   "location": "Surat",
+   "salary_text": "3-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:35:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bpo-kpo-chat-support-back-office-executive-salary-up-to-40k-month-arise-solutions-surat-0-to-5-years-071026943908"
+  },
+  {
+   "source_job_id": "071026936690",
+   "title": "Content Moderator",
+   "company": "Daydream Recruiters",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:54:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-moderator-daydream-private-limited-surat-0-to-5-years-071026936690"
+  },
+  {
+   "source_job_id": "071026933467",
+   "title": "BPO# Back Office Executive : Ahmedabad @ Up To 38k CTC",
+   "company": "Arise Solutions",
+   "location": "Surat",
+   "salary_text": "3-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:34:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-bpo-back-office-executive-ahmedabad-up-to-38k-ctc-arise-solutions-gandhinagar-jamnagar-ahmedabad-surat-vadodara-0-to-5-years-071026933467"
+  },
+  {
+   "source_job_id": "071026932918",
+   "title": "Job_Customer Support_Chat process/Back Office/Non voice/Voice",
+   "company": "Precise Talent Hunt",
+   "location": "Surat",
+   "salary_text": "3.25-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:31:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-chat-process-back-office-non-voice-voice-precise-talent-hunt-surat-0-to-5-years-071026932918"
+  },
+  {
+   "source_job_id": "061026022780",
+   "title": "Application and Visa processing executive/Assistant To counselor",
+   "company": "Stride Study Abroad",
+   "location": "Surat",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T16:45:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-application-and-visa-processing-executive-assistant-to-counselor-stride-study-abroad-surat-0-to-3-years-061026022780"
+  },
+  {
+   "source_job_id": "061026018248",
+   "title": "Junior Admin Executive For Field Work",
+   "company": "24 Carats Mithai Magic",
+   "location": "Surat",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T15:45:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-admin-executive-for-field-work-24-carats-mithai-magic-surat-0-to-5-years-061026018248"
+  }
+ ]
+}

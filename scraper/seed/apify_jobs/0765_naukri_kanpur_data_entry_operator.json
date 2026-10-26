@@ -1,0 +1,59 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "aMxkp5YIYZiJGxLPu",
+ "fetched_at": "2026-10-26T14:21:02.335Z",
+ "city": "kanpur",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Kanpur",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 3,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0022,
+ "items": [
+  {
+   "source_job_id": "051026004235",
+   "title": "Customer Service Associate",
+   "company": "Talent Acquaintance",
+   "location": "Kanpur",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T11:09:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-associate-talent-acquaintance-prayagraj-kanpur-lucknow-0-to-5-years-051026004235"
+  },
+  {
+   "source_job_id": "031026001913",
+   "title": "Customer Care Representative",
+   "company": "Talent Acquaintance",
+   "location": "Kanpur",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-03T09:07:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-representative-talent-acquaintance-dehradun-kanpur-lucknow-0-to-5-years-031026001913"
+  },
+  {
+   "source_job_id": "290926037622",
+   "title": "Walk-in || Data Entry Operator -Work From Home - Kanpur Region",
+   "company": "Shivangani Transline",
+   "location": "Kanpur",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T18:21:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-operator-work-from-home-kanpur-region-shivangani-transline-kanpur-nagar-0-to-1-years-290926037622"
+  }
+ ]
+}

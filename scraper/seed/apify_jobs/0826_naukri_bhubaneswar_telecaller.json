@@ -1,0 +1,242 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "PpGWnlh9mKdA5GNke",
+ "fetched_at": "2026-10-26T14:20:41.954Z",
+ "city": "bhubaneswar",
+ "source": "naukri",
+ "query": "telecaller, field sales executive",
+ "location": "Bhubaneswar",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 20,
+  "sort": "f"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.009,
+ "items": [
+  {
+   "source_job_id": "261026011781",
+   "title": "Relationship Manager  Direct Channel  Freshers",
+   "company": "Mitram Manpower Solution",
+   "location": "Bhubaneswar",
+   "salary_text": "3-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T14:58:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-relationship-manager-direct-channel-freshers-mitram-manpower-solution-bhubaneswar-0-to-5-years-261026011781"
+  },
+  {
+   "source_job_id": "261026001790",
+   "title": "Hiring For customer support executive (Salary UPTO 38K )-Ahmedabad",
+   "company": "Jobdunia Services",
+   "location": "Bhubaneswar",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T09:37:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-customer-support-executive-salary-upto-38k-ahmedabad-jobdunia-services-bhubaneswar-cuttack-sundargarh-0-to-5-years-261026001790"
+  },
+  {
+   "source_job_id": "070425010027",
+   "title": "Sales Executive | BDE | Freshers Hiring | 6-8 LPA",
+   "company": "PlanetSpark",
+   "location": "Bhubaneswar",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-25T11:09:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-bde-freshers-hiring-6-8-lpa-planetspark-bhubaneswar-kolkata-ahmedabad-0-to-3-years-070425010027"
+  },
+  {
+   "source_job_id": "110125007307",
+   "title": "Sales Executive | BDE | Freshers | Urgent Hiring",
+   "company": "PlanetSpark",
+   "location": "Bhubaneswar",
+   "salary_text": "6.5-7.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-25T11:08:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-bde-freshers-urgent-hiring-planetspark-bhubaneswar-chandigarh-bengaluru-0-to-3-years-110125007307"
+  },
+  {
+   "source_job_id": "241026007460",
+   "title": "Mega Hiring Drive - Customer Support Executives @ Ahmedabad",
+   "company": "Arise Solutions",
+   "location": "Bhubaneswar",
+   "salary_text": "2.75-4.5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T15:22:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mega-hiring-drive-customer-support-executives-ahmedabad-arise-solutions-bhubaneswar-cuttack-konark-puri-pipili-0-to-4-years-241026007460"
+  },
+  {
+   "source_job_id": "231026032963",
+   "title": "Tele Sales Executive",
+   "company": "Omegaone Manpower And Consultancy",
+   "location": "Bhubaneswar",
+   "salary_text": "1.2-1.8 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T19:38:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-sales-executive-omegaone-manpower-and-consultancy-bhubaneswar-0-to-4-years-231026032963"
+  },
+  {
+   "source_job_id": "231026031736",
+   "title": "Sales Executive And Telecaller",
+   "company": "Extreme Business Solutions",
+   "location": "Bhubaneswar",
+   "salary_text": "1.2-3.6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T18:40:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-and-telecaller-extreme-business-solutions-bhubaneswar-0-to-5-years-231026031736"
+  },
+  {
+   "source_job_id": "231026030637",
+   "title": "Business Development Executive",
+   "company": "Karuna Edtech",
+   "location": "Bhubaneswar",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T18:03:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-development-executive-karuna-edtech-bhubaneswar-0-to-5-years-231026030637"
+  },
+  {
+   "source_job_id": "231026025497",
+   "title": "International Chat Process | Freshers & Experienced | Up To 38k CTC",
+   "company": "Arise Solutions",
+   "location": "Bhubaneswar",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T15:38:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-chat-process-freshers-experienced-up-to-38k-ctc-arise-solutions-bhubaneswar-cuttack-konark-puri-0-to-4-years-231026025497"
+  },
+  {
+   "source_job_id": "221026032223",
+   "title": "Walk-in || Telecalling Executive",
+   "company": "CLANS MACHINA",
+   "location": "Bhubaneswar",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T18:07:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecalling-executive-clans-machina-bhubaneswar-0-to-3-years-221026032223"
+  },
+  {
+   "source_job_id": "211026020968",
+   "title": "MNC Company - International Chat Executive | Up To 40k CTC",
+   "company": "Arise Solutions",
+   "location": "Bhubaneswar",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T17:33:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mnc-company-international-chat-executive-up-to-40k-ctc-arise-solutions-bhubaneswar-dhenkanal-cuttack-konark-puri-berhampur-baleshwar-0-to-4-years-211026020968"
+  },
+  {
+   "source_job_id": "201026010305",
+   "title": "Customer Support Executive",
+   "company": "Talent Acquaintance",
+   "location": "Bhubaneswar",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-20T17:08:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-talent-acquaintance-bhubaneswar-ahmedabad-jaipur-0-to-5-years-201026010305"
+  },
+  {
+   "source_job_id": "201026010296",
+   "title": "Customer Care Executive",
+   "company": "Talent Acquaintance",
+   "location": "Bhubaneswar",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-20T17:07:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-talent-acquaintance-bhubaneswar-ahmedabad-vadodara-0-to-5-years-201026010296"
+  },
+  {
+   "source_job_id": "220526026402",
+   "title": "Customer Support Executive",
+   "company": "Good Life Placements Glp",
+   "location": "Bhubaneswar",
+   "salary_text": "3.25-4.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T12:06:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-good-life-placements-glp-bhubaneswar-cuttack-bareilly-siliguri-patna-jabalpur-jamshedpur-jaipur-raipur-0-to-5-years-220526026402"
+  },
+  {
+   "source_job_id": "161026017908",
+   "title": "Walk-in || Tele Caller",
+   "company": "Addressnext Pvt Ltd",
+   "location": "Bhubaneswar",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T14:31:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-caller-addressnext-pvt-ltd-bhubaneswar-0-to-1-years-161026017908"
+  },
+  {
+   "source_job_id": "161026011411",
+   "title": "Field Sales Representative-Bhubaneshwar and cuttack-Females Only",
+   "company": "Kpt Piping System",
+   "location": "Bhubaneswar",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T11:30:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-representative-bhubaneshwar-and-cuttack-females-only-kpt-piping-system-bhubaneswar-cuttack-0-to-5-years-161026011411"
+  },
+  {
+   "source_job_id": "161026010093",
+   "title": "Tele Caller",
+   "company": "Futuregyan",
+   "location": "Bhubaneswar",
+   "salary_text": "1.25-2 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T10:57:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-caller-futuregyan-institute-of-aviation-hospitality-training-bhubaneswar-0-to-5-years-161026010093"
+  },
+  {
+   "source_job_id": "220926017506",
+   "title": "Customer Support Executive (Job Location : Ahmedabad)",
+   "company": "Smart Lion",
+   "location": "Bhubaneswar",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T15:58:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-location-ahmedabad-smart-lion-bhubaneswar-bhopal-ahmedabad-0-to-5-years-220926017506"
+  },
+  {
+   "source_job_id": "020926019501",
+   "title": "Sales Executive Required in Healthcare MNC in Bhubaneswar",
+   "company": "Cordlife",
+   "location": "Bhubaneswar",
+   "salary_text": "50,000-2.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T13:45:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-required-in-healthcare-mnc-in-bhubaneswar-cordlife-bhubaneswar-0-to-5-years-020926019501"
+  },
+  {
+   "source_job_id": "131026018026",
+   "title": "Sales Executive",
+   "company": "Allcor Panels Industries",
+   "location": "Bhubaneswar",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T12:53:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-allcor-panels-industries-bhubaneswar-visakhapatnam-patna-hyderabad-chennai-jaipur-bengaluru-raipur-0-to-2-years-131026018026"
+  }
+ ]
+}

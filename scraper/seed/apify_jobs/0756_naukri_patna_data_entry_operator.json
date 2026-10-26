@@ -1,0 +1,90 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "Gzi4oh7G0YiZUBgBm",
+ "fetched_at": "2026-10-26T14:17:27.241Z",
+ "city": "patna",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Patna",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 6,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0034,
+ "items": [
+  {
+   "source_job_id": "091026020850",
+   "title": "Tele Caller",
+   "company": "Amazon Infosolution",
+   "location": "Patna",
+   "salary_text": "70,000-2.75 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T13:20:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-caller-amazon-infosolution-patna-0-to-4-years-091026020850"
+  },
+  {
+   "source_job_id": "051026004479",
+   "title": "Customer Care Specialist",
+   "company": "Talent Acquaintance",
+   "location": "Patna",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T11:16:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-specialist-talent-acquaintance-bhagalpur-patna-gaya-0-to-5-years-051026004479"
+  },
+  {
+   "source_job_id": "031026001908",
+   "title": "Customer Relationship Executive",
+   "company": "Talent Acquaintance",
+   "location": "Patna",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-03T09:06:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-relationship-executive-talent-acquaintance-gwalior-patna-ranchi-0-to-5-years-031026001908"
+  },
+  {
+   "source_job_id": "021026010510",
+   "title": "Non Voice Process Executive || International BPO ||",
+   "company": "Talent Acquaintance",
+   "location": "Patna",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:56:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-non-voice-process-executive-international-bpo-talent-acquaintance-siliguri-patna-surat-0-to-5-years-021026010510"
+  },
+  {
+   "source_job_id": "141026504121",
+   "title": "Office Assistant",
+   "company": "Bihar Techno Group",
+   "location": "Patna",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T17:58:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-office-assistant-bihar-techno-group-bhagalpur-muzaffarpur-patna-gaya-0-to-1-years-141026504121"
+  },
+  {
+   "source_job_id": "061026503657",
+   "title": "Data Entry Operator",
+   "company": "Globus Informatics",
+   "location": "Patna",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T16:50:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-data-entry-operator-globus-informatics-india-pvt-ltd-bhagalpur-muzaffarpur-patna-gaya-0-to-2-years-061026503657"
+  }
+ ]
+}

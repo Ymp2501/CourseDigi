@@ -1,0 +1,56 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "qpAXGhCPkjFQXDFpc",
+ "fetched_at": "2026-10-26T14:17:57.061Z",
+ "city": "bhubaneswar",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Bhubaneswar",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 50,
+  "datePosted": "14"
+ },
+ "items_fetched": 3,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0013,
+ "items": [
+  {
+   "source_job_id": "43c1e7f3773c108b",
+   "title": "Social Media Executive (SME)",
+   "company": "Qualysec Technologies Pvt Ltd",
+   "location": "Bhubaneswar",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T12:36:29.214Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=43c1e7f3773c108b"
+  },
+  {
+   "source_job_id": "809eaeba93a3fd3a",
+   "title": "Social Media Executive",
+   "company": "BLOCKBUSTERS",
+   "location": "Bhubaneswar",
+   "salary_text": "₹10,000 - ₹18,000 a month",
+   "employment_type": "Full-time, Freelance",
+   "posted_at": "2026-10-22T07:28:20.043Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=809eaeba93a3fd3a"
+  },
+  {
+   "source_job_id": "7d61b4d9305e0528",
+   "title": "Social Media Executive",
+   "company": "Blockbuster",
+   "location": "Bhubaneswar",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time, Freelance",
+   "posted_at": "2026-10-22T07:22:25.311Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7d61b4d9305e0528"
+  }
+ ]
+}

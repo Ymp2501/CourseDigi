@@ -1,0 +1,298 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "7MzIyqDrZ8rOJrbHV",
+ "fetched_at": "2026-10-26T14:20:46.312Z",
+ "city": "chennai",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Chennai",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "261026026874",
+   "title": "Accounts Associate",
+   "company": "Quess IT Solutions",
+   "location": "Chennai",
+   "salary_text": "1.25-2 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T18:02:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-associate-quess-it-solutions-chennai-0-to-0-years-261026026874"
+  },
+  {
+   "source_job_id": "270526015189",
+   "title": "Retail Pharmacist",
+   "company": "Apollo Knowledge Ventures Limited",
+   "location": "Chennai",
+   "salary_text": "2.25-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T16:39:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-retail-pharmacist-apollo-knowledge-ventures-limited-chennai-bengaluru-0-to-5-years-270526015189"
+  },
+  {
+   "source_job_id": "261026007769",
+   "title": "Pharmacist",
+   "company": "M V Hospital",
+   "location": "Chennai",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T12:42:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-m-v-hospital-chennai-0-to-5-years-261026007769"
+  },
+  {
+   "source_job_id": "261026006775",
+   "title": "Pharmacist",
+   "company": "bigbasket",
+   "location": "Chennai",
+   "salary_text": "3-3.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T12:18:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-bigbasket-chennai-coimbatore-0-to-1-years-261026006775"
+  },
+  {
+   "source_job_id": "261026005173",
+   "title": "Accounts Executive",
+   "company": "Amrutha Business Solution",
+   "location": "Chennai",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T11:36:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-executive-amrutha-business-solution-chennai-0-to-3-years-261026005173"
+  },
+  {
+   "source_job_id": "231026032274",
+   "title": "Account Executive",
+   "company": "RRD",
+   "location": "Chennai",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T18:59:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-rrd-chennai-0-to-1-years-231026032274"
+  },
+  {
+   "source_job_id": "061026000096",
+   "title": "Account & Admin Executive",
+   "company": "Phoeneix Process Automation",
+   "location": "Chennai",
+   "salary_text": "1.2-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T18:33:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-admin-executive-phoeneix-process-automation-chennai-0-to-3-years-061026000096"
+  },
+  {
+   "source_job_id": "231026020656",
+   "title": "Cashier",
+   "company": "Manpowergroup Services India",
+   "location": "Chennai",
+   "salary_text": "2.75-3.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T13:17:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-manpowergroup-services-india-chennai-0-to-0-years-231026020656"
+  },
+  {
+   "source_job_id": "231026012162",
+   "title": "Retail Pharmacist",
+   "company": "Apollo Knowledge Ventures Limited",
+   "location": "Chennai",
+   "salary_text": "1.5-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T10:28:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-retail-pharmacist-apollo-knowledge-ventures-limited-chennai-bengaluru-tamilnadu-0-to-5-years-231026012162"
+  },
+  {
+   "source_job_id": "231026010953",
+   "title": "Direct Banking Voice Process/ non Voice Process",
+   "company": "Creative Hands HR",
+   "location": "Chennai",
+   "salary_text": "2.75-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T09:53:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-direct-banking-voice-process-non-voice-process-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-231026010953"
+  },
+  {
+   "source_job_id": "221026016807",
+   "title": "Walk-in || Accountant",
+   "company": "Anora Semiconductor Labs",
+   "location": "Chennai",
+   "salary_text": "50,000-2.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T12:44:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-anora-semiconductor-labs-chennai-0-to-3-years-221026016807"
+  },
+  {
+   "source_job_id": "221026009592",
+   "title": "Walk-in -Interview- Accounts Assistant",
+   "company": "Rane Group",
+   "location": "Chennai",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-22T10:15:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-walk-in-interview-accounts-assistant-rane-group-chennai-0-to-1-years-221026009592"
+  },
+  {
+   "source_job_id": "211026026131",
+   "title": "Accountant",
+   "company": "SJV Marine Electronics",
+   "location": "Chennai",
+   "salary_text": "50,000-1.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T22:00:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-sjv-marine-electronics-chennai-0-to-2-years-211026026131"
+  },
+  {
+   "source_job_id": "211026025853",
+   "title": "Pro Accountant",
+   "company": "Synmac Consultants Pvt. Ltd.",
+   "location": "Chennai",
+   "salary_text": "90,000-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T21:07:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pro-accountant-synmac-consultants-pvt-ltd-chennai-bengaluru-delhi-ncr-0-to-5-years-211026025853"
+  },
+  {
+   "source_job_id": "211026025693",
+   "title": "Office Operations Executive",
+   "company": "Calibre Infotech",
+   "location": "Chennai",
+   "salary_text": "3.5-4 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T20:32:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-office-operations-executive-calibre-infotech-karur-chennai-coimbatore-0-to-0-years-211026025693"
+  },
+  {
+   "source_job_id": "211026011952",
+   "title": "Telecaller Executive / Sales Executive",
+   "company": "SPARKLINE BIZ SOLUTIONS",
+   "location": "Chennai",
+   "salary_text": "1-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T13:30:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecaller-executive-sales-executive-sparkline-biz-solutions-chennai-0-to-1-years-211026011952"
+  },
+  {
+   "source_job_id": "201026009255",
+   "title": "Account Executive",
+   "company": "Spartan Technologies",
+   "location": "Chennai",
+   "salary_text": "4-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-20T14:54:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-spartan-technologies-kochi-vijayawada-hyderabad-mysuru-ahmedabad-chennai-coimbatore-bengaluru-mumbai-all-areas-0-to-5-years-201026009255"
+  },
+  {
+   "source_job_id": "201026008306",
+   "title": "Cashier",
+   "company": "Amaravathi Restaurants",
+   "location": "Chennai",
+   "salary_text": "2.16-2.4 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-20T12:38:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-amaravathi-restaurants-chennai-0-to-1-years-201026008306"
+  },
+  {
+   "source_job_id": "100726023446",
+   "title": "Pharmacist",
+   "company": "Apollo Knowledge Ventures Limited",
+   "location": "Chennai",
+   "salary_text": "50,000-2.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T18:10:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-apollo-knowledge-ventures-limited-chennai-0-to-3-years-100726023446"
+  },
+  {
+   "source_job_id": "161026021696",
+   "title": "Customer Service Assistant",
+   "company": "MARKS & SPENCER (M&S)",
+   "location": "Chennai",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T16:35:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-assistant-marks-spencer-m-s-hyderabad-chennai-bengaluru-0-to-4-years-161026021696"
+  },
+  {
+   "source_job_id": "161026008324",
+   "title": "Account Executive",
+   "company": "Layots",
+   "location": "Chennai",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T10:08:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-layots-chennai-0-to-2-years-161026008324"
+  },
+  {
+   "source_job_id": "151026031959",
+   "title": "Accounts Trainee",
+   "company": "Apps Business It Solutions",
+   "location": "Chennai",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T18:36:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-trainee-apps-business-it-solutions-private-limited-chennai-0-to-3-years-151026031959"
+  },
+  {
+   "source_job_id": "190926017252",
+   "title": "Retail Pharmacist",
+   "company": "Apollo Knowledge Ventures Limited",
+   "location": "Chennai",
+   "salary_text": "2.25-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T12:38:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-retail-pharmacist-apollo-knowledge-ventures-limited-puducherry-chennai-kanchipuram-0-to-5-years-190926017252"
+  },
+  {
+   "source_job_id": "141026040513",
+   "title": "Vacancy For Accountant",
+   "company": "Synmac Consultants Pvt. Ltd.",
+   "location": "Chennai",
+   "salary_text": "70,000-2.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T20:39:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-vacancy-for-accountant-synmac-consultants-pvt-ltd-chennai-bengaluru-delhi-ncr-0-to-5-years-141026040513"
+  },
+  {
+   "source_job_id": "141026036972",
+   "title": "Accountant",
+   "company": "Nihon Edutech",
+   "location": "Chennai",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T17:52:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-nihon-edutech-chennai-0-to-3-years-141026036972"
+  }
+ ]
+}

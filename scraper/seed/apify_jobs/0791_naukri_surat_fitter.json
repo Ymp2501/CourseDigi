@@ -1,0 +1,122 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "sQNYZNgQx1ZLKfixV",
+ "fetched_at": "2026-10-26T14:17:59.224Z",
+ "city": "surat",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Surat",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 9,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0046,
+ "items": [
+  {
+   "source_job_id": "250826027220",
+   "title": "Lift Technician",
+   "company": "Fluxus Elevators",
+   "location": "Surat",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-17T18:00:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-lift-technician-fluxus-elevators-varanasi-bhopal-surat-0-to-3-years-250826027220"
+  },
+  {
+   "source_job_id": "151026031852",
+   "title": "Machine Operator",
+   "company": "Magno Fire Safety Services",
+   "location": "Surat",
+   "salary_text": "2-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T18:33:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machine-operator-magno-fire-safety-services-pune-chennai-surat-0-to-3-years-151026031852"
+  },
+  {
+   "source_job_id": "101026012074",
+   "title": "Iti Technician",
+   "company": "Staffing Mart Surat",
+   "location": "Surat",
+   "salary_text": "2.25-3.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-10T13:21:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-technician-staffing-mart-surat-navsari-ankleshwar-surat-0-to-2-years-101026012074"
+  },
+  {
+   "source_job_id": "091026027008",
+   "title": "Instrumentation Technician",
+   "company": "Staffing Mart Surat",
+   "location": "Surat",
+   "salary_text": "1-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T16:35:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-instrumentation-technician-staffing-mart-surat-bharuch-valsad-ankleshwar-surat-halol-vadodara-0-to-2-years-091026027008"
+  },
+  {
+   "source_job_id": "071026017854",
+   "title": "ITI Technician",
+   "company": "PTS Automation",
+   "location": "Surat",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T11:38:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-technician-pts-automation-surat-0-to-2-years-071026017854"
+  },
+  {
+   "source_job_id": "011026018595",
+   "title": "Iti Fitter",
+   "company": "PGP Glass",
+   "location": "Surat",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-02T16:08:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-ansa-decoglass-pvt-ltd-surat-0-to-5-years-011026018595"
+  },
+  {
+   "source_job_id": "020626005767",
+   "title": "Fitter Technician",
+   "company": "Barot Consultancy Services",
+   "location": "Surat",
+   "salary_text": "90,000-2.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T23:56:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fitter-technician-barot-consultancy-services-surat-0-to-3-years-020626005767"
+  },
+  {
+   "source_job_id": "290926040797",
+   "title": "fabrication fitter / welder",
+   "company": "Barot Consultancy Services",
+   "location": "Surat",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T20:15:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fabrication-fitter-welder-barot-consultancy-services-surat-0-to-5-years-290926040797"
+  },
+  {
+   "source_job_id": "300926504466",
+   "title": "Technician",
+   "company": "G4S",
+   "location": "Surat",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T17:29:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technician-g4s-corporate-services-india-pvt-ltd-jamnagar-ahmedabad-rajkot-surat-vadodara-0-to-1-years-300926504466"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "8XUsbiQo0yIs5Kp8G",
+ "fetched_at": "2026-10-26T14:19:40.000Z",
+ "city": "kolkata",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Kolkata",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 50,
+  "datePosted": "14"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0015,
+ "items": [
+  {
+   "source_job_id": "9e1dcf0a439ec41d",
+   "title": "Social Media Executive",
+   "company": "Digital Mitro Private Limited",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-16T12:57:10.372Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9e1dcf0a439ec41d"
+  },
+  {
+   "source_job_id": "79334991b759ef4b",
+   "title": "Urgent Opening for Social Media Executive",
+   "company": "Digital Mitro Private Limited",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T13:26:58.562Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=79334991b759ef4b"
+  },
+  {
+   "source_job_id": "8a6e4cbb8994c1d4",
+   "title": "Social Media Executive",
+   "company": "Ashika Stock Broking",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T05:33:55.705Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8a6e4cbb8994c1d4"
+  },
+  {
+   "source_job_id": "b36916090887f3e0",
+   "title": "Social Media Executive",
+   "company": "BALAJI FURNITECH",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T10:37:37.442Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b36916090887f3e0"
+  },
+  {
+   "source_job_id": "809de9e3c5e6b543",
+   "title": "Social Media Executive",
+   "location": "Kolkata",
+   "salary_text": "₹6,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T06:32:44.239Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=809de9e3c5e6b543"
+  }
+ ]
+}

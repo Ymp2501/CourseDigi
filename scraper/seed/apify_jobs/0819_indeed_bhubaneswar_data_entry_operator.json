@@ -1,0 +1,146 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "auD5jx9M8iEjNwLVM",
+ "fetched_at": "2026-10-26T14:16:34.121Z",
+ "city": "bhubaneswar",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Bhubaneswar",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 12,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0022,
+ "items": [
+  {
+   "source_job_id": "f0c63ba729f1166c",
+   "title": "Data Entry Operator (DEO)",
+   "company": "INBOW LABS PRIVATE LIMITED",
+   "location": "Bhubaneswar",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-15T20:28:31.369Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f0c63ba729f1166c"
+  },
+  {
+   "source_job_id": "e55dcdc196385133",
+   "title": "Back Office Executive",
+   "location": "Bhubaneswar",
+   "salary_text": "₹10,635 - ₹30,964 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T07:36:00.343Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e55dcdc196385133"
+  },
+  {
+   "source_job_id": "[redacted]e60451",
+   "title": "Back Office Executive",
+   "company": "PRC Transline",
+   "location": "OR (outside the city)",
+   "salary_text": "₹20,000 - ₹25,557 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-13T05:58:28.598Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6822924407e60451"
+  },
+  {
+   "source_job_id": "8b04921207735897",
+   "title": "Back Office Executive",
+   "company": "ROYAL INKJET SOLUTIONS",
+   "location": "Bhubaneswar",
+   "salary_text": "₹12,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-17T17:06:17.785Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8b04921207735897"
+  },
+  {
+   "source_job_id": "2219cfa4ab10bcf0",
+   "title": "Back Office Executive",
+   "location": "Bhubaneswar",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-20T08:20:49.516Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2219cfa4ab10bcf0"
+  },
+  {
+   "source_job_id": "440497467f9cae71",
+   "title": "Back Office Executive",
+   "company": "SURYA INTERNATIONAL",
+   "location": "Bhubaneswar",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T12:59:32.345Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=440497467f9cae71"
+  },
+  {
+   "source_job_id": "96f4fc442d6a4b57",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Panch Industries",
+   "location": "Bhubaneswar",
+   "salary_text": "₹20,000 - ₹25,523 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T05:54:38.902Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=96f4fc442d6a4b57"
+  },
+  {
+   "source_job_id": "24853e0472b15f4f",
+   "title": "Back Office Executive (Operations)",
+   "company": "ROYAL INKJET SOLUTIONS",
+   "location": "Bhubaneswar",
+   "salary_text": "₹12,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-19T15:37:13.806Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=24853e0472b15f4f"
+  },
+  {
+   "source_job_id": "15ed0bf38839462f",
+   "title": "Back Office Executive",
+   "company": "Vishal Digital",
+   "location": "Bhubaneswar",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-17T12:04:21.160Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=15ed0bf38839462f"
+  },
+  {
+   "source_job_id": "386c72a2235740e5",
+   "title": "Back Office Executive",
+   "company": "Khushbu Auto Finance Limited",
+   "location": "Bhubaneswar",
+   "salary_text": "₹13,000 - ₹32,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-17T12:01:38.226Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=386c72a2235740e5"
+  },
+  {
+   "source_job_id": "afdfef525e324b86",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "GrainLeap",
+   "location": "Bhubaneswar",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Internship",
+   "posted_at": "2026-10-14T12:07:14.969Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=afdfef525e324b86"
+  },
+  {
+   "source_job_id": "70aa5a72a191a991",
+   "title": "Advanced Excel Data Entry Operator",
+   "company": "Exim Logistics Pvt Ltd",
+   "location": "Bhubaneswar",
+   "salary_text": "₹10,000 - ₹13,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T07:06:12.988Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=70aa5a72a191a991"
+  }
+ ]
+}

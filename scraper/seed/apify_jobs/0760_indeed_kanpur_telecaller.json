@@ -1,0 +1,148 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "guZzZc2BBoIMVaz5c",
+ "fetched_at": "2026-10-26T14:19:04.746Z",
+ "city": "kanpur",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Kanpur",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 13,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0023,
+ "items": [
+  {
+   "source_job_id": "1fe3bd1c99d544eb",
+   "title": "Field Sales Executive – B2B / Scientific Products",
+   "company": "SMD laboratory",
+   "location": "UP (outside the city)",
+   "salary_text": "₹12,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-26T06:24:59.128Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1fe3bd1c99d544eb"
+  },
+  {
+   "source_job_id": "b7860da6b8ca1f75",
+   "title": "Field Sales Executive",
+   "company": "Trash tokri service management private limited",
+   "location": "UP (outside the city)",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T14:44:46.070Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b7860da6b8ca1f75"
+  },
+  {
+   "source_job_id": "cef66fedbb0110ba",
+   "title": "Field Sales Executive",
+   "location": "UP (outside the city)",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T12:14:14.663Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cef66fedbb0110ba"
+  },
+  {
+   "source_job_id": "4f22edbf5fa0a8ad",
+   "title": "Telecaller & Clinic Support Executive",
+   "company": "TICOMP HEELS PVT LTD",
+   "location": "UP (outside the city)",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T08:43:59.242Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4f22edbf5fa0a8ad"
+  },
+  {
+   "source_job_id": "f06a99014900e057",
+   "title": "Receptionist, telecaller",
+   "company": "Due dial Services Pvt Ltd",
+   "location": "UP (outside the city)",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T14:20:10.991Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f06a99014900e057"
+  },
+  {
+   "source_job_id": "acbbf02396e70342",
+   "title": "Job Title: Field Sales Executive – Plywood & Laminates",
+   "company": "R.K.SANITARY & HARDWARE",
+   "location": "UP (outside the city)",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T18:07:34.227Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=acbbf02396e70342"
+  },
+  {
+   "source_job_id": "2c53dfbe2bab1e7a",
+   "title": "Field Sales Executive",
+   "location": "UP (outside the city)",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time, Freelance",
+   "posted_at": "2026-10-21T16:59:56.112Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2c53dfbe2bab1e7a"
+  },
+  {
+   "source_job_id": "3fc94b8df8a727e7",
+   "title": "Telecaller – Matrimonial Services",
+   "company": "DDEW SOCIETY",
+   "location": "UP (outside the city)",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T10:35:29.289Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3fc94b8df8a727e7"
+  },
+  {
+   "source_job_id": "4f170adfefcf125a",
+   "title": "Senior Telecaller in IVF",
+   "company": "Pravi IVF & Fertility Centre",
+   "location": "Kanpur",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T09:06:46.858Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4f170adfefcf125a"
+  },
+  {
+   "source_job_id": "43d1498f77c1e110",
+   "title": "Telecallers- Home Loan & LAP",
+   "location": "UP (outside the city)",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T06:57:21.867Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=43d1498f77c1e110"
+  },
+  {
+   "source_job_id": "4d25b85000175c7a",
+   "title": "Senior Field Sales Executive",
+   "location": "Kanpur",
+   "salary_text": "₹30,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T12:16:32.442Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4d25b85000175c7a"
+  },
+  {
+   "source_job_id": "673e389b823ab9e5",
+   "title": "Senior Telecaller",
+   "company": "Shreepad Construction Company",
+   "location": "UP (outside the city)",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T09:53:06.580Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=673e389b823ab9e5"
+  },
+  {
+   "source_job_id": "9b21cd7ddb749945",
+   "title": "Field Sales Executive",
+   "company": "DUGONG INTERNATIONAL PVT LTD",
+   "location": "UP (outside the city)",
+   "salary_text": "₹30,514 - ₹40,138 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T04:51:15.636Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9b21cd7ddb749945"
+  }
+ ]
+}

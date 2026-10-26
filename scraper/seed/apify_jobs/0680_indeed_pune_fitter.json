@@ -1,0 +1,141 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "AsOMEHU5ksUtMNmVG",
+ "fetched_at": "2026-10-26T14:21:30.622Z",
+ "city": "pune",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Pune",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 12,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0022,
+ "items": [
+  {
+   "source_job_id": "985545c1e3036202",
+   "title": "CNC Operator/Setter",
+   "location": "Pune",
+   "salary_text": "₹23,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T06:23:06.785Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=985545c1e3036202"
+  },
+  {
+   "source_job_id": "d7b2a8b0b8a1f16d",
+   "title": "Senior Fitter",
+   "company": "NANDAN GSE",
+   "location": "MH (outside the city)",
+   "employment_type": "Full-time",
+   "posted_at": "2026-05-23T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d7b2a8b0b8a1f16d"
+  },
+  {
+   "source_job_id": "4d217f4636543404",
+   "title": "Mechanical ITI Fitter (For Assembly)",
+   "company": "Growth Automation",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Part-time, Full-time",
+   "posted_at": "2026-10-23T07:24:34.957Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4d217f4636543404"
+  },
+  {
+   "source_job_id": "a468b49530d34301",
+   "title": "Fitter",
+   "company": "Bharat Technoplast Pvt Ltd",
+   "location": "Pune",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T05:33:53.121Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a468b49530d34301"
+  },
+  {
+   "source_job_id": "e83e6a3f2cdbfe66",
+   "title": "VMC and CNC Operator",
+   "company": "Bharat Technoplast Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹30,000 - ₹36,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-26T07:02:43.708Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e83e6a3f2cdbfe66"
+  },
+  {
+   "source_job_id": "6a1dad8505708554",
+   "title": "Fitter",
+   "company": "Statfield India Private Limited",
+   "location": "Pune",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T04:48:50.909Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6a1dad8505708554"
+  },
+  {
+   "source_job_id": "0784c7529fdee85c",
+   "title": "ITI-Fitter",
+   "company": "SAJ TEST PLANT PVT. LTD",
+   "location": "Pune",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-21T07:01:13.744Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0784c7529fdee85c"
+  },
+  {
+   "source_job_id": "a8967d0a16456bd8",
+   "title": "Fabrication Fitter Pune Location",
+   "company": "Trailer Louault India Pvt Ltd",
+   "location": "Pune",
+   "salary_text": "₹30,000 - ₹32,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T06:49:11.312Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a8967d0a16456bd8"
+  },
+  {
+   "source_job_id": "61c43fa8c9fea221",
+   "title": "Maintenance Fitter",
+   "company": "Bharat Technoplast Pvt Ltd",
+   "location": "Pune",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T05:31:17.602Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=61c43fa8c9fea221"
+  },
+  {
+   "source_job_id": "bd0b18d902f67dca",
+   "title": "ITI TECHNICIAN FITTER",
+   "location": "Pune",
+   "salary_text": "₹17,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T10:14:15.926Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bd0b18d902f67dca"
+  },
+  {
+   "source_job_id": "98d7c2a276a62576",
+   "title": "Mould Fitter",
+   "company": "Bharat Technoplast Pvt Ltd",
+   "location": "Pune",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-22T10:34:20.074Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=98d7c2a276a62576"
+  },
+  {
+   "source_job_id": "a318676aa362faba",
+   "title": "Welder/Fitter",
+   "company": "Fine art automation & robotics",
+   "location": "Pune",
+   "salary_text": "₹11,000 - ₹22,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Student job, Permanent, Fresher, Full-time, Contractual / Temporary, Internship",
+   "posted_at": "2026-10-26T08:06:34.535Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a318676aa362faba"
+  }
+ ]
+}

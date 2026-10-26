@@ -1,0 +1,67 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "h0VFyd3YDgY6xFK8R",
+ "fetched_at": "2026-10-26T14:19:58.334Z",
+ "city": "kanpur",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Kanpur",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "d39f26e9326f387a",
+   "title": "Content Creator & Social Media Executive – Multi-Brand",
+   "company": "Jithvar Consultancy Services",
+   "location": "UP (outside the city)",
+   "salary_text": "₹240,000 - ₹420,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T09:27:43.241Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d39f26e9326f387a"
+  },
+  {
+   "source_job_id": "a74a79784b82055c",
+   "title": "Tailor",
+   "company": "An’era By Asmita Verma",
+   "location": "Kanpur",
+   "salary_text": "₹13,000 - ₹14,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T07:58:26.345Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a74a79784b82055c"
+  },
+  {
+   "source_job_id": "6d2a72106cc09245",
+   "title": "Car seat cover tailor",
+   "company": "AUTOKRAFT",
+   "location": "UP (outside the city)",
+   "salary_text": "₹17,000 - ₹25,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-23T08:37:08.413Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6d2a72106cc09245"
+  },
+  {
+   "source_job_id": "724938b1eeb85db5",
+   "title": "Social Media Executive",
+   "company": "Flairup",
+   "location": "UP (outside the city)",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T15:16:07.374Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=724938b1eeb85db5"
+  }
+ ]
+}

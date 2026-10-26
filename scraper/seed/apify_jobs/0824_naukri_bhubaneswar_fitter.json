@@ -1,0 +1,349 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "MWz2ByXL3rvKZaK7a",
+ "fetched_at": "2026-10-26T14:19:12.951Z",
+ "city": "bhubaneswar",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Bhubaneswar",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 30,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.013,
+ "items": [
+  {
+   "source_job_id": "300926027706",
+   "title": "Machine Operator",
+   "company": "Xcess Manpower",
+   "location": "(outside the city)",
+   "salary_text": "1.5-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T19:37:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machine-operator-xcess-manpower-ahmedabad-0-to-2-years-300926027706"
+  },
+  {
+   "source_job_id": "261026022034",
+   "title": "Iti Fitter",
+   "company": "KK Hr Services",
+   "location": "(outside the city)",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T17:23:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-kk-hr-services-ahmedabad-0-to-2-years-261026022034"
+  },
+  {
+   "source_job_id": "261026021047",
+   "title": "VMC Operator / CNC Operator",
+   "company": "Job Junction India",
+   "location": "(outside the city)",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T17:15:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-vmc-operator-cnc-operator-junction-india-bengaluru-0-to-2-years-261026021047"
+  },
+  {
+   "source_job_id": "071026020211",
+   "title": "Site Supervisor (Construction, Renovation, Interior)",
+   "company": "Homelane",
+   "location": "(outside the city)",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T15:58:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-site-supervisor-construction-renovation-interior-homelane-bengaluru-0-to-0-years-071026020211"
+  },
+  {
+   "source_job_id": "261026011342",
+   "title": "Operator Technician Job",
+   "company": "Grey Matter Resources",
+   "location": "(outside the city)",
+   "salary_text": "1.75-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-26T14:44:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operator-technician-grey-matter-resources-aluva-0-to-1-years-261026011342"
+  },
+  {
+   "source_job_id": "261026010826",
+   "title": "CNC Setter cum Operator",
+   "company": "Hire Hubb",
+   "location": "(outside the city)",
+   "salary_text": "2.75-7.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T14:28:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-setter-operator-hire-hubb-hosur-coimbatore-bengaluru-0-to-5-years-261026010826"
+  },
+  {
+   "source_job_id": "031026005997",
+   "title": "Maintenance Technician",
+   "company": "Devyani International",
+   "location": "(outside the city)",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T12:29:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-maintenance-technician-devyani-international-vijayawada-kottayam-kondapur-0-to-5-years-031026005997"
+  },
+  {
+   "source_job_id": "261026005780",
+   "title": "Technician / Fitter",
+   "company": "TeamLease Digital",
+   "location": "(outside the city)",
+   "salary_text": "2-3.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T11:52:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technician-fitter-teamlease-digital-chennai-0-to-2-years-261026005780"
+  },
+  {
+   "source_job_id": "261026005158",
+   "title": "Walk-In Interview @ Sun Pharam Dadra For B. Sc / Diploma/ ITI Freshers",
+   "company": "Sun Pharma",
+   "location": "(outside the city)",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-26T11:35:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-walk-in-interview-sun-pharam-dadra-for-b-sc-diploma-iti-freshers-sun-pharma-dadra-nagar-haveli-0-to-0-years-261026005158"
+  },
+  {
+   "source_job_id": "300326029493",
+   "title": "VMC / CNC Operator For Tool & Die Manufacturing",
+   "company": "Everest Tooling And Indestry",
+   "location": "(outside the city)",
+   "salary_text": "2.75-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T11:31:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-vmc-cnc-operator-for-tool-die-manufacturing-everest-tooling-and-indestry-ambattur-chittaurgarh-chennai-0-to-5-years-300326029493"
+  },
+  {
+   "source_job_id": "261026002819",
+   "title": "Cnc Operator",
+   "company": "Sitics Logistic Solutions",
+   "location": "(outside the city)",
+   "salary_text": "2.25-3.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-26T10:23:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-operator-sitics-logistic-solutions-coimbatore-0-to-2-years-261026002819"
+  },
+  {
+   "source_job_id": "261026002588",
+   "title": "Iti Welder / Fitter",
+   "company": "New Tech Industries",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T10:14:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-welder-fitter-new-tech-industries-mangaluru-0-to-1-years-261026002588"
+  },
+  {
+   "source_job_id": "261026001609",
+   "title": "Iti Fitter",
+   "company": "Raj Office Solutions",
+   "location": "(outside the city)",
+   "salary_text": "1.75-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T09:15:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-raj-office-solutions-bengaluru-0-to-1-years-261026001609"
+  },
+  {
+   "source_job_id": "010726015417",
+   "title": "Production Trainees & Operator (ITI / Diploma) - 15 Nos.",
+   "company": "Amani Hr Consultancy",
+   "location": "(outside the city)",
+   "salary_text": "1-1.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-25T18:55:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-trainees-operator-iti-diploma-15-nos-amani-hr-consultancy-palakkad-0-to-1-years-010726015417"
+  },
+  {
+   "source_job_id": "251026003894",
+   "title": "Production Engineer  Sheet Metal Fabrication",
+   "company": "Paras Engineering",
+   "location": "(outside the city)",
+   "salary_text": "2.5-6.5 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Freelance/Homebased",
+   "posted_at": "2026-10-25T11:54:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-engineer-sheet-metal-fabrication-paras-engineering-halol-karjan-vadodara-0-to-6-years-251026003894"
+  },
+  {
+   "source_job_id": "241026009740",
+   "title": "Quality Inspector",
+   "company": "Accurate Engineering Company",
+   "location": "(outside the city)",
+   "salary_text": "50,000-1.75 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T18:37:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-quality-inspector-accurate-engineering-company-pune-0-to-0-years-241026009740"
+  },
+  {
+   "source_job_id": "241026009667",
+   "title": "Quality Inspector",
+   "company": "Accurate Engineering Company",
+   "location": "(outside the city)",
+   "salary_text": "50,000-1.75 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T18:29:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-quality-inspector-accurate-engineering-company-pune-0-to-0-years-241026009667"
+  },
+  {
+   "source_job_id": "241026008388",
+   "title": "Mechanical Fitters",
+   "company": "Tds Placements",
+   "location": "(outside the city)",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T16:38:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mechanical-fitters-tds-placements-dera-bassi-0-to-3-years-241026008388"
+  },
+  {
+   "source_job_id": "241026004657",
+   "title": "Walk-in || MEP SITE Engineer / Electrical Supervisor / Plumbing Supervisor",
+   "company": "A & V Global Engineering",
+   "location": "(outside the city)",
+   "salary_text": "1.75-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T11:59:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mep-site-engineer-electrical-supervisor-plumbing-supervisor-a-v-global-engineering-ernakulam-kottayam-kozhikode-0-to-5-years-241026004657"
+  },
+  {
+   "source_job_id": "241026004398",
+   "title": "Operator",
+   "company": "CMD Precision Products",
+   "location": "(outside the city)",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T11:43:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operator-cmd-precision-products-pvt-ltd-chennai-0-to-2-years-241026004398"
+  },
+  {
+   "source_job_id": "231026034176",
+   "title": "Walk-in || Design and Product Development Engineer",
+   "company": "Essaar Elevator",
+   "location": "(outside the city)",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T22:38:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-design-and-product-development-engineer-essaar-elevator-chennai-0-to-6-years-231026034176"
+  },
+  {
+   "source_job_id": "231026029855",
+   "title": "Assembly Engineer",
+   "company": "Wellcare Oil Tools",
+   "location": "(outside the city)",
+   "salary_text": "3-3.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T17:45:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-assembly-engineer-wellcare-oil-tools-bhiwadi-0-to-2-years-231026029855"
+  },
+  {
+   "source_job_id": "231026029800",
+   "title": "CNC VMC Operator",
+   "company": "Kiswok Industries",
+   "location": "(outside the city)",
+   "salary_text": "1.5-1.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T17:44:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-vmc-operator-kiswok-industries-howrah-0-to-1-years-231026029800"
+  },
+  {
+   "source_job_id": "231026026317",
+   "title": "ITI Fitter Apprentice (NAPS) Kutch, Gujarat",
+   "company": "The Placer Noida",
+   "location": "(outside the city)",
+   "salary_text": "1.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T16:00:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-apprentice-naps-kutch-gujarat-the-placer-noida-anjar-kutch-0-to-1-years-231026026317"
+  },
+  {
+   "source_job_id": "231026017216",
+   "title": "CNC Programmer",
+   "company": "Kaira Machine Tools",
+   "location": "(outside the city)",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T14:59:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-programmer-kaira-machine-tools-navsari-0-to-2-years-231026017216"
+  },
+  {
+   "source_job_id": "231026021169",
+   "title": "ITI Apprentice - Medchal",
+   "company": "ITC",
+   "location": "(outside the city)",
+   "salary_text": "1.75-2 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-23T13:28:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-apprentice-medchal-itc-medchal-0-to-0-years-231026021169"
+  },
+  {
+   "source_job_id": "240726016270",
+   "title": "Service Engineer",
+   "company": "Panchsheel Filters",
+   "location": "(outside the city)",
+   "salary_text": "2.25-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T13:06:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-engineer-panchsheel-filters-pune-0-to-5-years-240726016270"
+  },
+  {
+   "source_job_id": "231026018795",
+   "title": "Mechanic",
+   "company": "Indus Motor Company",
+   "location": "(outside the city)",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T12:26:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mechanic-indus-motor-company-kottayam-0-to-2-years-231026018795"
+  },
+  {
+   "source_job_id": "170625017704",
+   "title": "CNC/ VMC Operator - 20 Positions",
+   "company": "Sai Placement",
+   "location": "(outside the city)",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T11:55:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-vmc-operator-20-positions-sai-placement-sanand-ahmedabad-vadodara-0-to-6-years-170625017704"
+  },
+  {
+   "source_job_id": "231026913427",
+   "title": "Operator III",
+   "company": "A.P. Moller Maersk",
+   "location": "(outside the city)",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T10:54:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operator-iii-maersk-global-service-centres-india-private-limited-shah-0-to-0-years-231026913427"
+  }
+ ]
+}

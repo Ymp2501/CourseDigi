@@ -1,0 +1,208 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "MVYfdlz7TMNFge8nf",
+ "fetched_at": "2026-10-26T14:16:40.411Z",
+ "city": "kolkata",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Kolkata",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 19,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0029,
+ "items": [
+  {
+   "source_job_id": "a26ef35925d6f51b",
+   "title": "Telecaller (CRM)",
+   "company": "Saboo Sarees Pvt Ltd",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T09:42:12.219Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a26ef35925d6f51b"
+  },
+  {
+   "source_job_id": "cdc91da612ab3df9",
+   "title": "Field Sales Executive",
+   "company": "Nexora Technologies",
+   "location": "Kolkata",
+   "salary_text": "₹14,000 - ₹50,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time, Contractual / Temporary, Internship, Freelance",
+   "posted_at": "2026-10-26T08:15:25.588Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cdc91da612ab3df9"
+  },
+  {
+   "source_job_id": "accb5b88f8be0e8a",
+   "title": "Sales Telecaller",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹16,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-25T20:16:18.465Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=accb5b88f8be0e8a"
+  },
+  {
+   "source_job_id": "f1d405e9283ba36f",
+   "title": "Telecaller",
+   "location": "Kolkata",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-25T13:28:09.545Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f1d405e9283ba36f"
+  },
+  {
+   "source_job_id": "e48a26bc84a11e0b",
+   "title": "Field Sales Executive",
+   "company": "The Hub Ops",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T19:38:10.925Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e48a26bc84a11e0b"
+  },
+  {
+   "source_job_id": "52e057ac640d0246",
+   "title": "Field Sales Executive",
+   "company": "FINPLUS ADVISORY SERVICES PRIVATE LIMITED",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T11:37:41.649Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=52e057ac640d0246"
+  },
+  {
+   "source_job_id": "bc33395dbd9b5898",
+   "title": "Telecaller Real estate",
+   "company": "NearMe Properties Pvt. Ltd",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T09:59:21.224Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bc33395dbd9b5898"
+  },
+  {
+   "source_job_id": "da6dde1cb754a237",
+   "title": "Sales Telecaller",
+   "company": "GNB Motors",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T05:46:53.064Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=da6dde1cb754a237"
+  },
+  {
+   "source_job_id": "6063c6754dc20b10",
+   "title": "Telecaller",
+   "location": "Kolkata",
+   "salary_text": "₹14,000 - ₹19,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T11:29:36.071Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6063c6754dc20b10"
+  },
+  {
+   "source_job_id": "855cb465a5cfaf86",
+   "title": "Telecaller Executive (Appointment Booking / No Direct Sales)",
+   "company": "CENITPRO PVT LTD",
+   "location": "Kolkata",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T13:48:24.905Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=855cb465a5cfaf86"
+  },
+  {
+   "source_job_id": "e5dbc820e52f494e",
+   "title": "Receptionist and telecaller",
+   "location": "Kolkata",
+   "salary_text": "₹6,000 - ₹8,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T10:08:24.711Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e5dbc820e52f494e"
+  },
+  {
+   "source_job_id": "a163368b561e1c67",
+   "title": "Field Sales Executive",
+   "company": "Vatech India Private Limited",
+   "location": "Kolkata",
+   "salary_text": "₹23,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T08:28:09.665Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a163368b561e1c67"
+  },
+  {
+   "source_job_id": "15bdbee36ad14f3f",
+   "title": "Telecaller",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-22T07:26:13.363Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=15bdbee36ad14f3f"
+  },
+  {
+   "source_job_id": "97e2778e27dd91ae",
+   "title": "Field Sales Executive",
+   "company": "METAHUD",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T21:17:09.116Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=97e2778e27dd91ae"
+  },
+  {
+   "source_job_id": "2fe91a4183af6299",
+   "title": "Field Sales Executive",
+   "company": "Moople Academy",
+   "location": "Kolkata",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T05:18:02.251Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2fe91a4183af6299"
+  },
+  {
+   "source_job_id": "fbbcb49e0188268e",
+   "title": "Field Sales Executive – Kolkata",
+   "company": "FINE WEB TECHNOLOGY",
+   "location": "Kolkata",
+   "salary_text": "₹7,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T07:14:08.577Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fbbcb49e0188268e"
+  },
+  {
+   "source_job_id": "19651c68bc0cd539",
+   "title": "Job Title: Travel Sales Executive / Telecaller",
+   "location": "Kolkata",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T16:34:51.283Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=19651c68bc0cd539"
+  },
+  {
+   "source_job_id": "056571f45bfaf083",
+   "title": "Field Sales Executive",
+   "company": "A2mation Technology Solution(OPC) Pvt Ltd",
+   "location": "Kolkata",
+   "salary_text": "₹7,000 - ₹12,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-13T10:14:02.559Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=056571f45bfaf083"
+  },
+  {
+   "source_job_id": "ef4192d6e8b54aea",
+   "title": "Field Sales Executive in Paints(offrole)",
+   "company": "ManpowerGroup",
+   "location": "WB (outside the city)",
+   "salary_text": "₹140,000 - ₹200,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T06:11:48.183Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ef4192d6e8b54aea"
+  }
+ ]
+}

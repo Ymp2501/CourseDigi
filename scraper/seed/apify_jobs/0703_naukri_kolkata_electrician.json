@@ -1,0 +1,81 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "RLdqUVwC9aYXWeeZs",
+ "fetched_at": "2026-10-26T14:18:30.000Z",
+ "city": "kolkata",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Kolkata",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "230926042669",
+   "title": "Electrical Engineer | Electrical Engineering | Fresher",
+   "company": "Nova Technologies",
+   "location": "Kolkata",
+   "salary_text": "4.5-6.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T19:32:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-electrical-engineering-fresher-nova-technologies-kolkata-hyderabad-chennai-0-to-1-years-230926042669"
+  },
+  {
+   "source_job_id": "051026016898",
+   "title": "Electrical Supervisor",
+   "company": "Paradigmit Technology Services",
+   "location": "Kolkata",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T15:38:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-supervisor-paradigmit-technology-services-kolkata-0-to-5-years-051026016898"
+  },
+  {
+   "source_job_id": "081026020374",
+   "title": "Production Technician",
+   "company": "Gowith Green E-Vehicles",
+   "location": "Kolkata",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T12:48:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-technician-gowith-green-e-vehicles-kolkata-0-to-2-years-081026020374"
+  },
+  {
+   "source_job_id": "011026021999",
+   "title": "Field Service Engineer",
+   "company": "BT Print",
+   "location": "Kolkata",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T15:09:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-service-engineer-bt-print-kolkata-0-to-1-years-011026021999"
+  },
+  {
+   "source_job_id": "270926000480",
+   "title": "Territory Growth Executive | Kolkata (Newtown & Saltlake)",
+   "company": "Human Before Resource",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-27T05:07:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-territory-growth-executive-kolkata-newtown-saltlake-human-before-resource-kolkata-rajarhat-0-to-5-years-270926000480"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "9fN7s5uFsl80NSsDZ",
+ "fetched_at": "2026-10-26T14:15:37.882Z",
+ "city": "bhubaneswar",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Bhubaneswar",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 3,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0013,
+ "items": [
+  {
+   "source_job_id": "e28ffce345441f6c",
+   "title": "Solar technician",
+   "company": "Sidux technology pvt ltd",
+   "location": "Bhubaneswar",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-22T05:46:04.380Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e28ffce345441f6c"
+  },
+  {
+   "source_job_id": "c8ec49fb81b380a4",
+   "title": "Solar technician",
+   "location": "OR (outside the city)",
+   "salary_text": "₹30,000 - ₹45,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T14:36:33.561Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c8ec49fb81b380a4"
+  },
+  {
+   "source_job_id": "8685bd80cfcc71e5",
+   "title": "Senior Electrician (PLC Automation)",
+   "location": "Bhubaneswar",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T06:34:07.626Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8685bd80cfcc71e5"
+  }
+ ]
+}

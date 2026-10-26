@@ -1,0 +1,45 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "hHeT0x1MuUB1c6Cl9",
+ "fetched_at": "2026-10-26T14:21:45.898Z",
+ "city": "indore",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Indore",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "2d43ac806ba9c228",
+   "title": "Plumber",
+   "company": "Sagmap Security Services Pvt Ltd( Sister company Alexiss facility services)",
+   "location": "Indore",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T05:04:29.508Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2d43ac806ba9c228"
+  },
+  {
+   "source_job_id": "60290363b3cd851f",
+   "title": "Maintenance Fitter",
+   "company": "D&H Secheron Electrodes Pvt Ltd",
+   "location": "Indore",
+   "salary_text": "₹9,200 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T09:37:16.219Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=60290363b3cd851f"
+  }
+ ]
+}

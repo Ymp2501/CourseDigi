@@ -1,0 +1,183 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "pCBEmfReiBW65DS0Y",
+ "fetched_at": "2026-10-26T14:21:30.000Z",
+ "city": "kolkata",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Kolkata",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 15,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.007,
+ "items": [
+  {
+   "source_job_id": "270426002080",
+   "title": "Retail Pharmacist",
+   "company": "Apollo Knowledge Ventures Limited",
+   "location": "Kolkata",
+   "salary_text": "1.5-2.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T17:15:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-retail-pharmacist-apollo-health-resources-kolkata-0-to-3-years-270426002080"
+  },
+  {
+   "source_job_id": "221026029823",
+   "title": "Account Executive",
+   "company": "Jblb Global Consultancy",
+   "location": "Kolkata",
+   "salary_text": "1.5-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T17:30:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-jblb-global-consultancy-kolkata-0-to-3-years-221026029823"
+  },
+  {
+   "source_job_id": "221026027993",
+   "title": "Cashier",
+   "company": "Anjali Jewellers",
+   "location": "Kolkata",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T17:10:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-anjali-jewellers-kolkata-purulia-tamluk-baruipur-sodepur-0-to-2-years-221026027993"
+  },
+  {
+   "source_job_id": "221026016757",
+   "title": "Accounts Executive",
+   "company": "Genius Consultants",
+   "location": "Kolkata",
+   "salary_text": "50,000-1 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T12:43:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-executive-genius-consultants-kolkata-0-to-1-years-221026016757"
+  },
+  {
+   "source_job_id": "141026022563",
+   "title": "Accountant",
+   "company": "Recex",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T13:10:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-recex-kolkata-0-to-5-years-141026022563"
+  },
+  {
+   "source_job_id": "141026018535",
+   "title": "Retail Pharmacist",
+   "company": "Zeelab Pharmacy",
+   "location": "Kolkata",
+   "salary_text": "1-2.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T12:21:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-retail-pharmacist-zeelab-pharmacy-kolkata-0-to-5-years-141026018535"
+  },
+  {
+   "source_job_id": "111026003734",
+   "title": "Accountant",
+   "company": "Instaventure",
+   "location": "Kolkata",
+   "salary_text": "1.5-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-11T14:28:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-instaventure-kolkata-0-to-5-years-111026003734"
+  },
+  {
+   "source_job_id": "031026007708",
+   "title": "Pharmacist",
+   "company": "HLL Lifecare",
+   "location": "Kolkata",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-03T17:05:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-hll-lifecare-kolkata-south-24-parganas-north-24-parganas-0-to-2-years-031026007708"
+  },
+  {
+   "source_job_id": "021026012092",
+   "title": "Medical Representative",
+   "company": "CAREER POINT",
+   "location": "Kolkata",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T16:33:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-medical-representative-career-point-guwahati-bhubaneswar-kolkata-0-to-1-years-021026012092"
+  },
+  {
+   "source_job_id": "290926022658",
+   "title": "Accounts Officer",
+   "company": "Epic Agro Products",
+   "location": "Kolkata",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T13:31:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-officer-epic-agro-products-kolkata-0-to-2-years-290926022658"
+  },
+  {
+   "source_job_id": "280926009658",
+   "title": "Account Executive",
+   "company": "Vogue By Ritu",
+   "location": "Kolkata",
+   "salary_text": "2.25-2.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T12:43:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-vogue-by-ritu-kolkata-0-to-3-years-280926009658"
+  },
+  {
+   "source_job_id": "261026500754",
+   "title": "Front Office Associate",
+   "company": "Marriott",
+   "location": "Kolkata",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T16:34:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-front-office-associate-marriott-kolkata-0-to-3-years-261026500754"
+  },
+  {
+   "source_job_id": "061026504533",
+   "title": "Customer Service Officer",
+   "company": "AU Small Finance Bank",
+   "location": "Kolkata",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T17:16:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-officer-au-financiers-india-limited-kolkata-0-to-7-years-061026504533"
+  },
+  {
+   "source_job_id": "280926504113",
+   "title": "Accounts Executive",
+   "company": "Growth Heist",
+   "location": "Kolkata",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:58:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-executive-growth-heist-kolkata-0-to-2-years-280926504113"
+  },
+  {
+   "source_job_id": "280926501174",
+   "title": "Promoter",
+   "company": "MARKS & SPENCER (M&S)",
+   "location": "Kolkata",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:28:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-promoter-marks-and-spencer-reliance-india-private-limited-kolkata-0-to-3-years-280926501174"
+  }
+ ]
+}

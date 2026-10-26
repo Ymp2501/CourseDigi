@@ -1,0 +1,63 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "PwXWWg85xWu4s7U4W",
+ "fetched_at": "2026-10-26T14:19:33.550Z",
+ "city": "kanpur",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Kanpur",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "d359eaf949867bce",
+   "title": "Accounts Assistant",
+   "company": "MEHROTRA BIOTECH PVT. LTD.",
+   "location": "UP (outside the city)",
+   "salary_text": "₹21,000 - ₹27,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T06:05:01.667Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d359eaf949867bce"
+  },
+  {
+   "source_job_id": "97f45830ef3de064",
+   "title": "Cashier",
+   "location": "Kanpur",
+   "salary_text": "₹8,300 - ₹14,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T14:57:09.140Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=97f45830ef3de064"
+  },
+  {
+   "source_job_id": "56ab6195db2b7d08",
+   "title": "Cashier",
+   "location": "UP (outside the city)",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T06:37:49.429Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=56ab6195db2b7d08"
+  },
+  {
+   "source_job_id": "1160059483f69ee2",
+   "title": "Cashier(restaurant)",
+   "location": "UP (outside the city)",
+   "salary_text": "₹8,300 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-13T05:07:58.546Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1160059483f69ee2"
+  }
+ ]
+}

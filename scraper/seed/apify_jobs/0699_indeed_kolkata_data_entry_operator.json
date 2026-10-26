@@ -1,0 +1,322 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "83acgaVWmbvcfZBmd",
+ "fetched_at": "2026-10-26T14:16:39.018Z",
+ "city": "kolkata",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Kolkata",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 30,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.004,
+ "items": [
+  {
+   "source_job_id": "1c83905ee2b8d690",
+   "title": "Back Office In-charge – Commodity Operations (MCX)",
+   "company": "Manu Stock Broking Pvt. Ltd.",
+   "location": "Kolkata",
+   "salary_text": "₹50,000 - ₹200,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-24T09:41:07.312Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1c83905ee2b8d690"
+  },
+  {
+   "source_job_id": "1279576b919e9c7a",
+   "title": "Back Office Executive – Mutual Fund Operations",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T11:19:38.229Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1279576b919e9c7a"
+  },
+  {
+   "source_job_id": "5e78a4f8bdbc414d",
+   "title": "Back Office Executive",
+   "company": "Nakamichi SecuritiesLtd",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-13T07:18:05.881Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5e78a4f8bdbc414d"
+  },
+  {
+   "source_job_id": "fee649d5480e29b9",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Noah Healthcare",
+   "location": "Kolkata",
+   "salary_text": "₹14,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T18:53:15.545Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fee649d5480e29b9"
+  },
+  {
+   "source_job_id": "d8c5f4bea54922d8",
+   "title": "Back Office and Admin",
+   "company": "Human and Emotion Learning Pvt. Ltd",
+   "location": "Kolkata",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-22T11:54:24.819Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d8c5f4bea54922d8"
+  },
+  {
+   "source_job_id": "af403bd1c56c4d27",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "PAR ENTERPRISES PVT LTD",
+   "location": "Kolkata",
+   "salary_text": "₹11,000 - ₹13,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-26T05:39:01.659Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=af403bd1c56c4d27"
+  },
+  {
+   "source_job_id": "be10c6930bf0165b",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "ZEBRA PACK PVT LTD",
+   "location": "Kolkata",
+   "salary_text": "₹11,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T09:56:14.410Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=be10c6930bf0165b"
+  },
+  {
+   "source_job_id": "4d80ba5cd622c0bc",
+   "title": "Back Office Executive",
+   "company": "Duas Knowledge Potli",
+   "location": "Kolkata",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T03:04:10.428Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4d80ba5cd622c0bc"
+  },
+  {
+   "source_job_id": "d93f122bd380a41b",
+   "title": "Back Office Executive",
+   "company": "Fashion World Garments Pvt Ltd",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T10:26:03.782Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d93f122bd380a41b"
+  },
+  {
+   "source_job_id": "a66db4b5524c16f9",
+   "title": "BACK OFFICE EXECUTIVE",
+   "company": "Bengal Sheet Metal Works",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T03:30:22.746Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a66db4b5524c16f9"
+  },
+  {
+   "source_job_id": "46ba004371845686",
+   "title": "Back Office Staff",
+   "company": "CANARA HSBC LIFE INSURANCE",
+   "location": "Kolkata",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-26T10:39:38.423Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=46ba004371845686"
+  },
+  {
+   "source_job_id": "b46c72c866f8d424",
+   "title": "Back Office Assistant",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T08:33:08.155Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b46c72c866f8d424"
+  },
+  {
+   "source_job_id": "3692fff674c3a6c0",
+   "title": "Back Office Executive",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T06:18:09.077Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3692fff674c3a6c0"
+  },
+  {
+   "source_job_id": "e424176cbdfee266",
+   "title": "Back Office Data Entry Operator",
+   "company": "Foxkin Solution",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹13,500 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T05:01:24.548Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e424176cbdfee266"
+  },
+  {
+   "source_job_id": "176b7dcfe32f70b9",
+   "title": "Senior back Office Executive(West Bengal Candidates apply only)",
+   "company": "Idinaso Allience Pvt Ltd",
+   "location": "Kolkata",
+   "salary_text": "₹17,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-24T13:41:43.061Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=176b7dcfe32f70b9"
+  },
+  {
+   "source_job_id": "5c4310377fa5effd",
+   "title": "Back Office Executive",
+   "company": "Envizn Labs",
+   "location": "Kolkata",
+   "salary_text": "₹14,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T09:59:55.827Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5c4310377fa5effd"
+  },
+  {
+   "source_job_id": "d6946d949fb2fef9",
+   "title": "Data Entry Operator Required - Kolkata",
+   "company": "Webgrity",
+   "location": "Kolkata",
+   "salary_text": "₹84,000 - ₹100,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T07:42:34.768Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d6946d949fb2fef9"
+  },
+  {
+   "source_job_id": "7b460b506f75d917",
+   "title": "Back Office Executive- Sales",
+   "company": "Rungta Greentech Limited",
+   "location": "Kolkata",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T12:55:02.548Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7b460b506f75d917"
+  },
+  {
+   "source_job_id": "d3cf5666f139ecdf",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Shree Ganesh Roadline",
+   "location": "Kolkata",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T11:35:09.863Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d3cf5666f139ecdf"
+  },
+  {
+   "source_job_id": "47937d50fdd2d33f",
+   "title": "Junior Back Office Executive(West Bengal Candidates apply only)",
+   "company": "Idinaso Allience Pvt Ltd",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T10:56:37.633Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=47937d50fdd2d33f"
+  },
+  {
+   "source_job_id": "731d68c1e4922b35",
+   "title": "Back Office Executive",
+   "company": "Trisita Engineering LLP",
+   "location": "Kolkata",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T08:46:25.684Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=731d68c1e4922b35"
+  },
+  {
+   "source_job_id": "311af6565091a562",
+   "title": "Back Office Engineer - Quotations & Sales Support",
+   "company": "Pooja Enterprises",
+   "location": "Kolkata",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T18:53:04.735Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=311af6565091a562"
+  },
+  {
+   "source_job_id": "806fdea708968d56",
+   "title": "Back Office Executive",
+   "company": "Balaji Niryaat Pvt. Ltd",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹17,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T11:01:59.355Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=806fdea708968d56"
+  },
+  {
+   "source_job_id": "200d00d4a45bfdc2",
+   "title": "Back Office Executive",
+   "company": "EFF N BEE MARKETING PVT LTD",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T10:39:22.245Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=200d00d4a45bfdc2"
+  },
+  {
+   "source_job_id": "da71c9933f399f47",
+   "title": "Sales and Marketing Assistant - Back Office Telecalling",
+   "company": "United Enterprises",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-22T10:24:53.980Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=da71c9933f399f47"
+  },
+  {
+   "source_job_id": "d2e003ef67da211c",
+   "title": "Data Entry Operator (DEO)",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T09:51:38.795Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d2e003ef67da211c"
+  },
+  {
+   "source_job_id": "ad783f6fb9a003ad",
+   "title": "AI Content & Back Office Executive",
+   "company": "BALAJI FURNITECH",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T08:43:06.974Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ad783f6fb9a003ad"
+  },
+  {
+   "source_job_id": "ecf3532bae4f07b4",
+   "title": "Insurance Back office",
+   "company": "BALAJI FURNITECH",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T07:45:46.435Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ecf3532bae4f07b4"
+  },
+  {
+   "source_job_id": "564ca8cf5fc88926",
+   "title": "Back Office Executive",
+   "company": "MAK Enterprise (House) India Pvt Ltd",
+   "location": "Kolkata",
+   "salary_text": "₹11,000 - ₹14,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-22T07:37:27.035Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=564ca8cf5fc88926"
+  },
+  {
+   "source_job_id": "5b082645ff3c7356",
+   "title": "Back Office Executive (Night Shift)",
+   "company": "OneMed & A2Z Solutions Pvt Ltd",
+   "location": "Kolkata",
+   "salary_text": "₹14,000 - ₹16,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-21T13:58:07.112Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5b082645ff3c7356"
+  }
+ ]
+}

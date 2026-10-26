@@ -1,0 +1,45 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "lMG25dH4AavQK964n",
+ "fetched_at": "2026-10-26T14:17:50.896Z",
+ "city": "kanpur",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Kanpur",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "3a7d914ae2f8d18b",
+   "title": "Licensed Wireman / Electrician",
+   "company": "SUNMICRO WORLD",
+   "location": "UP (outside the city)",
+   "salary_text": "₹13,700 - ₹22,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-15T13:18:37.808Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3a7d914ae2f8d18b"
+  },
+  {
+   "source_job_id": "4ad82d88adbf353b",
+   "title": "diploma iti electrician",
+   "location": "UP (outside the city)",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T06:49:23.606Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4ad82d88adbf353b"
+  }
+ ]
+}

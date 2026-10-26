@@ -1,0 +1,328 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "3PQwwHJDUlr7h1wsH",
+ "fetched_at": "2026-10-26T14:17:07.822Z",
+ "city": "chennai",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Chennai",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 29,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.0126,
+ "items": [
+  {
+   "source_job_id": "301124000085",
+   "title": "FRESH HVAC Engineer",
+   "company": "Trac Fujico Air Systems",
+   "location": "Chennai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-25T23:58:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresh-hvac-engineer-trac-fujico-air-systems-vijayawada-sriperumbudur-chennai-0-to-1-years-301124000085"
+  },
+  {
+   "source_job_id": "241026003119",
+   "title": "Electrical Supervisor",
+   "company": "Muthoot Finance",
+   "location": "Chennai",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T10:25:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-supervisor-muthoot-finance-chennai-0-to-1-years-241026003119"
+  },
+  {
+   "source_job_id": "231026034176",
+   "title": "Walk-in || Design and Product Development Engineer",
+   "company": "Essaar Elevator",
+   "location": "Chennai",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T22:38:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-design-and-product-development-engineer-essaar-elevator-chennai-0-to-6-years-231026034176"
+  },
+  {
+   "source_job_id": "230926042669",
+   "title": "Electrical Engineer | Electrical Engineering | Fresher",
+   "company": "Nova Technologies",
+   "location": "Chennai",
+   "salary_text": "4.5-6.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T19:32:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-electrical-engineering-fresher-nova-technologies-kolkata-hyderabad-chennai-0-to-1-years-230926042669"
+  },
+  {
+   "source_job_id": "231026020399",
+   "title": "Electrical Technician",
+   "company": "Bashgo Maintenance Services",
+   "location": "Chennai",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T13:03:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-technician-bashgo-maintenance-services-chennai-0-to-2-years-231026020399"
+  },
+  {
+   "source_job_id": "231026019752",
+   "title": "Urgent hiring For MST/ Electrical Technician @ Perungalathur",
+   "company": "ISS India",
+   "location": "Chennai",
+   "salary_text": "2.5-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T12:47:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-mst-electrical-technician-perungalathur-iss-india-chennai-0-to-3-years-231026019752"
+  },
+  {
+   "source_job_id": "221026026752",
+   "title": "Electrician",
+   "company": "Rainbow Electro Platers",
+   "location": "Chennai",
+   "salary_text": "2.16-2.64 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T16:57:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-rainbow-electro-platers-chennai-0-to-2-years-221026026752"
+  },
+  {
+   "source_job_id": "221026018737",
+   "title": "Electrical Technician",
+   "company": "Ig3 Infra",
+   "location": "Chennai",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T13:29:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-technician-ig3-infra-chennai-0-to-3-years-221026018737"
+  },
+  {
+   "source_job_id": "221026016819",
+   "title": "Iti Electrician",
+   "company": "GG Organics",
+   "location": "Chennai",
+   "salary_text": "2.25-2.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T12:45:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-electrician-gg-organics-exports-pvt-ltd-chennai-0-to-5-years-221026016819"
+  },
+  {
+   "source_job_id": "211026026650",
+   "title": "Service Engineer",
+   "company": "SJV Marine Electronics",
+   "location": "Chennai",
+   "salary_text": "50,000-2 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T23:25:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-engineer-sjv-marine-electronics-chennai-0-to-5-years-211026026650"
+  },
+  {
+   "source_job_id": "211026005487",
+   "title": "Solar Technician",
+   "company": "CIEL HR",
+   "location": "Chennai",
+   "salary_text": "50,000-2.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T11:04:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-technician-ciel-hr-chennai-0-to-2-years-211026005487"
+  },
+  {
+   "source_job_id": "160326016424",
+   "title": "MEE Operator",
+   "company": "Hubert Enviro Care Systems",
+   "location": "Chennai",
+   "salary_text": "1.75-2.75 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-17T11:11:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mee-operator-hubert-enviro-care-systems-chennai-0-to-4-years-160326016424"
+  },
+  {
+   "source_job_id": "280926009648",
+   "title": "Electrician",
+   "company": "M V Hospital",
+   "location": "Chennai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T14:34:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-m-v-hospital-chennai-0-to-5-years-280926009648"
+  },
+  {
+   "source_job_id": "131026014806",
+   "title": "Lift Technician - Installation, Maintenance & Service",
+   "company": "Talent Corner Hr Services",
+   "location": "Chennai",
+   "salary_text": "2-7 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T11:45:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-lift-technician-installation-maintenance-service-talent-corner-hr-services-madurai-chennai-coimbatore-0-to-5-years-131026014806"
+  },
+  {
+   "source_job_id": "210326008745",
+   "title": "Walk-in || Electrician - ITI/Diploma - Siruseri/Mambakkam- Exp: 0 To 5yrs",
+   "company": "Dr.Kamakshi Memorial Hospital",
+   "location": "Chennai",
+   "salary_text": "2.5-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-12T10:38:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-iti-diploma-siruseri-mambakkam-exp-0-to-5yrs-dr-kamakshi-memorial-hospital-chennai-0-to-5-years-210326008745"
+  },
+  {
+   "source_job_id": "081026043142",
+   "title": "Field Sales Executive",
+   "company": "CIEL HR",
+   "location": "Chennai",
+   "salary_text": "1.25-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T18:14:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-ciel-hr-chennai-vellore-0-to-1-years-081026043142"
+  },
+  {
+   "source_job_id": "081026035451",
+   "title": "Hiring For Freshers-Electrical Tech/STP Operator-Guduvacherry/Taramani",
+   "company": "Utility Projects and Services (UPSPL)",
+   "location": "Chennai",
+   "salary_text": "1.25-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T16:59:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-freshers-electrical-tech-stp-operator-guduvacherry-taramani-utility-projects-and-services-upspl-chennai-0-to-1-years-081026035451"
+  },
+  {
+   "source_job_id": "071026029122",
+   "title": "Electrical Maintenance Engineer",
+   "company": "Anora Semiconductor Labs",
+   "location": "Chennai",
+   "salary_text": "1-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T15:39:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-maintenance-engineer-anora-semiconductor-labs-chennai-0-to-5-years-071026029122"
+  },
+  {
+   "source_job_id": "071026020842",
+   "title": "UPS 1phase Service Engineer",
+   "company": "Novateur Electrical & Digital Systems",
+   "location": "Chennai",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-07T12:46:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ups-1phase-service-engineer-novateur-electrical-digital-systems-chennai-coimbatore-erode-0-to-1-years-071026020842"
+  },
+  {
+   "source_job_id": "031026002408",
+   "title": "Job Opening in Aboard For EEE Fresher",
+   "company": "Placenet Consultants",
+   "location": "Chennai",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-03T10:22:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-opening-in-aboard-for-eee-fresher-placenet-consultants-chennai-0-to-3-years-031026002408"
+  },
+  {
+   "source_job_id": "040926030295",
+   "title": "Electrical engineer - Chennai - Telecom",
+   "company": "Futurejobs",
+   "location": "Chennai",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-03T00:30:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-chennai-telecom-futurejobs-chennai-0-to-2-years-040926030295"
+  },
+  {
+   "source_job_id": "310326016993",
+   "title": "Urgent opening For 'Technician' role",
+   "company": "Millennium Aero Dynamics",
+   "location": "Chennai",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T11:21:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-opening-for-technician-role-millennium-aero-dynamics-varanasi-chennai-mumbai-all-areas-0-to-2-years-310326016993"
+  },
+  {
+   "source_job_id": "290926033251",
+   "title": "Solar Technician",
+   "company": "Sun Industrial Automation & Solutions",
+   "location": "Chennai",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:19:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-technician-sun-industrial-automation-solutions-chennai-bengaluru-0-to-1-years-290926033251"
+  },
+  {
+   "source_job_id": "260926007539",
+   "title": "Walk-In || Solar Technician",
+   "company": "Yali Energies",
+   "location": "Chennai",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T17:15:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-walk-in-solar-technician-yali-energies-chennai-kanchipuram-thiruvallur-0-to-4-years-260926007539"
+  },
+  {
+   "source_job_id": "260926003623",
+   "title": "HVAC Chillers Jobs in Dubai",
+   "company": "ART Technologies",
+   "location": "Chennai",
+   "salary_text": "4.75-8.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T12:45:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hvac-chillers-jobs-in-dubai-art-technologies-chennai-dubai-united-arab-emirates-0-to-5-years-260926003623"
+  },
+  {
+   "source_job_id": "260926003234",
+   "title": "Urgent Hiring For ITI/ Diploma Electrical Maintenance , MST.",
+   "company": "ISS India",
+   "location": "Chennai",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-26T12:24:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-iti-diploma-electrical-maintenance-mst-iss-india-tambaram-chennai-0-to-6-years-260926003234"
+  },
+  {
+   "source_job_id": "221026505053",
+   "title": "Electrician",
+   "company": "Johnson Lifts",
+   "location": "Chennai",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T16:18:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-johnson-lifts-pvt-ltd-chennai-0-to-6-years-221026505053"
+  },
+  {
+   "source_job_id": "141026500776",
+   "title": "Admin Executive",
+   "company": "Annova Solutions Pvt Ltd",
+   "location": "Chennai",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T17:45:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-admin-executive-annova-solutions-pvt-ltd-chennai-0-to-4-years-141026500776"
+  }
+ ]
+}

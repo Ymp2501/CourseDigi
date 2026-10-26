@@ -1,0 +1,94 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "k7paFASgX8805P6eJ",
+ "fetched_at": "2026-10-26T14:15:32.836Z",
+ "city": "kolkata",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Kolkata",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0017,
+ "items": [
+  {
+   "source_job_id": "d3e063403f8df528",
+   "title": "Junior Automation Electrician",
+   "company": "LIGHTKRAFTS",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T08:37:45.446Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d3e063403f8df528"
+  },
+  {
+   "source_job_id": "c45aa81c183cab62",
+   "title": "Electrician",
+   "company": "Vriddhi Group",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T11:25:37.499Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c45aa81c183cab62"
+  },
+  {
+   "source_job_id": "f2351bd0fecde8fa",
+   "title": "Electrician",
+   "company": "Shakti Corporation",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T12:55:44.140Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f2351bd0fecde8fa"
+  },
+  {
+   "source_job_id": "20e8c101888bc415",
+   "title": "Electrician",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T11:09:30.858Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=20e8c101888bc415"
+  },
+  {
+   "source_job_id": "1c008a27e602d770",
+   "title": "Industrial Electrician – Electrical Maintenance",
+   "company": "Sonali Polyplast Pvt Ltd, Singur",
+   "location": "Kolkata",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T07:10:44.654Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1c008a27e602d770"
+  },
+  {
+   "source_job_id": "[redacted]f3b07e",
+   "title": "Licensed Electrician",
+   "company": "Nave Nation",
+   "location": "Kolkata",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Permanent, Part-time, Full-time, Contractual / Temporary, Internship, Freelance",
+   "posted_at": "2026-10-13T07:57:13.285Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7640887310f3b07e"
+  },
+  {
+   "source_job_id": "7e2eb1675a3dea03",
+   "title": "Installation Electrician",
+   "company": "Kotai Electronics Pvt Ltd",
+   "location": "Kolkata",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-12T18:01:05.975Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7e2eb1675a3dea03"
+  }
+ ]
+}

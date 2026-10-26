@@ -1,0 +1,335 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "MoTCfafkhSUVZypjD",
+ "fetched_at": "2026-10-26T14:18:22.368Z",
+ "city": "bhubaneswar",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Bhubaneswar",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 30,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.013,
+ "items": [
+  {
+   "source_job_id": "261026027999",
+   "title": "Helper Technician",
+   "company": "TeamLease Digital",
+   "location": "(outside the city)",
+   "salary_text": "1.75-4 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T18:36:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-helper-technician-teamlease-digital-vijayawada-visakhapatnam-hyderabad-0-to-0-years-261026027999"
+  },
+  {
+   "source_job_id": "261026016248",
+   "title": "Assistant",
+   "company": "Perto",
+   "location": "(outside the city)",
+   "salary_text": "1.5-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T16:26:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-assistant-perto-jaipur-0-to-1-years-261026016248"
+  },
+  {
+   "source_job_id": "261026015005",
+   "title": "Electrician - Diploma or ITI Candidates, Location Dubai",
+   "company": "EKC International Fze",
+   "location": "(outside the city)",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T16:01:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-diploma-or-iti-candidates-location-dubai-ekc-international-fze-dubai-0-to-2-years-261026015005"
+  },
+  {
+   "source_job_id": "071026020211",
+   "title": "Site Supervisor (Construction, Renovation, Interior)",
+   "company": "Homelane",
+   "location": "(outside the city)",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T15:58:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-site-supervisor-construction-renovation-interior-homelane-bengaluru-0-to-0-years-071026020211"
+  },
+  {
+   "source_job_id": "261026011342",
+   "title": "Operator Technician Job",
+   "company": "Grey Matter Resources",
+   "location": "(outside the city)",
+   "salary_text": "1.75-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-26T14:44:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operator-technician-grey-matter-resources-aluva-0-to-1-years-261026011342"
+  },
+  {
+   "source_job_id": "261026009583",
+   "title": "Control Panel Wiring Technician",
+   "company": "Job Junction India",
+   "location": "(outside the city)",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T13:36:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-control-panel-wiring-technician-junction-india-bengaluru-0-to-2-years-261026009583"
+  },
+  {
+   "source_job_id": "050826034959",
+   "title": "Maintenance Technician",
+   "company": "Amar Engineers",
+   "location": "(outside the city)",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-26T10:14:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-maintenance-technician-amar-engineers-vadodara-0-to-4-years-050826034959"
+  },
+  {
+   "source_job_id": "301124000085",
+   "title": "FRESH HVAC Engineer",
+   "company": "Trac Fujico Air Systems",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-25T23:58:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresh-hvac-engineer-trac-fujico-air-systems-vijayawada-sriperumbudur-chennai-0-to-1-years-301124000085"
+  },
+  {
+   "source_job_id": "251026004872",
+   "title": "Manitentance",
+   "company": "CIEL HR",
+   "location": "(outside the city)",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-25T18:20:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-manitentance-ciel-hr-chengalpattu-0-to-3-years-251026004872"
+  },
+  {
+   "source_job_id": "050626025193",
+   "title": "Electrician",
+   "company": "Indutch Composites Technology",
+   "location": "(outside the city)",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T18:40:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-indutch-composites-technology-vadodara-0-to-5-years-050626025193"
+  },
+  {
+   "source_job_id": "241026006817",
+   "title": "Electrician",
+   "company": "Spectra Luminaires",
+   "location": "(outside the city)",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T14:27:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-spectra-luminaires-noida-0-to-2-years-241026006817"
+  },
+  {
+   "source_job_id": "241026004657",
+   "title": "Walk-in || MEP SITE Engineer / Electrical Supervisor / Plumbing Supervisor",
+   "company": "A & V Global Engineering",
+   "location": "(outside the city)",
+   "salary_text": "1.75-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T11:59:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mep-site-engineer-electrical-supervisor-plumbing-supervisor-a-v-global-engineering-ernakulam-kottayam-kozhikode-0-to-5-years-241026004657"
+  },
+  {
+   "source_job_id": "241026004635",
+   "title": "Electrician",
+   "company": "Kendafarben",
+   "location": "(outside the city)",
+   "salary_text": "2.16-3 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T11:58:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-kendafarben-noida-0-to-4-years-241026004635"
+  },
+  {
+   "source_job_id": "241026003832",
+   "title": "Maintenance Technician",
+   "company": "Talent Monks",
+   "location": "(outside the city)",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T11:09:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-maintenance-technician-talent-monks-bengaluru-0-to-1-years-241026003832"
+  },
+  {
+   "source_job_id": "241026003119",
+   "title": "Electrical Supervisor",
+   "company": "Muthoot Finance",
+   "location": "(outside the city)",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T10:25:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-supervisor-muthoot-finance-chennai-0-to-1-years-241026003119"
+  },
+  {
+   "source_job_id": "241026002931",
+   "title": "Electrical Supervisor",
+   "company": "Muthoot Finance",
+   "location": "(outside the city)",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T10:10:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-supervisor-muthoot-finance-bengaluru-0-to-1-years-241026002931"
+  },
+  {
+   "source_job_id": "231026034176",
+   "title": "Walk-in || Design and Product Development Engineer",
+   "company": "Essaar Elevator",
+   "location": "(outside the city)",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T22:38:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-design-and-product-development-engineer-essaar-elevator-chennai-0-to-6-years-231026034176"
+  },
+  {
+   "source_job_id": "231026034137",
+   "title": "Solar Technician",
+   "company": "AR ENGINEERING SOLUTIONS",
+   "location": "(outside the city)",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T22:29:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-technician-ar-engineering-solutions-srikakulam-0-to-2-years-231026034137"
+  },
+  {
+   "source_job_id": "231026033449",
+   "title": "Quality Control Engineer",
+   "company": "Bridge Tech Solutions Pune",
+   "location": "(outside the city)",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T20:28:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-quality-control-engineer-bridge-tech-solutions-pune-morbi-0-to-1-years-231026033449"
+  },
+  {
+   "source_job_id": "230926042669",
+   "title": "Electrical Engineer | Electrical Engineering | Fresher",
+   "company": "Nova Technologies",
+   "location": "(outside the city)",
+   "salary_text": "4.5-6.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T19:32:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-electrical-engineering-fresher-nova-technologies-kolkata-hyderabad-chennai-0-to-1-years-230926042669"
+  },
+  {
+   "source_job_id": "230926042517",
+   "title": "Electrical Engineer | Electrical Engineering | Fresher",
+   "company": "Nova Technologies",
+   "location": "(outside the city)",
+   "salary_text": "4.5-6 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T19:32:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-electrical-engineering-fresher-nova-technologies-pune-bengaluru-delhi-ncr-0-to-1-years-230926042517"
+  },
+  {
+   "source_job_id": "231026027384",
+   "title": "Plant Operator",
+   "company": "Reboot Resources",
+   "location": "(outside the city)",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T16:34:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-plant-operator-reboot-resources-ibrahimpatnam-0-to-3-years-231026027384"
+  },
+  {
+   "source_job_id": "231026020399",
+   "title": "Electrical Technician",
+   "company": "Bashgo Maintenance Services",
+   "location": "(outside the city)",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T13:03:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-technician-bashgo-maintenance-services-chennai-0-to-2-years-231026020399"
+  },
+  {
+   "source_job_id": "231026019752",
+   "title": "Urgent hiring For MST/ Electrical Technician @ Perungalathur",
+   "company": "ISS India",
+   "location": "(outside the city)",
+   "salary_text": "2.5-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T12:47:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-mst-electrical-technician-perungalathur-iss-india-chennai-0-to-3-years-231026019752"
+  },
+  {
+   "source_job_id": "231026013431",
+   "title": "Interior Designer Intern",
+   "company": "Rasapoorna Foods",
+   "location": "(outside the city)",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-interior-designer-intern-rasapoorna-foods-visakhapatnam-0-to-1-years-231026013431"
+  },
+  {
+   "source_job_id": "231026913427",
+   "title": "Operator III",
+   "company": "A.P. Moller Maersk",
+   "location": "(outside the city)",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T10:54:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operator-iii-maersk-global-service-centres-india-private-limited-shah-0-to-0-years-231026913427"
+  },
+  {
+   "source_job_id": "221026035169",
+   "title": "Electrician And Technician",
+   "company": "Dasari Siva Mohan Reddy",
+   "location": "(outside the city)",
+   "salary_text": "2.16-3.36 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T20:30:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-and-technician-thunderbolt-india-enterprises-bengaluru-0-to-5-years-221026035169"
+  },
+  {
+   "source_job_id": "221026033084",
+   "title": "Walk-in || Technician Trainee",
+   "company": "Integrated Personnel Services",
+   "location": "(outside the city)",
+   "salary_text": "50,000-2 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-22T18:33:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technician-trainee-integrated-personnel-services-pune-0-to-0-years-221026033084"
+  },
+  {
+   "source_job_id": "221026033027",
+   "title": "Walk-in || Technician",
+   "company": "Integrated Personnel Services",
+   "location": "(outside the city)",
+   "salary_text": "1-2.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T18:31:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technician-integrated-personnel-services-pune-0-to-0-years-221026033027"
+  }
+ ]
+}

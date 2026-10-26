@@ -1,0 +1,73 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "lqsDPw2L7jtD2lPqq",
+ "fetched_at": "2026-10-26T14:16:37.514Z",
+ "city": "kolkata",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Kolkata",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0015,
+ "items": [
+  {
+   "source_job_id": "405a224669fcbb24",
+   "title": "CNC Operator",
+   "company": "Woodsman, Inc.",
+   "location": "Kolkata",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-24T05:20:03.094Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=405a224669fcbb24"
+  },
+  {
+   "source_job_id": "078a4556e75630b4",
+   "title": "Maintenance Fitter",
+   "location": "Kolkata",
+   "salary_text": "₹15,000 - ₹23,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T11:02:55.281Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=078a4556e75630b4"
+  },
+  {
+   "source_job_id": "edd93c001f513050",
+   "title": "Engineering Associate (Plumber)",
+   "company": "Marriott International",
+   "location": "Kolkata",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=edd93c001f513050"
+  },
+  {
+   "source_job_id": "79f9c15e7329601c",
+   "title": "Welder/Fabricator/Fitter",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T09:12:11.087Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=79f9c15e7329601c"
+  },
+  {
+   "source_job_id": "6d2a11ec0b85ebd0",
+   "title": "Fitter",
+   "company": "CCS Spacemaker SI Pvt Ltd",
+   "location": "Kolkata",
+   "salary_text": "₹10,000 - ₹18,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-17T07:53:59.211Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6d2a11ec0b85ebd0"
+  }
+ ]
+}
