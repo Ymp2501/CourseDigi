@@ -1,0 +1,4792 @@
+{
+ "runs": [
+  {
+   "file": "0601_indeed_jaipur_electrician.json",
+   "city": "jaipur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Jaipur",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0602_indeed_jaipur_fitter.json",
+   "city": "jaipur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Jaipur",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0603_indeed_jaipur_telecaller.json",
+   "city": "jaipur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Jaipur",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0604_indeed_jaipur_home_tutor.json",
+   "city": "jaipur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Jaipur",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0605_naukri_jaipur_fitter.json",
+   "city": "jaipur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Jaipur",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0606_naukri_jaipur_accounts_assistant.json",
+   "city": "jaipur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Jaipur",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0607_indeed_jaipur_data_entry_operator.json",
+   "city": "jaipur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Jaipur",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0608_indeed_jaipur_accounts_assistant.json",
+   "city": "jaipur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Jaipur",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0609_naukri_jaipur_electrician.json",
+   "city": "jaipur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Jaipur",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0610_naukri_jaipur_data_entry_operator.json",
+   "city": "jaipur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Jaipur",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0611_naukri_jaipur_home_tutor.json",
+   "city": "jaipur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Jaipur",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0612_naukri_jaipur_telecaller.json",
+   "city": "jaipur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Jaipur",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0613_indeed_lucknow_electrician.json",
+   "city": "lucknow",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Lucknow",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0614_indeed_lucknow_fitter.json",
+   "city": "lucknow",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Lucknow",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0615_indeed_lucknow_telecaller.json",
+   "city": "lucknow",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Lucknow",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0616_indeed_lucknow_home_tutor.json",
+   "city": "lucknow",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Lucknow",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0617_naukri_lucknow_fitter.json",
+   "city": "lucknow",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Lucknow",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0618_naukri_lucknow_accounts_assistant.json",
+   "city": "lucknow",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Lucknow",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0619_indeed_lucknow_data_entry_operator.json",
+   "city": "lucknow",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Lucknow",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0620_indeed_lucknow_accounts_assistant.json",
+   "city": "lucknow",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Lucknow",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0621_naukri_lucknow_electrician.json",
+   "city": "lucknow",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Lucknow",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0622_naukri_lucknow_data_entry_operator.json",
+   "city": "lucknow",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Lucknow",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0623_naukri_lucknow_home_tutor.json",
+   "city": "lucknow",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Lucknow",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0624_naukri_lucknow_telecaller.json",
+   "city": "lucknow",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Lucknow",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0625_indeed_delhi_electrician.json",
+   "city": "delhi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Delhi",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0626_indeed_delhi_fitter.json",
+   "city": "delhi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Delhi",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0627_indeed_delhi_telecaller.json",
+   "city": "delhi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Delhi",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0628_indeed_delhi_home_tutor.json",
+   "city": "delhi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Delhi",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0629_naukri_delhi_fitter.json",
+   "city": "delhi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Delhi",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0630_naukri_delhi_accounts_assistant.json",
+   "city": "delhi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Delhi",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0631_indeed_delhi_data_entry_operator.json",
+   "city": "delhi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Delhi",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0632_indeed_delhi_accounts_assistant.json",
+   "city": "delhi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Delhi",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0633_naukri_delhi_electrician.json",
+   "city": "delhi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Delhi",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0634_naukri_delhi_data_entry_operator.json",
+   "city": "delhi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Delhi",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0635_naukri_delhi_home_tutor.json",
+   "city": "delhi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Delhi",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0636_naukri_delhi_telecaller.json",
+   "city": "delhi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Delhi",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0637_indeed_mumbai_electrician.json",
+   "city": "mumbai",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Mumbai",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0638_indeed_mumbai_fitter.json",
+   "city": "mumbai",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Mumbai",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0639_indeed_mumbai_data_entry_operator.json",
+   "city": "mumbai",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Mumbai",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0640_indeed_mumbai_telecaller.json",
+   "city": "mumbai",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Mumbai",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0641_indeed_mumbai_home_tutor.json",
+   "city": "mumbai",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Mumbai",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0642_naukri_mumbai_electrician.json",
+   "city": "mumbai",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Mumbai",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0643_indeed_mumbai_accounts_assistant.json",
+   "city": "mumbai",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Mumbai",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0644_naukri_mumbai_fitter.json",
+   "city": "mumbai",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Mumbai",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0645_naukri_mumbai_data_entry_operator.json",
+   "city": "mumbai",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Mumbai",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0646_naukri_mumbai_telecaller.json",
+   "city": "mumbai",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Mumbai",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0647_naukri_mumbai_accounts_assistant.json",
+   "city": "mumbai",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Mumbai",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0648_naukri_mumbai_home_tutor.json",
+   "city": "mumbai",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Mumbai",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0649_indeed_bengaluru_electrician.json",
+   "city": "bengaluru",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Bengaluru",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0650_indeed_bengaluru_fitter.json",
+   "city": "bengaluru",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Bengaluru",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0651_indeed_bengaluru_data_entry_operator.json",
+   "city": "bengaluru",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Bengaluru",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0652_indeed_bengaluru_telecaller.json",
+   "city": "bengaluru",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Bengaluru",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0653_indeed_bengaluru_accounts_assistant.json",
+   "city": "bengaluru",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Bengaluru",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0654_indeed_bengaluru_home_tutor.json",
+   "city": "bengaluru",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Bengaluru",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0655_naukri_bengaluru_electrician.json",
+   "city": "bengaluru",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Bengaluru",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0656_naukri_bengaluru_fitter.json",
+   "city": "bengaluru",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Bengaluru",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0657_naukri_bengaluru_telecaller.json",
+   "city": "bengaluru",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Bengaluru",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0658_naukri_bengaluru_data_entry_operator.json",
+   "city": "bengaluru",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Bengaluru",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0659_naukri_bengaluru_accounts_assistant.json",
+   "city": "bengaluru",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Bengaluru",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0660_naukri_bengaluru_home_tutor.json",
+   "city": "bengaluru",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Bengaluru",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0661_indeed_hyderabad_electrician.json",
+   "city": "hyderabad",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Hyderabad",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0662_indeed_hyderabad_fitter.json",
+   "city": "hyderabad",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Hyderabad",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0663_indeed_hyderabad_data_entry_operator.json",
+   "city": "hyderabad",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Hyderabad",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0664_indeed_hyderabad_telecaller.json",
+   "city": "hyderabad",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Hyderabad",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0665_indeed_hyderabad_accounts_assistant.json",
+   "city": "hyderabad",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Hyderabad",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0666_indeed_hyderabad_home_tutor.json",
+   "city": "hyderabad",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Hyderabad",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0667_naukri_hyderabad_electrician.json",
+   "city": "hyderabad",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Hyderabad",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0668_naukri_hyderabad_fitter.json",
+   "city": "hyderabad",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Hyderabad",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0669_naukri_hyderabad_data_entry_operator.json",
+   "city": "hyderabad",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Hyderabad",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0670_naukri_hyderabad_telecaller.json",
+   "city": "hyderabad",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Hyderabad",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0671_naukri_hyderabad_accounts_assistant.json",
+   "city": "hyderabad",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Hyderabad",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0672_naukri_hyderabad_home_tutor.json",
+   "city": "hyderabad",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Hyderabad",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0673_naukri_pune_electrician.json",
+   "city": "pune",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Pune",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 60,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0674_naukri_pune_fitter.json",
+   "city": "pune",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Pune",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 60,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0675_naukri_pune_data_entry_operator.json",
+   "city": "pune",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Pune",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 45,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0676_naukri_pune_telecaller.json",
+   "city": "pune",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Pune",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0677_naukri_pune_accounts_assistant.json",
+   "city": "pune",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Pune",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 45,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0678_naukri_pune_home_tutor.json",
+   "city": "pune",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Pune",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 75,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0679_indeed_pune_electrician.json",
+   "city": "pune",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Pune",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0680_indeed_pune_fitter.json",
+   "city": "pune",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Pune",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0681_indeed_pune_data_entry_operator.json",
+   "city": "pune",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Pune",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0682_indeed_pune_telecaller.json",
+   "city": "pune",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Pune",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0683_indeed_pune_accounts_assistant.json",
+   "city": "pune",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Pune",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0684_indeed_pune_home_tutor.json",
+   "city": "pune",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Pune",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0685_indeed_ahmedabad_electrician.json",
+   "city": "ahmedabad",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Ahmedabad",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0686_indeed_ahmedabad_fitter.json",
+   "city": "ahmedabad",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Ahmedabad",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0687_indeed_ahmedabad_data_entry_operator.json",
+   "city": "ahmedabad",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Ahmedabad",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0688_indeed_ahmedabad_telecaller.json",
+   "city": "ahmedabad",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Ahmedabad",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 20,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0689_indeed_ahmedabad_home_tutor.json",
+   "city": "ahmedabad",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Ahmedabad",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 50,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0690_naukri_ahmedabad_electrician.json",
+   "city": "ahmedabad",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Ahmedabad",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 40,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0691_naukri_ahmedabad_fitter.json",
+   "city": "ahmedabad",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Ahmedabad",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 40,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0692_naukri_ahmedabad_data_entry_operator.json",
+   "city": "ahmedabad",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Ahmedabad",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0693_naukri_ahmedabad_telecaller.json",
+   "city": "ahmedabad",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Ahmedabad",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 20,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0694_naukri_ahmedabad_accounts_assistant.json",
+   "city": "ahmedabad",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Ahmedabad",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0695_naukri_ahmedabad_home_tutor.json",
+   "city": "ahmedabad",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Ahmedabad",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0696_indeed_ahmedabad_accounts_assistant.json",
+   "city": "ahmedabad",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Ahmedabad",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0697_indeed_kolkata_electrician.json",
+   "city": "kolkata",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Kolkata",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0698_indeed_kolkata_fitter.json",
+   "city": "kolkata",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Kolkata",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0699_indeed_kolkata_data_entry_operator.json",
+   "city": "kolkata",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Kolkata",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0700_indeed_kolkata_telecaller.json",
+   "city": "kolkata",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Kolkata",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 20,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0701_indeed_kolkata_accounts_assistant.json",
+   "city": "kolkata",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Kolkata",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0702_indeed_kolkata_home_tutor.json",
+   "city": "kolkata",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Kolkata",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 50,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0703_naukri_kolkata_electrician.json",
+   "city": "kolkata",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Kolkata",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0704_naukri_kolkata_fitter.json",
+   "city": "kolkata",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Kolkata",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0705_naukri_kolkata_data_entry_operator.json",
+   "city": "kolkata",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Kolkata",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0706_naukri_kolkata_telecaller.json",
+   "city": "kolkata",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Kolkata",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 20,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0707_naukri_kolkata_accounts_assistant.json",
+   "city": "kolkata",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Kolkata",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0708_naukri_kolkata_home_tutor.json",
+   "city": "kolkata",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Kolkata",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0709_indeed_chennai_electrician.json",
+   "city": "chennai",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Chennai",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0710_indeed_chennai_fitter.json",
+   "city": "chennai",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Chennai",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0711_indeed_chennai_data_entry_operator.json",
+   "city": "chennai",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Chennai",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0712_indeed_chennai_telecaller.json",
+   "city": "chennai",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Chennai",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 20,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0713_indeed_chennai_accounts_assistant.json",
+   "city": "chennai",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Chennai",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0714_indeed_chennai_home_tutor.json",
+   "city": "chennai",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Chennai",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 50,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0715_naukri_chennai_electrician.json",
+   "city": "chennai",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Chennai",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0716_naukri_chennai_fitter.json",
+   "city": "chennai",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Chennai",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0717_naukri_chennai_data_entry_operator.json",
+   "city": "chennai",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Chennai",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0718_naukri_chennai_telecaller.json",
+   "city": "chennai",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Chennai",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 20,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0719_naukri_chennai_home_tutor.json",
+   "city": "chennai",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Chennai",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 15,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0720_naukri_chennai_accounts_assistant.json",
+   "city": "chennai",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Chennai",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0721_indeed_indore_electrician.json",
+   "city": "indore",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Indore",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0722_indeed_indore_fitter.json",
+   "city": "indore",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Indore",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0723_indeed_indore_data_entry_operator.json",
+   "city": "indore",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Indore",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0724_indeed_indore_telecaller.json",
+   "city": "indore",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Indore",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0725_indeed_indore_accounts_assistant.json",
+   "city": "indore",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Indore",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0726_indeed_indore_home_tutor.json",
+   "city": "indore",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Indore",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0727_naukri_indore_electrician.json",
+   "city": "indore",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Indore",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0728_naukri_indore_fitter.json",
+   "city": "indore",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Indore",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0729_naukri_indore_data_entry_operator.json",
+   "city": "indore",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Indore",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0730_naukri_indore_telecaller.json",
+   "city": "indore",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Indore",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0731_naukri_indore_accounts_assistant.json",
+   "city": "indore",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Indore",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0732_naukri_indore_home_tutor.json",
+   "city": "indore",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Indore",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0733_indeed_bhopal_electrician.json",
+   "city": "bhopal",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Bhopal",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0734_indeed_bhopal_fitter.json",
+   "city": "bhopal",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Bhopal",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0735_indeed_bhopal_telecaller.json",
+   "city": "bhopal",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Bhopal",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0736_indeed_bhopal_accounts_assistant.json",
+   "city": "bhopal",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Bhopal",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0737_indeed_bhopal_home_tutor.json",
+   "city": "bhopal",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Bhopal",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0738_indeed_bhopal_data_entry_operator.json",
+   "city": "bhopal",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Bhopal",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0739_naukri_bhopal_electrician.json",
+   "city": "bhopal",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Bhopal",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0740_naukri_bhopal_fitter.json",
+   "city": "bhopal",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Bhopal",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0741_naukri_bhopal_data_entry_operator.json",
+   "city": "bhopal",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Bhopal",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0742_naukri_bhopal_telecaller.json",
+   "city": "bhopal",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Bhopal",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0743_naukri_bhopal_accounts_assistant.json",
+   "city": "bhopal",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Bhopal",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0744_naukri_bhopal_home_tutor.json",
+   "city": "bhopal",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Bhopal",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0745_indeed_patna_electrician.json",
+   "city": "patna",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Patna",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0746_indeed_patna_data_entry_operator.json",
+   "city": "patna",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Patna",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0747_indeed_patna_accounts_assistant.json",
+   "city": "patna",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Patna",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0748_indeed_patna_home_tutor.json",
+   "city": "patna",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Patna",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0749_naukri_patna_electrician.json",
+   "city": "patna",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Patna",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0750_naukri_patna_accounts_assistant.json",
+   "city": "patna",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Patna",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0751_naukri_patna_home_tutor.json",
+   "city": "patna",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Patna",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0752_indeed_patna_fitter.json",
+   "city": "patna",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Patna",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0753_indeed_patna_telecaller.json",
+   "city": "patna",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Patna",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0754_naukri_patna_fitter.json",
+   "city": "patna",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Patna",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0755_naukri_patna_telecaller.json",
+   "city": "patna",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Patna",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0756_naukri_patna_data_entry_operator.json",
+   "city": "patna",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Patna",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0757_indeed_kanpur_electrician.json",
+   "city": "kanpur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Kanpur",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0758_indeed_kanpur_fitter.json",
+   "city": "kanpur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Kanpur",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0759_indeed_kanpur_data_entry_operator.json",
+   "city": "kanpur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Kanpur",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0760_indeed_kanpur_telecaller.json",
+   "city": "kanpur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Kanpur",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0761_indeed_kanpur_accounts_assistant.json",
+   "city": "kanpur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Kanpur",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0762_indeed_kanpur_home_tutor.json",
+   "city": "kanpur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Kanpur",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 100,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0763_naukri_kanpur_electrician.json",
+   "city": "kanpur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Kanpur",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0764_naukri_kanpur_fitter.json",
+   "city": "kanpur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Kanpur",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0765_naukri_kanpur_data_entry_operator.json",
+   "city": "kanpur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Kanpur",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0766_naukri_kanpur_telecaller.json",
+   "city": "kanpur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Kanpur",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0767_naukri_kanpur_accounts_assistant.json",
+   "city": "kanpur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Kanpur",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0768_naukri_kanpur_home_tutor.json",
+   "city": "kanpur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Kanpur",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 50,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0769_indeed_nagpur_electrician.json",
+   "city": "nagpur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Nagpur",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0770_indeed_nagpur_data_entry_operator.json",
+   "city": "nagpur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Nagpur",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0771_indeed_nagpur_home_tutor.json",
+   "city": "nagpur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Nagpur",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 50,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0772_naukri_nagpur_fitter.json",
+   "city": "nagpur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Nagpur",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0773_naukri_nagpur_data_entry_operator.json",
+   "city": "nagpur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Nagpur",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0774_naukri_nagpur_telecaller.json",
+   "city": "nagpur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Nagpur",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 20,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0775_naukri_nagpur_accounts_assistant.json",
+   "city": "nagpur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Nagpur",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0776_naukri_nagpur_home_tutor.json",
+   "city": "nagpur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Nagpur",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 15,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0777_indeed_nagpur_telecaller.json",
+   "city": "nagpur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Nagpur",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 20,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0778_indeed_nagpur_accounts_assistant.json",
+   "city": "nagpur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Nagpur",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0779_naukri_nagpur_electrician.json",
+   "city": "nagpur",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Nagpur",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0780_indeed_nagpur_fitter.json",
+   "city": "nagpur",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Nagpur",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0781_indeed_surat_electrician.json",
+   "city": "surat",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Surat",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0782_indeed_surat_fitter.json",
+   "city": "surat",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Surat",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0783_indeed_surat_data_entry_operator.json",
+   "city": "surat",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Surat",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0784_indeed_surat_accounts_assistant.json",
+   "city": "surat",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Surat",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0785_indeed_surat_home_tutor.json",
+   "city": "surat",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Surat",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 50,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0786_naukri_surat_electrician.json",
+   "city": "surat",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Surat",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0787_naukri_surat_data_entry_operator.json",
+   "city": "surat",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Surat",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0788_naukri_surat_telecaller.json",
+   "city": "surat",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Surat",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 20,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0789_naukri_surat_accounts_assistant.json",
+   "city": "surat",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Surat",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0790_indeed_surat_telecaller.json",
+   "city": "surat",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Surat",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 20,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0791_naukri_surat_fitter.json",
+   "city": "surat",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Surat",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0792_naukri_surat_home_tutor.json",
+   "city": "surat",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Surat",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0793_indeed_varanasi_electrician.json",
+   "city": "varanasi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Varanasi",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0794_indeed_varanasi_fitter.json",
+   "city": "varanasi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Varanasi",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0795_indeed_varanasi_data_entry_operator.json",
+   "city": "varanasi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Varanasi",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0796_indeed_varanasi_telecaller.json",
+   "city": "varanasi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Varanasi",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 20,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0797_indeed_varanasi_accounts_assistant.json",
+   "city": "varanasi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Varanasi",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0798_indeed_varanasi_home_tutor.json",
+   "city": "varanasi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Varanasi",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 50,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0799_naukri_varanasi_electrician.json",
+   "city": "varanasi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Varanasi",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0800_naukri_varanasi_fitter.json",
+   "city": "varanasi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Varanasi",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0801_naukri_varanasi_data_entry_operator.json",
+   "city": "varanasi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Varanasi",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0802_naukri_varanasi_telecaller.json",
+   "city": "varanasi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Varanasi",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 20,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0803_naukri_varanasi_accounts_assistant.json",
+   "city": "varanasi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Varanasi",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0804_naukri_varanasi_home_tutor.json",
+   "city": "varanasi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Varanasi",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0805_indeed_ranchi_electrician.json",
+   "city": "ranchi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Ranchi",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0806_indeed_ranchi_fitter.json",
+   "city": "ranchi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Ranchi",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0807_indeed_ranchi_data_entry_operator.json",
+   "city": "ranchi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Ranchi",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0808_indeed_ranchi_telecaller.json",
+   "city": "ranchi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Ranchi",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 20,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0809_indeed_ranchi_accounts_assistant.json",
+   "city": "ranchi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Ranchi",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0810_indeed_ranchi_home_tutor.json",
+   "city": "ranchi",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Ranchi",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 50,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0811_naukri_ranchi_electrician.json",
+   "city": "ranchi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Ranchi",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0812_naukri_ranchi_fitter.json",
+   "city": "ranchi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Ranchi",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0813_naukri_ranchi_data_entry_operator.json",
+   "city": "ranchi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Ranchi",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0814_naukri_ranchi_telecaller.json",
+   "city": "ranchi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Ranchi",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 20,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0815_naukri_ranchi_accounts_assistant.json",
+   "city": "ranchi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Ranchi",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0816_naukri_ranchi_home_tutor.json",
+   "city": "ranchi",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Ranchi",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0817_indeed_bhubaneswar_electrician.json",
+   "city": "bhubaneswar",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Bhubaneswar",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0818_indeed_bhubaneswar_fitter.json",
+   "city": "bhubaneswar",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Bhubaneswar",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0819_indeed_bhubaneswar_data_entry_operator.json",
+   "city": "bhubaneswar",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Bhubaneswar",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0820_indeed_bhubaneswar_telecaller.json",
+   "city": "bhubaneswar",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Bhubaneswar",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 20,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0821_indeed_bhubaneswar_accounts_assistant.json",
+   "city": "bhubaneswar",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Bhubaneswar",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0822_indeed_bhubaneswar_home_tutor.json",
+   "city": "bhubaneswar",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Bhubaneswar",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 50,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0823_naukri_bhubaneswar_electrician.json",
+   "city": "bhubaneswar",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Bhubaneswar",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0824_naukri_bhubaneswar_fitter.json",
+   "city": "bhubaneswar",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Bhubaneswar",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0825_naukri_bhubaneswar_data_entry_operator.json",
+   "city": "bhubaneswar",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Bhubaneswar",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0826_naukri_bhubaneswar_telecaller.json",
+   "city": "bhubaneswar",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Bhubaneswar",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 20,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0827_naukri_bhubaneswar_accounts_assistant.json",
+   "city": "bhubaneswar",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Bhubaneswar",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0828_naukri_bhubaneswar_home_tutor.json",
+   "city": "bhubaneswar",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Bhubaneswar",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0829_indeed_guwahati_electrician.json",
+   "city": "guwahati",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Guwahati",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0830_indeed_guwahati_fitter.json",
+   "city": "guwahati",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Guwahati",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0831_indeed_guwahati_data_entry_operator.json",
+   "city": "guwahati",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Guwahati",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0832_indeed_guwahati_telecaller.json",
+   "city": "guwahati",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Guwahati",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 20,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0833_indeed_guwahati_accounts_assistant.json",
+   "city": "guwahati",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Guwahati",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0834_indeed_guwahati_home_tutor.json",
+   "city": "guwahati",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Guwahati",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 50,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0835_naukri_guwahati_electrician.json",
+   "city": "guwahati",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Guwahati",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0836_naukri_guwahati_fitter.json",
+   "city": "guwahati",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Guwahati",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0837_naukri_guwahati_data_entry_operator.json",
+   "city": "guwahati",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Guwahati",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0838_naukri_guwahati_telecaller.json",
+   "city": "guwahati",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Guwahati",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 20,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0839_naukri_guwahati_accounts_assistant.json",
+   "city": "guwahati",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Guwahati",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0840_naukri_guwahati_home_tutor.json",
+   "city": "guwahati",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Guwahati",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0841_indeed_agra_electrician.json",
+   "city": "agra",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+   "location": "Agra",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0842_indeed_agra_fitter.json",
+   "city": "agra",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+   "location": "Agra",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 40,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0843_indeed_agra_data_entry_operator.json",
+   "city": "agra",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+   "location": "Agra",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0844_indeed_agra_telecaller.json",
+   "city": "agra",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(telecaller or \"field sales executive\")",
+   "location": "Agra",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 20,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0845_indeed_agra_accounts_assistant.json",
+   "city": "agra",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+   "location": "Agra",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 30,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0846_indeed_agra_home_tutor.json",
+   "city": "agra",
+   "source": "indeed",
+   "actor": "valig/indeed-jobs-scraper",
+   "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+   "location": "Agra",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "country": "in",
+    "limit": 50,
+    "datePosted": "14"
+   }
+  },
+  {
+   "file": "0847_naukri_agra_electrician.json",
+   "city": "agra",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "electrician, solar technician, EV technician, telecom technician",
+   "location": "Agra",
+   "roles": [
+    "electrician",
+    "solar_technician",
+    "ev_technician",
+    "telecom_tower_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0848_naukri_agra_fitter.json",
+   "city": "agra",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "fitter, CNC operator, plumber, car mechanic",
+   "location": "Agra",
+   "roles": [
+    "fitter",
+    "cnc_operator",
+    "plumber",
+    "four_wheeler_technician"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0849_naukri_agra_data_entry_operator.json",
+   "city": "agra",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "data entry operator, back office, store keeper",
+   "location": "Agra",
+   "roles": [
+    "data_entry_operator",
+    "back_office_executive",
+    "inventory_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0850_naukri_agra_telecaller.json",
+   "city": "agra",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "telecaller, field sales executive",
+   "location": "Agra",
+   "roles": [
+    "telecaller",
+    "field_sales_executive"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 20,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0851_naukri_agra_accounts_assistant.json",
+   "city": "agra",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "accounts assistant, cashier, pharmacy assistant",
+   "location": "Agra",
+   "roles": [
+    "accounts_assistant",
+    "cashier_billing",
+    "pharmacy_assistant"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 25,
+    "sort": "f"
+   }
+  },
+  {
+   "file": "0852_naukri_agra_home_tutor.json",
+   "city": "agra",
+   "source": "naukri",
+   "actor": "valig/naukri-jobs-scraper",
+   "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+   "location": "Agra",
+   "roles": [
+    "home_tutor",
+    "preschool_teacher",
+    "social_media_executive",
+    "hardware_technician",
+    "tailor"
+   ],
+   "filters": {
+    "jobAge": "30",
+    "experience": 0,
+    "limit": 30,
+    "sort": "f"
+   }
+  }
+ ]
+}

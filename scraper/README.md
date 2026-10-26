@@ -140,6 +140,20 @@ coursedigi-scraper parse && coursedigi-scraper tag && coursedigi-scraper export
 * Role coverage: a run that returned an `items` list marks every role in its `roles` list as `sampled=1`.
 * `parse --rebuild --source apify_jobs` removes the board postings built from these raws before re-parsing.
 
+### Refreshing the job data (every 3-4 weeks)
+
+The website's 30-day job window ends on the newest date in the data, but only while that is at most 60 days old
+(backend `catalog.MAX_JOBS_DATA_AGE_DAYS`), so re-collect well before then. The 2026-10-26 refresh is the template:
+
+1. `seed/apify_jobs/refresh_2026-10-26.plan.json` lists every run (6 role groups x Indeed + Naukri x 21 cities):
+   actor, query, location, roles and filters. Copy it with new file numbers for the next refresh.
+2. For each run: start the actor through the Apify MCP tools (`memory: 256`, a `maxTotalChargeUsd` cap), read the
+   dataset with only the converter's fields, save it as `{"items": [...]}`, then
+   `python tools/apify_to_seed.py PLAN FILE --run RUN_ID --fetched-at ISO --items RAW.json` writes the seed file
+   with the same location / salary / PII rules as the earlier hand-made files (see the script's docstring).
+   Employers that look like a private person's name are listed as `check:`; drop them with `--drop ID`.
+3. `import-apify-seed && parse && tag && export`, copy the exports to `exports/`, and add the runs to MANIFEST.md.
+
 ## Firecrawl job collection (paid API, disabled by default)
 
 Job boards are where Tier-2 entry-level jobs are actually posted, so there are two ways to get
