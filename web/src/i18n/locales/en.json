@@ -285,10 +285,9 @@
     "city": "City",
     "field": "Field of work",
     "allFields": "All fields",
-    "asOf": "As of {date} · posts from the last {days} days · a sample from public job sites — not every job.",
     "none": {
       "title": "No posts found",
-      "body": "We found no posts for this choice in {city} in the last 30 days in our sample. The job sites below may still have some."
+      "body": "We found no posts for this choice in {city} in the 30 days up to {date} in our sample. The job sites below may still have some."
     },
     "noCities": "We don't have any job posts right now. Please check again later.",
     "safety": {
@@ -307,7 +306,7 @@
     "viewSr": "on {domain} (leaves CourseDigi)",
     "roleLabel": "Job",
     "allRoles": "All jobs",
-    "found": "{n} job posts found in {city} in the last {days} days",
+    "found": "{n} job posts found in {city} in the {days} days up to {date}",
     "sample": "A sample from public job sites — not every job.",
     "openPage": "More on the Jobs page",
     "pickForLinks": "Choose a field of work or a job above to get quick links for searching the job sites.",
@@ -322,7 +321,7 @@
     "listedHelp": "Short summaries from public job sites and employers. Tap a post to see the full ad and apply on that site. Some links open the site's list of similar jobs.",
     "why": {
       "title": "No posts found here yet",
-      "body": "We didn't find posts for this in the last 30 days. Tap a site above to see today's posts for this job and city, and never pay anyone to get a job."
+      "body": "We didn't find posts for this in the 30 days up to {date}. Tap a site above to see today's posts for this job and city, and never pay anyone to get a job."
     }
   },
   "entry": {

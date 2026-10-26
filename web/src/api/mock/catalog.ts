@@ -109,8 +109,8 @@ export function jobCities(): JobCity[] {
 }
 
 /** For the roadmap: the count, any official/employer listings (max 3) and the search links for a role in a city. */
-export function jobsForRole(roleId: string, cityId?: string): { jobsCount: number; recentJobs: JobListing[]; searchLinks: SearchLink[] } {
-  if (!cityId) return { jobsCount: 0, recentJobs: [], searchLinks: searchLinks({ role: roleId }) };
+export function jobsForRole(roleId: string, cityId?: string): { jobsCount: number; jobsAsOf: string; recentJobs: JobListing[]; searchLinks: SearchLink[] } {
+  if (!cityId) return { jobsCount: 0, jobsAsOf: ymd(today()), recentJobs: [], searchLinks: searchLinks({ role: roleId }) };
   const q = { city: cityId, role: roleId };
-  return { jobsCount: count(q), recentJobs: listings(q).slice(0, 3).map(toListing), searchLinks: searchLinks(q) };
+  return { jobsCount: count(q), jobsAsOf: ymd(today()), recentJobs: listings(q).slice(0, 3).map(toListing), searchLinks: searchLinks(q) };
 }

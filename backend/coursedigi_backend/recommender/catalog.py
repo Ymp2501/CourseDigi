@@ -13,7 +13,11 @@ Jobs ("safe mix")
   * LISTED postings come from job_listings, which holds only reuse-friendly sources (government NCS,
     employer career pages / ATS APIs) - job-board postings are never shown.
   * A date = posted date, else the date the scraper first saw the posting. Only dates within
-    `JOBS_WINDOW_DAYS` (30) days of `today` count (today - 30 <= date). `today` is injectable.
+    `JOBS_WINDOW_DAYS` (30) days of the window end count (end - 30 <= date). The window ends `today`, or on
+    the newest date in the job data when that is earlier (window_end: the data is only as fresh as the last
+    collection run, so an ageing export says "30 days up to 3 Oct", never a false "no posts"); data more than
+    `MAX_JOBS_DATA_AGE_DAYS` (60) old no longer holds the window back. The end date is sent as `asOf` /
+    `jobsAsOf`. `today` is injectable.
   * Area for a roadmap role card: the learner's city; when it has no posts and the learner would move
     (relocation state/india), the same state; then (india only) anywhere. jobsCount and recentJobs use it.
   * searchLinks: links to external job-search pages for a role/field + city, from RecConfig.job_search_links
@@ -29,6 +33,9 @@ from urllib.parse import quote, quote_plus
 from .snapshot import CourseDef, JobDef, RoleDef, Snapshot
 
 JOBS_WINDOW_DAYS = 30
+# Data older than this (newest date vs today) no longer moves the window end: the window ends today again, so very
+# old posts drop out instead of being shown for months. Re-collect jobs well before this.
+MAX_JOBS_DATA_AGE_DAYS = 60
 ROADMAP_JOBS = 3
 MAX_COURSE_SKILLS = 5
 
@@ -119,9 +126,18 @@ def window_start(today: dt.date, days: int = JOBS_WINDOW_DAYS) -> dt.date:
     return today - dt.timedelta(days=days)
 
 
+def window_end(snap: Snapshot, today: dt.date) -> dt.date:
+    """The last day of the job window: today, or the newest date in the job data if that is earlier (but at most
+    MAX_JOBS_DATA_AGE_DAYS old)."""
+    through = getattr(snap, "jobs_through", None)
+    if through is None or through >= today or (today - through).days > MAX_JOBS_DATA_AGE_DAYS:
+        return today
+    return through
+
+
 def recent_jobs(snap: Snapshot, today: dt.date, days: int = JOBS_WINDOW_DAYS) -> list[JobDef]:
-    """Listable postings dated within `days` of `today`, newest first (future dates count as today)."""
-    start = window_start(today, days)
+    """Listable postings dated within `days` of the window end, newest first (future dates count as today)."""
+    start = window_start(window_end(snap, today), days)
     return [j for j in snap.jobs if job_date(j)[0] >= start]
 
 
@@ -135,7 +151,7 @@ def post_counts(
     snap: Snapshot, today: dt.date, cities: set[str] | None = None, roles: set[str] | None = None,
 ) -> dict[tuple[str, str], int]:
     """(city_id, role_id) -> posts (all sources) dated within the window, for the given cities/roles (None = all)."""
-    start = window_start(today)
+    start = window_start(window_end(snap, today))
     out: dict[tuple[str, str], int] = {}
     for (c, r), days in snap.job_counts.items():
         if (cities is None or c in cities) and (roles is None or r in roles):
@@ -242,7 +258,7 @@ def jobs_page_json(
         links = search_links(link_templates, phrase, snap.cities[city].name.en)
     return {
         "total": count_posts(snap, today, cities, roles, listed), "windowDays": JOBS_WINDOW_DAYS,
-        "asOf": today.isoformat(), "jobs": [job_json(snap, j, today) for j in listed[offset : offset + limit]],
+        "asOf": window_end(snap, today).isoformat(), "jobs": [job_json(snap, j, today) for j in listed[offset : offset + limit]],
         "searchLinks": links,
     }
 

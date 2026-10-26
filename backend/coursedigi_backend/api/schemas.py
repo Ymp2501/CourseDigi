@@ -125,6 +125,7 @@ class RoleMatch(Camel):
     # up to 3 recent postings for this role near the learner (last 30 days) + how many there are there
     recent_jobs: Optional[list[JobListing]] = None
     jobs_count: Optional[int] = None
+    jobs_as_of: Optional[str] = None  # YYYY-MM-DD, last day of the 30-day job window
     search_links: Optional[list[SearchLink]] = None
 
 

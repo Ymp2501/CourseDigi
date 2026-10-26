@@ -258,7 +258,7 @@ function RoleJobs({ role, city, cityId }: { role: RoleMatch; city: City | null; 
   const name = city ? pick(city.name) : jobs[0] ? pick(jobs[0].cityName) : '';
   return (
     <>
-      <JobCount as="h3" n={n} city={name} days={30} />
+      <JobCount as="h3" n={n} city={name} days={30} asOf={role.jobsAsOf ?? new Date().toISOString().slice(0, 10)} />
       {n > 0 && <p className="muted jobbox__sample">{t('jobs.sample')}</p>}
       {jobs.length > 0 && (
         <ul className="jobbox__list">

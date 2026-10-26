@@ -129,7 +129,7 @@ def test_roadmap_preview_is_the_engine_output(client, snap):
     from coursedigi_backend.recommender import recommend
 
     a = base_answers(interests=["people"])
-    assert client.post("/roadmap/preview", json={"answers": a}).json() == recommend(snap, a)
+    assert client.post("/roadmap/preview", json={"answers": a}).json() == recommend(snap, a, today=client.app.state.today())
 
 
 @pytest.mark.parametrize(

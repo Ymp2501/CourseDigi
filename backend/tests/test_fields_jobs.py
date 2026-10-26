@@ -324,7 +324,8 @@ def test_jobs_counts_and_listings(client):
     assert r.status_code == 200
     body = r.json()
     shape(body, "JobsPage")
-    assert (body["windowDays"], body["asOf"], body["searchLinks"]) == (30, "2026-09-25", [])
+    # the newest date in the fixture data is 2026-09-24 (a day before "today"): the window ends there
+    assert (body["windowDays"], body["asOf"], body["searchLinks"]) == (30, "2026-09-24", [])
     assert body["total"] == 21  # counts (all sources) in the 30-day window, not the listed rows
     ids = [j["id"] for j in body["jobs"]]
     assert ids == ["jl_de_2", "jl_qa_2", "jl_cs_1", "jl_de_1", "jl_fs_1", "jl_it_1", "jl_qa_1", "jl_de_4", "jl_de_5"]
@@ -346,12 +347,20 @@ def test_jobs_counts_and_listings(client):
     assert next(x for x in body["jobs"] if x["id"] == "jl_de_5")["daysAgo"] == 30  # exactly 30 days -> still shown
 
 
-def test_jobs_cutoff_moves_with_today(loaded):
+def test_jobs_window_follows_the_data_then_today(loaded):
+    """The 30-day window ends on the newest date in the job data (2026-09-24 here) while that is at most 60 days
+    old, so ageing data never reads as "no posts"; "days ago" still counts from the real today. Older data no
+    longer holds the window back: it ends today and the old posts drop out."""
     factory, _ = loaded
+    base = TestClient(create_app(session_factory=factory, origins=[], today=lambda: dt.date(2026, 9, 25))).get("/jobs?limit=100").json()
     later = TestClient(create_app(session_factory=factory, origins=[], today=lambda: dt.date(2026, 10, 20)))
     body = later.get("/jobs?limit=100").json()
-    assert {j["id"] for j in body["jobs"]} == {"jl_de_2", "jl_qa_2", "jl_cs_1", "jl_de_1"}  # 2026-09-20 .. 10-20
-    assert body["total"] == 3 + 5 + 4 + 1
+    assert body["asOf"] == "2026-09-24"
+    assert [j["id"] for j in body["jobs"]] == [j["id"] for j in base["jobs"]] and body["total"] == base["total"]
+    assert next(j for j in body["jobs"] if j["id"] == "jl_de_1")["daysAgo"] == 30  # posted 2026-09-20
+    stale = TestClient(create_app(session_factory=factory, origins=[], today=lambda: dt.date(2026, 11, 24)))  # 61 days
+    body = stale.get("/jobs").json()
+    assert body["asOf"] == "2026-11-24" and body["total"] == 0 and body["jobs"] == []
     much_later = TestClient(create_app(session_factory=factory, origins=[], today=lambda: dt.date(2027, 1, 1)))
     body = much_later.get("/jobs").json()
     assert body["total"] == 0 and body["jobs"] == [] and much_later.get("/jobs/cities").json() == []

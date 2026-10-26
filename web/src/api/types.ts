@@ -148,8 +148,10 @@ export interface RoleMatch {
   demand: Bilingual;
   /** good = meets the requirements now; stretch = one level short on English. */
   fit: 'good' | 'stretch';
-  /** Posts found for this role in the learner's area in the last 30 days (a sample of public job sites). */
+  /** Posts found for this role in the learner's area in the 30 days up to jobsAsOf (a sample of public job sites). */
   jobsCount?: number;
+  /** YYYY-MM-DD: last day of the 30-day job window — today, or the last job-collection date if that is earlier. */
+  jobsAsOf?: string;
   /** Listings we may show in full — only from official / employer sources, so usually empty. */
   recentJobs?: JobListing[];
   /** Ready-made searches for this role + city on job sites (NCS, Indeed, Naukri, Google …). */

@@ -216,6 +216,11 @@ class Snapshot:
     skill_groups: dict[str, SkillGroupDef] = field(default_factory=dict)
 
     def __post_init__(self) -> None:
+        # the newest date in the job data (the last collection run): the 30-day job window ends here when the
+        # data is older than today (catalog.window_end), so an ageing export never reads as "no posts"
+        dates = [d for j in self.jobs for d in (j.posted_on, j.seen_on, j.listed_on) if d is not None]
+        dates += [d for days in self.job_counts.values() for d, _ in days]
+        self.jobs_through: dt.date | None = max(dates) if dates else None
         self.courses_by_skill: dict[str, list[CourseDef]] = defaultdict(list)
         for c in sorted(self.courses.values(), key=lambda c: c.id):
             for s in c.skills:

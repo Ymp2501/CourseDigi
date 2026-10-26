@@ -268,5 +268,7 @@ Paths and JSON shapes are exactly those in `web/src/api/http-api.ts` and
 Back-end additions (courses by field, recent jobs; see `backend/README.md` for full shapes):
 `GET /fields`, `GET /fields/{fieldId}/courses?free=&lang=&device=&limit=&offset=`,
 `GET /jobs?city=&role=&field=&limit=&offset=`, `GET /jobs/cities`. Roadmap `roles[]` items also carry
-`recentJobs` (≤ 3 `JobListing`, listable sources only), `jobsCount` (from the counts) and `searchLinks`
-(links to external job-search pages for the role in the learner's city).
+`recentJobs` (≤ 3 `JobListing`, listable sources only), `jobsCount` (from the counts), `jobsAsOf` (the last day
+of the 30-day window: today, or the newest date in the job data when that is earlier, by at most 60 days; same
+as `asOf` on `GET /jobs`) and `searchLinks` (links to external job-search pages for the role in the learner's
+city).

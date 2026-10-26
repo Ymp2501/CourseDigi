@@ -109,8 +109,8 @@ function JobsList({ cities, fields, roles, myCity }: { cities: api.JobCity[]; fi
         <>
           {res.status === 'error' && <div role="alert"><FieldError>{t(errorMessageKey(res.error))}</FieldError></div>}
           <section className="jobbox jobbox--page" aria-labelledby="jobs-count" data-rv="">
-            <JobCount id="jobs-count" n={p.total} city={cityName} days={p.windowDays} />
-            <p className="muted jobbox__sample">{t('jobs.asOf', { date: date(p.asOf), days: p.windowDays })}</p>
+            <JobCount id="jobs-count" n={p.total} city={cityName} days={p.windowDays} asOf={p.asOf} />
+            <p className="muted jobbox__sample">{t('jobs.sample')}</p>
             {p.searchLinks?.length ? <SearchLinks links={p.searchLinks} /> : <p className="jobbox__hint">{t('jobs.pickForLinks')}</p>}
           </section>
 
@@ -127,7 +127,7 @@ function JobsList({ cities, fields, roles, myCity }: { cities: api.JobCity[]; fi
               <Shield className="why-links__icon" aria-hidden="true" />
               <div>
                 <h2 id="why-links" className="h3">{t('jobs.why.title')}</h2>
-                <p>{t('jobs.why.body')}</p>
+                <p>{t('jobs.why.body', { date: date(p.asOf) })}</p>
               </div>
             </section>
           )}

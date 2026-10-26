@@ -15,7 +15,7 @@ from dataclasses import dataclass, field
 from typing import Any, Iterable, Mapping
 
 from . import text as T
-from .catalog import recent_jobs, role_search_phrase, roadmap_jobs, search_links
+from .catalog import recent_jobs, role_search_phrase, roadmap_jobs, search_links, window_end
 from ..cost_detail import cost_json
 from .config import DEVICE_RANK, ENGLISH_RANK, QUAL_RANK, RECOGNITION_RANK, TRADES_BY_QUALIFICATION, RecConfig, budget_cap
 from .snapshot import Bi, CityDef, CourseDef, RoleDef, Snapshot
@@ -1044,6 +1044,7 @@ def recommend(
             "fit": e.fit,
             "recentJobs": jobs,
             "jobsCount": jobs_count,
+            "jobsAsOf": window_end(snap, today).isoformat(),
             "searchLinks": search_links(cfg.job_search_links, role_search_phrase(e.role), area.home.name.en),
         })
     notes: list[Bi] = []
