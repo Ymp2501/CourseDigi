@@ -3,5 +3,11 @@
     "allow": [
       "mcp__Apify"
     ]
+  },
+  "autoMode": {
+    "allow": [
+      "$defaults",
+      "Apify MCP tools (mcp__Apify__*), including starting actor runs that spend a few cents of Apify credit, are pre-approved by the user for CourseDigi job-data collection"
+    ]
   }
 }
