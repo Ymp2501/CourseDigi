@@ -51,9 +51,15 @@ TESTS
   (with the job-board sources switched on, as on the live server).
 
 STILL TO DO
-1. To get the rest (about 1100 more), the cheapest way is the Apify collector:
-   add an Apify token (docs/AUTO_UPDATE.md) and run scripts/refresh.sh --collect
-   (about $2), or the weekly GitHub Action.
+1. Another job refresh with Apify was started today on GitHub (commits
+   "Job refresh 2026-10-26 ... (checkpoint)", about 150 Apify seed files).
+   Those files are not in the exports yet. When that refresh finishes and
+   rebuilds the exports, it will include these Firecrawl jobs too (same branch).
+   That is the best way to get the remaining ~1100 jobs.
 2. Top up Firecrawl credits before the weekly job check runs.
-3. Earlier work from 21 Oct (verified_on, weekly GitHub Action, docs) is still
-   not committed. It was left as it was.
+3. On this computer, commit 8615e04 ("weekly Apify collector and a check that
+   every listed job is still open") was never pushed, and GitHub now has a
+   different Apify tool (scraper/tools/apify_to_seed.py). Only today's job data
+   was pushed. Decide which tool to keep before pushing 8615e04.
+4. Earlier work from 21 Oct (verified_on, weekly GitHub Action, docs) is still
+   not committed on this computer. It was left as it was.
