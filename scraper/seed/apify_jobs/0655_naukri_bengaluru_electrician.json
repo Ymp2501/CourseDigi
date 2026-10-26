@@ -1,0 +1,248 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "sdL0wbEfD6jjJ9zGT",
+ "fetched_at": "2026-10-26T07:08:52.247Z",
+ "city": "bengaluru",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Bengaluru",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 22,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.0098,
+ "items": [
+  {
+   "source_job_id": "241026003832",
+   "title": "Maintenance Technician",
+   "company": "Talent Monks",
+   "location": "Bengaluru",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T11:09:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-maintenance-technician-talent-monks-bengaluru-0-to-1-years-241026003832"
+  },
+  {
+   "source_job_id": "241026002931",
+   "title": "Electrical Supervisor",
+   "company": "Muthoot Finance",
+   "location": "Bengaluru",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T10:10:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-supervisor-muthoot-finance-bengaluru-0-to-1-years-241026002931"
+  },
+  {
+   "source_job_id": "230926042517",
+   "title": "Electrical Engineer | Electrical Engineering | Fresher",
+   "company": "Nova Technologies",
+   "location": "Bengaluru",
+   "salary_text": "4.5-6 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T19:32:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-electrical-engineering-fresher-nova-technologies-pune-bengaluru-delhi-ncr-0-to-1-years-230926042517"
+  },
+  {
+   "source_job_id": "040926018903",
+   "title": "Production Associate",
+   "company": "Vision India Services",
+   "location": "Bengaluru",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-22T10:24:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-associate-vision-india-services-bengaluru-0-to-1-years-040926018903"
+  },
+  {
+   "source_job_id": "200426002026",
+   "title": "Tele Caller (Kanndad)",
+   "company": "Plankton Technology",
+   "location": "Bengaluru",
+   "salary_text": "1.25-2.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T21:18:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-caller-kanndad-plankton-technology-bengaluru-0-to-2-years-200426002026"
+  },
+  {
+   "source_job_id": "071026015895",
+   "title": "Iti Technician",
+   "company": "Zetwerk",
+   "location": "Bengaluru",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T12:19:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-technician-zetwerk-patna-bengaluru-mumbai-all-areas-0-to-2-years-071026015895"
+  },
+  {
+   "source_job_id": "171026014904",
+   "title": "Assistant Sales Manager",
+   "company": "Atomberg Technologies",
+   "location": "Bengaluru",
+   "salary_text": "3-7 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-17T17:48:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-assistant-sales-manager-atomberg-technologies-bengaluru-0-to-6-years-171026014904"
+  },
+  {
+   "source_job_id": "171026011302",
+   "title": "Urgent Hiring | Automobile | AUTO Ancillary | Engineering | Manufactur",
+   "company": "Kadtech Hr Solutions",
+   "location": "Bengaluru",
+   "salary_text": "2-7 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-17T12:46:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-automobile-auto-ancillary-engineering-manufactur-kadtech-hr-solutions-hyderabad-bengaluru-0-to-5-years-171026011302"
+  },
+  {
+   "source_job_id": "151026019805",
+   "title": "Wiring Harness Technician",
+   "company": "Access Automation",
+   "location": "Bengaluru",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T13:23:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-wiring-harness-technician-access-automation-bengaluru-0-to-2-years-151026019805"
+  },
+  {
+   "source_job_id": "131026013582",
+   "title": "ITI & Diploma Trainees 2026 Freshers | Technical Operations",
+   "company": "Nibav Lifts",
+   "location": "Bengaluru",
+   "salary_text": "2.5 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T11:15:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-diploma-trainees-2026-freshers-technical-operations-nibav-lifts-mumbai-hyderabad-bengaluru-0-to-0-years-131026013582"
+  },
+  {
+   "source_job_id": "160926028900",
+   "title": "Quality Inspector",
+   "company": "Vision India Services",
+   "location": "Bengaluru",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-12T10:21:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-quality-inspector-vision-india-services-bengaluru-0-to-0-years-160926028900"
+  },
+  {
+   "source_job_id": "091026036887",
+   "title": "Immediate hiring For ITI Electricians",
+   "company": "Creative Solutions",
+   "location": "Bengaluru",
+   "salary_text": "1.75-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T23:55:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-immediate-hiring-for-iti-electricians-creative-solutions-bengaluru-0-to-3-years-091026036887"
+  },
+  {
+   "source_job_id": "081026016934",
+   "title": "2 Wheeler Mechanic (EV Technician)",
+   "company": "Awign Enterprises",
+   "location": "Bengaluru",
+   "salary_text": "4-5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T11:49:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-2-wheeler-mechanic-ev-technician-awign-enterprises-bengaluru-0-to-1-years-081026016934"
+  },
+  {
+   "source_job_id": "071026020211",
+   "title": "Site Supervisor (Construction, Renovation, Interior)",
+   "company": "Homelane",
+   "location": "Bengaluru",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T12:31:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-site-supervisor-construction-renovation-interior-homelane-bengaluru-0-to-0-years-071026020211"
+  },
+  {
+   "source_job_id": "061026011671",
+   "title": "Service Engineer",
+   "company": "Zetwerk",
+   "location": "Bengaluru",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T13:08:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-engineer-zetwerk-patna-bengaluru-mumbai-all-areas-0-to-3-years-061026011671"
+  },
+  {
+   "source_job_id": "051026005305",
+   "title": "Mst Electrician",
+   "company": "Amazon EFS",
+   "location": "Bengaluru",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T11:49:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mst-electrician-efs-facilities-services-bengaluru-0-to-3-years-051026005305"
+  },
+  {
+   "source_job_id": "290926033251",
+   "title": "Solar Technician",
+   "company": "Sun Industrial Automation & Solutions",
+   "location": "Bengaluru",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:19:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-technician-sun-industrial-automation-solutions-chennai-bengaluru-0-to-1-years-290926033251"
+  },
+  {
+   "source_job_id": "130126035278",
+   "title": "Electrical Technician",
+   "company": "Amazon EFS",
+   "location": "Bengaluru",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-09-29T15:15:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-technician-efs-facilities-services-bengaluru-0-to-4-years-130126035278"
+  },
+  {
+   "source_job_id": "120326029880",
+   "title": "Technical Supervisor",
+   "company": "Amazon EFS",
+   "location": "Bengaluru",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T15:15:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-supervisor-efs-facilities-services-bengaluru-0-to-4-years-120326029880"
+  },
+  {
+   "source_job_id": "221026505055",
+   "title": "Electrician",
+   "company": "Johnson Lifts",
+   "location": "Bengaluru",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T16:18:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-johnson-lifts-pvt-ltd-bengaluru-0-to-6-years-221026505055"
+  },
+  {
+   "source_job_id": "211026501939",
+   "title": "Junior Service Technician",
+   "company": "Turno",
+   "location": "Bengaluru",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T17:31:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-service-technician-turno-bengaluru-0-to-2-years-211026501939"
+  }
+ ]
+}

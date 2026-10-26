@@ -1,0 +1,200 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "xgAl8j8gcgB0cSEdg",
+ "fetched_at": "2026-10-26T07:07:12.227Z",
+ "city": "bengaluru",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Bengaluru",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 18,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0028,
+ "items": [
+  {
+   "source_job_id": "9f1fbf46fbd69cfa",
+   "title": "Accounts Assistant",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T07:43:56.117Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9f1fbf46fbd69cfa"
+  },
+  {
+   "source_job_id": "d00d51dee8020cd5",
+   "title": "Cashier/Customer Service",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-24T06:21:19.415Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d00d51dee8020cd5"
+  },
+  {
+   "source_job_id": "2058ee0e86128aaa",
+   "title": "Accounts Assistant (Cashier)",
+   "company": "Accor",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T05:12:25.913Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2058ee0e86128aaa"
+  },
+  {
+   "source_job_id": "31b595367a1bd310",
+   "title": "Pharmacy Assistant",
+   "company": "Talent Bridge Consultancy",
+   "location": "Bengaluru",
+   "salary_text": "₹16,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T17:29:01.587Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=31b595367a1bd310"
+  },
+  {
+   "source_job_id": "c6dc2760d9628ecd",
+   "title": "Pharmacy Assistant",
+   "company": "Narayana One health",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹23,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T20:23:54.673Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c6dc2760d9628ecd"
+  },
+  {
+   "source_job_id": "a162f40f72505c1e",
+   "title": "Cashier",
+   "company": "SHOWOFFFF",
+   "location": "Bengaluru",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T12:31:40.956Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a162f40f72505c1e"
+  },
+  {
+   "source_job_id": "352f45b6decb74e7",
+   "title": "Cashier",
+   "company": "Big Pitcher",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T07:03:54.812Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=352f45b6decb74e7"
+  },
+  {
+   "source_job_id": "d398a783865b2ad1",
+   "title": "Cashier",
+   "company": "Big Pitcher",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T07:02:59.615Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d398a783865b2ad1"
+  },
+  {
+   "source_job_id": "cd6d517c01179b8d",
+   "title": "General Cashier",
+   "company": "The Hoxton",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T10:08:50.670Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cd6d517c01179b8d"
+  },
+  {
+   "source_job_id": "a08b9d6388875155",
+   "title": "Restaurant Cashier",
+   "company": "Pebble Street Hospitality",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹26,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T09:06:11.266Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a08b9d6388875155"
+  },
+  {
+   "source_job_id": "a6550ba99d19cf2b",
+   "title": "Pharmacy Assistant",
+   "location": "Bengaluru",
+   "salary_text": "₹10,000 - ₹35,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-21T05:28:04.469Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a6550ba99d19cf2b"
+  },
+  {
+   "source_job_id": "ffdae9efbc40391f",
+   "title": "Accounts Assistant",
+   "company": "TGI GRAND FORTUNA",
+   "location": "Bengaluru",
+   "salary_text": "₹16,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T12:15:57.271Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ffdae9efbc40391f"
+  },
+  {
+   "source_job_id": "5fe38d4b780cfac6",
+   "title": "Cashier",
+   "company": "yo a to z  solutions",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T10:46:53.624Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5fe38d4b780cfac6"
+  },
+  {
+   "source_job_id": "19be63e7dcb98af0",
+   "title": "Accounts Assistant",
+   "company": "Ammas Pastries",
+   "location": "Bengaluru",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T10:19:30.166Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=19be63e7dcb98af0"
+  },
+  {
+   "source_job_id": "970b2aece24cce99",
+   "title": "Accounts Assistant",
+   "company": "OILCURE HEALTH & BEAUTY",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Part-time, Full-time",
+   "posted_at": "2026-10-14T08:13:35.083Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=970b2aece24cce99"
+  },
+  {
+   "source_job_id": "f6dfc2574069a783",
+   "title": "Accounts Assistant",
+   "company": "Masterpath",
+   "location": "Bengaluru",
+   "salary_text": "₹20,200 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T06:38:58.773Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f6dfc2574069a783"
+  },
+  {
+   "source_job_id": "41d656d7578e4c56",
+   "title": "Cashier",
+   "location": "Bengaluru",
+   "salary_text": "₹8,300 - ₹21,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T09:15:57.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=41d656d7578e4c56"
+  },
+  {
+   "source_job_id": "c0ca38cc1f7e8107",
+   "title": "Pharmacy Assistant",
+   "company": "Ramaiah Neha Prakash Hospital",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-12T12:26:35.514Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c0ca38cc1f7e8107"
+  }
+ ]
+}

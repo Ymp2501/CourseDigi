@@ -1,0 +1,156 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "lbpscx1lDioycDtQ4",
+ "fetched_at": "2026-10-26T07:12:20.746Z",
+ "city": "delhi",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Delhi",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 12,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0058,
+ "items": [
+  {
+   "source_job_id": "241026006817",
+   "title": "Electrician",
+   "company": "Spectra Luminaires",
+   "location": "(outside the city)",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T14:27:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-spectra-luminaires-noida-0-to-2-years-241026006817"
+  },
+  {
+   "source_job_id": "241026004635",
+   "title": "Electrician",
+   "company": "Kendafarben",
+   "location": "(outside the city)",
+   "salary_text": "2.16-3 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T11:58:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-kendafarben-noida-0-to-4-years-241026004635"
+  },
+  {
+   "source_job_id": "230926042517",
+   "title": "Electrical Engineer | Electrical Engineering | Fresher",
+   "company": "Nova Technologies",
+   "location": "Delhi",
+   "salary_text": "4.5-6 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T19:32:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-electrical-engineering-fresher-nova-technologies-pune-bengaluru-delhi-ncr-0-to-1-years-230926042517"
+  },
+  {
+   "source_job_id": "221026023328",
+   "title": "Service Engineer",
+   "company": "Talent Corner Hr Services",
+   "location": "(outside the city)",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T15:34:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-engineer-talent-corner-hr-services-hyderabad-gurugram-rajpura-0-to-4-years-221026023328"
+  },
+  {
+   "source_job_id": "191026013482",
+   "title": "Iti Fitter",
+   "company": "Mevachi Solutions",
+   "location": "Delhi",
+   "salary_text": "2-2.75 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T17:13:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-mevachi-solutions-noida-ghaziabad-delhi-ncr-0-to-4-years-191026013482"
+  },
+  {
+   "source_job_id": "151026026422",
+   "title": "Walk-in || HR Recruiter - Overseas Recruitment - Senior/Junior",
+   "company": "Impressions Services",
+   "location": "(outside the city)",
+   "salary_text": "3-7 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T16:30:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-recruiter-overseas-recruitment-senior-junior-impressions-services-pvt-ltd-gurugram-0-to-5-years-151026026422"
+  },
+  {
+   "source_job_id": "100426006829",
+   "title": "Electrical Maintenance Executive",
+   "company": "Oscar Medicare",
+   "location": "Delhi",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T14:19:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-maintenance-executive-oscar-medicare-delhi-ncr-0-to-4-years-100426006829"
+  },
+  {
+   "source_job_id": "071026021503",
+   "title": "UPS 1phase Service Engineer",
+   "company": "Novateur Electrical & Digital Systems",
+   "location": "Delhi",
+   "salary_text": "1.25-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-07T12:56:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ups-1phase-service-engineer-novateur-electrical-digital-systems-new-delhi-pune-hazaribag-0-to-1-years-071026021503"
+  },
+  {
+   "source_job_id": "031026007771",
+   "title": "Vending machine technician",
+   "company": "Eternal Hr",
+   "location": "(outside the city)",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-03T17:09:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-vending-machine-technician-eternal-hr-noida-0-to-3-years-031026007771"
+  },
+  {
+   "source_job_id": "011026038544",
+   "title": "Electrician",
+   "company": "Bonphul Air Products",
+   "location": "Delhi",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T19:59:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-bonphul-air-products-delhi-ncr-0-to-2-years-011026038544"
+  },
+  {
+   "source_job_id": "221026505059",
+   "title": "Electrician",
+   "company": "Johnson Lifts",
+   "location": "Delhi",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T16:18:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-johnson-lifts-pvt-ltd-new-delhi-0-to-6-years-221026505059"
+  },
+  {
+   "source_job_id": "221026505038",
+   "title": "Electrician",
+   "company": "Johnson Lifts",
+   "location": "(outside the city)",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T16:18:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-johnson-lifts-pvt-ltd-gurugram-0-to-6-years-221026505038"
+  }
+ ]
+}

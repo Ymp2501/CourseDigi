@@ -1,0 +1,135 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "WuXgFnghSg8J4zvXe",
+ "fetched_at": "2026-10-26T07:07:37.759Z",
+ "city": "delhi",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Delhi",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 10,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.005,
+ "items": [
+  {
+   "source_job_id": "211026004495",
+   "title": "Walk-in || Fitter And Welder",
+   "company": "Autotest Machines",
+   "location": "Delhi",
+   "salary_text": "1.75-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T10:32:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fitter-and-welder-autotest-machines-bahadurgarh-delhi-ncr-0-to-5-years-211026004495"
+  },
+  {
+   "source_job_id": "201026008311",
+   "title": "Walk-in || Fitter",
+   "company": "Tannu Tools",
+   "location": "(outside the city)",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-20T12:39:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fitter-tannu-tools-faridabad-0-to-3-years-201026008311"
+  },
+  {
+   "source_job_id": "191026013482",
+   "title": "Iti Fitter",
+   "company": "Mevachi Solutions",
+   "location": "Delhi",
+   "salary_text": "2-2.75 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T17:13:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-mevachi-solutions-noida-ghaziabad-delhi-ncr-0-to-4-years-191026013482"
+  },
+  {
+   "source_job_id": "191026009448",
+   "title": "Plumber",
+   "company": "Gravity Square",
+   "location": "Delhi",
+   "salary_text": "1.2-2.4 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T14:51:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-plumber-gravity-square-delhi-ncr-0-to-1-years-191026009448"
+  },
+  {
+   "source_job_id": "180325914723",
+   "title": "Walk-in || ITI Engineer (Mechanical Fitter)",
+   "company": "Neometrix Defence",
+   "location": "(outside the city)",
+   "salary_text": "2-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T10:54:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-engineer-mechanical-fitter-neometrix-defence-limited-noida-0-to-5-years-180325914723"
+  },
+  {
+   "source_job_id": "151026026422",
+   "title": "Walk-in || HR Recruiter - Overseas Recruitment - Senior/Junior",
+   "company": "Impressions Services",
+   "location": "(outside the city)",
+   "salary_text": "3-7 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T16:30:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-recruiter-overseas-recruitment-senior-junior-impressions-services-pvt-ltd-gurugram-0-to-5-years-151026026422"
+  },
+  {
+   "source_job_id": "051026042102",
+   "title": "Walk-in || Fitter",
+   "company": "Business Growth Ghaziabad",
+   "location": "Delhi",
+   "salary_text": "1.8-2.1 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T21:40:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fitter-business-growth-ghaziabad-neemrana-faridabad-delhi-ncr-0-to-5-years-051026042102"
+  },
+  {
+   "source_job_id": "051026927532",
+   "title": "CNC Supervisor/ Programmer",
+   "company": "Shashwath Solution",
+   "location": "(outside the city)",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T16:37:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-supervisor-programmer-shashwath-solution-noida-0-to-2-years-051026927532"
+  },
+  {
+   "source_job_id": "051026925828",
+   "title": "CNC Supervisor / Programmer",
+   "company": "Shashwath Solution",
+   "location": "(outside the city)",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T16:26:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-supervisor-programmer-shashwath-solution-noida-0-to-2-years-051026925828"
+  },
+  {
+   "source_job_id": "011026038544",
+   "title": "Electrician",
+   "company": "Bonphul Air Products",
+   "location": "Delhi",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T19:59:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-bonphul-air-products-delhi-ncr-0-to-2-years-011026038544"
+  }
+ ]
+}

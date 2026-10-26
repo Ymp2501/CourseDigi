@@ -1,0 +1,426 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "94IuffwFk6QPW225c",
+ "fetched_at": "2026-10-26T07:10:57.276Z",
+ "city": "mumbai",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Mumbai",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 41,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0051,
+ "items": [
+  {
+   "source_job_id": "924acbae63a19bf5",
+   "title": "Accounts Assistant",
+   "company": "CleaNsep Systems Pvt Ltd",
+   "location": "MH (outside the city)",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-14T06:22:51.560Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=924acbae63a19bf5"
+  },
+  {
+   "source_job_id": "ee1e3c46008db90f",
+   "title": "Accounts Assistant",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-23T06:41:59.053Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ee1e3c46008db90f"
+  },
+  {
+   "source_job_id": "5ceabbadd03a8138",
+   "title": "Accounts Assistant",
+   "company": "REDWOOD HIGH SCHOOL",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-12T08:22:14.446Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5ceabbadd03a8138"
+  },
+  {
+   "source_job_id": "2af828e06aeb96ae",
+   "title": "Accounts Assistant",
+   "company": "AIOCD PHARMA LIMITED",
+   "location": "MH (outside the city)",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Contractual / Temporary",
+   "posted_at": "2026-10-16T07:39:28.941Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2af828e06aeb96ae"
+  },
+  {
+   "source_job_id": "0443a9e11de22b0b",
+   "title": "Accounts Assistant - Fresher can apply",
+   "company": "Sintbush India Pvt Ltd",
+   "location": "MH (outside the city)",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-14T10:25:09.907Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0443a9e11de22b0b"
+  },
+  {
+   "source_job_id": "9594c339f28f192f",
+   "title": "Accounts Assistant",
+   "company": "Pace Marine Solutions",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T05:55:32.214Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9594c339f28f192f"
+  },
+  {
+   "source_job_id": "65988b637c71b523",
+   "title": "Accounts Assistant",
+   "company": "VERIFICATION BAZAAR",
+   "location": "MH (outside the city)",
+   "salary_text": "₹13,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T13:38:42.415Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=65988b637c71b523"
+  },
+  {
+   "source_job_id": "7785a066f07947d7",
+   "title": "Accounts Assistant",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-12T10:39:00.517Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7785a066f07947d7"
+  },
+  {
+   "source_job_id": "75095675662c4c4b",
+   "title": "Cashier",
+   "company": "SEW Eurodrive India Pvt Ltd",
+   "location": "MH (outside the city)",
+   "salary_text": "₹18,000 - ₹35,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-25T11:48:40.671Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=75095675662c4c4b"
+  },
+  {
+   "source_job_id": "7650039c8efc6b7d",
+   "title": "Accounts Assistant",
+   "company": "CITY TRANSPORT SYNDICATE PVT LTD",
+   "location": "Mumbai",
+   "salary_text": "₹13,000 - ₹14,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T05:50:13.127Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7650039c8efc6b7d"
+  },
+  {
+   "source_job_id": "ba11223dc0a7db53",
+   "title": "Accounts Assistant - AR",
+   "company": "AltQuad Global LLP",
+   "location": "Mumbai",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T05:59:07.744Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ba11223dc0a7db53"
+  },
+  {
+   "source_job_id": "39a6e2f7500c8859",
+   "title": "Accounts Assistant",
+   "company": "Geo Step IT India PVT. LTD.",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T12:56:11.226Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=39a6e2f7500c8859"
+  },
+  {
+   "source_job_id": "9d99d6a6b336811a",
+   "title": "Accounts Assistants",
+   "company": "Sigma Packaging Solutions.",
+   "location": "MH (outside the city)",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T06:01:27.991Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9d99d6a6b336811a"
+  },
+  {
+   "source_job_id": "4585659fd1147ba9",
+   "title": "Accounts Assistant/ Accounts executive",
+   "company": "King Metal work",
+   "location": "Mumbai",
+   "salary_text": "₹16,000 - ₹23,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T10:54:18.506Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4585659fd1147ba9"
+  },
+  {
+   "source_job_id": "d58519f91ee1f163",
+   "title": "Accounts Assistant",
+   "company": "V V Pandya & Associates",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T13:48:49.321Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d58519f91ee1f163"
+  },
+  {
+   "source_job_id": "a55f3ecba8168678",
+   "title": "Cashier",
+   "company": "Anand home Store",
+   "location": "MH (outside the city)",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T08:52:17.832Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a55f3ecba8168678"
+  },
+  {
+   "source_job_id": "bfd4fcb54697c6c5",
+   "title": "Accounts Assistant",
+   "company": "Property 365",
+   "location": "Mumbai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T08:45:42.736Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bfd4fcb54697c6c5"
+  },
+  {
+   "source_job_id": "5abfc9730130b64c",
+   "title": "Accounts Assistant - Opera House",
+   "company": "Ecolux Enterprises",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T12:27:37.518Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5abfc9730130b64c"
+  },
+  {
+   "source_job_id": "034c6720b14da767",
+   "title": "Accounts Assistant",
+   "company": "Diamond Clinipath Laboratory",
+   "location": "Mumbai",
+   "salary_text": "₹9,000 - ₹13,000 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-10-17T08:46:23.250Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=034c6720b14da767"
+  },
+  {
+   "source_job_id": "eb02a88670bd48d0",
+   "title": "Accounts Assistant",
+   "location": "Mumbai",
+   "salary_text": "₹16,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T12:27:21.666Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eb02a88670bd48d0"
+  },
+  {
+   "source_job_id": "9da75fe930c267a8",
+   "title": "Cashier",
+   "company": "Aishwarya Fish Acquarium",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T04:40:49.608Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9da75fe930c267a8"
+  },
+  {
+   "source_job_id": "9289f090d4ba9c24",
+   "title": "Accounts Assistant",
+   "company": "Ganesh Transline",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T11:20:58.876Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9289f090d4ba9c24"
+  },
+  {
+   "source_job_id": "63bfc9cbefce55fc",
+   "title": "Accounts Assistant (Real Estate)",
+   "company": "Real Estate Company",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T06:28:55.202Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=63bfc9cbefce55fc"
+  },
+  {
+   "source_job_id": "c4fc5c9d060c9b09",
+   "title": "Cashier",
+   "company": "Shivam Autozone (India) Pvt. Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-20T06:18:12.465Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c4fc5c9d060c9b09"
+  },
+  {
+   "source_job_id": "1f0bde97b52d8703",
+   "title": "Accounts Assistant",
+   "company": "Maganlal Popatlal Charity and Sarvodaya Hospital Trust",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T03:26:56.390Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1f0bde97b52d8703"
+  },
+  {
+   "source_job_id": "445a7505b0e32bff",
+   "title": "Accounts Assistant",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T17:33:27.249Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=445a7505b0e32bff"
+  },
+  {
+   "source_job_id": "5b76aa52cf34629d",
+   "title": "Cashier",
+   "company": "Aza Fashions Pvt. Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-24T08:02:56.591Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5b76aa52cf34629d"
+  },
+  {
+   "source_job_id": "fb5fef4711c3c8a9",
+   "title": "Accounts Assistant",
+   "location": "Mumbai",
+   "salary_text": "₹7,500 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T08:25:09.617Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fb5fef4711c3c8a9"
+  },
+  {
+   "source_job_id": "40a7e39374059e0b",
+   "title": "Accounts Assistant",
+   "location": "Mumbai",
+   "salary_text": "₹8,200 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-20T05:43:54.125Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=40a7e39374059e0b"
+  },
+  {
+   "source_job_id": "b86c02f435dd2fd8",
+   "title": "CASHIER",
+   "company": "LEAF AND LOAF AGRO PVT LTD",
+   "location": "MH (outside the city)",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T06:56:36.099Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b86c02f435dd2fd8"
+  },
+  {
+   "source_job_id": "5c7dba52dcd7356e",
+   "title": "Accountant- Cashier - Andheri Location",
+   "company": "Aakash Educational Services Pvt. Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹12,890 - ₹30,505 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-13T13:25:35.152Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5c7dba52dcd7356e"
+  },
+  {
+   "source_job_id": "bae242f68cc52984",
+   "title": "Accounts Assistant",
+   "company": "A S Engineers & Fabricators",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T10:07:42.539Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bae242f68cc52984"
+  },
+  {
+   "source_job_id": "03fb6871e5cda03e",
+   "title": "Accounts Assistant",
+   "company": "Shethia and Associates",
+   "location": "Mumbai",
+   "salary_text": "₹150,000 - ₹240,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T14:58:09.614Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=03fb6871e5cda03e"
+  },
+  {
+   "source_job_id": "04f5f599e92d84b0",
+   "title": "Account Assistant",
+   "company": "fillpack technology",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T12:19:18.604Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=04f5f599e92d84b0"
+  },
+  {
+   "source_job_id": "82d598b3abe68873",
+   "title": "Restaurant Cashier",
+   "company": "Clossal Hospitality & Entertentment Pvt. Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹22,000 - ₹26,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T06:34:51.239Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=82d598b3abe68873"
+  },
+  {
+   "source_job_id": "699fedab22b2a0c6",
+   "title": "Senior Account Assistant",
+   "company": "S M ELECTRICAL WORKS",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T10:38:53.477Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=699fedab22b2a0c6"
+  },
+  {
+   "source_job_id": "62cd507b8b7f870f",
+   "title": "Account Assistant",
+   "company": "Horizon Prime Hospital",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T14:08:55.298Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=62cd507b8b7f870f"
+  },
+  {
+   "source_job_id": "9f1bf4fa2867bdb2",
+   "title": "Cashier",
+   "location": "Mumbai",
+   "salary_text": "₹8,300 - ₹25,000 a month",
+   "employment_type": "Part-time, Full-time",
+   "posted_at": "2026-10-23T11:55:36.708Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9f1bf4fa2867bdb2"
+  },
+  {
+   "source_job_id": "20a58ac7bc1d26f7",
+   "title": "Cashier",
+   "company": "autobahn",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-24T05:06:59.964Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=20a58ac7bc1d26f7"
+  },
+  {
+   "source_job_id": "7329e4c918124ffe",
+   "title": "Audit & Account Assistant",
+   "company": "Paresh Vora & Associates",
+   "location": "Mumbai",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T11:18:34.259Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7329e4c918124ffe"
+  },
+  {
+   "source_job_id": "d181652876932883",
+   "title": "Urgently Required Kitchen Assistant, Service Staff, Cashier for Food Cafe'",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-20T11:25:33.201Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d181652876932883"
+  }
+ ]
+}

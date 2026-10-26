@@ -1,0 +1,82 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "ekb2E056Lf7TjcxfC",
+ "fetched_at": "2026-10-26T07:13:03.481Z",
+ "city": "hyderabad",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Hyderabad",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 6,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0016,
+ "items": [
+  {
+   "source_job_id": "bffb602c51c8bb30",
+   "title": "FITTER – FABRICATION / MECHANICAL",
+   "company": "Heartfulness Education Trust",
+   "location": "Hyderabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T07:04:15.688Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bffb602c51c8bb30"
+  },
+  {
+   "source_job_id": "ad511f9ee771d863",
+   "title": "Mechanical Fitter",
+   "location": "Hyderabad",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T08:26:32.001Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ad511f9ee771d863"
+  },
+  {
+   "source_job_id": "c689172902d91c10",
+   "title": "Fitter",
+   "company": "Best Concern Services",
+   "location": "Hyderabad",
+   "salary_text": "₹20,000 - ₹24,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T06:46:46.820Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c689172902d91c10"
+  },
+  {
+   "source_job_id": "5513fce61adb4134",
+   "title": "Trainee CNC Operator",
+   "location": "Hyderabad",
+   "salary_text": "₹200,000 - ₹250,000 a year",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-26T05:33:28.082Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5513fce61adb4134"
+  },
+  {
+   "source_job_id": "b6d79fab54f0c54a",
+   "title": "CNC Operator",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹16,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T05:56:36.908Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b6d79fab54f0c54a"
+  },
+  {
+   "source_job_id": "ba98314c909869be",
+   "title": "Plumber",
+   "company": "APT Power Engineering private limited",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T06:03:59.908Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ba98314c909869be"
+  }
+ ]
+}

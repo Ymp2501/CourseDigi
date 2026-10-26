@@ -1,0 +1,379 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "zut2yr6eDhEFzuzq8",
+ "fetched_at": "2026-10-26T07:14:12.171Z",
+ "city": "hyderabad",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Hyderabad",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 37,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0047,
+ "items": [
+  {
+   "source_job_id": "5822099bc7393c4e",
+   "title": "Field Sales Executive",
+   "company": "Patel Enterprises Inc",
+   "location": "Hyderabad",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T09:57:59.349Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5822099bc7393c4e"
+  },
+  {
+   "source_job_id": "5a6e159177fe0e05",
+   "title": "Telecaller & digital marketing",
+   "location": "Hyderabad",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T06:33:31.794Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5a6e159177fe0e05"
+  },
+  {
+   "source_job_id": "66821968aa792bda",
+   "title": "Tele Caller Executive - Telecaller – Skin Care Clinic",
+   "company": "force",
+   "location": "Hyderabad",
+   "salary_text": "₹16,000 - ₹19,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T05:48:13.476Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=66821968aa792bda"
+  },
+  {
+   "source_job_id": "abee9d72bfac2414",
+   "title": "Field Sales Executive",
+   "company": "Webpipl solutions",
+   "location": "Hyderabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T05:14:11.056Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=abee9d72bfac2414"
+  },
+  {
+   "source_job_id": "2323121fa802b20b",
+   "title": "Field Sales Executive (B2B, Finance domain)",
+   "location": "Hyderabad",
+   "salary_text": "₹500,000 - ₹700,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T16:52:43.997Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2323121fa802b20b"
+  },
+  {
+   "source_job_id": "87d62c5b9a5cceb2",
+   "title": "telecaller",
+   "company": "La Excellence",
+   "location": "Hyderabad",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-24T12:14:32.318Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=87d62c5b9a5cceb2"
+  },
+  {
+   "source_job_id": "3209eae0c583bd00",
+   "title": "Field Sales Executive",
+   "location": "Hyderabad",
+   "salary_text": "₹20,000 - ₹30,160 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T10:20:13.886Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3209eae0c583bd00"
+  },
+  {
+   "source_job_id": "5e8741a6b3674374",
+   "title": "TELECALLERS",
+   "company": "Andromeda Sales & Distribution Pvt Ltd",
+   "location": "Hyderabad",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T10:03:41.673Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5e8741a6b3674374"
+  },
+  {
+   "source_job_id": "c1ee89b9a18a86d5",
+   "title": "Field Sales Executive (Internship)",
+   "company": "lexi",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Internship",
+   "posted_at": "2026-10-23T10:53:08.300Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c1ee89b9a18a86d5"
+  },
+  {
+   "source_job_id": "440c5388d19dc99c",
+   "title": "Field Sales Executive",
+   "location": "Hyderabad",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T05:31:42.862Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=440c5388d19dc99c"
+  },
+  {
+   "source_job_id": "feae83da7fb2fe78",
+   "title": "Tamil | Malayalam | Kanada | Telugu Telecaller",
+   "location": "Hyderabad",
+   "salary_text": "₹12,000 - ₹14,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T22:13:12.840Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=feae83da7fb2fe78"
+  },
+  {
+   "source_job_id": "dc63edc5f13c4a5f",
+   "title": "Telecaller sales",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T11:10:55.691Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dc63edc5f13c4a5f"
+  },
+  {
+   "source_job_id": "ca8bcd21cd2e001e",
+   "title": "Field Sales Executive",
+   "company": "Vatech India Private Limited",
+   "location": "Hyderabad",
+   "salary_text": "₹23,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T10:15:00.877Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ca8bcd21cd2e001e"
+  },
+  {
+   "source_job_id": "f4945500645b7e1e",
+   "title": "Senior Telecaller",
+   "company": "ORA Aesthetics",
+   "location": "Hyderabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T07:56:55.096Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f4945500645b7e1e"
+  },
+  {
+   "source_job_id": "f4f7938c56d14989",
+   "title": "Telecaller Executive – Lynk",
+   "company": "VVV INFOTECH",
+   "location": "Hyderabad",
+   "salary_text": "₹120,000 - ₹180,000 a year",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-20T12:55:34.141Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f4f7938c56d14989"
+  },
+  {
+   "source_job_id": "91177c2b233638c7",
+   "title": "Telecaller",
+   "company": "Punarvi Energies Limited",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T08:15:03.869Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=91177c2b233638c7"
+  },
+  {
+   "source_job_id": "9358cadad77b89f3",
+   "title": "Field Sales Executive – Experience in Interiors",
+   "company": "Swati Enterprises",
+   "location": "Hyderabad",
+   "salary_text": "₹40,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-18T15:55:14.433Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9358cadad77b89f3"
+  },
+  {
+   "source_job_id": "208860429b787ad8",
+   "title": "banking telecaller",
+   "location": "Hyderabad",
+   "salary_text": "₹8,600 - ₹32,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T22:16:34.714Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=208860429b787ad8"
+  },
+  {
+   "source_job_id": "e2dc56c5f8c75b39",
+   "title": "Field Sales Executive in interior design",
+   "company": "Swati Enterprises",
+   "location": "Hyderabad",
+   "salary_text": "₹40,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T11:05:34.054Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e2dc56c5f8c75b39"
+  },
+  {
+   "source_job_id": "cd8f898d6f3eb8b3",
+   "title": "Telecaller",
+   "location": "Hyderabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T07:45:58.467Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cd8f898d6f3eb8b3"
+  },
+  {
+   "source_job_id": "e3918a4d80733627",
+   "title": "Field Sales Executive",
+   "company": "Maruti flex trade LLP",
+   "location": "Hyderabad",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T04:56:05.630Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e3918a4d80733627"
+  },
+  {
+   "source_job_id": "02d516b2a298ea5d",
+   "title": "Field Sales Executive(1-3 Yrs)",
+   "location": "TS (outside the city)",
+   "salary_text": "₹27,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T13:28:07.991Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=02d516b2a298ea5d"
+  },
+  {
+   "source_job_id": "4c5d46c5f86c84ad",
+   "title": "Field Sales Executive",
+   "company": "mTouch Labs",
+   "location": "Hyderabad",
+   "salary_text": "₹20,000 - ₹60,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T11:03:08.912Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4c5d46c5f86c84ad"
+  },
+  {
+   "source_job_id": "1c993a90c3aee250",
+   "title": "Telecaller Sales Executive",
+   "company": "Quanta Global",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹16,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time, Internship",
+   "posted_at": "2026-10-16T07:59:16.653Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1c993a90c3aee250"
+  },
+  {
+   "source_job_id": "d5fdcfec87a4c849",
+   "title": "Telecaller – Logistics",
+   "location": "Hyderabad",
+   "salary_text": "₹23,000 - ₹26,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-16T03:05:06.897Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d5fdcfec87a4c849"
+  },
+  {
+   "source_job_id": "dbe61011aec0cf52",
+   "title": "Field Sales Executive",
+   "company": "Tristar Logistics",
+   "location": "Hyderabad",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T12:22:04.291Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dbe61011aec0cf52"
+  },
+  {
+   "source_job_id": "dceb9bb45064666a",
+   "title": "Field Sales Executive",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-15T12:16:28.687Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dceb9bb45064666a"
+  },
+  {
+   "source_job_id": "5c18313cdfbcd1e0",
+   "title": "Telecaller – Freshers Welcome | Day & Night Shifts | Incentives",
+   "company": "VVV INFOTECH",
+   "location": "Hyderabad",
+   "salary_text": "₹144,000 - ₹180,000 a year",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-15T12:08:34.929Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5c18313cdfbcd1e0"
+  },
+  {
+   "source_job_id": "fb034127d9e942f9",
+   "title": "Field Sales Executive – Building Materials",
+   "company": "Dotflix",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹28,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T10:17:21.407Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fb034127d9e942f9"
+  },
+  {
+   "source_job_id": "887ce3b3dba95a57",
+   "title": "Field Sales Executive",
+   "company": "Defendx Security",
+   "location": "Hyderabad",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T06:03:53.194Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=887ce3b3dba95a57"
+  },
+  {
+   "source_job_id": "7ae972f85e56735f",
+   "title": "Field Sales Executive",
+   "location": "Hyderabad",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T05:55:38.603Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7ae972f85e56735f"
+  },
+  {
+   "source_job_id": "2caaed334fc3f4a2",
+   "title": "Telecaller",
+   "company": "Defendx Security",
+   "location": "Hyderabad",
+   "salary_text": "₹23,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T05:23:34.124Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2caaed334fc3f4a2"
+  },
+  {
+   "source_job_id": "61dd1dd44c3d3c38",
+   "title": "Field Sales Executive",
+   "location": "Hyderabad",
+   "salary_text": "₹30,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T09:08:30.520Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=61dd1dd44c3d3c38"
+  },
+  {
+   "source_job_id": "131f7deaf6478ac5",
+   "title": "Telecaller (Sales)",
+   "company": "RP estates",
+   "location": "Hyderabad",
+   "posted_at": "2026-10-14T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=131f7deaf6478ac5"
+  },
+  {
+   "source_job_id": "1ce73dae20be5f83",
+   "title": "Field Sales Executive",
+   "company": "ATS trade FZCO",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T05:00:32.012Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1ce73dae20be5f83"
+  },
+  {
+   "source_job_id": "08d1c294e16a7b0a",
+   "title": "Senior Telecaller -interior sales",
+   "location": "Hyderabad",
+   "salary_text": "₹20,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-12T13:27:38.246Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=08d1c294e16a7b0a"
+  },
+  {
+   "source_job_id": "b637e689bca09dbf",
+   "title": "Telecaller - Hospitals",
+   "company": "3G HR SERVICES",
+   "location": "Hyderabad",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-12T10:08:16.341Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b637e689bca09dbf"
+  }
+ ]
+}

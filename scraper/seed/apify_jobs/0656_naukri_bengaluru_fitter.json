@@ -1,0 +1,228 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "zJqbnsXYrbP5b19TU",
+ "fetched_at": "2026-10-26T07:09:48.297Z",
+ "city": "bengaluru",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Bengaluru",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.009,
+ "items": [
+  {
+   "source_job_id": "261026001609",
+   "title": "Iti Fitter",
+   "company": "Raj Office Solutions",
+   "location": "Bengaluru",
+   "salary_text": "1.75-2.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T09:15:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-raj-office-solutions-bengaluru-0-to-1-years-261026001609"
+  },
+  {
+   "source_job_id": "270626008197",
+   "title": "ITI Fitter",
+   "company": "Reflections Interior Products",
+   "location": "Bengaluru",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T15:56:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-reflections-interior-products-bengaluru-0-to-5-years-270626008197"
+  },
+  {
+   "source_job_id": "040926018903",
+   "title": "Production Associate",
+   "company": "Vision India Services",
+   "location": "Bengaluru",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-22T10:24:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-associate-vision-india-services-bengaluru-0-to-1-years-040926018903"
+  },
+  {
+   "source_job_id": "071026015895",
+   "title": "Iti Technician",
+   "company": "Zetwerk",
+   "location": "Bengaluru",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T12:19:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-technician-zetwerk-patna-bengaluru-mumbai-all-areas-0-to-2-years-071026015895"
+  },
+  {
+   "source_job_id": "171026011302",
+   "title": "Urgent Hiring | Automobile | AUTO Ancillary | Engineering | Manufactur",
+   "company": "Kadtech Hr Solutions",
+   "location": "Bengaluru",
+   "salary_text": "2-7 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-17T12:46:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-automobile-auto-ancillary-engineering-manufactur-kadtech-hr-solutions-hyderabad-bengaluru-0-to-5-years-171026011302"
+  },
+  {
+   "source_job_id": "101026015421",
+   "title": "Maintenance ITI Fitter",
+   "company": "AP Management Consultants",
+   "location": "Bengaluru",
+   "salary_text": "50,000-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-10T18:05:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-maintenance-iti-fitter-ap-management-consultants-bengaluru-0-to-2-years-101026015421"
+  },
+  {
+   "source_job_id": "091026036887",
+   "title": "Immediate hiring For ITI Electricians",
+   "company": "Creative Solutions",
+   "location": "Bengaluru",
+   "salary_text": "1.75-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T23:55:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-immediate-hiring-for-iti-electricians-creative-solutions-bengaluru-0-to-3-years-091026036887"
+  },
+  {
+   "source_job_id": "091026027793",
+   "title": "Surface Grinding  Operator",
+   "company": "Morphle Labs",
+   "location": "Bengaluru",
+   "salary_text": "2.5-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T16:57:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-surface-grinding-operator-morphle-labs-bengaluru-0-to-5-years-091026027793"
+  },
+  {
+   "source_job_id": "240826025274",
+   "title": "DRO Milling Operators",
+   "company": "Morphle Labs",
+   "location": "Bengaluru",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T16:37:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-dro-milling-operators-morphle-labs-bengaluru-0-to-5-years-240826025274"
+  },
+  {
+   "source_job_id": "071026020211",
+   "title": "Site Supervisor (Construction, Renovation, Interior)",
+   "company": "Homelane",
+   "location": "Bengaluru",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T12:31:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-site-supervisor-construction-renovation-interior-homelane-bengaluru-0-to-0-years-071026020211"
+  },
+  {
+   "source_job_id": "061026011671",
+   "title": "Service Engineer",
+   "company": "Zetwerk",
+   "location": "Bengaluru",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T13:08:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-engineer-zetwerk-patna-bengaluru-mumbai-all-areas-0-to-3-years-061026011671"
+  },
+  {
+   "source_job_id": "210326001835",
+   "title": "Iti Technician",
+   "company": "BBR India",
+   "location": "Bengaluru",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T15:15:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-technician-bbr-india-bengaluru-0-to-2-years-210326001835"
+  },
+  {
+   "source_job_id": "300926030557",
+   "title": "Service Engineer",
+   "company": "VG PACK",
+   "location": "Bengaluru",
+   "salary_text": "50,000",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T17:02:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-engineer-vg-pack-bengaluru-0-to-7-years-300926030557"
+  },
+  {
+   "source_job_id": "300926015789",
+   "title": "ITI Fitter",
+   "company": "Job Junction India",
+   "location": "Bengaluru",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T13:32:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-junction-india-bengaluru-0-to-2-years-300926015789"
+  },
+  {
+   "source_job_id": "120326029880",
+   "title": "Technical Supervisor",
+   "company": "Amazon EFS",
+   "location": "Bengaluru",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T15:15:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-supervisor-efs-facilities-services-bengaluru-0-to-4-years-120326029880"
+  },
+  {
+   "source_job_id": "290926022518",
+   "title": "Plumber",
+   "company": "VIBGYOR Group of Schools",
+   "location": "Bengaluru",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T13:27:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-plumber-vibgyor-group-of-schools-bengaluru-0-to-5-years-290926022518"
+  },
+  {
+   "source_job_id": "280926017620",
+   "title": "Maintenance Helper / Technician Helper",
+   "company": "Job Junction India",
+   "location": "Bengaluru",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T16:32:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-maintenance-helper-technician-helper-junction-india-bengaluru-0-to-2-years-280926017620"
+  },
+  {
+   "source_job_id": "280926006892",
+   "title": "fresher Job Openings For CNC Operator_Peenya",
+   "company": "Ontime Global",
+   "location": "Bengaluru",
+   "salary_text": "2.25-2.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T11:55:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-openings-for-cnc-operator-peenya-ontime-global-bengaluru-0-to-1-years-280926006892"
+  },
+  {
+   "source_job_id": "191026501080",
+   "title": "Trainee",
+   "company": "Ayud Software",
+   "location": "Bengaluru",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trainee-ayud-software-bengaluru-0-to-5-years-191026501080"
+  }
+ ]
+}

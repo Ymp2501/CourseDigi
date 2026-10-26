@@ -1,0 +1,215 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "SFNSfzJCCBdfcOU1T",
+ "fetched_at": "2026-10-26T07:07:17.844Z",
+ "city": "jaipur",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Jaipur",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 19,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0029,
+ "items": [
+  {
+   "source_job_id": "294443ee98e1e323",
+   "title": "DEO (Data Entry Operator)",
+   "company": "GRG infra",
+   "location": "Jaipur",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T07:38:31.846Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=294443ee98e1e323"
+  },
+  {
+   "source_job_id": "06a1f42d19b4359e",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Raniwala Jewellers Pvt.Ltd.",
+   "location": "Jaipur",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-20T09:53:13.089Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=06a1f42d19b4359e"
+  },
+  {
+   "source_job_id": "63cf6115f51304ae",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Vertexplus Technology",
+   "location": "Jaipur",
+   "salary_text": "₹11,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T07:51:40.039Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=63cf6115f51304ae"
+  },
+  {
+   "source_job_id": "eba1f706912751ec",
+   "title": "Data Entry Operator",
+   "company": "Miracle Group of Companies",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T04:42:27.697Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eba1f706912751ec"
+  },
+  {
+   "source_job_id": "6cebc01c4d1b586a",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "DA AFK Ventures Private Limitd",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T11:21:23.273Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6cebc01c4d1b586a"
+  },
+  {
+   "source_job_id": "f783ca75e29975ce",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Elite Information Technology",
+   "location": "Jaipur",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T12:01:41.954Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f783ca75e29975ce"
+  },
+  {
+   "source_job_id": "b1668ba53ca043bd",
+   "title": "Operation Executive/ Back office",
+   "company": "Eventrics Multi Tasking Solutions Pvt Ltd",
+   "location": "Jaipur",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-15T05:02:54.295Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b1668ba53ca043bd"
+  },
+  {
+   "source_job_id": "567ad827742e17f5",
+   "title": "Back Office Executive",
+   "company": "JAI INFRATECH PRIVATE LIMITED",
+   "location": "Jaipur",
+   "salary_text": "₹20,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T07:02:00.372Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=567ad827742e17f5"
+  },
+  {
+   "source_job_id": "e41431aaf87fb925",
+   "title": "BACK OFFICE EXECUTIVE",
+   "company": "IRIS SPECTRA PVT. LTD.",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T13:28:02.082Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e41431aaf87fb925"
+  },
+  {
+   "source_job_id": "765a42c8a3ba8ffc",
+   "title": "Back Office Executive",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹32,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-18T12:43:52.441Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=765a42c8a3ba8ffc"
+  },
+  {
+   "source_job_id": "40ed4aae978e0d2e",
+   "title": "Back Office Executive",
+   "company": "Qelvo Cab Private Limited",
+   "location": "Jaipur",
+   "salary_text": "₹10,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T09:16:42.387Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=40ed4aae978e0d2e"
+  },
+  {
+   "source_job_id": "6b1ece4b77580939",
+   "title": "Back Office Executive",
+   "company": "ACROBAT FITNESS PVT LTD",
+   "location": "Jaipur",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T09:18:34.915Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6b1ece4b77580939"
+  },
+  {
+   "source_job_id": "bda4445e9fc6bc49",
+   "title": "Back office Executive/ Jewellery Export",
+   "company": "RP Group",
+   "location": "Jaipur",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T09:36:24.408Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bda4445e9fc6bc49"
+  },
+  {
+   "source_job_id": "926811d50d0d02e0",
+   "title": "Back Office Executive",
+   "company": "Jewels Infosystems",
+   "location": "Jaipur",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T11:15:01.376Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=926811d50d0d02e0"
+  },
+  {
+   "source_job_id": "1896ef847b717329",
+   "title": "Back Office Executive",
+   "company": "Oon Track Turnkey Projects Pvt ltd",
+   "location": "Jaipur",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T12:41:35.997Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1896ef847b717329"
+  },
+  {
+   "source_job_id": "56de1764085ff37e",
+   "title": "Back Office Executive (Admin & CRM)",
+   "company": "Good Human Consultants",
+   "location": "Jaipur",
+   "salary_text": "₹20,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T11:08:47.182Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=56de1764085ff37e"
+  },
+  {
+   "source_job_id": "929dba4bb5a68621",
+   "title": "Senior Back Office Executive",
+   "company": "Global Fincorp",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T11:20:15.442Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=929dba4bb5a68621"
+  },
+  {
+   "source_job_id": "c239c40b8b9e5286",
+   "title": "Back Office Intern",
+   "company": "Central Academy",
+   "location": "Jaipur",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-12T07:24:59.771Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c239c40b8b9e5286"
+  },
+  {
+   "source_job_id": "00b4f66a539c028f",
+   "title": "Back Office Executive",
+   "company": "SITVIK RENEW PRIVATE LIMITED",
+   "location": "Jaipur",
+   "salary_text": "₹16,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T17:47:46.433Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=00b4f66a539c028f"
+  }
+ ]
+}

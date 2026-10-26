@@ -1,0 +1,533 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "lxeNJQ8WqS6dVkaSV",
+ "fetched_at": "2026-10-26T07:11:10.582Z",
+ "city": "lucknow",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Lucknow",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 50,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.021,
+ "items": [
+  {
+   "source_job_id": "170326016590",
+   "title": "Receptionist",
+   "company": "N Solutions Lucknow",
+   "location": "Lucknow",
+   "salary_text": "90,000-1.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T10:55:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-receptionist-n-solutions-lucknow-lucknow-0-to-2-years-170326016590"
+  },
+  {
+   "source_job_id": "241026008581",
+   "title": "Any Fresher | Pan India | WFH",
+   "company": "Hindco Recruitment Consultants",
+   "location": "Lucknow",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T16:53:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-any-fresher-pan-india-wfh-hindco-recruitment-consultants-lucknow-0-to-1-years-241026008581"
+  },
+  {
+   "source_job_id": "221026033381",
+   "title": "Walk-in || Customer Care Executive",
+   "company": "Niftel Communications",
+   "location": "Lucknow",
+   "salary_text": "1-3 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T18:42:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-niftel-communications-lucknow-0-to-4-years-221026033381"
+  },
+  {
+   "source_job_id": "211026015627",
+   "title": "Walk-in || Office Assistant",
+   "company": "Prakashan Kedra",
+   "location": "Lucknow",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Part Time, Temporary/Contractual",
+   "posted_at": "2026-10-21T15:42:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-office-assistant-prakashan-kedra-lucknow-0-to-4-years-211026015627"
+  },
+  {
+   "source_job_id": "151026017647",
+   "title": "Ground Staff",
+   "company": "Yatra Travel Airways",
+   "location": "Lucknow",
+   "salary_text": "3-4.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T12:46:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ground-staff-yatra-travel-airways-lucknow-0-to-0-years-151026017647"
+  },
+  {
+   "source_job_id": "141026018513",
+   "title": "Computer Opertor",
+   "company": "IT Jobs Net",
+   "location": "Lucknow",
+   "salary_text": "1-1.75 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T12:20:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-computer-opertor-it-jobs-net-lucknow-0-to-0-years-141026018513"
+  },
+  {
+   "source_job_id": "131026048363",
+   "title": "Sales Telecaller",
+   "company": "Imarticus",
+   "location": "Lucknow",
+   "salary_text": "0-3.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T21:02:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-telecaller-imarticus-lucknow-0-to-2-years-131026048363"
+  },
+  {
+   "source_job_id": "011026039605",
+   "title": "Operations Executive ( Male)",
+   "company": "Roadaa Infratech",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T15:28:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-executive-male-roadaa-infratech-lucknow-0-to-5-years-011026039605"
+  },
+  {
+   "source_job_id": "081026930663",
+   "title": "Customer Support Associate Chat & Email International Process",
+   "company": "Precise Talent Hunt",
+   "location": "Lucknow",
+   "salary_text": "3.25-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T16:26:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-associate-chat-email-international-process-precise-talent-hunt-lucknow-0-to-5-years-081026930663"
+  },
+  {
+   "source_job_id": "071026936701",
+   "title": "Content Moderator",
+   "company": "Daydream Recruiters",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:54:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-moderator-daydream-private-limited-lucknow-0-to-5-years-071026936701"
+  },
+  {
+   "source_job_id": "071026933219",
+   "title": "Hiring_Freshers/Experience_Non Voice_Chat process/International_MNC",
+   "company": "Precise Talent Hunt",
+   "location": "Lucknow",
+   "salary_text": "3.25-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:32:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-freshers-experience-non-voice-chat-process-international-mnc-precise-talent-hunt-lucknow-0-to-5-years-071026933219"
+  },
+  {
+   "source_job_id": "051026914927",
+   "title": "Customer Care Executive",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:42:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-talent-acquaintance-lucknow-0-to-5-years-051026914927"
+  },
+  {
+   "source_job_id": "051026914902",
+   "title": "Online Chat Representative || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:41:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-online-chat-representative-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026914902"
+  },
+  {
+   "source_job_id": "051026914878",
+   "title": "Customer Care Executive || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:41:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026914878"
+  },
+  {
+   "source_job_id": "051026914850",
+   "title": "Chat Support Executive || Non Voice || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:41:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-support-executive-non-voice-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026914850"
+  },
+  {
+   "source_job_id": "051026914824",
+   "title": "Process Associate || International BPO || Customer Support",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:40:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-process-associate-international-bpo-customer-support-talent-acquaintance-lucknow-0-to-5-years-051026914824"
+  },
+  {
+   "source_job_id": "051026914792",
+   "title": "Voice Process Executive",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:40:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-voice-process-executive-talent-acquaintance-lucknow-0-to-5-years-051026914792"
+  },
+  {
+   "source_job_id": "051026914750",
+   "title": "Technical Customer Service Specialist",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:40:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-customer-service-specialist-talent-acquaintance-lucknow-0-to-5-years-051026914750"
+  },
+  {
+   "source_job_id": "051026914720",
+   "title": "Customer Care Associate",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:39:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-associate-talent-acquaintance-lucknow-0-to-5-years-051026914720"
+  },
+  {
+   "source_job_id": "051026914690",
+   "title": "Technical Service Associate",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:39:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-service-associate-talent-acquaintance-lucknow-0-to-5-years-051026914690"
+  },
+  {
+   "source_job_id": "051026914658",
+   "title": "Customer Care Representative || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:39:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-representative-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026914658"
+  },
+  {
+   "source_job_id": "051026914633",
+   "title": "Chat Support Executive || International BPO || Customer Service",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:38:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-support-executive-international-bpo-customer-service-talent-acquaintance-lucknow-0-to-5-years-051026914633"
+  },
+  {
+   "source_job_id": "051026914609",
+   "title": "Customer Care Representative || Internatioal BPO ||",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:38:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-representative-internatioal-bpo-talent-acquaintance-lucknow-0-to-5-years-051026914609"
+  },
+  {
+   "source_job_id": "051026914579",
+   "title": "Technical Support Analyst",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:38:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-support-analyst-talent-acquaintance-lucknow-0-to-5-years-051026914579"
+  },
+  {
+   "source_job_id": "051026914553",
+   "title": "Chat Process Executive",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:37:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-process-executive-talent-acquaintance-lucknow-0-to-5-years-051026914553"
+  },
+  {
+   "source_job_id": "051026914522",
+   "title": "Non Voice Customer Service Executive",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:37:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-non-voice-customer-service-executive-talent-acquaintance-lucknow-0-to-5-years-051026914522"
+  },
+  {
+   "source_job_id": "051026914495",
+   "title": "Customer Support Executive || International BPO || Non Voice",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:37:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-international-bpo-non-voice-talent-acquaintance-lucknow-0-to-5-years-051026914495"
+  },
+  {
+   "source_job_id": "051026914466",
+   "title": "Chat Support Associate",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:36:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-support-associate-talent-acquaintance-lucknow-0-to-5-years-051026914466"
+  },
+  {
+   "source_job_id": "051026914439",
+   "title": "Chat Process Executive || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:36:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-process-executive-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026914439"
+  },
+  {
+   "source_job_id": "051026914412",
+   "title": "Chat Support Associate || International Non Voice BPO",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:36:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-support-associate-international-non-voice-bpo-talent-acquaintance-lucknow-0-to-5-years-051026914412"
+  },
+  {
+   "source_job_id": "051026914386",
+   "title": "Technical Support Associate || Customer Service",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:36:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-support-associate-customer-service-talent-acquaintance-lucknow-0-to-5-years-051026914386"
+  },
+  {
+   "source_job_id": "051026914361",
+   "title": "International Customer Service Representative",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:35:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-customer-service-representative-talent-acquaintance-lucknow-0-to-5-years-051026914361"
+  },
+  {
+   "source_job_id": "051026914302",
+   "title": "Voice Process Associate || International BPO || Customer Service",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:35:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-voice-process-associate-international-bpo-customer-service-talent-acquaintance-lucknow-0-to-5-years-051026914302"
+  },
+  {
+   "source_job_id": "051026914249",
+   "title": "Email Support Executive || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:34:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-email-support-executive-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026914249"
+  },
+  {
+   "source_job_id": "051026914219",
+   "title": "International Voice & Non Voice",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:34:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-voice-non-voice-talent-acquaintance-lucknow-0-to-5-years-051026914219"
+  },
+  {
+   "source_job_id": "051026914192",
+   "title": "Customer Care Representative",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:33:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-representative-talent-acquaintance-lucknow-0-to-5-years-051026914192"
+  },
+  {
+   "source_job_id": "051026914162",
+   "title": "Chat And Email Support Executive",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:33:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-and-email-support-executive-talent-acquaintance-lucknow-0-to-5-years-051026914162"
+  },
+  {
+   "source_job_id": "051026914126",
+   "title": "Customer Support Officer",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:32:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-officer-talent-acquaintance-lucknow-0-to-5-years-051026914126"
+  },
+  {
+   "source_job_id": "051026914101",
+   "title": "Customer Care Officer || International BPO ||",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:32:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-officer-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026914101"
+  },
+  {
+   "source_job_id": "051026914071",
+   "title": "Technical Specialist",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:32:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-specialist-talent-acquaintance-lucknow-0-to-5-years-051026914071"
+  },
+  {
+   "source_job_id": "051026914045",
+   "title": "Customer Service Executive || Internatioanl BPO || E-Commerce",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:31:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-executive-internatioanl-bpo-e-commerce-talent-acquaintance-lucknow-0-to-5-years-051026914045"
+  },
+  {
+   "source_job_id": "051026914016",
+   "title": "Technical Support Specialist | International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:31:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-support-specialist-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026914016"
+  },
+  {
+   "source_job_id": "051026913984",
+   "title": "Customer Support Executive",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:31:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-talent-acquaintance-lucknow-0-to-5-years-051026913984"
+  },
+  {
+   "source_job_id": "051026913958",
+   "title": "Customer Support Representative || International BPO Voice Process",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:30:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-representative-international-bpo-voice-process-talent-acquaintance-lucknow-0-to-5-years-051026913958"
+  },
+  {
+   "source_job_id": "051026913920",
+   "title": "Customer Support Executive || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:30:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026913920"
+  },
+  {
+   "source_job_id": "051026913882",
+   "title": "Customer Service Associate || International BPO ||",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:30:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-associate-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026913882"
+  },
+  {
+   "source_job_id": "051026913843",
+   "title": "Technical Support Associate || Customer Support",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:29:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technical-support-associate-customer-support-talent-acquaintance-lucknow-0-to-5-years-051026913843"
+  },
+  {
+   "source_job_id": "051026913819",
+   "title": "Customer Relationship Executive || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:29:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-relationship-executive-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026913819"
+  },
+  {
+   "source_job_id": "051026913791",
+   "title": "Customer Service Executive || International BPO",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:29:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-executive-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026913791"
+  },
+  {
+   "source_job_id": "051026913763",
+   "title": "Customer Support Associate",
+   "company": "Talent Acquaintance",
+   "location": "Lucknow",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T13:28:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-associate-talent-acquaintance-lucknow-0-to-5-years-051026913763"
+  }
+ ]
+}

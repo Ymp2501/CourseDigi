@@ -1,0 +1,65 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "GhzWHzpYgc47QLjWz",
+ "fetched_at": "2026-10-26T07:08:16.647Z",
+ "city": "jaipur",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Jaipur",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "38b3995fdd7ce486",
+   "title": "Accounts Assistant",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-26T06:28:11.900Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=38b3995fdd7ce486"
+  },
+  {
+   "source_job_id": "19f66599f7b600a5",
+   "title": "Accounts Assistant",
+   "company": "Maaesa Creations",
+   "location": "Jaipur",
+   "salary_text": "₹18,000 - ₹24,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-20T10:17:10.989Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=19f66599f7b600a5"
+  },
+  {
+   "source_job_id": "be3ca9dbbff9a470",
+   "title": "Accounts Assistant",
+   "company": "Jewels Infosystems",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T11:22:15.204Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=be3ca9dbbff9a470"
+  },
+  {
+   "source_job_id": "2018fc368107dd73",
+   "title": "Accounts Assistant",
+   "company": "Ess Pee Automotives Private Limited, Patna",
+   "location": "Jaipur",
+   "salary_text": "₹18,000 - ₹21,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T08:09:16.970Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2018fc368107dd73"
+  }
+ ]
+}

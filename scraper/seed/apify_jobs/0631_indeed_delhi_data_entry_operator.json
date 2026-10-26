@@ -1,0 +1,184 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "dIww3Mai5XGMy2WxW",
+ "fetched_at": "2026-10-26T07:09:50.429Z",
+ "city": "delhi",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Delhi",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 16,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0026,
+ "items": [
+  {
+   "source_job_id": "ef41c1b39f1008ba",
+   "title": "Data Entry Operator",
+   "company": "tyariexamki.com",
+   "location": "Delhi",
+   "salary_text": "₹5,000 - ₹6,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-23T08:23:02.722Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ef41c1b39f1008ba"
+  },
+  {
+   "source_job_id": "0854dc9172482b9c",
+   "title": "Data entry operator",
+   "company": "Jayarch Solutions",
+   "location": "DL (outside the city)",
+   "salary_text": "₹11,000 - ₹17,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-12T08:59:35.105Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0854dc9172482b9c"
+  },
+  {
+   "source_job_id": "bc34d314138aeb41",
+   "title": "Data Entry Operator",
+   "company": "SPL Diagnostics",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T14:59:38.427Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bc34d314138aeb41"
+  },
+  {
+   "source_job_id": "31025f8f55167d1a",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "FURLEC SOLAR POWER PRIVATE LIMITED",
+   "location": "DL (outside the city)",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T10:44:43.562Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=31025f8f55167d1a"
+  },
+  {
+   "source_job_id": "656a2142cc134ba9",
+   "title": "Data Entry Operator (DEO)",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T05:43:19.516Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=656a2142cc134ba9"
+  },
+  {
+   "source_job_id": "ccdbcff705e1d828",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Strategic Compass Private limited",
+   "location": "Delhi",
+   "salary_text": "₹11,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T07:49:35.970Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ccdbcff705e1d828"
+  },
+  {
+   "source_job_id": "e97b581cd203ca78",
+   "title": "Data Entry Operator for E-commerce Website Products Listing",
+   "location": "Delhi",
+   "salary_text": "₹5,000 - ₹10,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time, Internship",
+   "posted_at": "2026-10-14T14:37:54.677Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e97b581cd203ca78"
+  },
+  {
+   "source_job_id": "90aeefe1071a9262",
+   "title": "Store Keeper",
+   "company": "Natural Life Style",
+   "location": "Delhi",
+   "salary_text": "₹13,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T10:54:27.985Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=90aeefe1071a9262"
+  },
+  {
+   "source_job_id": "67ec5681f4e9be40",
+   "title": "Back Office Coordinator",
+   "company": "Glass Bulletin",
+   "location": "Delhi",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "employment_type": "Part-time",
+   "posted_at": "2026-10-24T08:12:02.070Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=67ec5681f4e9be40"
+  },
+  {
+   "source_job_id": "3b835f0b4a1d67bb",
+   "title": "Store Keeper",
+   "company": "Eleven Course Hospitality Pvt Ltd",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-18T07:34:24.323Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3b835f0b4a1d67bb"
+  },
+  {
+   "source_job_id": "094da7c9b8fe096c",
+   "title": "Data Entry Operator (DEO)",
+   "company": "kprm",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹13,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T05:38:20.620Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=094da7c9b8fe096c"
+  },
+  {
+   "source_job_id": "d25581bef8294b63",
+   "title": "Store Keeper - F&B",
+   "company": "Circle of crust",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T10:08:45.240Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d25581bef8294b63"
+  },
+  {
+   "source_job_id": "ab9b0671afde65cf",
+   "title": "Data Entry Operator (DEO)",
+   "company": "CBSL Group",
+   "location": "Delhi",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T06:31:58.851Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ab9b0671afde65cf"
+  },
+  {
+   "source_job_id": "e4cd7c9500712fa2",
+   "title": "Back Office Coordinator",
+   "company": "A+ Builders",
+   "location": "Delhi",
+   "salary_text": "₹9,600 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T11:24:07.090Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e4cd7c9500712fa2"
+  },
+  {
+   "source_job_id": "c02a05926838f8df",
+   "title": "Back Office Executive",
+   "location": "DL (outside the city)",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T09:24:00.731Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c02a05926838f8df"
+  },
+  {
+   "source_job_id": "df466d88b6fe7416",
+   "title": "Back Office Executive",
+   "company": "Tradigo International",
+   "location": "Delhi",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-23T20:07:50.371Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=df466d88b6fe7416"
+  }
+ ]
+}

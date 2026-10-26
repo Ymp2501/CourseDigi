@@ -1,0 +1,114 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "hucBulGAqHgdvt4lB",
+ "fetched_at": "2026-10-26T07:08:06.033Z",
+ "city": "bengaluru",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Bengaluru",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 9,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0019,
+ "items": [
+  {
+   "source_job_id": "3eb34faea89d707b",
+   "title": "Social Media Executive",
+   "company": "Sumangali Jewellers",
+   "location": "Bengaluru",
+   "salary_text": "₹200,000 - ₹400,000 a year",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher",
+   "posted_at": "2026-10-25T06:40:14.057Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3eb34faea89d707b"
+  },
+  {
+   "source_job_id": "a68693e9ef0f13b2",
+   "title": "Social Media Executive",
+   "company": "Mindfully Sorted PVt LTD",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T06:08:53.993Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a68693e9ef0f13b2"
+  },
+  {
+   "source_job_id": "9aa581077fb1227e",
+   "title": "Senior Social Media Executive",
+   "company": "CricTracker",
+   "location": "Bengaluru",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9aa581077fb1227e"
+  },
+  {
+   "source_job_id": "61e241bc2b941e86",
+   "title": "Social Media Executive",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T09:33:16.261Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=61e241bc2b941e86"
+  },
+  {
+   "source_job_id": "6baf8d8e69aaae7c",
+   "title": "Social Media Executive (Wo-men)",
+   "company": "Samarpana Dance Academy",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T14:52:37.029Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6baf8d8e69aaae7c"
+  },
+  {
+   "source_job_id": "f4c460626413845e",
+   "title": "Social Media Executive",
+   "company": "Urban Fusion Foods",
+   "location": "Bengaluru",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Internship",
+   "posted_at": "2026-10-23T05:26:27.478Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f4c460626413845e"
+  },
+  {
+   "source_job_id": "f7565572288a0a06",
+   "title": "Digital Marketing and Social Media Executive",
+   "company": "Pixel Mind IT Solutions",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T07:45:38.479Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f7565572288a0a06"
+  },
+  {
+   "source_job_id": "8d1dd501060a3702",
+   "title": "Ladies tailor",
+   "company": "SK Designs",
+   "location": "Bengaluru",
+   "salary_text": "₹22,000 - ₹28,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-25T19:48:10.288Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8d1dd501060a3702"
+  },
+  {
+   "source_job_id": "c9e57b2d21656a2e",
+   "title": "Tailor",
+   "company": "Disenia",
+   "location": "Bengaluru",
+   "salary_text": "₹9,600 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T06:49:32.827Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c9e57b2d21656a2e"
+  }
+ ]
+}

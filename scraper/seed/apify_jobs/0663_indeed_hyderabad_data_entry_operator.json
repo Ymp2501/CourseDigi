@@ -1,0 +1,122 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "OFuhSOeBkecSnJ7ao",
+ "fetched_at": "2026-10-26T07:13:48.066Z",
+ "city": "hyderabad",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Hyderabad",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 10,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.002,
+ "items": [
+  {
+   "source_job_id": "8696c016151abd78",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Talent Bridge Consultancy",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T11:07:09.704Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8696c016151abd78"
+  },
+  {
+   "source_job_id": "766bb0377ea49abd",
+   "title": "Data Entry Operator",
+   "company": "TIBARUMAL GEMS & JEWELS",
+   "location": "Hyderabad",
+   "salary_text": "₹13,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=766bb0377ea49abd"
+  },
+  {
+   "source_job_id": "b1a3611cab2ba42c",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Legal Capital",
+   "location": "Hyderabad",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T10:29:06.703Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b1a3611cab2ba42c"
+  },
+  {
+   "source_job_id": "4c67669b0d8a1435",
+   "title": "Data Entry Operator",
+   "company": "darpan mangatrai jewellers",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-20T07:26:14.093Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4c67669b0d8a1435"
+  },
+  {
+   "source_job_id": "8a65814b786a9bec",
+   "title": "Store Keeper",
+   "company": "Supernova Engineers Ltd.",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹28,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T10:57:31.322Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8a65814b786a9bec"
+  },
+  {
+   "source_job_id": "5ee9464dab819479",
+   "title": "Store Keeper",
+   "company": "Sensei Gourmet",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T05:49:28.565Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5ee9464dab819479"
+  },
+  {
+   "source_job_id": "45fa7ea4ea6e1fb7",
+   "title": "Back Office Executive",
+   "company": "jobmatchmaker consultancy",
+   "location": "Hyderabad",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T08:47:20.609Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=45fa7ea4ea6e1fb7"
+  },
+  {
+   "source_job_id": "8618f63086085662",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Writer Information",
+   "location": "Hyderabad",
+   "salary_text": "₹12,300 - ₹12,500 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-17T06:06:41.587Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8618f63086085662"
+  },
+  {
+   "source_job_id": "e8efbbe7b0899ce1",
+   "title": "Store Keeper",
+   "location": "Hyderabad",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T12:56:23.543Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e8efbbe7b0899ce1"
+  },
+  {
+   "source_job_id": "1f4f3f3ea38b2e7f",
+   "title": "Wealth Management-Digital Operations-Back Office Fulfilment-Analyst-Hyderabad",
+   "company": "Goldman Sachs",
+   "location": "Hyderabad",
+   "posted_at": "2026-10-12T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1f4f3f3ea38b2e7f"
+  }
+ ]
+}

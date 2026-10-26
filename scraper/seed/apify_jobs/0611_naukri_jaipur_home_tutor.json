@@ -1,0 +1,537 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "ydj5T3u6KpmS4GFSs",
+ "fetched_at": "2026-10-26T07:10:07.279Z",
+ "city": "jaipur",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Jaipur",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 50,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.021,
+ "items": [
+  {
+   "source_job_id": "231026015625",
+   "title": "Walk-in || Talent Acquisition Executive",
+   "company": "Kotak Mahindra Bank",
+   "location": "Jaipur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T11:45:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-talent-acquisition-executive-kotak-mahindra-bank-jaipur-0-to-5-years-231026015625"
+  },
+  {
+   "source_job_id": "221026032892",
+   "title": "Video Editor",
+   "company": "The Gem Stone Co.",
+   "location": "Jaipur",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T18:27:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-the-gem-stone-co-jaipur-0-to-1-years-221026032892"
+  },
+  {
+   "source_job_id": "211026020906",
+   "title": "Walk-in || Graphic Designer",
+   "company": "Viom Creations",
+   "location": "Jaipur",
+   "salary_text": "4.75-9.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T17:31:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-graphic-designer-viom-creations-jaipur-0-to-5-years-211026020906"
+  },
+  {
+   "source_job_id": "191026019507",
+   "title": "Inside Sales Executive  Cloud & SaaS Lead Generation",
+   "company": "Harvil Media",
+   "location": "Jaipur",
+   "salary_text": "2-5 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T19:00:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-inside-sales-executive-cloud-saas-lead-generation-harvil-media-jaipur-0-to-6-years-191026019507"
+  },
+  {
+   "source_job_id": "181026003178",
+   "title": "HR Executive And Recruiter For Jaipur Salary up To 3 LPA +Incentives",
+   "company": "Virtue Placement",
+   "location": "Jaipur",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-18T11:17:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-executive-and-recruiter-for-jaipur-salary-up-to-3-lpa-incentives-virtue-placement-jaipur-0-to-3-years-181026003178"
+  },
+  {
+   "source_job_id": "071026048471",
+   "title": "Human Resource Executive",
+   "company": "Vanshdeep Builders",
+   "location": "Jaipur",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T17:39:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-executive-vanshdeep-builders-jaipur-0-to-1-years-071026048471"
+  },
+  {
+   "source_job_id": "151026031527",
+   "title": "Human Resource Executive",
+   "company": "Prince Education Hub",
+   "location": "Jaipur",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T18:23:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-executive-prince-education-hub-udaipur-sikar-jaipur-0-to-6-years-151026031527"
+  },
+  {
+   "source_job_id": "160926017218",
+   "title": "Social Media Executive",
+   "company": "Bullzeye Consulting Jaipur",
+   "location": "Jaipur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T00:30:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-executive-bullzeye-consulting-jaipur-jaipur-0-to-5-years-160926017218"
+  },
+  {
+   "source_job_id": "131026011877",
+   "title": "Graphic Design Intern",
+   "company": "Morepen Laboratories",
+   "location": "Jaipur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T10:34:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-graphic-design-intern-morepen-laboratories-jaipur-0-to-1-years-131026011877"
+  },
+  {
+   "source_job_id": "131026011688",
+   "title": "Graphic Design Intern",
+   "company": "Morepen Laboratories",
+   "location": "Jaipur",
+   "salary_text": "15,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-graphic-design-intern-morepen-laboratories-jaipur-0-to-1-years-131026011688"
+  },
+  {
+   "source_job_id": "101125018585",
+   "title": "Centre Officer",
+   "company": "St Jude India ChildCare Centres",
+   "location": "Jaipur",
+   "salary_text": "2.25-3.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-12T10:39:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-centre-officer-st-jude-india-childcare-centres-noida-jaipur-greater-noida-0-to-5-years-101125018585"
+  },
+  {
+   "source_job_id": "091026019277",
+   "title": "Finance Executive",
+   "company": "Vulture Prime",
+   "location": "Jaipur",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T12:36:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-finance-executive-vulture-prime-jaipur-0-to-2-years-091026019277"
+  },
+  {
+   "source_job_id": "081026934939",
+   "title": "Consultant - Marketing",
+   "company": "English For India",
+   "location": "Jaipur",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T16:56:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-consultant-marketing-english-for-india-jaipur-0-to-2-years-081026934939"
+  },
+  {
+   "source_job_id": "081026025605",
+   "title": "Graphic Designer cum Video Editor",
+   "company": "Prilient Information Technologies",
+   "location": "Jaipur",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T14:33:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-graphic-designer-video-editor-prilient-information-technologies-jaipur-0-to-2-years-081026025605"
+  },
+  {
+   "source_job_id": "081026019544",
+   "title": "Customer Care Executive",
+   "company": "GIST Management Solutions ",
+   "location": "Jaipur",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T12:37:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-gist-management-solutions-udaipur-ahmedabad-jaipur-0-to-5-years-081026019544"
+  },
+  {
+   "source_job_id": "071026943902",
+   "title": "Freshers- Blended Process",
+   "company": "Daydream Recruiters",
+   "location": "Jaipur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:35:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-blended-process-daydream-jaipur-0-to-1-years-071026943902"
+  },
+  {
+   "source_job_id": "071026943632",
+   "title": "Social Media Process - Fresher",
+   "company": "Daydream Recruiters",
+   "location": "Jaipur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:33:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-fresher-daydream-jaipur-0-to-5-years-071026943632"
+  },
+  {
+   "source_job_id": "071026943290",
+   "title": "Freshers Blended Process",
+   "company": "Daydream Recruiters",
+   "location": "Jaipur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:31:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-blended-process-daydream-jaipur-0-to-5-years-071026943290"
+  },
+  {
+   "source_job_id": "071026943222",
+   "title": "Social Media Process - Fresher",
+   "company": "Daydream Recruiters",
+   "location": "Jaipur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:31:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-fresher-daydream-jaipur-0-to-1-years-071026943222"
+  },
+  {
+   "source_job_id": "071026941954",
+   "title": "Senior Advisor Customer Service Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Jaipur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:23:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-senior-advisor-customer-service-voice-process-daydream-jaipur-0-to-5-years-071026941954"
+  },
+  {
+   "source_job_id": "071026941417",
+   "title": "Customer Service Blended Advisor",
+   "company": "Daydream Recruiters",
+   "location": "Jaipur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:21:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-blended-advisor-daydream-jaipur-0-to-5-years-071026941417"
+  },
+  {
+   "source_job_id": "071026939683",
+   "title": "Digital Marketing Blended Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Jaipur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:12:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-blended-process-professional-daydream-jaipur-0-to-5-years-071026939683"
+  },
+  {
+   "source_job_id": "071026939612",
+   "title": "Customer Support Blended Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Jaipur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:11:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-blended-process-professional-daydream-jaipur-0-to-5-years-071026939612"
+  },
+  {
+   "source_job_id": "071026936425",
+   "title": "Freshers - Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Jaipur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:52:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-voice-process-daydream-jaipur-0-to-1-years-071026936425"
+  },
+  {
+   "source_job_id": "071026932919",
+   "title": "Senior Advisor Digital Marketing Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Jaipur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:31:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-senior-advisor-digital-marketing-voice-process-daydream-jaipur-0-to-5-years-071026932919"
+  },
+  {
+   "source_job_id": "071026924865",
+   "title": "Graphic Design Internship in Jaipur",
+   "company": "EMIAC",
+   "location": "Jaipur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T14:18:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-graphic-design-internship-in-jaipur-emiac-technologies-jaipur-jaipur-0-to-1-years-071026924865"
+  },
+  {
+   "source_job_id": "170926033882",
+   "title": "Digital Marketing Associate",
+   "company": "Rainbow Enterprises",
+   "location": "Jaipur",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T17:25:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-associate-rainbow-enterprises-jaipur-0-to-3-years-170926033882"
+  },
+  {
+   "source_job_id": "061026016287",
+   "title": "Social Media Expert",
+   "company": "Brandharbor Visualization",
+   "location": "Jaipur",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T15:20:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-expert-brandharbor-visualization-jaipur-0-to-3-years-061026016287"
+  },
+  {
+   "source_job_id": "051026019932",
+   "title": "Digital Marketing Specialist",
+   "company": "A2B Software Solution",
+   "location": "Jaipur",
+   "salary_text": "90,000-3 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T15:35:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-specialist-a2b-software-solution-jaipur-0-to-4-years-051026019932"
+  },
+  {
+   "source_job_id": "051026909567",
+   "title": "HR Executive (Female)",
+   "company": "Atharv Consultants",
+   "location": "Jaipur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T12:43:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-executive-female-atharv-consultants-jaipur-0-to-1-years-051026909567"
+  },
+  {
+   "source_job_id": "051026908744",
+   "title": "HR Executive (Fresher)",
+   "company": "Atharv Consultants",
+   "location": "Jaipur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T12:38:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-executive-fresher-atharv-consultants-jaipur-0-to-1-years-051026908744"
+  },
+  {
+   "source_job_id": "011026020417",
+   "title": "Video Editor",
+   "company": "Genix Entertainment",
+   "location": "Jaipur",
+   "salary_text": "1.25-2 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T14:33:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editor-genix-entertainment-jaipur-0-to-3-years-011026020417"
+  },
+  {
+   "source_job_id": "300926930022",
+   "title": "Customer Support Chat & Voice Professional",
+   "company": "Daydream Recruiters",
+   "location": "Jaipur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:48:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-chat-voice-professional-daydream-jaipur-0-to-5-years-300926930022"
+  },
+  {
+   "source_job_id": "300926929656",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Jaipur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:44:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-jaipur-0-to-5-years-300926929656"
+  },
+  {
+   "source_job_id": "300926929385",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Jaipur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:41:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-jaipur-0-to-5-years-300926929385"
+  },
+  {
+   "source_job_id": "040826010901",
+   "title": "Junior Relationship Manager",
+   "company": "SLA Finserv",
+   "location": "Jaipur",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T14:41:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-relationship-manager-sla-finserv-jaipur-0-to-2-years-040826010901"
+  },
+  {
+   "source_job_id": "300926004950",
+   "title": "Business Development Associate - Urgent Hiring!!",
+   "company": "G Digital Media Solutions",
+   "location": "Jaipur",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T11:11:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-development-associate-urgent-hiring-g-digital-media-solutions-jaipur-0-to-4-years-300926004950"
+  },
+  {
+   "source_job_id": "300926004446",
+   "title": "Human Resource Recruiter Intern",
+   "company": "Hearing Healthcare Jaipur",
+   "location": "Jaipur",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-intern-hearing-healthcare-jaipur-jaipur-0-to-1-years-300926004446"
+  },
+  {
+   "source_job_id": "290926030967",
+   "title": "Web Research Executive",
+   "company": "Scaleup Tech",
+   "location": "Jaipur",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T16:19:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-web-research-executive-scaleup-tech-jaipur-0-to-4-years-290926030967"
+  },
+  {
+   "source_job_id": "280926015387",
+   "title": "Customer Support Executive",
+   "company": "Saadaa",
+   "location": "Jaipur",
+   "salary_text": "1.75-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T15:32:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-saadaa-jaipur-0-to-3-years-280926015387"
+  },
+  {
+   "source_job_id": "150926013036",
+   "title": "Solar panel Technician",
+   "company": "CIEL HR",
+   "location": "Jaipur",
+   "salary_text": "2.25-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T14:25:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-panel-technician-ciel-hr-kanpur-pune-jaipur-0-to-1-years-150926013036"
+  },
+  {
+   "source_job_id": "280926002567",
+   "title": "Customer Relationship Manager",
+   "company": "Ambraee Enterprises",
+   "location": "Jaipur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T10:36:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-relationship-manager-ambraee-enterprises-jaipur-0-to-5-years-280926002567"
+  },
+  {
+   "source_job_id": "081021008200",
+   "title": "Domestic and International Call Centre Email/Chat/Voice",
+   "company": "Best Placement Services",
+   "location": "Jaipur",
+   "salary_text": "1.25-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T02:28:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-domestic-and-international-call-centre-email-chat-voice-best-placement-services-gurugram-jaipur-mumbai-all-areas-0-to-2-years-081021008200"
+  },
+  {
+   "source_job_id": "280926000103",
+   "title": "Digital Marketing Expert",
+   "company": "Vertexeuropa",
+   "location": "Jaipur",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T00:50:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-expert-vertexeuropa-jaipur-0-to-5-years-280926000103"
+  },
+  {
+   "source_job_id": "231026502945",
+   "title": "Research Associate",
+   "company": "Atree",
+   "location": "Jaipur",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T15:58:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-research-associate-atree-jaipur-0-to-2-years-231026502945"
+  },
+  {
+   "source_job_id": "221026503003",
+   "title": "Social Media Executive",
+   "company": "Viralchilly",
+   "location": "Jaipur",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T16:15:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-executive-viralchilly-jaipur-0-to-2-years-221026503003"
+  },
+  {
+   "source_job_id": "191026501763",
+   "title": "Social Media Executive",
+   "company": "Savista",
+   "location": "Jaipur",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T15:20:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-executive-savista-retreat-jaipur-0-to-3-years-191026501763"
+  },
+  {
+   "source_job_id": "191026500639",
+   "title": "Assistant Special Educator",
+   "company": "Disha A Resource Centre For Multiple Disabilities",
+   "location": "Jaipur",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T15:18:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-assistant-special-educator-disha-a-resource-centre-for-multiple-disabilities-jaipur-0-to-2-years-191026500639"
+  },
+  {
+   "source_job_id": "161026504799",
+   "title": "Social Media Marketing Intern",
+   "company": "Gkmt It",
+   "location": "Jaipur",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-marketing-intern-gkmt-it-jaipur-0-to-3-years-161026504799"
+  }
+ ]
+}

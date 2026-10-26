@@ -1,0 +1,522 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "Wfchy61omhvCmAdWj",
+ "fetched_at": "2026-10-26T07:06:33.747Z",
+ "city": "mumbai",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Mumbai",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 50,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.006,
+ "items": [
+  {
+   "source_job_id": "0c11cfde2e91ce2f",
+   "title": "Field Sales Executive",
+   "company": "Bitla Software Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T08:06:45.112Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0c11cfde2e91ce2f"
+  },
+  {
+   "source_job_id": "1b9cfffce0610390",
+   "title": "Field Sales Executive",
+   "company": "Keylink Technology",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T06:48:44.840Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1b9cfffce0610390"
+  },
+  {
+   "source_job_id": "f0061aca6fd2dc6d",
+   "title": "Field Sales Executive",
+   "company": "Market Men",
+   "location": "Mumbai",
+   "salary_text": "₹22,000 - ₹30,000 a month",
+   "employment_type": "Student job, Full-time, Contractual / Temporary",
+   "posted_at": "2026-10-19T10:48:23.208Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f0061aca6fd2dc6d"
+  },
+  {
+   "source_job_id": "554dcb304bb6875d",
+   "title": "Field Sales Executive - B2B",
+   "company": "Bank",
+   "location": "Mumbai",
+   "salary_text": "₹400,000 - ₹500,000 a year",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T06:08:32.537Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=554dcb304bb6875d"
+  },
+  {
+   "source_job_id": "2bdfb7357f94c7b4",
+   "title": "Field Sales Executive",
+   "company": "Morsun Coating Systems",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-24T11:00:58.938Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2bdfb7357f94c7b4"
+  },
+  {
+   "source_job_id": "bd6a79e69e0678ab",
+   "title": "Field Sales Executive",
+   "company": "Devdiva Industries LLP",
+   "location": "MH (outside the city)",
+   "salary_text": "₹30,000 - ₹50,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T06:53:23.851Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bd6a79e69e0678ab"
+  },
+  {
+   "source_job_id": "55d3479706297efe",
+   "title": "Telecaller Sales Executive",
+   "company": "Ashika Stock Broking",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹31,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-12T11:10:28.983Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=55d3479706297efe"
+  },
+  {
+   "source_job_id": "9c82ce210f44a2a2",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics International (P) Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-22T09:25:46.400Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9c82ce210f44a2a2"
+  },
+  {
+   "source_job_id": "dfdc30aab5f7a5ff",
+   "title": "Field Sales Executive",
+   "company": "IVM technologies",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T11:35:07.606Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dfdc30aab5f7a5ff"
+  },
+  {
+   "source_job_id": "1381c3b02099180c",
+   "title": "Senior Field Sales Executive",
+   "location": "Mumbai",
+   "salary_text": "₹35,000 - ₹45,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T13:59:39.992Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1381c3b02099180c"
+  },
+  {
+   "source_job_id": "c79c952b8859bcd7",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics International (P) Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-24T07:23:26.725Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c79c952b8859bcd7"
+  },
+  {
+   "source_job_id": "41a7587829e00706",
+   "title": "Field Sales Executive",
+   "company": "NUDES Architectures",
+   "location": "MH (outside the city)",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T07:38:34.015Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=41a7587829e00706"
+  },
+  {
+   "source_job_id": "0a7288c7c6be82b5",
+   "title": "Field sales executive",
+   "company": "United Bags, Inc.",
+   "location": "Mumbai",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-12T11:19:56.306Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0a7288c7c6be82b5"
+  },
+  {
+   "source_job_id": "92fc6ade6ec1ce17",
+   "title": "Field Sales Executive",
+   "company": "GDS Media",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T11:59:26.743Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=92fc6ade6ec1ce17"
+  },
+  {
+   "source_job_id": "94e3b28c52040a73",
+   "title": "Field Sales Executive",
+   "company": "HCAH",
+   "location": "Mumbai",
+   "salary_text": "₹25,512 - ₹30,178 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-16T08:50:43.973Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=94e3b28c52040a73"
+  },
+  {
+   "source_job_id": "b073d52a0c0d4ae9",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Mumbai",
+   "salary_text": "₹25,500 - ₹30,088 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T05:53:09.466Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b073d52a0c0d4ae9"
+  },
+  {
+   "source_job_id": "98e4a5f10629885b",
+   "title": "Field Sales Executive",
+   "company": "Kireeti Group",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹26,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-12T10:57:24.041Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=98e4a5f10629885b"
+  },
+  {
+   "source_job_id": "e1427dc309b60483",
+   "title": "Telecaller (Home Loans)",
+   "location": "MH (outside the city)",
+   "salary_text": "₹350,000 - ₹450,000 a year",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-19T05:09:06.562Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e1427dc309b60483"
+  },
+  {
+   "source_job_id": "61b942cf9498faae",
+   "title": "Field Sales Executive",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T07:29:12.646Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=61b942cf9498faae"
+  },
+  {
+   "source_job_id": "c1366ba692b2f2d8",
+   "title": "Telecaller Executive",
+   "company": "ShiVerse Digital",
+   "location": "MH (outside the city)",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T07:05:12.975Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c1366ba692b2f2d8"
+  },
+  {
+   "source_job_id": "0819ff9eeada0dac",
+   "title": "Field Sales Executive - Home Automation & Security Systems",
+   "company": "BIGBOSS DIGITECH",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-20T16:02:55.901Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0819ff9eeada0dac"
+  },
+  {
+   "source_job_id": "b024fd1de1d36462",
+   "title": "Sales Telecaller",
+   "company": "Kissht finance",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T13:09:45.418Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b024fd1de1d36462"
+  },
+  {
+   "source_job_id": "47f1efa89e207cb9",
+   "title": "counsellor cum telecaller",
+   "company": "IITians Spectrum Edutech",
+   "location": "MH (outside the city)",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T14:09:17.168Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=47f1efa89e207cb9"
+  },
+  {
+   "source_job_id": "4d255349cf173ed3",
+   "title": "Field Sales Executive",
+   "company": "Secure HR Services",
+   "location": "Mumbai",
+   "salary_text": "₹16,000 - ₹17,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T10:47:59.001Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4d255349cf173ed3"
+  },
+  {
+   "source_job_id": "eb01cdc2e364fb73",
+   "title": "Sales Telecaller",
+   "company": "CREDIFY ADVISORY SERVICES PRIVATE LIMITED.",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T09:08:15.321Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eb01cdc2e364fb73"
+  },
+  {
+   "source_job_id": "052d3c156ead9c02",
+   "title": "Field Sales Executive",
+   "company": "Third Eye Solutions",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T13:28:19.151Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=052d3c156ead9c02"
+  },
+  {
+   "source_job_id": "ed0737fbcf66a4c1",
+   "title": "Field Sales Executive – Pumps & Building Services",
+   "location": "Mumbai",
+   "salary_text": "₹35,000 - ₹55,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T12:04:35.972Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ed0737fbcf66a4c1"
+  },
+  {
+   "source_job_id": "80f4257ffbc1c92f",
+   "title": "Field Sales Executive",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹31,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T07:02:22.471Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=80f4257ffbc1c92f"
+  },
+  {
+   "source_job_id": "04f57ed8e93a2e02",
+   "title": "Field Sales Executive",
+   "company": "Msafe Equipments",
+   "location": "Mumbai",
+   "posted_at": "2026-10-22T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=04f57ed8e93a2e02"
+  },
+  {
+   "source_job_id": "9cd95094973e82bc",
+   "title": "Senior Telecaller",
+   "company": "The Vibrant Group India",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T11:49:20.606Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9cd95094973e82bc"
+  },
+  {
+   "source_job_id": "04fd3112707d2f83",
+   "title": "Field Sales Executive",
+   "company": "SNKB Engineering Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-16T12:29:52.794Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=04fd3112707d2f83"
+  },
+  {
+   "source_job_id": "409b0c2035ef8e77",
+   "title": "Telecaller",
+   "company": "Sk Facility Services",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T16:05:44.501Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=409b0c2035ef8e77"
+  },
+  {
+   "source_job_id": "c1eaace8528e5c57",
+   "title": "Senior Telecaller & Students enrolment Manager",
+   "company": "Reality Tours and Travel",
+   "location": "Mumbai",
+   "salary_text": "₹40,000 - ₹50,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T09:48:28.963Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c1eaace8528e5c57"
+  },
+  {
+   "source_job_id": "ef4ba39fe3154bf5",
+   "title": "Telecaller",
+   "location": "Mumbai",
+   "salary_text": "₹350,000 - ₹420,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T07:11:50.391Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ef4ba39fe3154bf5"
+  },
+  {
+   "source_job_id": "e075eb5ec2c52bfd",
+   "title": "Telecaller (Home Loan Concierge)",
+   "company": "Mymoneykarma Infomatics India Pvt. Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹18,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T05:13:51.220Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e075eb5ec2c52bfd"
+  },
+  {
+   "source_job_id": "7443acbf51239563",
+   "title": "Telecaller",
+   "company": "Sunanda Speciality Coatings Pvt. Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T11:43:34.975Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7443acbf51239563"
+  },
+  {
+   "source_job_id": "50363f917717a130",
+   "title": "Field Sales Executive – Wholesale Business",
+   "company": "JMW ENTERPRISE",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T10:16:42.923Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=50363f917717a130"
+  },
+  {
+   "source_job_id": "20dfc18274539b61",
+   "title": "Telecaller",
+   "company": "Centurai skill and development Pvt. Ltd.",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-23T06:31:52.352Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=20dfc18274539b61"
+  },
+  {
+   "source_job_id": "7608e700c1037144",
+   "title": "Telecaller",
+   "company": "Omkar associates",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T07:48:04.305Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7608e700c1037144"
+  },
+  {
+   "source_job_id": "f4c9f8ad9f7e5969",
+   "title": "Telecaller",
+   "location": "Mumbai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-24T07:02:56.196Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f4c9f8ad9f7e5969"
+  },
+  {
+   "source_job_id": "055bf740984706ab",
+   "title": "Telecaller for International voice process",
+   "company": "Nexus Migration",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-23T11:32:27.243Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=055bf740984706ab"
+  },
+  {
+   "source_job_id": "f8b7d4476a678a35",
+   "title": "Telecaller – FMCG Company",
+   "company": "Five Fivers Technologies Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T11:44:40.787Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f8b7d4476a678a35"
+  },
+  {
+   "source_job_id": "f3d797d895d90a15",
+   "title": "BPO telecaller Fresher",
+   "company": "Displays & Beyond",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-20T10:26:36.349Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f3d797d895d90a15"
+  },
+  {
+   "source_job_id": "759df4ef19b2dada",
+   "title": "Presales-Telecaller",
+   "company": "Wise Realty",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-26T04:34:53.556Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=759df4ef19b2dada"
+  },
+  {
+   "source_job_id": "d39d34c3b5d1e7ec",
+   "title": "Telecaller – Personal Loan / Cross-Sell Personal Loan",
+   "company": "Adhaan Hiring Edge Solution Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹20,000 - ₹24,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T06:04:08.812Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d39d34c3b5d1e7ec"
+  },
+  {
+   "source_job_id": "9a59798fc0d27f3b",
+   "title": "Telecaller",
+   "company": "Jetking Infotrain",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹28,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T12:15:49.524Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9a59798fc0d27f3b"
+  },
+  {
+   "source_job_id": "3dec73bd8585c147",
+   "title": "Senior Telecaller",
+   "company": "Athaayu Urocare",
+   "location": "Mumbai",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T10:26:18.767Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3dec73bd8585c147"
+  },
+  {
+   "source_job_id": "816ba899bd582e28",
+   "title": "Telecaller (Fresher/Experience)",
+   "company": "Yatri Vista Vacation Private Limited",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹32,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-19T11:08:09.946Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=816ba899bd582e28"
+  },
+  {
+   "source_job_id": "5ed3398433641bd5",
+   "title": "Office Asstistant Cum Telecaller",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-21T09:34:43.977Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5ed3398433641bd5"
+  },
+  {
+   "source_job_id": "22ff5b0f35481585",
+   "title": "Telecaller Intern",
+   "company": "EARTHROUTES MARKETING SOLUTIONS PRIVATE LIMITED",
+   "location": "Mumbai",
+   "salary_text": "₹14,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T05:29:08.541Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=22ff5b0f35481585"
+  }
+ ]
+}

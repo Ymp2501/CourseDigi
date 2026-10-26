@@ -1,0 +1,247 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "8hcuk4UPxIvbr9aKR",
+ "fetched_at": "2026-10-26T07:09:31.414Z",
+ "city": "mumbai",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Mumbai",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 21,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0094,
+ "items": [
+  {
+   "source_job_id": "221026018985",
+   "title": "Electrician And Technician",
+   "company": "Shetty Infraservices",
+   "location": "Mumbai",
+   "salary_text": "2.4-3.6 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T13:38:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-and-technician-shetty-infraservices-mumbai-0-to-6-years-221026018985"
+  },
+  {
+   "source_job_id": "071026015895",
+   "title": "Iti Technician",
+   "company": "Zetwerk",
+   "location": "Mumbai",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T12:19:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-technician-zetwerk-patna-bengaluru-mumbai-all-areas-0-to-2-years-071026015895"
+  },
+  {
+   "source_job_id": "171026011574",
+   "title": "Interior Designer",
+   "company": "Talent Corner Hr Services",
+   "location": "Mumbai",
+   "salary_text": "3-8 Lacs",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-17T13:02:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-interior-designer-talent-corner-hr-services-mumbai-all-areas-0-to-7-years-171026011574"
+  },
+  {
+   "source_job_id": "171026009242",
+   "title": "Iti Fitter",
+   "company": "Shingare Industries",
+   "location": "Mumbai",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-17T10:34:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-shingare-industries-pvt-ltd-mumbai-0-to-2-years-171026009242"
+  },
+  {
+   "source_job_id": "141026037052",
+   "title": "Helper",
+   "company": "Aarvi Encon",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T17:54:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-helper-aarvi-encon-navi-mumbai-0-to-5-years-141026037052"
+  },
+  {
+   "source_job_id": "131026036166",
+   "title": "Solar Technician",
+   "company": "Kalyanabh Global Saathi Pvt Ltd",
+   "location": "Mumbai",
+   "salary_text": "3.25-4.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T16:18:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-technician-kalyanabh-global-saathi-pvt-ltd-mumbai-0-to-5-years-131026036166"
+  },
+  {
+   "source_job_id": "131026013582",
+   "title": "ITI & Diploma Trainees 2026 Freshers | Technical Operations",
+   "company": "Nibav Lifts",
+   "location": "Mumbai",
+   "salary_text": "2.5 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T11:15:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-diploma-trainees-2026-freshers-technical-operations-nibav-lifts-mumbai-hyderabad-bengaluru-0-to-0-years-131026013582"
+  },
+  {
+   "source_job_id": "220526020311",
+   "title": "Requirement of electrical supervisor in Nagpur",
+   "company": "Secure Meters",
+   "location": "Mumbai",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-12T15:15:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-requirement-of-electrical-supervisor-in-nagpur-secure-meters-nagpur-mumbai-all-areas-0-to-2-years-220526020311"
+  },
+  {
+   "source_job_id": "101026014697",
+   "title": "Electrician",
+   "company": "Yash Electrical Service",
+   "location": "Mumbai",
+   "salary_text": "1.75-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-10T17:02:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-yash-electrical-service-south-goa-pune-mumbai-all-areas-0-to-5-years-101026014697"
+  },
+  {
+   "source_job_id": "091026020289",
+   "title": "Electrical Technician Electrician",
+   "company": "Baheti Tech Solutions",
+   "location": "Mumbai",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T13:01:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-technician-electrician-baheti-tech-solutions-hyderabad-mumbai-all-areas-india-0-to-1-years-091026020289"
+  },
+  {
+   "source_job_id": "091026000155",
+   "title": "Iti Electrician",
+   "company": "Manthan Enterprise",
+   "location": "Mumbai",
+   "salary_text": "2-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T00:25:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-electrician-manthan-enterprise-mumbai-all-areas-0-to-5-years-091026000155"
+  },
+  {
+   "source_job_id": "071026030640",
+   "title": "Service Engineer",
+   "company": "Bright Office Products",
+   "location": "Mumbai",
+   "salary_text": "50,000-70,000",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:14:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-engineer-bright-office-products-mumbai-0-to-5-years-071026030640"
+  },
+  {
+   "source_job_id": "061026011671",
+   "title": "Service Engineer",
+   "company": "Zetwerk",
+   "location": "Mumbai",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T13:08:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-engineer-zetwerk-patna-bengaluru-mumbai-all-areas-0-to-3-years-061026011671"
+  },
+  {
+   "source_job_id": "310326016993",
+   "title": "Urgent opening For 'Technician' role",
+   "company": "Millennium Aero Dynamics",
+   "location": "Mumbai",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T11:21:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-opening-for-technician-role-millennium-aero-dynamics-varanasi-chennai-mumbai-all-areas-0-to-2-years-310326016993"
+  },
+  {
+   "source_job_id": "290926022180",
+   "title": "Interior Designer and Project Manager",
+   "company": "Shaark Inc",
+   "location": "Mumbai",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T13:17:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-interior-designer-and-project-manager-shaark-inc-mumbai-0-to-2-years-290926022180"
+  },
+  {
+   "source_job_id": "290926020426",
+   "title": "ITI Electrician- Fresher- On Contract 1 Year",
+   "company": "John Cockerill",
+   "location": "Mumbai",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:34:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-electrician-fresher-on-contract-1-year-john-cockerill-mumbai-0-to-0-years-290926020426"
+  },
+  {
+   "source_job_id": "290926019342",
+   "title": "ITI Fitter Apprentice",
+   "company": "John Cockerill",
+   "location": "Mumbai",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:09:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-apprentice-john-cockerill-mumbai-0-to-0-years-290926019342"
+  },
+  {
+   "source_job_id": "280926017361",
+   "title": "Atm Service Engineer",
+   "company": "Perto",
+   "location": "Mumbai",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T16:25:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-atm-service-engineer-perto-mumbai-dharashiv-nashik-pune-wardha-0-to-2-years-280926017361"
+  },
+  {
+   "source_job_id": "231026504639",
+   "title": "Technician I",
+   "company": "East India Hotels (EIH)",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T17:46:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technician-i-eih-limited-mumbai-0-to-5-years-231026504639"
+  },
+  {
+   "source_job_id": "221026505073",
+   "title": "Electrician",
+   "company": "Johnson Lifts",
+   "location": "Mumbai",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T16:19:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-johnson-lifts-pvt-ltd-mumbai-suburban-0-to-6-years-221026505073"
+  },
+  {
+   "source_job_id": "051026503955",
+   "title": "Electrician ? AHTS VESSEL",
+   "company": "Seatruck Marine Services",
+   "location": "Mumbai",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T17:56:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-ahts-vessel-seatruck-marine-services-pvt-ltd-mumbai-0-to-5-years-051026503955"
+  }
+ ]
+}

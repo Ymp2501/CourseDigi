@@ -1,0 +1,416 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "dH3usbvHzjV0Ra34m",
+ "fetched_at": "2026-10-26T07:06:12.490Z",
+ "city": "delhi",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Delhi",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 39,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0049,
+ "items": [
+  {
+   "source_job_id": "205dbff088f26af3",
+   "title": "Video Editor & Social Media Executive (Part-time)",
+   "company": "Khwaabshala",
+   "location": "Delhi",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Part-time",
+   "posted_at": "2026-10-23T21:41:58.388Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=205dbff088f26af3"
+  },
+  {
+   "source_job_id": "bc5172c67b3dbbad",
+   "title": "Graphic Designer & Social Media Executive",
+   "company": "The Ozark & Co.",
+   "location": "Delhi",
+   "salary_text": "₹30,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T04:24:55.312Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bc5172c67b3dbbad"
+  },
+  {
+   "source_job_id": "42fd44cc62b5772a",
+   "title": "Social Media Executive",
+   "company": "Phailaav",
+   "location": "Delhi",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Student job, Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-24T05:40:15.932Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=42fd44cc62b5772a"
+  },
+  {
+   "source_job_id": "984548f7d6438f45",
+   "title": "Social Media Executive",
+   "company": "Career Launcher, South Ex",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Part-time, Full-time, Freelance",
+   "posted_at": "2026-10-25T05:51:11.100Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=984548f7d6438f45"
+  },
+  {
+   "source_job_id": "2f209efbd23d17d4",
+   "title": "Social Media Executive",
+   "company": "The Creatives Block",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T13:36:53.605Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2f209efbd23d17d4"
+  },
+  {
+   "source_job_id": "54f1b250b5b04ced",
+   "title": "Social Media Executive",
+   "company": "Digi Tax Lab",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T07:30:34.263Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=54f1b250b5b04ced"
+  },
+  {
+   "source_job_id": "cffe0e0f5ede86aa",
+   "title": "Social Media Executive",
+   "company": "RTEX HR Services Pvt. Ltd",
+   "location": "Delhi",
+   "salary_text": "₹30,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T09:25:45.469Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cffe0e0f5ede86aa"
+  },
+  {
+   "source_job_id": "6865299c382e4c4e",
+   "title": "Social Media Executive",
+   "location": "DL (outside the city)",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T13:14:05.525Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6865299c382e4c4e"
+  },
+  {
+   "source_job_id": "055bf884a33a86de",
+   "title": "Social Media Executive",
+   "company": "Karma Ayurveda",
+   "location": "Delhi",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-21T13:03:36.731Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=055bf884a33a86de"
+  },
+  {
+   "source_job_id": "817f6c2cac73e9d6",
+   "title": "Social Media Executive",
+   "company": "Event University",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T11:48:29.859Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=817f6c2cac73e9d6"
+  },
+  {
+   "source_job_id": "0dcd7c296a9ee783",
+   "title": "Social Media Executive",
+   "company": "J's Associates LLC",
+   "location": "Delhi",
+   "salary_text": "₹18,000 - ₹36,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T06:38:24.180Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0dcd7c296a9ee783"
+  },
+  {
+   "source_job_id": "33ce29d1abd63710",
+   "title": "Social Media Executive",
+   "company": "ViaNet Media",
+   "location": "Delhi",
+   "salary_text": "₹18,000 - ₹36,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-17T10:09:24.924Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=33ce29d1abd63710"
+  },
+  {
+   "source_job_id": "55e8df576f1e2e76",
+   "title": "Social Media Executive",
+   "company": "The Web Vyapar",
+   "location": "Delhi",
+   "salary_text": "₹22,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T12:18:33.055Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=55e8df576f1e2e76"
+  },
+  {
+   "source_job_id": "cfb02297f93c319f",
+   "title": "Social Media Executive",
+   "company": "Made Easy Prime",
+   "location": "Delhi",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T12:22:07.622Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cfb02297f93c319f"
+  },
+  {
+   "source_job_id": "2498847b827e216e",
+   "title": "Social Media Executive",
+   "company": "Voi Digital Network Private Limited",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T11:44:15.574Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2498847b827e216e"
+  },
+  {
+   "source_job_id": "95311978cdb7e450",
+   "title": "Social Media Executive",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹26,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T11:21:39.111Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=95311978cdb7e450"
+  },
+  {
+   "source_job_id": "a93a5ee97f6c902c",
+   "title": "Social Media Executive",
+   "company": "Greduate",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T08:18:36.238Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a93a5ee97f6c902c"
+  },
+  {
+   "source_job_id": "78e3de52e64833b0",
+   "title": "Digital Marketing & Social Media Executive (with Graphic Design)",
+   "company": "Royale 7 Complete Securitas & Services (P) Limited",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-22T09:05:22.361Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=78e3de52e64833b0"
+  },
+  {
+   "source_job_id": "054e7740c5e61e84",
+   "title": "Social Media Executive",
+   "company": "The Yellow Coin Communication Pvt Ltd",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-12T12:28:39.122Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=054e7740c5e61e84"
+  },
+  {
+   "source_job_id": "bec222908c838407",
+   "title": "Social Media Executive",
+   "company": "US Trans World Logistics ltd",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T06:57:39.670Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bec222908c838407"
+  },
+  {
+   "source_job_id": "8448dc2abc3cddd9",
+   "title": "Social Media Executive",
+   "company": "Placement Hub",
+   "location": "Delhi",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T07:23:04.410Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8448dc2abc3cddd9"
+  },
+  {
+   "source_job_id": "bc37149909b85c4c",
+   "title": "Social Media Executive",
+   "company": "Karishma Global Ventures LLP",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Internship",
+   "posted_at": "2026-10-15T07:10:57.282Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bc37149909b85c4c"
+  },
+  {
+   "source_job_id": "a9792b62898d1562",
+   "title": "Social Media Executive",
+   "company": "SocioLabs",
+   "location": "Delhi",
+   "salary_text": "₹25,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T08:52:33.833Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a9792b62898d1562"
+  },
+  {
+   "source_job_id": "9100e40806eb2f85",
+   "title": "Social Media Executive",
+   "company": "Natural Life Style",
+   "location": "Delhi",
+   "salary_text": "₹13,000 - ₹17,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T10:53:19.404Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9100e40806eb2f85"
+  },
+  {
+   "source_job_id": "dc83c0a04f7afb61",
+   "title": "Social Media Executive",
+   "company": "Vega Moon Technologies",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T10:44:09.226Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dc83c0a04f7afb61"
+  },
+  {
+   "source_job_id": "166c068c89823fb0",
+   "title": "Junior Social Media Executive",
+   "location": "Delhi",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T14:34:52.349Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=166c068c89823fb0"
+  },
+  {
+   "source_job_id": "12afa3181279799b",
+   "title": "Social Media Executive",
+   "company": "Dynamisers Solutions",
+   "location": "Delhi",
+   "employment_type": "Permanent, Full-time, Internship",
+   "posted_at": "2026-10-23T08:35:46.573Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=12afa3181279799b"
+  },
+  {
+   "source_job_id": "4a0ba0b7a841730c",
+   "title": "Social Media Executive",
+   "company": "DrHaror's Wellness",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-25T12:12:13.437Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4a0ba0b7a841730c"
+  },
+  {
+   "source_job_id": "ee0e715aba62c8a2",
+   "title": "Social Media Executive",
+   "company": "Matebiz Pvt Ltd",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-26T06:42:46.794Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ee0e715aba62c8a2"
+  },
+  {
+   "source_job_id": "4783980634d5fa78",
+   "title": "Social Media Executive",
+   "company": "Parking Hawker",
+   "location": "Delhi",
+   "salary_text": "₹9,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T06:35:25.221Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4783980634d5fa78"
+  },
+  {
+   "source_job_id": "3a8339b020fa2d7f",
+   "title": "Social Media Executive",
+   "company": "Laxmi Narayen Diamond Pvt Ltd.  ",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T07:39:32.502Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3a8339b020fa2d7f"
+  },
+  {
+   "source_job_id": "143f33f1ab6e46d2",
+   "title": "Social Media Executive",
+   "company": "Digisteps",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T09:38:21.018Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=143f33f1ab6e46d2"
+  },
+  {
+   "source_job_id": "2a2260f4eb6b7bfe",
+   "title": "Social Media Executive",
+   "company": "Housepital pvt ltd",
+   "location": "Delhi",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T11:56:56.056Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2a2260f4eb6b7bfe"
+  },
+  {
+   "source_job_id": "de68628f2d7f63bd",
+   "title": "EXECUTIVE ASSISTANT CUM SOCIAL MEDIA EXECUTIVE",
+   "company": "unimax international",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹28,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T06:00:45.538Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=de68628f2d7f63bd"
+  },
+  {
+   "source_job_id": "9a0551efb837a057",
+   "title": "Social Media Executive",
+   "company": "Manju Enterprises Pvt. Ltd.",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-24T11:51:12.704Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9a0551efb837a057"
+  },
+  {
+   "source_job_id": "4492f088ac16f48c",
+   "title": "Pre-Nursery Teacher",
+   "company": "Phulwari Heights School",
+   "location": "Delhi",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T06:58:27.131Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4492f088ac16f48c"
+  },
+  {
+   "source_job_id": "ca75ae3f7b4df952",
+   "title": "Tailor",
+   "company": "Rajasthan Textile Development Corporation",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T08:55:04.804Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ca75ae3f7b4df952"
+  },
+  {
+   "source_job_id": "cae9373b22cb1dbc",
+   "title": "Tailor",
+   "company": "Wear Three Fashions Pvt Ltd.",
+   "location": "Delhi",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-13T10:32:01.354Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cae9373b22cb1dbc"
+  },
+  {
+   "source_job_id": "bad19760f1c72fa3",
+   "title": "Gents Tailor",
+   "company": "FCML Distributors Pvt. Ltd.",
+   "location": "Delhi",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T09:31:06.574Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bad19760f1c72fa3"
+  }
+ ]
+}
