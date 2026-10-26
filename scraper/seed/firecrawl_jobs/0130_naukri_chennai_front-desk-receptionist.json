@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:32:29Z",
+ "city": "chennai",
+ "role_hint": "front_desk_receptionist",
+ "query": null,
+ "page_url": "https://www.naukri.com/receptionist-jobs-in-chennai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/receptionist-jobs-in-chennai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Hiring fresher For International voice process",
+     "company": "Sutherland",
+     "location": "Chennai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-fresher-for-international-voice-process-sutherland-chennai-0-to-1-years-190726004990"
+    },
+    {
+     "title": "Hiring Fresher - (International Voice Process)",
+     "company": "Sutherland",
+     "location": "Chennai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-fresher-international-voice-process-sutherland-chennai-0-to-1-years-280826006599"
+    },
+    {
+     "title": "Walk-in || Front Office Executive ( Receptionist )",
+     "company": "Raju Hospital",
+     "location": "Chennai(T Nagar)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-executive-receptionist-raju-hospital-chennai-0-to-5-years-241026003269"
+    },
+    {
+     "title": "Receptionist - Female",
+     "company": "Skin Health care clinic",
+     "location": "Chennai(T Nagar +2)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-2.75 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-female-akshaya-hr-solutions-chennai-0-to-2-years-041026003879"
+    },
+    {
+     "title": "Walk-in || Front Office Executive",
+     "company": "PFRC",
+     "location": "Chennai(Velachery +1)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-executive-pfrc-chennai-0-to-5-years-031026006664"
+    },
+    {
+     "title": "Front Office Executive",
+     "company": "Voora",
+     "location": "Chennai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-3 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-front-office-executive-voora-chennai-0-to-2-years-290926021489"
+    },
+    {
+     "title": "Walk-in || Front Office Executive",
+     "company": "Dr. V. Balaji Diabetes Care And Research Institute",
+     "location": "Chennai(Aminjikarai)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-4 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-front-office-executive-dr-v-balaji-diabetes-care-and-research-institute-chennai-0-to-5-years-231026024429"
+    },
+    {
+     "title": "Walk-in || Receptionist",
+     "company": "Dr Sujis General & Diabetic Clinic",
+     "location": "Chennai(Thalambur)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-2 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-dr-sujis-general-diabetic-clinic-chennai-0-to-1-years-300926001412"
+    },
+    {
+     "title": "Receptionist / Front Desk Executive",
+     "company": "India Filings Pvt Ltd",
+     "location": "Chennai(Guindy)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.75-2 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-front-desk-executive-india-filings-pvt-ltd-chennai-0-to-3-years-061026030556"
+    },
+    {
+     "title": "Receptionist",
+     "company": "DEEPAM HOSPITAL",
+     "location": "Chennai(Tambaram)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.5-2.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-deepam-hospital-chennai-0-to-3-years-161026021051"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/receptionist-jobs-in-chennai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "10 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

@@ -1,0 +1,188 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:11:28Z",
+ "city": "jaipur",
+ "role_hint": "retail_sales_associate",
+ "query": null,
+ "page_url": "https://www.naukri.com/retail-sales-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/retail-sales-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Sales Executive - Lenskart | Jaipur (Hiring)",
+     "company": "Lenskart",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-lenskart-jaipur-hiring-lenskart-jaipur-0-to-5-years-091026935031"
+    },
+    {
+     "title": "Sales Associate | Jaipur | Lenskart",
+     "company": "Lenskart",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-associate-jaipur-lenskart-lenskart-jaipur-0-to-5-years-091026930825"
+    },
+    {
+     "title": "Hiring For Sales staff | Lenskart | Jaipur",
+     "company": "Lenskart",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-sales-staff-lenskart-jaipur-lenskart-jaipur-0-to-5-years-091026931628"
+    },
+    {
+     "title": "Sales Associate - Jaipur/Jodhpur/Udaipur/Kota",
+     "company": "Lenskart",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-associate-jaipur-jodhpur-udaipur-kota-lenskart-jaipur-0-to-5-years-091026934992"
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "Lenskart",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.75-2.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-executive-lenskart-jaipur-0-to-5-years-091026931598"
+    },
+    {
+     "title": "Field Sales Executive - Jaipur",
+     "company": "Lenskart",
+     "location": "Jaipur",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "2.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-executive-lenskart-jaipur-0-to-6-years-091026930813"
+    },
+    {
+     "title": "Luxury Jewellery Showroom- Retails sales & Manager",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-luxury-jewellery-showroom-retails-sales-manager-daydream-private-limited-jaipur-0-to-5-years-300926929426"
+    },
+    {
+     "title": "Walk-in || Retail Sales Executive",
+     "company": "H R Creations",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-3.75 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-h-r-creations-hyderabad-gurugram-jaipur-0-to-2-years-051026028438"
+    },
+    {
+     "title": "Retail Sales Executive",
+     "company": "Duroflex",
+     "location": "Jaipur, South Goa, Mumbai (All Areas)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-duroflex-south-goa-jaipur-mumbai-all-areas-0-to-2-years-280926000037"
+    },
+    {
+     "title": "Sales Manager/MBA Fresher Inters/Trainees",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-manager-mba-fresher-inters-trainees-gips-consultancy-services-jaipur-0-to-1-years-121026921846"
+    },
+    {
+     "title": "Hdfc Sales Officer || Gurgaon || Kaushambi || Faridabad",
+     "company": "Profex Tech",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "50,000-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hdfc-sales-officer-gurgaon-kaushambi-faridabad-profex-tech-dehradun-lucknow-kaushambi-faridabad-gurugram-jaipur-0-to-5-years-171026010264"
+    },
+    {
+     "title": "Sales Executive",
+     "company": "Samved Jewels",
+     "location": "Jaipur (Sitapura)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.56-2.4 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-samved-jewels-jaipur-0-to-1-years-251026005582"
+    },
+    {
+     "title": "Customer Sales Executive",
+     "company": "Minnies Cake House",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.5-3.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-sales-executive-minnies-cake-house-jaipur-0-to-5-years-221026018800"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/retail-sales-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "13 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

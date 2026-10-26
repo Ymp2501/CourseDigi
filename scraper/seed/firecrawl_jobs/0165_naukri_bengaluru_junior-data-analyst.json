@@ -1,0 +1,170 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:50:58Z",
+ "city": "bengaluru",
+ "role_hint": "junior_data_analyst",
+ "query": null,
+ "page_url": "https://www.naukri.com/data-analyst-jobs-in-bangalore?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/data-analyst-jobs-in-bangalore?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Data Analyst (Fresher)",
+     "company": "Jobaaj com",
+     "location": "Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "3.5-7 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-fresher-jobaaj-com-bengaluru-0-to-2-years-071026016139"
+    },
+    {
+     "title": "Data Analyst Fresher , Data Analytics",
+     "company": "Nova Technologies",
+     "location": "Hyderabad, Bengaluru, Delhi / NCR",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "4.75-6.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-fresher-data-analytics-nova-technologies-hyderabad-bengaluru-delhi-ncr-0-to-1-years-191026019491"
+    },
+    {
+     "title": "data analyst/technical support/customer service_WORLD Largest BRAND!",
+     "company": "ONLINE FASHION BRAND",
+     "location": "Bengaluru(Shivaji Nagar)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-4.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-technical-support-customer-service-world-largest-brand-adviserjob-com-bengaluru-0-to-5-years-161026012805"
+    },
+    {
+     "title": "Data Analyst Intern",
+     "company": "SugarFit",
+     "location": "Bengaluru(Sector 3 HSR Layout)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "20,000/month",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-intern-taas-partners-bengaluru-0-to-1-years-230926017612"
+    },
+    {
+     "title": "Walk-in || Data Analyst Power BI",
+     "company": "Lumbini Elite Solutions & Services",
+     "location": "Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "26 Oct - 30 Oct",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-power-bi-lumbini-elite-solutions-services-bengaluru-0-to-2-years-191026007965"
+    },
+    {
+     "title": "Business Analyst & Data Analyst",
+     "company": "Syntrex Technology",
+     "location": "Hyderabad, Pune, Bengaluru",
+     "experience_text": "0 Yrs",
+     "salary_text": "3.25-6.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-business-analyst-data-analyst-syntrex-technology-hyderabad-pune-bengaluru-0-to-0-years-121026007738"
+    },
+    {
+     "title": "Data Analyst - Operations",
+     "company": "Kroll",
+     "location": "Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-operations-kroll-llc-bengaluru-0-to-2-years-191026914239"
+    },
+    {
+     "title": "Data Analyst",
+     "company": "Swaas",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-swaastik-bengaluru-0-to-1-years-011026502887"
+    },
+    {
+     "title": "OMS DATA Analyst",
+     "company": "Duroflex",
+     "location": "Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-oms-data-analyst-duroflex-bengaluru-0-to-2-years-151026500703"
+    },
+    {
+     "title": "Market Research and Data Analyst Intern",
+     "company": "Dotmappers It",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "90,000-1.25 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-market-research-and-data-analyst-intern-dotmappers-it-bengaluru-0-to-1-years-051026025406"
+    },
+    {
+     "title": "Clinical Data Analyst",
+     "company": "Tenet Health Edutech",
+     "location": "Hybrid - Bengaluru, Delhi / NCR, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-clinical-data-analyst-tenet-health-edutech-bengaluru-delhi-ncr-mumbai-all-areas-0-to-5-years-260626015670"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/data-analyst-jobs-in-bangalore?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "11 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

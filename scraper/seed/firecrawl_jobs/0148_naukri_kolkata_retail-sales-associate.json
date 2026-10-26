@@ -1,0 +1,251 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:39:25Z",
+ "city": "kolkata",
+ "role_hint": "retail_sales_associate",
+ "query": null,
+ "page_url": "https://www.naukri.com/retail-sales-jobs-in-kolkata?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/retail-sales-jobs-in-kolkata?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Sales Executive",
+     "company": "Lenskart",
+     "location": "Kolkata, Siliguri, Nalhati",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2.25-2.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-lenskart-kolkata-siliguri-nalhati-0-to-4-years-161026010534"
+    },
+    {
+     "title": "Sales Associate",
+     "company": "Lenskart",
+     "location": "Kolkata",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-associate-lenskart-solutions-private-limited-kolkata-0-to-3-years-091026933358"
+    },
+    {
+     "title": "Walk In Interview - Sales Associate & Store Manager",
+     "company": "Lenskart",
+     "location": "Kolkata, Bhubaneswar",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.25-5.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-walk-in-interview-sales-associate-store-manager-lenskart-bhubaneswar-kolkata-0-to-5-years-221026029172"
+    },
+    {
+     "title": "Walk-in || Business Executive",
+     "company": "Indusind Bank",
+     "location": "Kolkata",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-business-executive-indusind-bank-kolkata-0-to-3-years-231026031757"
+    },
+    {
+     "title": "Apprentice Trainee",
+     "company": "Yes Bank",
+     "location": "Kolkata",
+     "experience_text": "0 Yrs",
+     "salary_text": "50,000 PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-yes-bank-kolkata-0-to-0-years-221026032460"
+    },
+    {
+     "title": "Sales Executive / Senior Sales Executive",
+     "company": "Karnani Fnb Specialities",
+     "location": "Kolkata, Siliguri, North District",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-6 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-senior-sales-executive-karnani-fnb-specialities-kolkata-siliguri-north-district-0-to-5-years-260926006538"
+    },
+    {
+     "title": "Retail Sales Associate",
+     "company": "Lenskart",
+     "location": "Kolkata",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-lenskart-solutions-private-limited-kolkata-0-to-3-years-091026934722"
+    },
+    {
+     "title": "Business Development Executive",
+     "company": "Infinity learn",
+     "location": "Kolkata, Guwahati",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "3.5-5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-business-development-executive-infinity-learn-guwahati-kolkata-0-to-3-years-011026018296"
+    },
+    {
+     "title": "Luxury Jewellery Showroom- Retails sales & Manager",
+     "company": "Leading Client",
+     "location": "Kolkata",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-luxury-jewellery-showroom-retails-sales-manager-daydream-private-limited-kolkata-0-to-5-years-300926929420"
+    },
+    {
+     "title": "Relationship Associate",
+     "company": "Axis Max Life Insurance",
+     "location": "Kolkata, Siliguri, Asansol, Durgapur, Haldia",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-associate-axis-max-life-insurance-limited-kolkata-siliguri-asansol-durgapur-haldia-0-to-2-years-161026504607"
+    },
+    {
+     "title": "Senior Retail Sales Executive",
+     "company": "Berger Paints",
+     "location": "Kolkata",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-senior-retail-sales-executive-berger-paints-india-ltd-british-paints-div-kolkata-0-to-5-years-290926500572"
+    },
+    {
+     "title": "Sales Manager/MBA Fresher Inters/Trainees",
+     "company": "Leading Client",
+     "location": "Kolkata",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-manager-mba-fresher-inters-trainees-gips-consultancy-services-kolkata-0-to-1-years-121026921832"
+    },
+    {
+     "title": "Business Development Executive",
+     "company": "Infinity learn",
+     "location": "Kolkata, Hyderabad, Bengaluru",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "4-5.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-business-development-executive-infinity-learn-kolkata-hyderabad-bengaluru-0-to-3-years-121026029573"
+    },
+    {
+     "title": "Business Development Executive",
+     "company": "Phonepe",
+     "location": "Kolkata, Raniganj, Durgapur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "50,000-2.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-business-development-executive-phonepe-kolkata-raniganj-durgapur-0-to-2-years-091026018137"
+    },
+    {
+     "title": "Field Sales (Insurance)",
+     "company": "Xapsol Xtramile People Solution",
+     "location": "Kolkata, Mumbai, Hyderabad",
+     "experience_text": "0 Yrs",
+     "salary_text": "2-3.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-insurance-xapsol-xtramile-people-solution-kolkata-mumbai-hyderabad-0-to-0-years-131026028785"
+    },
+    {
+     "title": "Walk-in || Female Tele Sales Executive",
+     "company": "Mahira Finserv",
+     "location": "Kolkata(Park Street)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1-1.5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-female-tele-sales-executive-mahira-finserv-kolkata-0-to-2-years-070926005118"
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "Lenskart",
+     "location": "Kolkata, Guwahati, Bhubaneswar",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-executive-lenskart-guwahati-bhubaneswar-kolkata-0-to-5-years-091026930668"
+    },
+    {
+     "title": "Business Development Executive",
+     "company": "Bigarc Analytica",
+     "location": "Kolkata(Salt Lake)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.25-7 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-business-development-executive-bigarc-analytica-kolkata-0-to-2-years-211026007811"
+    },
+    {
+     "title": "Counter Sales Executive",
+     "company": "Senco Gold",
+     "location": "Kolkata, Bhubaneswar, Hyderabad",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "1.5-5.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-counter-sales-executive-senco-gold-bhubaneswar-kolkata-hyderabad-0-to-6-years-051026042849"
+    },
+    {
+     "title": "Executive",
+     "company": "SOTC Travel",
+     "location": "Kolkata",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-sotc-travel-kolkata-0-to-1-years-131026022895"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/retail-sales-jobs-in-kolkata?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "20 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

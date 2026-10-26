@@ -1,0 +1,143 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:03:34Z",
+ "city": "jaipur",
+ "role_hint": null,
+ "query": null,
+ "page_url": "https://www.naukri.com/jobs-in-jaipur?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/jobs-in-jaipur?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Urgent Hiring |Customer Support Executive| International Voice Process",
+     "company": "Leading MNC BPO Company",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.25-3.75 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-urgent-hiring-customer-support-executive-international-voice-process-red-hibiscus-info-solutions-jaipur-0-to-5-years-241026009759"
+    },
+    {
+     "title": "ICICI Bank Probationary Officer Program",
+     "company": "ICICI Bank",
+     "location": "Jaipur, Udaipur, Jodhpur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "Not disclosed",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-icici-bank-probationary-officer-program-icici-bank-ltd-udaipur-jaipur-jodhpur-0-to-2-years-231026926178"
+    },
+    {
+     "title": "Relationship Officer Gold Loan",
+     "company": "AU Small Finance Bank",
+     "location": "Jaipur, Nagar",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "Not disclosed",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-relationship-officer-gold-loan-au-financiers-india-limited-nagar-jaipur-0-to-4-years-261026504869"
+    },
+    {
+     "title": "Gold Appraiser",
+     "company": "IIFL Finance",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "Not disclosed",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-gold-appraiser-iifl-jaipur-0-to-5-years-261026500234"
+    },
+    {
+     "title": "International Voice Process Executive",
+     "company": "Infosys BPM",
+     "location": "Jaipur, Pune, Bengaluru",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "3-5.5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-international-voice-process-executive-infosys-bpm-pune-jaipur-bengaluru-0-to-3-years-261026011338"
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "Accenture",
+     "location": "Jaipur, Hyderabad, Gurugram",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.5-4.5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-accenture-hyderabad-gurugram-jaipur-0-to-3-years-261026011574"
+    },
+    {
+     "title": "Business Executive - Car loans",
+     "company": "Mahindra Finance",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-1.5 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-business-executive-car-loans-mahindra-finance-jaipur-0-to-1-years-241026006945"
+    },
+    {
+     "title": "Branch Operations Manager",
+     "company": "Mahindra Finance",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1-3.5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-branch-operations-manager-mahindra-finance-jaipur-0-to-2-years-261026008817"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/jobs-in-jaipur?experience=0",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "8 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

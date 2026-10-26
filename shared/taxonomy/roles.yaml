@@ -72,7 +72,7 @@ roles:
     required_skills: ["computer_basics", "hardware_basics", "it_troubleshooting", "networking_basics", "customer_handling"]
     nice_skills: ["linux_basics", "cyber_safety", "email_etiquette", "cloud_basics"]
     job_keywords:
-      en: ["it support", "helpdesk", "help desk", "desktop support", "it executive", "desktop engineer", "service desk", "technical support executive"]
+      en: ["it support", "helpdesk", "help desk", "desktop support", "it executive", "desktop engineer", "service desk", "technical support executive", "technical support engineer", "it support engineer", "it engineer", "end user support"]
       hi: ["आईटी सपोर्ट", "कंप्यूटर इंजीनियर"]
     typical_salary_inr_month: [12000, 20000]
   - id: "hardware_technician"
@@ -272,7 +272,7 @@ roles:
     required_skills: ["telecalling", "hindi_communication", "customer_handling", "telephone_etiquette"]
     nice_skills: ["sales_talk", "lead_generation", "crm_basics", "excel_basic"]
     job_keywords:
-      en: ["telecaller", "tele caller", "telecalling executive", "tele sales", "telesales", "calling executive", "tele marketing"]
+      en: ["telecaller", "tele caller", "telecalling executive", "tele sales", "telesales", "calling executive", "tele marketing", "telecallers"]
       hi: ["टेलीकॉलर", "टेली कॉलर", "कॉलिंग जॉब"]
     typical_salary_inr_month: [9000, 15000]
   - id: "bpo_voice_domestic"
@@ -289,7 +289,7 @@ roles:
     required_skills: ["customer_handling", "telephone_etiquette", "hindi_communication", "computer_basics", "spoken_english"]
     nice_skills: ["crm_basics", "typing_english", "problem_solving"]
     job_keywords:
-      en: ["customer care executive", "customer support executive", "call centre", "call center", "bpo", "domestic bpo", "customer service executive", "voice process"]
+      en: ["customer care executive", "customer support executive", "call centre", "call center", "bpo", "domestic bpo", "customer service executive", "voice process", "customer service associate", "customer support representative", "customer care representative", "customer service officer"]
       hi: ["कस्टमर केयर", "कॉल सेंटर", "बीपीओ"]
     typical_salary_inr_month: [10000, 17000]
   - id: "chat_email_support"
@@ -323,7 +323,7 @@ roles:
     required_skills: ["customer_handling", "sales_talk", "retail_store_ops", "grooming_etiquette"]
     nice_skills: ["pos_billing", "inventory_management", "digital_payments", "spoken_english"]
     job_keywords:
-      en: ["sales associate", "retail sales", "showroom sales", "store associate", "sales executive retail", "counter sales", "floor staff", "sales girl", "sales boy"]
+      en: ["sales associate", "retail sales", "showroom sales", "store associate", "sales executive retail", "counter sales", "floor staff", "sales girl", "sales boy", "sales staff", "retail sales associate"]
       hi: ["सेल्समैन", "शोरूम स्टाफ", "काउंटर सेल्स"]
     typical_salary_inr_month: [9000, 15000]
   - id: "cashier_billing"
@@ -391,7 +391,7 @@ roles:
     required_skills: ["accounting_basics", "tally_prime", "gst_basics", "excel_basic"]
     nice_skills: ["tds_payroll", "banking_operations", "excel_advanced"]
     job_keywords:
-      en: ["accountant", "accounts assistant", "accounts executive", "tally operator", "junior accountant", "billing accountant", "gst accountant"]
+      en: ["accountant", "accounts assistant", "accounts executive", "tally operator", "junior accountant", "billing accountant", "gst accountant", "account executive", "account assistant", "accounts officer", "accounts payable", "accounts receivable", "accounting executive", "staff accountant", "accounting intern"]
       hi: ["अकाउंटेंट", "मुनीम", "टैली ऑपरेटर"]
     typical_salary_inr_month: [10000, 18000]
   - id: "bank_bc_agent"
@@ -553,7 +553,7 @@ roles:
     required_skills: ["teaching_kids", "child_development", "lesson_planning", "workplace_communication"]
     nice_skills: ["digital_teaching", "spoken_english", "ms_powerpoint"]
     job_keywords:
-      en: ["primary teacher", "prt", "school teacher", "class teacher", "primary school teacher", "ntt teacher", "english teacher", "hindi teacher", "maths teacher", "math teacher", "science teacher", "social science teacher", "sst teacher", "evs teacher", "tgt", "school faculty"]
+      en: ["primary teacher", "prt", "school teacher", "class teacher", "primary school teacher", "ntt teacher", "english teacher", "hindi teacher", "maths teacher", "math teacher", "science teacher", "social science teacher", "sst teacher", "evs teacher", "tgt", "school faculty", "pre primary teacher", "mother teacher"]
       hi: ["प्राइमरी टीचर", "शिक्षक", "अध्यापक"]
     typical_salary_inr_month: [8000, 18000]
   - id: "home_tutor"
@@ -589,7 +589,7 @@ roles:
     required_skills: ["ecce_methods", "child_development", "teaching_kids", "first_aid"]
     nice_skills: ["nutrition_basics", "spoken_english", "lesson_planning"]
     job_keywords:
-      en: ["preschool teacher", "nursery teacher", "play school teacher", "montessori teacher", "kindergarten teacher", "creche", "daycare"]
+      en: ["preschool teacher", "nursery teacher", "play school teacher", "montessori teacher", "kindergarten teacher", "creche", "daycare", "pre-school teacher", "kg teacher", "early years teacher", "early year teacher", "early childhood educator"]
       hi: ["नर्सरी टीचर", "प्ले स्कूल टीचर"]
     typical_salary_inr_month: [6000, 12000]
   - id: "teaching_assistant"
@@ -607,7 +607,7 @@ roles:
     required_skills: ["teaching_kids", "computer_basics", "ms_word", "excel_basic"]
     nice_skills: ["digital_teaching", "ms_powerpoint", "internet_email"]
     job_keywords:
-      en: ["teaching assistant", "computer teacher", "computer instructor", "lab assistant computer", "computer faculty", "ict instructor"]
+      en: ["teaching assistant", "computer teacher", "computer instructor", "lab assistant computer", "computer faculty", "ict instructor", "shadow teacher"]
       hi: ["कंप्यूटर टीचर", "कंप्यूटर इंस्ट्रक्टर"]
     typical_salary_inr_month: [8000, 15000]
   - id: "hotel_front_office"
@@ -1230,7 +1230,7 @@ roles:
     required_skills: ["graphic_design", "canva_design", "dtp_publishing"]
     nice_skills: ["video_editing", "motion_graphics", "social_media_marketing"]
     job_keywords:
-      en: ["graphic designer", "junior graphic designer", "designer", "photoshop designer", "coreldraw designer", "creative designer"]
+      en: ["graphic designer", "junior graphic designer", "designer", "photoshop designer", "coreldraw designer", "creative designer", "graphic design", "graphics design", "visualiser", "visualizer"]
       hi: ["ग्राफिक डिजाइनर", "डिजाइनर"]
     typical_salary_inr_month: [10000, 20000]
   - id: "video_editor"
@@ -1450,7 +1450,7 @@ roles:
     required_skills: ["reception_skills", "telephone_etiquette", "spoken_english", "computer_basics"]
     nice_skills: ["ms_word", "excel_basic", "grooming_etiquette", "records_management"]
     job_keywords:
-      en: ["receptionist", "front desk executive", "front office executive", "reception executive", "clinic receptionist", "hospital receptionist"]
+      en: ["receptionist", "front desk executive", "front office executive", "reception executive", "clinic receptionist", "hospital receptionist", "front office assistant", "front desk officer", "guest relation executive"]
       hi: ["रिसेप्शनिस्ट"]
     typical_salary_inr_month: [9000, 16000]
   - id: "office_assistant"
@@ -1468,7 +1468,7 @@ roles:
     required_skills: ["office_admin", "ms_word", "excel_basic", "records_management", "internet_email"]
     nice_skills: ["email_etiquette", "cash_handling", "google_workspace"]
     job_keywords:
-      en: ["office assistant", "admin assistant", "admin executive", "office coordinator", "office administrator", "admin cum accounts"]
+      en: ["office assistant", "admin assistant", "admin executive", "office coordinator", "office administrator", "admin cum accounts", "administration executive", "office administration executive", "executive assistant"]
       hi: ["ऑफिस असिस्टेंट", "एडमिन"]
     typical_salary_inr_month: [10000, 17000]
   - id: "hr_recruiter"
@@ -1487,6 +1487,6 @@ roles:
     required_skills: ["recruitment_basics", "telephone_etiquette", "excel_basic", "email_etiquette"]
     nice_skills: ["tds_payroll", "spoken_english", "crm_basics"]
     job_keywords:
-      en: ["hr recruiter", "hr executive", "recruitment executive", "talent acquisition executive", "hr trainee", "hr fresher", "placement coordinator"]
+      en: ["hr recruiter", "hr executive", "recruitment executive", "talent acquisition executive", "hr trainee", "hr fresher", "placement coordinator", "human resource recruiter", "human resource executive", "human resources executive", "hr recruitment", "hr intern", "recruitment assistant"]
       hi: ["एचआर", "भर्ती"]
     typical_salary_inr_month: [11000, 20000]

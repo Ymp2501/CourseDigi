@@ -1,0 +1,170 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:27:30Z",
+ "city": "hyderabad",
+ "role_hint": "hr_recruiter",
+ "query": null,
+ "page_url": "https://www.naukri.com/hr-recruiter-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/hr-recruiter-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Human Resource Recruiter|| Day shifts||Hyd||Immediate joiners||",
+     "company": "AXIS SERVICES",
+     "location": "Hyderabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "50,000-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-day-shifts-hyd-immediate-joiners-axis-services-hyderabad-0-to-2-years-131026042910"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "MSN Group",
+     "location": "Hyderabad(Rudraram), Patancheru",
+     "experience_text": "0 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-msn-group-patancheru-hyderabad-0-to-0-years-011026023370"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "Anya Systems",
+     "location": "Hyderabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "50,000-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-anya-systems-hyderabad-0-to-5-years-111026003793"
+    },
+    {
+     "title": "HR Recruiter | Freshers & Immediate Joiners | Attractive Incentives ||",
+     "company": "Axis Services",
+     "location": "Hyderabad",
+     "experience_text": "0 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-freshers-immediate-joiners-attractive-incentives-axis-services-hyderabad-0-to-0-years-171026011398"
+    },
+    {
+     "title": "HR Recruiter || DAY SHIFT || 13K-15K TH || Freshers",
+     "company": "Axis Services",
+     "location": "Hyderabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-day-shift-13k-15k-th-freshers-axis-services-hyderabad-0-to-2-years-231026019455"
+    },
+    {
+     "title": "HR Recruiter",
+     "company": "IndiaMART",
+     "location": "Hyderabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-indiamart-hyderabad-0-to-1-years-280926020671"
+    },
+    {
+     "title": "Hiring For Hr Recruiter||Only Females||Day shifts||Immediate Joiners||",
+     "company": "AXIS SERVICES",
+     "location": "Hyderabad",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "50,000-3 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-hr-recruiter-only-females-day-shifts-immediate-joiners-axis-services-hyderabad-0-to-4-years-211026013381"
+    },
+    {
+     "title": "Hiring For HR Recruiter Hyderabad || only Females||Day shifts ||",
+     "company": "AXIS SERVICES",
+     "location": "Hyderabad",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "60,000-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-hr-recruiter-hyderabad-only-females-day-shifts-axis-services-hyderabad-0-to-3-years-151026028144"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "Teamlink",
+     "location": "Hyderabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "Up to 3 LPA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-team-link-consultants-hyderabad-0-to-5-years-051026039820"
+    },
+    {
+     "title": "HR Recruiter",
+     "company": "Leo Adv",
+     "location": "Hyderabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "8,000/month",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-leo-adv-hyderabad-0-to-1-years-221026033033"
+    },
+    {
+     "title": "Urgent Opening: HR Recruiter (Female Candidates)",
+     "company": "Axis Services",
+     "location": "Hyderabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-3 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-urgent-opening-hr-recruiter-female-candidates-axis-services-hyderabad-0-to-2-years-261026004812"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/hr-recruiter-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "11 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

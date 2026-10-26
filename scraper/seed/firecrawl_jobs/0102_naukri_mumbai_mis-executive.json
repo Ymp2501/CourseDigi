@@ -1,0 +1,206 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:17:52Z",
+ "city": "mumbai",
+ "role_hint": "mis_executive",
+ "query": null,
+ "page_url": "https://www.naukri.com/mis-executive-jobs-in-mumbai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/mis-executive-jobs-in-mumbai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Walk-in || Data Entry Operator",
+     "company": "3i Infotech",
+     "location": "Navi Mumbai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operator-3i-infotech-navi-mumbai-0-to-1-years-221026033022"
+    },
+    {
+     "title": "Data Entry Operator",
+     "company": "Fionaa Gold",
+     "location": "Mumbai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operator-fionaa-gold-mumbai-0-to-2-years-261026501596"
+    },
+    {
+     "title": "Walk-in || Data Entry Operator",
+     "company": "3i Infotech",
+     "location": "Navi Mumbai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-2.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operator-3i-infotech-navi-mumbai-0-to-1-years-231026024012"
+    },
+    {
+     "title": "Process Executive(MIS) at XL Dynamics India Pvt Ltd",
+     "company": "XL Dynamics",
+     "location": "Mumbai (All Areas)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "3.5-4.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-process-executive-mis-at-xl-dynamics-india-pvt-ltd-xl-dynamics-mumbai-suburban-navi-mumbai-mumbai-all-areas-0-to-2-years-161026008801"
+    },
+    {
+     "title": "MIS Analyst-Ratings",
+     "company": "Hdfc Bank",
+     "location": "Mumbai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-mis-analyst-ratings-hdfc-bank-limited-mumbai-0-to-1-years-131026048986"
+    },
+    {
+     "title": "MIS Executive",
+     "company": "Qualitykiosk Technologies",
+     "location": "Mumbai",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-mis-executive-qualitykiosk-mumbai-0-to-6-years-071026504131"
+    },
+    {
+     "title": "Accounts & MIS Executive",
+     "company": "Torq Commodities",
+     "location": "Navi Mumbai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-mis-executive-torq-commodities-navi-mumbai-0-to-2-years-040726008872"
+    },
+    {
+     "title": "Mis Executive",
+     "company": "iSON Xperiences",
+     "location": "Mumbai",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2-4.25 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-mis-executive-ison-xperiences-mumbai-0-to-4-years-211026012521"
+    },
+    {
+     "title": "Opening For MIS Analyst at Ghansoli Salary 25.5 k CTC",
+     "company": "Aforeserve",
+     "location": "Mumbai (All Areas)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "50,000-2.5 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-opening-for-mis-analyst-at-ghansoli-salary-25-5-k-ctc-aforeserve-mumbai-all-areas-0-to-2-years-211026024372"
+    },
+    {
+     "title": "Mis Executive",
+     "company": "Incanus Technologies",
+     "location": "Mumbai (All Areas), Gurugram, Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "3-5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-mis-executive-incanus-technologies-gurugram-bengaluru-mumbai-all-areas-0-to-2-years-121026013526"
+    },
+    {
+     "title": "MIS Executive",
+     "company": "Talent Corner HR Services",
+     "location": "Mumbai",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "Just now",
+     "job_url": "https://www.naukri.com/job-listings-mis-executive-talent-corner-hr-services-mumbai-0-to-3-years-261026026620"
+    },
+    {
+     "title": "MIS Executive",
+     "company": "Syscon Wires",
+     "location": "Mumbai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-mis-executive-syscon-wires-mumbai-0-to-2-years-091026502090"
+    },
+    {
+     "title": "Mis Executive",
+     "company": "Reliance Industries (RIL)",
+     "location": "Mumbai (Ghansoli)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-mis-executive-geniehr-solutions-delhi-mumbai-0-to-2-years-051026034730"
+    },
+    {
+     "title": "Mis Executive",
+     "company": "Integro Finserv",
+     "location": "Mumbai (Juinagar West)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-mis-executive-integro-finserv-mumbai-0-to-2-years-071026047709"
+    },
+    {
+     "title": "Mis Executive",
+     "company": "Egcpl Consultants",
+     "location": "Mumbai (Malad West), New Delhi",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2.25-5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-mis-executive-egcpl-consultants-mumbai-new-delhi-0-to-4-years-151026029017"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/mis-executive-jobs-in-mumbai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "15 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

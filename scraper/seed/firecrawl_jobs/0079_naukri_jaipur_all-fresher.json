@@ -1,0 +1,134 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:06:24Z",
+ "city": "jaipur",
+ "role_hint": null,
+ "query": null,
+ "page_url": "https://www.naukri.com/jobs-in-jaipur-3?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/jobs-in-jaipur-3?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Traffic Incharge",
+     "company": "Blackbuck",
+     "location": "Jaipur, Gurugram, Delhi / NCR",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "50,000-2.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-traffic-incharge-blackbuck-gurugram-jaipur-delhi-ncr-0-to-5-years-141026022411"
+    },
+    {
+     "title": "Bank Officer Branch Banking",
+     "company": "AU Small Finance Bank",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-bank-officer-branch-banking-au-financiers-india-limited-jaipur-0-to-5-years-191026504609"
+    },
+    {
+     "title": "Back Office Operations Executive",
+     "company": "Nexus Secure Insurance Services",
+     "location": "Jaipur(Nirman Nagar)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.2-1.44 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-operations-executive-nexus-secure-insurance-services-jaipur-0-to-1-years-191026009311"
+    },
+    {
+     "title": "Admission Counsellor",
+     "company": "Hike Education",
+     "location": "Jaipur(C Scheme)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-3.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-admission-counsellor-hike-education-jaipur-0-to-5-years-151026024471"
+    },
+    {
+     "title": "Sales Apprentice(NATS)",
+     "company": "Bajaj Housing Finance",
+     "location": "Jaipur",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-apprentice-nats-bajaj-housing-finance-jaipur-0-to-0-years-231026015038"
+    },
+    {
+     "title": "Customer Relationship Manager",
+     "company": "Mahindra Finance",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-relationship-manager-mahindra-finance-jaipur-0-to-1-years-191026006157"
+    },
+    {
+     "title": "Team Leader- Operations-International",
+     "company": "TP",
+     "location": "Jaipur",
+     "experience_text": "0-5",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-team-leader-operations-international-teleperformance-global-business-private-limited-jaipur-0-to-5-years-141026929996"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/jobs-in-jaipur-3?experience=0",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "7 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

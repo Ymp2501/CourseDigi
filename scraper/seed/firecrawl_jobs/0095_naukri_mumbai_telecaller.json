@@ -1,0 +1,143 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:15:41Z",
+ "city": "mumbai",
+ "role_hint": "telecaller",
+ "query": null,
+ "page_url": "https://www.naukri.com/telecaller-jobs-in-mumbai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/telecaller-jobs-in-mumbai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Customer Care / Call Center /Telecaller/BPO/Fresher /Experience/KPO",
+     "company": "Leading BPO",
+     "location": "Navi Mumbai, Thane, Bhayandar",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-3.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-call-center-telecaller-bpo-fresher-experience-kpo-cyitechsearch-thane-navi-mumbai-bhayandar-0-to-5-years-171026013366"
+    },
+    {
+     "title": "Fixed Day Shift / Hiring For TATA Capital - Telecaller / HSC Fresher",
+     "company": "Finmech",
+     "location": "Mumbai(Seawoods +10), Thane, Panvel",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.25-3.75 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-fixed-day-shift-hiring-for-tata-capital-telecaller-hsc-fresher-credicus-business-services-mumbai-thane-panvel-0-to-3-years-231026027414"
+    },
+    {
+     "title": "Vacancy For HSC Fresher !! Banking - Telecaller Executive / Upto 21K",
+     "company": "Eureka Outsourcing Solutions (EOS)",
+     "location": "Mumbai, Thane, Navi Mumbai",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.25-3.75 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-vacancy-for-hsc-fresher-banking-telecaller-executive-upto-21k-credicus-business-services-mumbai-thane-navi-mumbai-0-to-3-years-300926021044"
+    },
+    {
+     "title": "IDFC Banking - Telecaller Executive - HSC / Call Center / Up To 21K",
+     "company": "EOS Globe",
+     "location": "Mumbai(Rabale +8), Thane, Navi Mumbai",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.25-3.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-idfc-banking-telecaller-executive-hsc-call-center-up-to-21k-credicus-business-services-mumbai-thane-navi-mumbai-0-to-4-years-121026012379"
+    },
+    {
+     "title": "Hiring For IDFC / Kotak Banking - Telecaller Executive | 12th Pass",
+     "company": "EOS Solutions",
+     "location": "Mumbai(Ambernath +7), Thane, Navi Mumbai",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.25-4 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-idfc-kotak-banking-telecaller-executive-12th-pass-credicus-business-services-mumbai-thane-navi-mumbai-0-to-4-years-201026007319"
+    },
+    {
+     "title": "Drive For Telecaller Executive - Day Shift / Easy Selection / Join Now",
+     "company": "Credicus",
+     "location": "Mumbai, Thane, Panvel",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.25-3.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-drive-for-telecaller-executive-day-shift-easy-selection-join-now-credicus-business-services-mumbai-thane-panvel-0-to-3-years-171026010702"
+    },
+    {
+     "title": "BPO / Call Center / Day Shift / HSC Pass / Telecaller Executive",
+     "company": "Credicus",
+     "location": "Mumbai(Bhayandar +10), Mumbai Suburban, Mumbai (All Areas)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.5-3.75 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-bpo-call-center-day-shift-hsc-pass-telecaller-executive-credicus-business-services-mumbai-mumbai-suburban-mumbai-all-areas-0-to-3-years-231026025621"
+    },
+    {
+     "title": "Telecaller",
+     "company": "ZED Realty",
+     "location": "Mumbai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-telecaller-zed-realty-mumbai-0-to-2-years-261026504081"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/telecaller-jobs-in-mumbai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "8 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

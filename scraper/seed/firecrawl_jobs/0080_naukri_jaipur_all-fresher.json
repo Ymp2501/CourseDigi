@@ -1,0 +1,125 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:06:24Z",
+ "city": "jaipur",
+ "role_hint": null,
+ "query": null,
+ "page_url": "https://www.naukri.com/jobs-in-jaipur-4?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/jobs-in-jaipur-4?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Non Voice Process Associate",
+     "company": "Leading MNC BPO Company",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-3.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-non-voice-process-associate-red-hibiscus-info-solutions-jaipur-0-to-5-years-061026028216"
+    },
+    {
+     "title": "Customer Care Executive !!!!!Jaipur",
+     "company": "Team Vertex Cosmos",
+     "location": "Jaipur(Mansarovar)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.25-3.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-jaipur-team-vertex-cosmos-jaipur-0-to-1-years-131026020252"
+    },
+    {
+     "title": "Customer Care Executive | Teleperformance",
+     "company": "Great Place to Work",
+     "location": "Jaipur, Noida, Kolkata, Mohali, Indore, Gurugram, Chennai, Bengaluru, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-teleperformance-hireme-sbs-noida-kolkata-mohali-indore-gurugram-chennai-jaipur-bengaluru-mumbai-all-areas-0-to-5-years-280426005290"
+    },
+    {
+     "title": "Customer Service - Good English Mandatory Voice -Upto 25K B",
+     "company": "Great Place to Work",
+     "location": "Jaipur, Noida, Kolkata, Indore, Hyderabad, Lucknow, Chennai, Bengaluru, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-service-good-english-mandatory-voice-upto-25k-b-hireme-sbs-noida-kolkata-indore-hyderabad-lucknow-chennai-jaipur-bengaluru-mumbai-all-areas-0-to-5-years-131026021931"
+    },
+    {
+     "title": "Procure To Pay Operations New Associate",
+     "company": "Accenture",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-procure-to-pay-operations-new-associate-accenture-solutions-pvt-ltd-jaipur-0-to-1-years-280926922385"
+    },
+    {
+     "title": "Hiring For Customer Service - Jaipur",
+     "company": "Team Vertex Cosmos",
+     "location": "Jaipur",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "3.5-3.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-customer-service-jaipur-team-vertex-cosmos-jaipur-0-to-6-years-290726017648"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/jobs-in-jaipur-4?experience=0",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "6 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

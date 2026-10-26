@@ -1,0 +1,197 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:37:03Z",
+ "city": "pune",
+ "role_hint": "front_desk_receptionist",
+ "query": null,
+ "page_url": "https://www.naukri.com/receptionist-jobs-in-pune?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/receptionist-jobs-in-pune?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Receptionist For Health Clinic",
+     "company": "HEALTH POTENTIAL",
+     "location": "Pune(Pashan Sus Road)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.25-1.75 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-for-health-clinic-health-potential-pune-0-to-2-years-241026002446"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Deenanath Mangeshkar Hospital & Research Center",
+     "location": "Pune",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1-3 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-deenanath-mangeshkar-hospital-research-center-pune-0-to-3-years-040826010986"
+    },
+    {
+     "title": "Front Desk Officer",
+     "company": "Karthika Consulting & Solutions",
+     "location": "Pune(Baner)",
+     "experience_text": "0 Yrs",
+     "salary_text": "1.5-2 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-front-desk-officer-karthika-consulting-solutions-pune-0-to-0-years-101026014839"
+    },
+    {
+     "title": "Human Resource Executive",
+     "company": "Bajaj Finance",
+     "location": "Pune",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.5-3.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-executive-bajaj-finance-pune-0-to-1-years-131026028975"
+    },
+    {
+     "title": "Executive Front Office Receptionist",
+     "company": "Puranik Builders",
+     "location": "Pune(Bavdhan)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-front-office-receptionist-puranik-builders-pune-0-to-4-years-051026036025"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Shendkar Healthcare & Hospitality Services",
+     "location": "Pune(Dattawadi)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.4-3.6 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-shendkar-healthcare-hospitality-services-pune-0-to-1-years-191026004806"
+    },
+    {
+     "title": "Front Office Executive",
+     "company": "My car Pune",
+     "location": "Pune(Chikhali +39), Nashik, Ahmednagar",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2-4.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-executive-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-3-years-151026029725"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Chemengg Research",
+     "location": "Pune",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-chemengg-research-pune-0-to-3-years-051026502346"
+    },
+    {
+     "title": "Guest Relation Executive (Front Desk)",
+     "company": "Kohinoor Development",
+     "location": "Pune(Punawale +2)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-guest-relation-executive-front-desk-kohinoor-development-pune-0-to-5-years-051026023924"
+    },
+    {
+     "title": "Front Office Executive",
+     "company": "Hilton Hotels",
+     "location": "Pune",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-executive-hilton-pune-0-to-4-years-221026501493"
+    },
+    {
+     "title": "Receptionist",
+     "company": "i3 Realtors LLP",
+     "location": "Pune(Sinhgad Road)",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-i3-realtors-llp-pune-0-to-0-years-121026013335"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Core Works",
+     "location": "Pune(Kalyani Nagar)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.25-1.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-core-works-pune-0-to-4-years-171026016128"
+    },
+    {
+     "title": "Walk-in || Receptionist",
+     "company": "Virtuoso Projects & Engineers",
+     "location": "Pune",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.25-3 Lacs PA",
+     "posted_text": "27 Oct",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-virtuoso-projects-engineers-pune-0-to-2-years-261026018643"
+    },
+    {
+     "title": "Telecaller cum Receptionist IT Training",
+     "company": "Intelliquest Software Labs",
+     "location": "Pune(Pune Satara Road)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "96,000-1.2 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-telecaller-receptionist-it-training-intelliquest-software-labs-pune-0-to-5-years-211026014803"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/receptionist-jobs-in-pune?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "14 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). One ad naming a private person as employer was left out."
+}

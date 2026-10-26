@@ -1,0 +1,215 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:23:13Z",
+ "city": "bengaluru",
+ "role_hint": "retail_sales_associate",
+ "query": null,
+ "page_url": "https://www.naukri.com/retail-sales-jobs-in-bangalore?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/retail-sales-jobs-in-bangalore?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Walk-in || Retail Sales Executive",
+     "company": "Joyalukkas",
+     "location": "Bengaluru",
+     "experience_text": "0 to 2 years",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "30 Oct",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-joyalukkas-bengaluru-0-to-2-years-081026028775"
+    },
+    {
+     "title": "Retail Sales Associate & Supervisor",
+     "company": "Puma",
+     "location": "Bengaluru(Mysore Road)",
+     "experience_text": "0 to 3 years",
+     "salary_text": "2.5-5.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-supervisor-puma-bengaluru-0-to-3-years-150526018983"
+    },
+    {
+     "title": "Retail Sales Associate",
+     "company": "Lenskart",
+     "location": "Bengaluru",
+     "experience_text": "0 to 4 years",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-lenskart-solutions-private-limited-bengaluru-0-to-4-years-091026933863"
+    },
+    {
+     "title": "Retail Sales Officer",
+     "company": "Luminedge Advisory",
+     "location": "Bangalore Rural, Bengaluru, Delhi / NCR",
+     "experience_text": "0 to 4 years",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-officer-luminedge-advisory-bangalore-rural-bengaluru-delhi-ncr-0-to-4-years-191026006905"
+    },
+    {
+     "title": "Retail Sales Associate - Online hiring Drive 27th Oct - Bangalore",
+     "company": "Mdepot Retail Technologies",
+     "location": "Bengaluru",
+     "experience_text": "0 to 3 years",
+     "salary_text": "4.25-6.05 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-online-hiring-drive-27th-oct-bangalore-mdepot-retail-technologies-bengaluru-0-to-3-years-241026006289"
+    },
+    {
+     "title": "Retail Sales Executive",
+     "company": "Berger Paints",
+     "location": "Bengaluru",
+     "experience_text": "0 to 6 years",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-berger-paints-india-ltd-british-paints-div-bengaluru-0-to-6-years-151026504676"
+    },
+    {
+     "title": "Luxury Jewellery Showroom- Retails sales & Manager",
+     "company": "Leading Client",
+     "location": "Bengaluru",
+     "experience_text": "0 to 5 years",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-luxury-jewellery-showroom-retails-sales-manager-daydream-private-limited-bengaluru-0-to-5-years-300926929408"
+    },
+    {
+     "title": "Opening For Retail Sales Officer For Reputed Jewellery For Bangalore",
+     "company": "Tanishq",
+     "location": "Bengaluru(HSR Layout +2)",
+     "experience_text": "0 to 6 years",
+     "salary_text": "2.5-5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-opening-for-retail-sales-officer-for-reputed-jewellery-for-bangalore-onjob-group-bengaluru-0-to-6-years-060426021819"
+    },
+    {
+     "title": "Senior Retail Sales Executive",
+     "company": "Berger Paints",
+     "location": "Bengaluru",
+     "experience_text": "0 to 5 years",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-senior-retail-sales-executive-berger-paints-india-ltd-british-paints-div-bengaluru-0-to-5-years-290926500571"
+    },
+    {
+     "title": "Retail Sales Executive",
+     "company": "Siyarams",
+     "location": "Bengaluru",
+     "experience_text": "0 to 1 years",
+     "salary_text": "1.25-2.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-teamlease-digital-bengaluru-0-to-1-years-121026035638"
+    },
+    {
+     "title": "Retail Sales Associate",
+     "company": "Lenskart",
+     "location": "Bengaluru",
+     "experience_text": "0 to 5 years",
+     "salary_text": "2-4 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-lenskart-bengaluru-0-to-5-years-091026930655"
+    },
+    {
+     "title": "Sales Executive - V",
+     "company": "NoBroker",
+     "location": "Bengaluru",
+     "experience_text": "0 years",
+     "salary_text": "1-3 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-v-nobroker-bengaluru-0-to-0-years-150926037004"
+    },
+    {
+     "title": "Retail Sales Executive || Location - Bengaluru",
+     "company": "Cosmo Films",
+     "location": "Bengaluru(HSR Layout +2)",
+     "experience_text": "0 to 5 years",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-location-bengaluru-cosmo-films-bengaluru-0-to-5-years-290926032118"
+    },
+    {
+     "title": "Retail Sales Executive",
+     "company": "Ample Technologies",
+     "location": "Bengaluru",
+     "experience_text": "0 to 5 years",
+     "salary_text": "3-5.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-ample-technologies-bengaluru-0-to-5-years-121026002761"
+    },
+    {
+     "title": "Retail Sales Associate",
+     "company": "Lenskart",
+     "location": "Bengaluru",
+     "experience_text": "0 to 2 years",
+     "salary_text": "2.25-5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-roj-garbandhu-skilled-manpower-solutions-llp-thrissur-chennai-bengaluru-0-to-2-years-171026013277"
+    },
+    {
+     "title": "Retail Sales Executive",
+     "company": "CIEL HR",
+     "location": "Bengaluru(Sarjapur Road)",
+     "experience_text": "0 to 5 years",
+     "salary_text": "1-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-ciel-hr-bengaluru-0-to-5-years-091026024175"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/retail-sales-jobs-in-bangalore?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "16 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

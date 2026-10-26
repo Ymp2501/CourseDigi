@@ -1,0 +1,170 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:25:24Z",
+ "city": "bengaluru",
+ "role_hint": "primary_teacher",
+ "query": null,
+ "page_url": "https://www.naukri.com/teacher-jobs-in-bangalore?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/teacher-jobs-in-bangalore?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Online Teacher - Part time (Work from Home)",
+     "company": "PlanetSpark",
+     "location": "Hybrid - Mumbai, Hyderabad, Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-5.5 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-online-teacher-part-time-work-from-home-planetspark-mumbai-hyderabad-bengaluru-0-to-5-years-130125003318"
+    },
+    {
+     "title": "Chess Teacher Sarjapur",
+     "company": "Openhouse",
+     "location": "Bengaluru(HSR Layout +2)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.8-3.6 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chess-teacher-sarjapur-openhouse-bengaluru-0-to-2-years-121026016791"
+    },
+    {
+     "title": "SOCH Teacher",
+     "company": "K12 Techno Services",
+     "location": "Bengaluru(Yelahanka New Town)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-soch-teacher-k12-techno-services-bengaluru-0-to-1-years-121026017572"
+    },
+    {
+     "title": "Women Part-time Teachers : English elocution (Madavara - Bengaluru)",
+     "company": "All For Kids",
+     "location": "Bengaluru(Malleswaram +5)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-women-part-time-teachers-english-elocution-madavara-bengaluru-all-for-kids-bengaluru-0-to-5-years-230626030607"
+    },
+    {
+     "title": "Subject Teacher - Primary (English/Social)- Vibgyor -Haralur (HSR ext)",
+     "company": "VIBGYOR Group of Schools",
+     "location": "Bengaluru(HSR Layout +6)",
+     "experience_text": "0-7 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-subject-teacher-primary-english-social-vibgyor-haralur-hsr-ext-vibgyor-group-of-schools-bengaluru-0-to-7-years-131026013884"
+    },
+    {
+     "title": "English / Social Science Teacher Primary For RV School, Basavanagudi",
+     "company": "RV Educational Institutions",
+     "location": "Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-english-social-science-teacher-primary-for-rv-school-basavanagudi-rv-educational-institutions-bengaluru-0-to-5-years-081026019636"
+    },
+    {
+     "title": "English and Math Teacher _NGO",
+     "company": "Learning Edge India",
+     "location": "Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-english-and-math-teacher-ngo-learning-edge-india-bengaluru-0-to-5-years-121026003059"
+    },
+    {
+     "title": "Primary Teacher",
+     "company": "Deekshalearning",
+     "location": "Bengaluru",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-primary-teacher-deekshalearning-bengaluru-0-to-3-years-161026012743"
+    },
+    {
+     "title": "Public Speaking Teacher",
+     "company": "Openhouse",
+     "location": "Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.4-3.6 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-public-speaking-teacher-openhouse-bengaluru-0-to-5-years-201026010389"
+    },
+    {
+     "title": "DIY Teacher",
+     "company": "K12 Techno Services",
+     "location": "Bengaluru(Yelahanka New Town)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-diy-teacher-k12-techno-services-bengaluru-0-to-2-years-121026017111"
+    },
+    {
+     "title": "Secondary English Teacher",
+     "company": "K12 Techno Services",
+     "location": "Bengaluru, Kumbalgodu",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-secondary-english-teacher-k12-techno-services-bengaluru-kumbalgodu-0-to-5-years-081026025474"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/teacher-jobs-in-bangalore?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "11 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

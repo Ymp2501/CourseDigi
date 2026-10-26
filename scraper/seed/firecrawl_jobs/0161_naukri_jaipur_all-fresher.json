@@ -1,0 +1,89 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:48:18Z",
+ "city": "jaipur",
+ "role_hint": null,
+ "query": null,
+ "page_url": "https://www.naukri.com/jobs-in-jaipur-9?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/jobs-in-jaipur-9?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Inside Sales Executive",
+     "company": "Hike Education",
+     "location": "Jaipur (C Scheme)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.5-4.25 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-inside-sales-executive-hike-education-jaipur-0-to-5-years-011026023809"
+    },
+    {
+     "title": "Field Sales Manager - Health Insurance",
+     "company": "ICICI Lombard",
+     "location": "Jaipur, Ludhiana, Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.5-4.25 Lacs PA",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-manager-health-insurance-icici-lombard-ludhiana-lucknow-jaipur-0-to-5-years-011026011336"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/jobs-in-jaipur-9?experience=0",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "2 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Page without an age filter: cards labelled '3+ weeks ago' (many first posted months earlier) were left out."
+}

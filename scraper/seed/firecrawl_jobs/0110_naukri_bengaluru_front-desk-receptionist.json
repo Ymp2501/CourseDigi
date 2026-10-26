@@ -1,0 +1,152 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:23:13Z",
+ "city": "bengaluru",
+ "role_hint": "front_desk_receptionist",
+ "query": null,
+ "page_url": "https://www.naukri.com/receptionist-jobs-in-bangalore?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/receptionist-jobs-in-bangalore?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Customer Care Executive Fresher or Experience",
+     "company": "24 7 ai",
+     "location": "Bengaluru",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.5-5.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-fresher-or-experience-24-7-ai-bengaluru-0-to-4-years-190126010236"
+    },
+    {
+     "title": "Front Office Executive",
+     "company": "Novel Office",
+     "location": "Bengaluru(Queens Road)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.75-3.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-executive-novel-office-bengaluru-0-to-2-years-180526027916"
+    },
+    {
+     "title": "Receptionist part time/ full time",
+     "company": "Vinayaka Dent Craft - A Multi Speciality Dental Clinic",
+     "location": "Bengaluru(Nagarbhavi)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.44-1.8 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-part-time-full-time-vinayaka-dent-craft-a-multi-speciality-dental-clinic-bengaluru-0-to-1-years-201026011955"
+    },
+    {
+     "title": "Front Office Associate",
+     "company": "The Hosteller Hospitality",
+     "location": "Madikeri, Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-front-office-associate-the-hosteller-hospitality-bengaluru-0-to-2-years-080926020347"
+    },
+    {
+     "title": "Front Desk Executive And Receptionist",
+     "company": "Play Arena",
+     "location": "Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-2.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-front-desk-executive-and-receptionist-play-arena-bengaluru-0-to-2-years-131026018003"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Carewell Hospital",
+     "location": "Bengaluru(Vidyaranyapura)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.44-1.8 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-carewell-hospital-bengaluru-0-to-2-years-221026030026"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Gutcare Clinics",
+     "location": "Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-gutcare-private-limited-runs-a-clinic-named-gutcare-clinics-bengaluru-0-to-5-years-241026002805"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Leading Client",
+     "location": "Bengaluru",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2-4.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-independent-recruitment-consultant-freelancer-bengaluru-0-to-3-years-161026919025"
+    },
+    {
+     "title": "Front Office Receptionist",
+     "company": "Definer Ventures",
+     "location": "Bengaluru(Palace Road +2)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2.5-4 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-receptionist-definer-ventures-bengaluru-0-to-4-years-130723008709"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/receptionist-jobs-in-bangalore?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "9 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). One card whose employer field was a phone number was left out."
+}

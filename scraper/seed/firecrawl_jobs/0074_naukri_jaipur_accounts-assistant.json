@@ -1,0 +1,152 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:01:26Z",
+ "city": "jaipur",
+ "role_hint": "accounts_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/accountant-jobs-in-jaipur?experience=0&jobAge=15",
+ "request": {
+  "url": "https://www.naukri.com/accountant-jobs-in-jaipur?experience=0&jobAge=15",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Billing & Accounts Executive (Female &Local Candidates Only)",
+     "company": "Webspiders Interweb Pvt Ltd (WIPL)",
+     "location": "Jaipur(Bapu Nagar)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.5-4 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-billing-accounts-executive-female-local-candidates-only-webspiders-interweb-pvt-ltd-wipl-jaipur-0-to-4-years-231026023542"
+    },
+    {
+     "title": "Finance Executive",
+     "company": "Bhala Finance",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-finance-executive-bhala-finance-private-limited-jaipur-0-to-5-years-221026023902"
+    },
+    {
+     "title": "Account Assistant",
+     "company": "M/S Kushal Insupack",
+     "location": "Jaipur(Ajmer Road)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.25-3 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-account-assistant-m-s-kushal-insupack-jaipur-0-to-3-years-211026008624"
+    },
+    {
+     "title": "Branch Accountant",
+     "company": "K12 Techno Services",
+     "location": "Jaipur, Jodhpur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.5-2.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-branch-accountant-k12-techno-services-jaipur-jodhpur-0-to-1-years-191026017995"
+    },
+    {
+     "title": "Account Executive",
+     "company": "SK Finance",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1-3.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-sk-finance-jaipur-0-to-3-years-221026028391"
+    },
+    {
+     "title": "Order To Cash Operations New Associate",
+     "company": "Accenture",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-order-to-cash-operations-new-associate-accenture-solutions-pvt-ltd-jaipur-0-to-1-years-261026917525"
+    },
+    {
+     "title": "Executive - Debt Management Services - Rural",
+     "company": "Bajaj Finance",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-debt-management-services-rural-bajaj-finance-limited-jaipur-0-to-2-years-221026930372"
+    },
+    {
+     "title": "Accounts Executive and Administrator",
+     "company": "Web Spiders",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "0-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-executive-and-administrator-web-spiders-jaipur-0-to-1-years-151026034227"
+    },
+    {
+     "title": "Billing and Accounts Executive",
+     "company": "Web Spiders",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-billing-and-accounts-executive-web-spiders-jaipur-0-to-2-years-231026027439"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/accountant-jobs-in-jaipur?experience=0&jobAge=15",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "9 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

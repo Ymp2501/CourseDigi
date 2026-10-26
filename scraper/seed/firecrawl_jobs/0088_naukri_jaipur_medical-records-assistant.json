@@ -1,0 +1,116 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:11:28Z",
+ "city": "jaipur",
+ "role_hint": "medical_records_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/medical-coding-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/medical-coding-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Typist Intern",
+     "company": "Precision Path Lab",
+     "location": "mansarovar, Jaipur",
+     "experience_text": "0 to 1 years",
+     "salary_text": "5,000/month",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-typist-intern-precision-path-lab-mansarovar-jaipur-0-to-1-years-091026018951"
+    },
+    {
+     "title": "Walk-in || Hiring For Trainee Medical coder | Jaipur",
+     "company": "AGS Health",
+     "location": "Jaipur",
+     "experience_text": "0 to 0 years",
+     "salary_text": "",
+     "posted_text": "26 Oct - 07 Nov",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-trainee-medical-coder-jaipur-ags-health-jaipur-0-to-0-years-260326026827"
+    },
+    {
+     "title": "Medical Billing Executive",
+     "company": "Starworth Global Solutions",
+     "location": "Jaipur",
+     "experience_text": "0 to 3 years",
+     "salary_text": "1-3 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-medical-billing-executive-starworth-global-soluitons-jaipur-0-to-3-years-141026922492"
+    },
+    {
+     "title": "Marketing Executive (Medical Representative)",
+     "company": "Tablets India",
+     "location": "Jaipur",
+     "experience_text": "0 to 2 years",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-marketing-executive-medical-representative-tablets-india-ltd-jaipur-0-to-2-years-261026502586"
+    },
+    {
+     "title": "Medical Sales Executive",
+     "company": "Unityderma Medical Pvt.ltd.",
+     "location": "Jaipur, Bengaluru, Mumbai (All Areas)",
+     "experience_text": "0 to 4 years",
+     "salary_text": "4-5.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-medical-sales-executive-unityderma-medical-pvt-ltd-jaipur-bengaluru-mumbai-all-areas-0-to-4-years-080926021292"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/medical-coding-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "5 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

@@ -1,0 +1,98 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:01:26Z",
+ "city": "jaipur",
+ "role_hint": "back_office_executive",
+ "query": null,
+ "page_url": "https://www.naukri.com/back-office-jobs-in-jaipur?experience=0&jobAge=15",
+ "request": {
+  "url": "https://www.naukri.com/back-office-jobs-in-jaipur?experience=0&jobAge=15",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Chat Support Executive || Fresher / Experienced || Jaipur",
+     "company": "Leading MNC BPO Company",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.5-3.75 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-fresher-experienced-jaipur-red-hibiscus-info-solutions-jaipur-0-to-5-years-250826015344"
+    },
+    {
+     "title": "Technical Support Executive || International Customer Service ||",
+     "company": "Leading MNC BPO Company",
+     "location": "Jaipur",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-3.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-technical-support-executive-international-customer-service-red-hibiscus-info-solutions-jaipur-0-to-4-years-171026015400"
+    },
+    {
+     "title": "Travel Chat Support Executive (International Chat Process )",
+     "company": "Leading MNC BPO Company",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.25-3.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-travel-chat-support-executive-international-chat-process-red-hibiscus-info-solutions-jaipur-0-to-5-years-071026046207"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/back-office-jobs-in-jaipur?experience=0&jobAge=15",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "3 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

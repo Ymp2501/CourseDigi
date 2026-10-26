@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:34:43Z",
+ "city": "chennai",
+ "role_hint": "it_helpdesk",
+ "query": null,
+ "page_url": "https://www.naukri.com/desktop-support-jobs-in-chennai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/desktop-support-jobs-in-chennai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "IT Support Engineer - Freshers",
+     "company": "Independent Recruitment Consultant (freelancer)",
+     "location": "Chennai",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-it-support-engineer-freshers-independent-recruitment-consultant-freelancer-chennai-0-to-0-years-180925038717"
+    },
+    {
+     "title": "IT Support Engineer - Freshers",
+     "company": "Creative Hands HR",
+     "location": "Chennai, Hyderabad, Bengaluru",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2-4.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-it-support-engineer-freshers-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-4-years-231026010592"
+    },
+    {
+     "title": "Desktop Support Engineer Fresher",
+     "company": "Oasis Technology And Consulting Services",
+     "location": "Chennai, Coimbatore, Bengaluru",
+     "experience_text": "0 Yrs",
+     "salary_text": "3.5-8.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-desktop-support-engineer-fresher-oasis-technology-and-consulting-services-chennai-coimbatore-bengaluru-0-to-0-years-131026049013"
+    },
+    {
+     "title": "IT SUPPORT/DESKTOP SUPPORT EXECUTIVE",
+     "company": "FCI CCM",
+     "location": "Chennai",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-it-support-desktop-support-executive-friends-color-images-chennai-0-to-3-years-141026506727"
+    },
+    {
+     "title": "Support Engineer 1",
+     "company": "Teceze Consultancy Services",
+     "location": "Chennai (Mahindra City)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-support-engineer-1-teceze-consultancy-services-chennai-0-to-1-years-261026009702"
+    },
+    {
+     "title": "IT Support Engineer - Freshers",
+     "company": "Independent Recruitment Consultant (freelancer)",
+     "location": "Chennai",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-it-support-engineer-freshers-independent-recruitment-consultant-freelancer-chennai-0-to-0-years-290425031168"
+    },
+    {
+     "title": "Technical Support Engineer Associate",
+     "company": "Hewlett Packard Enterprise",
+     "location": "Chennai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-technical-support-engineer-associate-hewlett-packard-enterprise-chennai-0-to-2-years-231026502999"
+    },
+    {
+     "title": "Desktop Support Engineer - Freshers",
+     "company": "Independent Recruitment Consultant (freelancer)",
+     "location": "Chennai",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-desktop-support-engineer-freshers-independent-recruitment-consultant-freelancer-chennai-0-to-0-years-270126003357"
+    },
+    {
+     "title": "Technical Support Engineer 1 - Freshers",
+     "company": "Independent Recruitment Consultant (freelancer)",
+     "location": "Chennai",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-technical-support-engineer-1-freshers-independent-recruitment-consultant-freelancer-chennai-0-to-0-years-260925032326"
+    },
+    {
+     "title": "Desktop support Engineer",
+     "company": "Genxlead",
+     "location": "Chennai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-desktop-support-engineer-genxlead-retail-chennai-0-to-2-years-091026502660"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/desktop-support-jobs-in-chennai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "10 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

@@ -1,0 +1,179 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:25:24Z",
+ "city": "bengaluru",
+ "role_hint": "accounts_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/accountant-jobs-in-bangalore?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/accountant-jobs-in-bangalore?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Chartered Accountant (Controllership, MIS & Financial Planning)",
+     "company": "SOBHA",
+     "location": "Bengaluru",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chartered-accountant-controllership-mis-financial-planning-sobha-bengaluru-0-to-3-years-160526014240"
+    },
+    {
+     "title": "Accounts Receivable Executive",
+     "company": "Namdhari Seeds",
+     "location": "Bidadi, Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-receivable-executive-namdhari-seeds-bidadi-bengaluru-0-to-2-years-230726017506"
+    },
+    {
+     "title": "Immediately hiring freshers - Accountant role | Contractual -Bangalore",
+     "company": "Protiviti India",
+     "location": "Bengaluru (Devanahalli +4)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.25-2.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-immediately-hiring-freshers-accountant-role-contractual-bangalore-protiviti-india-bengaluru-0-to-2-years-300926036304"
+    },
+    {
+     "title": "Account Executive",
+     "company": "spartan technologies",
+     "location": "Kochi, Vijayawada, Hyderabad, Mysuru, Ahmedabad, Chennai, Coimbatore, Bengaluru, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-5 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-spartan-technologies-kochi-vijayawada-hyderabad-mysuru-ahmedabad-chennai-coimbatore-bengaluru-mumbai-all-areas-0-to-5-years-201026009255"
+    },
+    {
+     "title": "AP / AR- Account Executive / GST / TDS - Bangalore / WFO",
+     "company": "Excelvana",
+     "location": "Bengaluru",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-ap-ar-account-executive-gst-tds-bangalore-wfo-excelvana-bengaluru-0-to-3-years-221026016517"
+    },
+    {
+     "title": "Accounting Executive (College Office)",
+     "company": "Narayana Health (NH)",
+     "location": "Bengaluru(Bommasandra)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-accounting-executive-college-office-narayana-health-nh-bengaluru-0-to-4-years-131026043446"
+    },
+    {
+     "title": "Account Executive",
+     "company": "Orient Exchange And Financial Services",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.5-3 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-orient-exchange-and-financial-services-bengaluru-0-to-1-years-231026030574"
+    },
+    {
+     "title": "Walk-in || Accounts Executive and Accountant",
+     "company": "Yashveer Singh Sisodia & Company",
+     "location": "Bengaluru(Indira Nagar +1)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.25-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-executive-and-accountant-yashveer-singh-sisodia-company-bengaluru-0-to-2-years-121026014108"
+    },
+    {
+     "title": "Executive/Sr. Executive/Assistant Manager- Accounts",
+     "company": "Sevenseas Global Express",
+     "location": "Bengaluru(Garudachar Palya)",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-sr-executive-assistant-manager-accounts-sevenseas-global-express-logistics-pvt-ltd-bengaluru-0-to-6-years-171026010304"
+    },
+    {
+     "title": "Accounts Executive",
+     "company": "Antique Network Solution",
+     "location": "Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.16-3.36 Lacs PA",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-executive-antique-network-solution-bengaluru-0-to-2-years-261026015013"
+    },
+    {
+     "title": "Walk-in || Accountant",
+     "company": "Vignesh Travels",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.25-2.75 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-accountant-vignesh-travels-bengaluru-0-to-1-years-300926036310"
+    },
+    {
+     "title": "Accountant",
+     "company": "Philomena's Hospital",
+     "location": "Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-accountant-st-philomenas-hospital-bengaluru-0-to-2-years-231026501936"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/accountant-jobs-in-bangalore?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "12 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

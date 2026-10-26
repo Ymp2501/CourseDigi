@@ -1,0 +1,134 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:01:26Z",
+ "city": "jaipur",
+ "role_hint": "graphic_designer",
+ "query": null,
+ "page_url": "https://www.naukri.com/graphic-designer-jobs-in-jaipur?experience=0&jobAge=15",
+ "request": {
+  "url": "https://www.naukri.com/graphic-designer-jobs-in-jaipur?experience=0&jobAge=15",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Graphic Design Intern",
+     "company": "Morepen Laboratories",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "15,000/month",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-design-intern-morepen-laboratories-jaipur-0-to-1-years-131026011688"
+    },
+    {
+     "title": "Graphic Design Intern",
+     "company": "Morepen Laboratories",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week",
+     "job_url": "https://www.naukri.com/job-listings-graphic-design-intern-morepen-laboratories-jaipur-0-to-1-years-131026011877"
+    },
+    {
+     "title": "Walk-in || Graphic Designer",
+     "company": "Viom Creations",
+     "location": "Jaipur",
+     "experience_text": "0-5 Years",
+     "salary_text": "4.75-9.5 Lacs PA",
+     "posted_text": "21 Oct - 22 Nov",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-viom-creations-jaipur-0-to-5-years-211026020906"
+    },
+    {
+     "title": "Graphic Design Intern",
+     "company": "Gkmt It",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-design-intern-gkmt-it-jaipur-0-to-1-years-161026504512"
+    },
+    {
+     "title": "Social Media Marketing Intern",
+     "company": "Gkmt It",
+     "location": "Jaipur",
+     "experience_text": "0-3 Years",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-social-media-marketing-intern-gkmt-it-jaipur-0-to-3-years-161026504799"
+    },
+    {
+     "title": "Graphic Design Intern",
+     "company": "Fixl Techno",
+     "location": "Jaipur (Mansarovar)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "72,000-96,000 PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-design-intern-fixl-techno-jaipur-0-to-1-years-221026017632"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Achyutam Technology",
+     "location": "Jaipur (Mansarovar)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "96,000-1.8 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-achyutam-technology-jaipur-0-to-1-years-191026019052"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/graphic-designer-jobs-in-jaipur?experience=0&jobAge=15",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "7 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

@@ -1,0 +1,152 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:37:03Z",
+ "city": "pune",
+ "role_hint": "graphic_designer",
+ "query": null,
+ "page_url": "https://www.naukri.com/graphic-designer-jobs-in-pune?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/graphic-designer-jobs-in-pune?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Graphic Design Intern",
+     "company": "Kishan Milk And Milk Products Hanimnal",
+     "location": "Pune",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "60,000-72,000 PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-design-intern-kishan-milk-and-milk-products-hanimnal-pune-0-to-1-years-241026006306"
+    },
+    {
+     "title": "Design Internship Pune",
+     "company": "Socialchamps Media",
+     "location": "Pune",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-design-internship-pune-socialchamps-media-pvt-ltd-pune-0-to-1-years-261026502073"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "AffinityX",
+     "location": "Pune",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-affinityx-pune-0-to-3-years-161026019105"
+    },
+    {
+     "title": "Graphic Design Intern",
+     "company": "Ent Business World Media",
+     "location": "Pune",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "7,000/month",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-design-intern-ent-business-world-media-pune-0-to-1-years-211026020816"
+    },
+    {
+     "title": "Graphic Design Intern",
+     "company": "Espial Solutions",
+     "location": "Pune, Balewadi",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-design-intern-espial-solutions-llp-pune-balewadi-0-to-1-years-151026920334"
+    },
+    {
+     "title": "Graphic Designer Intern",
+     "company": "Lutopia Magazine",
+     "location": "Pune",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-intern-lutopia-magazine-pune-0-to-3-years-051026501660"
+    },
+    {
+     "title": "Associate Graphic Designer",
+     "company": "Salt Web Technologies",
+     "location": "Pune (Hinjewadi)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-associate-graphic-designer-salt-web-technologies-pune-0-to-2-years-071026044605"
+    },
+    {
+     "title": "Graphic Designer Intern",
+     "company": "Lets Manage India",
+     "location": "Pune",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-intern-lets-manage-india-pvt-ltd-pune-0-to-3-years-051026504006"
+    },
+    {
+     "title": "Graphic and Web Designer Intern",
+     "company": "Technooyster",
+     "location": "Pune",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-and-web-designer-intern-technooyster-pune-0-to-1-years-011026028514"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/graphic-designer-jobs-in-pune?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "9 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). 1 stale card(s) ('3+ weeks ago', Naukri id dated before 2026-09-11) removed."
+}

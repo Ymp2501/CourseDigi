@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:37:03Z",
+ "city": "pune",
+ "role_hint": "hr_recruiter",
+ "query": null,
+ "page_url": "https://www.naukri.com/hr-recruiter-jobs-in-pune?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/hr-recruiter-jobs-in-pune?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Walk-in || HR Recruiter | 12th Pass & Freshers",
+     "company": "Talentcorp Solutions Pvt Ltd",
+     "location": "Pune (Chimbali +28), Nashik, Ahmednagar",
+     "experience_text": "0 to 1 Years",
+     "salary_text": "15,000 to 20,000 per month",
+     "posted_text": "07 Oct - 18 Nov",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-12th-pass-freshers-talentcorp-solutions-pune-nashik-pune-ahmednagar-0-to-1-years-260926006055"
+    },
+    {
+     "title": "HR Recruiter (Pune Urgent Hiring)",
+     "company": "Physio Care",
+     "location": "Pune (Chinchwad), Pimpri-Chinchwad",
+     "experience_text": "0 to 3 Years",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-pune-urgent-hiring-physio-care-pimpri-chinchwad-pune-0-to-3-years-011026028671"
+    },
+    {
+     "title": "Hiring For HR Recruiter",
+     "company": "Velociti HR Services",
+     "location": "Pune (Koregaon Park)",
+     "experience_text": "0 to 4 Years",
+     "salary_text": "1.75-3 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-hr-recruiter-velociti-hr-services-pune-0-to-4-years-140422007737"
+    },
+    {
+     "title": "Fixed Sunday Off - HR Recruiter / BPO Tele caller | Apply Now !!",
+     "company": "Credicus Business Services",
+     "location": "Pune (Ambegaon Bk +9)",
+     "experience_text": "0 to 3 Years",
+     "salary_text": "1.25-3.75 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-fixed-sunday-off-hr-recruiter-bpo-tele-caller-apply-now-credicus-business-services-pune-0-to-3-years-241026004293"
+    },
+    {
+     "title": "Fixed Day Shift - HR Recruiter / Telecaller Executive | Apply Now !!",
+     "company": "Credicus Business Services",
+     "location": "Pune (Ambegaon Bk +5)",
+     "experience_text": "0 to 3 Years",
+     "salary_text": "1.25-3.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-fixed-day-shift-hr-recruiter-telecaller-executive-apply-now-credicus-business-services-pune-0-to-3-years-161026022632"
+    },
+    {
+     "title": "HR Recruiter",
+     "company": "Lenskart",
+     "location": "Pune",
+     "experience_text": "0 to 3 Years",
+     "salary_text": "3.25-4.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-lenskart-pune-0-to-3-years-121026027144"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "Mahasurya Ventures India",
+     "location": "Pune (Moshi)",
+     "experience_text": "0 to 4 Years",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-mahasurya-ventures-india-pune-0-to-4-years-261026009348"
+    },
+    {
+     "title": "Vacancy For HR Recruiter - Telecaller Executive | HSC / Graduate @Pune",
+     "company": "Credicus Business Services",
+     "location": "Pune",
+     "experience_text": "0 to 3 Years",
+     "salary_text": "1.25-3.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-vacancy-for-hr-recruiter-telecaller-executive-hsc-graduate-pune-credicus-business-services-pune-0-to-3-years-131026042288"
+    },
+    {
+     "title": "HR Recruiter",
+     "company": "Credicus Business Service",
+     "location": "Pune (Ambegaon Bk +10)",
+     "experience_text": "0 to 4 Years",
+     "salary_text": "1.25-3.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-credicus-business-services-pune-0-to-4-years-221026012153"
+    },
+    {
+     "title": "HR Recruiter",
+     "company": "Credicus Business Service",
+     "location": "Pune (Ambegaon Bk +10)",
+     "experience_text": "0 to 4 Years",
+     "salary_text": "1.25-3.5 Lacs PA",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-credicus-business-services-pune-0-to-4-years-261026014255"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/hr-recruiter-jobs-in-pune?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "10 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

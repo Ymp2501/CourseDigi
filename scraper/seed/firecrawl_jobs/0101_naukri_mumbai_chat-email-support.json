@@ -1,0 +1,152 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:17:52Z",
+ "city": "mumbai",
+ "role_hint": "chat_email_support",
+ "query": null,
+ "page_url": "https://www.naukri.com/chat-process-jobs-in-mumbai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/chat-process-jobs-in-mumbai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Airtel hiring Customer Care Executive(Voice/Chat Process)",
+     "company": "Ayka Communication",
+     "location": "Mumbai, Navi Mumbai, Pune",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-4.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-airtel-hiring-customer-care-executive-voice-chat-process-ayka-communication-mumbai-navi-mumbai-pune-0-to-2-years-091026027535"
+    },
+    {
+     "title": "Myntra Process hiring Customer Care Executive(Voice/Chat Process)",
+     "company": "Ayka Communication",
+     "location": "Mumbai, Navi Mumbai, Pune",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-6 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-myntra-process-hiring-customer-care-executive-voice-chat-process-ayka-communication-mumbai-navi-mumbai-pune-0-to-5-years-221026032355"
+    },
+    {
+     "title": "Swiggy Process hiring Customer Service Executive(Voice/Chat Process)",
+     "company": "Ayka Communication",
+     "location": "Mumbai, Navi Mumbai, Pune",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-6 Lacs PA",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-swiggy-process-hiring-customer-service-executive-voice-chat-process-ayka-communication-mumbai-navi-mumbai-pune-0-to-5-years-261026025121"
+    },
+    {
+     "title": "Air India hiring Customer Care Executive(Voice/Chat Process)",
+     "company": "Ayka Communication",
+     "location": "Mumbai, Navi Mumbai, Pune",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-6 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-air-india-hiring-customer-care-executive-voice-chat-process-ayka-communication-mumbai-navi-mumbai-pune-0-to-5-years-241026009230"
+    },
+    {
+     "title": "Amazon Process hiring Customer Care Executive (Voice/Chat Process)",
+     "company": "Ayka Communication",
+     "location": "Mumbai, Navi Mumbai, Pune",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-4.5 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-amazon-process-hiring-customer-care-executive-voice-chat-process-ayka-communication-mumbai-navi-mumbai-pune-0-to-2-years-211026018339"
+    },
+    {
+     "title": "Non-Voice Customer Service Process",
+     "company": "Hexaware Technologies",
+     "location": "Navi Mumbai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-non-voice-customer-service-process-hexaware-technologies-navi-mumbai-0-to-1-years-280926017525"
+    },
+    {
+     "title": "Sutherland hiring For International chat process !",
+     "company": "Sutherland",
+     "location": "Navi Mumbai, Thane, Dombivli",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-2.25 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-sutherland-hiring-for-international-chat-process-sutherland-thane-navi-mumbai-dombivli-0-to-5-years-240826031626"
+    },
+    {
+     "title": "Chat Process Executive || Non Voice || International BPO ||",
+     "company": "Leading Client",
+     "location": "Mumbai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-process-executive-non-voice-international-bpo-talent-acquaintance-mumbai-0-to-5-years-051026910669"
+    },
+    {
+     "title": "International Voice Process Executive",
+     "company": "Tech Mahindra",
+     "location": "Mumbai, Mumbai Suburban",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "3-5.5 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-international-voice-process-executive-tech-mahindra-mumbai-mumbai-suburban-0-to-2-years-241026010095"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/chat-process-jobs-in-mumbai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "9 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

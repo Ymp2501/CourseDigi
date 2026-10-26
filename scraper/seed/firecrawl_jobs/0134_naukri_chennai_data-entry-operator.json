@@ -1,0 +1,116 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:32:29Z",
+ "city": "chennai",
+ "role_hint": "data_entry_operator",
+ "query": null,
+ "page_url": "https://www.naukri.com/data-entry-operator-jobs-in-chennai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/data-entry-operator-jobs-in-chennai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Urgent hiring For English Teacher / Tutor - Work from Home | Part Time",
+     "company": "PlanetSpark",
+     "location": "Hybrid - Chennai, Gurugram, Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-5.5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-english-teacher-tutor-work-from-home-part-time-planetspark-chennai-gurugram-bengaluru-0-to-5-years-130125003369"
+    },
+    {
+     "title": "Online Maths Teacher (Work from Home) Part Time",
+     "company": "PlanetSpark",
+     "location": "Hybrid - Chennai, Madurai, Gwalior",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4.5-5.5 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-online-maths-teacher-work-from-home-part-time-planetspark-madurai-gwalior-chennai-0-to-5-years-271025012307"
+    },
+    {
+     "title": "Hiring For Freshers Bcom/BBA/Bsc/BCA-Data from 25 batch @Chennai",
+     "company": "Infosys BPM",
+     "location": "Chennai",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-freshers-bcom-bba-bsc-bca-data-from-25-batch-chennai-infosys-bpm-chennai-0-to-0-years-141026015962"
+    },
+    {
+     "title": "Urgent Vacancy !! Data Entry Executive / Only Male Candidate Required",
+     "company": "EOS Globe",
+     "location": "Chennai(Okkiyam Thuraipakkam)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.5-2.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-urgent-vacancy-data-entry-executive-only-male-candidate-required-credicus-business-services-chennai-0-to-3-years-121026014835"
+    },
+    {
+     "title": "Data Entry Executive",
+     "company": "Essee",
+     "location": "Chennai(Kovilambakkam)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.25-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-executive-essee-chennai-0-to-3-years-061026010862"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/data-entry-operator-jobs-in-chennai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "5 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

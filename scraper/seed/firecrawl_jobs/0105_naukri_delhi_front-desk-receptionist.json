@@ -1,0 +1,116 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:20:33Z",
+ "city": "delhi",
+ "role_hint": "front_desk_receptionist",
+ "query": null,
+ "page_url": "https://www.naukri.com/receptionist-jobs-in-new-delhi?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/receptionist-jobs-in-new-delhi?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Receptionist",
+     "company": "K R Mangalam World School",
+     "location": "New Delhi",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.5-3.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-k-r-mangalam-world-school-new-delhi-0-to-5-years-061026014747"
+    },
+    {
+     "title": "Receptionist/Pharmacist/Tele-caller",
+     "company": "Dr. Sharda Ayurveda",
+     "location": "New Delhi (Malviya Nagar)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "50,000-2.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-pharmacist-tele-caller-dr-sharda-ayurveda-new-delhi-0-to-4-years-141125007969"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Unifaith Biotech",
+     "location": "New Delhi (Mohan Co-operative Industrial Estate)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-2.75 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-unifaith-biotech-new-delhi-0-to-1-years-221026011884"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Rakshak Securitas",
+     "location": "New Delhi",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-rakshak-securitas-private-limited-new-delhi-0-to-3-years-061026503247"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Dial To Travel",
+     "location": "New Delhi",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "50,000-3 Lacs PA",
+     "posted_text": "11 Days Ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-dial-to-travel-new-delhi-0-to-1-years-081026018195"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/receptionist-jobs-in-new-delhi?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "5 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Only cards located in Delhi were copied (Noida/Gurugram/Ghaziabad cards are not a CourseDigi city)."
+}

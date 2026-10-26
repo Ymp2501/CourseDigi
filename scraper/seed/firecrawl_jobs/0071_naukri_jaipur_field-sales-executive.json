@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:01:26Z",
+ "city": "jaipur",
+ "role_hint": "field_sales_executive",
+ "query": null,
+ "page_url": "https://www.naukri.com/field-sales-executive-jobs-in-jaipur?experience=0&jobAge=15",
+ "request": {
+  "url": "https://www.naukri.com/field-sales-executive-jobs-in-jaipur?experience=0&jobAge=15",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Sales Executive | BDE | Freshers Hiring | 6-7 LPA",
+     "company": "PlanetSpark",
+     "location": "Jaipur, Lucknow, Delhi / NCR",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "6.5-7.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-bde-freshers-hiring-6-7-lpa-planetspark-lucknow-jaipur-delhi-ncr-0-to-3-years-130526018454"
+    },
+    {
+     "title": "Inside Sales Executive Urgent Hiring",
+     "company": "PlanetSpark",
+     "location": "Jaipur, Kolkata, Bhopal",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "6.5-7.5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-inside-sales-executive-urgent-hiring-planetspark-kolkata-bhopal-jaipur-0-to-4-years-200525020133"
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "Aadhar Housing Finance",
+     "location": "Jaipur(Agra Road), Mumbai(Thane West), New Delhi(Pushp Vihar), Hyderabad(RK Puram), Pune(Ranjangaon), Lucknow(Jankipuram Extension)",
+     "experience_text": "0 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-executive-aadhar-housing-finance-mumbai-new-delhi-hyderabad-pune-lucknow-jaipur-0-to-0-years-061026019307"
+    },
+    {
+     "title": "Executive/Sr. Executive (Project Sales)",
+     "company": "Ashiana Housing",
+     "location": "Jaipur",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-sr-executive-project-sales-ashiana-housing-limited-jaipur-0-to-4-years-141026506143"
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "IndiaMART",
+     "location": "Jaipur, Meerut, Delhi / NCR",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "4-5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-executive-indiamart-meerut-jaipur-delhi-ncr-0-to-3-years-191026002511"
+    },
+    {
+     "title": "Sales Executive",
+     "company": "IndiaMART",
+     "location": "Jaipur, Nagpur, Vadodara",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "3.75-5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-indiamart-nagpur-jaipur-vadodara-0-to-3-years-131026042265"
+    },
+    {
+     "title": "Sales Executive",
+     "company": "Hike Education",
+     "location": "Jaipur(C Scheme)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.75-4 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-hike-education-jaipur-0-to-5-years-151026023096"
+    },
+    {
+     "title": "Field Sales Executive - Jaipur",
+     "company": "Lenskart",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-executive-jaipur-lenskart-jaipur-0-to-5-years-091026935038"
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "Teamlease Services Ltd",
+     "location": "Jaipur(Pratap Nagar +4)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-2.5 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-officer-teamlease-digital-jaipur-0-to-5-years-211026012310"
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "Rewards Sphere (opc)",
+     "location": "Jaipur(Raja Park)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.8-3.6 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-executive-ensomos-jaipur-0-to-5-years-211026025688"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/field-sales-executive-jobs-in-jaipur?experience=0&jobAge=15",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "10 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

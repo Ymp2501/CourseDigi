@@ -1,0 +1,107 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:20:33Z",
+ "city": "delhi",
+ "role_hint": "hr_recruiter",
+ "query": null,
+ "page_url": "https://www.naukri.com/hr-recruiter-jobs-in-new-delhi?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/hr-recruiter-jobs-in-new-delhi?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "HR Recruiter l Fixed Day Shift + Unlimited Incentives | Tilak Nagar",
+     "company": "Epic Consultancy",
+     "location": "New Delhi (Tilak Nagar)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.75-3 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-l-fixed-day-shift-unlimited-incentives-tilak-nagar-epic-consultancy-new-delhi-0-to-3-years-170525017828"
+    },
+    {
+     "title": "Immediate Hiring For HR Recruiter | Day Shift | Dwarka Mor, Delhi",
+     "company": "Pursuit Advisor Com",
+     "location": "New Delhi (Dwarka Mor)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.5-2 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-immediate-hiring-for-hr-recruiter-day-shift-dwarka-mor-delhi-pursuit-advisor-com-new-delhi-0-to-1-years-241026007413"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "Janta Clinic",
+     "location": "New Delhi (Badarpur)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-5 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-janta-clinic-new-delhi-0-to-5-years-241026006269"
+    },
+    {
+     "title": "Walk-in || Galaxy Consultants IS Hiring For HR Recruiters - 12K To 25K Inhand",
+     "company": "Galaxy Consultants",
+     "location": "New Delhi (Dwarka Mor)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.5-3 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-galaxy-consultants-is-hiring-for-hr-12k-to-25k-inhand-galaxy-consultants-new-delhi-0-to-3-years-231026000133"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/hr-recruiter-jobs-in-new-delhi?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "4 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

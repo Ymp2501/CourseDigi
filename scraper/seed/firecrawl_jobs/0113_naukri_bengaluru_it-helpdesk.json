@@ -1,0 +1,152 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:23:13Z",
+ "city": "bengaluru",
+ "role_hint": "it_helpdesk",
+ "query": null,
+ "page_url": "https://www.naukri.com/desktop-support-jobs-in-bangalore?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/desktop-support-jobs-in-bangalore?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "IT Support Executive",
+     "company": "Novel Office",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.75-3.75 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-it-support-executive-novel-office-bengaluru-0-to-1-years-170826028201"
+    },
+    {
+     "title": "Desktop Support Engineer",
+     "company": "Hinduja Global Solutions (HGS)",
+     "location": "Hyderabad, Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3-6 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-desktop-support-engineer-hinduja-global-solutions-hgs-hyderabad-bengaluru-0-to-1-years-141026017634"
+    },
+    {
+     "title": "IT End User Support Specialist - Bengaluru",
+     "company": "Epiroc Mining India",
+     "location": "Bengaluru",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-it-end-user-support-specialist-bengaluru-epiroc-mining-india-bengaluru-0-to-3-years-091026028011"
+    },
+    {
+     "title": "Trainee IT support Engineer",
+     "company": "Utthunga Technologies",
+     "location": "Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-trainee-it-support-engineer-utthunga-technologies-pvt-ltd-bengaluru-0-to-5-years-261026503040"
+    },
+    {
+     "title": "Service Desk Engineer",
+     "company": "Axiom Technologies",
+     "location": "Bengaluru",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-service-desk-engineer-axiom-technologies-bengaluru-0-to-4-years-221026502758"
+    },
+    {
+     "title": "IT Support Engineer - Freshers",
+     "company": "Creative Hands HR",
+     "location": "Hyderabad, Chennai, Bengaluru",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2-4.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-it-support-engineer-freshers-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-4-years-231026010592"
+    },
+    {
+     "title": "Hiring Fresher Desktop Support Engineer",
+     "company": "Nextgen HR Consultant",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.5-3.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-hiring-fresher-desktop-support-engineer-nextgen-hr-consultant-anantapur-guntur-hyderabad-chennai-bengaluru-0-to-1-years-081026025285"
+    },
+    {
+     "title": "Technical Support Engineer",
+     "company": "Hewlett Packard Enterprise",
+     "location": "Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-technical-support-engineer-associate-hewlett-packard-enterprise-bengaluru-0-to-2-years-231026502798"
+    },
+    {
+     "title": "Hiring Fresher Desktop Support Engineer",
+     "company": "Nextgen HR Consultant",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.5-3.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-hiring-fresher-desktop-support-engineer-nextgen-hr-consultant-ballari-bidar-hyderabad-mysuru-chennai-bengaluru-0-to-1-years-221026012732"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/desktop-support-jobs-in-bangalore?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "9 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

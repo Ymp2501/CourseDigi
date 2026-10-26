@@ -1,0 +1,143 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:03:34Z",
+ "city": "jaipur",
+ "role_hint": null,
+ "query": null,
+ "page_url": "https://www.naukri.com/jobs-in-jaipur-2?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/jobs-in-jaipur-2?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Customer Support Executive",
+     "company": "Startek (Aegis Customer Support Services Pvt. Ltd.)",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-startek-aegis-customer-support-services-pvt-ltd-jaipur-0-to-1-years-231026032701"
+    },
+    {
+     "title": "Chat Support Executive | Travel Process | Jaipur",
+     "company": "Leading MNC BPO Company",
+     "location": "Jaipur(Pratap Nagar)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.5-3.25 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-travel-process-jaipur-red-hibiscus-info-solutions-jaipur-0-to-3-years-080826012380"
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "Hike Education",
+     "location": "Jaipur(C Scheme)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-3.5 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-hike-education-jaipur-0-to-2-years-201026010399"
+    },
+    {
+     "title": "Quality Assurance Apprentice",
+     "company": "Myntra",
+     "location": "Jaipur, Delhi / NCR",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.25-2 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-quality-assurance-apprentice-teamlease-digital-jaipur-delhi-ncr-0-to-1-years-221026025755"
+    },
+    {
+     "title": "Housekeeping Associate",
+     "company": "Marriott",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-housekeeping-associate-marriott-jaipur-0-to-2-years-221026501081"
+    },
+    {
+     "title": "Order To Cash Operations New Associate",
+     "company": "Accenture",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-order-to-cash-operations-new-associate-accenture-solutions-pvt-ltd-jaipur-0-to-1-years-191026914605"
+    },
+    {
+     "title": "Customer Service Assistant",
+     "company": "MARKS & SPENCER (M&S)",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-service-assistant-marks-and-spencer-reliance-india-private-limited-jaipur-0-to-5-years-231026504751"
+    },
+    {
+     "title": "Relationship Associate - Bancassurance",
+     "company": "Axis Max Life Insurance",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-associate-bancassurance-axis-max-life-insurance-limited-kota-jaipur-bikaner-jodhpur-0-to-3-years-221026505491"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/jobs-in-jaipur-2?experience=0",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "8 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

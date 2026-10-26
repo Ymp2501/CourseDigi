@@ -1,0 +1,98 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T15:52:25Z",
+ "city": "jaipur",
+ "role_hint": "hotel_front_office",
+ "query": null,
+ "page_url": "https://www.naukri.com/hotel-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/hotel-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Sales Manager - Two Wheeler Loans",
+     "company": "Tata Capital",
+     "location": "Jaipur",
+     "experience_text": "0-9 Yrs",
+     "salary_text": "",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-manager-two-wheeler-loans-tata-capital-ltd-jaipur-0-to-9-years-261026500716"
+    },
+    {
+     "title": "Relationship Manager Royale",
+     "company": "AU Small Finance Bank",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-manager-royale-au-financiers-india-limited-jaipur-0-to-5-years-081026509192"
+    },
+    {
+     "title": "Associate Agency Development Manager || Jaipur Malviya Nagar",
+     "company": "Axis Max Life Insurance",
+     "location": "Jaipur",
+     "experience_text": "0 Yrs",
+     "salary_text": "3.25-4.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-associate-agency-development-manager-jaipur-malviya-nagar-axis-max-life-insurance-jaipur-0-to-0-years-121026003272"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/hotel-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "3 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Mostly bank/insurance sales ads; only rows that may fit a CourseDigi role were copied."
+}

@@ -1,0 +1,116 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:09:28Z",
+ "city": "delhi",
+ "role_hint": "accounts_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/accountant-jobs-in-delhi-ncr?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/accountant-jobs-in-delhi-ncr?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Walk-in || Accountant",
+     "company": "Hans Industrial",
+     "location": "New Delhi (Dera Mandi)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.5-3.25 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-accountant-hans-industrial-new-delhi-0-to-3-years-250926018057"
+    },
+    {
+     "title": "Accountant cum Admin Executive",
+     "company": "CAPONGA BPO Pvt. Ltd.",
+     "location": "Noida (Sector 62)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.75-2.75 Lacs PA",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-accountant-admin-executive-caponga-bpo-noida-0-to-2-years-261026013308"
+    },
+    {
+     "title": "Accountant",
+     "company": "CRA & Associates",
+     "location": "Noida (Sector 135)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-6 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-accountant-cra-associates-noida-0-to-5-years-161026022469"
+    },
+    {
+     "title": "Vacancy For Accountant",
+     "company": "Synmac Consultants Pvt. Ltd.",
+     "location": "Delhi / NCR, Chennai, Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "70,000-2.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-vacancy-for-accountant-synmac-consultants-pvt-ltd-chennai-bengaluru-delhi-ncr-0-to-5-years-141026040513"
+    },
+    {
+     "title": "Pro Accountant",
+     "company": "Synmac Consultants Pvt. Ltd.",
+     "location": "Delhi / NCR, Chennai, Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "90,000-3 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-pro-accountant-synmac-consultants-pvt-ltd-chennai-bengaluru-delhi-ncr-0-to-5-years-211026025853"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/accountant-jobs-in-delhi-ncr?experience=0",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "5 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). 3 stale card(s) ('3+ weeks ago', Naukri id dated before 2026-09-11) removed."
+}

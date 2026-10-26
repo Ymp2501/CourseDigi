@@ -1,0 +1,206 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:27:30Z",
+ "city": "hyderabad",
+ "role_hint": "graphic_designer",
+ "query": null,
+ "page_url": "https://www.naukri.com/graphic-designer-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/graphic-designer-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Multimedia Design Intern",
+     "company": "The Script Craft",
+     "location": "Hyderabad",
+     "experience_text": "0-1 Years",
+     "salary_text": "10,000/month",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-multimedia-design-intern-the-script-craft-hyderabad-0-to-1-years-161026021219"
+    },
+    {
+     "title": "Graphic Designer Intern",
+     "company": "The Script Craft",
+     "location": "Hyderabad (Madhapur)",
+     "experience_text": "0-1 Years",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-intern-the-script-craft-hyderabad-0-to-1-years-290826010213"
+    },
+    {
+     "title": "Junior Graphic Designer",
+     "company": "Educase",
+     "location": "Hyderabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.75-2.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-junior-graphic-designer-educase-hyderabad-0-to-1-years-151026012683"
+    },
+    {
+     "title": "Graphic Designer (COREL DRAW Must)",
+     "company": "School Lab",
+     "location": "Hyderabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-corel-draw-must-viswam-edutechschool-labs-hyderabad-0-to-1-years-071026502424"
+    },
+    {
+     "title": "Walk-in || Graphic Designer - Hiring For Himayathnagar (Hyderabad) Location",
+     "company": "Inlife Pharma",
+     "location": "Hyderabad, Himayathnagar",
+     "experience_text": "0-1 Years",
+     "salary_text": "2-2.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-hiring-for-himayathnagar-hyderabad-location-inlife-pharma-hyderabad-himayathnagar-0-to-1-years-121026004348"
+    },
+    {
+     "title": "Junior Graphic Designer",
+     "company": "Brace Infotech Private Limited",
+     "location": "Hyderabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-junior-graphic-designer-brace-infotech-hyderabad-0-to-2-years-151026015868"
+    },
+    {
+     "title": "Video Editor",
+     "company": "Wintech Services",
+     "location": "Hyderabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-video-editor-wintech-services-hyderabad-0-to-1-years-221026010710"
+    },
+    {
+     "title": "AI Video Editor",
+     "company": "7seas Entertainment",
+     "location": "Hyderabad",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-ai-video-editor-7seasent-hyderabad-0-to-3-years-280926503472"
+    },
+    {
+     "title": "Hiring For Graphic designer/ Sr. Graphic designer",
+     "company": "Midas Touch Creations",
+     "location": "Hyderabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "50,000-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-graphic-designer-sr-graphic-designer-midas-touch-creations-hyderabad-0-to-5-years-300926005510"
+    },
+    {
+     "title": "Graphic Designer Trainee",
+     "company": "The Go To Guy",
+     "location": "Hyderabad",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-trainee-the-go-to-guy-hyderabad-0-to-3-years-071026502761"
+    },
+    {
+     "title": "Video Editor & Graphic Designer (Real Estate | Adobe Suite)",
+     "company": "River Trail Commerce",
+     "location": "Hyderabad",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-4.2 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-video-editor-graphic-designer-real-estate-adobe-suite-river-trail-commerce-hyderabad-0-to-4-years-231026030298"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Growbit",
+     "location": "Hyderabad (Karkhana)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-2.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-growbit-hyderabad-0-to-2-years-081026025358"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Siapublishers",
+     "location": "Hyderabad (Gachibowli)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-siapublishers-hyderabad-0-to-1-years-300926020912"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Suganda",
+     "location": "Hyderabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.4-3 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-suganda-hyderabad-0-to-1-years-261026008701"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Bharat Biotech International",
+     "location": "Hyderabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-bharat-biotech-international-hyderabad-0-to-5-years-141026011427"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/graphic-designer-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "15 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

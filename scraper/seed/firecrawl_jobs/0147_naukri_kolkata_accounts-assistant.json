@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:39:25Z",
+ "city": "kolkata",
+ "role_hint": "accounts_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/accountant-jobs-in-kolkata?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/accountant-jobs-in-kolkata?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Staff Accountant",
+     "company": "Synergy Accounting Services",
+     "location": "Kolkata(Dalhousie)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-staff-accountant-synergy-accounting-services-kolkata-0-to-2-years-021026012359"
+    },
+    {
+     "title": "Accounts Officer",
+     "company": "Epic Agro Products",
+     "location": "Kolkata",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-officer-epic-agro-products-kolkata-0-to-2-years-290926022658"
+    },
+    {
+     "title": "Account Executive",
+     "company": "Jblb Global Consultancy",
+     "location": "Kolkata(Sector 3 Salt Lake)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.5-3.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-jblb-global-consultancy-kolkata-0-to-3-years-221026029823"
+    },
+    {
+     "title": "Associate - Accounts Payable - Kolkata",
+     "company": "Genpact",
+     "location": "Kolkata, Durgapur, Howrah",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-associate-accounts-payable-kolkata-genpact-kolkata-durgapur-howrah-0-to-2-years-280926030041"
+    },
+    {
+     "title": "Account Executive",
+     "company": "Vogue By Ritu",
+     "location": "Kolkata(Bidhannagar)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.25-2.5 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-vogue-by-ritu-kolkata-0-to-3-years-280926009658"
+    },
+    {
+     "title": "Accounts Executive",
+     "company": "Genius Consultants",
+     "location": "Kolkata",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "50,000-1 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-executive-genius-consultants-kolkata-0-to-1-years-221026016757"
+    },
+    {
+     "title": "Accounts Executive",
+     "company": "Growth Heist",
+     "location": "Kolkata",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-executive-growth-heist-kolkata-0-to-2-years-280926504113"
+    },
+    {
+     "title": "Account Support Executive",
+     "company": "Ezeeshipping Solutions",
+     "location": "Kolkata, Chennai",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2-3.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-account-support-executive-ezeeshipping-solutions-private-limited-kolkata-chennai-0-to-3-years-071026010090"
+    },
+    {
+     "title": "Senior Executive - Debt Management Services - UNPL",
+     "company": "Bajaj Finance",
+     "location": "Kolkata",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-senior-executive-debt-management-services-unpl-bajaj-finance-limited-kolkata-0-to-2-years-161026917997"
+    },
+    {
+     "title": "Accountant",
+     "company": "Recex",
+     "location": "Kolkata",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-accountant-recex-kolkata-0-to-5-years-141026022563"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/accountant-jobs-in-kolkata?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "10 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Chartered-accountant, analyst and manager roles were left out."
+}

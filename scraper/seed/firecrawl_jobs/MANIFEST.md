@@ -159,3 +159,25 @@ Roles with zero matched postings: hardware_technician, automation_tester, manual
 | 0064_apna_jaipur_waiter.json | firecrawl_scrape | apna | jaipur | fnb_steward | 0 | insufficient_credits | - | Firecrawl returned 'Insufficient credits' (402-equivalent); request not executed; ALL scraping stopped per rule |
 | 0065_apna_jaipur_cashier.json | firecrawl_scrape | apna | jaipur | cashier_billing | 0 | insufficient_credits | - | Firecrawl returned 'Insufficient credits' (402-equivalent); request not executed; ALL scraping stopped per rule |
 | 0066_apna_jaipur_ward-boy.json | firecrawl_scrape | apna | jaipur | general_duty_assistant | 0 | insufficient_credits | - | Firecrawl returned 'Insufficient credits' (402-equivalent); request not executed; ALL scraping stopped per rule |
+
+## 2026-10-26 top-city collection (files 0067-0188)
+
+Collected through the Firecrawl connector of a Claude Code session (no Apify token on the machine) to add listings for
+the ten main cities, Jaipur first: Jaipur, Mumbai, Bengaluru, Hyderabad, Chennai, Pune, Delhi, Kolkata, Ahmedabad, Lucknow.
+
+- **122 files, 1,060 cards, about 680 Firecrawl credits** (`creditsUsed` in each file; a few failed or unsaved calls not counted).
+  Files per city: Jaipur 40, Mumbai 17, Bengaluru 14, Hyderabad 11, Chennai 11, Pune 8, Delhi 6, Kolkata 5, Ahmedabad 5, Lucknow 5.
+- **Source: Naukri search pages** (`<keyword>-jobs-in-<city>?experience=0&jobAge=30`, a few `jobAge=15` or `experience=1`, and
+  paginated `jobs-in-<city>-N` pages), plus one Shine page (0067). Every card links to one Naukri job page (`/job-listings-...`).
+  Blocked or failing today: Indeed, Apna (proxy errors; a non-basic proxy was not used), WorkIndia, SimplyHired, PlacementIndia;
+  Shine returned empty pages for Delhi.
+- Same JSON prompt as above with a smaller schema (title, company, location, experience_text, salary_text, posted_text,
+  job_url). Files 0067-0083 used `redactPII: true` (it mangled some job ids, those cards were dropped); later files used
+  `redactPII: false` (5 instead of 9 credits) and rely on the importer's phone/e-mail scrub.
+- **Copied by hand, filtered:** cards located only in a non-CourseDigi city (Noida, Gurugram...), "Remote"-only cards,
+  employers that were a private person's name or a phone number, and chartered-accountant/senior roles were left out (each
+  file's `checks` says so). On pages without an age filter, "3+ weeks ago" cards whose Naukri id is dated before
+  2026-09-11 were removed (they were months-old reposts).
+- Result after `import-firecrawl-seed -> parse -> dedupe -> tag -> export`: 877 new rows in `exports/job_listings.csv`
+  (852 in the ten cities; 776 collected today, 101 older postings that gained a role from the new `roles.yaml` keywords); 213 older
+  rows left the file (July dates outside the 90-day window, or pushed out of a full 25-per-(city, role) group).

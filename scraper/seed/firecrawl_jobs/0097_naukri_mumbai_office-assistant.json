@@ -1,0 +1,152 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:15:41Z",
+ "city": "mumbai",
+ "role_hint": "office_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/office-assistant-jobs-in-mumbai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/office-assistant-jobs-in-mumbai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Back Office Process Associate",
+     "company": "Quess Corp",
+     "location": "Navi Mumbai",
+     "experience_text": "0 Yrs",
+     "salary_text": "1-2.5 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-process-associate-quess-it-solutions-navi-mumbai-0-to-0-years-020926013528"
+    },
+    {
+     "title": "Customer Service Executive",
+     "company": "Quess IT Solutions",
+     "location": "Mumbai, Navi Mumbai",
+     "experience_text": "0 Yrs",
+     "salary_text": "50,000-2.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-service-executive-quess-it-solutions-mumbai-navi-mumbai-0-to-0-years-070926002019"
+    },
+    {
+     "title": "Fresher Graduate - Back Office Executive",
+     "company": "Hexaware Technologies",
+     "location": "Navi Mumbai",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-fresher-graduate-back-office-executive-hexaware-technologies-navi-mumbai-0-to-0-years-201026011128"
+    },
+    {
+     "title": "Back Office Executive",
+     "company": "Indus Corporation",
+     "location": "Mumbai(Andheri), Goregaon, Virar",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.75-3 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-indus-corporation-mumbai-goregaon-virar-0-to-3-years-221026031625"
+    },
+    {
+     "title": "Walk-in || Sutherland is Hiring For back office and Chat process",
+     "company": "Sutherland",
+     "location": "Mumbai, Thane, Navi Mumbai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.25-4 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-sutherland-is-hiring-for-back-office-and-chat-process-sutherland-mumbai-thane-navi-mumbai-0-to-5-years-221026022357"
+    },
+    {
+     "title": "Office admin and office assistant",
+     "company": "Synergex",
+     "location": "Mumbai(Badlapur)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3.24-4.2 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-office-admin-and-office-assistant-synergex-mumbai-0-to-1-years-261026002845"
+    },
+    {
+     "title": "Back Office Operations Executive",
+     "company": "Trigent Software Pvt Ltd",
+     "location": "Mumbai (All Areas)",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-operations-executive-trigent-software-mumbai-all-areas-0-to-0-years-211026019644"
+    },
+    {
+     "title": "Office Assistant",
+     "company": "Tech Mahindra Business Services (TECHMBS)",
+     "location": "Mumbai(Malad)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.5-2.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-fidelis-corporate-solutions-mumbai-0-to-1-years-131026015567"
+    },
+    {
+     "title": "Office Assistant",
+     "company": "Bhoir Dredging Company",
+     "location": "Mumbai(Dadar West)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.44-1.8 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-bhoir-dredging-company-mumbai-0-to-2-years-211026012946"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/office-assistant-jobs-in-mumbai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "9 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

@@ -1,0 +1,179 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:43:53Z",
+ "city": "ahmedabad",
+ "role_hint": "graphic_designer",
+ "query": null,
+ "page_url": "https://www.naukri.com/graphic-designer-jobs-in-ahmedabad?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/graphic-designer-jobs-in-ahmedabad?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Graphic Designer (Intern / Junior)",
+     "company": "Creatpix Infotech",
+     "location": "Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-intern-junior-creatpix-infotech-ahmedabad-0-to-5-years-091026504089"
+    },
+    {
+     "title": "Social Media Specialist",
+     "company": "Dmtechstudio",
+     "location": "Ahmedabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-social-media-specialist-dmtechstudio-ahmedabad-0-to-2-years-151026025885"
+    },
+    {
+     "title": "Marketing Executive- Digital, Design & Video- Manufacturing- Ahmedabad",
+     "company": "Leading Manufacturing Company",
+     "location": "Ahmedabad, Dholka, Bavla",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.5-3.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-marketing-executive-digital-design-video-manufacturing-ahmedabad-prime-placement-hr-solution-private-limited-dholka-bavla-ahmedabad-0-to-5-years-091026020451"
+    },
+    {
+     "title": "Video Editor Executive",
+     "company": "Searchonic",
+     "location": "Ahmedabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-video-editor-executive-searchonic-ahmedabad-0-to-2-years-280926501401"
+    },
+    {
+     "title": "Video Editor + Graphic Designer + Social Media",
+     "company": "EXCELPTP",
+     "location": "Ahmedabad(Navrangpura)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-6 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-video-editor-graphic-designer-social-media-excelptp-ahmedabad-0-to-5-years-290926031313"
+    },
+    {
+     "title": "Graphic And Video Editor",
+     "company": "Neutec Engineering Solutions",
+     "location": "Ahmedabad(Sola)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-and-video-editor-neutec-engineering-solutions-ahmedabad-0-to-3-years-161026014354"
+    },
+    {
+     "title": "Graphic Designer-Intern",
+     "company": "Karbh It Solutions",
+     "location": "Ahmedabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-intern-karbh-it-solutions-llp-ahmedabad-0-to-1-years-161026504671"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "AIMDek Technologies",
+     "location": "Ahmedabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-aimdek-technologies-ahmedabad-0-to-2-years-191026019878"
+    },
+    {
+     "title": "Graphic Designing Executive",
+     "company": "Searchonic",
+     "location": "Ahmedabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designing-executive-searchonic-ahmedabad-0-to-2-years-280926501402"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "O2h Discovery",
+     "location": "Ahmedabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-o2h-discovery-ahmedabad-0-to-2-years-070926002902"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Markcom Solutions Pvt. Ltd.",
+     "location": "Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "50,000-80,000 PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-markcom-solutions-pvt-ltd-ahmedabad-0-to-5-years-111026004391"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Tranquil Business",
+     "location": "Ahmedabad(Ashram Road)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-tranquil-business-ahmedabad-0-to-2-years-021026012610"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/graphic-designer-jobs-in-ahmedabad?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "12 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

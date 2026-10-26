@@ -1,0 +1,107 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:52:31Z",
+ "city": "pune",
+ "role_hint": "junior_data_analyst",
+ "query": null,
+ "page_url": "https://www.naukri.com/data-analyst-jobs-in-pune?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/data-analyst-jobs-in-pune?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Data Analyst (Fresher) People with Gap Year Can also apply",
+     "company": "Delta 360 Services",
+     "location": "Pune, Noida, Delhi / NCR",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.5-4 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-fresher-people-with-gap-year-can-also-apply-delta-360-services-noida-pune-delhi-ncr-0-to-1-years-141026023530"
+    },
+    {
+     "title": "Data Analyst Fresher , Data Analytics",
+     "company": "Nova Technologies",
+     "location": "Pune, Kolkata, Chennai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "4.5-6.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-fresher-data-analytics-nova-technologies-kolkata-pune-chennai-0-to-1-years-191026019525"
+    },
+    {
+     "title": "Data Analyst",
+     "company": "Golden Management Services",
+     "location": "Hybrid - Pune, Hyderabad, Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "3.25-7.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-golden-management-services-hyderabad-pune-bengaluru-0-to-2-years-151026022446"
+    },
+    {
+     "title": "Analyst - Executive Assistant",
+     "company": "Gallagher",
+     "location": "Pune",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-analyst-executive-assistant-gallagher-pune-0-to-2-years-280926020943"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/data-analyst-jobs-in-pune?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "4 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Only cards that fit a CourseDigi role were copied."
+}

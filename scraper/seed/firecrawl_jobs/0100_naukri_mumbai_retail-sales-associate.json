@@ -1,0 +1,215 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:17:52Z",
+ "city": "mumbai",
+ "role_hint": "retail_sales_associate",
+ "query": null,
+ "page_url": "https://www.naukri.com/retail-sales-jobs-in-mumbai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/retail-sales-jobs-in-mumbai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Retail Sales Associate - Mumbai / Navi Mumbai / Thane",
+     "company": "Lenskart",
+     "location": "Navi Mumbai",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-mumbai-navi-mumbai-thane-lenskart-navi-mumbai-0-to-4-years-091026931103"
+    },
+    {
+     "title": "Retail Sales Associate - Mumbai / Navi Mumbai / Thane",
+     "company": "Lenskart",
+     "location": "Mumbai (All Areas)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-mumbai-navi-mumbai-thane-lenskart-mumbai-all-areas-0-to-4-years-091026931100"
+    },
+    {
+     "title": "Retail Sales Associate",
+     "company": "Lenskart",
+     "location": "Mumbai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-lenskart-solutions-private-limited-mumbai-0-to-5-years-091026933861"
+    },
+    {
+     "title": "Retail Sales Associate",
+     "company": "Lenskart",
+     "location": "Mumbai Suburban",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-lenskart-solutions-private-limited-mumbai-suburban-0-to-5-years-091026934636"
+    },
+    {
+     "title": "Retail Sales Executive",
+     "company": "Lenskart",
+     "location": "Mumbai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-lenskart-solutions-private-limited-mumbai-0-to-5-years-091026933802"
+    },
+    {
+     "title": "Sales Executive",
+     "company": "Forever Desi",
+     "location": "Mumbai (Thane West)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-forever-desi-mumbai-0-to-4-years-221026000346"
+    },
+    {
+     "title": "Luxury Jewellery Showroom- Retails sales & Manager",
+     "company": "Leading Client",
+     "location": "Navi Mumbai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-luxury-jewellery-showroom-retails-sales-manager-daydream-private-limited-navi-mumbai-0-to-5-years-300926929412"
+    },
+    {
+     "title": "Job Opening For Brand Staff (Retail Sales Executive)",
+     "company": "Aspect Global Ventures",
+     "location": "Mumbai Suburban, Thane, Navi Mumbai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-2.25 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-opening-for-brand-staff-retail-sales-executive-aspect-global-ventures-mumbai-suburban-thane-navi-mumbai-0-to-5-years-110826028714"
+    },
+    {
+     "title": "Hiring Luxury Retail Sales : Fashion Consultant : Apparel & Lifestyle",
+     "company": "Reliance Brands (RBL)",
+     "location": "Mumbai (All Areas), Hyderabad, Delhi / NCR",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "5-10 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-luxury-retail-sales-fashion-consultant-apparel-lifestyle-gr-recruitments-hyderabad-delhi-ncr-mumbai-all-areas-0-to-5-years-080426028582"
+    },
+    {
+     "title": "Retail Sales executive",
+     "company": "Berger Paints",
+     "location": "Mumbai",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-berger-paints-india-ltd-british-paints-div-mumbai-0-to-6-years-071026502193"
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "AnandRathi",
+     "location": "Mumbai (Lower Parel)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3-3.5 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-executive-anandrathi-mumbai-0-to-1-years-040926023449"
+    },
+    {
+     "title": "Fashion Consultant / Retail Sales / Luxury Retail",
+     "company": "Reliance Brands (RBL)",
+     "location": "Mumbai (All Areas), Delhi / NCR",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-9 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-fashion-consultant-retail-sales-luxury-retail-gr-recruitments-delhi-ncr-mumbai-all-areas-0-to-5-years-090426032533"
+    },
+    {
+     "title": "Sales Executive",
+     "company": "Bepure Tech Pvt Ltd",
+     "location": "Hybrid - Mumbai(Goregaon East)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.5-3.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-bepure-tech-pvt-ltd-mumbai-0-to-3-years-221026027416"
+    },
+    {
+     "title": "Retail Sales Advisor",
+     "company": "Sales Partners",
+     "location": "Mumbai(Andheri West +4), Bengaluru, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.25-4.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-advisor-sales-partners-mumbai-bengaluru-mumbai-all-areas-0-to-5-years-280725002082"
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "NoBroker",
+     "location": "Mumbai(Andheri)",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "1-3.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-executive-nobroker-mumbai-0-to-6-years-100926034115"
+    },
+    {
+     "title": "Retail Sales Executive",
+     "company": "Accutrans Business Support Services",
+     "location": "Navi Mumbai, Bengaluru, Mumbai (All Areas)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-accutrans-business-support-services-navi-mumbai-bengaluru-mumbai-all-areas-0-to-2-years-051026039837"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/retail-sales-jobs-in-mumbai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "16 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

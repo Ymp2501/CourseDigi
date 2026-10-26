@@ -1,0 +1,116 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T15:52:25Z",
+ "city": "jaipur",
+ "role_hint": "it_helpdesk",
+ "query": null,
+ "page_url": "https://www.naukri.com/it-support-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/it-support-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Hiring Fresher Desktop Support Engineer",
+     "company": "Nextgen HR Consultant",
+     "location": "Jaipur, Ludhiana, Gandhidham, Pune, Gangtok, Ahmedabad, Gurugram",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.5-3.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-fresher-desktop-support-engineer-nextgen-hr-consultant-ludhiana-gandhidham-pune-gangtok-ahmedabad-gurugram-jaipur-0-to-1-years-141026016773"
+    },
+    {
+     "title": "Admissions & Application Support Executive",
+     "company": "Happinesscue",
+     "location": "Jaipur",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-admissions-application-support-executive-happinesscue-jaipur-0-to-4-years-091026924132"
+    },
+    {
+     "title": "Fresher Exp | Voice | Non Voice Jobs in Call Center",
+     "company": "Best Placement Services",
+     "location": "Jaipur, Gurugram, Mumbai (All Areas)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.25-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-fresher-exp-voice-non-voice-jobs-in-call-center-best-placement-services-gurugram-jaipur-mumbai-all-areas-0-to-2-years-171224914605"
+    },
+    {
+     "title": "Technical Support Executive Location Jaipur Salary up To 5.00 LPA",
+     "company": "Virtue Placement",
+     "location": "Jaipur, Ajmer, Alwar",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3.5-4 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-technical-support-executive-location-jaipur-salary-up-to-5-00-lpa-virtue-placement-ajmer-jaipur-alwar-0-to-1-years-270926002194"
+    },
+    {
+     "title": "Fresher BPO || Tele Caller || Call Centre || Customer Service",
+     "company": "Best Placement Services",
+     "location": "Jaipur, Gurugram, Mumbai (All Areas)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.25-4 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-fresher-bpo-tele-caller-call-centre-customer-service-best-placement-services-gurugram-jaipur-mumbai-all-areas-0-to-2-years-171224017268"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/it-support-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "5 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

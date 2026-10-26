@@ -1,0 +1,59 @@
+CourseDigi - job listings update (26 Oct 2026)
+=============================================
+
+GOAL
+- About 2000 more job listings for the top 10 cities, Jaipur first.
+  Cities: Jaipur, Mumbai, Bengaluru, Hyderabad, Chennai, Pune, Delhi, Kolkata,
+  Ahmedabad, Lucknow.
+
+WHAT WAS DONE
+- No Apify key on this computer, so jobs were collected with Firecrawl
+  (the Firecrawl connected to Claude), from Naukri search pages.
+- 122 pages collected, 1,060 job cards, about 680 Firecrawl credits.
+- Each card links to one real Naukri job page. Cards from other cities
+  (Noida, Gurugram ...), "remote only", employers that were a person's name
+  or a phone number, and very old reposts were left out.
+- Role matching: many normal job titles matched no CourseDigi role
+  ("Human Resource Recruiter", "Account Executive", "Graphic Design Intern" ...).
+  Added these title variants to 12 roles in shared/taxonomy/roles.yaml.
+  This also gave a role to about 100 older jobs.
+
+RESULT (scraper/exports/job_listings.csv)
+                 before   after   new   shown on site today*
+  Jaipur           367     483    167     0 -> 161
+  Mumbai           282     379    147   177 -> 305
+  Bengaluru        241     336    108   128 -> 222
+  Chennai          265     335     78   147 -> 222
+  Pune             264     310     68   140 -> 205
+  Hyderabad        199     280     86   125 -> 201
+  Lucknow          269     275     40     0 -> 37
+  Delhi            185     233     55    85 -> 134
+  Ahmedabad        194     232     59    98 -> 148
+  Kolkata          144     186     44    77 -> 117
+  Top 10 total    2410    3049    852   977 -> 1752
+  All 21 cities   3112    3776    877  1209 -> 1992
+  * the website shows a job for 30 days after its date.
+- 213 older jobs left the file (dated July, or pushed out because a
+  city + role already had the maximum of 25 listings).
+
+NOT REACHED
+- 877 new, not 2000. Reasons:
+  1. Indeed, Apna, WorkIndia, SimplyHired and PlacementIndia block Firecrawl;
+     only Naukri worked.
+  2. Jaipur has few fresher jobs on Naukri; most pages repeated the same jobs.
+  3. Delhi pages on Naukri are mostly Noida/Gurugram jobs (not a CourseDigi city).
+  4. Firecrawl said the credits are running low, so collection was stopped
+     (the weekly job check also uses Firecrawl).
+
+TESTS
+- Scraper: 324 tests pass. Backend: 298 pass, 2 skipped.
+- All 3776 listings load into the backend with 0 errors
+  (with the job-board sources switched on, as on the live server).
+
+STILL TO DO
+1. To get the rest (about 1100 more), the cheapest way is the Apify collector:
+   add an Apify token (docs/AUTO_UPDATE.md) and run scripts/refresh.sh --collect
+   (about $2), or the weekly GitHub Action.
+2. Top up Firecrawl credits before the weekly job check runs.
+3. Earlier work from 21 Oct (verified_on, weekly GitHub Action, docs) is still
+   not committed. It was left as it was.

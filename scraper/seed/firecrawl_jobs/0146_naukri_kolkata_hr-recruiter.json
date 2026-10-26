@@ -1,0 +1,215 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:39:25Z",
+ "city": "kolkata",
+ "role_hint": "hr_recruiter",
+ "query": null,
+ "page_url": "https://www.naukri.com/hr-recruiter-jobs-in-kolkata?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/hr-recruiter-jobs-in-kolkata?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Human Resource Recruiter | WFH | Remote | Freelance",
+     "company": "Simply Hiree",
+     "location": "Kolkata, Bhopal, Hyderabad, Pune, Ahmedabad, Bengaluru, Delhi / NCR, Vadodara, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-wfh-remote-freelance-anjraj-talent-network-kolkata-bhopal-hyderabad-pune-ahmedabad-bengaluru-delhi-ncr-vadodara-mumbai-all-areas-0-to-5-years-250726012650"
+    },
+    {
+     "title": "Junior Human Resources Executive",
+     "company": "Premium Client",
+     "location": "Kolkata",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.75-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-junior-human-resources-executive-qucatalyst-corporate-services-kolkata-0-to-2-years-131026012743"
+    },
+    {
+     "title": "HR / HR Recruiter (Only Fresher Hiring)",
+     "company": "Simply Hiree",
+     "location": "Kolkata, Bhopal, Indore, Nagpur, Lucknow, Jaipur, Ahmednagar, Delhi / NCR, Mumbai (All Areas)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-4 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-hr-recruiter-only-fresher-hiring-anjraj-talent-network-kolkata-bhopal-indore-nagpur-lucknow-jaipur-ahmednagar-delhi-ncr-mumbai-all-areas-0-to-1-years-050526043588"
+    },
+    {
+     "title": "HR Recruiter Intern | Freshers - WFH",
+     "company": "Anjraj Talent Network",
+     "location": "Kolkata, Bhubaneswar, Bhopal, Nagpur, Patna, Pune, Ahmedabad, Jaipur, Delhi / NCR",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-intern-freshers-wfh-anjraj-talent-network-bhubaneswar-kolkata-bhopal-nagpur-patna-pune-ahmedabad-jaipur-delhi-ncr-0-to-1-years-031026009147"
+    },
+    {
+     "title": "HR Executive (Fresher)",
+     "company": "Leading Client",
+     "location": "Kolkata",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-executive-fresher-atharv-consultants-kolkata-0-to-1-years-051026908736"
+    },
+    {
+     "title": "Mba Hr Fresher",
+     "company": "GENIUS HRTECH LTD",
+     "location": "Kolkata(New Town)",
+     "experience_text": "0 Yrs",
+     "salary_text": "1.25-1.75 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-mba-hr-fresher-genius-consultants-kolkata-0-to-0-years-231026028377"
+    },
+    {
+     "title": "HR Executive (Female)",
+     "company": "Leading Client",
+     "location": "Kolkata",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-executive-female-atharv-consultants-kolkata-0-to-1-years-051026909557"
+    },
+    {
+     "title": "HR Intern - Any Graduate Though HR education Preferred",
+     "company": "One of the Leading MNC",
+     "location": "Kolkata, Siliguri, Bardhaman, Asansol, Durgapur, Howrah",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-intern-any-graduate-though-hr-education-preferred-freelancer-kolkata-siliguri-bardhaman-asansol-durgapur-howrah-0-to-5-years-200225017770"
+    },
+    {
+     "title": "Hr Fresher | HR Recruitment",
+     "company": "Clients Multiple Locations",
+     "location": "Kolkata, Chandigarh, Jaipur",
+     "experience_text": "0 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-hr-fresher-hr-recruitment-asa-hr-management-kolkata-chandigarh-jaipur-0-to-0-years-261026008145"
+    },
+    {
+     "title": "Human Resource Recruiter (Female)",
+     "company": "SPECTER ASPIRATIONS",
+     "location": "Kolkata(Lal Bazar)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.25-1.75 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-female-specter-aspirations-kolkata-0-to-3-years-090726032605"
+    },
+    {
+     "title": "Hr Recruitment Intern",
+     "company": "Sharda Consultancy Services",
+     "location": "Kolkata, Patna, Lucknow",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.5-3.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruitment-intern-sharda-consultancy-services-kolkata-patna-lucknow-0-to-4-years-151026034624"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "Nexa Core HR Pvt. Ltd.",
+     "location": "Kolkata(Sector 5 Salt Lake)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "90,000-2 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-nexa-core-hr-kolkata-0-to-2-years-270926002100"
+    },
+    {
+     "title": "Walk-in || Hr Recruitment Assistant",
+     "company": "SHREE JEEVIKA MANAGEMENT SERVICES",
+     "location": "Kolkata",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-1.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruitment-assistant-shreejeevika-consulting-kolkata-0-to-1-years-081026050854"
+    },
+    {
+     "title": "Talent Acquisition Executive",
+     "company": "Ascensive hr consultants",
+     "location": "Kolkata",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "50,000-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-talent-acquisition-executive-ascensive-hr-consultants-kolkata-0-to-2-years-141026012763"
+    },
+    {
+     "title": "HR recruiter",
+     "company": "Prerna Group",
+     "location": "Kolkata(New Barrakpur)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.44-1.68 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-prerna-group-kolkata-0-to-1-years-201026000143"
+    },
+    {
+     "title": "Hiring HR Recruiter & Recruitment Consultant",
+     "company": "Innov Ultra Business Services",
+     "location": "Kolkata(Sector 5 Salt Lake)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-hr-recruiter-recruitment-consultant-innov-ultra-business-services-kolkata-0-to-4-years-141026000405"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/hr-recruiter-jobs-in-kolkata?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "16 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

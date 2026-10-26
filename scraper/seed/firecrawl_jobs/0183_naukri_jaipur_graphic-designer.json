@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T15:57:38Z",
+ "city": "jaipur",
+ "role_hint": "graphic_designer",
+ "query": null,
+ "page_url": "https://www.naukri.com/graphic-designer-jobs-in-jaipur?experience=1&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/graphic-designer-jobs-in-jaipur?experience=1&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Graphic Designer Web Designer",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "1-4 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-web-designer-gips-consultancy-services-jaipur-1-to-4-years-121026921152"
+    },
+    {
+     "title": "Graphics Designer",
+     "company": "Globally Web Solutions",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphics-designer-globally-web-solutions-jaipur-0-to-2-years-011026500086"
+    },
+    {
+     "title": "Graphic Design Internship in Jaipur",
+     "company": "EMIAC",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-design-internship-in-jaipur-emiac-technologies-jaipur-jaipur-0-to-1-years-071026924865"
+    },
+    {
+     "title": "Graphic Designers",
+     "company": "Learnosphere",
+     "location": "Jaipur",
+     "experience_text": "1-4 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designers-learnosphere-jaipur-1-to-4-years-141026507054"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Leading E-Commerce Company",
+     "location": "Jaipur",
+     "experience_text": "1-3 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-select-sphere-jaipur-1-to-3-years-280926017347"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Shaadidukaan",
+     "location": "Jaipur",
+     "experience_text": "1-2 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-shaadidukaan-com-jaipur-1-to-2-years-141026503065"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Dianapps",
+     "location": "Jaipur",
+     "experience_text": "1-4 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-dianapps-jaipur-1-to-4-years-091026026080"
+    },
+    {
+     "title": "Graphic Designer cum Video Editor",
+     "company": "Prilient Information Technologies",
+     "location": "Jaipur(Vaishali Nagar)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-video-editor-prilient-information-technologies-jaipur-0-to-2-years-081026025605"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Aruwa Interiors",
+     "location": "Jaipur(Durgapura)",
+     "experience_text": "1-2 Yrs",
+     "salary_text": "1.75-2.75 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-star-hire-services-jaipur-1-to-2-years-171026015297"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Aurum Crafts",
+     "location": "Jaipur(Vaishali Nagar)",
+     "experience_text": "1-3 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-bullzeye-consulting-jaipur-jaipur-1-to-3-years-300926024618"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/graphic-designer-jobs-in-jaipur?experience=1&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "10 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Only cards not already collected today were copied."
+}

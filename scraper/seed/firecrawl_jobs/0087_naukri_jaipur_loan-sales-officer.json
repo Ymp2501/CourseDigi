@@ -1,0 +1,116 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:11:28Z",
+ "city": "jaipur",
+ "role_hint": "loan_sales_officer",
+ "query": null,
+ "page_url": "https://www.naukri.com/relationship-officer-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/relationship-officer-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Business Development Executive | Executive CTC 6.5- 7.2 LPA",
+     "company": "PlanetSpark",
+     "location": "Jaipur, Pune, Gurugram",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "6.5-7.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-business-development-executive-executive-ctc-6-5-7-2-lpa-planetspark-pune-gurugram-jaipur-0-to-5-years-120125001338"
+    },
+    {
+     "title": "Relationship Manager NR",
+     "company": "AU Small Finance Bank",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-manager-nr-au-financiers-india-limited-jaipur-0-to-5-years-081026508988"
+    },
+    {
+     "title": "ICICI Bank - Relationship Manager",
+     "company": "PivotDive",
+     "location": "Jaipur, Kota, Udaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-icici-bank-relationship-manager-pivotdive-kota-udaipur-jaipur-0-to-2-years-260926000143"
+    },
+    {
+     "title": "Customer Relationship Manager",
+     "company": "Veerwal GetWork Services",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.25-3.75 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-relationship-manager-veerwal-getwork-services-jaipur-0-to-5-years-280926004639"
+    },
+    {
+     "title": "Area Relationship Manager",
+     "company": "Shaadidukaan",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-area-relationship-manager-shaadidukaan-com-jaipur-0-to-1-years-141026500029"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/relationship-officer-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "5 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). 1 stale card(s) ('3+ weeks ago', Naukri id dated before 2026-09-11) removed."
+}

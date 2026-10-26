@@ -1,0 +1,188 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:06:24Z",
+ "city": "jaipur",
+ "role_hint": null,
+ "query": null,
+ "page_url": "https://www.naukri.com/jobs-in-jaipur-6?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/jobs-in-jaipur-6?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Customer Care Executive",
+     "company": "Talent Acquaintance",
+     "location": "Jaipur, Indore, Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-5.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-talent-acquaintance-indore-ahmedabad-jaipur-0-to-5-years-191026001102"
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "Talent Acquaintance",
+     "location": "Jaipur, Indore, Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-5.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-talent-acquaintance-indore-ahmedabad-jaipur-0-to-5-years-191026001106"
+    },
+    {
+     "title": "Customer Care Representative",
+     "company": "Talent Acquaintance",
+     "location": "Jaipur, Bhubaneswar, Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-5.5 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-representative-talent-acquaintance-bhubaneswar-ahmedabad-jaipur-0-to-5-years-201026010329"
+    },
+    {
+     "title": "Customer Service Associate",
+     "company": "Talent Acquaintance",
+     "location": "Jaipur, Bhubaneswar, Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-5.5 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-service-associate-talent-acquaintance-bhubaneswar-ahmedabad-jaipur-0-to-5-years-201026010344"
+    },
+    {
+     "title": "Customer Support Representative",
+     "company": "Talent Acquaintance",
+     "location": "Jaipur, Bhubaneswar, Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-5.5 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-representative-talent-acquaintance-bhubaneswar-ahmedabad-jaipur-0-to-5-years-201026010309"
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "Talent Acquaintance",
+     "location": "Jaipur, Bhubaneswar, Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-5.5 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-talent-acquaintance-bhubaneswar-ahmedabad-jaipur-0-to-5-years-201026010305"
+    },
+    {
+     "title": "Branch Operations Executive",
+     "company": "Kotak Life Insurance",
+     "location": "Jaipur, Karnal",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.75-3.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-branch-operations-executive-kotak-life-insurance-jaipur-karnal-0-to-3-years-141026037585"
+    },
+    {
+     "title": "Customer Service Assistant",
+     "company": "MARKS & SPENCER (M&S)",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-service-assistant-marks-and-spencer-reliance-india-private-limited-jaipur-0-to-1-years-210926504446"
+    },
+    {
+     "title": "Customer Service Assistant",
+     "company": "MARKS & SPENCER (M&S)",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-service-assistant-marks-and-spencer-reliance-india-private-limited-jaipur-0-to-1-years-210926504630"
+    },
+    {
+     "title": "Training Manager",
+     "company": "Kotak Life Insurance",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3-3.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-training-manager-kotak-life-insurance-jaipur-0-to-1-years-141026037710"
+    },
+    {
+     "title": "Accounts Executive",
+     "company": "Blueberry Group",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-executive-blueberry-group-jaipur-0-to-2-years-161026026974"
+    },
+    {
+     "title": "Senior/Chief Managing Partner",
+     "company": "Kotak Life Insurance",
+     "location": "Jaipur, Udaipur, Jodhpur",
+     "experience_text": "0-7 Yrs",
+     "salary_text": "4-8 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-senior-chief-managing-partner-kotak-life-insurance-udaipur-jaipur-jodhpur-0-to-7-years-141026035405"
+    },
+    {
+     "title": "Mice Sales Executive",
+     "company": "EDD United",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-mice-sales-executive-edd-united-jaipur-0-to-5-years-141026017266"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/jobs-in-jaipur-6?experience=0",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "13 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). 2 stale card(s) ('3+ weeks ago', Naukri id dated before 2026-09-11) removed."
+}

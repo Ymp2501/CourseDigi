@@ -1,0 +1,242 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:39:25Z",
+ "city": "kolkata",
+ "role_hint": "front_desk_receptionist",
+ "query": null,
+ "page_url": "https://www.naukri.com/receptionist-jobs-in-kolkata?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/receptionist-jobs-in-kolkata?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Sales Executive | BDE | Freshers Hiring | 6-8 LPA",
+     "company": "PlanetSpark",
+     "location": "Kolkata, Bhubaneswar, Ahmedabad",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "6-8 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-bde-freshers-hiring-6-8-lpa-planetspark-bhubaneswar-kolkata-ahmedabad-0-to-3-years-070425010027"
+    },
+    {
+     "title": "Operations Executive (Freshers/Experienced)",
+     "company": "Bajaj Life Insurance Limited",
+     "location": "Kolkata, Howrah",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-operations-executive-freshers-experienced-bajaj-life-insurance-limited-kolkata-howrah-0-to-1-years-180826045336"
+    },
+    {
+     "title": "Customer Care Executive (Fresher)",
+     "company": "Fiftyeightam Marketing Street",
+     "location": "Kolkata (Lake Gardens)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-fresher-fiftyeightam-marketing-street-kolkata-0-to-2-years-151026027209"
+    },
+    {
+     "title": "Executive - Fresher - Night shift",
+     "company": "Capgemini",
+     "location": "Kolkata",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-fresher-night-shift-capgemini-kolkata-0-to-0-years-280926010630"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Pups And Pets",
+     "location": "Kolkata (Beleghata)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.44-1.8 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-club-of-tails-kolkata-0-to-3-years-261026003898"
+    },
+    {
+     "title": "Front Office Associate",
+     "company": "Marriott",
+     "location": "Kolkata",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-associate-marriott-kolkata-0-to-3-years-290926502038"
+    },
+    {
+     "title": "VKYC Executive - Fresher - Immediate Joiners only (Oria Speaking)",
+     "company": "TVS Credit Services Ltd",
+     "location": "Kolkata",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.25 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-vkyc-executive-fresher-immediate-joiners-only-oria-speaking-tvs-credit-services-ltd-kolkata-0-to-1-years-051026040679"
+    },
+    {
+     "title": "HR Executive (Female)",
+     "company": "SPECTER ASPIRATIONS",
+     "location": "Kolkata (Lal Bazar)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.25-1.75 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-executive-female-specter-aspirations-kolkata-0-to-2-years-070725000160"
+    },
+    {
+     "title": "Female receptionist needed For The Pacific Resort",
+     "company": "The Pacific Resort",
+     "location": "Kolkata (Sealdah)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-female-receptionist-needed-for-the-pacific-resort-the-pacific-resort-kolkata-0-to-5-years-241026007679"
+    },
+    {
+     "title": "Front Office Executive",
+     "company": "Al-Hiraa",
+     "location": "Kolkata (Salt Lake)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-2 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-executive-al-hiraa-kolkata-0-to-2-years-071026048482"
+    },
+    {
+     "title": "Front Office Executive - nearby To Newtown",
+     "company": "GENIUS HRTECH LIMITED",
+     "location": "Kolkata (New Town)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-2.75 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-executive-nearby-to-newtown-genius-consultants-kolkata-0-to-1-years-150926007274"
+    },
+    {
+     "title": "Office Assistant",
+     "company": "SB Jewellery",
+     "location": "Kolkata (Howrah)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "90,000-1.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-sb-jewellery-kolkata-0-to-1-years-121026018107"
+    },
+    {
+     "title": "Front Office Associate",
+     "company": "O2 Hotel",
+     "location": "Kolkata",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-associate-loharuka-hotels-kolkata-0-to-3-years-131026500351"
+    },
+    {
+     "title": "Hr Executive And Generalist",
+     "company": "spartan technologies",
+     "location": "Kolkata, Hyderabad, Pune, Ahmedabad, Gurugram, Chennai, Bengaluru, Delhi / NCR, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-7 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-executive-and-generalist-spartan-technologies-kolkata-hyderabad-pune-ahmedabad-gurugram-chennai-bengaluru-delhi-ncr-mumbai-all-areas-0-to-5-years-201026009334"
+    },
+    {
+     "title": "Administration Executive",
+     "company": "BSS SONATA MICROCREDIT LIMITED",
+     "location": "Kolkata (Behala), Cuttack (Phulnakhara), Khordha (Jatni)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-administration-executive-bss-sonata-microcredit-limited-kolkata-cuttack-khordha-0-to-2-years-070926020201"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Bharat Earn Technology",
+     "location": "Kolkata (Ruby Hosp Main Road)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.5-2.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-bharat-earn-technology-kolkata-0-to-4-years-121026007690"
+    },
+    {
+     "title": "Data Entry and Google Sheet Research Executive / Fresher",
+     "company": "SSP Solutions",
+     "location": "Kolkata (Camac Street)",
+     "experience_text": "0 Yrs",
+     "salary_text": "1.25 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-and-google-sheet-research-executive-fresher-ssp-solutions-kolkata-0-to-0-years-261026006874"
+    },
+    {
+     "title": "Front Office Executive",
+     "company": "Minivet System",
+     "location": "Kolkata",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-executive-minivet-system-kolkata-0-to-2-years-300926503286"
+    },
+    {
+     "title": "Executive Assistant",
+     "company": "Intelliroot Technologies",
+     "location": "Kolkata (Bhawanipore)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-3.75 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-assistant-intelliroot-technologies-kolkata-0-to-5-years-221026034385"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/receptionist-jobs-in-kolkata?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "19 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

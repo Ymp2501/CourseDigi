@@ -1,0 +1,152 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:32:29Z",
+ "city": "chennai",
+ "role_hint": "hr_recruiter",
+ "query": null,
+ "page_url": "https://www.naukri.com/hr-recruiter-jobs-in-chennai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/hr-recruiter-jobs-in-chennai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "HR Recruiter - Freshers and Experienced",
+     "company": "Imarque Solutions",
+     "location": "Chennai(Teynampet)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.75-2.25 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-freshers-and-experienced-imarque-solutions-chennai-0-to-4-years-241026002908"
+    },
+    {
+     "title": "Great opportunity For Work From Home HR Recruiters in Tamilnadu",
+     "company": "Takecare manpower services",
+     "location": "Chennai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.25-2.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-great-opportunity-for-work-from-home-hr-in-tamilnadu-takecare-manpower-services-chennai-0-to-1-years-171026009295"
+    },
+    {
+     "title": "Walk-in || Human Resource Recruiter",
+     "company": "Newt Global",
+     "location": "Chennai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "27 Oct - 30 Oct",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-newt-global-chennai-0-to-1-years-261026002669"
+    },
+    {
+     "title": "Human Resource Recruitment Executive",
+     "company": "Eminence Human resources solution",
+     "location": "Chennai(Guindy)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-2.25 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruitment-executive-eminence-hr-chennai-0-to-1-years-201026008528"
+    },
+    {
+     "title": "Talent Acquisition Executive \"Hindi Speaking\"",
+     "company": "Nibav Lifts",
+     "location": "Chennai",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2-3.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-talent-acquisition-executive-hindi-speaking-nibav-lifts-chennai-0-to-3-years-121026011674"
+    },
+    {
+     "title": "HR Recruiter",
+     "company": "Takecare Manpower Services Pvt Ltd",
+     "location": "Chennai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-1.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-takecare-manpower-services-chennai-0-to-1-years-131026011466"
+    },
+    {
+     "title": "Human Resource Recruiter -Female",
+     "company": "Enrich and Enlight",
+     "location": "Chennai(Virugambakkam)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-female-enrich-and-enlight-business-consulting-chennai-0-to-4-years-150926005839"
+    },
+    {
+     "title": "Walk-in || Human Resource Recruiter",
+     "company": "Teamlease Serivce Pvt Ltd",
+     "location": "Chennai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "50,000-3 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-teamlease-digital-chennai-0-to-1-years-201026007955"
+    },
+    {
+     "title": "Walk-in || Hr Recruiter",
+     "company": "SOURCE TO WIN CONSULTANCY",
+     "location": "Chennai(T Nagar)",
+     "experience_text": "",
+     "salary_text": "1.5-2.25 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-stw-consultancy-chennai-0-to-3-years-231026018898"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/hr-recruiter-jobs-in-chennai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "9 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

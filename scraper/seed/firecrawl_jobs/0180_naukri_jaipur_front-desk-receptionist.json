@@ -1,0 +1,116 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T15:57:38Z",
+ "city": "jaipur",
+ "role_hint": "front_desk_receptionist",
+ "query": null,
+ "page_url": "https://www.naukri.com/receptionist-jobs-in-jaipur?experience=1&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/receptionist-jobs-in-jaipur?experience=1&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Front Office Executive",
+     "company": "Samskara Resort",
+     "location": "Jaipur",
+     "experience_text": "1-6 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-executive-samskara-resort-spa-jaipur-1-to-6-years-280926500010"
+    },
+    {
+     "title": "Receptionist And Telephone Operator",
+     "company": "Garg Child Hospital",
+     "location": "Jaipur (Ajmer Road)",
+     "experience_text": "1-5 Yrs",
+     "salary_text": "1.5-2.5 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-and-telephone-operator-garg-child-hospital-jaipur-1-to-5-years-211026021647"
+    },
+    {
+     "title": "Clinic Receptionist (Female)",
+     "company": "Medical Equipment Industry",
+     "location": "Jaipur (Hasanpura +1)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.75-2.25 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-clinic-receptionist-female-desire-consultancy-service-jaipur-0-to-3-years-011026017321"
+    },
+    {
+     "title": "Walk-in || Receptionist-Female only",
+     "company": "Dreamyug Colonizers And Developers",
+     "location": "Jaipur (New Sanganer Road)",
+     "experience_text": "",
+     "salary_text": "1.25-3.25 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-female-only-dreamyug-colonizers-and-developers-jaipur-0-to-3-years-061026006826"
+    },
+    {
+     "title": "Chat Support Executive |Travel Chat Process | Fresher & Experienced",
+     "company": "Leading MNC BPO Company",
+     "location": "Jaipur (Pratap Nagar)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-3.75 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-travel-chat-process-fresher-experienced-red-hibiscus-info-solutions-jaipur-0-to-5-years-010926025549"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/receptionist-jobs-in-jaipur?experience=1&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "5 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Only cards not already collected today were copied."
+}

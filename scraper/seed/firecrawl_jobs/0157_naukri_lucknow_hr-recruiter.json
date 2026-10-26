@@ -1,0 +1,215 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:46:11Z",
+ "city": "lucknow",
+ "role_hint": "hr_recruiter",
+ "query": null,
+ "page_url": "https://www.naukri.com/hr-recruiter-jobs-in-lucknow?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/hr-recruiter-jobs-in-lucknow?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Walk-in || HR /Fresher /Experience/Recruiter /Talent Acquisition",
+     "company": "Leading BPO",
+     "location": "Lucknow(Rajaji Puram)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "60,000-2.5 Lacs PA",
+     "posted_text": "05 Oct - 04 Nov",
+     "job_url": "https://www.naukri.com/job-listings-hr-fresher-experience-recruiter-talent-acquisition-cyitechsearch-lucknow-0-to-3-years-051026032176"
+    },
+    {
+     "title": "HR / HR Recruiter (Only Fresher Hiring)",
+     "company": "Simply Hiree",
+     "location": "Lucknow, Kolkata, Bhopal, Indore, Nagpur, Jaipur, Ahmednagar, Delhi / NCR, Mumbai (All Areas)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-4 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-hr-recruiter-only-fresher-hiring-anjraj-talent-network-kolkata-bhopal-indore-nagpur-lucknow-jaipur-ahmednagar-delhi-ncr-mumbai-all-areas-0-to-1-years-050526043588"
+    },
+    {
+     "title": "HR /Fresher /Experience/Recruiter /Talent Acquisition",
+     "company": "Leading BPO",
+     "location": "Lucknow(Rajaji Puram), Bengaluru(Electronic City)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-6 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-fresher-experience-recruiter-talent-acquisition-cyitechsearch-lucknow-bengaluru-0-to-5-years-221026025536"
+    },
+    {
+     "title": "HR Recruiter_ Work From home_ English Mandatory",
+     "company": "Precise Talent Hunt",
+     "location": "Lucknow, Bhopal, Indore, Dehradun, Jabalpur, Ranchi, Ahmedabad, Vadodara, Mumbai (All Areas)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-1.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-work-from-home-english-mandatory-precise-talent-hunt-bhopal-indore-dehradun-jabalpur-lucknow-ranchi-ahmedabad-vadodara-mumbai-all-areas-0-to-1-years-071026931362"
+    },
+    {
+     "title": "Internship /HR Intern I Recruitment | Fresher/MBA/BBA/ Any Graduate",
+     "company": "Cyitechsearch",
+     "location": "Lucknow(Rajaji Puram)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "5,000/month",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-internship-hr-intern-i-recruitment-fresher-mba-bba-any-graduate-cyitechsearch-lucknow-0-to-1-years-051026034047"
+    },
+    {
+     "title": "HR Executive (Fresher)",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-hr-executive-fresher-atharv-consultants-lucknow-0-to-1-years-051026908756"
+    },
+    {
+     "title": "HR Executive (Female)",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-hr-executive-female-atharv-consultants-lucknow-0-to-1-years-051026909580"
+    },
+    {
+     "title": "Hiring HR Recruiters / Team Lead",
+     "company": "KVC CONSULTANTS LTD",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-4 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-hiring-hr-team-lead-kvc-consultants-ltd-lucknow-0-to-5-years-020826005410"
+    },
+    {
+     "title": "Hr Fresher",
+     "company": "Optistaff Solutions Private Limited",
+     "location": "Lucknow(Indira Nagar)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-2.45 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-hr-fresher-optistaff-solutions-lucknow-0-to-2-years-121026012857"
+    },
+    {
+     "title": "Human Resource Executive",
+     "company": "A K Constructions",
+     "location": "Lucknow(Transport Nagar)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-executive-a-k-constructions-lucknow-0-to-5-years-121026036500"
+    },
+    {
+     "title": "Hurry !! Opening For HR Recruiter Work from Home & Office Both",
+     "company": "Trove Consulting",
+     "location": "Lucknow(Munshi Pulia)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-hurry-opening-for-hr-recruiter-work-from-home-office-both-trove-consulting-lucknow-0-to-5-years-030425014827"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "Shri Ramswaroop Digital Technologies",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-shri-ramswaroop-digital-technologies-lucknow-0-to-5-years-230925010692"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "shining stars",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1-2 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-shining-stars-institution-travels-lucknow-0-to-2-years-310325003266"
+    },
+    {
+     "title": "Walk-in || Hiring HR Executive/ Recruiter in Lucknow",
+     "company": "Trove Consulting",
+     "location": "Lucknow",
+     "experience_text": "",
+     "salary_text": "",
+     "posted_text": "15 Oct - 30 Nov",
+     "job_url": "https://www.naukri.com/job-listings-hiring-hr-executive-recruiter-in-lucknow-trove-consulting-lucknow-0-to-5-years-060825014504"
+    },
+    {
+     "title": "Hr Recruitment Professional",
+     "company": "Nadia Overseas Consultants (opc)",
+     "location": "Lucknow(Husainganj)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.44-2.4 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruitment-professional-nadia-overseas-consultants-opc-private-limited-lucknow-0-to-5-years-241026007641"
+    },
+    {
+     "title": "Telecaller Recruiter- Male (Hindi Language Required)",
+     "company": "Roadaa Infratech",
+     "location": "Lucknow",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-telecaller-recruiter-male-hindi-language-required-roadaa-infratech-lucknow-0-to-4-years-111026004692"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/hr-recruiter-jobs-in-lucknow?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "16 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

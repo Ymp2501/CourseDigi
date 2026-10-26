@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:34:43Z",
+ "city": "chennai",
+ "role_hint": "medical_records_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/medical-coding-jobs-in-chennai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/medical-coding-jobs-in-chennai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Medical Coding Analyst",
+     "company": "Achievers Spot",
+     "location": "Chennai, Puducherry, Coimbatore",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3.5-4.75 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-medical-coding-analyst-as-medical-coding-tech-puducherry-chennai-coimbatore-0-to-1-years-261026003078"
+    },
+    {
+     "title": "Openings For Fresher Medical Coder-NTT DATA",
+     "company": "NTT DATA, Inc.",
+     "location": "Chennai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-openings-for-fresher-medical-coder-ntt-data-ntt-data-inc-chennai-0-to-1-years-221026019471"
+    },
+    {
+     "title": "Medical Coding Specialist Trainee - Chennai & Coimbatore",
+     "company": "Nestem Technologies",
+     "location": "Chennai",
+     "experience_text": "0 Yrs",
+     "salary_text": "2.25-3.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-medical-coding-specialist-trainee-chennai-coimbatore-nestem-technologies-chennai-0-to-0-years-190323000935"
+    },
+    {
+     "title": "Fresher Medical Coding Jobs-Chennai",
+     "company": "Access Healthcare",
+     "location": "Chennai",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-fresher-medical-coding-jobs-chennai-access-healthcare-chennai-0-to-0-years-040926016308"
+    },
+    {
+     "title": "Medical Coding Trainee",
+     "company": "Achievers Spot",
+     "location": "Chennai, Ariyalur, Kanyakumari",
+     "experience_text": "0 Yrs",
+     "salary_text": "3.25-4.75 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-medical-coding-trainee-as-medical-coding-tech-ariyalur-chennai-kanyakumari-0-to-0-years-241026002792"
+    },
+    {
+     "title": "Medical Coding Executive",
+     "company": "Achievers Spot",
+     "location": "Chennai, Karaikal, Vellore",
+     "experience_text": "0 Yrs",
+     "salary_text": "3.5-4.75 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-medical-coding-executive-as-medical-coding-tech-chennai-karaikal-vellore-0-to-0-years-231026011354"
+    },
+    {
+     "title": "Medical Coding Analyst",
+     "company": "Achievers Spot",
+     "location": "Chennai, Krishnagiri, Salem",
+     "experience_text": "0 Yrs",
+     "salary_text": "3.5-4.75 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-medical-coding-analyst-as-medical-coding-tech-krishnagiri-salem-chennai-0-to-0-years-221026009451"
+    },
+    {
+     "title": "Medical Coding Trainee",
+     "company": "Achievers Spot",
+     "location": "Chennai, Madurai, Tiruchirappalli(Trichy)",
+     "experience_text": "0 Yrs",
+     "salary_text": "3.5-4.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-medical-coding-trainee-as-medical-coding-tech-madurai-chennai-tiruchirappalli-0-to-0-years-171026008723"
+    },
+    {
+     "title": "Medical Coding Executive",
+     "company": "Achievers Spot",
+     "location": "Chennai, Coimbatore, Bengaluru",
+     "experience_text": "0 Yrs",
+     "salary_text": "3.5-4.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-medical-coding-executive-as-medical-coding-tech-chennai-coimbatore-bengaluru-0-to-0-years-191026002023"
+    },
+    {
+     "title": "Medical Coding Analyst",
+     "company": "Achievers Spot",
+     "location": "Chennai, Kanyakumari, Bengaluru",
+     "experience_text": "0 Yrs",
+     "salary_text": "3.5-4.75 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-medical-coding-analyst-as-medical-coding-tech-chennai-kanyakumari-bengaluru-0-to-0-years-290926014139"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/medical-coding-jobs-in-chennai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "10 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

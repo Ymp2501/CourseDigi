@@ -1,0 +1,89 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:20:33Z",
+ "city": "delhi",
+ "role_hint": "it_helpdesk",
+ "query": null,
+ "page_url": "https://www.naukri.com/desktop-support-jobs-in-new-delhi?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/desktop-support-jobs-in-new-delhi?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "It Support Engineer",
+     "company": "Accel It Services",
+     "location": "Patiala, Gurugram, Delhi / NCR",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "50,000-1.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-it-support-engineer-accel-it-services-patiala-gurugram-delhi-ncr-0-to-1-years-161026026300"
+    },
+    {
+     "title": "MNC Hiring For Desktop/ Hardware/ Tech Support",
+     "company": "Axis Consultants",
+     "location": "New Delhi, Gurugram, Delhi / NCR",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-mnc-hiring-for-desktop-hardware-tech-support-axis-consultants-new-delhi-gurugram-delhi-ncr-0-to-5-years-231026012337"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/desktop-support-jobs-in-new-delhi?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "2 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

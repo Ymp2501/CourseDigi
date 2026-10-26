@@ -1,0 +1,107 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:29:24Z",
+ "city": "hyderabad",
+ "role_hint": "accounts_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/accountant-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/accountant-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Accounting Intern",
+     "company": "Alpla",
+     "location": "Hyderabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "15,000/month",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-accounting-intern-alpla-hyderabad-0-to-1-years-211026015124"
+    },
+    {
+     "title": "Walk-in || Account Executive (Night Shift)",
+     "company": "METRIXIT SOLUTIONS",
+     "location": "Hyderabad(Madhapur)",
+     "experience_text": "0-0 Yrs",
+     "salary_text": "",
+     "posted_text": "26 Oct - 30 Oct",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-night-shift-metrixit-solutions-hyderabad-0-to-0-years-261026004836"
+    },
+    {
+     "title": "Walk-in || Accounts Executive",
+     "company": "Aadya Informatics",
+     "location": "Hyderabad(Ameerpet)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "26 Oct - 31 Oct",
+     "job_url": "https://www.naukri.com/job-listings-accounts-executive-aadya-informatics-hyderabad-0-to-1-years-261026027602"
+    },
+    {
+     "title": "Accountant",
+     "company": "Pradham Microsystems",
+     "location": "Hyderabad(JNTU)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.44-2.16 Lacs PA",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-accountant-pradham-microsystems-hyderabad-0-to-2-years-261026010718"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/accountant-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "4 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Chartered-accountant and audit roles were left out (not entry-level vocational roles)."
+}

@@ -1,0 +1,116 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T15:59:17Z",
+ "city": "pune",
+ "role_hint": "manual_tester",
+ "query": null,
+ "page_url": "https://www.naukri.com/manual-testing-jobs-in-pune?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/manual-testing-jobs-in-pune?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Sdet Engineer",
+     "company": "Nxtwave Disruptive Technologies",
+     "location": "Pune",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-sdet-engineer-nxtwave-disruptive-technologies-pune-0-to-1-years-221026025234"
+    },
+    {
+     "title": "SDET Intern (Software Development Engineer in Test)",
+     "company": "Icertis",
+     "location": "Pune",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "20,000/month",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-sdet-intern-software-development-engineer-in-test-icertis-pune-0-to-1-years-080826007273"
+    },
+    {
+     "title": "Software Tester (freshers) People with gap Years Can also Apply.",
+     "company": "Delta 360 Services",
+     "location": "Pune, Noida, Delhi / NCR",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.5-4.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-software-tester-freshers-people-with-gap-years-can-also-apply-delta-360-services-noida-pune-delhi-ncr-0-to-1-years-141026023376"
+    },
+    {
+     "title": "Testing Engineer Trainee",
+     "company": "NR Switch N Radio Services",
+     "location": "Pune",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.5-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-testing-engineer-trainee-nr-switch-n-radio-services-pune-0-to-3-years-121026028542"
+    },
+    {
+     "title": "AXI - Test Engineer",
+     "company": "Jabil Circuit India",
+     "location": "Pune",
+     "experience_text": "0-7 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-axi-test-engineer-jabil-circuit-pune-0-to-7-years-121026502609"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/manual-testing-jobs-in-pune?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "5 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Only cards that fit a CourseDigi role were copied."
+}

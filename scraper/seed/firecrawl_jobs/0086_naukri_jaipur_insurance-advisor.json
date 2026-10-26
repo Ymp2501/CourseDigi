@@ -1,0 +1,107 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:11:28Z",
+ "city": "jaipur",
+ "role_hint": "insurance_advisor",
+ "query": null,
+ "page_url": "https://www.naukri.com/insurance-advisor-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/insurance-advisor-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Sales Officer LAP",
+     "company": "AU Small Finance Bank",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-officer-lap-au-financiers-india-limited-kota-jaipur-bikaner-jodhpur-0-to-6-years-280926501201"
+    },
+    {
+     "title": "Junior Relationship Manager",
+     "company": "SLA Finserv",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.5-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-junior-relationship-manager-sla-finserv-jaipur-0-to-2-years-040826010901"
+    },
+    {
+     "title": "Customer Relationship Manager-Offroll",
+     "company": "Mahindra Finance",
+     "location": "Jaipur (Pratap Nagar +3)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-relationship-manager-offroll-mahindra-finance-jaipur-0-to-2-years-081026031340"
+    },
+    {
+     "title": "Field Sales Manager - Health Insurance",
+     "company": "ICICI Lombard",
+     "location": "Jaipur, Ludhiana, Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.5-4.25 Lacs PA",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-manager-health-insurance-icici-lombard-ludhiana-lucknow-jaipur-0-to-5-years-011026011336"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/insurance-advisor-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "4 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

@@ -1,0 +1,107 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:11:28Z",
+ "city": "jaipur",
+ "role_hint": "junior_software_developer",
+ "query": null,
+ "page_url": "https://www.naukri.com/software-developer-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/software-developer-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Software Engineer QA & Development (Fresher)",
+     "company": "Prime Talent Partners Private Limited",
+     "location": "Jaipur (Sitapura)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.5-3 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-software-engineer-qa-development-fresher-prime-talent-partners-jaipur-0-to-1-years-211026015623"
+    },
+    {
+     "title": "Software Engineer Trainee",
+     "company": "Keywe",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-software-engineer-trainee-keywe-jaipur-0-to-1-years-231026914584"
+    },
+    {
+     "title": "Software Developer",
+     "company": "Nirvikalp Ai Systems",
+     "location": "Jaipur (Vidhyadhar Nagar)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.44-2.4 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-software-developer-nirvikalp-ai-systems-jaipur-0-to-2-years-300926036009"
+    },
+    {
+     "title": "Principal Data Scientist / Senior Data Scientist/Data Scientist - NLP",
+     "company": "Benovymed Healthcare",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-principal-data-scientist-senior-data-scientist-data-scientist-nlp-benovymed-healthcare-jaipur-0-to-5-years-081026932024"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/software-developer-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "4 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}
