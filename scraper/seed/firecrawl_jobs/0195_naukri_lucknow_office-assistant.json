@@ -1,0 +1,233 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T16:59:41Z",
+ "city": "lucknow",
+ "role_hint": "office_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/office-assistant-jobs-in-lucknow?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/office-assistant-jobs-in-lucknow?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Executive Assistant, CEOs Office",
+     "company": "Raspa Pharma",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-assistant-ceos-office-raspa-pharma-pvt-ltd-lucknow-0-to-2-years-081026506602"
+    },
+    {
+     "title": "Receptionist",
+     "company": "our client",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "90,000-1.75 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-n-solutions-lucknow-lucknow-0-to-2-years-170326016590"
+    },
+    {
+     "title": "Walk-in || Office Boy",
+     "company": "Fair Vantage Solutions",
+     "location": "Lucknow",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-1.25 Lacs PA",
+     "posted_text": "26 Oct - 06 Nov",
+     "job_url": "https://www.naukri.com/job-listings-office-boy-fair-vantage-solutions-lucknow-0-to-1-years-021026011436"
+    },
+    {
+     "title": "Back Office Executive",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-atharv-consultants-lucknow-0-to-2-years-051026908185"
+    },
+    {
+     "title": "Non Voice Customer Service Executive",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-non-voice-customer-service-executive-talent-acquaintance-lucknow-0-to-5-years-051026914522"
+    },
+    {
+     "title": "Chat And Email Support Executive",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-and-email-support-executive-talent-acquaintance-lucknow-0-to-5-years-051026914162"
+    },
+    {
+     "title": "Walk-in || Customer Care Executive",
+     "company": "Niftel Communications",
+     "location": "Lucknow",
+     "experience_text": "0-4 Years",
+     "salary_text": "1-3 Lacs PA",
+     "posted_text": "23 Oct - 20 Nov",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-niftel-communications-lucknow-0-to-4-years-221026033381"
+    },
+    {
+     "title": "Back Office Administrator",
+     "company": "Bak Laurels Consulting",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-4 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-administrator-bak-laurels-consulting-lucknow-0-to-5-years-300926022977"
+    },
+    {
+     "title": "Customer Care Executive",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-talent-acquaintance-lucknow-0-to-5-years-051026914927"
+    },
+    {
+     "title": "Walk-in || Office Assistant",
+     "company": "Prakashan Kedra",
+     "location": "Lucknow",
+     "experience_text": "0-4 Years",
+     "salary_text": "",
+     "posted_text": "22 Oct - 31 Oct",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-prakashan-kedra-lucknow-0-to-4-years-211026015627"
+    },
+    {
+     "title": "Chat Support Executive || Non Voice || International BPO",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-non-voice-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026914850"
+    },
+    {
+     "title": "Back Office Executive| International BPO",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026911194"
+    },
+    {
+     "title": "Email Support Executive || International BPO",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-email-support-executive-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026914249"
+    },
+    {
+     "title": "Chat Process Executive || International BPO",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-process-executive-talent-acquaintance-lucknow-0-to-5-years-051026914553"
+    },
+    {
+     "title": "Customer Care Executive || International BPO",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026914878"
+    },
+    {
+     "title": "Voice Process Executive",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-voice-process-executive-talent-acquaintance-lucknow-0-to-5-years-051026914792"
+    },
+    {
+     "title": "Customer Support Executive || International BPO || Non Voice",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-international-bpo-non-voice-talent-acquaintance-lucknow-0-to-5-years-051026914495"
+    },
+    {
+     "title": "Chat Process Executive || International BPO",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-process-executive-international-bpo-talent-acquaintance-lucknow-0-to-5-years-051026914439"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/office-assistant-jobs-in-lucknow?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "18 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

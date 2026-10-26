@@ -1,0 +1,134 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T16:59:41Z",
+ "city": "lucknow",
+ "role_hint": "data_entry_operator",
+ "query": null,
+ "page_url": "https://www.naukri.com/data-entry-operator-jobs-in-lucknow?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/data-entry-operator-jobs-in-lucknow?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Business Development Executive (BDE) | Sales Associate | Freshers",
+     "company": "PlanetSpark",
+     "location": "Lucknow, Gwalior, Delhi / NCR",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "6.5-7.5 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-business-development-executive-bde-sales-associate-freshers-planetspark-gwalior-lucknow-delhi-ncr-0-to-3-years-180425004872"
+    },
+    {
+     "title": "Accounts Officer",
+     "company": "DMart",
+     "location": "Lucknow, Noida, Delhi / NCR",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1-3 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-officer-dmart-noida-lucknow-delhi-ncr-0-to-3-years-231026026527"
+    },
+    {
+     "title": "HR / HR Recruiter (Only Fresher Hiring)",
+     "company": "Simply Hiree",
+     "location": "Lucknow, Kolkata, Bhopal, Indore, Nagpur, Jaipur, Ahmednagar, Delhi / NCR, Mumbai (All Areas)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-4 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-hr-recruiter-only-fresher-hiring-anjraj-talent-network-kolkata-bhopal-indore-nagpur-lucknow-jaipur-ahmednagar-delhi-ncr-mumbai-all-areas-0-to-1-years-050526043588"
+    },
+    {
+     "title": "Customer Support/ Data Entry/Fresher/Experience",
+     "company": "Leading BPO",
+     "location": "Lucknow, Kolkata, Agra",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-4 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-data-entry-fresher-experience-cyitechsearch-kolkata-lucknow-agra-0-to-5-years-221026010644"
+    },
+    {
+     "title": "Brand Representative- Freshers/Graduates APPLY NOW! (Lucknow)",
+     "company": "Catalyst Suites",
+     "location": "Lucknow",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3-6 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-brand-representative-freshers-graduates-apply-now-lucknow-catalyst-suites-lucknow-0-to-1-years-111026004550"
+    },
+    {
+     "title": "Customer Care / Call Center /Telecaller/BPO/Fresher /Experience/KPO",
+     "company": "Leading BPO",
+     "location": "Lucknow, Noida, Agra",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-3.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-call-center-telecaller-bpo-fresher-experience-kpo-cyitechsearch-noida-lucknow-agra-0-to-5-years-250926035581"
+    },
+    {
+     "title": "Computer Accountant",
+     "company": "Bansal Hardware Stores",
+     "location": "Lucknow",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.5-2 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-computer-accountant-bansal-hardware-stores-lucknow-0-to-4-years-041026004909"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/data-entry-operator-jobs-in-lucknow?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "7 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). One remote-only card was left out."
+}

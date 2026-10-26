@@ -1,0 +1,170 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T17:04:26Z",
+ "city": "jaipur",
+ "role_hint": "digital_marketing_executive",
+ "query": null,
+ "page_url": "https://www.naukri.com/digital-marketing-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/digital-marketing-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Inside Sales Executive Urgent Hiring",
+     "company": "PlanetSpark",
+     "location": "Jaipur, Kolkata, Bhopal",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "6.5-7.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-inside-sales-executive-urgent-hiring-planetspark-kolkata-bhopal-jaipur-0-to-4-years-200525020133"
+    },
+    {
+     "title": "Meta / Google Ads Specialist Intern",
+     "company": "Gkmt It",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-meta-google-ads-specialist-intern-gkmt-it-jaipur-0-to-1-years-161026504514"
+    },
+    {
+     "title": "Social Media Executive",
+     "company": "Aurum Crafts",
+     "location": "Jaipur(Vaishali Nagar)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-social-media-executive-bullzeye-consulting-jaipur-jaipur-0-to-5-years-160926017218"
+    },
+    {
+     "title": "SEO Intern",
+     "company": "Gkmt It",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-seo-intern-gkmt-it-jaipur-0-to-3-years-161026504659"
+    },
+    {
+     "title": "Performance Marketer",
+     "company": "Genix Entertainment",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.25-4 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-performance-marketer-genix-entertainment-jaipur-0-to-3-years-011026013667"
+    },
+    {
+     "title": "Social Media Executive",
+     "company": "Savista",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-social-media-executive-savista-retreat-jaipur-0-to-3-years-191026501763"
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "IndiaMART",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "4-5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-executive-indiamart-jaipur-0-to-3-years-231026031571"
+    },
+    {
+     "title": "Digital Marketing Blended Process Professional",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-blended-process-professional-daydream-jaipur-0-to-5-years-071026939683"
+    },
+    {
+     "title": "Social Media Marketing Intern",
+     "company": "Gkmt It",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-social-media-marketing-intern-gkmt-it-jaipur-0-to-3-years-161026504799"
+    },
+    {
+     "title": "Sales Executives",
+     "company": "Learnosphere",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executives-learnosphere-jaipur-0-to-2-years-141026507052"
+    },
+    {
+     "title": "Senior Advisor Digital Marketing Voice Process",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-senior-advisor-digital-marketing-voice-process-daydream-jaipur-0-to-5-years-071026932919"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/digital-marketing-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "11 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). One card whose employer was a person's name was left out."
+}

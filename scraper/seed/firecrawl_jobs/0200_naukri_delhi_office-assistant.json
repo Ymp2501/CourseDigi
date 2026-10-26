@@ -1,0 +1,143 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T17:02:04Z",
+ "city": "delhi",
+ "role_hint": "office_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/office-assistant-jobs-in-new-delhi?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/office-assistant-jobs-in-new-delhi?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Back Office Executive/ Operation Support (Fresher BA/ B.Com Graduate)",
+     "company": "LakshmiSri",
+     "location": "New Delhi(Safdarjung Enclave)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-operation-support-fresher-ba-b-com-graduate-lakshmisri-new-delhi-0-to-1-years-290925024309"
+    },
+    {
+     "title": "Opening For Hdfc Ergo - Back Office Executive / Apply Now !!",
+     "company": "EOS Solutions",
+     "location": "New Delhi, Noida",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.5-3.5 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-opening-for-hdfc-ergo-back-office-executive-apply-now-credicus-business-services-noida-new-delhi-0-to-4-years-211026020199"
+    },
+    {
+     "title": "Back Office Assistant",
+     "company": "Indus Parking Services",
+     "location": "Gurugram, Delhi / NCR, Sohna",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.75-3.25 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-assistant-indus-parking-services-gurugram-delhi-ncr-sohna-0-to-1-years-051225021393"
+    },
+    {
+     "title": "Fresher/Banking/Back Office Executive/Mis Executive Ungently Hiring",
+     "company": "Next Business Services India",
+     "location": "Noida, Ghaziabad, Faridabad, Gurugram, Delhi / NCR",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2.25-3.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-fresher-banking-back-office-executive-mis-executive-ungently-hiring-next-business-services-india-noida-ghaziabad-faridabad-gurugram-delhi-ncr-0-to-4-years-230926006199"
+    },
+    {
+     "title": "Back Office Customer Expert",
+     "company": "TP",
+     "location": "New Delhi",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-customer-expert-teleperformance-global-business-private-limited-new-delhi-0-to-5-years-141026927021"
+    },
+    {
+     "title": "Office Assistant",
+     "company": "Golden Vacation",
+     "location": "New Delhi(East of Kailash)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-golden-vacation-new-delhi-0-to-2-years-051026035854"
+    },
+    {
+     "title": "Back Office Executive - Hdfc ERGO Process @Noida Salary 12k",
+     "company": "Eureka Outsourcing Solutions (EOS)",
+     "location": "New Delhi, Noida, Delhi / NCR",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.5-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-hdfc-ergo-process-noida-salary-12k-credicus-business-services-noida-new-delhi-delhi-ncr-0-to-1-years-151026023452"
+    },
+    {
+     "title": "Office Assistant",
+     "company": "Saveer Biotech",
+     "location": "New Delhi(Kotla Mubarakpur), Delhi / NCR",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-3.25 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-saveer-biotech-new-delhi-delhi-ncr-0-to-4-years-281124015618"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/office-assistant-jobs-in-new-delhi?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "8 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). A Gurugram-only card and a remote-only card were left out."
+}

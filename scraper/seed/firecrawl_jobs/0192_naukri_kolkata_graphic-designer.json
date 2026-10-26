@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T16:57:31Z",
+ "city": "kolkata",
+ "role_hint": "graphic_designer",
+ "query": null,
+ "page_url": "https://www.naukri.com/graphic-designer-jobs-in-kolkata?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/graphic-designer-jobs-in-kolkata?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Graphic Designer (Fresher)",
+     "company": "Notion Studios Kolkata",
+     "location": "Kolkata (Ballygunge)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "90,000-1.75 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-fresher-notion-studios-kolkata-kolkata-0-to-2-years-280926029825"
+    },
+    {
+     "title": "Graphic Design Intern",
+     "company": "BUSFAM",
+     "location": "Hybrid - Kolkata (Sector 5 Salt Lake)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "6,000/month",
+     "posted_text": "2 months duration",
+     "job_url": "https://www.naukri.com/job-listings-graphic-design-intern-busfam-kolkata-0-to-1-years-080926015287"
+    },
+    {
+     "title": "Video Editing And Graphic Designer",
+     "company": "Bigarc Analytica",
+     "location": "Kolkata (Salt Lake)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-5 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-video-editing-and-graphic-designer-bigarc-analytica-kolkata-0-to-2-years-211026005989"
+    },
+    {
+     "title": "Graphics Design Intern, Graphics Design Executive",
+     "company": "Stablx",
+     "location": "Kolkata, Hyderabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphics-design-intern-graphics-design-executive-stablx-kolkata-hyderabad-0-to-5-years-081026938278"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Cloudkaptan Consultancy Services",
+     "location": "Kolkata",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "20K per month (Current Role (Apprentice) - 6 Months)",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-cloudkaptan-kolkata-0-to-1-years-161026501409"
+    },
+    {
+     "title": "Video Editor + Motion Graphics Designer",
+     "company": "The Great Indian Studio",
+     "location": "Kolkata (New Town)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-video-editor-motion-graphics-designer-the-great-indian-studio-kolkata-0-to-3-years-011026000379"
+    },
+    {
+     "title": "Graphics Designer Intern",
+     "company": "Turain Software",
+     "location": "Kolkata",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "Unpaid",
+     "posted_text": "Starts within 1 month",
+     "job_url": "https://www.naukri.com/job-listings-graphics-designer-intern-turain-software-pvt-ltd-kolkata-0-to-3-years-051026504004"
+    },
+    {
+     "title": "Graphics Designer",
+     "company": "Webingo Infotech Solution",
+     "location": "Kolkata",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-graphics-designer-webingo-infotech-solutions-llp-kolkata-0-to-2-years-161026500495"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Kushal Polysacks",
+     "location": "Kolkata (Saduli)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "3-3.6 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-kushal-polysacks-kolkata-0-to-2-years-221026018541"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Meetel Computers & Coated Paper Co",
+     "location": "Kolkata (Salt Lake)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.75-2.75 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-meetel-computers-coated-paper-co-kolkata-0-to-5-years-031026005543"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/graphic-designer-jobs-in-kolkata?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "10 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

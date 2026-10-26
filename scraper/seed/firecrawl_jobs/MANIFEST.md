@@ -181,3 +181,19 @@ the ten main cities, Jaipur first: Jaipur, Mumbai, Bengaluru, Hyderabad, Chennai
 - Result after `import-firecrawl-seed -> parse -> dedupe -> tag -> export`: 877 new rows in `exports/job_listings.csv`
   (852 in the ten cities; 776 collected today, 101 older postings that gained a role from the new `roles.yaml` keywords); 213 older
   rows left the file (July dates outside the 90-day window, or pushed out of a full 25-per-(city, role) group).
+
+## 2026-10-26 second round (files 0189-0208)
+
+Same session, same method and filters as files 0067-0188, aimed at the cities with the fewest pages so far
+(Kolkata, Lucknow, Delhi, Ahmedabad) and at Jaipur keywords not tried before (chat process, customer support,
+computer operator, MIS executive, digital marketing).
+
+- **20 files, 184 cards, 100 Firecrawl credits.** Files per city: Jaipur 5, Kolkata 4, Delhi 5, Lucknow 3, Ahmedabad 3.
+- Delhi pages: only cards that list New Delhi, Delhi NCR or Delhi / NCR were kept (Noida-, Gurugram-, Ghaziabad- and
+  Faridabad-only cards were left out).
+- 0193 (Ahmedabad office assistant, page 2): Naukri redirected to the unfiltered page, so 17 old reposts were left out.
+- 0207 (Jaipur MIS executive): the page showed no posted dates; those rows are dated by `seen_at`.
+- Collection stopped when the Firecrawl account ran out of credits (the next five calls returned "Insufficient credits").
+- Result after the same pipeline: 101 new rows in `exports/job_listings.csv` (99 in the ten cities: Kolkata 28,
+  Delhi 21, Lucknow 20, Jaipur 16, Ahmedabad 11); 18 older rows left the file (all pushed out of a full 25-per-(city, role)
+  group by newer rows). `job_listings.csv` now has 3,859 rows.

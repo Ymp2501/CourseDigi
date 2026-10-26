@@ -1,0 +1,224 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T16:57:31Z",
+ "city": "kolkata",
+ "role_hint": "office_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/office-assistant-jobs-in-kolkata?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/office-assistant-jobs-in-kolkata?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Swiggy Process hiring Customer Service Executive(Voice/Chat Process)",
+     "company": "Ayka Communication",
+     "location": "Kolkata, Hyderabad, Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-6 Lacs PA",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-swiggy-process-hiring-customer-service-executive-voice-chat-process-ayka-communication-kolkata-hyderabad-bengaluru-0-to-5-years-261026021961"
+    },
+    {
+     "title": "Job!!!Freshers/Experience/Back office_Non Voice_Leading MNC",
+     "company": "Leading and Reputed MNC BPO",
+     "location": "Kolkata",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.25-4.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-freshers-experience-back-office-non-voice-leading-mnc-precise-talent-hunt-kolkata-0-to-5-years-071026933268"
+    },
+    {
+     "title": "Walk-in || Customer Support Executive",
+     "company": "Wipro",
+     "location": "Kolkata",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "50,000-2 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-wipro-kolkata-0-to-1-years-081026000163"
+    },
+    {
+     "title": "Opening For Non voice process - Kolkata",
+     "company": "Cognizant",
+     "location": "Kolkata",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-opening-for-non-voice-process-kolkata-cognizant-kolkata-0-to-0-years-261026002456"
+    },
+    {
+     "title": "Office Administration / Back Office Operations",
+     "company": "Dolphin Hosiery & Garments",
+     "location": "Kolkata(Baguihati)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-office-administration-back-office-operations-dolphin-hosiery-garments-kolkata-0-to-2-years-081026017465"
+    },
+    {
+     "title": "Jr Office Assistant",
+     "company": "R M Sinha And Co",
+     "location": "Kolkata",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-jr-office-assistant-r-m-sinha-amp-amp-co-kolkata-0-to-2-years-191026500031"
+    },
+    {
+     "title": "Back Office Executive & Hand Model",
+     "company": "Nestasia",
+     "location": "Kolkata",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1-2 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-hand-model-nestasia-kolkata-0-to-2-years-270226004622"
+    },
+    {
+     "title": "Job_Customer Support_Chat process/Back Office/Non voice/Voice",
+     "company": "Precise Talent Hunt",
+     "location": "Kolkata",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.25-4.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-chat-process-back-office-non-voice-voice-precise-talent-hunt-kolkata-0-to-5-years-071026932377"
+    },
+    {
+     "title": "Hiring_Customer Support_Chat process/Back Office/Non voice/Voice",
+     "company": "Precise Talent Hunt",
+     "location": "Kolkata",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.25-4.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-customer-support-chat-process-back-office-non-voice-voice-precise-talent-hunt-kolkata-0-to-5-years-071026932051"
+    },
+    {
+     "title": "Back Office Assistant",
+     "company": "VIC Wealth Imf Llp",
+     "location": "Kolkata",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-1.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-assistant-vic-wealth-imf-llp-kolkata-0-to-1-years-081026023336"
+    },
+    {
+     "title": "Back Office Manager",
+     "company": "Rangana Creations",
+     "location": "Kolkata(Rafi Ahmed Kidwai Road)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-manager-rangana-creations-kolkata-0-to-5-years-231026032382"
+    },
+    {
+     "title": "Back Office Executive",
+     "company": "Leading Client",
+     "location": "Kolkata",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-atharv-consultants-kolkata-0-to-2-years-051026908170"
+    },
+    {
+     "title": "BACK OFFICE Professional",
+     "company": "MMC Consultancy",
+     "location": "Kolkata",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-professional-mmc-consultancy-kolkata-0-to-2-years-161026501820"
+    },
+    {
+     "title": "Office Assistant",
+     "company": "SB Jewellery",
+     "location": "Kolkata(Howrah)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "90,000-1.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-sb-jewellery-kolkata-0-to-1-years-121026018107"
+    },
+    {
+     "title": "A Leather goods company is looking For the post of Office Executive",
+     "company": "a Fashions",
+     "location": "Kolkata(Topsia)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.2-2.4 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-a-leather-goods-company-is-looking-for-the-post-of-office-executive-a-fashions-kolkata-0-to-2-years-221026025943"
+    },
+    {
+     "title": "FRONT OFFICE Professional",
+     "company": "MMC Consultancy",
+     "location": "Kolkata",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-professional-mmc-consultancy-kolkata-0-to-2-years-161026501819"
+    },
+    {
+     "title": "Executive Assistant To Chief Executive Officer",
+     "company": "Webingo Infotech Solutions Llp",
+     "location": "Kolkata(Sector 5 Salt Lake)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.8-3 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-assistant-to-chief-executive-officer-webingo-infotech-solutions-llp-kolkata-0-to-4-years-241026005658"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/office-assistant-jobs-in-kolkata?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "17 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). One card whose link named a person instead of an employer was left out."
+}

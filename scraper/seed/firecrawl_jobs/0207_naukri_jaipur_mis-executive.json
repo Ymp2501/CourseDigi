@@ -1,0 +1,251 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T17:04:26Z",
+ "city": "jaipur",
+ "role_hint": "mis_executive",
+ "query": null,
+ "page_url": "https://www.naukri.com/mis-executive-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/mis-executive-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Data Entry Operator",
+     "company": "Taskova Innovations",
+     "location": "Jaipur(Pratap Nagar)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.8-2.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operator-taskova-innovations-jaipur-0-to-3-years-261026006424"
+    },
+    {
+     "title": "Data Entry Operator || Normet India (Third Party)",
+     "company": "Normet",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operator-normet-india-third-party-normet-jaipur-0-to-2-years-061026007647"
+    },
+    {
+     "title": "Back Office Operation/backend /data Entry/analyst",
+     "company": "Futurepro Global Outsourcing",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-back-office-operation-backend-data-entry-analyst-futurepro-global-outsourcing-private-limited-jaipur-0-to-2-years-261026501977"
+    },
+    {
+     "title": "Meta Ads Intern",
+     "company": "Vaibhav Global",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-meta-ads-intern-vaibhav-global-ltd-jaipur-0-to-1-years-261026505172"
+    },
+    {
+     "title": "Back Office Executive| International BPO",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-international-bpo-talent-acquaintance-jaipur-0-to-5-years-051026911188"
+    },
+    {
+     "title": "MIS Executive Excel and Compliance",
+     "company": "Kedia Corporate Advisors",
+     "location": "Jaipur(New Sanganer Road)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-mis-executive-excel-and-compliance-kedia-corporate-advisors-jaipur-0-to-3-years-230525021541"
+    },
+    {
+     "title": "Research Executive- On Contract",
+     "company": "Crisil",
+     "location": "Jaipur, Mumbai, Ahmedabad",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-research-executive-on-contract-crisil-limited-mumbai-ahmedabad-jaipur-0-to-3-years-141026026156"
+    },
+    {
+     "title": "Data_analyst",
+     "company": "Memorres Digital",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-memorres-digital-private-limited-jaipur-0-to-2-years-221026502323"
+    },
+    {
+     "title": "Back Office Executive",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-atharv-consultants-jaipur-0-to-2-years-051026908176"
+    },
+    {
+     "title": "Back Office Operations Executive",
+     "company": "Nexus Secure Insurance Services",
+     "location": "Jaipur(Nirman Nagar)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.2-1.44 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-back-office-operations-executive-nexus-secure-insurance-services-jaipur-0-to-1-years-191026009311"
+    },
+    {
+     "title": "Research Associate",
+     "company": "Atree",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-research-associate-atree-jaipur-0-to-2-years-231026502945"
+    },
+    {
+     "title": "Account Executive",
+     "company": "SK Finance",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1-3.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-sk-finance-jaipur-0-to-3-years-221026028391"
+    },
+    {
+     "title": "Sales Executives",
+     "company": "Learnosphere",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-sales-executives-learnosphere-jaipur-0-to-2-years-141026507052"
+    },
+    {
+     "title": "Marketing Executive (Medical Representative)",
+     "company": "Tablets India",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-marketing-executive-medical-representative-tablets-india-ltd-jaipur-0-to-2-years-261026502586"
+    },
+    {
+     "title": "Mis Executive",
+     "company": "Nifa Infocomp Services",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "84,000-2.4 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-mis-executive-nifa-infocomp-services-jaipur-0-to-2-years-270826011259"
+    },
+    {
+     "title": "Product and Operations Manager",
+     "company": "Ascend Capital",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-product-and-operations-manager-ascend-capital-jaipur-0-to-1-years-030826012823"
+    },
+    {
+     "title": "Account Executive",
+     "company": "In Time Tec",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-in-time-tec-jaipur-0-to-1-years-261026020533"
+    },
+    {
+     "title": "Mis Executive",
+     "company": "Mittsure Technologies",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "50,000-2 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-mis-executive-mittsure-technologies-jaipur-0-to-2-years-141026022117"
+    },
+    {
+     "title": "Senior Officer - CAT Axis",
+     "company": "Axis Max Life Insurance",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-senior-officer-cat-axis-axis-max-life-insurance-limited-kota-jaipur-bikaner-jodhpur-0-to-5-years-231026503590"
+    },
+    {
+     "title": "Academic Counsellor",
+     "company": "Hike Education",
+     "location": "Jaipur",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-academic-counsellor-hike-education-jaipur-0-to-4-years-211026023894"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/mis-executive-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "20 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). The page showed no posted dates."
+}

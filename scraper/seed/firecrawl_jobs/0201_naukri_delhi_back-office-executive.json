@@ -1,0 +1,125 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T17:02:04Z",
+ "city": "delhi",
+ "role_hint": "back_office_executive",
+ "query": null,
+ "page_url": "https://www.naukri.com/back-office-jobs-in-new-delhi?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/back-office-jobs-in-new-delhi?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Opening For Hdfc Ergo - Back Office Executive / Apply Now !!",
+     "company": "EOS Solutions",
+     "location": "New Delhi, Noida",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.5-3.5 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-opening-for-hdfc-ergo-back-office-executive-apply-now-credicus-business-services-noida-new-delhi-0-to-4-years-211026020199"
+    },
+    {
+     "title": "Urgent Hiring For Back Office Executive - HSC Pass / Apply Now !!",
+     "company": "Eureka Outsourcing Solutions",
+     "location": "New Delhi, Noida",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.25-3.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-back-office-executive-hsc-pass-apply-now-credicus-business-services-noida-new-delhi-0-to-3-years-151026026838"
+    },
+    {
+     "title": "Fresher/Banking/Back Office Executive/Mis Executive Ungently Hiring",
+     "company": "Next Business Services India",
+     "location": "Noida, Ghaziabad, Faridabad, Gurugram, Delhi / NCR",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2.25-3.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-fresher-banking-back-office-executive-mis-executive-ungently-hiring-next-business-services-india-noida-ghaziabad-faridabad-gurugram-delhi-ncr-0-to-4-years-230926006199"
+    },
+    {
+     "title": "Vacancy For Back Office Executive - Hdfc Ergo / Day Shift @Noida",
+     "company": "Eureka Outsourcing Solutions (EOS)",
+     "location": "New Delhi, Noida, Delhi / NCR",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.25-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-vacancy-for-back-office-executive-hdfc-ergo-day-shift-noida-credicus-business-services-noida-new-delhi-delhi-ncr-0-to-3-years-051026032914"
+    },
+    {
+     "title": "Back Office Executive",
+     "company": "Leading Client",
+     "location": "New Delhi",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-atharv-consultants-new-delhi-0-to-2-years-051026908157"
+    },
+    {
+     "title": "Back Office Executive - Hdfc ERGO Process @Noida Salary 12k",
+     "company": "Eureka Outsourcing Solutions (EOS)",
+     "location": "New Delhi, Noida, Delhi / NCR",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.5-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-hdfc-ergo-process-noida-salary-12k-credicus-business-services-noida-new-delhi-delhi-ncr-0-to-1-years-151026023452"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/back-office-jobs-in-new-delhi?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "6 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Noida/Gurugram-only cards and one old repost ('3+ weeks ago', id dated Feb 2025) were left out."
+}

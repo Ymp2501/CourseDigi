@@ -9,7 +9,12 @@ GOAL
 WHAT WAS DONE
 - No Apify key on this computer, so jobs were collected with Firecrawl
   (the Firecrawl connected to Claude), from Naukri search pages.
-- 122 pages collected, 1,060 job cards, about 680 Firecrawl credits.
+- Two rounds, until the Firecrawl credits ran out:
+    round 1: 122 pages, 1,060 job cards, about 680 credits
+    round 2:  20 pages,   184 job cards,       100 credits
+              (Kolkata, Lucknow, Delhi, Ahmedabad, and new Jaipur
+               searches: chat process, customer support, computer
+               operator, MIS executive, digital marketing)
 - Each card links to one real Naukri job page. Cards from other cities
   (Noida, Gurugram ...), "remote only", employers that were a person's name
   or a phone number, and very old reposts were left out.
@@ -20,43 +25,45 @@ WHAT WAS DONE
 
 RESULT (scraper/exports/job_listings.csv)
                  before   after   new   shown on site today*
-  Jaipur           367     483    167     0 -> 161
+  Jaipur           367     493    179     0 -> 172
   Mumbai           282     379    147   177 -> 305
-  Bengaluru        241     336    108   128 -> 222
+  Bengaluru        241     337    109   128 -> 223
   Chennai          265     335     78   147 -> 222
-  Pune             264     310     68   140 -> 205
-  Hyderabad        199     280     86   125 -> 201
-  Lucknow          269     275     40     0 -> 37
-  Delhi            185     233     55    85 -> 134
-  Ahmedabad        194     232     59    98 -> 148
-  Kolkata          144     186     44    77 -> 117
-  Top 10 total    2410    3049    852   977 -> 1752
-  All 21 cities   3112    3776    877  1209 -> 1992
+  Pune             264     310     69   140 -> 205
+  Hyderabad        199     281     87   125 -> 202
+  Lucknow          269     293     60     0 -> 57
+  Delhi            185     253     76    85 -> 155
+  Ahmedabad        194     242     70    98 -> 159
+  Kolkata          144     207     72    77 -> 145
+  Top 10 total    2410    3130    947   977 -> 1845
+  All 21 cities   3112    3859    974  1209 -> 2087
   * the website shows a job for 30 days after its date.
-- 213 older jobs left the file (dated July, or pushed out because a
+- 227 older jobs left the file (dated July, or pushed out because a
   city + role already had the maximum of 25 listings).
 
 NOT REACHED
-- 877 new, not 2000. Reasons:
-  1. Indeed, Apna, WorkIndia, SimplyHired and PlacementIndia block Firecrawl;
+- 974 new, not 2000. Reasons:
+  1. The Firecrawl credits ran out (stopped at "Insufficient credits").
+  2. Indeed, Apna, WorkIndia, SimplyHired and PlacementIndia block Firecrawl;
      only Naukri worked.
-  2. Jaipur has few fresher jobs on Naukri; most pages repeated the same jobs.
-  3. Delhi pages on Naukri are mostly Noida/Gurugram jobs (not a CourseDigi city).
-  4. Firecrawl said the credits are running low, so collection was stopped
-     (the weekly job check also uses Firecrawl).
+  3. Jaipur has few fresher jobs on Naukri; most pages repeated the same jobs
+     (in round 2, 22 of the Jaipur cards were already in the file).
+  4. Delhi pages on Naukri are mostly Noida/Gurugram jobs (not a CourseDigi city).
 
 TESTS
-- Scraper: 324 tests pass. Backend: 298 pass, 2 skipped.
-- All 3776 listings load into the backend with 0 errors
+- Scraper: 307 tests pass. Backend: 310 pass, 2 skipped. Data check
+  (shared/validate.py): no errors.
+- All 3859 listings load into the backend with 0 errors
   (with the job-board sources switched on, as on the live server).
 
 STILL TO DO
-1. Another job refresh with Apify was started today on GitHub (commits
+1. Firecrawl has no credits left. The weekly job check also uses Firecrawl,
+   so add credits before it runs.
+2. Another job refresh with Apify was started today on GitHub (commits
    "Job refresh 2026-10-26 ... (checkpoint)", about 150 Apify seed files).
    Those files are not in the exports yet. When that refresh finishes and
    rebuilds the exports, it will include these Firecrawl jobs too (same branch).
-   That is the best way to get the remaining ~1100 jobs.
-2. Top up Firecrawl credits before the weekly job check runs.
+   That is the best way to get the remaining ~1000 jobs.
 3. On this computer, commit 8615e04 ("weekly Apify collector and a check that
    every listed job is still open") was never pushed, and GitHub now has a
    different Apify tool (scraper/tools/apify_to_seed.py). Only today's job data

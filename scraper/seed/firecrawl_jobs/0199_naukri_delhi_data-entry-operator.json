@@ -1,0 +1,125 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T17:02:04Z",
+ "city": "delhi",
+ "role_hint": "data_entry_operator",
+ "query": null,
+ "page_url": "https://www.naukri.com/data-entry-operator-jobs-in-new-delhi?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/data-entry-operator-jobs-in-new-delhi?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Data Entry Executive | Work From Home & Office Both",
+     "company": "Velnix Consultant",
+     "location": "Delhi NCR",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-executive-work-from-home-office-both-velnix-consultant-delhi-ncr-0-to-4-years-231026031816"
+    },
+    {
+     "title": "Data Entry Executive | Work From Home & Office Both",
+     "company": "Gens Hiree",
+     "location": "Delhi NCR",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-executive-work-from-home-office-both-gens-hiree-delhi-ncr-0-to-4-years-251026005144"
+    },
+    {
+     "title": "Data Entry Operator - Fresher",
+     "company": "INFOMAX MANAGEMENT SERVICES INDIA PRIVATE LIMITED",
+     "location": "New Delhi",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "90,000-1.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operator-fresher-unimax-new-delhi-0-to-1-years-081026033495"
+    },
+    {
+     "title": "Fresher Data Entry Operator",
+     "company": "INFOMAX MANAGEMENT SERVICES INDIA PRIVATE LIMITED",
+     "location": "New Delhi",
+     "experience_text": "0 Yrs",
+     "salary_text": "90,000-1 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-fresher-data-entry-operator-unimax-new-delhi-0-to-0-years-151026020885"
+    },
+    {
+     "title": "Data Entry Operator",
+     "company": "JJ India Services",
+     "location": "New Delhi",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.5-2 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operator-jj-india-delhi-new-delhi-0-to-4-years-171026012223"
+    },
+    {
+     "title": "Data Entry And Computer Operator",
+     "company": "V N Engineering Company",
+     "location": "New Delhi",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.25-2.25 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-and-computer-operator-v-n-engineering-company-new-delhi-0-to-2-years-221026031079"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/data-entry-operator-jobs-in-new-delhi?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "6 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Cards outside Delhi (Noida, Chennai/Gurugram/Bengaluru), a remote-only card and a card whose employer was a person's name were left out."
+}
