@@ -1,0 +1,75 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "Bg3lMtUDf2ufKFwm2",
+ "fetched_at": "2026-10-26T07:02:32.316Z",
+ "city": "jaipur",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Jaipur",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0015,
+ "items": [
+  {
+   "source_job_id": "702f413cfcc81678",
+   "title": "iti electrician",
+   "company": "Kamal Auto Finance",
+   "location": "Jaipur",
+   "salary_text": "₹8,600 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T10:43:09.768Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=702f413cfcc81678"
+  },
+  {
+   "source_job_id": "98683c5985d70122",
+   "title": "Electrician",
+   "company": "UV OVERSEAS",
+   "location": "Jaipur",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T08:21:38.882Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=98683c5985d70122"
+  },
+  {
+   "source_job_id": "88184f28a71d51f2",
+   "title": "Engineering Associate - Electrician",
+   "company": "Marriott International",
+   "location": "Jaipur",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=88184f28a71d51f2"
+  },
+  {
+   "source_job_id": "b69da35e69518b04",
+   "title": "Solar technician",
+   "company": "Swastik group of industries",
+   "location": "Jaipur",
+   "salary_text": "₹13,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T09:35:20.650Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b69da35e69518b04"
+  },
+  {
+   "source_job_id": "e58483876e8f1486",
+   "title": "Air Conditioner / Electrician",
+   "company": "BRITISH INTERNATIONAL SCHOOL",
+   "location": "Jaipur",
+   "salary_text": "₹16,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T02:44:53.701Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e58483876e8f1486"
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "wVpF8aWt1XvVH61hf",
+ "fetched_at": "2026-10-26T07:02:27.233Z",
+ "city": "mumbai",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Mumbai",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 22,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0032,
+ "items": [
+  {
+   "source_job_id": "8456e2074622caed",
+   "title": "Solar technician",
+   "company": "FRS MANGEMENT PVT LTD",
+   "location": "Mumbai",
+   "salary_text": "₹250,000 - ₹370,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T17:16:58.625Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8456e2074622caed"
+  },
+  {
+   "source_job_id": "e07fe45422fa88ee",
+   "title": "Solar technician",
+   "company": "PRC Transline",
+   "location": "Mumbai",
+   "salary_text": "₹30,000 - ₹40,131 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T07:34:53.366Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e07fe45422fa88ee"
+  },
+  {
+   "source_job_id": "0988e49dd3362a9d",
+   "title": "Electrical Technician or Electrician",
+   "company": "ICONIC BUSINESS SOLUTION LLP",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T18:49:03.502Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0988e49dd3362a9d"
+  },
+  {
+   "source_job_id": "3742b9c9e4526e79",
+   "title": "Electrician",
+   "location": "MH (outside the city)",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-12T10:11:02.382Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3742b9c9e4526e79"
+  },
+  {
+   "source_job_id": "61842dcaa6bdd469",
+   "title": "Electrician",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T04:49:58.533Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=61842dcaa6bdd469"
+  },
+  {
+   "source_job_id": "c3809e463d84170d",
+   "title": "Electrician",
+   "company": "Atlas Copco Group",
+   "location": "Mumbai",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-19T21:34:21.204Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c3809e463d84170d"
+  },
+  {
+   "source_job_id": "81394d325fe511cb",
+   "title": "Electrician",
+   "company": "immortal facility management",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T13:37:47.150Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=81394d325fe511cb"
+  },
+  {
+   "source_job_id": "e796f8d22ed99360",
+   "title": "Electrician",
+   "company": "LUXERUS",
+   "location": "Mumbai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T09:23:18.677Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e796f8d22ed99360"
+  },
+  {
+   "source_job_id": "bb7d0e279960e7d0",
+   "title": "Electrician",
+   "company": "S M ELECTRICAL WORKS",
+   "location": "Mumbai",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T07:07:57.295Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bb7d0e279960e7d0"
+  },
+  {
+   "source_job_id": "d91fd296c8d0baa7",
+   "title": "Electrician",
+   "location": "Mumbai",
+   "salary_text": "₹30,000 - ₹38,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T04:21:31.785Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d91fd296c8d0baa7"
+  },
+  {
+   "source_job_id": "8ec610e7da1d6ee8",
+   "title": "Electrician",
+   "company": "ST WILLIBRORD HIGH SCHOOL",
+   "location": "Mumbai",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T07:20:34.974Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8ec610e7da1d6ee8"
+  },
+  {
+   "source_job_id": "3545fa59f7308e00",
+   "title": "Fresher Electrician",
+   "company": "Maritime IMPEX",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Student job, Permanent, Full-time",
+   "posted_at": "2026-10-18T13:45:31.187Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3545fa59f7308e00"
+  },
+  {
+   "source_job_id": "d5ae237d83e1addf",
+   "title": "Electrician",
+   "company": "ICONIC BUSINESS SOLUTION LLP",
+   "location": "Mumbai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T12:41:03.167Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d5ae237d83e1addf"
+  },
+  {
+   "source_job_id": "843b208b905577cc",
+   "title": "Electrician, Maintenance and Technician",
+   "company": "SynSmart",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T06:58:54.477Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=843b208b905577cc"
+  },
+  {
+   "source_job_id": "5e75e9b8c296ee05",
+   "title": "iti electrician",
+   "location": "Mumbai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-13T05:18:17.150Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5e75e9b8c296ee05"
+  },
+  {
+   "source_job_id": "e32b5b49d1787777",
+   "title": "Factory Electrician - Karjat / Khalapur",
+   "company": "Nelson Infotech",
+   "location": "MH (outside the city)",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T06:58:24.209Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e32b5b49d1787777"
+  },
+  {
+   "source_job_id": "31bad42e562c91c9",
+   "title": "iti electrician",
+   "company": "Net Tech Ltd",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T12:28:09.663Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=31bad42e562c91c9"
+  },
+  {
+   "source_job_id": "87b0cb75c64a9ecc",
+   "title": "Electrician",
+   "company": "Al Samia Enterprises",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T13:31:45.759Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=87b0cb75c64a9ecc"
+  },
+  {
+   "source_job_id": "908649b2baf41235",
+   "title": "ITI Electrician (Fresher)",
+   "company": "immortal facility management",
+   "location": "Mumbai",
+   "salary_text": "₹13,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T05:38:51.202Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=908649b2baf41235"
+  },
+  {
+   "source_job_id": "412dfe2c48b69635",
+   "title": "ITI Electrician",
+   "company": "Al Samia Enterprises",
+   "location": "Mumbai",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T06:30:28.980Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=412dfe2c48b69635"
+  },
+  {
+   "source_job_id": "f1ea3ff32c77b9f6",
+   "title": "Marine AC/Genset Electrician cum Technician",
+   "company": "Dankris Power Systems",
+   "location": "Mumbai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T13:13:48.957Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f1ea3ff32c77b9f6"
+  },
+  {
+   "source_job_id": "2091ccdc917dfa56",
+   "title": "Job Opening for Electrician for Maharashtra",
+   "company": "Citizen Industries",
+   "location": "Mumbai",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T07:38:25.302Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2091ccdc917dfa56"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "GrRrTiQTsq8bhfzQv",
+ "fetched_at": "2026-10-26T07:02:24.031Z",
+ "city": "bengaluru",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Bengaluru",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 14,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0024,
+ "items": [
+  {
+   "source_job_id": "4f8f6fff9dad8069",
+   "title": "Electrician",
+   "company": "Lucid Technologies",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T06:27:32.408Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4f8f6fff9dad8069"
+  },
+  {
+   "source_job_id": "e21205bb9405f874",
+   "title": "ITI electrician Technician",
+   "company": "Mahalaxmi Safety Solutions",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T10:18:55.555Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e21205bb9405f874"
+  },
+  {
+   "source_job_id": "0acab2d5210aef19",
+   "title": "Electrician",
+   "company": "TJN Constructions Pvt. Ltd.",
+   "location": "Bengaluru",
+   "salary_text": "₹11,146 - ₹28,739 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T05:54:27.531Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0acab2d5210aef19"
+  },
+  {
+   "source_job_id": "0b00571a9ebe6b5a",
+   "title": "Assembly Electrician (Panel Wiring)",
+   "company": "Vi technosolutions",
+   "location": "Bengaluru",
+   "salary_text": "₹400,000 - ₹500,000 a year",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T07:44:42.890Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0b00571a9ebe6b5a"
+  },
+  {
+   "source_job_id": "c023b0b0a05b4efc",
+   "title": "Electrician LT Circuit & Panels",
+   "location": "Bengaluru",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T07:25:11.634Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c023b0b0a05b4efc"
+  },
+  {
+   "source_job_id": "385a177b987abcb9",
+   "title": "Electrician – Electrical Wiring",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T05:36:17.716Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=385a177b987abcb9"
+  },
+  {
+   "source_job_id": "a20895e6a8d44a8a",
+   "title": "ITI Electrician / Diploma Trainee",
+   "company": "TRANSGEAR ELECTRICAL SERVICES",
+   "location": "Bengaluru",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T05:32:07.047Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a20895e6a8d44a8a"
+  },
+  {
+   "source_job_id": "6df053771632820d",
+   "title": "Electrician",
+   "company": "Appz Solutions",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T05:14:48.075Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6df053771632820d"
+  },
+  {
+   "source_job_id": "cab676748d3a6316",
+   "title": "Electrician",
+   "company": "Accor",
+   "location": "Bengaluru",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T06:51:27.379Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cab676748d3a6316"
+  },
+  {
+   "source_job_id": "445ce3b85954c939",
+   "title": "Electrician",
+   "company": "teg",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T14:00:29.111Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=445ce3b85954c939"
+  },
+  {
+   "source_job_id": "e5be22052f8aad4c",
+   "title": "Car Electrician",
+   "company": "Bosch Car Service - EZYMan Business Services LLP",
+   "location": "Bengaluru",
+   "employment_type": "Permanent, Full-time, Volunteer",
+   "posted_at": "2026-10-24T07:08:12.587Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e5be22052f8aad4c"
+  },
+  {
+   "source_job_id": "0f8d346f271d567f",
+   "title": "Electrician - Car Service",
+   "company": "EZYMan Business Services",
+   "location": "Bengaluru",
+   "employment_type": "Permanent, Full-time, Volunteer",
+   "posted_at": "2026-10-24T07:10:51.624Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0f8d346f271d567f"
+  },
+  {
+   "source_job_id": "5ad4b3574315e42b",
+   "title": "Electrician",
+   "company": "woknstove foodworks pvt ltd \"samosa singh\"",
+   "location": "Bengaluru",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-19T12:57:32.663Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5ad4b3574315e42b"
+  },
+  {
+   "source_job_id": "db55996d3b98c4b4",
+   "title": "Electrician",
+   "company": "Canadian International School",
+   "location": "Bengaluru",
+   "salary_text": "₹10,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-12T09:54:15.689Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=db55996d3b98c4b4"
+  }
+ ]
+}

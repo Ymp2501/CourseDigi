@@ -1,0 +1,122 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "dH7u1Ri8uGIQ294QE",
+ "fetched_at": "2026-10-26T07:03:31.930Z",
+ "city": "bengaluru",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Bengaluru",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 10,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.002,
+ "items": [
+  {
+   "source_job_id": "6ee81c5aec414602",
+   "title": "Plumber/Pipefitter",
+   "location": "Bengaluru",
+   "salary_text": "₹25,000 - ₹34,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T11:19:58.461Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6ee81c5aec414602"
+  },
+  {
+   "source_job_id": "5247a73bc57d87e4",
+   "title": "Multi Skilled Fitter",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-12T07:07:59.359Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5247a73bc57d87e4"
+  },
+  {
+   "source_job_id": "b1887642f8c0da1b",
+   "title": "iti fitter",
+   "location": "Bengaluru",
+   "salary_text": "₹14,000 - ₹16,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-12T15:15:25.217Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b1887642f8c0da1b"
+  },
+  {
+   "source_job_id": "ff015b3cff099afa",
+   "title": "CNC Operator",
+   "company": "Aditya Auto Components",
+   "location": "Bengaluru",
+   "salary_text": "₹16,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T04:19:35.477Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ff015b3cff099afa"
+  },
+  {
+   "source_job_id": "8fddbf9c48cc8ec0",
+   "title": "Iti fitter",
+   "company": "Personal Work",
+   "location": "Bengaluru",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T11:21:06.054Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8fddbf9c48cc8ec0"
+  },
+  {
+   "source_job_id": "5a3da1168d640ade",
+   "title": "CNC Operator",
+   "company": "Global career tech park",
+   "location": "Bengaluru",
+   "salary_text": "₹23,000 - ₹23,354 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-18T21:03:07.417Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5a3da1168d640ade"
+  },
+  {
+   "source_job_id": "9070dde308894299",
+   "title": "VMC/CNC Operator",
+   "company": "Ibex Engineering pvt ltd",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T12:27:24.721Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9070dde308894299"
+  },
+  {
+   "source_job_id": "e5748815cd1e9736",
+   "title": "CNC Operator",
+   "company": "Mayon Infra Project Private Limited",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T07:08:21.919Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e5748815cd1e9736"
+  },
+  {
+   "source_job_id": "4f98cfb8922465f1",
+   "title": "CNC Operator",
+   "company": "Appsource Services Pvt. Ltd",
+   "location": "Bengaluru",
+   "salary_text": "₹400,000 - ₹500,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T05:39:09.149Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4f98cfb8922465f1"
+  },
+  {
+   "source_job_id": "395f2f8b87ef6e3d",
+   "title": "CNC Operator & Manual Setter",
+   "location": "Bengaluru",
+   "salary_text": "₹20,000 - ₹34,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-12T13:03:22.579Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=395f2f8b87ef6e3d"
+  }
+ ]
+}

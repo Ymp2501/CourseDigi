@@ -1,0 +1,95 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "nKvkacsQiSeZEkGkw",
+ "fetched_at": "2026-10-26T07:03:27.154Z",
+ "city": "delhi",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Delhi",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0017,
+ "items": [
+  {
+   "source_job_id": "83d31dd80ce19f73",
+   "title": "Welder cum fitter",
+   "company": "Talent Bridge Consultancy",
+   "location": "DL (outside the city)",
+   "salary_text": "₹18,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T10:43:14.597Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=83d31dd80ce19f73"
+  },
+  {
+   "source_job_id": "5174cabc3a467b74",
+   "title": "Apprentice Plumber",
+   "company": "Incygys Automation Pvt Ltd",
+   "location": "DL (outside the city)",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T11:36:39.179Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5174cabc3a467b74"
+  },
+  {
+   "source_job_id": "fbc5cb5aa671239d",
+   "title": "Plumber",
+   "company": "Svelte Hotel & Personal Suites",
+   "location": "Delhi",
+   "salary_text": "₹22,000 - ₹23,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T12:13:10.823Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fbc5cb5aa671239d"
+  },
+  {
+   "source_job_id": "0d7c8446a9977ec9",
+   "title": "Mechanical Fitter",
+   "company": "Daya charan&company",
+   "location": "Delhi",
+   "salary_text": "₹18,000 - ₹28,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T10:18:33.886Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0d7c8446a9977ec9"
+  },
+  {
+   "source_job_id": "10fc241186275d50",
+   "title": "Fabrication fitter",
+   "location": "Delhi",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T06:53:52.135Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=10fc241186275d50"
+  },
+  {
+   "source_job_id": "55bbbe4fed64bb00",
+   "title": "Plumber",
+   "company": "Gravity Square",
+   "location": "DL (outside the city)",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T05:12:44.357Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=55bbbe4fed64bb00"
+  },
+  {
+   "source_job_id": "6cc591703baab164",
+   "title": "Plumber",
+   "location": "DL (outside the city)",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-17T05:16:47.638Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6cc591703baab164"
+  }
+ ]
+}

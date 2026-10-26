@@ -1,0 +1,46 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "L5QxKjo5uGxuOaOWn",
+ "fetched_at": "2026-10-26T07:03:30.214Z",
+ "city": "jaipur",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Jaipur",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "2156e66bcc5b3c7b",
+   "title": "Plumber",
+   "company": "BRITISH INTERNATIONAL SCHOOL",
+   "location": "Jaipur",
+   "salary_text": "₹12,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T02:40:12.070Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2156e66bcc5b3c7b"
+  },
+  {
+   "source_job_id": "9515c6fbc51ecc1d",
+   "title": "Maintenance Fitter",
+   "company": "Derewala Industries ltd.",
+   "location": "Jaipur",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T11:59:17.541Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9515c6fbc51ecc1d"
+  }
+ ]
+}
