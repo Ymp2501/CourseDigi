@@ -1,0 +1,37 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "gIIjP0WrpYhqbS9Rf",
+ "fetched_at": "2026-10-26T14:09:52.611Z",
+ "city": "patna",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Patna",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0011,
+ "items": [
+  {
+   "source_job_id": "faee680e9ff5ff5b",
+   "title": "Website & Social Media Executive",
+   "company": "shivjee sah saw mill",
+   "location": "BR (outside the city)",
+   "salary_text": "₹12,000 - ₹16,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T06:33:47.338Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=faee680e9ff5ff5b"
+  }
+ ]
+}
