@@ -1,0 +1,134 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "vBfkOXkTPUy2hLgef",
+ "fetched_at": "2026-10-26T07:04:39.285Z",
+ "city": "jaipur",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Jaipur",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 11,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0021,
+ "items": [
+  {
+   "source_job_id": "eafec55da4fe74f5",
+   "title": "Social Media Executive",
+   "company": "Majestea Marketing",
+   "location": "Jaipur",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T07:33:30.871Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eafec55da4fe74f5"
+  },
+  {
+   "source_job_id": "213e808d98f07c4d",
+   "title": "Graphic designer And Social media Executive",
+   "location": "Jaipur",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-26T06:38:03.550Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=213e808d98f07c4d"
+  },
+  {
+   "source_job_id": "93018dca7c456d19",
+   "title": "Social Media Executive",
+   "company": "Modus",
+   "location": "Jaipur",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T05:52:07.103Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=93018dca7c456d19"
+  },
+  {
+   "source_job_id": "57a9ded1cd70b5ec",
+   "title": "Social Media Executive",
+   "company": "kuber mart industries pvt ltd prahladpura jaipur",
+   "location": "Jaipur",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T07:45:51.595Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=57a9ded1cd70b5ec"
+  },
+  {
+   "source_job_id": "7e5dbc863fa13056",
+   "title": "Social Media Executive",
+   "company": "Entity Digital Sports Pvt. Ltd.",
+   "location": "Jaipur",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T09:38:43.610Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7e5dbc863fa13056"
+  },
+  {
+   "source_job_id": "ffab3b507bb1a913",
+   "title": "Social Media Executive",
+   "company": "Snapivite International Private Limited",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T10:38:36.285Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ffab3b507bb1a913"
+  },
+  {
+   "source_job_id": "19e398f895493aca",
+   "title": "Social Media Executive",
+   "company": "WsCube Tech",
+   "location": "Jaipur",
+   "salary_text": "₹20,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T06:38:45.963Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=19e398f895493aca"
+  },
+  {
+   "source_job_id": "ab46345a8ec26b6e",
+   "title": "Social Media Executive",
+   "company": "MAA SATTI JEWELS",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T04:51:42.373Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ab46345a8ec26b6e"
+  },
+  {
+   "source_job_id": "af3961f18a481ec0",
+   "title": "Social Media Executive",
+   "location": "Jaipur",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T12:24:10.189Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=af3961f18a481ec0"
+  },
+  {
+   "source_job_id": "a56605f50916756d",
+   "title": "Social Media Executive",
+   "company": "Logical Infosoft Pvt. Ltd",
+   "location": "Jaipur",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-26T05:10:42.475Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a56605f50916756d"
+  },
+  {
+   "source_job_id": "8f9ed6723ab19cf9",
+   "title": "Content Writer & Social Media Executive",
+   "company": "Reliable Softtech",
+   "location": "Jaipur",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T17:22:52.681Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8f9ed6723ab19cf9"
+  }
+ ]
+}
