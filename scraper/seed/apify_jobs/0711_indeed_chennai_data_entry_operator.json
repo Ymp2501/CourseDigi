@@ -1,0 +1,335 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "YANT9Hnruergs6dgv",
+ "fetched_at": "2026-10-26T14:09:50.100Z",
+ "city": "chennai",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Chennai",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 30,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.004,
+ "items": [
+  {
+   "source_job_id": "af9c122dccd000dc",
+   "title": "Back Office Customer Support executive",
+   "company": "360 Abroad",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-17T08:07:37.700Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=af9c122dccd000dc"
+  },
+  {
+   "source_job_id": "2742ee84d71f0309",
+   "title": "Assistant Store Keeper",
+   "company": "Logos construction",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T05:41:13.459Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2742ee84d71f0309"
+  },
+  {
+   "source_job_id": "be2ad59d6c3a4b3d",
+   "title": "DEO (Data Entry Operator)",
+   "company": "FutureCalls Technology Private Limited",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹34,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-17T04:49:58.769Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=be2ad59d6c3a4b3d"
+  },
+  {
+   "source_job_id": "acfdad26b922f7e4",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Vi Microsystems Pvt .Ltd",
+   "location": "Chennai",
+   "salary_text": "₹13,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-13T04:19:30.633Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=acfdad26b922f7e4"
+  },
+  {
+   "source_job_id": "e865f17f501bb577",
+   "title": "Back Office Executive",
+   "company": "SKMR Law Associates",
+   "location": "Chennai",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T08:40:30.821Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e865f17f501bb577"
+  },
+  {
+   "source_job_id": "9f2d72cfdce9e2b0",
+   "title": "Back Office Executive",
+   "company": "stanfab apparels private limited",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹32,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-22T02:53:27.199Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9f2d72cfdce9e2b0"
+  },
+  {
+   "source_job_id": "2c9194170560ce9c",
+   "title": "Back office associate",
+   "location": "Chennai",
+   "salary_text": "₹18,086 - ₹23,886 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-19T06:28:42.145Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2c9194170560ce9c"
+  },
+  {
+   "source_job_id": "c71fa5ad8a49a7a1",
+   "title": "Back Office Executive",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-26T11:09:40.590Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c71fa5ad8a49a7a1"
+  },
+  {
+   "source_job_id": "adc4949cc49cc302",
+   "title": "Back Office Assistant",
+   "company": "Cameo Corporate Services Limited",
+   "location": "Chennai",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T05:13:43.607Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=adc4949cc49cc302"
+  },
+  {
+   "source_job_id": "4a6e39d43256f55f",
+   "title": "Back Office Assistant",
+   "company": "GRG POLY DYNAMICS PRIVATE LIMITED",
+   "location": "Chennai",
+   "salary_text": "₹18,455 - ₹28,755 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-25T01:51:13.845Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4a6e39d43256f55f"
+  },
+  {
+   "source_job_id": "0f252c6df75a34c1",
+   "title": "Back office associate",
+   "company": "Flender drives pvt ltd",
+   "location": "Chennai",
+   "salary_text": "₹16,086 - ₹23,898 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-24T02:18:48.082Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0f252c6df75a34c1"
+  },
+  {
+   "source_job_id": "9d4bdb607dba86aa",
+   "title": "BACK OFFICE EXECUTIVE",
+   "company": "SRI VARAHI CONSTRUCTIONS",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T20:04:52.540Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9d4bdb607dba86aa"
+  },
+  {
+   "source_job_id": "afcecebdc5c2f34f",
+   "title": "Back Office Assistant",
+   "company": "NEWWAVE MANAGEMENT SERVICES",
+   "location": "Chennai",
+   "salary_text": "₹17,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T12:40:46.966Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=afcecebdc5c2f34f"
+  },
+  {
+   "source_job_id": "b6135f1d304f6fad",
+   "title": "Store Keeper - Civil",
+   "company": "Tecvesten",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T12:38:47.855Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b6135f1d304f6fad"
+  },
+  {
+   "source_job_id": "453786fa2932d71f",
+   "title": "Back Office Executive",
+   "company": "Madhu Engineering Sales & Service",
+   "location": "Chennai",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-22T11:46:30.721Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=453786fa2932d71f"
+  },
+  {
+   "source_job_id": "5703319702212470",
+   "title": "SCM Cum Store keeper",
+   "company": "Maxima Automation Solutions",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T09:54:36.098Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5703319702212470"
+  },
+  {
+   "source_job_id": "6756f934d9ad3005",
+   "title": "Data Entry Operator",
+   "company": "REFULGENCEINC PVT LTD",
+   "location": "Chennai",
+   "salary_text": "₹8,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T06:03:20.104Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6756f934d9ad3005"
+  },
+  {
+   "source_job_id": "18b5e8cf8df0fd15",
+   "title": "Back office",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹32,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-22T06:02:58.408Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=18b5e8cf8df0fd15"
+  },
+  {
+   "source_job_id": "134de8443809d4ed",
+   "title": "Data Entry Operator/Computer Operator",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹36,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-22T02:45:22.405Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=134de8443809d4ed"
+  },
+  {
+   "source_job_id": "0dfa3576a4d0b1e2",
+   "title": "Back Office Executive",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹38,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-21T13:10:05.556Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0dfa3576a4d0b1e2"
+  },
+  {
+   "source_job_id": "16dbf9fd636767e6",
+   "title": "Back Office Associate",
+   "company": "Atain",
+   "location": "Chennai",
+   "salary_text": "₹8,000 - ₹24,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-21T00:40:07.360Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=16dbf9fd636767e6"
+  },
+  {
+   "source_job_id": "a8d51a2719ad61c9",
+   "title": "Back Office Operations Executive",
+   "company": "Lexicon Systems",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-20T07:46:02.732Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a8d51a2719ad61c9"
+  },
+  {
+   "source_job_id": "b4a50859e404df83",
+   "title": "Back Office Executive",
+   "company": "MAHAVIR COMPUTER SPARES",
+   "location": "Chennai",
+   "salary_text": "₹16,007 - ₹30,015 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-19T05:48:24.427Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b4a50859e404df83"
+  },
+  {
+   "source_job_id": "19967c2f2d682012",
+   "title": "Data Entry Operator",
+   "company": "Fabheads Automation Private Limited",
+   "location": "Chennai",
+   "salary_text": "₹18,455 - ₹28,755 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-18T02:35:11.349Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=19967c2f2d682012"
+  },
+  {
+   "source_job_id": "64dc8c7f906d7c99",
+   "title": "Back Office Executive",
+   "company": "Indiafloats Technologies",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-16T12:32:21.692Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=64dc8c7f906d7c99"
+  },
+  {
+   "source_job_id": "c8577495f0d70f62",
+   "title": "Back Office Executive",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹19,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-16T12:29:16.069Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c8577495f0d70f62"
+  },
+  {
+   "source_job_id": "63b28e9b68cdbe27",
+   "title": "Back office",
+   "company": "MASS Technology",
+   "location": "Chennai",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher",
+   "posted_at": "2026-10-15T12:07:33.460Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=63b28e9b68cdbe27"
+  },
+  {
+   "source_job_id": "1e6f6dcc929ace2a",
+   "title": "Data Entry Operator (DEO)",
+   "company": "madha medical college & Research Institution",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-15T08:13:22.049Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1e6f6dcc929ace2a"
+  },
+  {
+   "source_job_id": "663f56ec65a4c81e",
+   "title": "Store Keeper - Civil",
+   "company": "Maxima Facades",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T06:18:57.832Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=663f56ec65a4c81e"
+  },
+  {
+   "source_job_id": "c20f224d9bdc6041",
+   "title": "Store Keeper",
+   "company": "Tecvesten Consulting",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c20f224d9bdc6041"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "NSjgOuRdwbM7d4k1X",
+ "fetched_at": "2026-10-26T14:10:45.887Z",
+ "city": "surat",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Surat",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 50,
+  "datePosted": "14"
+ },
+ "items_fetched": 9,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0019,
+ "items": [
+  {
+   "source_job_id": "eb6e981694a0cad5",
+   "title": "Social Media Executive",
+   "company": "K S Trading",
+   "location": "Surat",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-17T10:51:02.861Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eb6e981694a0cad5"
+  },
+  {
+   "source_job_id": "c7f32a6309eaaf31",
+   "title": "Social Media Executive",
+   "company": "NANAVATI MOTORS PVT LTD",
+   "location": "Surat",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T10:52:11.240Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c7f32a6309eaaf31"
+  },
+  {
+   "source_job_id": "4e03a78851a67315",
+   "title": "Social Media Executive",
+   "company": "L. P. SAVANI VIDHYABHAVAN",
+   "location": "Surat",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T06:15:05.907Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4e03a78851a67315"
+  },
+  {
+   "source_job_id": "4ce06598d48ea848",
+   "title": "Master Tailor – Women’s Garments",
+   "company": "miracle hub",
+   "location": "Surat",
+   "salary_text": "₹25,000 - ₹45,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T18:06:07.786Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4ce06598d48ea848"
+  },
+  {
+   "source_job_id": "05f6e53b8dec9cc8",
+   "title": "Social Media Executive",
+   "company": "Maanavi Homes",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T05:59:41.275Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=05f6e53b8dec9cc8"
+  },
+  {
+   "source_job_id": "0b9e364870f33a76",
+   "title": "Social Media Executive",
+   "company": "CreativeDiva",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T06:27:19.826Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0b9e364870f33a76"
+  },
+  {
+   "source_job_id": "ce1dfb474d87ae5b",
+   "title": "Social Media Executive",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T05:30:57.528Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ce1dfb474d87ae5b"
+  },
+  {
+   "source_job_id": "41c2fff8e14ef4b9",
+   "title": "Social Media Executive",
+   "company": "Morakhia & Associates",
+   "location": "Surat",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T03:43:08.273Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=41c2fff8e14ef4b9"
+  },
+  {
+   "source_job_id": "906193b1af8b9809",
+   "title": "Social Media Executive",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-13T05:50:34.435Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=906193b1af8b9809"
+  }
+ ]
+}

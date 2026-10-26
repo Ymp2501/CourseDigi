@@ -1,0 +1,124 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "LhfsnyGnhVebxw5vM",
+ "fetched_at": "2026-10-26T14:10:10.306Z",
+ "city": "surat",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Surat",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 10,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.002,
+ "items": [
+  {
+   "source_job_id": "413fa0d394ecd2b7",
+   "title": "Cashier",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-23T11:52:44.962Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=413fa0d394ecd2b7"
+  },
+  {
+   "source_job_id": "abe7e365d712dc6a",
+   "title": "Data Entry & Accounts Assistant",
+   "company": "High Custom Jewellers",
+   "location": "Surat",
+   "salary_text": "₹8,000 - ₹12,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T11:07:48.198Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=abe7e365d712dc6a"
+  },
+  {
+   "source_job_id": "60348dab0152bb81",
+   "title": "Cashier",
+   "company": "Smart tech",
+   "location": "Surat",
+   "salary_text": "₹13,000 - ₹20,789 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-23T09:54:01.843Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=60348dab0152bb81"
+  },
+  {
+   "source_job_id": "671c562aa2c37386",
+   "title": "cashier ( F&B )",
+   "location": "Surat",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T11:09:59.134Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=671c562aa2c37386"
+  },
+  {
+   "source_job_id": "ec930aa18fbb1412",
+   "title": "Cashier",
+   "company": "Donzel",
+   "location": "Surat",
+   "salary_text": "₹14,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Part-time, Full-time",
+   "posted_at": "2026-10-21T11:15:30.274Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ec930aa18fbb1412"
+  },
+  {
+   "source_job_id": "7aae4b7f01ff5b5d",
+   "title": "Accounts Assistant",
+   "company": "Shreeji Automart Pvt. Ltd",
+   "location": "Surat",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T05:28:48.879Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7aae4b7f01ff5b5d"
+  },
+  {
+   "source_job_id": "ce835e45de8b7e44",
+   "title": "Accounts Assistant",
+   "company": "Neon Jewels LLP",
+   "location": "Surat",
+   "salary_text": "₹12,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-19T03:40:17.515Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ce835e45de8b7e44"
+  },
+  {
+   "source_job_id": "a2cc69e5cce6e5b0",
+   "title": "Cashier",
+   "company": "Livestream coffee",
+   "location": "Surat",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T12:53:07.832Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a2cc69e5cce6e5b0"
+  },
+  {
+   "source_job_id": "365c8a607d5d9b03",
+   "title": "Accounts Assistant",
+   "company": "Solex Energy Ltd.",
+   "location": "Surat",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T05:40:14.648Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=365c8a607d5d9b03"
+  },
+  {
+   "source_job_id": "419eb3f2bb89025e",
+   "title": "Accounts Assistant",
+   "company": "RADHA KRISHNA SURFCTANTS PVT LTD",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T11:01:59.933Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=419eb3f2bb89025e"
+  }
+ ]
+}

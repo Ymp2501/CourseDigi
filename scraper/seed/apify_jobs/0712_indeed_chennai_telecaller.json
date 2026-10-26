@@ -1,0 +1,214 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "gZoH2abhecVrRMz80",
+ "fetched_at": "2026-10-26T14:10:46.017Z",
+ "city": "chennai",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Chennai",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "55b16aee3e844375",
+   "title": "Field Sales Executive",
+   "company": "Agno Talents",
+   "location": "Chennai",
+   "salary_text": "₹40,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-25T12:36:34.494Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=55b16aee3e844375"
+  },
+  {
+   "source_job_id": "a6335e5ffbb8e491",
+   "title": "Field Sales Executive",
+   "location": "Chennai",
+   "salary_text": "₹18,511 - ₹35,143 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-23T03:09:19.570Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a6335e5ffbb8e491"
+  },
+  {
+   "source_job_id": "12bfacec9814d472",
+   "title": "Field Sales Executive",
+   "company": "HCAH",
+   "location": "Chennai",
+   "salary_text": "₹10,512 - ₹35,178 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-16T08:48:26.574Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=12bfacec9814d472"
+  },
+  {
+   "source_job_id": "5e295e9aac099268",
+   "title": "Field Sales Executive",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹45,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T07:42:28.933Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5e295e9aac099268"
+  },
+  {
+   "source_job_id": "46df1b07921ae266",
+   "title": "Field Sales Executive",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T06:41:55.114Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=46df1b07921ae266"
+  },
+  {
+   "source_job_id": "1355b33a159acde2",
+   "title": "Field Sales Executive",
+   "company": "eClouds Energy",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T07:17:59.173Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1355b33a159acde2"
+  },
+  {
+   "source_job_id": "f25f812cbfdffc97",
+   "title": "Field Sales Executive",
+   "location": "Chennai",
+   "salary_text": "₹22,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T15:37:33.974Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f25f812cbfdffc97"
+  },
+  {
+   "source_job_id": "3eb28f53b5e0a5a0",
+   "title": "Field Sales Executive",
+   "location": "Chennai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-13T12:38:16.844Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3eb28f53b5e0a5a0"
+  },
+  {
+   "source_job_id": "a4e656c2fe6b781e",
+   "title": "Field Sales Executive",
+   "company": "BRILLA",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T11:51:58.123Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a4e656c2fe6b781e"
+  },
+  {
+   "source_job_id": "00d7760c0ea400a4",
+   "title": "Field Sales Executive",
+   "company": "caspain management services",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T06:55:30.498Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=00d7760c0ea400a4"
+  },
+  {
+   "source_job_id": "d5f84be086e9989b",
+   "title": "Field Sales Executive",
+   "company": "SAFCO Enterprises",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T13:44:24.362Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d5f84be086e9989b"
+  },
+  {
+   "source_job_id": "b1a0cd93794c48f0",
+   "title": "Field Sales Executive",
+   "location": "Chennai",
+   "salary_text": "₹23,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T16:04:47.720Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b1a0cd93794c48f0"
+  },
+  {
+   "source_job_id": "195129f1907a1c1e",
+   "title": "Telecaller (Inside Sales)",
+   "company": "Xindo Window",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-26T11:52:56.539Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=195129f1907a1c1e"
+  },
+  {
+   "source_job_id": "4753f30c48b00547",
+   "title": "Field Sales Executive",
+   "company": "QPSG",
+   "location": "Chennai",
+   "salary_text": "₹10,000 - ₹31,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T10:35:50.797Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4753f30c48b00547"
+  },
+  {
+   "source_job_id": "eae28cf26fd4cb14",
+   "title": "Field Sales Executive",
+   "company": "DigiSME Software Private Limited",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T09:58:28.740Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eae28cf26fd4cb14"
+  },
+  {
+   "source_job_id": "a33b3885bc9e178a",
+   "title": "Field Sales Executive",
+   "company": "A.R.S Arm of India Financial Services",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T09:35:46.027Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a33b3885bc9e178a"
+  },
+  {
+   "source_job_id": "9220760c33b3909c",
+   "title": "Senior Telecaller",
+   "company": "FOTIA VENTURES PRIVATE LIMITED",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T11:32:58.631Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9220760c33b3909c"
+  },
+  {
+   "source_job_id": "e27d74ec7486594f",
+   "title": "Field Sales Executive",
+   "company": "VR Enterprises",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T07:19:28.628Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e27d74ec7486594f"
+  },
+  {
+   "source_job_id": "04bb2c2335133626",
+   "title": "Telecaller Executive",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-20T10:32:45.836Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=04bb2c2335133626"
+  },
+  {
+   "source_job_id": "e0bb0dd269964240",
+   "title": "Real Estate Telecaller – PrimeTime Estates",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Part-time, Fresher, Full-time, Freelance",
+   "posted_at": "2026-10-15T12:25:11.487Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e0bb0dd269964240"
+  }
+ ]
+}

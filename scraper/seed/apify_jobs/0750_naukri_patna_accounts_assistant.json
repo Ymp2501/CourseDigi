@@ -1,0 +1,48 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "Nimd9dtsPJ1ZnCI8P",
+ "fetched_at": "2026-10-26T14:10:49.262Z",
+ "city": "patna",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Patna",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0018,
+ "items": [
+  {
+   "source_job_id": "170426020508",
+   "title": "Accountant",
+   "company": "Aarogya Bharat Hospital Patna",
+   "location": "Patna",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T12:41:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-aarogya-bharat-hospital-patna-patna-lakhisarai-0-to-5-years-170426020508"
+  },
+  {
+   "source_job_id": "290926916400",
+   "title": "Accounts Executive",
+   "company": "Jai Hanuman Rice Mill",
+   "location": "Patna",
+   "salary_text": "1.25-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T11:12:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-executive-jai-hanuman-rice-mill-patna-0-to-1-years-290926916400"
+  }
+ ]
+}
