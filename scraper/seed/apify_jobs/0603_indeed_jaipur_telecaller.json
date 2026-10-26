@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "L2djLMa6redaCeOxR",
+ "fetched_at": "2026-10-26T07:03:53.046Z",
+ "city": "jaipur",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Jaipur",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 14,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0024,
+ "items": [
+  {
+   "source_job_id": "5c2142fd7178ab01",
+   "title": "Field Sales Executive",
+   "location": "Jaipur",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-25T07:47:17.174Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5c2142fd7178ab01"
+  },
+  {
+   "source_job_id": "209cbe48a9e54e17",
+   "title": "TeleCaller for Skin Clinic in Mansarover",
+   "company": "OUTBLOOM clinics",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-25T14:29:02.107Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=209cbe48a9e54e17"
+  },
+  {
+   "source_job_id": "5591ca6fc71479a6",
+   "title": "Telecaller",
+   "location": "Jaipur",
+   "salary_text": "₹6,000 - ₹10,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T07:15:47.808Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5591ca6fc71479a6"
+  },
+  {
+   "source_job_id": "025d6a4bfa47fe80",
+   "title": "Field Sales Executive",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹21,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T09:29:03.695Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=025d6a4bfa47fe80"
+  },
+  {
+   "source_job_id": "4769285984f550ec",
+   "title": "Field Sales Executive",
+   "company": "shree umiya F-tech machines",
+   "location": "Jaipur",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T05:21:03.049Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4769285984f550ec"
+  },
+  {
+   "source_job_id": "bccd4f902a99b0db",
+   "title": "Field Sales Executive",
+   "location": "Jaipur",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time, Freelance",
+   "posted_at": "2026-10-21T16:53:45.548Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bccd4f902a99b0db"
+  },
+  {
+   "source_job_id": "eb496bf02087a722",
+   "title": "Telecaller",
+   "location": "Jaipur",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-20T12:11:22.030Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eb496bf02087a722"
+  },
+  {
+   "source_job_id": "569f4911b65e617b",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics international PVT LTD",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-17T09:37:02.699Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=569f4911b65e617b"
+  },
+  {
+   "source_job_id": "aa011effc1e66453",
+   "title": "Telecaller",
+   "company": "Parshi Training and Technical Services Pvt. Ltd.",
+   "location": "Jaipur",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-17T07:55:04.760Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=aa011effc1e66453"
+  },
+  {
+   "source_job_id": "1132df8aef8d1826",
+   "title": "Telecaller",
+   "company": "Eventrics Multi Tasking Solutions Pvt Ltd",
+   "location": "Jaipur",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-15T05:13:34.831Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1132df8aef8d1826"
+  },
+  {
+   "source_job_id": "41587b569e986426",
+   "title": "Telecaller",
+   "company": "RollingRadius Logistics Pvt. Ltd.",
+   "location": "Jaipur",
+   "salary_text": "₹12,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T12:16:53.683Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=41587b569e986426"
+  },
+  {
+   "source_job_id": "18c03dcb2891064d",
+   "title": "Field Sales Executive",
+   "company": "Shri Vijay Steel Industries",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T05:09:29.928Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=18c03dcb2891064d"
+  },
+  {
+   "source_job_id": "9fb2273080b59c59",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics International (P) Ltd.",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-12T11:35:30.837Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9fb2273080b59c59"
+  },
+  {
+   "source_job_id": "251bfe84b40e5893",
+   "title": "Field Sales Executive – Education / EdTech",
+   "company": "FlipShope",
+   "location": "Jaipur",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-12T11:14:12.777Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=251bfe84b40e5893"
+  }
+ ]
+}
