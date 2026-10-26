@@ -1,0 +1,85 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "G4yYcVbuOcGrkSIeM",
+ "fetched_at": "2026-10-26T14:08:16.307Z",
+ "city": "surat",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Surat",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 6,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0016,
+ "items": [
+  {
+   "source_job_id": "4c5747745e113c29",
+   "title": "Electrician",
+   "company": "Kataria Motors Pvt Ltd",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹21,000 - ₹27,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T07:00:38.150Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4c5747745e113c29"
+  },
+  {
+   "source_job_id": "60222faeb0144672",
+   "title": "Electrician",
+   "company": "Sigachi Industries Limited",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T07:15:32.450Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=60222faeb0144672"
+  },
+  {
+   "source_job_id": "a9e86d869d0cd926",
+   "title": "iti electrician / Diploma Electrical engineer",
+   "company": "Vsole Solar Energy pvt ltd",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹24,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T12:42:43.540Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a9e86d869d0cd926"
+  },
+  {
+   "source_job_id": "3a93d73a7cbf3c28",
+   "title": "Maintenance Electrician",
+   "company": "Beyond Star",
+   "location": "Surat",
+   "salary_text": "₹25,000 - ₹29,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T02:27:12.845Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3a93d73a7cbf3c28"
+  },
+  {
+   "source_job_id": "69f20a956ee97a27",
+   "title": "Maintenance Electrician",
+   "company": "Bankers Group of Hospital",
+   "location": "Surat",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T12:18:16.371Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=69f20a956ee97a27"
+  },
+  {
+   "source_job_id": "1082293e46d7baa2",
+   "title": "iti electrician fitter",
+   "location": "Surat",
+   "salary_text": "₹21,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T12:51:02.726Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1082293e46d7baa2"
+  }
+ ]
+}
