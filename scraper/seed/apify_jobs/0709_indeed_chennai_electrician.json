@@ -1,0 +1,182 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "8aePiRYENqGBunfaz",
+ "fetched_at": "2026-10-26T14:08:26.763Z",
+ "city": "chennai",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Chennai",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 16,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0026,
+ "items": [
+  {
+   "source_job_id": "a773d459d23d2e02",
+   "title": "Electrician - Mountroad",
+   "company": "KHIVRAJ MOTORS PRIVATE LIMITED",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T07:37:18.767Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a773d459d23d2e02"
+  },
+  {
+   "source_job_id": "fc7345648f719827",
+   "title": "SOLAR TECHNICIAN (FRESHERS)",
+   "company": "Jove Multisystems Private Limited",
+   "location": "Chennai",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T10:17:09.415Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fc7345648f719827"
+  },
+  {
+   "source_job_id": "a23dfab7106fdd68",
+   "title": "Electrician (B Licence)",
+   "company": "Parvathy hospitals",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T11:16:12.344Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a23dfab7106fdd68"
+  },
+  {
+   "source_job_id": "d04eeb33c4b08c3d",
+   "title": "ELECTRICIANS",
+   "location": "Chennai",
+   "salary_text": "₹40,000 - ₹60,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T13:39:37.593Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d04eeb33c4b08c3d"
+  },
+  {
+   "source_job_id": "4419fd46607b15b3",
+   "title": "Electrician cum Plumber / Maintenance Technician",
+   "company": "PRM Roadways Pvt Ltd",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹28,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-17T09:28:36.059Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4419fd46607b15b3"
+  },
+  {
+   "source_job_id": "fa12f36bc0350357",
+   "title": "Electrician - Construction",
+   "company": "K.S.Venkatraman & Co Pvt Ltd",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-13T08:31:16.512Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fa12f36bc0350357"
+  },
+  {
+   "source_job_id": "7010474eb5ec3667",
+   "title": "Electrician",
+   "company": "Aravind Eye Hospital",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T10:14:30.762Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7010474eb5ec3667"
+  },
+  {
+   "source_job_id": "03d9eacc9bbc5140",
+   "title": "Electrician - B License",
+   "company": "Parvathy Hospital",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T11:28:09.726Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=03d9eacc9bbc5140"
+  },
+  {
+   "source_job_id": "48706745339566cd",
+   "title": "Electrician",
+   "company": "Varnika Infotech",
+   "location": "Chennai",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-23T14:55:23.386Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=48706745339566cd"
+  },
+  {
+   "source_job_id": "fdb27a0869c7e93c",
+   "title": "Electrician/Plumber",
+   "company": "VELS MEDICAL COLLEGE AND HOSPITAL",
+   "location": "Chennai",
+   "salary_text": "₹8,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T11:21:01.788Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fdb27a0869c7e93c"
+  },
+  {
+   "source_job_id": "0d2654954064bb2a",
+   "title": "General AC Electrician/Maintenance Exe-TATA Motors Dealership",
+   "company": "TATA AUTOMOBILE SERVICE CENTRE",
+   "location": "Chennai",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-26T10:09:32.749Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0d2654954064bb2a"
+  },
+  {
+   "source_job_id": "b52a159ce00c70f9",
+   "title": "Licensed Electrician",
+   "location": "Chennai",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T08:23:25.580Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b52a159ce00c70f9"
+  },
+  {
+   "source_job_id": "c425c3f35fb248e8",
+   "title": "Maintenance Electrician",
+   "company": "Dhana Fincorp",
+   "location": "Chennai",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T05:44:26.824Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c425c3f35fb248e8"
+  },
+  {
+   "source_job_id": "d25ece43189304b0",
+   "title": "Electrician for Maintanaence Department Premium Apartment",
+   "company": "Express Infrastructure Pvt Ltd",
+   "location": "Chennai",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-20T11:57:53.458Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d25ece43189304b0"
+  },
+  {
+   "source_job_id": "d660ef796fec8686",
+   "title": "Electrician and plumber",
+   "company": "Manju Groups",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T06:39:26.474Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d660ef796fec8686"
+  },
+  {
+   "source_job_id": "38785fdbaa50d9e9",
+   "title": "Maintenance Electrician & Plumber - Chennai",
+   "company": "SRI KAUVERY MEDICAL CARE (INDIA) LIMITED",
+   "location": "Chennai",
+   "salary_text": "₹18,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T11:22:33.942Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=38785fdbaa50d9e9"
+  }
+ ]
+}

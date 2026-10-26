@@ -1,0 +1,36 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "u638FavcDSZpN5AeI",
+ "fetched_at": "2026-10-26T14:08:27.229Z",
+ "city": "patna",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Patna",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0011,
+ "items": [
+  {
+   "source_job_id": "90edf0d515e5af03",
+   "title": "Electrician",
+   "company": "Aishra Technofab Engineers",
+   "location": "BR (outside the city)",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T07:04:54.944Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=90edf0d515e5af03"
+  }
+ ]
+}

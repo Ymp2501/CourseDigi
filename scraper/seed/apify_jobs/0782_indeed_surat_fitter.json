@@ -1,0 +1,93 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "RMbsszxjkH0719n0B",
+ "fetched_at": "2026-10-26T14:08:47.426Z",
+ "city": "surat",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Surat",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0017,
+ "items": [
+  {
+   "source_job_id": "965477f19a80dfe2",
+   "title": "Maintenance Fitter",
+   "company": "Jabsons Food",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T10:42:52.936Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=965477f19a80dfe2"
+  },
+  {
+   "source_job_id": "bd0aba02bb614e1b",
+   "title": "Maintenance Fitter",
+   "company": "surbhi textile mills pvt ltd",
+   "location": "Surat",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-22T05:43:45.610Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bd0aba02bb614e1b"
+  },
+  {
+   "source_job_id": "bd340007a43eac6a",
+   "title": "Maintenance Fitter",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹21,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T08:26:32.675Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bd340007a43eac6a"
+  },
+  {
+   "source_job_id": "019002c75225d04f",
+   "title": "Plumber",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T08:35:07.305Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=019002c75225d04f"
+  },
+  {
+   "source_job_id": "0200457dcfe73225",
+   "title": "Maintenance Fitter",
+   "company": "Surbhi Textile Mills Private Limited",
+   "location": "Surat",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T05:29:16.123Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0200457dcfe73225"
+  },
+  {
+   "source_job_id": "3fbe69c0de8e8af6",
+   "title": "Fitter",
+   "company": "Cadila Pharmaceuticals",
+   "location": "GJ (outside the city)",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3fbe69c0de8e8af6"
+  },
+  {
+   "source_job_id": "1082293e46d7baa2",
+   "title": "iti electrician fitter",
+   "location": "Surat",
+   "salary_text": "₹21,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T12:51:02.726Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1082293e46d7baa2"
+  }
+ ]
+}

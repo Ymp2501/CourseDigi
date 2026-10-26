@@ -1,0 +1,93 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "QOw2QbY1lwP7cEaVm",
+ "fetched_at": "2026-10-26T14:08:21.292Z",
+ "city": "hyderabad",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Hyderabad",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0017,
+ "items": [
+  {
+   "source_job_id": "502cd8f73a5a4c68",
+   "title": "Accounts Assistant",
+   "company": "Vian Properties",
+   "location": "Hyderabad",
+   "salary_text": "₹25,000 - ₹40,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T07:30:09.905Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=502cd8f73a5a4c68"
+  },
+  {
+   "source_job_id": "12fa760c8ba4f936",
+   "title": "Head Cashier",
+   "company": "food square",
+   "location": "Hyderabad",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-22T13:48:18.168Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=12fa760c8ba4f936"
+  },
+  {
+   "source_job_id": "6d2b97dbb11385ee",
+   "title": "Cashier",
+   "company": "Ogaan Media",
+   "location": "Hyderabad",
+   "salary_text": "₹20,202 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T06:30:55.070Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6d2b97dbb11385ee"
+  },
+  {
+   "source_job_id": "3ff37740e9671eaa",
+   "title": "Accounts Assistant",
+   "company": "Pranaam Hospitals ",
+   "location": "Hyderabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T03:54:31.034Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3ff37740e9671eaa"
+  },
+  {
+   "source_job_id": "e51cb914c7bf6485",
+   "title": "Accounts Assistant",
+   "company": "L V Prasad Eye Institute",
+   "location": "Hyderabad",
+   "salary_text": "₹17,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-19T11:00:01.788Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e51cb914c7bf6485"
+  },
+  {
+   "source_job_id": "fc165c62df4e3432",
+   "title": "Accounts Assistant Manager",
+   "company": "Green Park Hospitality Services Private Limited",
+   "location": "Hyderabad",
+   "salary_text": "₹40,000 - ₹55,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T09:09:00.162Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fc165c62df4e3432"
+  },
+  {
+   "source_job_id": "e253d6147edddda9",
+   "title": "Pharmacy Assistant",
+   "location": "Hyderabad",
+   "salary_text": "₹11,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T05:29:07.803Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e253d6147edddda9"
+  }
+ ]
+}

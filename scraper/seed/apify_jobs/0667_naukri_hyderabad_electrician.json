@@ -1,0 +1,168 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "tzaH87RXVh9JDFdiy",
+ "fetched_at": "2026-10-26T14:09:22.335Z",
+ "city": "hyderabad",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Hyderabad",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 13,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0062,
+ "items": [
+  {
+   "source_job_id": "261026027999",
+   "title": "Helper Technician",
+   "company": "TeamLease Digital",
+   "location": "Hyderabad",
+   "salary_text": "1.75-4 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T18:36:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-helper-technician-teamlease-digital-vijayawada-visakhapatnam-hyderabad-0-to-0-years-261026027999"
+  },
+  {
+   "source_job_id": "230926042669",
+   "title": "Electrical Engineer | Electrical Engineering | Fresher",
+   "company": "Nova Technologies",
+   "location": "Hyderabad",
+   "salary_text": "4.5-6.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T19:32:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-engineer-electrical-engineering-fresher-nova-technologies-kolkata-hyderabad-chennai-0-to-1-years-230926042669"
+  },
+  {
+   "source_job_id": "221026023328",
+   "title": "Service Engineer",
+   "company": "Talent Corner Hr Services",
+   "location": "Hyderabad",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T15:34:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-service-engineer-talent-corner-hr-services-hyderabad-gurugram-rajpura-0-to-4-years-221026023328"
+  },
+  {
+   "source_job_id": "221026009216",
+   "title": "Lift Electrician - ITI Wireman",
+   "company": "C And A Enterprises",
+   "location": "Hyderabad",
+   "salary_text": "1.98-2.82 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T09:20:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-lift-electrician-iti-wireman-c-and-a-enterprises-hyderabad-0-to-5-years-221026009216"
+  },
+  {
+   "source_job_id": "171026011302",
+   "title": "Urgent Hiring | Automobile | AUTO Ancillary | Engineering | Manufactur",
+   "company": "Kadtech Hr Solutions",
+   "location": "Hyderabad",
+   "salary_text": "2-7 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-17T12:46:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-automobile-auto-ancillary-engineering-manufactur-kadtech-hr-solutions-hyderabad-bengaluru-0-to-5-years-171026011302"
+  },
+  {
+   "source_job_id": "151026022438",
+   "title": "Site Supervisor",
+   "company": "Light Alliance Ventures Llp",
+   "location": "Hyderabad",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T14:31:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-site-supervisor-light-alliance-ventures-llp-hyderabad-0-to-6-years-151026022438"
+  },
+  {
+   "source_job_id": "131026013582",
+   "title": "ITI & Diploma Trainees 2026 Freshers | Technical Operations",
+   "company": "Nibav Lifts",
+   "location": "Hyderabad",
+   "salary_text": "2.5 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T11:15:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-diploma-trainees-2026-freshers-technical-operations-nibav-lifts-mumbai-hyderabad-bengaluru-0-to-0-years-131026013582"
+  },
+  {
+   "source_job_id": "030926030534",
+   "title": "Electrical/Mechanical (Field inspection & Testing Engineer)/Technician",
+   "company": "Powertest Asia",
+   "location": "Hyderabad",
+   "salary_text": "1.5-2.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-12T13:32:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-mechanical-field-inspection-testing-engineer-technician-powertest-asia-hyderabad-0-to-2-years-030926030534"
+  },
+  {
+   "source_job_id": "091026028790",
+   "title": "Field Service Technician",
+   "company": "Adtech Systems",
+   "location": "Hyderabad",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T17:24:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-service-technician-adtech-systems-hyderabad-0-to-1-years-091026028790"
+  },
+  {
+   "source_job_id": "091026020289",
+   "title": "Electrical Technician Electrician",
+   "company": "Baheti Tech Solutions",
+   "location": "Hyderabad",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T13:01:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-technician-electrician-baheti-tech-solutions-hyderabad-mumbai-all-areas-india-0-to-1-years-091026020289"
+  },
+  {
+   "source_job_id": "280926026538",
+   "title": "Electrical Technician",
+   "company": "Ace Telecom",
+   "location": "Hyderabad",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T18:13:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrical-technician-ace-telecom-hyderabad-0-to-6-years-280926026538"
+  },
+  {
+   "source_job_id": "261026501957",
+   "title": "Solar Technician",
+   "company": "Robokalam",
+   "location": "Hyderabad",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-technician-robokalam-hyderabad-0-to-2-years-261026501957"
+  },
+  {
+   "source_job_id": "221026505072",
+   "title": "Electrician",
+   "company": "Johnson Lifts",
+   "location": "Hyderabad",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T16:19:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-johnson-lifts-pvt-ltd-hyderabad-0-to-6-years-221026505072"
+  }
+ ]
+}

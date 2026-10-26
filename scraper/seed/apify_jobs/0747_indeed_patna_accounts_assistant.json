@@ -1,0 +1,45 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "ayAA9tJscMvbPTUZn",
+ "fetched_at": "2026-10-26T14:09:30.350Z",
+ "city": "patna",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Patna",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "fb8eecff6b75de6d",
+   "title": "Accounts Assistant",
+   "company": "raghav choco exports",
+   "location": "Patna",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T11:30:14.816Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fb8eecff6b75de6d"
+  },
+  {
+   "source_job_id": "f6a9e54d3f5de11d",
+   "title": "Cashier",
+   "company": "Mentors Mind",
+   "location": "Patna",
+   "salary_text": "₹10,000 - ₹17,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T10:13:31.523Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f6a9e54d3f5de11d"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "dh6QiNUAuOQDIFPvB",
+ "fetched_at": "2026-10-26T14:08:53.891Z",
+ "city": "hyderabad",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Hyderabad",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 3,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0013,
+ "items": [
+  {
+   "source_job_id": "50cf759a85e71c76",
+   "title": "Tailor master",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T10:44:12.283Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=50cf759a85e71c76"
+  },
+  {
+   "source_job_id": "405c5e67d628a78a",
+   "title": "Social Media Executive",
+   "company": "SwanHaus Media",
+   "location": "Hyderabad",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T19:18:38.719Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=405c5e67d628a78a"
+  },
+  {
+   "source_job_id": "1f9546c86049e409",
+   "title": "Social Media Executive intern",
+   "location": "Hyderabad",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T05:08:50.796Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1f9546c86049e409"
+  }
+ ]
+}
