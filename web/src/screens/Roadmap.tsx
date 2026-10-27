@@ -195,10 +195,13 @@ function RoadmapView({ plan }: { plan: JobPlan }) {
       </fieldset>
       <div className="jobbox">
         <p className="jobbox__why">
-          <strong>{pick(selected.title)}.</strong> {pick(selected.reason)} <span className="muted">{pick(selected.demand)}</span>
+          <strong>{pick(selected.title)}.</strong> {pick(selected.reason)}
         </p>
         {selected.fit === 'stretch' && <p className="jobbox__flag"><Chip tone="warn">{t('roadmap.stretch')}</Chip></p>}
+        {/* posts in the last 30 days: the count, then those posts as cards */}
         {hasJobs && <RoleJobs role={selected} city={city.data ?? null} cityId={answers.cityId!} />}
+        {/* the longer view (the whole collection period, ~90 days), kept apart at the bottom */}
+        <p className="jobbox__demand muted">{pick(selected.demand)}</p>
       </div>
       {hasJobs && <SafetyNote />}
     </>
