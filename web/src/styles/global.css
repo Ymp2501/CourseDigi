@@ -1573,62 +1573,37 @@ html[data-hero] .banners { background: transparent; }
   .founder .letter { font-size: 1.05rem; background: #fffdf7; }
 }
 
-/* the founder page's wooden desk: planks + grain (SVG noise stretched sideways), window light, a soft vignette */
+/* the founder page's wooden desk (shown until the 3D desk is ready, or without WebGL): boards with grain (SVG noise
+   stretched sideways), staggered seams and a soft vignette. Nothing lies on it. */
 .desk {
   position: relative; overflow: clip; isolation: isolate; /* clip, not hidden: the sticky 3D canvas needs the page to be its scroller */
   background:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='700'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.004 0.16' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.32 0 0 0 0 0.17 0 0 0 0 0.07 1.3 0 0 0 -0.42'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"),
-    repeating-linear-gradient(180deg, transparent 0 238px, rgba(60, 28, 8, 0.4) 238px 240px, rgba(255, 220, 170, 0.12) 240px 241px, transparent 241px 480px),
-    linear-gradient(180deg, #c58f5b, #b07843 60%, #a06a38);
-}
-.desk::before {
-  /* morning light through a window: two soft bright shafts with the window bar's shadow between them */
-  content: ''; position: absolute; inset: -10% -10% auto -10%; height: 120%; z-index: -1; pointer-events: none; filter: blur(18px);
-  background: linear-gradient(112deg, transparent 6%, rgba(255, 236, 196, 0.38) 14%, rgba(255, 236, 196, 0.38) 27%, transparent 31%,
-    transparent 35%, rgba(255, 236, 196, 0.3) 39%, rgba(255, 236, 196, 0.3) 52%, transparent 58%);
-  mix-blend-mode: soft-light;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='700'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.004 0.16' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.24 0 0 0 0 0.12 0 0 0 0 0.05 1.3 0 0 0 -0.42'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"),
+    repeating-linear-gradient(180deg, transparent 0 278px, rgba(40, 18, 4, 0.45) 278px 280px, rgba(255, 220, 170, 0.1) 280px 281px, transparent 281px 560px),
+    linear-gradient(180deg, #8f5a32, #7e4e2a 55%, #714526);
 }
 .desk::after {
   content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background: radial-gradient(120% 90% at 30% 20%, transparent 40%, rgba(40, 18, 4, 0.38));
+  background: radial-gradient(120% 90% at 30% 20%, transparent 40%, rgba(30, 14, 3, 0.4));
 }
 .desk .founder { position: relative; z-index: 1; }
-.desk .founder > .eyebrow, .desk .founder > h1 { color: #fffaf0; text-shadow: 0 2px 14px rgba(40, 18, 4, 0.55); }
-.desk .founder .letter { box-shadow: 0 1px 0 #ece6d8, 0 2px 0 #fffdf7, 0 3px 0 #e6dfcf, 0 30px 60px -20px rgba(40, 18, 4, 0.6), 0 0 0 1px #efe9dc; }
-.desk__props { position: absolute; inset: 0; pointer-events: none; }
-.desk__props svg { position: absolute; filter: drop-shadow(10px 16px 14px rgba(40, 18, 4, 0.42)); }
-.desk__chai { width: 13rem; left: max(1rem, calc(50% - 34rem)); top: 9rem; }
-.desk__plant { width: 15rem; right: max(-2rem, calc(50% - 38rem)); top: 4rem; transform: rotate(12deg); }
-.desk__pen { width: 19rem; right: max(1rem, calc(50% - 36rem)); top: 34rem; transform: rotate(-58deg); }
-.desk__pencil { width: 17rem; left: max(-3rem, calc(50% - 38rem)); top: 44rem; transform: rotate(24deg); }
-/* the journey / next sections as an index card and a sticky note on the desk */
+.desk .founder > .eyebrow, .desk .founder > h1 { color: #fffaf0; text-shadow: 0 2px 14px rgba(30, 14, 3, 0.6); }
+.desk .founder .letter { box-shadow: 0 1px 0 #ece6d8, 0 2px 0 #fffdf7, 0 3px 0 #e6dfcf, 0 30px 60px -20px rgba(30, 14, 3, 0.6), 0 0 0 1px #efe9dc; }
+/* the vision / mission sections as an index card and a sticky note on the desk */
 .founder__card { padding: 1.5rem 1.5rem 1.75rem; background: #fff; border-radius: 4px; transform: rotate(-1deg);
-  box-shadow: inset 0 3.2rem 0 -3.1rem #ef6f8b, 0 18px 36px -18px rgba(40, 18, 4, 0.55); }
-.founder__card--note { background: #fff3b0; transform: rotate(1.4deg); box-shadow: 0 18px 36px -18px rgba(40, 18, 4, 0.55); }
-@media (max-width: 64rem) {
-  .desk__chai { width: 8rem; left: -2.5rem; top: 1rem; opacity: 0.95; }
-  .desk__plant { width: 9rem; right: -3rem; top: 0; }
-  .desk__pen, .desk__pencil { display: none; }
-}
+  box-shadow: inset 0 3.2rem 0 -3.1rem #ef6f8b, 0 18px 36px -18px rgba(30, 14, 3, 0.55); }
+.founder__card--note { background: #fff3b0; transform: rotate(1.4deg); box-shadow: 0 18px 36px -18px rgba(30, 14, 3, 0.55); }
 /* the desk runs right down to the footer, which overlaps it slightly (its rounded top sits on the wood) */
 .main:has(> .desk) + .footer, .main:has(.desk) ~ .footer { margin-top: calc(var(--r-card) * -1); }
 .desk { padding-bottom: calc(var(--s6) + var(--r-card)); }
-@media (max-width: 48rem) {
-  /* phones: the chai and the plant sit at the bottom of the desk, clear of the title */
-  .desk__chai { top: auto; bottom: 1.5rem; left: -2rem; width: 7.5rem; }
-  .desk__plant { top: auto; bottom: 0.5rem; right: -2.5rem; width: 8.5rem; }
-}
-@media (max-width: 48rem) {
-  .desk { padding-bottom: calc(var(--s6) + var(--r-card) + 6rem); }
-  .desk__chai { bottom: 3rem; }
-  .desk__plant { bottom: 2rem; }
-}
-/* the 3D desk: a viewport-high canvas that sticks while the desk scrolls; fades in over the drawn desk */
+/* the 3D desk: a viewport-high canvas that sticks while the desk scrolls; fades in over the drawn desk, with a soft
+   vignette on top so the edges of the screen fall off gently */
 .desk__gl { position: sticky; top: 0; height: 100vh; margin-bottom: -100vh; z-index: 0; pointer-events: none; }
 .desk__gl canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 0.8s ease; }
-.desk.is-3d .desk__gl canvas { opacity: 1; }
-.desk.is-3d .desk__props { display: none; }
-.desk.is-3d::before, .desk.is-3d::after { display: none; }
+.desk__gl::after { content: ''; position: absolute; inset: 0; opacity: 0; transition: opacity 0.8s ease;
+  background: radial-gradient(130% 100% at 35% 25%, transparent 45%, rgba(25, 12, 3, 0.42)); }
+.desk.is-3d .desk__gl canvas, .desk.is-3d .desk__gl::after { opacity: 1; }
+.desk.is-3d::after { display: none; }
 
 /* ---- Progress page: streak, job-ready meter, badges, reminder, celebration (components/Gamify.tsx) ---- */
 .gamify { display: grid; gap: 1rem; margin: 1.5rem 0; }
