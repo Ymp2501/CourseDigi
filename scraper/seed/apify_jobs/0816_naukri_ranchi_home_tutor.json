@@ -1,0 +1,102 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "nvVsu2RjqXXZFifbz",
+ "fetched_at": "2026-10-27T03:21:55Z",
+ "city": "ranchi",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Ranchi",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 8,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.0042,
+ "items": [
+  {
+   "source_job_id": "190825024049",
+   "title": "HR Executive : Work From Home : Grads : Females : Freshers : Apply Now",
+   "company": "Outpace Consulting Services",
+   "location": "Ranchi",
+   "salary_text": "50,000-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T14:59:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-executive-work-from-home-grads-females-freshers-apply-now-outpace-consulting-services-patna-jabalpur-ranchi-0-to-2-years-190825024049"
+  },
+  {
+   "source_job_id": "070526025526",
+   "title": "Veterinary Doctor",
+   "company": "GVK Emergency Management and Research Institute (GVK EMRI)",
+   "location": "Ranchi",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T16:13:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-veterinary-doctor-gvk-emergency-management-and-research-institute-gvk-emri-dehradun-ranchi-0-to-1-years-070526025526"
+  },
+  {
+   "source_job_id": "151026021173",
+   "title": "Mobilization Executive",
+   "company": "Paniit Alumni Reach",
+   "location": "Ranchi",
+   "salary_text": "3.5-4.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T13:43:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mobilization-executive-paniit-alumni-reach-ranchi-0-to-3-years-151026021173"
+  },
+  {
+   "source_job_id": "190726004504",
+   "title": "Walk-in || Digital Marketing, Social Media & Graphic Design Expert | AI Implement",
+   "company": "Europian Beauty And Healthcare",
+   "location": "Ranchi",
+   "salary_text": "3-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-12T11:17:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-social-media-graphic-design-expert-ai-implement-europian-beauty-and-healthcare-ranchi-0-to-5-years-190726004504"
+  },
+  {
+   "source_job_id": "210726018285",
+   "title": "Walk-in || Prt Teacher",
+   "company": "Springdales School",
+   "location": "Ranchi",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T10:31:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-prt-teacher-springdales-school-ranchi-0-to-2-years-210726018285"
+  },
+  {
+   "source_job_id": "141026504031",
+   "title": "Block Lead, EIP, Livelihood Program",
+   "company": "Cayzen Technologies",
+   "location": "Ranchi",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T17:57:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-block-lead-eip-livelihood-program-the-nudge-institute-bokaro-dhanbad-jamshedpur-ranchi-0-to-3-years-141026504031"
+  },
+  {
+   "source_job_id": "290926501464",
+   "title": "Higher Education Content Strategist",
+   "company": "FormsADDA",
+   "location": "Ranchi",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:45:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-higher-education-content-strategist-formsadda-ranchi-0-to-5-years-290926501464"
+  }
+ ]
+}
