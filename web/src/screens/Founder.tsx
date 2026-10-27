@@ -1,5 +1,5 @@
-// #/founder: "From the founder's desk": a short letter on a paper card with a pinned photo and a handwritten
-// signature, then the vision and mission statements. Plain text in both languages (i18n keys founder.*).
+// #/founder: "From the founder's desk": the founder's full photo as a taped print beside a short letter on a paper card
+// with a handwritten signature (photo on top on phones), then the vision and mission statements. Plain text in both languages (i18n keys founder.*).
 // The handwriting fonts (Caveat, Kalam for Devanagari) are only loaded on this page.
 // Background: a real 3D desk (Desk3D) in morning window light with chai, a plant, a pen, a pencil and a notebook.
 // While it loads, or without WebGL, a drawn CSS + SVG desk (DeskProps) shows instead.
@@ -8,9 +8,9 @@ import { useI18n } from '../i18n';
 import { PageTitle } from '../components/PageTitle';
 import { Eyebrow } from '../components/Bits';
 import { Desk3D } from '../components/Desk3D';
+import photo640 from '../assets/founder-640.webp';
+import photo1024 from '../assets/founder-1024.webp';
 
-// Set to the photo's path (e.g. '/founder.jpg' in web/public) once it's added; until then the initials show.
-const PHOTO: string | undefined = undefined;
 const FONTS_ID = 'founder-fonts';
 
 export default function Founder() {
@@ -28,15 +28,24 @@ export default function Founder() {
     <div className="desk">
       <Desk3D />
       <DeskProps />
-      <section className="shell narrow page founder">
+      <section className="shell page founder">
         <Eyebrow>{t('founder.eyebrow')}</Eyebrow>
         <PageTitle>{t('founder.title')}</PageTitle>
 
+        <div className="founder__top">
+        <figure className="founder__portrait">
+          <span className="letter__tape" aria-hidden="true" />
+          <img
+            src={photo1024}
+            srcSet={`${photo640} 640w, ${photo1024} 1024w`}
+            sizes="(min-width: 56rem) 22rem, min(82vw, 20rem)"
+            width="1024"
+            height="1536"
+            alt={t('founder.name')}
+            decoding="async"
+          />
+        </figure>
         <article className="letter">
-          <figure className="letter__photo">
-            <span className="letter__tape" aria-hidden="true" />
-            {PHOTO ? <img src={PHOTO} alt={t('founder.name')} width="160" height="160" /> : <span className="letter__initials" aria-hidden="true">VP</span>}
-          </figure>
           <p>{t('founder.p1')}</p>
           <p>{t('founder.p2')}</p>
           <p>{t('founder.p3')}</p>
@@ -55,6 +64,7 @@ export default function Founder() {
             <span className="letter__role">{t('founder.role')}</span>
           </footer>
         </article>
+        </div>
 
         <div className="founder__more">
           <section className="founder__card founder__card--vision" aria-labelledby="f-vision">
