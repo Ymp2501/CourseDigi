@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:34:43Z",
+ "city": "chennai",
+ "role_hint": "primary_teacher",
+ "query": null,
+ "page_url": "https://www.naukri.com/teacher-jobs-in-chennai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/teacher-jobs-in-chennai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Tutor / Teacher - Part time (Work from Home)",
+     "company": "PlanetSpark",
+     "location": "Chennai, Lucknow, Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-5.5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-tutor-teacher-part-time-work-from-home-planetspark-lucknow-chennai-bengaluru-0-to-5-years-110125004471"
+    },
+    {
+     "title": "Kg Teacher",
+     "company": "Velammal Educational Trust (VET)",
+     "location": "Chennai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-kg-teacher-velammal-educational-trust-vet-chennai-0-to-5-years-290926014423"
+    },
+    {
+     "title": "KG Teacher",
+     "company": "Amrita Vidyalayam",
+     "location": "Chennai, Madurai, Tiruppur, Salem, Tiruchirappalli, Coimbatore",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-kg-teacher-amrita-vidyalayam-kovur-madurai-tiruppur-salem-chennai-tiruchirappalli-coimbatore-0-to-3-years-191026504157"
+    },
+    {
+     "title": "Teacher || Part time || Work from Home - UAE Shift (6 PM - 11 PM)",
+     "company": "PlanetSpark",
+     "location": "Chennai, Guwahati, Kochi",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-teacher-part-time-work-from-home-uae-shift-6-pm-11-pm-planetspark-guwahati-kochi-chennai-0-to-5-years-091225024428"
+    },
+    {
+     "title": "Private Home Tutor / KG Teacher",
+     "company": "Madras Global School",
+     "location": "Chennai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.25-1.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-private-home-tutor-kg-teacher-madras-global-school-chennai-0-to-5-years-290926028057"
+    },
+    {
+     "title": "Preschool Teacher - Perungudi",
+     "company": "Kido International Preschool & Day Care",
+     "location": "Chennai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.5-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-preschool-teacher-perungudi-kido-international-preschool-day-care-chennai-0-to-5-years-121026028585"
+    },
+    {
+     "title": "Walk-in || Secondary Biology Teacher",
+     "company": "K12 Techno Services",
+     "location": "Chennai",
+     "experience_text": "",
+     "salary_text": "2-4 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-secondary-biology-teacher-k12-techno-services-chennai-0-to-6-years-151026023720"
+    },
+    {
+     "title": "Primary English Teacher",
+     "company": "K12 Techno Services",
+     "location": "Chennai, Pallavaram",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2.5-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-primary-english-teacher-k12-techno-services-pallavaram-chennai-0-to-4-years-300926028033"
+    },
+    {
+     "title": "Maths Teacher",
+     "company": "K12 Techno Services",
+     "location": "Chennai",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "50,000-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-maths-teacher-k12-techno-services-chennai-0-to-6-years-171026015671"
+    },
+    {
+     "title": "Hindi Trained Graduate Teacher",
+     "company": "Srimathi Sundravalli Memorial School",
+     "location": "Chennai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hindi-trained-graduate-teacher-srimathi-sundravalli-memorial-school-chennai-0-to-5-years-081026026272"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/teacher-jobs-in-chennai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "10 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

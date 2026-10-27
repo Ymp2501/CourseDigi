@@ -1,0 +1,134 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:29:24Z",
+ "city": "hyderabad",
+ "role_hint": "it_helpdesk",
+ "query": null,
+ "page_url": "https://www.naukri.com/desktop-support-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/desktop-support-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Fresher Graduate",
+     "company": "Sysnet",
+     "location": "Hyderabad, Noida, Mumbai, New Delhi, Pune",
+     "experience_text": "0 Yrs",
+     "salary_text": "50,000-1.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-fresher-graduate-sysnet-noida-mumbai-new-delhi-hyderabad-pune-0-to-0-years-171026009406"
+    },
+    {
+     "title": "Network Engineer Fresher",
+     "company": "Erudio Technologies",
+     "location": "Hybrid - Hyderabad, Chennai, Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.25-3.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-network-engineer-fresher-erudio-technologies-hyderabad-chennai-bengaluru-0-to-1-years-091026026870"
+    },
+    {
+     "title": "Graduate Trainee Engineer",
+     "company": "INTERACTIVE DATA SYSTEMS LIMITED",
+     "location": "Hyderabad, Mumbai, Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "3-5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-graduate-trainee-engineer-interactive-data-systems-mumbai-hyderabad-bengaluru-0-to-2-years-081026009301"
+    },
+    {
+     "title": "IT Executive",
+     "company": "Newportmed",
+     "location": "Hyderabad",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-it-executive-newportmed-hyderabad-0-to-0-years-141026037641"
+    },
+    {
+     "title": "Junior IT Engineer",
+     "company": "Nuevosol Energy",
+     "location": "Hyderabad(Shamirpet)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1-3 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-junior-it-engineer-nuevosol-energy-hyderabad-0-to-3-years-211026008561"
+    },
+    {
+     "title": "Hiring For IT Support - Hyderabad",
+     "company": "Vijaya Diagnostic Centre Limited",
+     "location": "Hyderabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-it-support-hyderabad-vijaya-diagnostic-centre-limited-hyderabad-0-to-2-years-071026022790"
+    },
+    {
+     "title": "Trainee IT Support Specialist",
+     "company": "Onni Global Services India",
+     "location": "Hyderabad",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-trainee-it-support-specialist-onni-global-services-india-hyderabad-0-to-0-years-290926038043"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/desktop-support-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "7 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

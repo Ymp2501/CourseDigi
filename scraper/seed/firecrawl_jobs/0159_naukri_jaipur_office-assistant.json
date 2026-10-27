@@ -1,0 +1,197 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:48:18Z",
+ "city": "jaipur",
+ "role_hint": "office_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/office-assistant-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/office-assistant-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Vacancy/Job_Customer Support_Chat process/Back Office/Non voice/Voice",
+     "company": "Precise Talent Hunt",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.25-4.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-vacancy-customer-support-chat-process-back-office-non-voice-voice-precise-talent-hunt-jaipur-0-to-5-years-081026930716"
+    },
+    {
+     "title": "Back Office Executive",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-atharv-consultants-jaipur-0-to-2-years-051026908176"
+    },
+    {
+     "title": "Hiring_Customer Support_Chat process/Back Office/Non voice",
+     "company": "Precise Talent Hunt",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.25-4.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-customer-support-chat-process-back-office-non-voice-precise-talent-hunt-jaipur-0-to-5-years-071026931856"
+    },
+    {
+     "title": "English Customer Support Executive / BPO / Jaipur",
+     "company": "Teleperformance (TP)",
+     "location": "Jaipur, Ajmer, Delhi / NCR",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.25-5 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-english-customer-support-executive-bpo-jaipur-ambition-global-services-ajmer-jaipur-delhi-ncr-0-to-5-years-260926002001"
+    },
+    {
+     "title": "Customer Care Executive",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-talent-acquaintance-jaipur-0-to-5-years-051026914921"
+    },
+    {
+     "title": "Chat Support Executive || Non Voice || International BPO",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-non-voice-international-bpo-talent-acquaintance-jaipur-0-to-5-years-051026914846"
+    },
+    {
+     "title": "Personal Assistant To Managing Director",
+     "company": "Precision Path Lab",
+     "location": "Jaipur(Mansarovar)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-personal-assistant-to-managing-director-precision-path-lab-jaipur-0-to-1-years-091026025830"
+    },
+    {
+     "title": "Back Office Executive| International BPO",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-international-bpo-talent-acquaintance-jaipur-0-to-5-years-051026911188"
+    },
+    {
+     "title": "INTL Customer Support Back Office WFH After 6 Months",
+     "company": "Arise Solution",
+     "location": "Hybrid - Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.25-4.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-intl-customer-support-back-office-wfh-after-6-months-arise-solutions-jaipur-0-to-5-years-071026944136"
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "Teleperformance (TP)",
+     "location": "Jaipur(Pratap Nagar), Agra(Sikandra)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.75-4 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-talents-villa-staffing-solution-agra-jaipur-0-to-4-years-181026004312"
+    },
+    {
+     "title": "Customer Care Executive || International BPO",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-international-bpo-talent-acquaintance-jaipur-0-to-5-years-051026914873"
+    },
+    {
+     "title": "Office Assistant",
+     "company": "Nifa Infocomp Services",
+     "location": "Jaipur(Lal Kothi)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-2.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-nifa-infocomp-services-jaipur-0-to-2-years-021026011570"
+    },
+    {
+     "title": "Back Office Executive | Office Assistant | Office Operations Support",
+     "company": "Capital Dyeing And Tent Works",
+     "location": "Jaipur(Ajmer Road)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-office-assistant-office-operations-support-capital-dyeing-and-tent-works-jaipur-0-to-5-years-081026033956"
+    },
+    {
+     "title": "Operations Executive",
+     "company": "Web Spiders",
+     "location": "Jaipur",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "0-3 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-operations-executive-web-spiders-jaipur-0-to-6-years-231026022651"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/office-assistant-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "14 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

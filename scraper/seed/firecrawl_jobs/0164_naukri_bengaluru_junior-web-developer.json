@@ -1,0 +1,134 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:50:58Z",
+ "city": "bengaluru",
+ "role_hint": "junior_web_developer",
+ "query": null,
+ "page_url": "https://www.naukri.com/web-developer-jobs-in-bangalore?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/web-developer-jobs-in-bangalore?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Multimedia Designer & Web Developer",
+     "company": "Veloces Consulting Services",
+     "location": "Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-multimedia-designer-web-developer-veloces-consulting-services-bengaluru-0-to-2-years-111125015027"
+    },
+    {
+     "title": "Web Developer Intern",
+     "company": "Sripada Studios",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-web-developer-intern-sripada-studios-bengaluru-0-to-1-years-121026501585"
+    },
+    {
+     "title": "Web Developer Intern",
+     "company": "Manufac",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-web-developer-intern-manufac-pvt-ltd-bengaluru-0-to-1-years-290926502204"
+    },
+    {
+     "title": "Trainee Web Developer",
+     "company": "WebMD",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-trainee-web-developer-webmd-bengaluru-0-to-1-years-011026018267"
+    },
+    {
+     "title": "Junior Web Developer",
+     "company": "Finlotax Services",
+     "location": "Bengaluru (Jayanagar 3rd Block East)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "4.8-7.2 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-junior-web-developer-finlotax-services-bengaluru-0-to-3-years-291025037630"
+    },
+    {
+     "title": "Web Design Intern",
+     "company": "Apeiron Global",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-web-design-intern-apeiron-global-pvt-ltd-bengaluru-0-to-1-years-121026501590"
+    },
+    {
+     "title": "Leading Software Company - Web Developers",
+     "company": "Leading MNC Client",
+     "location": "Hyderabad, Chennai, Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-leading-software-company-web-developers-balasundaram-santosh-hyderabad-chennai-bengaluru-0-to-5-years-090924014779"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/web-developer-jobs-in-bangalore?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "7 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

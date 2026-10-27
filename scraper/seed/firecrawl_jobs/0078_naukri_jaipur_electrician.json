@@ -1,0 +1,116 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:03:34Z",
+ "city": "jaipur",
+ "role_hint": "electrician",
+ "query": null,
+ "page_url": "https://www.naukri.com/electrician-jobs-in-jaipur",
+ "request": {
+  "url": "https://www.naukri.com/electrician-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Assistant",
+     "company": "Perto",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.5-2.25 Lacs PA",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-assistant-perto-jaipur-0-to-1-years-261026016248"
+    },
+    {
+     "title": "Technician- Electrical and Maintenance",
+     "company": "Natural Consumer Care",
+     "location": "Jaipur",
+     "experience_text": "3-8 Yrs",
+     "salary_text": "2.75-3.75 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-technician-electrical-and-maintenance-natural-consumer-care-jaipur-3-to-8-years-211026024167"
+    },
+    {
+     "title": "Electrician",
+     "company": "Hyatt Regency",
+     "location": "Jaipur",
+     "experience_text": "2-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-electrician-destination-hotels-jaipur-2-to-5-years-280926503521"
+    },
+    {
+     "title": "Electrician",
+     "company": "Rsrtc Bharatpur Depot",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "1-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-electrician-rsrtc-bharatpur-depot-kota-jaipur-bikaner-jodhpur-1-to-5-years-061026500520"
+    },
+    {
+     "title": "Engineering Associate - Electrician",
+     "company": "Marriott",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-engineering-associate-electrician-marriott-jaipur-0-to-3-years-161026501477"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/electrician-jobs-in-jaipur",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "5 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). 11 stale card(s) ('3+ weeks ago', Naukri id dated before 2026-09-11) removed."
+}

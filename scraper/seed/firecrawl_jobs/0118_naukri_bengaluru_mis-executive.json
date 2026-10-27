@@ -1,0 +1,116 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:25:24Z",
+ "city": "bengaluru",
+ "role_hint": "mis_executive",
+ "query": null,
+ "page_url": "https://www.naukri.com/mis-executive-jobs-in-bangalore?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/mis-executive-jobs-in-bangalore?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Data Analyst",
+     "company": "Birlasoft",
+     "location": "Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-birlasoft-india-limited-bengaluru-0-to-5-years-231026502344"
+    },
+    {
+     "title": "Walk-In Any Fresher's/Expr-MIS Executive/Reporting/Operations/Analyst",
+     "company": "Wisdom Bridge Consultants",
+     "location": "Bengaluru",
+     "experience_text": "0-5 Years",
+     "salary_text": "2.5-5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-walk-in-any-fresher-s-expr-mis-executive-reporting-operations-analyst-wisdom-bridge-consultants-devanahalli-nelamangala-bangalore-rural-bengaluru-anekal-0-to-5-years-280926019327"
+    },
+    {
+     "title": "Data Analyst",
+     "company": "Golden Management Services",
+     "location": "Hybrid - Hyderabad, Pune, Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "3.5-8.5 Lacs PA",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-golden-management-services-hyderabad-pune-bengaluru-0-to-2-years-261026011241"
+    },
+    {
+     "title": "Assistant Mis Executive",
+     "company": "Aster DM Healthcare",
+     "location": "Bengaluru",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-assistant-mis-executive-aster-dm-healthcare-bengaluru-0-to-3-years-051026031714"
+    },
+    {
+     "title": "Human Resource Executive",
+     "company": "Fortis",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-executive-fortis-bengaluru-0-to-1-years-151026032133"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/mis-executive-jobs-in-bangalore?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "5 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

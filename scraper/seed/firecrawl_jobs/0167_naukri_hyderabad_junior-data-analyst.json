@@ -1,0 +1,125 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:52:31Z",
+ "city": "hyderabad",
+ "role_hint": "junior_data_analyst",
+ "query": null,
+ "page_url": "https://www.naukri.com/data-analyst-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/data-analyst-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Data Analyst Fresher , Data Analytics",
+     "company": "Nova Technologies",
+     "location": "Hyderabad, Bengaluru, Delhi / NCR",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "4.75-6.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-fresher-data-analytics-nova-technologies-hyderabad-bengaluru-delhi-ncr-0-to-1-years-191026019491"
+    },
+    {
+     "title": "Associate Data Scientist",
+     "company": "Trinet Group",
+     "location": "Hyderabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-associate-data-scientist-trinet-group-inc-hyderabad-0-to-1-years-071026500647"
+    },
+    {
+     "title": "Data Analytic | Fresher | Business Analytics",
+     "company": "Creative Hands HR",
+     "location": "Hyderabad, Chennai, Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.5-6 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-data-analytic-fresher-business-analytics-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-261026001735"
+    },
+    {
+     "title": "Data Analyst",
+     "company": "Golden Management Services",
+     "location": "Hybrid - Hyderabad, Pune",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "3-7.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-golden-management-services-hyderabad-pune-0-to-2-years-091026024648"
+    },
+    {
+     "title": "Business Analyst & Data Analyst",
+     "company": "Syntrex Technology",
+     "location": "Hyderabad, Pune, Bengaluru",
+     "experience_text": "0 Yrs",
+     "salary_text": "3.25-6.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-business-analyst-data-analyst-syntrex-technology-hyderabad-pune-bengaluru-0-to-0-years-121026007738"
+    },
+    {
+     "title": "Data Analyst (Remote Sensing & GIS)",
+     "company": "Vishal Expert",
+     "location": "Hyderabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "6-6.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-remote-sensing-gis-vishal-expert-services-pvt-ltd-hyderabad-0-to-2-years-191026010067"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/data-analyst-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "6 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Only cards that fit a CourseDigi role were copied."
+}

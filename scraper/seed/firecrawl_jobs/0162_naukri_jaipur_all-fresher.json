@@ -1,0 +1,89 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:48:18Z",
+ "city": "jaipur",
+ "role_hint": null,
+ "query": null,
+ "page_url": "https://www.naukri.com/jobs-in-jaipur-10?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/jobs-in-jaipur-10?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Chat Support Executive || International Process || MNC, BPO",
+     "company": "Leading MNC BPO",
+     "location": "Jaipur(Sitapura)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-3.75 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-international-process-mnc-bpo-red-hibiscus-info-solutions-jaipur-0-to-5-years-230926021258"
+    },
+    {
+     "title": "Customer Support Executive (International Process)",
+     "company": "Teleperformance (TP)",
+     "location": "Jaipur(Mansarovar)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.5-4.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-international-process-star-hire-services-jaipur-0-to-2-years-171026015204"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/jobs-in-jaipur-10?experience=0",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "2 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Page without an age filter: cards labelled '3+ weeks ago' were left out."
+}

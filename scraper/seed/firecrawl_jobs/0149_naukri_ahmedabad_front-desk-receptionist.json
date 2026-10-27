@@ -1,0 +1,179 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:43:53Z",
+ "city": "ahmedabad",
+ "role_hint": "front_desk_receptionist",
+ "query": null,
+ "page_url": "https://www.naukri.com/receptionist-jobs-in-ahmedabad?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/receptionist-jobs-in-ahmedabad?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Sales Executive | BDE | Freshers Hiring | 6-8 LPA",
+     "company": "PlanetSpark",
+     "location": "Ahmedabad, Bhubaneswar, Kolkata",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "6-8 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-bde-freshers-hiring-6-8-lpa-planetspark-bhubaneswar-kolkata-ahmedabad-0-to-3-years-070425010027"
+    },
+    {
+     "title": "Receptionist-Gurukul",
+     "company": "Client of Midas",
+     "location": "Ahmedabad(Gurukul)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "50,000-2.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-gurukul-midas-consultants-ahmedabad-0-to-5-years-141026040679"
+    },
+    {
+     "title": "Back Office Executive - Fresher & Experienced | 5 Days working- 40K",
+     "company": "Arise Solution",
+     "location": "Ahmedabad, Gandhinagar, Vadodara",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "3.5-4.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-fresher-experienced-5-days-working-40k-arise-solutions-gandhinagar-ahmedabad-vadodara-0-to-3-years-071026931029"
+    },
+    {
+     "title": "Front Office Associate",
+     "company": "Marriott",
+     "location": "Ahmedabad",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-associate-marriott-ahmedabad-0-to-3-years-061026502071"
+    },
+    {
+     "title": "Sales Executive- Fresher",
+     "company": "Bajaj Housing Finance",
+     "location": "Hybrid - Ahmedabad, Surat, Vadodara",
+     "experience_text": "0 Yrs",
+     "salary_text": "50,000-3 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-fresher-bajaj-housing-finance-ahmedabad-surat-vadodara-0-to-0-years-211026008316"
+    },
+    {
+     "title": "Back Office Executive hiring For Freshers in Ahmedabad- 20K CTC",
+     "company": "Arise Solution",
+     "location": "Ahmedabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.75-2.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-hiring-for-freshers-in-ahmedabad-20k-ctc-arise-solutions-ahmedabad-0-to-2-years-071026940916"
+    },
+    {
+     "title": "Administration Executive",
+     "company": "Kotak Life Insurance",
+     "location": "Ahmedabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-administration-executive-kotak-life-insurance-ahmedabad-0-to-2-years-221026014400"
+    },
+    {
+     "title": "Front Desk Receptionist",
+     "company": "Amrapali Online Venture",
+     "location": "Ahmedabad",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-front-desk-receptionist-amrapali-online-venture-ahmedabad-0-to-6-years-281025011897"
+    },
+    {
+     "title": "Walk-in || Front desk executive/ Female Receptionist",
+     "company": "Tradebulls",
+     "location": "Ahmedabad",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.5-2.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-front-desk-executive-female-receptionist-tradebulls-ahmedabad-0-to-3-years-191026010598"
+    },
+    {
+     "title": "Female Backoffice / Coordinator / Receptionist /Job in Big Company",
+     "company": "Highrise Management",
+     "location": "Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-3.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-female-backoffice-coordinator-receptionist-in-big-company-highrise-management-ahmedabad-0-to-5-years-100122010332"
+    },
+    {
+     "title": "Front Desk Receptionist",
+     "company": "Tradebulls",
+     "location": "Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-front-desk-receptionist-tradebulls-ahmedabad-0-to-5-years-290926018962"
+    },
+    {
+     "title": "HR Recruiter cum Executive",
+     "company": "Charbhuja Foods Industries",
+     "location": "Hybrid - Ahmedabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.5-2.25 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-executive-charbhuja-foods-industries-ahmedabad-0-to-1-years-211026008846"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/receptionist-jobs-in-ahmedabad?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "12 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). One card whose employer field held a person's name and phone number was left out."
+}

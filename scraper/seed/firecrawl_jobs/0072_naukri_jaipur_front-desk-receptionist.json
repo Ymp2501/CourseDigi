@@ -1,0 +1,197 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:01:26Z",
+ "city": "jaipur",
+ "role_hint": "front_desk_receptionist",
+ "query": null,
+ "page_url": "https://www.naukri.com/receptionist-jobs-in-jaipur?experience=0&jobAge=15",
+ "request": {
+  "url": "https://www.naukri.com/receptionist-jobs-in-jaipur?experience=0&jobAge=15",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Associate Staff - Trainee (NATS) / Graduate Fresher",
+     "company": "Tata AIA Life Insurance",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-associate-staff-trainee-nats-graduate-fresher-tata-aia-life-insurance-jaipur-0-to-1-years-221026029473"
+    },
+    {
+     "title": "Office Coordinator",
+     "company": "City Palace Jaipur",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-office-coordinator-city-palace-jaipur-jaipur-0-to-5-years-171026012238"
+    },
+    {
+     "title": "Immediate hiring of freshers - any UG/PG APPLY!",
+     "company": "Selenite Organization",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.5-6.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-immediate-hiring-of-freshers-any-ug-pg-apply-selenite-organisation-jaipur-0-to-2-years-221026017241"
+    },
+    {
+     "title": "Walk-in || Urgent Hiring || Fresher || Customer Calling Executive || Jaipur",
+     "company": "Aavas Financiers",
+     "location": "Jaipur",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "Not disclosed",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-urgent-hiring-fresher-customer-calling-executive-jaipur-aavas-financiers-jaipur-0-to-4-years-161026021194"
+    },
+    {
+     "title": "Receptionist",
+     "company": "People Heart & Healthcare Center",
+     "location": "Jaipur (Sodala)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.08-1.68 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-people-heart-healthcare-center-private-limited-jaipur-0-to-5-years-201026009493"
+    },
+    {
+     "title": "Management Executive - freshers apply now!! (Indore)",
+     "company": "SELENITE ORGANISATION",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.25-6.5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-management-executive-freshers-apply-now-indore-selenite-organisation-jaipur-0-to-2-years-261026002276"
+    },
+    {
+     "title": "Front Desk Executive",
+     "company": "Savista",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "Not disclosed",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-front-desk-executive-savista-retreat-jaipur-0-to-3-years-191026501561"
+    },
+    {
+     "title": "Front Office Assistant",
+     "company": "Indie Stays",
+     "location": "Jaipur, Pune",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-3 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-assistant-indie-stays-pune-jaipur-0-to-5-years-211026018537"
+    },
+    {
+     "title": "Office Administration Executive",
+     "company": "Webspiders Interweb Pvt Ltd (WIPL)",
+     "location": "Jaipur (Bapu Nagar)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.5-4 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-office-administration-executive-webspiders-interweb-pvt-ltd-wipl-jaipur-0-to-4-years-231026022608"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Dreamchart Square",
+     "location": "Jaipur",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.5-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-dreamchart-square-jaipur-0-to-4-years-111026003716"
+    },
+    {
+     "title": "Executive Assistant",
+     "company": "Dynamic Cables",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "Not disclosed",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-executive-assistant-dynamic-cables-jaipur-0-to-3-years-231026026203"
+    },
+    {
+     "title": "Office Assistant",
+     "company": "Theme Engineering Services",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "50,000-2 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-theme-engineering-services-jaipur-0-to-5-years-191026010546"
+    },
+    {
+     "title": "Proposal Writing Executive - Fresher",
+     "company": "Viralchilly",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "Not disclosed",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-proposal-writing-executive-fresher-viralchilly-jaipur-0-to-1-years-121026502585"
+    },
+    {
+     "title": "Front Office Executive",
+     "company": "Web Spiders",
+     "location": "Jaipur",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "0-4 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-executive-web-spiders-jaipur-0-to-4-years-231026025143"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/receptionist-jobs-in-jaipur?experience=0&jobAge=15",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "14 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

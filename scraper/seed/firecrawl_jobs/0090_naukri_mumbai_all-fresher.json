@@ -1,0 +1,152 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:13:48Z",
+ "city": "mumbai",
+ "role_hint": null,
+ "query": null,
+ "page_url": "https://www.naukri.com/jobs-in-mumbai?experience=0&jobAge=15",
+ "request": {
+  "url": "https://www.naukri.com/jobs-in-mumbai?experience=0&jobAge=15",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Email Support Executive",
+     "company": "Sutherland",
+     "location": "Navi Mumbai, Dombivli, Mumbai (All Areas)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.25-3 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-email-support-executive-sutherland-navi-mumbai-dombivli-mumbai-all-areas-0-to-2-years-251026004522"
+    },
+    {
+     "title": "Walk-in || Financial Analyst ( Apprentice Role )",
+     "company": "eClerx",
+     "location": "Navi Mumbai",
+     "experience_text": "0-0 Yrs",
+     "salary_text": "50,000-2.5 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-financial-analyst-apprentice-role-eclerx-navi-mumbai-0-to-0-years-241026009284"
+    },
+    {
+     "title": "International Customer Service Representative",
+     "company": "Sutherland",
+     "location": "Navi Mumbai, Dombivli, Mumbai (All Areas)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-3 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-international-customer-service-representative-sutherland-navi-mumbai-dombivli-mumbai-all-areas-0-to-2-years-251026004470"
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "Sutherland",
+     "location": "Navi Mumbai, Dombivli, Mumbai (All Areas)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-3 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-sutherland-navi-mumbai-dombivli-mumbai-all-areas-0-to-2-years-251026000058"
+    },
+    {
+     "title": "Health Operations New Associate",
+     "company": "Accenture",
+     "location": "Navi Mumbai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-health-operations-new-associate-accenture-solutions-pvt-ltd-navi-mumbai-0-to-1-years-261026917105"
+    },
+    {
+     "title": "Distributor Salesman",
+     "company": "HERITAGE FOODS LIMITED",
+     "location": "Mumbai (All Areas), Pune, Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-2.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-distributor-salesman-heritage-foods-limited-pune-bengaluru-mumbai-all-areas-0-to-2-years-160926044463"
+    },
+    {
+     "title": "Apprentice Trainee - Sales",
+     "company": "Yes Bank",
+     "location": "Navi Mumbai, Pune, Delhi / NCR",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-sales-yes-bank-navi-mumbai-pune-delhi-ncr-0-to-0-years-131026015281"
+    },
+    {
+     "title": "Relationship Associate",
+     "company": "Axis Max Life Insurance",
+     "location": "Mumbai, Nagpur, Thane, Nashik, Pune, Chhatrapati Sambhajinagar",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-associate-axis-max-life-insurance-limited-mumbai-nagpur-thane-nashik-pune-chhatrapati-sambhajinagar-0-to-2-years-231026503638"
+    },
+    {
+     "title": "Market Risk Analyst",
+     "company": "EY",
+     "location": "Mumbai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-market-risk-analyst-ernst-young-llp-mumbai-0-to-5-years-131026946742"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/jobs-in-mumbai?experience=0&jobAge=15",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "9 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

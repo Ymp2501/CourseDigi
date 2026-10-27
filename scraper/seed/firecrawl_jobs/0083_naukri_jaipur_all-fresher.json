@@ -1,0 +1,233 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:06:24Z",
+ "city": "jaipur",
+ "role_hint": null,
+ "query": null,
+ "page_url": "https://www.naukri.com/jobs-in-jaipur-8?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/jobs-in-jaipur-8?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "apprentice warehouse",
+     "company": "TATA 1 MG",
+     "location": "Jaipur(Murlipura)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.25-1.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-apprentice-warehouse-tata-1-mg-jaipur-0-to-1-years-071026030132"
+    },
+    {
+     "title": "Chat Support Executive",
+     "company": "TP",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-teleperformance-global-business-private-limited-jaipur-0-to-3-years-071026939986"
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "TP",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-teleperformance-global-business-private-limited-jaipur-0-to-3-years-071026939743"
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "TP",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-teleperformance-global-business-private-limited-jaipur-0-to-1-years-071026939783"
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "TP",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-teleperformance-global-business-private-limited-jaipur-0-to-3-years-071026939786"
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "TP",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-teleperformance-global-business-private-limited-jaipur-0-to-3-years-071026940057"
+    },
+    {
+     "title": "Customer Service Assistant",
+     "company": "MARKS & SPENCER (M&S)",
+     "location": "Jaipur",
+     "experience_text": "0-9 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-service-assistant-marks-and-spencer-reliance-india-private-limited-jaipur-0-to-9-years-061026504715"
+    },
+    {
+     "title": "Executive - Debt Management Services - Rural",
+     "company": "Bajaj Finance",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-debt-management-services-rural-bajaj-finance-limited-jaipur-0-to-2-years-011026927453"
+    },
+    {
+     "title": "Relationship Manager",
+     "company": "Axis Max Life Insurance",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-manager-axis-max-life-insurance-limited-kota-jaipur-bikaner-jodhpur-0-to-5-years-061026503478"
+    },
+    {
+     "title": "Key Account Manager - Associate - QR - Jaipur",
+     "company": "Paytm",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-key-account-manager-associate-qr-jaipur-paytm-payments-services-limited-jaipur-0-to-3-years-030826503219"
+    },
+    {
+     "title": "Catering & Events Executive",
+     "company": "Hilton Hotels",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-catering-events-executive-hilton-jaipur-0-to-3-years-051026502478"
+    },
+    {
+     "title": "Relationship Associate",
+     "company": "Axis Max Life Insurance",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-associate-axis-max-life-insurance-limited-kota-jaipur-bikaner-jodhpur-0-to-5-years-061026503889"
+    },
+    {
+     "title": "Procure To Pay Operations New Associate",
+     "company": "Accenture",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-procure-to-pay-operations-new-associate-accenture-solutions-pvt-ltd-jaipur-0-to-1-years-071026925586"
+    },
+    {
+     "title": "Executive - Accounts Payable",
+     "company": "TP",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-accounts-payable-teleperformance-global-business-private-limited-jaipur-0-to-3-years-071026940529"
+    },
+    {
+     "title": "Associate - BCM - Mortgage & Loan Origination Services",
+     "company": "Genpact",
+     "location": "Jaipur, Kishangarh, Chaksu",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-associate-bcm-mortgage-loan-origination-services-genpact-kishangarh-chaksu-jaipur-0-to-2-years-051026016472"
+    },
+    {
+     "title": "Strategic Account Management Specialist",
+     "company": "TP",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-strategic-account-management-specialist-teleperformance-global-business-private-limited-jaipur-0-to-1-years-071026939888"
+    },
+    {
+     "title": "Relationship Associate - Rurban",
+     "company": "Axis Max Life Insurance",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-associate-rurban-axis-max-life-insurance-limited-kota-jaipur-bikaner-jodhpur-0-to-5-years-061026503562"
+    },
+    {
+     "title": "PHP Developer",
+     "company": "Ambient Infotech",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-php-developer-ambient-infotech-jaipur-0-to-1-years-061026503241"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/jobs-in-jaipur-8?experience=0",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "18 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

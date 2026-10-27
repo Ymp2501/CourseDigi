@@ -1,0 +1,152 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:06:24Z",
+ "city": "jaipur",
+ "role_hint": null,
+ "query": null,
+ "page_url": "https://www.naukri.com/jobs-in-jaipur-7?experience=0",
+ "request": {
+  "url": "https://www.naukri.com/jobs-in-jaipur-7?experience=0",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Customer Service Officer",
+     "company": "AU Small Finance Bank",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "0-7 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-service-officer-au-financiers-india-limited-kota-jaipur-bikaner-jodhpur-0-to-7-years-131026500672"
+    },
+    {
+     "title": "DMart Hiring - Accounts Officer - Jaipur/Kuchaman",
+     "company": "DMart",
+     "location": "Jaipur, Kota, Kuchaman City",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-dmart-hiring-accounts-officer-jaipur-kuchaman-dmart-kota-kuchaman-city-jaipur-0-to-4-years-081026025313"
+    },
+    {
+     "title": "Sales Associate",
+     "company": "Lenskart Solutions Private Limited",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-associate-lenskart-solutions-private-limited-jaipur-0-to-1-years-091026934178"
+    },
+    {
+     "title": "Showroom Sales Staff",
+     "company": "Lenskart Solutions Private Limited",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-showroom-sales-staff-lenskart-solutions-private-limited-jaipur-0-to-2-years-091026934332"
+    },
+    {
+     "title": "Retail Sales Associate",
+     "company": "Lenskart Solutions Private Limited",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-lenskart-solutions-private-limited-jaipur-0-to-3-years-091026934018"
+    },
+    {
+     "title": "Relationship Associate - Bancassurance",
+     "company": "Axis Max Life Insurance",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-associate-bancassurance-axis-max-life-insurance-limited-kota-jaipur-bikaner-jodhpur-0-to-5-years-091026503764"
+    },
+    {
+     "title": "Customer Care Executive",
+     "company": "Team Vertex Cosmos",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-3.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-team-vertex-cosmos-jaipur-0-to-5-years-091026030070"
+    },
+    {
+     "title": "Optometrist",
+     "company": "Lenskart Solutions Private Limited",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-optometrist-lenskart-solutions-private-limited-jaipur-0-to-5-years-091026932945"
+    },
+    {
+     "title": "Branch Manager",
+     "company": "Axis Max Life Insurance",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-branch-manager-axis-max-life-insurance-limited-kota-jaipur-bikaner-jodhpur-0-to-5-years-091026503794"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/jobs-in-jaipur-7?experience=0",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "9 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

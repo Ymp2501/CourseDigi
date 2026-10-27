@@ -1,0 +1,107 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T17:02:04Z",
+ "city": "delhi",
+ "role_hint": "retail_sales_associate",
+ "query": null,
+ "page_url": "https://www.naukri.com/retail-sales-jobs-in-new-delhi?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/retail-sales-jobs-in-new-delhi?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Retail Sales Executive",
+     "company": "Lenskart",
+     "location": "New Delhi",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-lenskart-new-delhi-0-to-5-years-091026931156"
+    },
+    {
+     "title": "Retail Sales Associate",
+     "company": "Lenskart",
+     "location": "New Delhi",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-lenskart-solutions-private-limited-new-delhi-0-to-4-years-091026934015"
+    },
+    {
+     "title": "Retail Sales Executive",
+     "company": "Lenskart",
+     "location": "Delhi / NCR",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-lenskart-delhi-ncr-0-to-5-years-091026931153"
+    },
+    {
+     "title": "Sales Associate - Retail",
+     "company": "Me N Moms",
+     "location": "Noida, Greater Noida, Delhi / NCR",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-associate-retail-me-n-moms-noida-greater-noida-delhi-ncr-0-to-1-years-081026042739"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/retail-sales-jobs-in-new-delhi?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "4 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Cards only for Noida, Ghaziabad, Gurugram or Faridabad were left out."
+}

@@ -1,0 +1,188 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:48:18Z",
+ "city": "jaipur",
+ "role_hint": "primary_teacher",
+ "query": null,
+ "page_url": "https://www.naukri.com/teacher-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/teacher-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Science Teacher",
+     "company": "K12 Techno Services",
+     "location": "Jaipur, Pali, Jodhpur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-science-teacher-k12-techno-services-pali-jaipur-jodhpur-0-to-1-years-011026018498"
+    },
+    {
+     "title": "Teacher",
+     "company": "Littlewings International School",
+     "location": "Jaipur(Tagore Nagar)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "60,000-96,000 PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-teacher-littlewings-international-school-jaipur-0-to-2-years-241026003382"
+    },
+    {
+     "title": "Primary English Teacher",
+     "company": "K12 Techno Services",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.5-3 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-primary-english-teacher-k12-techno-services-jaipur-0-to-3-years-231026028085"
+    },
+    {
+     "title": "Assistant Special Educator",
+     "company": "Disha A Resource Centre For Multiple Disabilities",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-assistant-special-educator-disha-a-resource-centre-for-multiple-disabilities-jaipur-0-to-2-years-191026500639"
+    },
+    {
+     "title": "Teaching Professionals- Global Customer Experience up To 40k",
+     "company": "gautam consultancy",
+     "location": "Jaipur, Indore, Ahmedabad",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "2.25-4.25 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-teaching-professionals-global-customer-experience-up-to-40k-gautam-consultancy-indore-ahmedabad-jaipur-0-to-6-years-021026012592"
+    },
+    {
+     "title": "Data Entry Operator || Normet India (Third Party)",
+     "company": "Normet",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operator-normet-india-third-party-normet-jaipur-0-to-2-years-061026007647"
+    },
+    {
+     "title": "Centre Officer",
+     "company": "St Jude India ChildCare Centres",
+     "location": "Jaipur, Noida, Greater Noida",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.25-3.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-centre-officer-st-jude-india-childcare-centres-noida-jaipur-greater-noida-0-to-5-years-101125018585"
+    },
+    {
+     "title": "PTI (Swimming, Chess & Skating)",
+     "company": "K12 Techno Services",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3-3.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-pti-swimming-chess-skating-k12-techno-services-jaipur-0-to-1-years-031026002307"
+    },
+    {
+     "title": "Preschool Teacher",
+     "company": "Nifa Infocomp Services",
+     "location": "Jaipur(C Scheme)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.5-2 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-preschool-teacher-nifa-infocomp-services-jaipur-0-to-4-years-290926029635"
+    },
+    {
+     "title": "Walk-in || Process Associate",
+     "company": "Symmetrical Global Search",
+     "location": "Jaipur",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "50,000-2.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-process-associate-symmetrical-global-search-jaipur-0-to-4-years-221026010129"
+    },
+    {
+     "title": "Payroll Analyst",
+     "company": "LMDmax",
+     "location": "Jaipur(Mansarovar +1)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-payroll-analyst-lmdmax-jaipur-0-to-2-years-021026011841"
+    },
+    {
+     "title": "Customer Support Executive (E-commerce Sales)",
+     "company": "Ocean2spire",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.5-2.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-e-commerce-sales-ocean2spire-private-limited-jaipur-0-to-1-years-210926002887"
+    },
+    {
+     "title": "MIS Executive Excel and Compliance",
+     "company": "Kedia Corporate Advisors",
+     "location": "Jaipur(New Sanganer Road)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-mis-executive-excel-and-compliance-kedia-corporate-advisors-jaipur-0-to-3-years-230525021541"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/teacher-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "13 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

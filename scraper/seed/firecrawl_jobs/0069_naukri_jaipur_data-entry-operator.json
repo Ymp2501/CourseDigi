@@ -1,0 +1,179 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T13:45:00Z",
+ "city": "jaipur",
+ "role_hint": "data_entry_operator",
+ "query": null,
+ "page_url": "https://www.naukri.com/data-entry-operator-jobs-in-jaipur?experience=0&jobAge=15",
+ "request": {
+  "url": "https://www.naukri.com/data-entry-operator-jobs-in-jaipur?experience=0&jobAge=15",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Part Time Online Teacher - Flexible Hours",
+     "company": "PlanetSpark",
+     "location": "Jaipur, Faridabad, Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-5 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-part-time-online-teacher-flexible-hours-planetspark-faridabad-jaipur-bengaluru-0-to-5-years-090125010675"
+    },
+    {
+     "title": "Data Entry Operator",
+     "company": "Taskova Innovations",
+     "location": "Jaipur(Pratap Nagar)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.8-2.5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operator-taskova-innovations-jaipur-0-to-3-years-261026006424"
+    },
+    {
+     "title": "Chat Support Executive || International Process || MNC, BPO",
+     "company": "Leading MNC BPO",
+     "location": "Jaipur(Sitapura)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-3.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-international-process-mnc-bpo-red-hibiscus-info-solutions-jaipur-0-to-4-years-280926012074"
+    },
+    {
+     "title": "Customer Service Officer",
+     "company": "AU Small Finance Bank",
+     "location": "Jaipur",
+     "experience_text": "0-7 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-service-officer-au-financiers-india-limited-jaipur-0-to-7-years-141026507032"
+    },
+    {
+     "title": "Branch Service Officer",
+     "company": "AU Small Finance Bank",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-branch-service-officer-au-financiers-india-limited-kota-jaipur-bikaner-jodhpur-0-to-6-years-131026501577"
+    },
+    {
+     "title": "Founders Office Intern",
+     "company": "Brenin Technologies",
+     "location": "Jaipur, Jodhpur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-founders-office-intern-brenin-technologies-private-limited-jaipur-jodhpur-0-to-1-years-261026500291"
+    },
+    {
+     "title": "Branch Service Officer",
+     "company": "AU Small Finance Bank",
+     "location": "Jaipur",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-branch-service-officer-au-financiers-india-limited-jaipur-0-to-6-years-131026501580"
+    },
+    {
+     "title": "Relationship Officer Gold Loan",
+     "company": "AU Small Finance Bank",
+     "location": "Jaipur, Kota, Bikaner, Jodhpur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-officer-gold-loan-au-financiers-india-limited-kota-jaipur-bikaner-jodhpur-0-to-3-years-221026500297"
+    },
+    {
+     "title": "Back Office Operation/backend /data Entry/analyst",
+     "company": "Futurepro Global Outsourcing",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-operation-backend-data-entry-analyst-futurepro-global-outsourcing-private-limited-jaipur-0-to-2-years-261026501977"
+    },
+    {
+     "title": "Business Development Executive",
+     "company": "Jaro Education",
+     "location": "Jaipur, Ahmedabad, Mumbai (All Areas)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "5-7 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-business-development-executive-jaro-education-ahmedabad-jaipur-mumbai-all-areas-0-to-3-years-141026037502"
+    },
+    {
+     "title": "Accounts Executive (Night Shift)",
+     "company": "Blueberry Group",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-2.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-executive-night-shift-blueberry-group-jaipur-0-to-1-years-191026013126"
+    },
+    {
+     "title": "Client Relationship Executive",
+     "company": "M.b.sons ( J )",
+     "location": "Jaipur(MI Road +2)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1-3.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-client-relationship-executive-m-b-sons-j-jaipur-0-to-4-years-091026035385"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/data-entry-operator-jobs-in-jaipur?experience=0&jobAge=15",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "12 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

@@ -1,0 +1,152 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:46:11Z",
+ "city": "lucknow",
+ "role_hint": "front_desk_receptionist",
+ "query": null,
+ "page_url": "https://www.naukri.com/receptionist-jobs-in-lucknow?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/receptionist-jobs-in-lucknow?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Sales Executive | BDE | Freshers Hiring | 6-7 LPA",
+     "company": "PlanetSpark",
+     "location": "Lucknow, Jaipur, Delhi / NCR",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "6.5-7.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-bde-freshers-hiring-6-7-lpa-planetspark-lucknow-jaipur-delhi-ncr-0-to-3-years-130526018454"
+    },
+    {
+     "title": "Receptionist Administrator",
+     "company": "Ramora Realty",
+     "location": "Lucknow(Gomti Nagar)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "72,000-1.44 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-administrator-ramora-realty-lucknow-0-to-1-years-221026011111"
+    },
+    {
+     "title": "Urgent Hiring For Freshers - NO Targets (Lucknow)!!",
+     "company": "Catalyst Suites",
+     "location": "Lucknow(Vibhuti Khand +1)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3-6 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-freshers-no-targets-lucknow-catalyst-suites-lucknow-0-to-1-years-111026004600"
+    },
+    {
+     "title": "Freshers/Experience_Non Voice_Chat process/International_MNC",
+     "company": "Precise Talent Hunt",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.25-4.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-freshers-experience-non-voice-chat-process-international-mnc-precise-talent-hunt-lucknow-0-to-5-years-071026932943"
+    },
+    {
+     "title": "Administration Executive",
+     "company": "Shubham Housing Development Finance",
+     "location": "Lucknow",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-administration-executive-shubham-housing-development-finance-lucknow-0-to-4-years-051026003653"
+    },
+    {
+     "title": "Walk-in || Office Assistant",
+     "company": "Prakashan Kedra",
+     "location": "Lucknow",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-prakashan-kedra-lucknow-0-to-4-years-211026015627"
+    },
+    {
+     "title": "Fresher Graduate Hiring- UG/PG, NO Targets!!!",
+     "company": "Catalyst Suites",
+     "location": "Lucknow(Vibhuti Khand +1)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3-6 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-fresher-graduate-hiring-ug-pg-no-targets-catalyst-suites-lucknow-0-to-1-years-231026016927"
+    },
+    {
+     "title": "Receptionist/Front office manager",
+     "company": "Logicwares",
+     "location": "Lucknow(Gomti Nagar)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.4-5.4 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-front-office-manager-logicwares-lucknow-0-to-5-years-251026004251"
+    },
+    {
+     "title": "Front Office Executive",
+     "company": "Hero Realty Private Limited",
+     "location": "Lucknow, Gurugram(Dwarka Expressway), Greater Noida",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-executive-hero-realty-private-limited-lucknow-gurugram-greater-noida-0-to-4-years-031026008540"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/receptionist-jobs-in-lucknow?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "9 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

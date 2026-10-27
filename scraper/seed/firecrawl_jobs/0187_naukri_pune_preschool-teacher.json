@@ -1,0 +1,134 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T15:59:17Z",
+ "city": "pune",
+ "role_hint": "preschool_teacher",
+ "query": null,
+ "page_url": "https://www.naukri.com/teacher-jobs-in-pune?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/teacher-jobs-in-pune?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Pre Primary Teacher",
+     "company": "Kidzee Preschool Keshavnagar",
+     "location": "Pune",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-1.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-pre-primary-teacher-hirestaffs-pune-0-to-1-years-141026018673"
+    },
+    {
+     "title": "Assistant Instructor",
+     "company": "Kumon Amanora Centre",
+     "location": "Pune(Amanora Park Town)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-assistant-instructor-kumon-amanora-centre-pune-0-to-2-years-141026028199"
+    },
+    {
+     "title": "Day Care Teacher- Kharadi",
+     "company": "Wunderbar Kids",
+     "location": "Pune(Kharadi)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-day-care-teacher-kharadi-wunderbar-kids-pune-0-to-5-years-161026025829"
+    },
+    {
+     "title": "Pre-primary Teacher",
+     "company": "K12 Techno Services",
+     "location": "Pune(Pashan Sus Road)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-2.75 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-pre-primary-teacher-k12-techno-services-pune-0-to-5-years-131026014429"
+    },
+    {
+     "title": "Preschool Teacher: Only Females - Balewadi | Baner | Pashan | Kharadi",
+     "company": "Wunderbar Kids",
+     "location": "Pune",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "50,000-2 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-preschool-teacher-only-females-balewadi-baner-pashan-kharadi-wunderbar-kids-pune-0-to-3-years-131026032009"
+    },
+    {
+     "title": "Pre Primary Teacher",
+     "company": "K12 Techno Services",
+     "location": "Pune(Tathawade)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-2.25 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-pre-primary-teacher-k12-techno-services-pune-0-to-5-years-231026011621"
+    },
+    {
+     "title": "Physical Education Teacher",
+     "company": "Sportz Village Schools",
+     "location": "Pune(Dhanori)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.5-3.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-physical-education-teacher-sportz-village-schools-pune-0-to-3-years-161026013509"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/teacher-jobs-in-pune?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "7 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Cards without a posted date whose Naukri id dates from before Sep 2026 were left out."
+}

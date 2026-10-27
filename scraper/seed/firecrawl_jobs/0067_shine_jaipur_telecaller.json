@@ -1,0 +1,206 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T13:45:00Z",
+ "city": "jaipur",
+ "role_hint": "telecaller",
+ "query": null,
+ "page_url": "https://www.shine.com/job-search/telecaller-jobs-in-jaipur",
+ "request": {
+  "url": "https://www.shine.com/job-search/telecaller-jobs-in-jaipur",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Telecaller",
+     "company": "CONVERSE PLACEMENT SERVICES INDIA PRIVATE LIMITED",
+     "location": "Jaipur",
+     "experience_text": "0 to 1 Yr",
+     "salary_text": "Not Disclosed",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/converse-placement-services-india-private-limited/19815801"
+    },
+    {
+     "title": "Telecaller",
+     "company": "Impac Services",
+     "location": "Delhi",
+     "experience_text": "1 to 3 Yrs",
+     "salary_text": "Not Disclosed",
+     "posted_text": "22 hours ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/impac-services/19932040"
+    },
+    {
+     "title": "Telecaller",
+     "company": "Vimuktaye Solutions",
+     "location": "Delhi",
+     "experience_text": "0 Yrs",
+     "salary_text": "Not Disclosed",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/vimuktaye-solutions/19894860"
+    },
+    {
+     "title": "Telecaller",
+     "company": "Vimuktaye Solutions",
+     "location": "Delhi",
+     "experience_text": "0 Yrs",
+     "salary_text": "Not Disclosed",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/vimuktaye-solutions/19900059"
+    },
+    {
+     "title": "Telecaller",
+     "company": "RT Aviation & Hospitality Institute (OPC) Private Limited",
+     "location": "Noida, Kolkata",
+     "experience_text": "0 Yrs",
+     "salary_text": "Not Disclosed",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/rt-aviation-hospitality-institute-opc-private-limited/19896517"
+    },
+    {
+     "title": "Telecaller",
+     "company": "SUDHMURA SERVICES PRIVATE LIMITED",
+     "location": "Delhi",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "1.0 - 5 Lakh/Yr",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/sudhmura-services-private-limited/19877024"
+    },
+    {
+     "title": "Telecaller",
+     "company": "Impac Services",
+     "location": "Noida, Delhi, Gurugram, Ghaziabad",
+     "experience_text": "0 to 1 Yr",
+     "salary_text": "Not Disclosed",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/impac-services/19879489"
+    },
+    {
+     "title": "Telecaller",
+     "company": "Seoczar IT Services Private Limited",
+     "location": "Noida, Delhi, Ghaziabad",
+     "experience_text": "0 to 1 Yr",
+     "salary_text": "Not Disclosed",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/seoczar-it-services-private-limited/19879334"
+    },
+    {
+     "title": "Telecaller",
+     "company": "Shree Balaji Employment Services Pvt. Ltd",
+     "location": "Noida, Delhi, Faridabad, Gurugram, Ghaziabad",
+     "experience_text": "0 Yrs",
+     "salary_text": "Not Disclosed",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/shree-balaji-employment-services-pvt-ltd/19852124"
+    },
+    {
+     "title": "Telecaller",
+     "company": "Shree Balaji Employment Services Pvt. Ltd",
+     "location": "Noida, Delhi, Faridabad, Gurugram, Ghaziabad",
+     "experience_text": "0 Yrs",
+     "salary_text": "Not Disclosed",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/shree-balaji-employment-services-pvt-ltd/19848718"
+    },
+    {
+     "title": "Telecaller",
+     "company": "BRIGHT IT GLOBAL SOLUTIONS PRIVATE LIMITED",
+     "location": "Delhi",
+     "experience_text": "1 Yrs",
+     "salary_text": "Not Disclosed",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/bright-it-global-solutions-private-limited/19837566"
+    },
+    {
+     "title": "Telecaller",
+     "company": "SUDHMURA SERVICES PRIVATE LIMITED",
+     "location": "Noida, Delhi, Faridabad, Gurugram, Ghaziabad",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "1.0 - 5 Lakh/Yr",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/sudhmura-services-private-limited/19858994"
+    },
+    {
+     "title": "Telecaller",
+     "company": "Starworth Global Solutions",
+     "location": "Delhi",
+     "experience_text": "0 to 3 Yrs",
+     "salary_text": "1.0 - 4.5 Lakh/Yr",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/starworth-global-solutions/19849027"
+    },
+    {
+     "title": "Telecaller",
+     "company": "GOODWILL DEBT SERVICES",
+     "location": "Noida, Delhi, Faridabad, Gurugram, Ghaziabad",
+     "experience_text": "0 to 4 Yrs",
+     "salary_text": "Not Disclosed",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/goodwill-debt-services/19807748"
+    },
+    {
+     "title": "Telecaller",
+     "company": "Sharda Consultancy Services",
+     "location": "Delhi",
+     "experience_text": "1 to 3 Yrs",
+     "salary_text": "Not Disclosed",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.shine.com/jobs/telecaller/sharda-consultancy-services/19780121"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.shine.com/job-search/telecaller-jobs-in-jaipur",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "15 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Shine padded the Jaipur page with Delhi-NCR ads; each card keeps its own location."
+}

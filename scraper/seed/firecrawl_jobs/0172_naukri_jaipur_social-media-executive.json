@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T15:52:25Z",
+ "city": "jaipur",
+ "role_hint": "social_media_executive",
+ "query": null,
+ "page_url": "https://www.naukri.com/social-media-executive-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/social-media-executive-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Meta Ads Intern",
+     "company": "Vaibhav Global",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-meta-ads-intern-vaibhav-global-ltd-jaipur-0-to-1-years-261026505172"
+    },
+    {
+     "title": "Social Media Executive",
+     "company": "Viralchilly",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-social-media-executive-viralchilly-jaipur-0-to-2-years-221026503003"
+    },
+    {
+     "title": "Social Media Executive",
+     "company": "Aurum Crafts",
+     "location": "Jaipur (Vaishali Nagar)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-social-media-executive-bullzeye-consulting-jaipur-jaipur-0-to-5-years-160926017218"
+    },
+    {
+     "title": "Social Media Manager",
+     "company": "Collegesathi Com",
+     "location": "Jaipur",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-social-media-manager-collegesathi-jaipur-0-to-4-years-061026501712"
+    },
+    {
+     "title": "Social Media Expert",
+     "company": "Brandharbor Visualization",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-social-media-expert-brandharbor-visualization-jaipur-0-to-3-years-061026016287"
+    },
+    {
+     "title": "Social Media Executive",
+     "company": "Savista",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-social-media-executive-savista-retreat-jaipur-0-to-3-years-191026501763"
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "Dev Hub Tech",
+     "location": "Jaipur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-devhub-tech-jaipur-0-to-2-years-091026502050"
+    },
+    {
+     "title": "Digital Marketing Specialist",
+     "company": "A2B Software Solution",
+     "location": "Jaipur (C Scheme)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "90,000-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-specialist-a2b-software-solution-jaipur-0-to-4-years-051026019932"
+    },
+    {
+     "title": "Social Media Marketing Intern",
+     "company": "Volan Software Technology",
+     "location": "Jaipur",
+     "experience_text": "",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-social-media-marketing-intern-volan-software-technology-jaipur-0-to-5-years-011026503849"
+    },
+    {
+     "title": "Business Development Associate - Urgent Hiring!!",
+     "company": "G Digital Media Solutions",
+     "location": "Jaipur",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2.5-4 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-business-development-associate-urgent-hiring-g-digital-media-solutions-jaipur-0-to-4-years-300926004950"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/social-media-executive-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "10 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). One ad naming a private person as employer was left out."
+}

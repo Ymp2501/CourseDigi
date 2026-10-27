@@ -1,0 +1,116 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:50:58Z",
+ "city": "bengaluru",
+ "role_hint": "digital_marketing_executive",
+ "query": null,
+ "page_url": "https://www.naukri.com/digital-marketing-executive-jobs-in-bangalore?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/digital-marketing-executive-jobs-in-bangalore?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Digital Marketing Intern/Executive",
+     "company": "Si14 Semiconductor",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-intern-executive-si14-semiconductor-bengaluru-0-to-1-years-071026013583"
+    },
+    {
+     "title": "Seo Executive",
+     "company": "Crystal Hues",
+     "location": "Bengaluru(Kasturi Nagar)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.25-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-seo-executive-crystal-hues-bengaluru-0-to-1-years-300926009534"
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "Happy Live Cultures",
+     "location": "Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-2.5 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-happy-live-cultures-bengaluru-0-to-5-years-280926014707"
+    },
+    {
+     "title": "SEO Executive",
+     "company": "Inotri Media Tech Solution",
+     "location": "Bengaluru",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-seo-executive-inotri-media-tech-solution-pvt-ltd-bengaluru-0-to-3-years-151026919861"
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "QCS Dc Labs",
+     "location": "Bengaluru",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-qcs-dc-labs-bengaluru-bengaluru-0-to-3-years-280926914336"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/digital-marketing-executive-jobs-in-bangalore?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "5 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

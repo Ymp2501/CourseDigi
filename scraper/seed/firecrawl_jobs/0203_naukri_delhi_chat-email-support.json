@@ -1,0 +1,125 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T17:02:04Z",
+ "city": "delhi",
+ "role_hint": "chat_email_support",
+ "query": null,
+ "page_url": "https://www.naukri.com/chat-process-jobs-in-new-delhi?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/chat-process-jobs-in-new-delhi?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Zomato hiring Customer Care Executive(Voice/Chat Process)",
+     "company": "Ayka Communication",
+     "location": "Hybrid - New Delhi, Noida, Gurugram",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-4.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-zomato-hiring-customer-care-executive-voice-chat-process-ayka-communication-noida-new-delhi-gurugram-0-to-2-years-221026032053"
+    },
+    {
+     "title": "Air India hiring Customer Care Executive(Voice/Chat Process)",
+     "company": "Ayka Communication",
+     "location": "New Delhi, Noida, Gurugram",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-4.5 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-air-india-hiring-customer-care-executive-voice-chat-process-ayka-communication-noida-new-delhi-gurugram-0-to-2-years-241026009010"
+    },
+    {
+     "title": "Swiggy Process hiring Customer Service Executive(Voice/Chat Process)",
+     "company": "Ayka Communication",
+     "location": "Hybrid - New Delhi, Noida, Gurugram",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-6 Lacs PA",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-swiggy-process-hiring-customer-service-executive-voice-chat-process-ayka-communication-noida-new-delhi-gurugram-0-to-5-years-261026020554"
+    },
+    {
+     "title": "Swiggy Process hiring For Customer Care Executive (Voice/Chat Process)",
+     "company": "Ayka Communication",
+     "location": "Hybrid - New Delhi, Noida, Gurugram",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-4.5 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-swiggy-process-hiring-for-customer-care-executive-voice-chat-process-ayka-communication-noida-new-delhi-gurugram-0-to-2-years-211026019844"
+    },
+    {
+     "title": "Customer Support Executive (CHAT Process AND VOICE Process)",
+     "company": "Hiring Club",
+     "location": "Noida, Gurugram, Delhi / NCR",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.5-5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-chat-process-and-voice-process-hiring-club-noida-gurugram-delhi-ncr-0-to-5-years-231026032380"
+    },
+    {
+     "title": "Customer Support Executive  Voice & Chat Process  Top MNCs",
+     "company": "Touch Consultants",
+     "location": "Delhi / NCR",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-voice-chat-process-top-mncs-touch-consultants-delhi-ncr-0-to-3-years-131026031355"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/chat-process-jobs-in-new-delhi?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "6 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

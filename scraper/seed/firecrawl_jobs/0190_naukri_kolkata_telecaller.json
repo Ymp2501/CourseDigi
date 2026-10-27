@@ -1,0 +1,224 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T16:57:31Z",
+ "city": "kolkata",
+ "role_hint": "telecaller",
+ "query": null,
+ "page_url": "https://www.naukri.com/telecaller-jobs-in-kolkata?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/telecaller-jobs-in-kolkata?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Customer Care Executive",
+     "company": "Wipro",
+     "location": "Kolkata",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-wipro-kolkata-0-to-2-years-091026020783"
+    },
+    {
+     "title": "Customer Care / Call Center /Telecaller/BPO/Fresher /Experience/KPO",
+     "company": "Leading BPO",
+     "location": "Kolkata, Indore, Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-3.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-call-center-telecaller-bpo-fresher-experience-kpo-cyitechsearch-kolkata-indore-lucknow-0-to-5-years-140926001092"
+    },
+    {
+     "title": "Customer Care / Call Center /Telecaller/BPO/Fresher /Experience/KPO",
+     "company": "Leading BPO",
+     "location": "Kolkata, Pune, Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-3.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-call-center-telecaller-bpo-fresher-experience-kpo-cyitechsearch-kolkata-pune-ahmedabad-0-to-5-years-250926035704"
+    },
+    {
+     "title": "Customer Care / Call Center /Telecaller/BPO/Fresher /Experience/KPO",
+     "company": "Leading BPO",
+     "location": "Kolkata, Lucknow, Agra",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-3.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-call-center-telecaller-bpo-fresher-experience-kpo-cyitechsearch-kolkata-lucknow-agra-0-to-5-years-171026013386"
+    },
+    {
+     "title": "Customer Care / Call Center /Telecaller/BPO/Fresher /Experience/KPO",
+     "company": "Leading BPO",
+     "location": "Kolkata, Noida, Indore",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-3.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-call-center-telecaller-bpo-fresher-experience-kpo-cyitechsearch-noida-kolkata-indore-0-to-5-years-131026018361"
+    },
+    {
+     "title": "Customer Care Executive | Hindi & Graduation Required | Upto 55K",
+     "company": "Startek (Aegis Customer Support Services Pvt. Ltd.)",
+     "location": "Hybrid - Kolkata, Noida, Indore, Lucknow, Gurugram, Chennai, Jaipur, Bengaluru, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-hindi-graduation-required-upto-55k-hireme-sbs-noida-kolkata-indore-lucknow-gurugram-chennai-jaipur-bengaluru-mumbai-all-areas-0-to-5-years-251026004028"
+    },
+    {
+     "title": "Telugu Speaking Telecaller Required Urgently in Newtown Kolkata",
+     "company": "Anmol Feeds",
+     "location": "Kolkata(AB Block Newtown)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-telugu-speaking-telecaller-required-urgently-in-newtown-kolkata-anmol-feeds-kolkata-0-to-2-years-080826013705"
+    },
+    {
+     "title": "Customer Care Executive",
+     "company": "Smart Call Center Solutions",
+     "location": "Kolkata",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1-2.25 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-smart-call-center-solutions-kolkata-0-to-4-years-231026022984"
+    },
+    {
+     "title": "Customer Care Executive",
+     "company": "The Career Coach Kolkata",
+     "location": "Kolkata",
+     "experience_text": "0 Yrs",
+     "salary_text": "80,000-2.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-the-career-coach-kolkata-kolkata-0-to-0-years-221026009455"
+    },
+    {
+     "title": "Customer Care Executive",
+     "company": "Aneja's Training & Placement Services",
+     "location": "Kolkata, Ranchi",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.25-3.75 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-aneja-s-training-placement-services-kolkata-ranchi-0-to-2-years-290926024830"
+    },
+    {
+     "title": "Tele caller",
+     "company": "Xbridge",
+     "location": "Kolkata(Shyambazar +1)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-2 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-tele-caller-xbridge-kolkata-0-to-5-years-231026026898"
+    },
+    {
+     "title": "Customer Care Executive || Kolkata || Salary upto 25K",
+     "company": "Fastinfo Legal Service",
+     "location": "Kolkata",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-3.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-kolkata-salary-upto-25k-fastinfo-legal-service-kolkata-0-to-5-years-231026032364"
+    },
+    {
+     "title": "Tele Sales Executive (Hindi Voice Process) Opening - Kolkata",
+     "company": "Imarque Solutions",
+     "location": "Kolkata(Kolkata Dakshin +2)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-2 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-tele-sales-executive-hindi-voice-process-opening-kolkata-imarque-solutions-kolkata-0-to-5-years-270925011194"
+    },
+    {
+     "title": "Tele Marketing Executive",
+     "company": "Unique Finance Services",
+     "location": "Kolkata",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.08-2.4 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-tele-marketing-executive-unique-finance-services-kolkata-0-to-2-years-261026005330"
+    },
+    {
+     "title": "Customer Care Executive",
+     "company": "Aneja Training n Placements Services",
+     "location": "Kolkata, Indore",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.5-3 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-aneja-s-training-placement-services-kolkata-indore-0-to-1-years-261026006606"
+    },
+    {
+     "title": "Walk-in || International Voice Process || English Telecaller || Upto 30k salary",
+     "company": "Fastinfo Legal Service",
+     "location": "Kolkata",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-4.25 Lacs PA",
+     "posted_text": "Walk-in",
+     "job_url": "https://www.naukri.com/job-listings-international-voice-process-english-telecaller-upto-30k-salary-fastinfo-legal-service-kolkata-0-to-5-years-261026028331"
+    },
+    {
+     "title": "Walk-in || Female Tele Sales Executive",
+     "company": "Mahira Finserv",
+     "location": "Kolkata(Park Street)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1-1.5 Lacs PA",
+     "posted_text": "Walk-in",
+     "job_url": "https://www.naukri.com/job-listings-female-tele-sales-executive-mahira-finserv-kolkata-0-to-2-years-070926005118"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/telecaller-jobs-in-kolkata?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "17 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

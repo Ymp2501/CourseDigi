@@ -1,0 +1,134 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:27:30Z",
+ "city": "hyderabad",
+ "role_hint": "medical_records_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/medical-coding-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/medical-coding-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Apprentice - Intake Preauthorization",
+     "company": "enGen Global",
+     "location": "Hyderabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-apprentice-intake-preauthorization-thryve-digital-health-llp-hyderabad-0-to-1-years-091026914178"
+    },
+    {
+     "title": "Medical Coder Trainee",
+     "company": "Pena4 Tech Solutions",
+     "location": "Hyderabad",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-medical-coder-trainee-pena4-tech-solutions-hyderabad-0-to-0-years-231026033299"
+    },
+    {
+     "title": "Medical Coder- Non Certified- Fresher- Pharmacy/ Life Sciences/Nursing",
+     "company": "Medi Infotech",
+     "location": "Hyderabad, Pune, Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-2.75 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-medical-coder-non-certified-fresher-pharmacy-life-sciences-nursing-medi-infotech-hyderabad-pune-bengaluru-0-to-1-years-130526017919"
+    },
+    {
+     "title": "Openings For BDS/MDS, Dentist For Medical Coding Jobs",
+     "company": "Achievers Spot",
+     "location": "Hyderabad, Chennai, Vellore",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3.25-4.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-openings-for-bds-mds-dentist-for-medical-coding-jobs-achievers-spot-hyderabad-chennai-vellore-0-to-1-years-090926016948"
+    },
+    {
+     "title": "Wanted Bpharm/Mpharm/Dpharm/PharmD Grad For Medical Coding Jobs",
+     "company": "Achievers Spot",
+     "location": "Hyderabad, Chennai, Coimbatore",
+     "experience_text": "0 Yrs",
+     "salary_text": "3.5-4.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-wanted-bpharm-mpharm-dpharm-pharmd-grad-for-medical-coding-jobs-as-medical-coding-tech-hyderabad-chennai-coimbatore-0-to-0-years-131026010759"
+    },
+    {
+     "title": "Medical Coder",
+     "company": "Optum",
+     "location": "Hybrid - Hyderabad",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1-4 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-medical-coder-orcapod-consulting-services-hyderabad-0-to-4-years-280926009927"
+    },
+    {
+     "title": "Jobs For Bpharm/Mpharm/Dpharm/PharmD Grad For Medical Coding",
+     "company": "Achievers Spot",
+     "location": "Hyderabad, Madurai, Chennai",
+     "experience_text": "0 Yrs",
+     "salary_text": "3.5-4.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-jobs-for-bpharm-mpharm-dpharm-pharmd-grad-for-medical-coding-as-medical-coding-tech-madurai-hyderabad-chennai-0-to-0-years-121026016031"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/medical-coding-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "7 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

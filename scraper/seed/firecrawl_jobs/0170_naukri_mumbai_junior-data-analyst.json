@@ -1,0 +1,116 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:52:31Z",
+ "city": "mumbai",
+ "role_hint": "junior_data_analyst",
+ "query": null,
+ "page_url": "https://www.naukri.com/data-analyst-jobs-in-mumbai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/data-analyst-jobs-in-mumbai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Data Analyst",
+     "company": "Morningstar",
+     "location": "Mumbai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-morningstar-india-p-ltd-mumbai-0-to-2-years-040925032416"
+    },
+    {
+     "title": "Data Analyst",
+     "company": "Morningstar",
+     "location": "Navi Mumbai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-morningstar-india-p-ltd-navi-mumbai-0-to-2-years-040925032422"
+    },
+    {
+     "title": "Data Scientist",
+     "company": "Crimson Interactive",
+     "location": "Mumbai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-data-scientist-crimson-interactive-pvt-ltd-mumbai-0-to-2-years-071026502774"
+    },
+    {
+     "title": "Operations Data Analyst",
+     "company": "Ample Softech System",
+     "location": "Mumbai (All Areas), Nagpur, Pune",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "4-9 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-operations-data-analyst-ample-softech-system-nagpur-pune-mumbai-all-areas-0-to-4-years-290926013645"
+    },
+    {
+     "title": "Data Analyst Intern",
+     "company": "Solarsquare Energy",
+     "location": "Mumbai, Delhi / NCR",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-intern-solarsquare-energy-mumbai-delhi-ncr-0-to-1-years-211026005819"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/data-analyst-jobs-in-mumbai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "5 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Only cards that fit a CourseDigi role were copied."
+}

@@ -1,0 +1,188 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:13:48Z",
+ "city": "mumbai",
+ "role_hint": "hr_recruiter",
+ "query": null,
+ "page_url": "https://www.naukri.com/hr-recruiter-jobs-in-mumbai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/hr-recruiter-jobs-in-mumbai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Freshers Hiring 2026 - For MBA Marketing (Mumbai)",
+     "company": "IndiaMART",
+     "location": "Mumbai Suburban, Navi Mumbai, Mumbai (All Areas)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "4-4.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-freshers-hiring-2026-for-mba-marketing-mumbai-indiamart-mumbai-suburban-navi-mumbai-mumbai-all-areas-0-to-1-years-110326036440"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "HDFC Life",
+     "location": "Mumbai (All Areas)(Bandra Kurla Complex)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-hdfc-life-mumbai-all-areas-0-to-2-years-011026034465"
+    },
+    {
+     "title": "HR / HR Recruiter (Only Fresher Hiring)",
+     "company": "Simply Hiree",
+     "location": "Mumbai (All Areas), Kolkata, Bhopal, Indore, Nagpur, Lucknow, Jaipur, Ahmednagar, Delhi / NCR",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-4 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-hr-recruiter-only-fresher-hiring-anjraj-talent-network-kolkata-bhopal-indore-nagpur-lucknow-jaipur-ahmednagar-delhi-ncr-mumbai-all-areas-0-to-1-years-050526043588"
+    },
+    {
+     "title": "Fresher - HR Recruiter & Generalist",
+     "company": "Various",
+     "location": "Mumbai Suburban",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-fresher-hr-recruiter-generalist-aryanco-mumbai-suburban-0-to-1-years-190325015431"
+    },
+    {
+     "title": "HR Recruiters",
+     "company": "Shrmsap",
+     "location": "Mumbai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-shrmsap-mumbai-0-to-2-years-280926504125"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "ZODIAC",
+     "location": "Mumbai (All Areas)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "50,000-2 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-zodiac-hr-consultants-mumbai-all-areas-0-to-2-years-151026032831"
+    },
+    {
+     "title": "Hiring HR Fresher/ Recruiter - 0 -5 Yrs - Chandivali",
+     "company": "Pioneer Infotech Pvt Ltd",
+     "location": "Mumbai (All Areas)(Chandivali)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-4 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-hr-fresher-recruiter-0-5-yrs-chandivali-pioneer-financial-services-mumbai-all-areas-0-to-5-years-230826002591"
+    },
+    {
+     "title": "HR Fresher / HR Recruiter / HR Executive / Female - Navi Mumbai",
+     "company": "Mehr Capital",
+     "location": "Navi Mumbai, Thane, Mumbai (All Areas)(Ghodbunder Road +18)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-2 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-fresher-hr-recruiter-hr-executive-female-navi-mumbai-mehr-capital-thane-navi-mumbai-mumbai-all-areas-0-to-5-years-221026011085"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "Talent Corner HR Services",
+     "location": "Mumbai (All Areas)(Andheri)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "3-3.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-talent-corner-hr-services-mumbai-all-areas-0-to-2-years-221026032781"
+    },
+    {
+     "title": "Walk-in || Human Resource Recruiter",
+     "company": "CIEL HR",
+     "location": "Mumbai (All Areas)(Andheri East)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-ciel-hr-mumbai-all-areas-0-to-2-years-231026012362"
+    },
+    {
+     "title": "Urgent Hiring For HR recruiter",
+     "company": "First solution",
+     "location": "Mumbai Suburban, Bhayandar",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-3.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-hr-recruiter-first-solution-mumbai-suburban-bhayandar-0-to-5-years-210325008947"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "Firstsource",
+     "location": "Mumbai Suburban",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-firstsource-mumbai-suburban-0-to-5-years-261026007951"
+    },
+    {
+     "title": "Walk-in || Human Resource Recruiter",
+     "company": "Conviction HR",
+     "location": "Mumbai Suburban",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "50,000-3 Lacs PA",
+     "posted_text": "Just now",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-conviction-hr-mumbai-suburban-0-to-3-years-261026028322"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/hr-recruiter-jobs-in-mumbai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "13 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

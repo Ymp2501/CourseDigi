@@ -1,0 +1,89 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T15:59:17Z",
+ "city": "bengaluru",
+ "role_hint": "junior_software_developer",
+ "query": null,
+ "page_url": "https://www.naukri.com/software-developer-jobs-in-bangalore?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/software-developer-jobs-in-bangalore?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Software Engineer Freshers",
+     "company": "NetM Corporate Solutions",
+     "location": "Hyderabad, Chennai, Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3-8 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-software-engineer-freshers-netm-corporate-solutions-hyderabad-chennai-bengaluru-0-to-1-years-191026018424"
+    },
+    {
+     "title": "Software Developer",
+     "company": "Jobaaj com",
+     "location": "Hyderabad, Pune, Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.5-7 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-software-developer-jobaaj-com-hyderabad-pune-bengaluru-0-to-1-years-261026000185"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/software-developer-jobs-in-bangalore?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "2 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Lead/senior roles were left out."
+}

@@ -159,3 +159,41 @@ Roles with zero matched postings: hardware_technician, automation_tester, manual
 | 0064_apna_jaipur_waiter.json | firecrawl_scrape | apna | jaipur | fnb_steward | 0 | insufficient_credits | - | Firecrawl returned 'Insufficient credits' (402-equivalent); request not executed; ALL scraping stopped per rule |
 | 0065_apna_jaipur_cashier.json | firecrawl_scrape | apna | jaipur | cashier_billing | 0 | insufficient_credits | - | Firecrawl returned 'Insufficient credits' (402-equivalent); request not executed; ALL scraping stopped per rule |
 | 0066_apna_jaipur_ward-boy.json | firecrawl_scrape | apna | jaipur | general_duty_assistant | 0 | insufficient_credits | - | Firecrawl returned 'Insufficient credits' (402-equivalent); request not executed; ALL scraping stopped per rule |
+
+## 2026-10-26 top-city collection (files 0067-0188)
+
+Collected through the Firecrawl connector of a Claude Code session (no Apify token on the machine) to add listings for
+the ten main cities, Jaipur first: Jaipur, Mumbai, Bengaluru, Hyderabad, Chennai, Pune, Delhi, Kolkata, Ahmedabad, Lucknow.
+
+- **122 files, 1,060 cards, about 680 Firecrawl credits** (`creditsUsed` in each file; a few failed or unsaved calls not counted).
+  Files per city: Jaipur 40, Mumbai 17, Bengaluru 14, Hyderabad 11, Chennai 11, Pune 8, Delhi 6, Kolkata 5, Ahmedabad 5, Lucknow 5.
+- **Source: Naukri search pages** (`<keyword>-jobs-in-<city>?experience=0&jobAge=30`, a few `jobAge=15` or `experience=1`, and
+  paginated `jobs-in-<city>-N` pages), plus one Shine page (0067). Every card links to one Naukri job page (`/job-listings-...`).
+  Blocked or failing today: Indeed, Apna (proxy errors; a non-basic proxy was not used), WorkIndia, SimplyHired, PlacementIndia;
+  Shine returned empty pages for Delhi.
+- Same JSON prompt as above with a smaller schema (title, company, location, experience_text, salary_text, posted_text,
+  job_url). Files 0067-0083 used `redactPII: true` (it mangled some job ids, those cards were dropped); later files used
+  `redactPII: false` (5 instead of 9 credits) and rely on the importer's phone/e-mail scrub.
+- **Copied by hand, filtered:** cards located only in a non-CourseDigi city (Noida, Gurugram...), "Remote"-only cards,
+  employers that were a private person's name or a phone number, and chartered-accountant/senior roles were left out (each
+  file's `checks` says so). On pages without an age filter, "3+ weeks ago" cards whose Naukri id is dated before
+  2026-09-11 were removed (they were months-old reposts).
+- Result after `import-firecrawl-seed -> parse -> dedupe -> tag -> export`: 877 new rows in `exports/job_listings.csv`
+  (852 in the ten cities; 776 collected today, 101 older postings that gained a role from the new `roles.yaml` keywords); 213 older
+  rows left the file (July dates outside the 90-day window, or pushed out of a full 25-per-(city, role) group).
+
+## 2026-10-26 second round (files 0189-0208)
+
+Same session, same method and filters as files 0067-0188, aimed at the cities with the fewest pages so far
+(Kolkata, Lucknow, Delhi, Ahmedabad) and at Jaipur keywords not tried before (chat process, customer support,
+computer operator, MIS executive, digital marketing).
+
+- **20 files, 184 cards, 100 Firecrawl credits.** Files per city: Jaipur 5, Kolkata 4, Delhi 5, Lucknow 3, Ahmedabad 3.
+- Delhi pages: only cards that list New Delhi, Delhi NCR or Delhi / NCR were kept (Noida-, Gurugram-, Ghaziabad- and
+  Faridabad-only cards were left out).
+- 0193 (Ahmedabad office assistant, page 2): Naukri redirected to the unfiltered page, so 17 old reposts were left out.
+- 0207 (Jaipur MIS executive): the page showed no posted dates; those rows are dated by `seen_at`.
+- Collection stopped when the Firecrawl account ran out of credits (the next five calls returned "Insufficient credits").
+- Result after the same pipeline: 101 new rows in `exports/job_listings.csv` (99 in the ten cities: Kolkata 28,
+  Delhi 21, Lucknow 20, Jaipur 16, Ahmedabad 11); 18 older rows left the file (all pushed out of a full 25-per-(city, role)
+  group by newer rows). `job_listings.csv` now has 3,859 rows.

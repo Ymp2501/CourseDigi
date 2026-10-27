@@ -1,0 +1,215 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:37:03Z",
+ "city": "pune",
+ "role_hint": "office_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/office-assistant-jobs-in-pune?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/office-assistant-jobs-in-pune?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Data Entry Executive | Work From Home & Office Both",
+     "company": "Gens Hiree",
+     "location": "Pune",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-executive-work-from-home-office-both-gens-hiree-pune-0-to-4-years-251026005161"
+    },
+    {
+     "title": "Data Entry Executive | Work From Home & Office Both",
+     "company": "Velnix Consultant",
+     "location": "Pune",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-executive-work-from-home-office-both-velnix-consultant-pune-0-to-4-years-251026004034"
+    },
+    {
+     "title": "Back Office Operations Executive | Work From Home | Freshers Welcome",
+     "company": "Velnix Consultant",
+     "location": "Pune",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-operations-executive-work-from-home-freshers-welcome-velnix-consultant-pune-0-to-4-years-231026031650"
+    },
+    {
+     "title": "Back Office Executive - Work from Home",
+     "company": "Medidocx Services",
+     "location": "Pune",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-2.25 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-work-from-home-medidocx-services-pune-0-to-1-years-211026024787"
+    },
+    {
+     "title": "Back Office Operations Executive | Work From Home | Freshers Welcome",
+     "company": "Gens Hiree",
+     "location": "Pune",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-operations-executive-work-from-home-freshers-welcome-gens-hiree-pune-0-to-4-years-251026005158"
+    },
+    {
+     "title": "Office Assistant / Runner Boy",
+     "company": "Neuleaf Lifespace",
+     "location": "Pune",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-runner-boy-neuleaf-lifespace-pune-0-to-1-years-141026500155"
+    },
+    {
+     "title": "Back Office Executive",
+     "company": "RECRUIT DIARY",
+     "location": "Pune",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.25-4.5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-recruit-diary-pune-0-to-2-years-261026001511"
+    },
+    {
+     "title": "Back Office Executive",
+     "company": "TeamLease",
+     "location": "Pune (Viman Nagar)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.25-2.75 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-teamlease-digital-pune-0-to-1-years-211026004009"
+    },
+    {
+     "title": "Back Office Executive",
+     "company": "Leading Client",
+     "location": "Pune",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-atharv-consultants-pune-0-to-2-years-051026908166"
+    },
+    {
+     "title": "Office Assistant",
+     "company": "Medical Devices Company",
+     "location": "Pune (Kothrud)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-bharathire-com-private-limited-pune-0-to-5-years-140526034698"
+    },
+    {
+     "title": "Walk-in || BPO- Back Office Executive / Customer Service Executive",
+     "company": "Suma Soft",
+     "location": "Pune (Erandwane +6)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-2 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-bpo-back-office-executive-customer-service-executive-suma-soft-pune-0-to-2-years-140526000226"
+    },
+    {
+     "title": "Executive Directors Office",
+     "company": "Aurum Foods",
+     "location": "Pune (Shivaji Nagar)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.4-4.2 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-directors-office-aurum-foods-pune-0-to-2-years-231026028482"
+    },
+    {
+     "title": "Office Assistant And Sales Coordinator",
+     "company": "Eaupure Chemicals",
+     "location": "Pune (Balewadi)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-2.25 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-and-sales-coordinator-eaupure-chemicals-pvt-ltd-pune-0-to-1-years-280926021071"
+    },
+    {
+     "title": "Back Office Executive| International BPO",
+     "company": "Leading Client",
+     "location": "Pune",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-international-bpo-talent-acquaintance-pune-0-to-5-years-051026911174"
+    },
+    {
+     "title": "Walk-in || Office Assistant",
+     "company": "A S Construction",
+     "location": "Pune",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1-2 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-a-s-construction-pune-0-to-2-years-221026035300"
+    },
+    {
+     "title": "Accountant cum Back Office Executive",
+     "company": "Os Overseas",
+     "location": "Pune",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-accountant-back-office-executive-os-overseas-pune-0-to-1-years-221026025835"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/office-assistant-jobs-in-pune?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "16 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

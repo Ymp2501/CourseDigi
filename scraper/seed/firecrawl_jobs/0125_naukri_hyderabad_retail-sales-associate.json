@@ -1,0 +1,179 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:29:24Z",
+ "city": "hyderabad",
+ "role_hint": "retail_sales_associate",
+ "query": null,
+ "page_url": "https://www.naukri.com/retail-sales-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/retail-sales-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Customer Relationship Officer",
+     "company": "Titan Company",
+     "location": "Hyderabad, Chennai",
+     "experience_text": "0-7 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-relationship-officer-titan-company-hyderabad-chennai-0-to-7-years-161026014473"
+    },
+    {
+     "title": "Retail Sales Associate & Supervisor",
+     "company": "Puma",
+     "location": "Hyderabad(Madhapur +1)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.5-5.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-supervisor-puma-hyderabad-0-to-3-years-010626003897"
+    },
+    {
+     "title": "Retail Sales Associate",
+     "company": "Lenskart",
+     "location": "Hyderabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-lenskart-solutions-private-limited-hyderabad-0-to-5-years-091026932139"
+    },
+    {
+     "title": "Apple Retail Sales Specialist ( Part Time)",
+     "company": "Apple",
+     "location": "Hyderabad, Pune",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-apple-retail-sales-specialist-part-time-apple-hyderabad-pune-0-to-5-years-070726007147"
+    },
+    {
+     "title": "Luxury Jewellery Showroom- Retails sales & Manager",
+     "company": "Leading Client",
+     "location": "Hyderabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-luxury-jewellery-showroom-retails-sales-manager-daydream-private-limited-hyderabad-0-to-5-years-300926929416"
+    },
+    {
+     "title": "Urgent Hiring For Retail Sales Executive - BOSE - Hyderabad.",
+     "company": "Ample Technologies",
+     "location": "Hyderabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-retail-sales-executive-bose-hyderabad-ample-technologies-hyderabad-0-to-5-years-170926025470"
+    },
+    {
+     "title": "Retail Sales Executive Fashion Retail",
+     "company": "Siyarams",
+     "location": "Hyderabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.25-2.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-fashion-retail-teamlease-digital-hyderabad-0-to-2-years-131026007648"
+    },
+    {
+     "title": "Sales Trainee",
+     "company": "Kajaria Ceramics",
+     "location": "Hyderabad(Mahbubnagar)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "3-7 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-trainee-kajaria-ceramics-hyderabad-0-to-3-years-131026036085"
+    },
+    {
+     "title": "Field Sales Executive",
+     "company": "NoBroker",
+     "location": "Hyderabad(Secunderabad Railway Station +1)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "90,000-2.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-executive-nobroker-hyderabad-0-to-1-years-121026030806"
+    },
+    {
+     "title": "Sales Associate",
+     "company": "Richemont",
+     "location": "Hyderabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-associate-richemont-hyderabad-0-to-2-years-141026506645"
+    },
+    {
+     "title": "Retail Sales Executive/ Sales Associate/ Retail Sales Consultant",
+     "company": "Client OF Spring HR",
+     "location": "Hyderabad",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-sales-associate-retail-sales-consultant-spring-hr-services-hyderabad-0-to-4-years-290926019782"
+    },
+    {
+     "title": "Retail Sales Associate",
+     "company": "Back To Roots Sustainables Llp",
+     "location": "Hyderabad(Film Nagar)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.5-3.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-back-to-roots-sustainables-llp-hyderabad-0-to-5-years-171026015473"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/retail-sales-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "12 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

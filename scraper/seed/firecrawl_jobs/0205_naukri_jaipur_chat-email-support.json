@@ -1,0 +1,152 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T17:04:26Z",
+ "city": "jaipur",
+ "role_hint": "chat_email_support",
+ "query": null,
+ "page_url": "https://www.naukri.com/customer-support-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/customer-support-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Customer Support Executive",
+     "company": "Startek (Aegis Customer Support Services Pvt. Ltd.)",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-startek-aegis-customer-support-services-pvt-ltd-jaipur-0-to-1-years-231026032701"
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "Accenture",
+     "location": "Jaipur, Hyderabad, Gurugram",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.5-4.5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-accenture-hyderabad-gurugram-jaipur-0-to-3-years-261026011574"
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "Multinational BPO",
+     "location": "Jaipur",
+     "experience_text": "0 Yrs",
+     "salary_text": "3-3.5 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-gist-management-solutions-jaipur-0-to-0-years-211026021241"
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "Talent Acquaintance",
+     "location": "Jaipur, Indore, Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-5.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-talent-acquaintance-indore-ahmedabad-jaipur-0-to-5-years-191026001106"
+    },
+    {
+     "title": "Customer Support Executive",
+     "company": "Hike Education",
+     "location": "Jaipur(C Scheme)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-3.5 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-hike-education-jaipur-0-to-2-years-201026010399"
+    },
+    {
+     "title": "Customer Support Associate -MNC || Salary Up To 42K",
+     "company": "Hiring for Leading MNC",
+     "location": "Jaipur, Lucknow, Jamshedpur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.25-5.5 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-associate-mnc-salary-up-to-42k-pioneer-placement-services-lucknow-jamshedpur-jaipur-0-to-5-years-300825011147"
+    },
+    {
+     "title": "Customer Support Executive - International BPO || Salary up To 36K",
+     "company": "Hiring for Leading MNC",
+     "location": "Jaipur, Jamshedpur, Ranchi",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "3.25-4.5 Lacs PA",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-international-bpo-salary-up-to-36k-pioneer-placement-services-jamshedpur-ranchi-jaipur-0-to-3-years-220626026854"
+    },
+    {
+     "title": "Customer Support Executive - International Process || Salary up To 40K",
+     "company": "Hiring for Leading MNC",
+     "location": "Jaipur, Varanasi, Ranchi",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.5-5 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-international-process-salary-up-to-40k-pioneer-placement-services-varanasi-ranchi-jaipur-0-to-5-years-060526018645"
+    },
+    {
+     "title": "Customer Support Executive - International BPO || Salary up To 40K",
+     "company": "Hiring for Leading MNC",
+     "location": "Jaipur, Jabalpur, Jamshedpur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.5-5 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-international-bpo-salary-up-to-40k-pioneer-placement-services-jabalpur-jamshedpur-jaipur-0-to-5-years-170626028969"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/customer-support-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "9 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

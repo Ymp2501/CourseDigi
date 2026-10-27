@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T17:04:26Z",
+ "city": "jaipur",
+ "role_hint": "chat_email_support",
+ "query": null,
+ "page_url": "https://www.naukri.com/chat-process-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/chat-process-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Chat Support Executive |Travel Chat Process | Fresher & Experienced",
+     "company": "Leading MNC BPO Company",
+     "location": "Jaipur(Pratap Nagar)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-3.75 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-travel-chat-process-fresher-experienced-red-hibiscus-info-solutions-jaipur-0-to-5-years-010926025549"
+    },
+    {
+     "title": "Travel Chat Support Executive (International Chat Process)",
+     "company": "Leading MNC BPO Company",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.25-3.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-travel-chat-support-executive-international-chat-process-red-hibiscus-info-solutions-jaipur-0-to-5-years-071026046207"
+    },
+    {
+     "title": "Chat Support Executive - International Process | 5 Days Working",
+     "company": "Leading and Reputed MNC BPO",
+     "location": "Jaipur, Kota, Udaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-4.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-international-process-5-days-working-precise-talent-hunt-kota-udaipur-jaipur-0-to-5-years-071026931191"
+    },
+    {
+     "title": "Opening Chat Support Executive-International Process | 5 Days Working",
+     "company": "Leading and Reputed MNC BPO",
+     "location": "Jaipur, Kota, Udaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-4.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-opening-chat-support-executive-international-process-5-days-working-precise-talent-hunt-kota-udaipur-jaipur-0-to-5-years-071026931158"
+    },
+    {
+     "title": "Chat Support Executive || International Process || MNC, BPO",
+     "company": "Leading MNC BPO",
+     "location": "Jaipur(Sitapura)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-3.75 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-international-process-mnc-bpo-red-hibiscus-info-solutions-jaipur-0-to-5-years-230926021258"
+    },
+    {
+     "title": "Customer Support Representative / English / BPO / Jaipur",
+     "company": "Teleperformance (TP)",
+     "location": "Jaipur, Kota, Delhi / NCR",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "3.25-5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-representative-english-bpo-jaipur-ambition-global-services-kota-jaipur-delhi-ncr-0-to-3-years-151026020578"
+    },
+    {
+     "title": "Chat Support Executive || International Process || MNC, BPO",
+     "company": "Leading MNC BPO",
+     "location": "Jaipur(Sitapura)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-3.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-international-process-mnc-bpo-red-hibiscus-info-solutions-jaipur-0-to-4-years-280926012074"
+    },
+    {
+     "title": "International chat process executive",
+     "company": "Leading MNC BPO Company",
+     "location": "Jaipur",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.25-3.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-international-chat-process-executive-red-hibiscus-info-solutions-jaipur-0-to-5-years-071026035529"
+    },
+    {
+     "title": "Chat Process Executive",
+     "company": "TP",
+     "location": "Jaipur(Pratap Nagar)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "50,000-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-process-executive-tp-jaipur-0-to-4-years-290926039393"
+    },
+    {
+     "title": "Chat Support Executive | Travel Process | Jaipur",
+     "company": "Leading MNC BPO Company",
+     "location": "Jaipur(Pratap Nagar)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.5-3.25 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-travel-process-jaipur-red-hibiscus-info-solutions-jaipur-0-to-3-years-080826012380"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/chat-process-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "10 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

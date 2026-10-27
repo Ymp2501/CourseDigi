@@ -1,0 +1,143 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:46:11Z",
+ "city": "lucknow",
+ "role_hint": "accounts_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/accountant-jobs-in-lucknow?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/accountant-jobs-in-lucknow?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Accounts Officer",
+     "company": "Thakur Publication",
+     "location": "Lucknow(Vikas Nagar +2)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-officer-thakur-publication-lucknow-0-to-2-years-160926041454"
+    },
+    {
+     "title": "Junior Accounts || Lucknow",
+     "company": "Facility Service",
+     "location": "Lucknow(Gomti Nagar)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1-2.25 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-junior-accounts-lucknow-skilled-india-placement-services-lucknow-lucknow-0-to-3-years-221026025764"
+    },
+    {
+     "title": "Medical Billing Executive",
+     "company": "Starworth Global Solutions",
+     "location": "Lucknow",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-medical-billing-executive-starworth-global-soluitons-lucknow-0-to-3-years-141026922485"
+    },
+    {
+     "title": "Computer Accountant",
+     "company": "Bansal Hardware Stores",
+     "location": "Lucknow",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.5-2 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-computer-accountant-bansal-hardware-stores-lucknow-0-to-4-years-041026004909"
+    },
+    {
+     "title": "Accounts Officer",
+     "company": "client of shree vardhaman services",
+     "location": "Lucknow(Sarojini Nagar)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.75-3.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-officer-shree-vardhmaan-services-lucknow-lucknow-0-to-3-years-141026000093"
+    },
+    {
+     "title": "Executive Accounts",
+     "company": "TRIDENT COLD CHAIN SOLUTIONS PVT LTD",
+     "location": "Lucknow(Sarojini Nagar)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.8-2.16 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-accounts-trident-cold-chain-solutions-pvt-ltd-lucknow-0-to-1-years-221026028261"
+    },
+    {
+     "title": "Senior Executive - Debt Management Services - Consumer",
+     "company": "Bajaj Finance",
+     "location": "Lucknow",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-senior-executive-debt-management-services-consumer-bajaj-finance-limited-lucknow-0-to-1-years-091026915114"
+    },
+    {
+     "title": "Walk-in || Accountant",
+     "company": "Rudraksha Ceramarketing pvt ltd",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-accountant-rudraksha-ceramarketing-pvt-ltd-lucknow-0-to-2-years-260926006093"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/accountant-jobs-in-lucknow?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "8 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

@@ -1,0 +1,80 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T15:55:39Z",
+ "city": "jaipur",
+ "role_hint": null,
+ "query": null,
+ "page_url": "https://www.naukri.com/jobs-in-jaipur-5?experience=1&jobAge=15",
+ "request": {
+  "url": "https://www.naukri.com/jobs-in-jaipur-5?experience=1&jobAge=15",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Walk-in || Talent Acquisition Executive",
+     "company": "Kotak Mahindra Bank",
+     "location": "Jaipur",
+     "experience_text": "1-4 Yrs",
+     "salary_text": "",
+     "posted_text": "26 Oct",
+     "job_url": "https://www.naukri.com/job-listings-talent-acquisition-executive-kotak-mahindra-bank-jaipur-0-to-5-years-231026015625"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/jobs-in-jaipur-5?experience=1&jobAge=15",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "1 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Mostly bank/insurance sales ads; only cards that fit a CourseDigi role were copied."
+}

@@ -1,0 +1,152 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:46:11Z",
+ "city": "lucknow",
+ "role_hint": null,
+ "query": null,
+ "page_url": "https://www.naukri.com/jobs-in-lucknow?experience=0&jobAge=15",
+ "request": {
+  "url": "https://www.naukri.com/jobs-in-lucknow?experience=0&jobAge=15",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Accounts Officer",
+     "company": "DMart",
+     "location": "Lucknow, Noida, Delhi / NCR",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1-3 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-officer-dmart-noida-lucknow-delhi-ncr-0-to-3-years-231026026527"
+    },
+    {
+     "title": "Walk-in || Seller Support Executive",
+     "company": "Startek (Aegis Customer Support Services Pvt. Ltd.)",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-seller-support-executive-startek-aegis-customer-support-services-pvt-ltd-lucknow-0-to-5-years-171026014463"
+    },
+    {
+     "title": "Customer Care Executive | 55k",
+     "company": "Hireme Sbs",
+     "location": "Lucknow, Noida, Kolkata, Indore, Gurugram, Chennai, Jaipur, Bengaluru, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-5 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-55k-hireme-sbs-noida-kolkata-indore-lucknow-gurugram-chennai-jaipur-bengaluru-mumbai-all-areas-0-to-5-years-211026005339"
+    },
+    {
+     "title": "Front Office Associate",
+     "company": "Hilton Hotels",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-associate-hilton-lucknow-0-to-2-years-131026502298"
+    },
+    {
+     "title": "Customer Service Assistant",
+     "company": "MARKS & SPENCER (M&S)",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-service-assistant-marks-and-spencer-reliance-india-private-limited-lucknow-0-to-2-years-151026500462"
+    },
+    {
+     "title": "Sales Apprentice(NATS)",
+     "company": "Bajaj Housing Finance",
+     "location": "Lucknow",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-apprentice-nats-bajaj-housing-finance-lucknow-0-to-0-years-231026015128"
+    },
+    {
+     "title": "Customer Care Executive | Srartrk | A",
+     "company": "Great Place to Work",
+     "location": "Lucknow, Noida, Kolkata, Indore, Gurugram, Chennai, Jaipur, Bengaluru, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-5 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-srartrk-a-hireme-sbs-noida-kolkata-indore-lucknow-gurugram-chennai-jaipur-bengaluru-mumbai-all-areas-0-to-5-years-250726007564"
+    },
+    {
+     "title": "Relationship Associate - Branch Banking",
+     "company": "Axis Max Life Insurance",
+     "location": "Lucknow, Prayagraj, Varanasi, Ghaziabad, Kanpur, Agra",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-associate-branch-banking-axis-max-life-insurance-limited-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-3-years-211026500986"
+    },
+    {
+     "title": "Senior Executive - Debt Management Services - Urban GCL",
+     "company": "Bajaj Finance",
+     "location": "Lucknow, Bara Banki",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-senior-executive-debt-management-services-urban-gcl-bajaj-finance-limited-bara-banki-lucknow-0-to-1-years-221026926212"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/jobs-in-lucknow?experience=0&jobAge=15",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "9 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

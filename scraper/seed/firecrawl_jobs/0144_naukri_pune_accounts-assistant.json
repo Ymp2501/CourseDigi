@@ -1,0 +1,188 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:37:03Z",
+ "city": "pune",
+ "role_hint": "accounts_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/accountant-jobs-in-pune?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/accountant-jobs-in-pune?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Urgent Required Jr. Account Executive in Manufacturing Company",
+     "company": "Asb Enterprises",
+     "location": "Pune(Chakan)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-urgent-required-jr-account-executive-in-manufacturing-company-asb-enterprises-pune-0-to-1-years-221026025912"
+    },
+    {
+     "title": "Immediately hiring freshers - Accountant role | Contractual- Pune",
+     "company": "Protiviti India",
+     "location": "Pune(Ravet +1)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.25-2.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-immediately-hiring-freshers-accountant-role-contractual-pune-protiviti-india-pune-0-to-2-years-300926036253"
+    },
+    {
+     "title": "Account Executive",
+     "company": "Narayans Rreamedys",
+     "location": "Pune",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-2.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-narayans-rreamedys-pune-0-to-2-years-121026005216"
+    },
+    {
+     "title": "Account Executive",
+     "company": "Pentawis Innovations",
+     "location": "Pune, Hyderabad, Delhi / NCR",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-pentawis-innovations-hyderabad-pune-delhi-ncr-0-to-3-years-071026021821"
+    },
+    {
+     "title": "Account Executive",
+     "company": "Allstate India Private Limited",
+     "location": "Pune",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1-4 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-allstate-india-private-limited-pune-0-to-2-years-131026036172"
+    },
+    {
+     "title": "Female Fresher Accountant",
+     "company": "Owi Pharmaceuticals",
+     "location": "Pune(Ravet)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-3 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-female-fresher-accountant-owi-pharmaceuticals-pune-0-to-2-years-051026016350"
+    },
+    {
+     "title": "Accounts Payable Executive",
+     "company": "Elasticrun",
+     "location": "Pune(Pimple Nilakh +6)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-payable-executive-elasticrun-pune-0-to-3-years-061026015022"
+    },
+    {
+     "title": "Account Executive",
+     "company": "Scooter.ai",
+     "location": "Pune",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-scooter-ai-pune-0-to-3-years-261026502194"
+    },
+    {
+     "title": "Account Executive",
+     "company": "Elasticrun",
+     "location": "Pune(Pimple Saudagar +3)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-elasticrun-pune-0-to-2-years-121026003821"
+    },
+    {
+     "title": "Account Executive",
+     "company": "Nikita Distributors",
+     "location": "Pune(Wagholi)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.25-3.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-nikita-distributors-pune-0-to-1-years-161026015314"
+    },
+    {
+     "title": "Account Executive",
+     "company": "Ligionest Technologies",
+     "location": "Pune(Baner)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-4 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-account-executive-ligionest-technologies-pune-0-to-2-years-131026013944"
+    },
+    {
+     "title": "Accounts and Payroll Executive",
+     "company": "Paperclip Force Solutions Llp",
+     "location": "Pune(Kondhwa)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.04-2.4 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-accounts-and-payroll-executive-paperclip-force-solutions-llp-pune-0-to-1-years-261026013166"
+    },
+    {
+     "title": "Accountant",
+     "company": "Disha Services",
+     "location": "Pune(Talegaon +4)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.25-5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-accountant-disha-services-pune-0-to-2-years-191026012288"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/accountant-jobs-in-pune?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "13 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Chartered-accountant and analyst roles were left out."
+}

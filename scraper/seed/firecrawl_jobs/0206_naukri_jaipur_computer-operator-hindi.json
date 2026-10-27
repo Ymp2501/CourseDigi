@@ -1,0 +1,125 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T17:04:26Z",
+ "city": "jaipur",
+ "role_hint": "computer_operator_hindi",
+ "query": null,
+ "page_url": "https://www.naukri.com/computer-operator-jobs-in-jaipur?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/computer-operator-jobs-in-jaipur?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Part Time Online Teacher - Flexible Hours",
+     "company": "PlanetSpark",
+     "location": "Jaipur, Faridabad, Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-5 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-part-time-online-teacher-flexible-hours-planetspark-faridabad-jaipur-bengaluru-0-to-5-years-090125010675"
+    },
+    {
+     "title": "Chat Support Executive",
+     "company": "Leading MNC BPO Company",
+     "location": "Jaipur(Sitapura)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2.75-3.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-red-hibiscus-info-solutions-jaipur-0-to-4-years-011026032586"
+    },
+    {
+     "title": "Chat Support Executive || International Process || MNC, BPO",
+     "company": "Leading MNC BPO",
+     "location": "Jaipur(Sitapura)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-3.75 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-international-process-mnc-bpo-red-hibiscus-info-solutions-jaipur-0-to-5-years-230926021258"
+    },
+    {
+     "title": "Chat Support Executive || International Process || MNC, BPO",
+     "company": "Leading MNC BPO",
+     "location": "Jaipur(Sitapura)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-3.75 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-chat-support-executive-international-process-mnc-bpo-red-hibiscus-info-solutions-jaipur-0-to-4-years-280926012074"
+    },
+    {
+     "title": "Back Office Operations Executive",
+     "company": "Nexus Secure Insurance Services",
+     "location": "Jaipur(Nirman Nagar)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.2-1.44 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-operations-executive-nexus-secure-insurance-services-jaipur-0-to-1-years-191026009311"
+    },
+    {
+     "title": "Computer Operator",
+     "company": "MB Sons J",
+     "location": "Jaipur(C Scheme)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-computer-operator-mb-sons-j-jaipur-0-to-5-years-131026935028"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/computer-operator-jobs-in-jaipur?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "6 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Remote-only cards were left out."
+}

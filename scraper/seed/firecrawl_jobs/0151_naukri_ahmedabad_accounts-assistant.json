@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:43:53Z",
+ "city": "ahmedabad",
+ "role_hint": "accounts_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/accountant-jobs-in-ahmedabad?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/accountant-jobs-in-ahmedabad?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Accounts Officer - Fresher | Bopal, Ahmedabad",
+     "company": "DMart",
+     "location": "Ahmedabad (Bopal)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-accounts-officer-fresher-bopal-ahmedabad-dmart-ahmedabad-0-to-2-years-051026001723"
+    },
+    {
+     "title": "Job For accountant freshers Can apply",
+     "company": "Precise Talent Hunt",
+     "location": "Ahmedabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-2.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-for-accountant-freshers-can-apply-precise-talent-hunt-ahmedabad-0-to-2-years-071026931284"
+    },
+    {
+     "title": "Uk Accountant",
+     "company": "Ethos HR",
+     "location": "Ahmedabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3-3.25 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-uk-accountant-ethos-hr-ahmedabad-0-to-1-years-300926003754"
+    },
+    {
+     "title": "Account Assistant",
+     "company": "Patel & Shah",
+     "location": "Ahmedabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.25-1.75 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-account-assistant-patel-shah-ahmedabad-0-to-1-years-221026033460"
+    },
+    {
+     "title": "UK Accounts Executive",
+     "company": "Arna Services",
+     "location": "Ahmedabad",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-uk-accounts-executive-arna-services-ahmedabad-0-to-4-years-131026015883"
+    },
+    {
+     "title": "Jr. Accountant - US F & A",
+     "company": "Confiance Bizsol",
+     "location": "Ahmedabad",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-jr-accountant-us-f-a-confiance-bizsol-private-limited-ahmedabad-0-to-4-years-051026501655"
+    },
+    {
+     "title": "Jr. Accountant - UK F & A",
+     "company": "Confiance Bizsol",
+     "location": "Ahmedabad",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-jr-accountant-uk-f-a-confiance-bizsol-private-limited-ahmedabad-0-to-4-years-051026501772"
+    },
+    {
+     "title": "Accountant",
+     "company": "Veeda CR",
+     "location": "Ahmedabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3-3.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-accountant-veeda-cr-ahmedabad-0-to-1-years-260326028928"
+    },
+    {
+     "title": "Executive - Accounts & Compliances",
+     "company": "HiveStrat HR Consulting LLP",
+     "location": "Ahmedabad (Iscon Ambli Road)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-accounts-compliances-heads-quest-ahmedabad-0-to-3-years-091026023183"
+    },
+    {
+     "title": "Walk-in || Accountant",
+     "company": "Topmostpharma",
+     "location": "Ahmedabad (Kuha)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.25-3 Lacs PA",
+     "posted_text": "25 Oct - 25 Nov",
+     "job_url": "https://www.naukri.com/job-listings-accountant-topmostpharma-ahmedabad-0-to-4-years-251026003640"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/accountant-jobs-in-ahmedabad?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "10 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Chartered-accountant roles and two proprietor-named employers were left out."
+}

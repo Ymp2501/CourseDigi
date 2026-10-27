@@ -1,0 +1,215 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:32:29Z",
+ "city": "chennai",
+ "role_hint": "office_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/office-assistant-jobs-in-chennai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/office-assistant-jobs-in-chennai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Office assistant and store assistant",
+     "company": "Novastart",
+     "location": "Chennai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3.48-4.2 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-and-store-assistant-novastart-chennai-0-to-1-years-261026001356"
+    },
+    {
+     "title": "Walk-in || Immediate Non Voice Executive /Back office executive(ECR)",
+     "company": "Cameo Corporate Services",
+     "location": "Chennai(Neelankarai +9)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "15 Oct - 14 Nov",
+     "job_url": "https://www.naukri.com/job-listings-immediate-non-voice-executive-back-office-executive-ecr-cameo-corporate-services-chennai-0-to-1-years-141026034522"
+    },
+    {
+     "title": "Office Executive",
+     "company": "Morrisons Lifecare",
+     "location": "Chennai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-office-executive-morrisons-lifecare-pvt-ltd-chennai-0-to-2-years-261026501665"
+    },
+    {
+     "title": "Walk-in || Data Entry Operator/Back office executive(Neelankarai)",
+     "company": "Cameo Corporate Services",
+     "location": "Chennai(Taramani +3)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "26 Oct - 21 Nov",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operator-back-office-executive-neelankarai-cameo-corporate-services-chennai-0-to-1-years-241026006224"
+    },
+    {
+     "title": "Walk-in || Office Boy",
+     "company": "Garuda Business Solutions Chennai",
+     "location": "Chennai(Thousand Lights)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1-1.75 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-office-boy-garuda-business-solutions-chennai-chennai-0-to-3-years-260926008637"
+    },
+    {
+     "title": "Hiring Fresher For Back Office Executive",
+     "company": "Calibre Infotech",
+     "location": "Chennai(Chepauk), Tiruchirappalli(Thirunagar), Thoothukudi(Kovilpatti)",
+     "experience_text": "0 Yrs",
+     "salary_text": "4-5.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-hiring-fresher-for-back-office-executive-calibre-infotech-chennai-tiruchirappalli-thoothukudi-0-to-0-years-071026017455"
+    },
+    {
+     "title": "Office Assistant",
+     "company": "Morrisons Lifecare",
+     "location": "Chennai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-morrisons-lifecare-pvt-ltd-chennai-0-to-2-years-261026501658"
+    },
+    {
+     "title": "Front Office Executive",
+     "company": "Surya Informatics",
+     "location": "Chennai",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.75-2.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-front-office-executive-surya-informatics-chennai-0-to-3-years-261026029340"
+    },
+    {
+     "title": "Office Administration Executive",
+     "company": "Chennai Metro Rail",
+     "location": "Chennai",
+     "experience_text": "0 Yrs",
+     "salary_text": "1-1.75 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-office-administration-executive-ciel-hr-chennai-0-to-0-years-081026015827"
+    },
+    {
+     "title": "Walk-in || Office Executive",
+     "company": "Lexicon Systems",
+     "location": "Chennai(Mogappair East)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-office-executive-lexicon-systems-chennai-0-to-1-years-241026009628"
+    },
+    {
+     "title": "Hiring fresher as Back Office Executive",
+     "company": "Calibre Infotech",
+     "location": "Chennai, Madurai, Coimbatore",
+     "experience_text": "0 Yrs",
+     "salary_text": "4-5.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-hiring-fresher-as-back-office-executive-calibre-infotech-madurai-chennai-coimbatore-0-to-0-years-071026017516"
+    },
+    {
+     "title": "Back Office Operations Executive",
+     "company": "Calibre Infotech",
+     "location": "Chennai(Nungambakkam), Coimbatore(Gandhipuram), Thoothukudi(Kovilpatti)",
+     "experience_text": "0 Yrs",
+     "salary_text": "3.25-3.75 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-back-office-operations-executive-calibre-infotech-chennai-coimbatore-thoothukudi-0-to-0-years-211026025536"
+    },
+    {
+     "title": "Office BOY",
+     "company": "Trac Fujico Air Systems",
+     "location": "Chennai(Pozhichallur)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-2 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-office-boy-trac-fujico-air-systems-chennai-0-to-5-years-151124013776"
+    },
+    {
+     "title": "only male candidates - Office Assistant / Warehouse Incharge/ delivery",
+     "company": "Wow Gift",
+     "location": "Chennai(Vanagaram), Madurai, Coimbatore",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-only-male-candidates-office-assistant-warehouse-incharge-delivery-vsj-infotech-madurai-chennai-coimbatore-0-to-5-years-221026012418"
+    },
+    {
+     "title": "Office Operations Executive",
+     "company": "Calibre Infotech",
+     "location": "Chennai(Anna Nagar), Karur(Kulithalai), Coimbatore(Gandhipuram)",
+     "experience_text": "0 Yrs",
+     "salary_text": "3.5-4 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-office-operations-executive-calibre-infotech-karur-chennai-coimbatore-0-to-0-years-211026025693"
+    },
+    {
+     "title": "Accounts & Office Assistant",
+     "company": "Synmac Consultants Pvt. Ltd.",
+     "location": "Chennai, Bengaluru, Delhi / NCR",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "80,000-2.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-accounts-office-assistant-synmac-consultants-pvt-ltd-chennai-bengaluru-delhi-ncr-0-to-5-years-101026016264"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/office-assistant-jobs-in-chennai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "16 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). One ad naming a private person as employer was left out."
+}

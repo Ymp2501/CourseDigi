@@ -1,0 +1,134 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:20:33Z",
+ "city": "delhi",
+ "role_hint": "mis_executive",
+ "query": null,
+ "page_url": "https://www.naukri.com/mis-executive-jobs-in-new-delhi?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/mis-executive-jobs-in-new-delhi?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Data Entry Executive | Work From Home & Office Both",
+     "company": "Velnix Consultant",
+     "location": "Delhi NCR",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-executive-work-from-home-office-both-velnix-consultant-delhi-ncr-0-to-4-years-231026031816"
+    },
+    {
+     "title": "Data Entry Executive | Work From Home & Office Both",
+     "company": "Gens Hiree",
+     "location": "Delhi NCR",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-executive-work-from-home-office-both-gens-hiree-delhi-ncr-0-to-4-years-251026005144"
+    },
+    {
+     "title": "Data Entry Operator",
+     "company": "Jindal India Thermal Power (JITPL)",
+     "location": "New Delhi",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operator-jindal-india-powertech-limited-new-delhi-0-to-2-years-280926503429"
+    },
+    {
+     "title": "MIS & Data Entry Executive Night Shift",
+     "company": "Mint Solution",
+     "location": "New Delhi (Vasant Kunj)",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "1.25-2 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-mis-data-entry-executive-night-shift-aditya-talent-managment-service-new-delhi-0-to-6-years-131026048667"
+    },
+    {
+     "title": "Data Entry And Computer Operator",
+     "company": "V N Engineering Company",
+     "location": "New Delhi (Saket)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.25-2.25 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-and-computer-operator-v-n-engineering-company-new-delhi-0-to-2-years-221026031079"
+    },
+    {
+     "title": "Fresher/Banking/Back Office Executive/Mis Executive Ungently Hiring",
+     "company": "Next Business Services India",
+     "location": "Noida, Ghaziabad, Faridabad, Gurugram, Delhi / NCR",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2.25-3.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-fresher-banking-back-office-executive-mis-executive-ungently-hiring-next-business-services-india-noida-ghaziabad-faridabad-gurugram-delhi-ncr-0-to-4-years-230926006199"
+    },
+    {
+     "title": "Mis Executive",
+     "company": "Egcpl Consultants",
+     "location": "New Delhi (Block A Sector 12 Dwarka), Mumbai (Malad West)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2.25-5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-mis-executive-egcpl-consultants-mumbai-new-delhi-0-to-4-years-151026029017"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/mis-executive-jobs-in-new-delhi?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "7 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

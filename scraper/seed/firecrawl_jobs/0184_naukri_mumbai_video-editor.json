@@ -1,0 +1,170 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T15:59:17Z",
+ "city": "mumbai",
+ "role_hint": "video_editor",
+ "query": null,
+ "page_url": "https://www.naukri.com/video-editor-jobs-in-mumbai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/video-editor-jobs-in-mumbai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Video Editor - Social Media & Creatives",
+     "company": "Becon",
+     "location": "Mumbai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-video-editor-social-media-creatives-beco-mumbai-0-to-2-years-141026503091"
+    },
+    {
+     "title": "Video Editor Intern",
+     "company": "Zeal Interactive Services",
+     "location": "Mumbai (All Areas)",
+     "experience_text": "0-1 Years",
+     "salary_text": "10,000/month",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-video-editor-intern-zeal-interactive-services-mumbai-all-areas-0-to-1-years-191026000942"
+    },
+    {
+     "title": "Assistant AI-Video Editor",
+     "company": "Wldd",
+     "location": "Mumbai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-assistant-ai-video-editor-wldd-private-limited-mumbai-0-to-2-years-091026501844"
+    },
+    {
+     "title": "Video Editor",
+     "company": "Impact Guru",
+     "location": "Mumbai, Mumbai Suburban, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.75-4.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-video-editor-impact-guru-mumbai-mumbai-suburban-mumbai-all-areas-0-to-5-years-221026023304"
+    },
+    {
+     "title": "Video Editor",
+     "company": "Talentstack",
+     "location": "Mumbai (All Areas)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-video-editor-talentstack-mumbai-all-areas-0-to-4-years-290926039745"
+    },
+    {
+     "title": "Junior Video Editor",
+     "company": "SnapKatha",
+     "location": "Mumbai (Malad)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.8-2.64 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-junior-video-editor-snapkatha-mumbai-0-to-4-years-241026002718"
+    },
+    {
+     "title": "Video Editor",
+     "company": "naaptol",
+     "location": "Navi Mumbai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.5-3.5 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-video-editor-naaptol-online-shopping-pvt-ltd-navi-mumbai-0-to-2-years-260926004598"
+    },
+    {
+     "title": "Senior Video Editor-Lower Parel",
+     "company": "Nirmal Bang Financial Services",
+     "location": "Mumbai (Lower Parel)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-senior-video-editor-lower-parel-nirmal-bang-financial-services-mumbai-0-to-3-years-191026009255"
+    },
+    {
+     "title": "Video Editor Intern",
+     "company": "Publicis",
+     "location": "Mumbai (All Areas)",
+     "experience_text": "0-1 Years",
+     "salary_text": "15,000/month",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-video-editor-intern-publicis-mumbai-all-areas-0-to-1-years-161026016859"
+    },
+    {
+     "title": "Video Editor",
+     "company": "Perspectiwitty",
+     "location": "Mumbai",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-video-editor-perspectiwitty-mumbai-0-to-3-years-280926503286"
+    },
+    {
+     "title": "Video Editor",
+     "company": "LBR",
+     "location": "Mumbai (Chembur)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-6 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-video-editor-lakshit-bhayana-consultancy-mumbai-0-to-5-years-011026012728"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/video-editor-jobs-in-mumbai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "11 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

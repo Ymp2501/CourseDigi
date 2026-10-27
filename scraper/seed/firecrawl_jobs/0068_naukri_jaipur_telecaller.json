@@ -1,0 +1,170 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T13:45:00Z",
+ "city": "jaipur",
+ "role_hint": "telecaller",
+ "query": null,
+ "page_url": "https://www.naukri.com/telecaller-jobs-in-jaipur?experience=0&jobAge=15",
+ "request": {
+  "url": "https://www.naukri.com/telecaller-jobs-in-jaipur?experience=0&jobAge=15",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": true,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Walk-in || Tele Caller",
+     "company": "Outreach First",
+     "location": "Jaipur(Tonk Road +3)",
+     "experience_text": "0 to 1 Years",
+     "salary_text": "50,000-1.5 Lacs PA",
+     "posted_text": "15 Oct - 30 Nov",
+     "job_url": "https://www.naukri.com/job-listings-tele-caller-outreach-first-jaipur-0-to-1-years-151026023022"
+    },
+    {
+     "title": "Customer Care Executive | Startek | 50K | Fresher",
+     "company": "Great Place to Work",
+     "location": "Jaipur, Noida, Kolkata, Mohali, Indore, Gurugram, Chennai, Bengaluru, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-startek-50k-fresher-hireme-sbs-noida-kolkata-mohali-indore-gurugram-chennai-jaipur-bengaluru-mumbai-all-areas-0-to-5-years-151026019635"
+    },
+    {
+     "title": "Customer Care Executive | 55k",
+     "company": "Hireme Sbs",
+     "location": "Jaipur, Noida, Kolkata, Indore, Lucknow, Gurugram, Chennai, Bengaluru, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-5 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-55k-hireme-sbs-noida-kolkata-indore-lucknow-gurugram-chennai-jaipur-bengaluru-mumbai-all-areas-0-to-5-years-211026005339"
+    },
+    {
+     "title": "Customer Care Executive",
+     "company": "Talent Acquaintance",
+     "location": "Jaipur, Indore, Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-5.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-talent-acquaintance-indore-ahmedabad-jaipur-0-to-5-years-191026001102"
+    },
+    {
+     "title": "Walk-in || Customer Care Executive",
+     "company": "Outreach First",
+     "location": "Jaipur(Malviya Nagar)",
+     "experience_text": "0 to 1 Years",
+     "salary_text": "50,000-1.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-outreach-first-jaipur-0-to-1-years-151026024208"
+    },
+    {
+     "title": "Telecallers - Females",
+     "company": "Hindsky Innovations",
+     "location": "Jaipur",
+     "experience_text": "0-2",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-telecallers-females-hindsky-innovations-private-limited-jaipur-0-to-2-years-151026920348"
+    },
+    {
+     "title": "Customer Care Executive | Hindi & Graduation Required | Upto 55K",
+     "company": "Startek (Aegis Customer Support Services Pvt. Ltd.)",
+     "location": "Hybrid - Jaipur, Noida, Kolkata, Indore, Lucknow, Gurugram, Chennai, Bengaluru, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-hindi-graduation-required-upto-55k-hireme-sbs-noida-kolkata-indore-lucknow-gurugram-chennai-jaipur-bengaluru-mumbai-all-areas-0-to-5-years-251026004028"
+    },
+    {
+     "title": "Walk-in || Tele Sales Executive",
+     "company": "SK Finance",
+     "location": "Jaipur",
+     "experience_text": "0 to 3 Years",
+     "salary_text": "50,000-2.75 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-tele-sales-executive-sk-finance-jaipur-0-to-3-years-310826003193"
+    },
+    {
+     "title": "Customer Support Executive (International Process)",
+     "company": "Teleperformance (TP)",
+     "location": "Jaipur(Pratap Nagar +2)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.25-4.25 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-support-executive-international-process-star-hire-services-jaipur-0-to-1-years-211026005761"
+    },
+    {
+     "title": "Telecaller Executive ( APPLY NOW!!) Jaipur",
+     "company": "G Digital Media Solutions",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.25-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-telecaller-executive-apply-now-jaipur-g-digital-media-solutions-jaipur-0-to-3-years-151026020789"
+    },
+    {
+     "title": "Telecaller Female",
+     "company": "Mahendra Developers",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1-2.5 Lacs PA",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-telecaller-female-mahendra-developers-jaipur-0-to-3-years-261026012125"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/telecaller-jobs-in-jaipur?experience=0&jobAge=15",
+   "statusCode": 200,
+   "creditsUsed": 9
+  }
+ },
+ "checks": "11 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

@@ -1,0 +1,143 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T16:59:41Z",
+ "city": "ahmedabad",
+ "role_hint": "telecaller",
+ "query": null,
+ "page_url": "https://www.naukri.com/telecaller-jobs-in-ahmedabad?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/telecaller-jobs-in-ahmedabad?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Customer Care / Call Center /Telecaller/BPO/Fresher /Experience/KPO",
+     "company": "Leading BPO",
+     "location": "Ahmedabad, Kolkata, Pune",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.5-3.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-call-center-telecaller-bpo-fresher-experience-kpo-cyitechsearch-kolkata-pune-ahmedabad-0-to-5-years-250926035704"
+    },
+    {
+     "title": "Customer Service Executive",
+     "company": "Tata Capital",
+     "location": "Ahmedabad",
+     "experience_text": "0-7 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-service-executive-tata-capital-ltd-ahmedabad-0-to-7-years-290926500337"
+    },
+    {
+     "title": "Fresher Hiring | Tele Caller | Calling Executive - Female (Ahmedabad)",
+     "company": "gautam consultancy",
+     "location": "Ahmedabad",
+     "experience_text": "0 Yrs",
+     "salary_text": "50,000-1 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-fresher-hiring-tele-caller-calling-executive-female-ahmedabad-gautam-consultancy-ahmedabad-0-to-0-years-261026014631"
+    },
+    {
+     "title": "Fresher Female Caller / Telecaller Job in Big Company in Ahmedabad",
+     "company": "Big and Reputed company of Gujarat",
+     "location": "Ahmedabad",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.25-1.75 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-fresher-female-caller-telecaller-in-big-company-in-ahmedabad-highrise-management-ahmedabad-0-to-4-years-200621000537"
+    },
+    {
+     "title": "Tele Caller",
+     "company": "G4S",
+     "location": "Ahmedabad",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "50,000-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-tele-caller-g4s-ahmedabad-0-to-4-years-131026013798"
+    },
+    {
+     "title": "Customer Care Executive",
+     "company": "TTEC",
+     "location": "Ahmedabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "3.5-4.5 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-freelance-ahmedabad-0-to-2-years-221026020146"
+    },
+    {
+     "title": "Customer Care Executive | Teleperformance | G",
+     "company": "Great Place to Work",
+     "location": "Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-customer-care-executive-teleperformance-g-hireme-sbs-noida-kolkata-mohali-indore-ahmedabad-gurugram-chennai-jaipur-bengaluru-0-to-5-years-070526011677"
+    },
+    {
+     "title": "Tele Sales Executive",
+     "company": "Leading and Reputed Fastest growing company",
+     "location": "Ahmedabad",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.25-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-tele-sales-executive-precise-talent-hunt-ahmedabad-0-to-1-years-071026931360"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/telecaller-jobs-in-ahmedabad?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "8 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Two cards whose employer field was a person's name and phone number were left out."
+}

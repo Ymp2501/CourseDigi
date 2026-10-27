@@ -1,0 +1,125 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:25:24Z",
+ "city": "bengaluru",
+ "role_hint": "hr_recruiter",
+ "query": null,
+ "page_url": "https://www.naukri.com/hr-recruiter-jobs-in-bangalore?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/hr-recruiter-jobs-in-bangalore?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "HR Recruiter",
+     "company": "Novel Office",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.75-3.5 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-novel-office-bengaluru-0-to-1-years-230926024749"
+    },
+    {
+     "title": "Talent Acquisition Executive",
+     "company": "K12 Techno Services",
+     "location": "Bengaluru",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-talent-acquisition-executive-k12-techno-services-bengaluru-0-to-3-years-161026023323"
+    },
+    {
+     "title": "Walk-in || Human Resource Recruiter",
+     "company": "Accentrix Solutions",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-2.25 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-accentrix-solutions-bengaluru-0-to-1-years-241026008066"
+    },
+    {
+     "title": "Talent Acquisition Executive",
+     "company": "NoBroker",
+     "location": "Bengaluru",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-talent-acquisition-executive-nobroker-bengaluru-0-to-3-years-101026011710"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "CIEL HR",
+     "location": "Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1-1.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-ciel-hr-bengaluru-0-to-1-years-121026012505"
+    },
+    {
+     "title": "HR Recruiter | Bangalore | immediate joiners",
+     "company": "TOP MNC",
+     "location": "Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.75-2.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-bangalore-immediate-joiners-inspiration-manpower-consultancy-bengaluru-0-to-2-years-141026034619"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/hr-recruiter-jobs-in-bangalore?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "6 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

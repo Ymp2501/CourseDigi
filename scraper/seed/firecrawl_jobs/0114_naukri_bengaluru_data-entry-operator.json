@@ -1,0 +1,98 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:23:13Z",
+ "city": "bengaluru",
+ "role_hint": "data_entry_operator",
+ "query": null,
+ "page_url": "https://www.naukri.com/data-entry-operator-jobs-in-bangalore?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/data-entry-operator-jobs-in-bangalore?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Urgent hiring For English Teacher / Tutor - Work from Home | Part Time",
+     "company": "PlanetSpark",
+     "location": "Hybrid - Chennai, Gurugram, Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-5.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-english-teacher-tutor-work-from-home-part-time-planetspark-chennai-gurugram-bengaluru-0-to-5-years-130125003369"
+    },
+    {
+     "title": "Hiring For Freshers | Data Entry Executive | Contract Role",
+     "company": "Conduent",
+     "location": "Bengaluru(ITPL)",
+     "experience_text": "0 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-freshers-data-entry-executive-contract-role-conduent-bengaluru-0-to-0-years-091026035150"
+    },
+    {
+     "title": "Data Entry Operator",
+     "company": "APM Group Chennai",
+     "location": "Hyderabad, Chennai, Bengaluru",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.5-1.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operator-apm-group-chennai-hyderabad-chennai-bengaluru-0-to-1-years-071026018493"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/data-entry-operator-jobs-in-bangalore?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "3 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

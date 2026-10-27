@@ -1,0 +1,152 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:17:52Z",
+ "city": "mumbai",
+ "role_hint": "primary_teacher",
+ "query": null,
+ "page_url": "https://www.naukri.com/teacher-jobs-in-mumbai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/teacher-jobs-in-mumbai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Teacher (URGENT HIRING) - Part time",
+     "company": "PlanetSpark",
+     "location": "Mumbai, Hyderabad, Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-teacher-urgent-hiring-part-time-planetspark-mumbai-hyderabad-lucknow-0-to-5-years-160724004178"
+    },
+    {
+     "title": "Online Teacher - Part Time (Immediate Joining)",
+     "company": "PlanetSpark",
+     "location": "Mumbai, Hyderabad, Chennai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "5-6 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-online-teacher-part-time-immediate-joining-planetspark-mumbai-hyderabad-chennai-0-to-5-years-180925022455"
+    },
+    {
+     "title": "Early Year Teacher",
+     "company": "Green Acres Education Services",
+     "location": "Mumbai",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.5-4.75 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-early-year-teacher-green-acres-education-services-mumbai-0-to-3-years-201026009979"
+    },
+    {
+     "title": "Pre Primary Teacher",
+     "company": "K12 Techno Services",
+     "location": "Mumbai, Mumbai Suburban, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "50,000-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-pre-primary-teacher-k12-techno-services-mumbai-mumbai-suburban-mumbai-all-areas-0-to-5-years-060826030562"
+    },
+    {
+     "title": "Preschool Teacher - Ghansoli",
+     "company": "Wunderbar Kids",
+     "location": "Navi Mumbai, Panvel, Mumbai (All Areas)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1-2 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-preschool-teacher-ghansoli-wunderbar-kids-panvel-navi-mumbai-mumbai-all-areas-0-to-2-years-131026020780"
+    },
+    {
+     "title": "Primary School Shadow Teacher",
+     "company": "Blessed Angels",
+     "location": "Mumbai, Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1-1.75 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-primary-school-shadow-teacher-blessed-angels-mumbai-bengaluru-0-to-5-years-221026000524"
+    },
+    {
+     "title": "Special Needs Teacher",
+     "company": "Little Pods",
+     "location": "Mumbai, Mumbai Suburban",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.5-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-special-needs-teacher-little-pods-mumbai-mumbai-suburban-0-to-1-years-131026039196"
+    },
+    {
+     "title": "Walk-in || Pre-Primary Teacher - Mumbai Badlapur",
+     "company": "Nspira Management Services",
+     "location": "Mumbai (Badlapur East), Mumbai Suburban, Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-3.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-pre-primary-teacher-mumbai-badlapur-nspira-management-services-mumbai-mumbai-suburban-mumbai-all-areas-0-to-5-years-071026028066"
+    },
+    {
+     "title": "Teacher | Tutor - Work from Home (6 PM - 11 PM)",
+     "company": "PlanetSpark",
+     "location": "Mumbai, Chennai, Gurugram",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-teacher-tutor-work-from-home-6-pm-11-pm-planetspark-mumbai-chennai-gurugram-0-to-5-years-090724004889"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/teacher-jobs-in-mumbai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "9 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

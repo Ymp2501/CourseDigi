@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T15:57:38Z",
+ "city": "jaipur",
+ "role_hint": "hr_recruiter",
+ "query": null,
+ "page_url": "https://www.naukri.com/hr-recruiter-jobs-in-jaipur?experience=1&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/hr-recruiter-jobs-in-jaipur?experience=1&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "HR / HR Recruiter | WFH - Remote| Immediate Joiner | Salary upto 25K",
+     "company": "Simply Hiree",
+     "location": "Jaipur, Kolkata, Bhopal, Chandigarh, Indore, Nagpur, Lucknow, Delhi / NCR, Mumbai (All Areas)",
+     "experience_text": "1-5 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-hr-recruiter-wfh-remote-immediate-joiner-salary-upto-25k-anjraj-talent-network-kolkata-bhopal-chandigarh-indore-nagpur-lucknow-jaipur-delhi-ncr-mumbai-all-areas-1-to-5-years-191026006400"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "HDFC Life",
+     "location": "Jaipur",
+     "experience_text": "1-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-hdfc-life-jaipur-1-to-2-years-121026002508"
+    },
+    {
+     "title": "HR Executive And Recruiter For Jaipur Salary up To 3 LPA +Incentives",
+     "company": "Virtue Placement",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.25-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-executive-and-recruiter-for-jaipur-salary-up-to-3-lpa-incentives-virtue-placement-jaipur-0-to-3-years-181026003178"
+    },
+    {
+     "title": "HR Recruiter",
+     "company": "Leading Client",
+     "location": "Jaipur",
+     "experience_text": "1-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-daydream-jaipur-1-to-5-years-071026937803"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "Choice International",
+     "location": "Jaipur",
+     "experience_text": "1-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-choice-international-jaipur-1-to-2-years-280926025062"
+    },
+    {
+     "title": "Human Resource Recruiter Intern",
+     "company": "Hearing Healthcare Jaipur",
+     "location": "Jaipur",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-intern-hearing-healthcare-jaipur-jaipur-0-to-1-years-300926004446"
+    },
+    {
+     "title": "HR Executive And Recruiter",
+     "company": "M.b.sons ( J )",
+     "location": "Jaipur",
+     "experience_text": "1-4 Yrs",
+     "salary_text": "2-3.25 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-executive-and-recruiter-m-b-sons-j-jaipur-1-to-4-years-290926037606"
+    },
+    {
+     "title": "HR Executive And Recruiter",
+     "company": "ACS Consultants",
+     "location": "Jaipur, Kota, Ajmer",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-hr-executive-and-recruiter-advance-career-solutions-kota-ajmer-jaipur-0-to-3-years-071026030418"
+    },
+    {
+     "title": "HR Recruiter",
+     "company": "Velvu Technologies",
+     "location": "Jaipur",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-velvu-technologies-private-limited-jaipur-0-to-3-years-261026502175"
+    },
+    {
+     "title": "Human Resource Recruiter",
+     "company": "LB Microtechnologies",
+     "location": "Jaipur (Narayan Vihar)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.2-2.4 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-lb-microtechnologies-jaipur-0-to-3-years-201026006976"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/hr-recruiter-jobs-in-jaipur?experience=1&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "10 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Cards without a posted date whose Naukri id dates from before Sep 2026 were left out."
+}

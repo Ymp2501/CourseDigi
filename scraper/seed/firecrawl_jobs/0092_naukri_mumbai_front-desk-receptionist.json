@@ -1,0 +1,179 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:13:48Z",
+ "city": "mumbai",
+ "role_hint": "front_desk_receptionist",
+ "query": null,
+ "page_url": "https://www.naukri.com/receptionist-jobs-in-mumbai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/receptionist-jobs-in-mumbai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Fresher/Receptionist/Data entry",
+     "company": "Ocean Transworld Logistics",
+     "location": "Mumbai(Andheri East)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.5-2 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-fresher-receptionist-data-entry-ocean-transworld-logistics-mumbai-0-to-2-years-121026005383"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Ashtvinayak Hospital",
+     "location": "Mumbai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-ashtvinayak-hospital-mumbai-0-to-1-years-300926500317"
+    },
+    {
+     "title": "Front Office Receptionist",
+     "company": "Criticare Asia Multispeciality Hospital",
+     "location": "Mumbai (All Areas)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-front-office-receptionist-criticare-asia-multispeciality-hospital-mumbai-all-areas-0-to-5-years-151026012459"
+    },
+    {
+     "title": "Walk-in || Receptionist",
+     "company": "Sailors Medical Clinic",
+     "location": "Mumbai(CBD Belapur)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.5-1.75 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-sailors-medical-clinic-mumbai-0-to-1-years-231026001345"
+    },
+    {
+     "title": "Walk-in || Front Desk Receptionist",
+     "company": "Picture This By Jankharia",
+     "location": "Mumbai (All Areas)(Lower Parel)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.75-2 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-front-desk-receptionist-picture-this-by-jankharia-mumbai-all-areas-0-to-3-years-031026003469"
+    },
+    {
+     "title": "We are hiring For Receptionist - Client Site Hiring",
+     "company": "1Point1",
+     "location": "Mumbai (All Areas)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-we-are-hiring-for-receptionist-client-site-hiring-1point1-mumbai-all-areas-0-to-1-years-171026012385"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Growing Indian Tyre Manufacturer",
+     "location": "Mumbai (All Areas)(Santacruz)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2.25-3 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-talent-corner-hr-services-mumbai-all-areas-0-to-4-years-131026048356"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Balkrishna Fashion",
+     "location": "Mumbai(Goregaon)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.92-2.16 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-balkrishna-fashion-mumbai-0-to-1-years-030926018398"
+    },
+    {
+     "title": "Front Desk Receptionist",
+     "company": "Epidermia Aesthetic Solutions",
+     "location": "Mumbai(Thane West)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-front-desk-receptionist-epidermia-aesthetic-solutions-mumbai-0-to-1-years-090926017138"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Heroical Marine Services Pvt. Ltd.",
+     "location": "Navi Mumbai",
+     "experience_text": "0 Yrs",
+     "salary_text": "1.25-1.75 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-heroical-marine-services-mumbai-navi-mumbai-0-to-0-years-021026014276"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Everest Engineering",
+     "location": "Navi Mumbai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.8-2.16 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-everest-engineering-navi-mumbai-0-to-2-years-191026002607"
+    },
+    {
+     "title": "Receptionist",
+     "company": "Isha Agro Developers",
+     "location": "Mumbai(Borivali West)",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "2.5-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-receptionist-isha-agro-developers-mumbai-0-to-6-years-031026004637"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/receptionist-jobs-in-mumbai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "12 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

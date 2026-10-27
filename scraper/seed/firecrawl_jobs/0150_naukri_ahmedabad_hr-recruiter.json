@@ -1,0 +1,161 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:43:53Z",
+ "city": "ahmedabad",
+ "role_hint": "hr_recruiter",
+ "query": null,
+ "page_url": "https://www.naukri.com/hr-recruiter-jobs-in-ahmedabad?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/hr-recruiter-jobs-in-ahmedabad?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Hiring For HR Recruiter - Dayshift(Only Female) - Salary upto 28k CTC",
+     "company": "Arise Solution",
+     "location": "Ahmedabad, Gandhinagar, Vadodara",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-hr-recruiter-dayshift-only-female-salary-upto-28k-ctc-arise-solutions-gandhinagar-ahmedabad-vadodara-0-to-5-years-071026939085"
+    },
+    {
+     "title": "Openings For Fresher HR Recruiter-day shift-5-5 days/W AHM+ Incentives",
+     "company": "Arise Solutions",
+     "location": "Ahmedabad",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.75-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-openings-for-fresher-hr-recruiter-day-shift-5-5-days-w-ahm-incentives-arise-solutions-ahmedabad-0-to-3-years-071026934928"
+    },
+    {
+     "title": "Human Resource Recruiter: Day Shift",
+     "company": "Arise Solution",
+     "location": "Ahmedabad",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2-3.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-day-shift-arise-solutions-ahmedabad-0-to-3-years-071026941969"
+    },
+    {
+     "title": "Female-Urgent Hiring-HR Recruiter-Ahmedabad",
+     "company": "Arise Solutions",
+     "location": "Ahmedabad",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2.25-2.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-female-urgent-hiring-hr-recruiter-ahmedabad-arise-solutions-ahmedabad-0-to-4-years-071026930995"
+    },
+    {
+     "title": "HR Recruiter - Day Shift @Ahmedabad",
+     "company": "Arise Solutions",
+     "location": "Ahmedabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-day-shift-ahmedabad-arise-solutions-ahmedabad-0-to-2-years-071026938433"
+    },
+    {
+     "title": "Urgent Hiring For HR Recruiter Salary up To 30K (Dayshift)",
+     "company": "Arise Solution",
+     "location": "Ahmedabad, Gandhinagar, Vadodara",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.25-3.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-hr-recruiter-salary-up-to-30k-dayshift-arise-solutions-gandhinagar-ahmedabad-vadodara-0-to-5-years-071026934981"
+    },
+    {
+     "title": "HR Recruiter( For Females) : Day Shift @Ahmedabad",
+     "company": "Arise Solutions",
+     "location": "Ahmedabad",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2-3.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-for-females-day-shift-ahmedabad-arise-solutions-ahmedabad-0-to-4-years-071026939294"
+    },
+    {
+     "title": "Good Opportunity For Female as HR Recruiter Profile - Day Shift @AHD",
+     "company": "Arise Solutions",
+     "location": "Ahmedabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1-3.25 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-good-opportunity-for-female-as-hr-recruiter-profile-day-shift-ahd-arise-solutions-ahmedabad-0-to-2-years-071026934581"
+    },
+    {
+     "title": "HR Recruiter (For Females)# Day Shift : Ahmedabad/Vadodara",
+     "company": "Arise Solutions",
+     "location": "Ahmedabad, Vadodara",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hr-recruiter-for-females-day-shift-ahmedabad-vadodara-arise-solutions-ahmedabad-vadodara-0-to-2-years-071026939092"
+    },
+    {
+     "title": "Human Resource Recruiter - Fresher/Intern (10k - 20k) @Ahmedabad",
+     "company": "gautam consultancy",
+     "location": "Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "50,000-2 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-human-resource-recruiter-fresher-intern-10k-20k-ahmedabad-gautam-consultancy-ahmedabad-0-to-5-years-151026031664"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/hr-recruiter-jobs-in-ahmedabad?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "10 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

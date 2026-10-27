@@ -1,0 +1,143 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:29:24Z",
+ "city": "hyderabad",
+ "role_hint": "data_entry_operator",
+ "query": null,
+ "page_url": "https://www.naukri.com/data-entry-operator-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/data-entry-operator-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "WFH - Data Entry/ non voice / back office",
+     "company": "Creative Hands HR",
+     "location": "Hyderabad, Chennai, Tiruchirappalli",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-wfh-data-entry-non-voice-back-office-creative-hands-hr-hyderabad-chennai-tiruchirappalli-0-to-5-years-280926000816"
+    },
+    {
+     "title": "WFH - Data Entry/ non voice / back office",
+     "company": "Creative Hands HR",
+     "location": "Hyderabad, Chennai, Tiruchirappalli",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-wfh-data-entry-non-voice-back-office-creative-hands-hr-hyderabad-chennai-tiruchirappalli-0-to-5-years-101026009503"
+    },
+    {
+     "title": "Walk-in || Wipro- Permanent Work from Home Opportunity For Freshers- 27-28th Oct",
+     "company": "Wipro",
+     "location": "Hyderabad",
+     "experience_text": "0-0 Yrs",
+     "salary_text": "50,000-1.5 Lacs PA",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-wipro-permanent-work-from-home-oppurtunity-for-freshers-27-28th-oct-wipro-hyderabad-0-to-0-years-261026017788"
+    },
+    {
+     "title": "Data Entry Executive | Work From Home & Office Both",
+     "company": "Gens Hiree",
+     "location": "Hyderabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-7 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-executive-work-from-home-office-both-gens-hiree-hyderabad-0-to-5-years-251026005151"
+    },
+    {
+     "title": "Data Entry Executive | Work From Home & Office Both",
+     "company": "Velnix Consultant",
+     "location": "Hyderabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-6 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-executive-work-from-home-office-both-velnix-consultant-hyderabad-0-to-5-years-231026031645"
+    },
+    {
+     "title": "Wanted Data Entry Operators",
+     "company": "VTS Pvt Ltd.",
+     "location": "Hyderabad(S.R. Nagar)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-wanted-data-entry-operators-vts-pvt-ltd-hyderabad-0-to-4-years-161026019536"
+    },
+    {
+     "title": "Data Entry Operator",
+     "company": "Tara Sri",
+     "location": "Hyderabad",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "Few hours ago",
+     "job_url": "https://www.naukri.com/job-listings-data-entry-operator-tarasri-by-tibarumal-gems-jewels-hyderabad-0-to-3-years-261026501583"
+    },
+    {
+     "title": "Urgent Opening of Computer Operator at Hyderabad Shamirpet",
+     "company": "PAREKH",
+     "location": "Hyderabad, Shamirpet",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-urgent-opening-of-computer-operator-at-hyderabad-shamirpet-parekh-shamirpet-hyderabad-0-to-4-years-051026027745"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/data-entry-operator-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "8 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). One ad naming a private person as employer was left out."
+}

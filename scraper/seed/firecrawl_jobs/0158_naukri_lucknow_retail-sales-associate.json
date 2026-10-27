@@ -1,0 +1,224 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:46:11Z",
+ "city": "lucknow",
+ "role_hint": "retail_sales_associate",
+ "query": null,
+ "page_url": "https://www.naukri.com/retail-sales-jobs-in-lucknow?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/retail-sales-jobs-in-lucknow?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Business Development Executive (BDE) | Sales Associate | Freshers",
+     "company": "PlanetSpark",
+     "location": "Lucknow, Gwalior, Delhi / NCR",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "6.5-7.5 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-business-development-executive-bde-sales-associate-freshers-planetspark-gwalior-lucknow-delhi-ncr-0-to-3-years-180425004872"
+    },
+    {
+     "title": "Showroom Sales Staff",
+     "company": "Lenskart",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-showroom-sales-staff-lenskart-solutions-private-limited-lucknow-0-to-2-years-091026932305"
+    },
+    {
+     "title": "Sales Associate",
+     "company": "Lenskart",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-associate-lenskart-solutions-private-limited-lucknow-0-to-2-years-091026933708"
+    },
+    {
+     "title": "Trainee Retail Associate",
+     "company": "Uniqlo",
+     "location": "Lucknow",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.25-3 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-trainee-retail-associate-uniqlo-lucknow-0-to-2-years-231026009607"
+    },
+    {
+     "title": "Sales Executive - Urgent Hiring",
+     "company": "PlanetSpark",
+     "location": "Lucknow, Prayagraj, Pune",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "6.5-7.5 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-urgent-hiring-planetspark-prayagraj-lucknow-pune-0-to-5-years-100724010975"
+    },
+    {
+     "title": "Retail Sales Executive",
+     "company": "Lenskart",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-lenskart-solutions-private-limited-lucknow-0-to-5-years-091026932634"
+    },
+    {
+     "title": "Retail Sales Associate",
+     "company": "Lenskart",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-lenskart-solutions-private-limited-lucknow-0-to-5-years-091026933127"
+    },
+    {
+     "title": "Sales Associate @Lenskart || Lucknow",
+     "company": "Lenskart",
+     "location": "Lucknow, Gorakhpur, Chandausi",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-2.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-associate-lenskart-lucknow-lenskart-gorakhpur-lucknow-chandausi-0-to-2-years-141026026599"
+    },
+    {
+     "title": "Luxury Jewellery Showroom- Retails sales & Manager",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-luxury-jewellery-showroom-retails-sales-manager-daydream-private-limited-lucknow-0-to-5-years-300926929431"
+    },
+    {
+     "title": "SAREE Reatail SALES",
+     "company": "Shri Narayani Traders",
+     "location": "Lucknow(Alambagh)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "50,000-1.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-saree-reatail-sales-shri-narayani-traders-lucknow-0-to-5-years-280926024990"
+    },
+    {
+     "title": "Sales Associate",
+     "company": "Me N Moms",
+     "location": "Lucknow, Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "50,000-2 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-associate-me-n-moms-lucknow-bengaluru-0-to-2-years-300926029802"
+    },
+    {
+     "title": "Business Development Executive",
+     "company": "Phonepe",
+     "location": "Lucknow, Varanasi, Kanpur",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "50,000-2.25 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-business-development-executive-phonepe-varanasi-kanpur-lucknow-0-to-2-years-051026005120"
+    },
+    {
+     "title": "Sales Promoter",
+     "company": "Frezool Industries",
+     "location": "Lucknow(Indira Nagar)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.8-3 Lacs PA",
+     "posted_text": "1 day ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-promoter-frezool-industries-lucknow-0-to-2-years-251026004057"
+    },
+    {
+     "title": "Field Sales Executive - Lucknow",
+     "company": "Lenskart",
+     "location": "Lucknow",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-executive-lucknow-lenskart-lucknow-0-to-5-years-091026930568"
+    },
+    {
+     "title": "Sales Manager/MBA Fresher Inters/Trainees",
+     "company": "Leading Client",
+     "location": "Lucknow",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-sales-manager-mba-fresher-inters-trainees-gips-consultancy-services-lucknow-0-to-1-years-121026921861"
+    },
+    {
+     "title": "Retail Sales Executive",
+     "company": "Happinesscue",
+     "location": "Lucknow",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-happinesscue-lucknow-0-to-4-years-290926918398"
+    },
+    {
+     "title": "Sales Executive",
+     "company": "Start up Venture",
+     "location": "Lucknow(Kamta)",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "1.2-1.8 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-sales-executive-arvik-business-and-services-lucknow-0-to-5-years-261026001778"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/retail-sales-jobs-in-lucknow?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "17 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

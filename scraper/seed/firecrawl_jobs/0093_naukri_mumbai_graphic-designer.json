@@ -1,0 +1,242 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:13:48Z",
+ "city": "mumbai",
+ "role_hint": "graphic_designer",
+ "query": null,
+ "page_url": "https://www.naukri.com/graphic-designer-jobs-in-mumbai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/graphic-designer-jobs-in-mumbai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Junior Graphic Designer",
+     "company": "RepIndia",
+     "location": "Mumbai (Andheri)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-junior-graphic-designer-repindia-mumbai-0-to-1-years-060826032839"
+    },
+    {
+     "title": "Illustrator / Graphic Designer - Contract Role",
+     "company": "KnowledgeWorks Global (KGL)",
+     "location": "Mumbai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-illustrator-graphic-designer-contract-role-knowledgeworks-global-kgl-mumbai-0-to-5-years-071026015015"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Smartags",
+     "location": "Mumbai (All Areas)",
+     "experience_text": "0-1 Years",
+     "salary_text": "15,000/month",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-smartags-mumbai-all-areas-0-to-1-years-180626023724"
+    },
+    {
+     "title": "Graphic Design Intern (Social Media)",
+     "company": "Mark8IQ - by Infytrix Ecom Pvt Ltd.",
+     "location": "Mumbai (Andheri East)",
+     "experience_text": "0-1 Years",
+     "salary_text": "20,000/month",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-design-intern-social-media-mark8iq-by-infytrix-ecom-pvt-ltd-mumbai-0-to-1-years-121026005208"
+    },
+    {
+     "title": "Graphic Design Intern",
+     "company": "Team Pumpkin",
+     "location": "Mumbai",
+     "experience_text": "0-1 Years",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-design-intern-team-pumpkin-mumbai-0-to-1-years-161026501881"
+    },
+    {
+     "title": "Motion Graphic Designer",
+     "company": "Primarc Pecan Retail Limited",
+     "location": "Mumbai (All Areas)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-motion-graphic-designer-bridgehive-hr-consultants-mumbai-all-areas-0-to-3-years-191026010630"
+    },
+    {
+     "title": "Walk-in | Graphic Designer",
+     "company": "Sea Line Group",
+     "location": "Mumbai (Sakinaka)",
+     "experience_text": "0-3 Years",
+     "salary_text": "2-3.25 Lacs PA",
+     "posted_text": "27 Oct - 30 Nov",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-sea-line-group-mumbai-0-to-3-years-161225007949"
+    },
+    {
+     "title": "Graphic Designer / Visualizer",
+     "company": "Insomniacs",
+     "location": "Mumbai",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-visualizer-insomniacs-mumbai-0-to-4-years-051026502228"
+    },
+    {
+     "title": "Visualiser / Graphic Designer",
+     "company": "Exel",
+     "location": "Mumbai (Dadar West)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-visualiser-graphic-designer-exel-mumbai-0-to-1-years-280926000916"
+    },
+    {
+     "title": "Graphic Designer & Video Editor",
+     "company": "Mcap Wealth pvt ltd",
+     "location": "Mumbai (Malad West), Mumbai Suburban",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.5-3.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-video-editor-mcap-wealth-pvt-ltd-mumbai-mumbai-suburban-0-to-1-years-131026013519"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Whistling Woods International",
+     "location": "Mumbai (Goregaon)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2-3.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-whistling-woods-international-mumbai-0-to-4-years-261026020418"
+    },
+    {
+     "title": "Motion Graphic Designer",
+     "company": "Mela Labs",
+     "location": "Mumbai (Andheri East)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "4.2-4.8 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-motion-graphic-designer-mela-mumbai-0-to-1-years-261026012338"
+    },
+    {
+     "title": "Graphic Designer & Video Editor",
+     "company": "a client of Temp - Let HR Consulting",
+     "location": "Mumbai (Wadala +1)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "50,000-2 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-video-editor-aaditas-hr-advisory-mumbai-0-to-1-years-071026048256"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Pratish Enterprise",
+     "location": "Mumbai (Mazgaon)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "2.5-3.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-pratish-enterprise-mumbai-0-to-1-years-121026030275"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Aquaproof Wallcare",
+     "location": "Mumbai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "50,000-2.25 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-aquaproof-wallcare-mumbai-0-to-5-years-121026003693"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Lopes Enterprises Llp",
+     "location": "Mumbai (Vasai East)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.44-2.16 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-lopes-enterprises-llp-mumbai-0-to-1-years-261026015376"
+    },
+    {
+     "title": "Motion Graphic Designer",
+     "company": "naaptol",
+     "location": "Navi Mumbai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.5-3.5 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-motion-graphic-designer-naaptol-online-shopping-pvt-ltd-navi-mumbai-0-to-2-years-260926004749"
+    },
+    {
+     "title": "Motion Graphic Designer",
+     "company": "Thirty9 Studio",
+     "location": "Mumbai (Goregaon)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "96,000-3.6 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-motion-graphic-designer-thirty9-studio-private-limited-mumbai-0-to-2-years-231026021030"
+    },
+    {
+     "title": "Graphic Designer",
+     "company": "Vantageo",
+     "location": "Navi Mumbai",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.5-4 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-graphic-designer-vantageo-navi-mumbai-0-to-3-years-161026027810"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/graphic-designer-jobs-in-mumbai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "19 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

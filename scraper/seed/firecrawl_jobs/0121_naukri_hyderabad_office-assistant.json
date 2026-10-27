@@ -1,0 +1,125 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:27:30Z",
+ "city": "hyderabad",
+ "role_hint": "office_assistant",
+ "query": null,
+ "page_url": "https://www.naukri.com/office-assistant-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/office-assistant-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Office Assistant",
+     "company": "Stamford International School",
+     "location": "Hyderabad",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-office-assistant-stamford-international-school-hyderabad-0-to-2-years-280926502433"
+    },
+    {
+     "title": "Back Office Executive",
+     "company": "Writer Corporation",
+     "location": "Hyderabad",
+     "experience_text": "0 Yrs",
+     "salary_text": "1.5-1.8 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-writer-corporation-hyderabad-0-to-0-years-260926009173"
+    },
+    {
+     "title": "Back Office Executive / Data entry",
+     "company": "Creative Hands HR",
+     "location": "Hyderabad, Chennai, Bengaluru",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2-2.25 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-data-entry-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-2-years-261026006763"
+    },
+    {
+     "title": "Walk-in || Freshers Walk-In Opportunity | Back Office Non-Voice Process",
+     "company": "Tata Consultancy Services",
+     "location": "Hyderabad(Nanakramguda)",
+     "experience_text": "",
+     "salary_text": "",
+     "posted_text": "28 Oct",
+     "job_url": "https://www.naukri.com/job-listings-freshers-walk-in-opportunity-back-office-non-voice-process-tata-consultancy-services-hyderabad-0-to-0-years-191026005325"
+    },
+    {
+     "title": "Back Office Executive",
+     "company": "iSON Xperiences",
+     "location": "Hyderabad",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.75-4.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-ison-xperiences-hyderabad-0-to-4-years-231026022328"
+    },
+    {
+     "title": "Back Office Executive| International BPO",
+     "company": "Leading Client",
+     "location": "Hyderabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-back-office-executive-international-bpo-talent-acquaintance-hyderabad-0-to-5-years-051026911171"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/office-assistant-jobs-in-hyderabad-secunderabad?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "6 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

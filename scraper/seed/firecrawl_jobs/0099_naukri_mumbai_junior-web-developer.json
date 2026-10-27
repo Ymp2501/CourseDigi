@@ -1,0 +1,116 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:15:41Z",
+ "city": "mumbai",
+ "role_hint": "junior_web_developer",
+ "query": null,
+ "page_url": "https://www.naukri.com/web-developer-jobs-in-mumbai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/web-developer-jobs-in-mumbai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Front-End Web Developer Intern",
+     "company": "TalaKunchi Networks Private Limited",
+     "location": "Mumbai",
+     "experience_text": "0 to 1 Years",
+     "salary_text": "Unpaid",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-front-end-web-developer-intern-talakunchi-networks-private-limited-mumbai-0-to-1-years-211026502015"
+    },
+    {
+     "title": "Web Developer Associate",
+     "company": "Accenture Solutions Pvt Ltd",
+     "location": "Mumbai",
+     "experience_text": "0 to 2 Years",
+     "salary_text": "",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-web-developer-associate-accenture-solutions-pvt-ltd-mumbai-0-to-2-years-191026913446"
+    },
+    {
+     "title": "Web Developer Trainee",
+     "company": "XL Management",
+     "location": "Mumbai (All Areas)",
+     "experience_text": "0 to 1 Years",
+     "salary_text": "",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-web-developer-trainee-xl-management-mumbai-all-areas-0-to-1-years-241026000042"
+    },
+    {
+     "title": "Website Designer",
+     "company": "Site Invention",
+     "location": "Mumbai",
+     "experience_text": "0 to 3 Years",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-website-designer-site-invention-mumbai-0-to-3-years-221026500781"
+    },
+    {
+     "title": "Executive - Graphic Designer",
+     "company": "ACM Construction Machinery",
+     "location": "Mumbai, Andheri East",
+     "experience_text": "0 to 2 Years",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-executive-graphic-designer-acm-construction-machinery-mumbai-andheri-east-0-to-2-years-280426915856"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/web-developer-jobs-in-mumbai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "5 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

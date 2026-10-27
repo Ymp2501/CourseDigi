@@ -1,0 +1,170 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:15:41Z",
+ "city": "mumbai",
+ "role_hint": "digital_marketing_executive",
+ "query": null,
+ "page_url": "https://www.naukri.com/digital-marketing-executive-jobs-in-mumbai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/digital-marketing-executive-jobs-in-mumbai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Digital marketing executive",
+     "company": "Crest View System Solutions",
+     "location": "Mumbai (All Areas)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "7.8-9 Lacs PA",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-crest-view-system-solutions-mumbai-all-areas-0-to-1-years-261026026233"
+    },
+    {
+     "title": "Assistant Digital Marketing Manager",
+     "company": "Star India Logistics",
+     "location": "Mumbai(Sion)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-assistant-digital-marketing-manager-star-india-logistics-mumbai-0-to-1-years-100926015862"
+    },
+    {
+     "title": "Digital Marketing Specialist, Digital Marketing Intern",
+     "company": "Stablx",
+     "location": "Mumbai, Delhi / NCR, Bengaluru",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-specialist-digital-marketing-intern-stablx-mumbai-delhi-ncr-bengaluru-0-to-4-years-081026938280"
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "Jobaaj com",
+     "location": "Mumbai (All Areas), Bengaluru, Delhi / NCR",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "2.5-7 Lacs PA",
+     "posted_text": "3+ weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-jobaaj-com-bengaluru-delhi-ncr-mumbai-all-areas-0-to-2-years-270926001217"
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "Star India Logistics",
+     "location": "Mumbai(Sion)",
+     "experience_text": "0 Yrs",
+     "salary_text": "2.5-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-star-india-logistics-mumbai-0-to-0-years-040926026380"
+    },
+    {
+     "title": "Jr. Seo Executive",
+     "company": "Digitactix",
+     "location": "Mumbai(Andheri)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.5-3 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-jr-seo-executive-digitactix-mumbai-0-to-3-years-261026003956"
+    },
+    {
+     "title": "Digital Marketing Manager",
+     "company": "Star India Logistics",
+     "location": "Mumbai(Sion)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "5-6 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-manager-star-india-logistics-mumbai-0-to-1-years-211125012873"
+    },
+    {
+     "title": "Walk-in || Digital Marketing Manager",
+     "company": "Agarwal Store",
+     "location": "Mumbai(Zaveri Bazaar)",
+     "experience_text": "0-6 Yrs",
+     "salary_text": "3.5-4.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-manager-agarwal-store-mumbai-0-to-6-years-131026016281"
+    },
+    {
+     "title": "Digital Marketing Manager",
+     "company": "Himland Trade Monitors Private limited",
+     "location": "Mumbai(Mumbai Central)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1.5-3 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-manager-himland-trade-monitors-private-limited-mumbai-0-to-4-years-041026004245"
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "Dotcom Services",
+     "location": "Mumbai(Goregaon)",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "1.44-1.8 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-dotcom-services-mumbai-0-to-2-years-211026007143"
+    },
+    {
+     "title": "Digital Marketing Executive",
+     "company": "Rathod Jewellers",
+     "location": "Mumbai(Andheri East), Kolhapur(Shiroli)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-digital-marketing-executive-rathod-jewellers-kolhapur-mumbai-0-to-3-years-061026011921"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/digital-marketing-executive-jobs-in-mumbai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "11 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). 1 stale card(s) ('3+ weeks ago', Naukri id dated before 2026-09-11) removed."
+}

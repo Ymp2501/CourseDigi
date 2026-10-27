@@ -1,0 +1,134 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T16:57:31Z",
+ "city": "kolkata",
+ "role_hint": "data_entry_operator",
+ "query": null,
+ "page_url": "https://www.naukri.com/data-entry-operator-jobs-in-kolkata?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/data-entry-operator-jobs-in-kolkata?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Work From Home Teacher / Tutor - Flexible Part Time",
+     "company": "PlanetSpark",
+     "location": "Hybrid - Kolkata, Ghaziabad, Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4.5-5.5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-work-from-home-teacher-tutor-flexible-part-time-planetspark-kolkata-ghaziabad-bengaluru-0-to-5-years-100724012092"
+    },
+    {
+     "title": "Phonics Teacher | Work From Home - US Shift (4 AM - 8 AM)",
+     "company": "PlanetSpark",
+     "location": "Hybrid - Kolkata, Visakhapatnam, Ahmedabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "5-6 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-phonics-teacher-work-from-home-us-shift-4-am-8-am-planetspark-kolkata-visakhapatnam-ahmedabad-0-to-5-years-060326031321"
+    },
+    {
+     "title": "Associate 1",
+     "company": "KPMG India",
+     "location": "Hybrid - Kolkata(Salt Lake)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-associate-1-kpmg-india-kolkata-0-to-1-years-310826011135"
+    },
+    {
+     "title": "Data Analyst Fresher , Data Analytics",
+     "company": "Nova Technologies",
+     "location": "Kolkata, Pune, Chennai",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "4.5-6.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-data-analyst-fresher-data-analytics-nova-technologies-kolkata-pune-chennai-0-to-1-years-191026019525"
+    },
+    {
+     "title": "Online Tutor (Part-Time | Work From Home)",
+     "company": "PlanetSpark",
+     "location": "Hybrid - Kolkata, Bengaluru, Delhi",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "4-5.5 Lacs PA",
+     "posted_text": "Today",
+     "job_url": "https://www.naukri.com/job-listings-online-tutor-part-time-work-from-home-planetspark-kolkata-bengaluru-delhi-0-to-5-years-090125010232"
+    },
+    {
+     "title": "Inside Sales Representative",
+     "company": "Accenture",
+     "location": "Kolkata",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-inside-sales-representative-accenture-solutions-pvt-ltd-kolkata-0-to-3-years-121026923611"
+    },
+    {
+     "title": "Walkin Radio Annotation",
+     "company": "Data Core Systems",
+     "location": "Hybrid - Kolkata(Sector 2 Salt Lake)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.25-2.25 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-walkin-radio-annotation-data-core-systems-kolkata-0-to-3-years-231026032776"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/data-entry-operator-jobs-in-kolkata?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "7 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session). Remote-only cards and one card whose employer was a person's name were left out."
+}

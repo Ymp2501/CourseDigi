@@ -1,0 +1,125 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:34:43Z",
+ "city": "chennai",
+ "role_hint": "chat_email_support",
+ "query": null,
+ "page_url": "https://www.naukri.com/chat-process-jobs-in-chennai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/chat-process-jobs-in-chennai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Hiring For Non-Voice (Customer Service Executive)",
+     "company": "Sutherland",
+     "location": "Chennai",
+     "experience_text": "0 Yrs",
+     "salary_text": "",
+     "posted_text": "",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-non-voice-customer-service-executive-sutherland-chennai-0-to-0-years-070926031143"
+    },
+    {
+     "title": "Hiring For MNC/Non Voice International BPO Email & Chat Process",
+     "company": "Precise Talent Hunt",
+     "location": "Chennai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.25-4.75 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-for-mnc-non-voice-international-bpo-email-chat-process-precise-talent-hunt-chennai-0-to-5-years-081026930488"
+    },
+    {
+     "title": "BPO (Chat Process) /Non-Voice/ Blended Process|| Indian MNC",
+     "company": "Creative Hands HR",
+     "location": "Chennai, Hyderabad, Bengaluru",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3-4 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-bpo-chat-process-non-voice-blended-process-indian-mnc-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-121026002018"
+    },
+    {
+     "title": "International Non Voice & E Mail Chat Process, sal upto 35k take Home",
+     "company": "Creative Hands HR",
+     "location": "Chennai, Hyderabad",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "2-4.5 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-international-non-voice-e-mail-chat-process-sal-upto-35k-take-home-creative-hands-hr-hyderabad-chennai-0-to-5-years-171026009259"
+    },
+    {
+     "title": "Non voice process | Email Chat Process | Fresher ( Chennai)",
+     "company": "Takecare Manpower Services",
+     "location": "Chennai(Karapakkam +1)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.25-2.25 Lacs PA",
+     "posted_text": "1 week ago",
+     "job_url": "https://www.naukri.com/job-listings-non-voice-process-email-chat-process-fresher-chennai-takecare-manpower-services-chennai-0-to-1-years-251026003403"
+    },
+    {
+     "title": "Email Chat process | Non Voice | Fresher ( Chennai)",
+     "company": "Altruist Technologies",
+     "location": "Chennai(Karapakkam +1)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.25-2.25 Lacs PA",
+     "posted_text": "5 days ago",
+     "job_url": "https://www.naukri.com/job-listings-email-chat-process-non-voice-fresher-chennai-takecare-manpower-services-chennai-0-to-1-years-211026021897"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/chat-process-jobs-in-chennai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "6 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}

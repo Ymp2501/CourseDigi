@@ -1,0 +1,188 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "firecrawl_scrape",
+ "fetched_at": "2026-10-26T14:34:43Z",
+ "city": "chennai",
+ "role_hint": "retail_sales_associate",
+ "query": null,
+ "page_url": "https://www.naukri.com/retail-sales-jobs-in-chennai?experience=0&jobAge=30",
+ "request": {
+  "url": "https://www.naukri.com/retail-sales-jobs-in-chennai?experience=0&jobAge=30",
+  "formats": [
+   "json"
+  ],
+  "jsonOptions": {
+   "prompt": "This is a job listing / search-results page. Extract ONLY the job postings that are visibly listed on the page. Leave any field empty rather than guessing; do not invent postings. Do not include recruiter personal names, phone numbers or emails.",
+   "schema": {
+    "type": "object",
+    "properties": {
+     "postings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "company": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "experience_text": {
+         "type": "string"
+        },
+        "salary_text": {
+         "type": "string"
+        },
+        "posted_text": {
+         "type": "string"
+        },
+        "job_url": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "onlyMainContent": true,
+  "waitFor": 3000,
+  "redactPII": false,
+  "location": {
+   "country": "IN"
+  },
+  "proxy": "basic"
+ },
+ "response": {
+  "json": {
+   "postings": [
+    {
+     "title": "Branch Receivable Officer",
+     "company": "Equitas Small Finance Bank",
+     "location": "Chennai(Velachery +1)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "1-2 Lacs PA",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-branch-receivable-officer-equitas-small-finance-bank-chennai-0-to-4-years-160426022143"
+    },
+    {
+     "title": "Relationship Officer",
+     "company": "IIFL Home Finance",
+     "location": "Chennai",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-officer-iifl-home-finance-chennai-0-to-3-years-221026500095"
+    },
+    {
+     "title": "Retail Sales Associate & Supervisor",
+     "company": "Puma",
+     "location": "Chennai(Selaiyur +1)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "2.5-5.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-supervisor-puma-chennai-0-to-3-years-150526019562"
+    },
+    {
+     "title": "Urgent Hiring For Retail Sales Executive - Chennai",
+     "company": "Ample Technologies",
+     "location": "Chennai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "3.5-5.5 Lacs PA",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-retail-sales-executive-chennai-ample-technologies-chennai-0-to-5-years-120826038953"
+    },
+    {
+     "title": "Relationship Associate",
+     "company": "Axis Max Life Insurance",
+     "location": "Chennai, Madurai, Tiruppur, Salem, Tiruchirappalli, Coimbatore",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-relationship-associate-axis-max-life-insurance-limited-madurai-tiruppur-salem-chennai-tiruchirappalli-coimbatore-0-to-2-years-221026505540"
+    },
+    {
+     "title": "Hiring Sales Executive!!!- Retail Industry",
+     "company": "Lenskart",
+     "location": "Chennai",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "50,000-2.5 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-hiring-sales-executive-retail-industry-lenskart-chennai-0-to-3-years-091026930598"
+    },
+    {
+     "title": "Retail Sales Associate",
+     "company": "Vaanvee Group",
+     "location": "Chennai(Alwarpet), Coimbatore",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "1.75-3 Lacs PA",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-vaanvee-group-chennai-coimbatore-0-to-1-years-091026017839"
+    },
+    {
+     "title": "Retail Sales Officer",
+     "company": "Yashaswi Group",
+     "location": "Chennai(Tambaram +5)",
+     "experience_text": "0-1 Yrs",
+     "salary_text": "",
+     "posted_text": "4 days ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-officer-yashaswi-group-chennai-0-to-1-years-061026025717"
+    },
+    {
+     "title": "Retail Sales Associate",
+     "company": "Lenskart Solutions Private Limited",
+     "location": "Chennai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "2 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-lenskart-solutions-private-limited-chennai-0-to-5-years-091026934029"
+    },
+    {
+     "title": "Retail Sales Executive",
+     "company": "Mizaj",
+     "location": "Chennai(Anna Nagar)",
+     "experience_text": "0-4 Yrs",
+     "salary_text": "2.5-3 Lacs PA",
+     "posted_text": "2 days ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-mizaj-chennai-0-to-4-years-151026024213"
+    },
+    {
+     "title": "Luxury Jewellery Showroom- Retails sales & Manager",
+     "company": "Leading Client",
+     "location": "Chennai",
+     "experience_text": "0-5 Yrs",
+     "salary_text": "",
+     "posted_text": "3 weeks ago",
+     "job_url": "https://www.naukri.com/job-listings-luxury-jewellery-showroom-retails-sales-manager-daydream-private-limited-chennai-0-to-5-years-300926929419"
+    },
+    {
+     "title": "Field Sales Officer",
+     "company": "Abacus Staffing & Services",
+     "location": "Chennai",
+     "experience_text": "0-2 Yrs",
+     "salary_text": "50,000-2.75 Lacs PA",
+     "posted_text": "6 days ago",
+     "job_url": "https://www.naukri.com/job-listings-field-sales-officer-abacus-service-chennai-0-to-2-years-201026007811"
+    },
+    {
+     "title": "Retail Sales Associate",
+     "company": "Back To Roots Sustainables Llp",
+     "location": "Chennai(RA Puram)",
+     "experience_text": "0-3 Yrs",
+     "salary_text": "1.5-2.5 Lacs PA",
+     "posted_text": "3 days ago",
+     "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-back-to-roots-sustainables-llp-chennai-0-to-3-years-231026023337"
+    }
+   ]
+  },
+  "metadata": {
+   "sourceURL": "https://www.naukri.com/retail-sales-jobs-in-chennai?experience=0&jobAge=30",
+   "statusCode": 200,
+   "creditsUsed": 5
+  }
+ },
+ "checks": "13 postings copied from the Firecrawl connector response (2026-10-26 collection, Claude Code session)."
+}
