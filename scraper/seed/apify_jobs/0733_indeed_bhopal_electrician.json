@@ -1,0 +1,46 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "dcFjbZOrG95f2JYdE",
+ "fetched_at": "2026-10-27T03:17:24Z",
+ "city": "bhopal",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Bhopal",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "fc5b3f2454074f00",
+   "title": "Solar PV Electrician",
+   "company": "Vindhya Solar",
+   "location": "Bhopal",
+   "salary_text": "₹8,600 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time, Internship",
+   "posted_at": "2026-10-20T07:03:03.497Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fc5b3f2454074f00"
+  },
+  {
+   "source_job_id": "1eeae4613d06ef92",
+   "title": "Electrician",
+   "location": "Bhopal",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-19T08:30:45.861Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1eeae4613d06ef92"
+  }
+ ]
+}

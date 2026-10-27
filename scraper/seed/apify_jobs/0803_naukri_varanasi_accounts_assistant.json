@@ -1,0 +1,36 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "k1z7AOAEi6gA4MQuT",
+ "fetched_at": "2026-10-27T03:15:40.000Z",
+ "city": "varanasi",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Varanasi",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "011026915919",
+   "title": "Accountant",
+   "company": "Abhi Resource Management",
+   "location": "Varanasi",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T12:19:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-abhi-resource-management-varanasi-0-to-7-years-011026915919"
+  }
+ ]
+}

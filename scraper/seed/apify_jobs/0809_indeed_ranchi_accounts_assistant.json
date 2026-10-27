@@ -1,0 +1,35 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "xY5RkmzeorjeH8Tdm",
+ "fetched_at": "2026-10-27T03:18:55Z",
+ "city": "ranchi",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Ranchi",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0011,
+ "items": [
+  {
+   "source_job_id": "4096abeb488e24d5",
+   "title": "Accounts Assistant",
+   "company": "raghav choco exports",
+   "location": "Ranchi",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T11:26:59.758Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4096abeb488e24d5"
+  }
+ ]
+}

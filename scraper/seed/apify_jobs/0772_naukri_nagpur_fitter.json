@@ -1,0 +1,37 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "4jZEyMBJuO9GcQa92",
+ "fetched_at": "2026-10-27T03:14:31Z",
+ "city": "nagpur",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Nagpur",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "280926503049",
+   "title": "ITI Welder, Turner & Fitter",
+   "company": "Kapilansh Dhatu Udyog",
+   "location": "Nagpur",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:33:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-welder-turner-fitter-kapilansh-dhatu-udyog-pvt-ltd-nagpur-0-to-2-years-280926503049"
+  }
+ ]
+}

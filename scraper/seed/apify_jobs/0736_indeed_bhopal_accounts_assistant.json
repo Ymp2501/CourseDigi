@@ -1,0 +1,74 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "jDe4DNfWsqmnXCYl2",
+ "fetched_at": "2026-10-27T03:18:08Z",
+ "city": "bhopal",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Bhopal",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0015,
+ "items": [
+  {
+   "source_job_id": "5e2e24fcce3b77f8",
+   "title": "Accounts Assistant",
+   "company": "GLOBAL IMPEX PRIVATE LIMITED",
+   "location": "Bhopal",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-13T12:35:43.676Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5e2e24fcce3b77f8"
+  },
+  {
+   "source_job_id": "c1815442a82bbec7",
+   "title": "Cashier cum Accountant",
+   "company": "FamilyMobility Private Limited",
+   "location": "Bhopal",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T09:06:49.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c1815442a82bbec7"
+  },
+  {
+   "source_job_id": "d48221f0cd4a9883",
+   "title": "Cashier",
+   "company": "Dodovy Pvt.Ltd",
+   "location": "Bhopal",
+   "salary_text": "₹10,200 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T10:09:03.754Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d48221f0cd4a9883"
+  },
+  {
+   "source_job_id": "262d5cc83a0e2abc",
+   "title": "Cafe Cashier",
+   "company": "Newrise Technosys Pvt Ltd",
+   "location": "Bhopal",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T10:00:10.425Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=262d5cc83a0e2abc"
+  },
+  {
+   "source_job_id": "b4011683a04a97a0",
+   "title": "Cashier",
+   "company": "Green Surfer Pvt Ltd",
+   "location": "Bhopal",
+   "salary_text": "₹8,300 - ₹11,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T05:46:13.656Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b4011683a04a97a0"
+  }
+ ]
+}

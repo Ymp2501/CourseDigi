@@ -1,0 +1,64 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "C6MevLnk8A8YJufUf",
+ "fetched_at": "2026-10-27T03:18:45Z",
+ "city": "ranchi",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Ranchi",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "0c3605333fff0e45",
+   "title": "Telecaller- Real Estate(Resedential/Commerical)",
+   "company": "Eylex Cinemas",
+   "location": "Ranchi",
+   "salary_text": "₹15,000 - ₹17,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T05:49:49.556Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0c3605333fff0e45"
+  },
+  {
+   "source_job_id": "82c4cf96daa61470",
+   "title": "receptionist telecaller",
+   "company": "kalam academy",
+   "location": "Ranchi",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T08:44:38.949Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=82c4cf96daa61470"
+  },
+  {
+   "source_job_id": "d5758d48254610d3",
+   "title": "Telecaller Intern (Student Counselling & Support)",
+   "location": "Ranchi",
+   "salary_text": "₹8,000 - ₹12,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T16:39:08.174Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d5758d48254610d3"
+  },
+  {
+   "source_job_id": "ae7093372736f837",
+   "title": "Telecaller fresher",
+   "company": "kalam academy",
+   "location": "Ranchi",
+   "salary_text": "₹11,000 - ₹18,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-13T08:50:41.072Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ae7093372736f837"
+  }
+ ]
+}

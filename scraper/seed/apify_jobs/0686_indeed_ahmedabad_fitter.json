@@ -1,0 +1,257 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "uyfin0Z32ubOaooKG",
+ "fetched_at": "2026-10-27T03:13:59Z",
+ "city": "ahmedabad",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Ahmedabad",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 24,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0034,
+ "items": [
+  {
+   "source_job_id": "31e06d313617daa3",
+   "title": "iti fitter",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹18,200 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T11:38:53.098Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=31e06d313617daa3"
+  },
+  {
+   "source_job_id": "098b54dae8102254",
+   "title": "Mechanical Assembly Fitter",
+   "company": "Believe Skills Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "₹9,900 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-25T10:54:39.736Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=098b54dae8102254"
+  },
+  {
+   "source_job_id": "01139a1494c0abc3",
+   "title": "ITI - draftsman, fitter, Electrician, DME - Drafsman, Manchenical",
+   "company": "De Evaluation",
+   "location": "Ahmedabad",
+   "salary_text": "₹16,000 - ₹58,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T11:53:40.557Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=01139a1494c0abc3"
+  },
+  {
+   "source_job_id": "67e26b31fb307320",
+   "title": "CNC Operator",
+   "company": "NKP Pharma Pvt Ltd Changodar",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T10:30:16.048Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=67e26b31fb307320"
+  },
+  {
+   "source_job_id": "4bf8651a51650538",
+   "title": "Fitter",
+   "company": "Visiontech Services",
+   "location": "Ahmedabad",
+   "salary_text": "₹23,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T06:57:03.332Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4bf8651a51650538"
+  },
+  {
+   "source_job_id": "acecebac29a8bcda",
+   "title": "Plumber",
+   "company": "Swarrnim Startup And Innovation University",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-13T05:25:27.058Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=acecebac29a8bcda"
+  },
+  {
+   "source_job_id": "e2091cb331ba0460",
+   "title": "ITI (Fitter/Electrician)",
+   "company": "De Evaluation",
+   "location": "Ahmedabad",
+   "salary_text": "₹16,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T01:30:25.268Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e2091cb331ba0460"
+  },
+  {
+   "source_job_id": "54314d45e7913c77",
+   "title": "Iti fitter",
+   "company": "jay formulations ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹9,200 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-23T11:43:20.168Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=54314d45e7913c77"
+  },
+  {
+   "source_job_id": "b8f9e48541632a05",
+   "title": "Fitter",
+   "company": "RUBY BUS PVT LIMITED",
+   "location": "Ahmedabad",
+   "salary_text": "₹13,000 - ₹16,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T06:07:26.879Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b8f9e48541632a05"
+  },
+  {
+   "source_job_id": "77745c2dcfb14c6b",
+   "title": "Fitter/Fabricator",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T12:14:55.638Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=77745c2dcfb14c6b"
+  },
+  {
+   "source_job_id": "c727ea5cd7c8b57b",
+   "title": "Fitter",
+   "company": "jay formulations ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹9,200 - ₹14,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-17T08:46:22.212Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c727ea5cd7c8b57b"
+  },
+  {
+   "source_job_id": "851f78ec7a4317ec",
+   "title": "Electrician/Fitter_OSD-Process Equipment",
+   "company": "ZYDUS LIFESCIENCES LTD",
+   "location": "Ahmedabad",
+   "posted_at": "2026-10-22T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=851f78ec7a4317ec"
+  },
+  {
+   "source_job_id": "c40928e218214c7a",
+   "title": "State Apprentice ITI – Mechanical Draughtsman, Fitter, Electrician",
+   "company": "De Evaluation",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹16,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T09:19:56.410Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c40928e218214c7a"
+  },
+  {
+   "source_job_id": "3e97f80a656fe94f",
+   "title": "Fitter",
+   "company": "DEEPKIRAN FOODS PVT. LTD.",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T13:50:09.052Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3e97f80a656fe94f"
+  },
+  {
+   "source_job_id": "ffcff9d8c946685c",
+   "title": "M/W Fitter",
+   "company": "Prabha Continuous Utility Services",
+   "location": "Ahmedabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T11:46:11.414Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ffcff9d8c946685c"
+  },
+  {
+   "source_job_id": "f7e14e0fc945d5df",
+   "title": "Acquired Employees-Manufacturing- Fitter",
+   "location": "Ahmedabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f7e14e0fc945d5df"
+  },
+  {
+   "source_job_id": "63912da626913020",
+   "title": "VMC/CNC operators",
+   "company": "A. M. Designs",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-17T04:20:29.038Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=63912da626913020"
+  },
+  {
+   "source_job_id": "788dc591d8eca4cc",
+   "title": "ITI Fitter",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,298 - ₹24,598 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T10:05:41.860Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=788dc591d8eca4cc"
+  },
+  {
+   "source_job_id": "d38a3cdbead9ff77",
+   "title": "Service Fitter",
+   "company": "RPFM Technology",
+   "location": "Ahmedabad",
+   "salary_text": "₹9,200 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-19T05:59:17.892Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d38a3cdbead9ff77"
+  },
+  {
+   "source_job_id": "e30cf9d966231d98",
+   "title": "Fitter/Welder",
+   "company": "Prosteel Engineering",
+   "location": "Ahmedabad",
+   "salary_text": "₹9,800 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T07:41:10.462Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e30cf9d966231d98"
+  },
+  {
+   "source_job_id": "8468f518b73329c9",
+   "title": "Fitter",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T07:20:33.711Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8468f518b73329c9"
+  },
+  {
+   "source_job_id": "d642e155c0cb2b8c",
+   "title": "Assembly Fitter - Vatva | Dhamatvan",
+   "company": "shree umiya F-tech machines",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time, Contractual / Temporary",
+   "posted_at": "2026-10-22T05:20:07.720Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d642e155c0cb2b8c"
+  },
+  {
+   "source_job_id": "6b73363e12758931",
+   "title": "Assembly Fitter",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-24T11:19:27.766Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6b73363e12758931"
+  },
+  {
+   "source_job_id": "9ce2400272484c86",
+   "title": "Maintenance Fitter – Water Treatment & Utilities",
+   "company": "De Evaluation",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹21,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-17T10:47:33.066Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9ce2400272484c86"
+  }
+ ]
+}

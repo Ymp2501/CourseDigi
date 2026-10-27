@@ -1,0 +1,330 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "RvDGAfuGqwlQheum9",
+ "fetched_at": "2026-10-27T03:19:50Z",
+ "city": "ahmedabad",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Ahmedabad",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 30,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.013,
+ "items": [
+  {
+   "source_job_id": "261026007204",
+   "title": "Medical Representative",
+   "company": "Upnotch Consulting",
+   "location": "Ahmedabad",
+   "salary_text": "3-3.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T12:29:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-medical-representative-upnotch-consulting-ahmedabad-bengaluru-0-to-3-years-261026007204"
+  },
+  {
+   "source_job_id": "251026003640",
+   "title": "Walk-in || Accountant",
+   "company": "Topmostpharma",
+   "location": "Ahmedabad",
+   "salary_text": "1.25-3 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-25T10:40:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-topmostpharma-ahmedabad-0-to-4-years-251026003640"
+  },
+  {
+   "source_job_id": "031026005675",
+   "title": "Walk-in || Pharmacist",
+   "company": "Sterling Addlife",
+   "location": "Ahmedabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-25T00:30:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-sterling-addlife-ahmedabad-0-to-5-years-031026005675"
+  },
+  {
+   "source_job_id": "231026930691",
+   "title": "Junior Accountant",
+   "company": "United Hr Solutions",
+   "location": "Ahmedabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T18:04:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-accountant-united-hr-solutions-pvt-ltd-ahmedabad-0-to-3-years-231026930691"
+  },
+  {
+   "source_job_id": "221026033460",
+   "title": "Account Assistant",
+   "company": "Patel & Shah",
+   "location": "Ahmedabad",
+   "salary_text": "1.25-1.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T18:45:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-assistant-patel-shah-ahmedabad-0-to-1-years-221026033460"
+  },
+  {
+   "source_job_id": "221026012172",
+   "title": "Retail Pharmacist",
+   "company": "Medkart Pharmacy",
+   "location": "Ahmedabad",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T11:07:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-retail-pharmacist-medkart-pharmacy-ahmedabad-vadodara-0-to-4-years-221026012172"
+  },
+  {
+   "source_job_id": "030626029284",
+   "title": "Walk-in || Pharmacist",
+   "company": "A Maniar Healthcare",
+   "location": "Ahmedabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T12:25:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-a-maniar-healthcare-ahmedabad-0-to-1-years-030626029284"
+  },
+  {
+   "source_job_id": "201026009255",
+   "title": "Account Executive",
+   "company": "Spartan Technologies",
+   "location": "Ahmedabad",
+   "salary_text": "4-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-20T14:54:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-spartan-technologies-kochi-vijayawada-hyderabad-mysuru-ahmedabad-chennai-coimbatore-bengaluru-mumbai-all-areas-0-to-5-years-201026009255"
+  },
+  {
+   "source_job_id": "231123911695",
+   "title": "Hospital Pharmacist",
+   "company": "Prashanti Medical Services And Research Foundation",
+   "location": "Ahmedabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T10:26:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hospital-pharmacist-prashanti-medical-services-and-research-foundation-ahmedabad-0-to-3-years-231123911695"
+  },
+  {
+   "source_job_id": "161026017000",
+   "title": "RBB-Personal Banker Classic",
+   "company": "Hdfc Bank",
+   "location": "Ahmedabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T14:02:38+05:30",
+   "job_url": "https://www.naukri.com/job-listings-rbb-personal-banker-classic-hdfc-bank-limited-ahmedabad-0-to-1-years-161026017000"
+  },
+  {
+   "source_job_id": "161026012154",
+   "title": "Account Executive",
+   "company": "Globalhub Solutions Ahmedabad",
+   "location": "Ahmedabad",
+   "salary_text": "1-1.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T11:50:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-globalhub-solutions-ahmedabad-ahmedabad-0-to-3-years-161026012154"
+  },
+  {
+   "source_job_id": "141026023162",
+   "title": "Fashion Consultant",
+   "company": "MARKS & SPENCER (M&S)",
+   "location": "Ahmedabad",
+   "salary_text": "2-2.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T13:16:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fashion-consultant-marks-spencer-m-s-pune-ahmedabad-mumbai-all-areas-0-to-3-years-141026023162"
+  },
+  {
+   "source_job_id": "150926029251",
+   "title": "Junior Accountant",
+   "company": "Envirocleanse Solutions Llp",
+   "location": "Ahmedabad",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T10:58:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-accountant-envirocleanse-solutions-llp-ahmedabad-0-to-1-years-150926029251"
+  },
+  {
+   "source_job_id": "131026015883",
+   "title": "UK Accounts Executive",
+   "company": "Arna Services",
+   "location": "Ahmedabad",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T12:10:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-uk-accounts-executive-arna-services-ahmedabad-0-to-4-years-131026015883"
+  },
+  {
+   "source_job_id": "121026016246",
+   "title": "Accounts Assistant",
+   "company": "Belfrost International",
+   "location": "Ahmedabad",
+   "salary_text": "1.5-2.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-12T16:33:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-assistant-belfrost-international-ahmedabad-0-to-2-years-121026016246"
+  },
+  {
+   "source_job_id": "091026927817",
+   "title": "Homeopathic Consultant - Pan India",
+   "company": "Dr Batras",
+   "location": "Ahmedabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T16:58:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-homeopathic-consultant-pan-india-dr-batras-positive-health-clinic-private-limited-ahmedabad-chennai-bengaluru-0-to-5-years-091026927817"
+  },
+  {
+   "source_job_id": "071026934899",
+   "title": "Account Executive - MNC Company @Ahmedabad",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "2-3.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:42:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-mnc-company-ahmedabad-arise-solutions-ahmedabad-0-to-2-years-071026934899"
+  },
+  {
+   "source_job_id": "071026931284",
+   "title": "Job For accountant freshers Can apply",
+   "company": "Precise Talent Hunt",
+   "location": "Ahmedabad",
+   "salary_text": "2-2.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:23:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-for-accountant-freshers-can-apply-precise-talent-hunt-ahmedabad-0-to-2-years-071026931284"
+  },
+  {
+   "source_job_id": "071026930997",
+   "title": "Account Executive(Night Shift)-Ahmedabad-24k",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "2.25-2.75 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:20:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-night-shift-ahmedabad-24k-arise-solutions-ahmedabad-0-to-4-years-071026930997"
+  },
+  {
+   "source_job_id": "260326028928",
+   "title": "Accountant",
+   "company": "Veeda CR",
+   "location": "Ahmedabad",
+   "salary_text": "3-3.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T15:29:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-veeda-cr-ahmedabad-0-to-1-years-260326028928"
+  },
+  {
+   "source_job_id": "051026001723",
+   "title": "Accounts Officer - Fresher | Bopal, Ahmedabad",
+   "company": "DMart",
+   "location": "Ahmedabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T09:38:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-officer-fresher-bopal-ahmedabad-dmart-ahmedabad-0-to-2-years-051026001723"
+  },
+  {
+   "source_job_id": "300926009055",
+   "title": "Accountant",
+   "company": "MS Hargovandas Bechardas Patel",
+   "location": "Ahmedabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T12:07:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-ms-hargovandas-bechardas-patel-ahmedabad-0-to-2-years-300926009055"
+  },
+  {
+   "source_job_id": "300926003754",
+   "title": "Uk Accountant",
+   "company": "Ethos HR",
+   "location": "Ahmedabad",
+   "salary_text": "3-3.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T10:50:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-uk-accountant-ethos-hr-ahmedabad-0-to-1-years-300926003754"
+  },
+  {
+   "source_job_id": "171225028440",
+   "title": "Walk-in || Accountants - CA Finalist/Inter CA/CA dropout/ CA/CMA/M.com",
+   "company": "Optimisers Kpo",
+   "location": "Ahmedabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T09:35:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountants-ca-finalist-inter-ca-ca-dropout-ca-cma-m-com-optimisers-kpo-ahmedabad-0-to-3-years-171225028440"
+  },
+  {
+   "source_job_id": "261026504202",
+   "title": "Pharmacist",
+   "company": "Planet Health",
+   "location": "Ahmedabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T17:40:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-planet-health-ahmedabad-0-to-3-years-261026504202"
+  },
+  {
+   "source_job_id": "231026504704",
+   "title": "MR ? Medical Representative",
+   "company": "Panchgavyam",
+   "location": "Ahmedabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T17:46:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mr-medical-representative-anjney-panchgavyam-india-ahmedabad-0-to-2-years-231026504704"
+  },
+  {
+   "source_job_id": "191026501092",
+   "title": "Sales Executive",
+   "company": "Trust Systems and Software (TSSIPL)",
+   "location": "Ahmedabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T15:19:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-trust-systems-amp-amp-amp-software-i-pvt-ltd-ahmedabad-0-to-5-years-191026501092"
+  },
+  {
+   "source_job_id": "061026500959",
+   "title": "Account Executive",
+   "company": "Enercomp",
+   "location": "Ahmedabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T15:29:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-enercomp-solutions-private-limited-ahmedabad-0-to-3-years-061026500959"
+  },
+  {
+   "source_job_id": "051026501772",
+   "title": "Jr. Accountant - UK F & A",
+   "company": "Confiance Bizsol",
+   "location": "Ahmedabad",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T17:45:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-jr-accountant-uk-f-a-confiance-bizsol-private-limited-ahmedabad-0-to-4-years-051026501772"
+  }
+ ]
+}

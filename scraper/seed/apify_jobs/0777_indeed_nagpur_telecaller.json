@@ -1,0 +1,95 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "B9VnLIhkUcGi3Dw8C",
+ "fetched_at": "2026-10-27T03:17:13Z",
+ "city": "nagpur",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Nagpur",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0017,
+ "items": [
+  {
+   "source_job_id": "9a518e42b9b30f0e",
+   "title": "Field Sales Executive",
+   "company": "Trailblazer Incorporation",
+   "location": "Nagpur",
+   "salary_text": "₹18,000 - ₹27,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T10:44:04.410Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9a518e42b9b30f0e"
+  },
+  {
+   "source_job_id": "9d40384a10b4a5ef",
+   "title": "Field Sales Executive",
+   "company": "Krome Dispense Pvt ltd.",
+   "location": "Nagpur",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-20T06:06:13.486Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9d40384a10b4a5ef"
+  },
+  {
+   "source_job_id": "e49b871f030b9379",
+   "title": "Field Sales Executive",
+   "company": "Schwifty Foods And Beverages",
+   "location": "Nagpur",
+   "salary_text": "₹22,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-18T17:52:52.400Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e49b871f030b9379"
+  },
+  {
+   "source_job_id": "d98fa3a5ddb49180",
+   "title": "Field Sales Executive",
+   "company": "Elite Infra Associates",
+   "location": "Nagpur",
+   "salary_text": "₹18,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T08:48:34.236Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d98fa3a5ddb49180"
+  },
+  {
+   "source_job_id": "3350846a62f57077",
+   "title": "Telecaller /Telecalling Executive",
+   "company": "Yours's college EdTech Solutions",
+   "location": "Nagpur",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T07:00:40.347Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3350846a62f57077"
+  },
+  {
+   "source_job_id": "f62e9c965fcb136c",
+   "title": "Telecaller & Lead Generation Executive (Fresher)",
+   "company": "Capital Prime",
+   "location": "Nagpur",
+   "salary_text": "₹7,000 - ₹12,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time, Internship",
+   "posted_at": "2026-10-13T13:17:50.713Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f62e9c965fcb136c"
+  },
+  {
+   "source_job_id": "f8369aac04ec0e61",
+   "title": "Telecaller",
+   "company": "Walkke Happy Home",
+   "location": "Nagpur",
+   "salary_text": "₹8,600 - ₹32,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-14T05:30:54.859Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f8369aac04ec0e61"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "9B8A1pPnToySLiRef",
+ "fetched_at": "2026-10-27T03:20:13Z",
+ "city": "ranchi",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Ranchi",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0018,
+ "items": [
+  {
+   "source_job_id": "290926915614",
+   "title": "CNC Operator",
+   "company": "Shree Hr Consultancy Services",
+   "location": "Ranchi",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T10:56:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-operator-shree-hr-consultancy-services-ranchi-ranchi-0-to-1-years-290926915614"
+  },
+  {
+   "source_job_id": "290926915394",
+   "title": "CNC Operator",
+   "company": "Shree Hr Consultancy Services",
+   "location": "Ranchi",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T10:51:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-operator-shree-hr-consultancy-services-ranchi-ranchi-0-to-1-years-290926915394"
+  }
+ ]
+}

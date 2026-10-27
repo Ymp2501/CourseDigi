@@ -1,0 +1,44 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "XefiaKnwlbVrSCXWo",
+ "fetched_at": "2026-10-27T03:18:09.000Z",
+ "city": "guwahati",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Guwahati",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "a4a5c4bf8087b36a",
+   "title": "Cashier/Customer Service",
+   "company": "Hotel shreemoyee Inn",
+   "location": "Guwahati",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T14:19:24.256Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a4a5c4bf8087b36a"
+  },
+  {
+   "source_job_id": "2df9588f1582595a",
+   "title": "Manager/Cashier",
+   "location": "ML (outside the city)",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T11:48:25.939Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2df9588f1582595a"
+  }
+ ]
+}

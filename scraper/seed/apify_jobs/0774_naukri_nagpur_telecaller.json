@@ -1,0 +1,230 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "vqiJen6i0Pthiox5g",
+ "fetched_at": "2026-10-27T03:15:43Z",
+ "city": "nagpur",
+ "source": "naukri",
+ "query": "telecaller, field sales executive",
+ "location": "Nagpur",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 20,
+  "sort": "f"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.009,
+ "items": [
+  {
+   "source_job_id": "261026001785",
+   "title": "Hiring For customer support executive (Salary UPTO 38K )-Ahmedabad",
+   "company": "Jobdunia Services",
+   "location": "Nagpur",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T09:37:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-customer-support-executive-salary-upto-38k-ahmedabad-jobdunia-services-udaipur-indore-nagpur-0-to-5-years-261026001785"
+  },
+  {
+   "source_job_id": "251026005165",
+   "title": "Back Office Operations Executive | Work From Home | Freshers Welcome",
+   "company": "Gens Hiree",
+   "location": "Nagpur",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-25T20:22:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-operations-executive-work-from-home-freshers-welcome-gens-hiree-nagpur-0-to-4-years-251026005165"
+  },
+  {
+   "source_job_id": "251026004076",
+   "title": "Sales Executive",
+   "company": "Emaarat Creaters",
+   "location": "Nagpur",
+   "salary_text": "2.25-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-25T12:56:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-emaarat-creaters-nagpur-0-to-2-years-251026004076"
+  },
+  {
+   "source_job_id": "241026006639",
+   "title": "Field Executive & Telecaller (Dept Recovery & Loan Collection)",
+   "company": "Veerkesari Credsec Solutions",
+   "location": "Nagpur",
+   "salary_text": "1.75-3 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T14:10:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-executive-telecaller-dept-recovery-loan-collection-veerkesari-credsec-solutions-nagpur-0-to-4-years-241026006639"
+  },
+  {
+   "source_job_id": "231026032122",
+   "title": "Field Sales Executive",
+   "company": "IndiaMART",
+   "location": "Nagpur",
+   "salary_text": "4-5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T18:54:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-indiamart-nagpur-nashik-pune-0-to-3-years-231026032122"
+  },
+  {
+   "source_job_id": "221026025902",
+   "title": "Telecaller Agent",
+   "company": "Ideal Insurance Brokers",
+   "location": "Nagpur",
+   "salary_text": "80,000-1.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T16:45:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecaller-agent-ideal-insurance-brokers-nagpur-0-to-1-years-221026025902"
+  },
+  {
+   "source_job_id": "211026024201",
+   "title": "Tele Caller",
+   "company": "Swasthyam Multispeciality Hospital",
+   "location": "Nagpur",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T18:48:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-caller-swasthyam-multispeciality-hospital-nagpur-0-to-3-years-211026024201"
+  },
+  {
+   "source_job_id": "211026016166",
+   "title": "Sales Executive",
+   "company": "M/S Python Analytics",
+   "location": "Nagpur",
+   "salary_text": "96,000-4.8 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T15:58:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-m-s-python-analytics-nagpur-0-to-2-years-211026016166"
+  },
+  {
+   "source_job_id": "201026011988",
+   "title": "Sales Executive",
+   "company": "Taskautofy",
+   "location": "Nagpur",
+   "salary_text": "60,000-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-20T23:45:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-taskautofy-nagpur-0-to-5-years-201026011988"
+  },
+  {
+   "source_job_id": "201026011623",
+   "title": "Urgent Hiring - FIELD SALES - Freshers/ Exp-- PUNE & All Maharashtra",
+   "company": "R Cube Consultants Noida",
+   "location": "Nagpur",
+   "salary_text": "2.5-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-20T21:47:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-field-sales-freshers-exp-pune-all-maharashtra-r-cube-consultants-noida-kolhapur-nagpur-pune-0-to-5-years-201026011623"
+  },
+  {
+   "source_job_id": "191026010586",
+   "title": "Sales Executive*sales officer",
+   "company": "Tata AIG General Insurance Company ",
+   "location": "Nagpur",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T15:35:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-sales-officer-tata-aig-general-insurance-company-nagpur-nashik-pune-0-to-4-years-191026010586"
+  },
+  {
+   "source_job_id": "191026002639",
+   "title": "Customer Care Executive",
+   "company": "Credence Resource Management",
+   "location": "Nagpur",
+   "salary_text": "1.25-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Part Time, Permanent",
+   "posted_at": "2026-10-19T10:49:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-credence-resource-management-nagpur-0-to-1-years-191026002639"
+  },
+  {
+   "source_job_id": "151026033111",
+   "title": "Sales Apprentice - Bancassurance",
+   "company": "SBI General Insurance",
+   "location": "Nagpur",
+   "salary_text": "1.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T19:38:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-apprentice-bancassurance-sbi-general-insurance-nagpur-nashik-amravati-0-to-1-years-151026033111"
+  },
+  {
+   "source_job_id": "151026016036",
+   "title": "Field Sales Executive",
+   "company": "Whiffit",
+   "location": "Nagpur",
+   "salary_text": "1.25-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T12:05:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-whiffit-nagpur-0-to-4-years-151026016036"
+  },
+  {
+   "source_job_id": "131026042265",
+   "title": "Sales Executive",
+   "company": "IndiaMART",
+   "location": "Nagpur",
+   "salary_text": "3.75-5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T17:27:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-indiamart-nagpur-jaipur-vadodara-0-to-3-years-131026042265"
+  },
+  {
+   "source_job_id": "121026028612",
+   "title": "Sales Officer || LAP/HL",
+   "company": "SBFC Finance",
+   "location": "Nagpur",
+   "salary_text": "2-4 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-12T18:23:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-officer-lap-hl-sbfc-finance-nagpur-yavatmal-amravati-0-to-1-years-121026028612"
+  },
+  {
+   "source_job_id": "121026921865",
+   "title": "Sales Manager/MBA Fresher Inters/Trainees",
+   "company": "Gips Consultancy",
+   "location": "Nagpur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-12T17:34:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-manager-mba-fresher-inters-trainees-gips-consultancy-services-nagpur-0-to-1-years-121026921865"
+  },
+  {
+   "source_job_id": "091026934798",
+   "title": "Field Sales Executive",
+   "company": "Lenskart",
+   "location": "Nagpur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T18:49:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-lenskart-solutions-private-limited-nagpur-0-to-5-years-091026934798"
+  },
+  {
+   "source_job_id": "170926022916",
+   "title": "Relationship officer in Sales Nagpur location (Off-Role)",
+   "company": "Axis Bank",
+   "location": "Nagpur",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T00:30:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-relationship-officer-in-sales-nagpur-location-off-role-axis-bank-nagpur-0-to-5-years-170926022916"
+  }
+ ]
+}

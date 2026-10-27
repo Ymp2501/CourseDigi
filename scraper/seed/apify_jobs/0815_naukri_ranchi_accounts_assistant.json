@@ -1,0 +1,46 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "ZfEzZvmgLBB6qGB7c",
+ "fetched_at": "2026-10-27T03:21:32Z",
+ "city": "ranchi",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Ranchi",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0018,
+ "items": [
+  {
+   "source_job_id": "290926926307",
+   "title": "Cashier",
+   "company": "Shree Hr Consultancy Services",
+   "location": "Ranchi",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T14:59:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-shree-hr-consultancy-services-ranchi-ranchi-jharkhand-0-to-1-years-290926926307"
+  },
+  {
+   "source_job_id": "280926500214",
+   "title": "Pharmacist - Hospitals II",
+   "company": "TATA 1 MG",
+   "location": "Ranchi",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T16:01:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-hospitals-ii-1mg-ranchi-0-to-5-years-280926500214"
+  }
+ ]
+}

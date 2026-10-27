@@ -1,0 +1,112 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "mqheA8ch0464ol2kc",
+ "fetched_at": "2026-10-27T03:14:01Z",
+ "city": "nagpur",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Nagpur",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 9,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0019,
+ "items": [
+  {
+   "source_job_id": "3a98c947d1c16354",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "2CQR AUTOMATION PVT LTD",
+   "location": "Nagpur",
+   "employment_type": "Full-time, Contractual / Temporary, Internship",
+   "posted_at": "2026-10-23T11:49:22.017Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=3a98c947d1c16354"
+  },
+  {
+   "source_job_id": "31bd853b4e3ba417",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "Ashmi Road Carrier Pvt ltd",
+   "location": "Nagpur",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T06:15:13.099Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=31bd853b4e3ba417"
+  },
+  {
+   "source_job_id": "5411d399c6b3200d",
+   "title": "Data Entry Operator (DEO)",
+   "company": "Hadge Brothers",
+   "location": "Nagpur",
+   "salary_text": "₹96,000 - ₹108,000 a year",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T06:06:39.327Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5411d399c6b3200d"
+  },
+  {
+   "source_job_id": "fe87c4f784a9a463",
+   "title": "Back Office Executive",
+   "company": "Sath Outsourcing Service pvt. Ltd.",
+   "location": "Nagpur",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T05:09:43.210Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fe87c4f784a9a463"
+  },
+  {
+   "source_job_id": "05139b42034645e8",
+   "title": "Fresher Back office",
+   "company": "Punjab Machine Tools",
+   "location": "Nagpur",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T12:55:09.493Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=05139b42034645e8"
+  },
+  {
+   "source_job_id": "b05193299e361d5a",
+   "title": "Back Office Executive",
+   "company": "Beralia Roadlines Pvt Ltd",
+   "location": "Nagpur",
+   "salary_text": "₹100,000 - ₹120,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T12:05:10.230Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b05193299e361d5a"
+  },
+  {
+   "source_job_id": "fad9a503c7cc4bde",
+   "title": "Back Office Executive",
+   "company": "UniSoft Technologies",
+   "location": "Nagpur",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T06:39:33.266Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fad9a503c7cc4bde"
+  },
+  {
+   "source_job_id": "1fa30a1c0e1081d7",
+   "title": "Back Office Executive",
+   "company": "RCC",
+   "location": "Nagpur",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T06:56:42.454Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1fa30a1c0e1081d7"
+  },
+  {
+   "source_job_id": "c9c2559d05536e4f",
+   "title": "Back Office Executive",
+   "company": "Sath Strategic Services pvt. ltd.",
+   "location": "Nagpur",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T12:46:49.246Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c9c2559d05536e4f"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "hUSPFhjSvcS56vw98",
+ "fetched_at": "2026-10-27T03:16:59Z",
+ "city": "ahmedabad",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Ahmedabad",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 40,
+  "sort": "f"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0038,
+ "items": [
+  {
+   "source_job_id": "261026029565",
+   "title": "Telecom Engineer",
+   "company": "Prose Technologies",
+   "location": "Ahmedabad",
+   "salary_text": "2.5-3.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T19:49:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-telecom-engineer-prose-technologies-mehsana-ahmedabad-surat-0-to-2-years-261026029565"
+  },
+  {
+   "source_job_id": "211026004850",
+   "title": "Solar Cell Associate/ Technician -  Senior Associate / Lead Associate",
+   "company": "Renew",
+   "location": "Ahmedabad",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T10:46:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-cell-associate-technician-senior-associate-lead-associate-renew-ahmedabad-0-to-6-years-211026004850"
+  },
+  {
+   "source_job_id": "280324010531",
+   "title": "Electrician And Technician",
+   "company": "Prashanti Medical Services And Research Foundation",
+   "location": "Ahmedabad",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T10:25:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-and-technician-prashanti-medical-services-and-research-foundation-ahmedabad-0-to-4-years-280324010531"
+  },
+  {
+   "source_job_id": "091026019020",
+   "title": "Iti Electrician",
+   "company": "Japs Project",
+   "location": "Ahmedabad",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T12:29:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-electrician-japs-project-ahmedabad-0-to-2-years-091026019020"
+  },
+  {
+   "source_job_id": "071026021350",
+   "title": "UPS 1phase service Engineer",
+   "company": "Novateur Electrical & Digital Systems",
+   "location": "Ahmedabad",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-07T12:53:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ups-1phase-service-engineer-novateur-electrical-digital-systems-chandigarh-nagpur-ahmedabad-0-to-1-years-071026021350"
+  },
+  {
+   "source_job_id": "061026008681",
+   "title": "Iti Trainee",
+   "company": "Bhakti Management Services",
+   "location": "Ahmedabad",
+   "salary_text": "2-2.75 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T12:16:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-trainee-bhakti-management-services-sanand-ahmedabad-0-to-0-years-061026008681"
+  },
+  {
+   "source_job_id": "300926035769",
+   "title": "Walk-in || Production Jobs in Pune Freshers Hiring at Emitec technologies",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Ahmedabad",
+   "salary_text": "2.25-3.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T20:32:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-jobs-in-pune-freshers-hiring-at-emitec-technologies-talentcorp-solutions-pune-nashik-pune-ahmedabad-0-to-1-years-300926035769"
+  }
+ ]
+}

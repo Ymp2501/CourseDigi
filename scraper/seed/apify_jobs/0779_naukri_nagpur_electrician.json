@@ -1,0 +1,48 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "6UpMPHfMT5TGIbl2c",
+ "fetched_at": "2026-10-27T03:17:44Z",
+ "city": "nagpur",
+ "source": "naukri",
+ "query": "electrician, solar technician, EV technician, telecom technician",
+ "location": "Nagpur",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0018,
+ "items": [
+  {
+   "source_job_id": "220526020311",
+   "title": "Requirement of electrical supervisor in Nagpur",
+   "company": "Secure Meters",
+   "location": "Nagpur",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-12T15:15:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-requirement-of-electrical-supervisor-in-nagpur-secure-meters-nagpur-mumbai-all-areas-0-to-2-years-220526020311"
+  },
+  {
+   "source_job_id": "071026021350",
+   "title": "UPS 1phase service Engineer",
+   "company": "Novateur Electrical & Digital Systems",
+   "location": "Nagpur",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-07T12:53:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-ups-1phase-service-engineer-novateur-electrical-digital-systems-chandigarh-nagpur-ahmedabad-0-to-1-years-071026021350"
+  }
+ ]
+}

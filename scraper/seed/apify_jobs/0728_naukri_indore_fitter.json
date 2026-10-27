@@ -1,0 +1,71 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "J8Z2gNcKbfexSnBd1",
+ "fetched_at": "2026-10-27T03:14:26Z",
+ "city": "indore",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Indore",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0026,
+ "items": [
+  {
+   "source_job_id": "211026020424",
+   "title": "Quality Inspector",
+   "company": "Avinya Miltech",
+   "location": "Indore",
+   "salary_text": "2.75-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T17:18:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-quality-inspector-avinya-miltech-indore-0-to-3-years-211026020424"
+  },
+  {
+   "source_job_id": "211026016527",
+   "title": "Vmc Operator",
+   "company": "Avinya Miltech",
+   "location": "Indore",
+   "salary_text": "2.75-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T16:08:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-vmc-operator-avinya-miltech-indore-0-to-3-years-211026016527"
+  },
+  {
+   "source_job_id": "021026010997",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Indore",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:04:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-bhopal-indore-jabalpur-0-to-3-years-021026010997"
+  },
+  {
+   "source_job_id": "280926001309",
+   "title": "Production Associate / Machine Operator | Finolex Cables Ltd. | Pune |",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Indore",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T09:42:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-associate-machine-operator-finolex-cables-ltd-pune-talentcorp-solutions-pune-rewa-indore-jabalpur-0-to-3-years-280926001309"
+  }
+ ]
+}

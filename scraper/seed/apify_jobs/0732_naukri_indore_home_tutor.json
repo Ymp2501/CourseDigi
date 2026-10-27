@@ -1,0 +1,448 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "qa6Ppt77GeXRfrg74",
+ "fetched_at": "2026-10-27T03:17:14Z",
+ "city": "indore",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Indore",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 41,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0174,
+ "items": [
+  {
+   "source_job_id": "240225001191",
+   "title": "HR Executive : Work From Home : Grads : Females : Freshers : Apply Now",
+   "company": "Outpace Consulting Services",
+   "location": "Indore",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T14:59:04+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-executive-work-from-home-grads-females-freshers-apply-now-outpace-consulting-services-bhopal-gwalior-indore-0-to-3-years-240225001191"
+  },
+  {
+   "source_job_id": "221026025491",
+   "title": "Management Trainee",
+   "company": "Lancesoft",
+   "location": "Indore",
+   "salary_text": "1-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T16:33:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-management-trainee-lancesoft-indore-0-to-3-years-221026025491"
+  },
+  {
+   "source_job_id": "221026018656",
+   "title": "Process Executive",
+   "company": "Arich Infotech",
+   "location": "Indore",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T13:26:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-process-executive-arich-infotech-kolkata-indore-0-to-1-years-221026018656"
+  },
+  {
+   "source_job_id": "211026017573",
+   "title": "Hiring Alert!BBA/BCOM/BTECH/BCA Freshers(Marketing management)",
+   "company": "Atharva Organisation",
+   "location": "Indore",
+   "salary_text": "2.5-6 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T16:31:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-alert-bba-bcom-btech-bca-freshers-marketing-management-atharva-organisation-indore-0-to-2-years-211026017573"
+  },
+  {
+   "source_job_id": "191026006754",
+   "title": "Hr Recruitment Intern",
+   "company": "Bwise Solutions",
+   "location": "Indore",
+   "salary_text": "6,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-recruitment-intern-bwise-solutions-indore-0-to-1-years-191026006754"
+  },
+  {
+   "source_job_id": "181026003467",
+   "title": "Recruiter Intern",
+   "company": "Rozgaarwala",
+   "location": "Indore",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruiter-intern-rozgaarwala-indore-0-to-1-years-181026003467"
+  },
+  {
+   "source_job_id": "161026028244",
+   "title": "Social Media Manager",
+   "company": "Ishkrish Pharma Llp",
+   "location": "Indore",
+   "salary_text": "1-2 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T23:13:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-manager-ishkrish-pharma-llp-indore-0-to-5-years-161026028244"
+  },
+  {
+   "source_job_id": "141026029590",
+   "title": "Marketing Executive",
+   "company": "Samyak Computer Classes",
+   "location": "Indore",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T15:24:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-marketing-executive-samyak-computer-classes-indore-0-to-5-years-141026029590"
+  },
+  {
+   "source_job_id": "141026016838",
+   "title": "HR Recruiter",
+   "company": "Vishal Consultants",
+   "location": "Indore",
+   "salary_text": "1.5-3 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T11:43:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-recruiter-vishal-consultants-indore-0-to-4-years-141026016838"
+  },
+  {
+   "source_job_id": "200125017661",
+   "title": "Recruitment Intern",
+   "company": "Hvantage",
+   "location": "Indore",
+   "salary_text": "8,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-recruitment-intern-hvantage-indore-0-to-1-years-200125017661"
+  },
+  {
+   "source_job_id": "121026017166",
+   "title": "Sign Language Interpreter",
+   "company": "Dr Reddys Foundation (DRF)",
+   "location": "Indore",
+   "salary_text": "2-3.75 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-12T16:57:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sign-language-interpreter-dr-reddys-foundation-drf-indore-surat-0-to-4-years-121026017166"
+  },
+  {
+   "source_job_id": "081026936508",
+   "title": "Search Engine Optimization / Social Media Optimization Professional",
+   "company": "Deeporion Technologies",
+   "location": "Indore",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T17:07:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-search-engine-optimization-social-media-optimization-professional-deeporion-technology-pvt-ltd-indore-0-to-1-years-081026936508"
+  },
+  {
+   "source_job_id": "081026935309",
+   "title": "Consultant - Marketing",
+   "company": "English For India",
+   "location": "Indore",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T16:58:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-consultant-marketing-english-for-india-indore-0-to-2-years-081026935309"
+  },
+  {
+   "source_job_id": "071026943896",
+   "title": "Freshers- Blended Process",
+   "company": "Daydream Recruiters",
+   "location": "Indore",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:35:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-blended-process-daydream-indore-0-to-1-years-071026943896"
+  },
+  {
+   "source_job_id": "071026943628",
+   "title": "Social Media Process - Fresher",
+   "company": "Daydream Recruiters",
+   "location": "Indore",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:33:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-fresher-daydream-indore-0-to-5-years-071026943628"
+  },
+  {
+   "source_job_id": "071026943285",
+   "title": "Freshers Blended Process",
+   "company": "Daydream Recruiters",
+   "location": "Indore",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:31:34+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-blended-process-daydream-indore-0-to-5-years-071026943285"
+  },
+  {
+   "source_job_id": "071026943217",
+   "title": "Social Media Process - Fresher",
+   "company": "Daydream Recruiters",
+   "location": "Indore",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:31:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-fresher-daydream-indore-0-to-1-years-071026943217"
+  },
+  {
+   "source_job_id": "071026941947",
+   "title": "Senior Advisor Customer Service Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Indore",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:23:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-senior-advisor-customer-service-voice-process-daydream-indore-0-to-5-years-071026941947"
+  },
+  {
+   "source_job_id": "071026941411",
+   "title": "Customer Service Blended Advisor",
+   "company": "Daydream Recruiters",
+   "location": "Indore",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:21:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-blended-advisor-daydream-indore-0-to-5-years-071026941411"
+  },
+  {
+   "source_job_id": "071026939678",
+   "title": "Digital Marketing Blended Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Indore",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:12:11+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-blended-process-professional-daydream-indore-0-to-5-years-071026939678"
+  },
+  {
+   "source_job_id": "071026939607",
+   "title": "Customer Support Blended Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Indore",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:11:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-blended-process-professional-daydream-indore-0-to-5-years-071026939607"
+  },
+  {
+   "source_job_id": "071026936420",
+   "title": "Freshers - Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Indore",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:52:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-voice-process-daydream-indore-0-to-1-years-071026936420"
+  },
+  {
+   "source_job_id": "071026932911",
+   "title": "Senior Advisor Digital Marketing Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Indore",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:31:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-senior-advisor-digital-marketing-voice-process-daydream-indore-0-to-5-years-071026932911"
+  },
+  {
+   "source_job_id": "071026030068",
+   "title": "Digital Marketing Intern",
+   "company": "Visko Hr",
+   "location": "Indore",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-intern-visko-hr-indore-0-to-1-years-071026030068"
+  },
+  {
+   "source_job_id": "061026008729",
+   "title": "Business Development Executive _ Lead Generation | Branding",
+   "company": "Navlakha Management Services",
+   "location": "Indore",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T12:17:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-development-executive-lead-generation-branding-navlakha-management-services-indore-0-to-3-years-061026008729"
+  },
+  {
+   "source_job_id": "051026909563",
+   "title": "HR Executive (Female)",
+   "company": "Atharv Consultants",
+   "location": "Indore",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T12:43:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-executive-female-atharv-consultants-indore-0-to-1-years-051026909563"
+  },
+  {
+   "source_job_id": "051026908741",
+   "title": "HR Executive (Fresher)",
+   "company": "Atharv Consultants",
+   "location": "Indore",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T12:38:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-executive-fresher-atharv-consultants-indore-0-to-1-years-051026908741"
+  },
+  {
+   "source_job_id": "031026007378",
+   "title": "Human Resource Intern",
+   "company": "R.M. Phosphates & Chemicals",
+   "location": "Indore",
+   "salary_text": "5,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-human-resource-intern-r-m-phosphates-chemicals-indore-0-to-1-years-031026007378"
+  },
+  {
+   "source_job_id": "021026010997",
+   "title": "Walk-in || Apprentice Trainee / Production Associate - Tata Motors",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Indore",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T14:04:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apprentice-trainee-production-associate-tata-motors-talentcorp-solutions-pune-bhopal-indore-jabalpur-0-to-3-years-021026010997"
+  },
+  {
+   "source_job_id": "300926930018",
+   "title": "Customer Support Chat & Voice Professional",
+   "company": "Daydream Recruiters",
+   "location": "Indore",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:48:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-chat-voice-professional-daydream-indore-0-to-5-years-300926930018"
+  },
+  {
+   "source_job_id": "300926929653",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Indore",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:44:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-indore-0-to-5-years-300926929653"
+  },
+  {
+   "source_job_id": "300926929383",
+   "title": "Social Media Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Indore",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T16:41:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-professional-daydream-indore-0-to-5-years-300926929383"
+  },
+  {
+   "source_job_id": "300926022580",
+   "title": "Social Media Strategist",
+   "company": "Vaishali Floorings",
+   "location": "Indore",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T15:07:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-strategist-vaishali-floorings-indore-0-to-5-years-300926022580"
+  },
+  {
+   "source_job_id": "280926001309",
+   "title": "Production Associate / Machine Operator | Finolex Cables Ltd. | Pune |",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Indore",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T09:42:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-associate-machine-operator-finolex-cables-ltd-pune-talentcorp-solutions-pune-rewa-indore-jabalpur-0-to-3-years-280926001309"
+  },
+  {
+   "source_job_id": "151026504365",
+   "title": "Intern",
+   "company": "SKY Digital World",
+   "location": "Indore",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T16:40:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-intern-sky-digital-world-indore-0-to-1-years-151026504365"
+  },
+  {
+   "source_job_id": "141026505922",
+   "title": "Associate Trainee- Domestic Recruitment",
+   "company": "American Chase",
+   "location": "Indore",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T18:27:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-associate-trainee-domestic-recruitment-american-chase-llp-indore-0-to-2-years-141026505922"
+  },
+  {
+   "source_job_id": "141026505831",
+   "title": "Content Writer",
+   "company": "Namastetu Technologies",
+   "location": "Indore",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T18:27:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-writer-namastetu-technologies-indore-0-to-3-years-141026505831"
+  },
+  {
+   "source_job_id": "091026501847",
+   "title": "Talent Acquisition Executive",
+   "company": "Bytebillion",
+   "location": "Indore",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T17:56:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-talent-acquisition-executive-bytebillion-indore-0-to-2-years-091026501847"
+  },
+  {
+   "source_job_id": "071026502295",
+   "title": "Digital marketing professional",
+   "company": "India Websoft - A Complete It Solutions",
+   "location": "Indore",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:08:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-professional-india-websoft-a-complete-it-solutions-indore-0-to-2-years-071026502295"
+  },
+  {
+   "source_job_id": "061026505587",
+   "title": "Jr PHP Developer",
+   "company": "Web N Soft Solution",
+   "location": "Indore",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T17:56:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-jr-php-developer-web-n-soft-solution-indore-0-to-1-years-061026505587"
+  },
+  {
+   "source_job_id": "300926500121",
+   "title": "Graphic Designer",
+   "company": "Supersourcing",
+   "location": "Indore",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T15:12:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-graphic-designer-supersourcing-indore-0-to-5-years-300926500121"
+  }
+ ]
+}

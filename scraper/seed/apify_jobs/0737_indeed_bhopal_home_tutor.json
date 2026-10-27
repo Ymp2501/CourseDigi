@@ -1,0 +1,46 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "SIe2P1U65ohzicDGn",
+ "fetched_at": "2026-10-27T03:18:17Z",
+ "city": "bhopal",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Bhopal",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "8bd1b2bf7333c728",
+   "title": "Social Media Executive",
+   "company": "Vistas Media, Bhopal",
+   "location": "Bhopal",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T14:10:30.059Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8bd1b2bf7333c728"
+  },
+  {
+   "source_job_id": "118b9660b841d69d",
+   "title": "Social Media Executive",
+   "location": "Bhopal",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T08:00:20.351Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=118b9660b841d69d"
+  }
+ ]
+}

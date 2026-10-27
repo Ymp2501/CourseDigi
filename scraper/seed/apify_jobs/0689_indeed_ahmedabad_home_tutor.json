@@ -1,0 +1,162 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "OVYLN51bk8fXq3nHd",
+ "fetched_at": "2026-10-27T03:15:55Z",
+ "city": "ahmedabad",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Ahmedabad",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 50,
+  "datePosted": "14"
+ },
+ "items_fetched": 14,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0024,
+ "items": [
+  {
+   "source_job_id": "6a491597c4205447",
+   "title": "Social Media Executive & Meta Ads (Ahmedabad)",
+   "company": "wolvescreata",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T07:03:56.643Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6a491597c4205447"
+  },
+  {
+   "source_job_id": "cde1d26ae6580565",
+   "title": "Social Media Executive",
+   "company": "Drona Cyber Solutions Pvt Ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T06:28:50.191Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cde1d26ae6580565"
+  },
+  {
+   "source_job_id": "c9e6b74fe1d77491",
+   "title": "Social Media Executive",
+   "location": "Ahmedabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T12:32:18.852Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c9e6b74fe1d77491"
+  },
+  {
+   "source_job_id": "db60cee19b9113dc",
+   "title": "Social Media Executive",
+   "company": "opal infotech",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T14:31:47.666Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=db60cee19b9113dc"
+  },
+  {
+   "source_job_id": "16c207fafde9dea9",
+   "title": "Social Media Executive",
+   "company": "Techpixe",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹36,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T06:53:08.231Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=16c207fafde9dea9"
+  },
+  {
+   "source_job_id": "b9d88f47cbc5cf7a",
+   "title": "Social Media Executive",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T08:28:33.676Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b9d88f47cbc5cf7a"
+  },
+  {
+   "source_job_id": "eeaf585cbcbc0b95",
+   "title": "Social Media Executive",
+   "company": "Viha Digital Commerce",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T10:55:41.738Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eeaf585cbcbc0b95"
+  },
+  {
+   "source_job_id": "c532fa27c71d9394",
+   "title": "Social Media Executive",
+   "company": "IMI ADVERTISING",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T07:20:46.803Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c532fa27c71d9394"
+  },
+  {
+   "source_job_id": "09af3e12e433623b",
+   "title": "Social Media Executive",
+   "company": "Blurbpoint Media Pvt Ltd",
+   "location": "Ahmedabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T07:48:05.287Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=09af3e12e433623b"
+  },
+  {
+   "source_job_id": "1c2322b8db7cefd5",
+   "title": "Social Media Executive/ Digital marketing Exexutive",
+   "company": "ARK Infosoft",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹38,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T10:23:07.401Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1c2322b8db7cefd5"
+  },
+  {
+   "source_job_id": "a1879e25fcde0406",
+   "title": "Graphic Designer + Social Media Executive",
+   "company": "INEXTURE SOLUTIONS",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-21T09:40:45.664Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a1879e25fcde0406"
+  },
+  {
+   "source_job_id": "18b9ea2dffcb9cf4",
+   "title": "Technical Content Writer & Social Media Executive",
+   "company": "E-Alphabits",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T10:02:37.256Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=18b9ea2dffcb9cf4"
+  },
+  {
+   "source_job_id": "67cd87d64e2bee5d",
+   "title": "Social Media Executive",
+   "company": "IMI ADVERTISING",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T13:54:56.206Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=67cd87d64e2bee5d"
+  },
+  {
+   "source_job_id": "dec1e8a9f54079f3",
+   "title": "Social Media Executive (Meta ADS)",
+   "location": "Ahmedabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T09:14:11.468Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dec1e8a9f54079f3"
+  }
+ ]
+}

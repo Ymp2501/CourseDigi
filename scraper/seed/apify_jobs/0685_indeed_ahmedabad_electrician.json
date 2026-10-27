@@ -1,0 +1,212 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "zk2HxIaVUq1I171LM",
+ "fetched_at": "2026-10-27T03:13:17Z",
+ "city": "ahmedabad",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Ahmedabad",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "848023c6f3de3ebc",
+   "title": "Electrician",
+   "company": "ThinkResource Infosoluctions Pvt ltd",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-26T06:22:42.764Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=848023c6f3de3ebc"
+  },
+  {
+   "source_job_id": "4d798e522b8ec133",
+   "title": "ITI Electrician",
+   "company": "Smart tech",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹25,933 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T09:53:17.066Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4d798e522b8ec133"
+  },
+  {
+   "source_job_id": "51f6e5ac7a805128",
+   "title": "iti electrician",
+   "company": "jay formulations ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹8,600 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-23T11:44:51.284Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=51f6e5ac7a805128"
+  },
+  {
+   "source_job_id": "7232fad715a3dd0e",
+   "title": "ITI Electrician/ Wireman",
+   "company": "PRC Transline",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T09:41:53.572Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7232fad715a3dd0e"
+  },
+  {
+   "source_job_id": "0f3614faf844466a",
+   "title": "ELECTRICIAN PANEL WIRING & SITE VISIT",
+   "company": "Fillin",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T05:48:45.803Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0f3614faf844466a"
+  },
+  {
+   "source_job_id": "d6b81383f75430c2",
+   "title": "Electrician cum Mechanic Engineer",
+   "company": "SHC Projects",
+   "location": "Ahmedabad",
+   "salary_text": "₹240,000 - ₹420,000 a year",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-24T13:07:42.036Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d6b81383f75430c2"
+  },
+  {
+   "source_job_id": "54f357fa60f84546",
+   "title": "ITI Electrician",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T06:59:20.216Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=54f357fa60f84546"
+  },
+  {
+   "source_job_id": "5468d9fbc2fc3378",
+   "title": "Sr. Electrician",
+   "company": "TPP Perfumes pvt. ltd.",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-22T05:22:40.635Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5468d9fbc2fc3378"
+  },
+  {
+   "source_job_id": "159f60c6540bb7ba",
+   "title": "Electrician",
+   "company": "jay formulations ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹8,600 - ₹14,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-17T08:16:48.305Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=159f60c6540bb7ba"
+  },
+  {
+   "source_job_id": "4013e3dd6f7e75ed",
+   "title": "ITI Electrician",
+   "company": "IMERYS CARBONATES INDIA Pvt. Ltd, Alwar",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T11:49:01.172Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4013e3dd6f7e75ed"
+  },
+  {
+   "source_job_id": "ac63546cea80c963",
+   "title": "HVAC Electrician",
+   "company": "Xexagon",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T11:22:07.797Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ac63546cea80c963"
+  },
+  {
+   "source_job_id": "e2091cb331ba0460",
+   "title": "ITI (Fitter/Electrician)",
+   "company": "De Evaluation",
+   "location": "Ahmedabad",
+   "salary_text": "₹16,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T01:30:25.268Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e2091cb331ba0460"
+  },
+  {
+   "source_job_id": "993e7347a0788f84",
+   "title": "Electrician",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-24T11:24:55.769Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=993e7347a0788f84"
+  },
+  {
+   "source_job_id": "01139a1494c0abc3",
+   "title": "ITI - draftsman, fitter, Electrician, DME - Drafsman, Manchenical",
+   "company": "De Evaluation",
+   "location": "Ahmedabad",
+   "salary_text": "₹16,000 - ₹58,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T11:53:40.557Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=01139a1494c0abc3"
+  },
+  {
+   "source_job_id": "6d9f705a7f9362f7",
+   "title": "Electrician engineering officer",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T10:28:24.899Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6d9f705a7f9362f7"
+  },
+  {
+   "source_job_id": "851f78ec7a4317ec",
+   "title": "Electrician/Fitter_OSD-Process Equipment",
+   "company": "ZYDUS LIFESCIENCES LTD",
+   "location": "Ahmedabad",
+   "posted_at": "2026-10-22T05:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=851f78ec7a4317ec"
+  },
+  {
+   "source_job_id": "9a1d463d0758903a",
+   "title": "Industrial Electrician",
+   "company": "Magma Hospitality Services",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-17T10:24:38.965Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9a1d463d0758903a"
+  },
+  {
+   "source_job_id": "e7b14982e0f87604",
+   "title": "Maintenance Electrician – Foundry / Heavy Manufacturing",
+   "company": "De Evaluation",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-17T10:51:18.576Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e7b14982e0f87604"
+  },
+  {
+   "source_job_id": "c40928e218214c7a",
+   "title": "State Apprentice ITI – Mechanical Draughtsman, Fitter, Electrician",
+   "company": "De Evaluation",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹16,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-17T09:19:56.410Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c40928e218214c7a"
+  }
+ ]
+}

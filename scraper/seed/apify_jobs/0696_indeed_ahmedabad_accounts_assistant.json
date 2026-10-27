@@ -1,0 +1,107 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "IdGB6YnUf57eTnQfl",
+ "fetched_at": "2026-10-27T03:16:25Z",
+ "city": "ahmedabad",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Ahmedabad",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 8,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0018,
+ "items": [
+  {
+   "source_job_id": "551eb8a00a556663",
+   "title": "Accounts Cashier",
+   "company": "HouseIt",
+   "location": "GJ (outside the city)",
+   "salary_text": "₹15,000 - ₹22,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-21T04:42:49.306Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=551eb8a00a556663"
+  },
+  {
+   "source_job_id": "5e3ae89bcdb2e178",
+   "title": "Accounts Assistant",
+   "company": "ATREY PHARMACEUTICALS",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹45,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T13:25:33.222Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5e3ae89bcdb2e178"
+  },
+  {
+   "source_job_id": "5de0dfc13bc0d72c",
+   "title": "Accounts Assistant",
+   "company": "JFL Lifesciences Pvt. Ltd.",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-18T09:41:17.902Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=5de0dfc13bc0d72c"
+  },
+  {
+   "source_job_id": "56732d05bdc429cd",
+   "title": "Cashier",
+   "company": "Jade Blue Lifestyle India Ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹12,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T08:16:02.673Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=56732d05bdc429cd"
+  },
+  {
+   "source_job_id": "12757a5c1b52d28f",
+   "title": "Cashier",
+   "company": "MIFM operations private limited",
+   "location": "Ahmedabad",
+   "salary_text": "₹8,300 - ₹20,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-16T11:17:30.240Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=12757a5c1b52d28f"
+  },
+  {
+   "source_job_id": "1193059f9dc9636a",
+   "title": "Account Assistant",
+   "company": "Dhirubhai Shah & Co LLP",
+   "location": "Ahmedabad",
+   "salary_text": "₹12,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-22T12:53:11.177Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1193059f9dc9636a"
+  },
+  {
+   "source_job_id": "7136ffe27761e39f",
+   "title": "Account Assistant",
+   "company": "RPFM Technology",
+   "location": "Ahmedabad",
+   "salary_text": "₹8,200 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-26T05:02:24.088Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=7136ffe27761e39f"
+  },
+  {
+   "source_job_id": "fbdd51d3fbd8a567",
+   "title": "Account Assistant @ GOBLEJ - PANSOLI ROAD in Casting Company",
+   "company": "4Sun Powergen India Pvt Ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹8,200 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T05:10:58.386Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fbdd51d3fbd8a567"
+  }
+ ]
+}

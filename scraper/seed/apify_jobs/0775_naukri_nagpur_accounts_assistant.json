@@ -1,0 +1,91 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "OO4jNmO9gtEr7IvkI",
+ "fetched_at": "2026-10-27T03:16:23Z",
+ "city": "nagpur",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Nagpur",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 6,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0034,
+ "items": [
+  {
+   "source_job_id": "221026035424",
+   "title": "Accountant",
+   "company": "Gondwana Club",
+   "location": "Nagpur",
+   "salary_text": "1.56-1.92 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T21:10:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-gondwana-club-nagpur-0-to-2-years-221026035424"
+  },
+  {
+   "source_job_id": "240926031205",
+   "title": "Hiring For Accounts Officer - Vidarbha",
+   "company": "DMart",
+   "location": "Nagpur",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T18:14:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-accounts-officer-vidarbha-dmart-chandrapur-nagpur-amravati-0-to-5-years-240926031205"
+  },
+  {
+   "source_job_id": "171026012812",
+   "title": "Accountant And CA/CMA Article  Needed",
+   "company": "Sidharth Gupta  Company",
+   "location": "Nagpur",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-17T14:44:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-and-ca-cma-article-needed-sidharth-gupta-company-nagpur-0-to-5-years-171026012812"
+  },
+  {
+   "source_job_id": "131026016415",
+   "title": "Finance Executive",
+   "company": "Miraj Entertainment Limited ",
+   "location": "Nagpur",
+   "salary_text": "2.25-4 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T12:20:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-finance-executive-miraj-entertainment-limited-chandrapur-nagpur-amravati-0-to-4-years-131026016415"
+  },
+  {
+   "source_job_id": "081026027339",
+   "title": "Cashier",
+   "company": "M/S Bhandarkar Jeweler",
+   "location": "Nagpur",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T15:23:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-m-s-bhandarkar-jeweler-nagpur-0-to-2-years-081026027339"
+  },
+  {
+   "source_job_id": "280926022591",
+   "title": "Finance Executive",
+   "company": "Ample Softech System",
+   "location": "Nagpur",
+   "salary_text": "4-9 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:30:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-finance-executive-ample-softech-system-nagpur-pune-mumbai-all-areas-0-to-4-years-280926022591"
+  }
+ ]
+}

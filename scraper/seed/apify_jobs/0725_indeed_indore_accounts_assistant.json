@@ -1,0 +1,92 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "Mj5alkoLp3tnQWu40",
+ "fetched_at": "2026-10-27T03:13:33Z",
+ "city": "indore",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Indore",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0017,
+ "items": [
+  {
+   "source_job_id": "bc4270644576c602",
+   "title": "Accounts Assistant",
+   "company": "Insta Power Control & Equipments Pvt Ltd",
+   "location": "Indore",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T10:24:19.689Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bc4270644576c602"
+  },
+  {
+   "source_job_id": "eeabab6bf5a6f291",
+   "title": "Cashier",
+   "company": "Cognito infotech",
+   "location": "Indore",
+   "salary_text": "₹17,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T09:49:08.307Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eeabab6bf5a6f291"
+  },
+  {
+   "source_job_id": "da17fc6beb7e0b1c",
+   "title": "Accounts Assistant",
+   "location": "MP (outside the city)",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T09:15:38.303Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=da17fc6beb7e0b1c"
+  },
+  {
+   "source_job_id": "a91761f13d338b4c",
+   "title": "Accounts Assistant",
+   "company": "Vigilant Healthcare Private Limited",
+   "location": "Indore",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T10:57:43.082Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a91761f13d338b4c"
+  },
+  {
+   "source_job_id": "69c492e0119626cc",
+   "title": "Cashier/Customer Service",
+   "company": "Horizon Capital",
+   "location": "MP (outside the city)",
+   "salary_text": "₹18,000 - ₹24,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-21T11:23:44.424Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=69c492e0119626cc"
+  },
+  {
+   "source_job_id": "b0cd8d4cf8247e11",
+   "title": "Account Assistant",
+   "location": "Indore",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-20T11:19:42.254Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b0cd8d4cf8247e11"
+  },
+  {
+   "source_job_id": "472feace4e2fc015",
+   "title": "Accounts Assistant",
+   "company": "Amsone Integration Service Private Limited",
+   "location": "Indore",
+   "salary_text": "₹10,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-20T06:25:44.985Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=472feace4e2fc015"
+  }
+ ]
+}

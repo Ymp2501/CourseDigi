@@ -1,0 +1,326 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "RXpZkcpNfN1BQvNaF",
+ "fetched_at": "2026-10-27T03:14:42Z",
+ "city": "ahmedabad",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Ahmedabad",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 30,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.004,
+ "items": [
+  {
+   "source_job_id": "626301c16850fc6e",
+   "title": "Back Office Executive",
+   "company": "Ishita Drugs & Industries Ltd.",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,000 - ₹32,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T06:50:36.683Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=626301c16850fc6e"
+  },
+  {
+   "source_job_id": "eb80c2fa0f1360a8",
+   "title": "Back Office Executive",
+   "company": "AVI Renewable Energy Private Limited",
+   "location": "Ahmedabad",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-13T08:37:56.134Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eb80c2fa0f1360a8"
+  },
+  {
+   "source_job_id": "f2ceea639c8bbacc",
+   "title": "Back Office Executive",
+   "company": "Aspire Business Global Services",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T04:55:55.661Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f2ceea639c8bbacc"
+  },
+  {
+   "source_job_id": "789f5fa8a5e7d11b",
+   "title": "Data Entry Operator",
+   "company": "Eclat Globlabiz LLP",
+   "location": "Ahmedabad",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Permanent",
+   "posted_at": "2026-10-24T11:12:40.652Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=789f5fa8a5e7d11b"
+  },
+  {
+   "source_job_id": "6e180fa7973c1739",
+   "title": "Back Office Assistant",
+   "company": "Eclat Globlabiz LLP",
+   "location": "Ahmedabad",
+   "salary_text": "₹8,086 - ₹32,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T10:45:40.910Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6e180fa7973c1739"
+  },
+  {
+   "source_job_id": "dec7b9f92c0f8b14",
+   "title": "Back Office Executive – Excel & Documentation",
+   "company": "Endeavour Instrument Pvt Ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,000 - ₹32,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-24T08:27:40.352Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dec7b9f92c0f8b14"
+  },
+  {
+   "source_job_id": "fa6c5f04bc99e6f8",
+   "title": "Back Office",
+   "company": "Speed-O-Controls Pvt. Ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T07:11:04.738Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fa6c5f04bc99e6f8"
+  },
+  {
+   "source_job_id": "417ac176995f01d6",
+   "title": "Back Office Executive",
+   "company": "End 2 End Management Services",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T11:39:43.086Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=417ac176995f01d6"
+  },
+  {
+   "source_job_id": "65f2f4020d4bb889",
+   "title": "Back Office/Admin Executive (Fresher Apply)",
+   "company": "PRC Transline",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹17,557 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-23T09:58:37.277Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=65f2f4020d4bb889"
+  },
+  {
+   "source_job_id": "88ed43e173e37b82",
+   "title": "Store Keeper",
+   "company": "RAJA GROUP",
+   "location": "Ahmedabad",
+   "salary_text": "₹9,200 - ₹17,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T04:50:54.763Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=88ed43e173e37b82"
+  },
+  {
+   "source_job_id": "71b00ec2c74ab2f1",
+   "title": "Back Office Coordinator",
+   "company": "PRC Transline",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹27,560 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T10:38:09.595Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=71b00ec2c74ab2f1"
+  },
+  {
+   "source_job_id": "0fec60dcda50dec9",
+   "title": "Back Office Executive",
+   "company": "ONE ADVERTISING AND COMMUNICATION SERVICES",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T10:08:20.562Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0fec60dcda50dec9"
+  },
+  {
+   "source_job_id": "25afd00158d3b2a1",
+   "title": "Back Office Executive",
+   "company": "eDigillence Infosolutions",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T06:11:40.669Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=25afd00158d3b2a1"
+  },
+  {
+   "source_job_id": "ac37d0c82f965aed",
+   "title": "Back Office Executive",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,000 - ₹32,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T05:35:19.176Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ac37d0c82f965aed"
+  },
+  {
+   "source_job_id": "a8179adc35ff808e",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "SHREE YASH STAINLESS PRIVATE LIMITED",
+   "location": "Ahmedabad",
+   "salary_text": "₹13,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T05:18:56.879Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a8179adc35ff808e"
+  },
+  {
+   "source_job_id": "df18ef83c7e3c3b9",
+   "title": "Back office Executive - Store",
+   "company": "Microlink Solutions Pvt. Ltd.",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T09:11:31.609Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=df18ef83c7e3c3b9"
+  },
+  {
+   "source_job_id": "9b4ccf6811953aa8",
+   "title": "Back Office Coordinator",
+   "company": "Smart tech",
+   "location": "Ahmedabad",
+   "salary_text": "₹30,000 - ₹35,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-20T12:43:27.922Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9b4ccf6811953aa8"
+  },
+  {
+   "source_job_id": "ced0ad5f0dcdc7db",
+   "title": "Back office executive -logistics",
+   "company": "Humaniquee",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-20T12:35:08.695Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ced0ad5f0dcdc7db"
+  },
+  {
+   "source_job_id": "4ac8edf99066b279",
+   "title": "Back Office Executive (US Based)",
+   "company": "Jay Maharaj Software Consulting Pvt Ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T13:53:59.285Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4ac8edf99066b279"
+  },
+  {
+   "source_job_id": "071a1bb1b4e8c242",
+   "title": "Back office executive",
+   "company": "Physiocares - RRT",
+   "location": "Ahmedabad",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T12:29:02.595Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=071a1bb1b4e8c242"
+  },
+  {
+   "source_job_id": "2d2b595109410d99",
+   "title": "Back Office Executive",
+   "company": "Training and Placement Cell, Silver Oak University",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-19T11:52:29.683Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2d2b595109410d99"
+  },
+  {
+   "source_job_id": "14757da80239f994",
+   "title": "Back Office Technical Executive - Engineering / Manufacturing - Ahmedabad",
+   "company": "Woodenfloat",
+   "location": "Ahmedabad",
+   "salary_text": "₹30,000 - ₹40,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-19T08:50:48.792Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=14757da80239f994"
+  },
+  {
+   "source_job_id": "157531b9d35b5953",
+   "title": "Back Office Executive",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,000 - ₹11,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T08:42:47.296Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=157531b9d35b5953"
+  },
+  {
+   "source_job_id": "d8ffeba88a8b09b4",
+   "title": "Store Keeper - RMC Plant -Sanand & Bopal - Fresher",
+   "company": "Rashmi Engicon",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T11:51:15.748Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d8ffeba88a8b09b4"
+  },
+  {
+   "source_job_id": "74b32e4a6ed7071e",
+   "title": "Data Entry Operator/Computer Operator",
+   "company": "MACONS EQUIPMENT PVT LTD",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T09:31:17.415Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=74b32e4a6ed7071e"
+  },
+  {
+   "source_job_id": "71f8619ad6e40a63",
+   "title": "Back Office Executive",
+   "company": "Connexions Infosystems Ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹35,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T01:49:45.215Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=71f8619ad6e40a63"
+  },
+  {
+   "source_job_id": "4c20842bc3b058ac",
+   "title": "Store Keeper-Real Estate Company",
+   "company": "Zaveri Reality Pvt Ltd",
+   "location": "Ahmedabad",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-14T08:27:50.483Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4c20842bc3b058ac"
+  },
+  {
+   "source_job_id": "98ca8c2c4f559e51",
+   "title": "Back Office Assistant",
+   "company": "GD unity LLP",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-13T20:05:22.705Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=98ca8c2c4f559e51"
+  },
+  {
+   "source_job_id": "2bf0ad6876346fc7",
+   "title": "Back Office Executive",
+   "company": "Lytiva Electronics Pvt. Ltd.",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,723 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-13T11:32:22.624Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2bf0ad6876346fc7"
+  },
+  {
+   "source_job_id": "c86243472755f922",
+   "title": "Back Office Executive",
+   "company": "Vardan Realty",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T08:16:10.260Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c86243472755f922"
+  }
+ ]
+}

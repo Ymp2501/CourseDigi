@@ -1,0 +1,81 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "uqFchets2kZ7I0Xd5",
+ "fetched_at": "2026-10-27T03:13:24Z",
+ "city": "kanpur",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Kanpur",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 8,
+ "items_dropped_pii": 3,
+ "cost_usd_est": 0.0042,
+ "items": [
+  {
+   "source_job_id": "071026046947",
+   "title": "Field Associate",
+   "company": "Adecco India",
+   "location": "Kanpur",
+   "salary_text": "3-8 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T12:48:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-associate-adecco-india-varanasi-kanpur-lucknow-0-to-5-years-071026046947"
+  },
+  {
+   "source_job_id": "131026011034",
+   "title": "Requirement of Preschool Teacher",
+   "company": "Kanpur Education Society",
+   "location": "Kanpur",
+   "salary_text": "1.25-1.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T10:05:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-requirement-of-preschool-teacher-kanpur-education-society-kanpur-nagar-0-to-3-years-131026011034"
+  },
+  {
+   "source_job_id": "081026935156",
+   "title": "Consultant - Marketing",
+   "company": "English For India",
+   "location": "Kanpur",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T16:57:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-consultant-marketing-english-for-india-kanpur-0-to-2-years-081026935156"
+  },
+  {
+   "source_job_id": "150926013036",
+   "title": "Solar panel Technician",
+   "company": "CIEL HR",
+   "location": "Kanpur",
+   "salary_text": "2.25-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T14:25:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-panel-technician-ciel-hr-kanpur-pune-jaipur-0-to-1-years-150926013036"
+  },
+  {
+   "source_job_id": "141026505789",
+   "title": "Social Media Marketing Internship",
+   "company": "Archadia Decor",
+   "location": "Kanpur",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T18:19:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-marketing-internship-archadia-decor-kanpur-0-to-1-years-141026505789"
+  }
+ ]
+}

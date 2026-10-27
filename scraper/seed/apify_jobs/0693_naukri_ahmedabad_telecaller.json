@@ -1,0 +1,242 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "IobbzYfVa1JXo4J3W",
+ "fetched_at": "2026-10-27T03:19:00Z",
+ "city": "ahmedabad",
+ "source": "naukri",
+ "query": "telecaller, field sales executive",
+ "location": "Ahmedabad",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 20,
+  "sort": "f"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.009,
+ "items": [
+  {
+   "source_job_id": "261026028424",
+   "title": "Night Shift | Freshers | Healthcare BPO | Upto 32k @Ahmedabad",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "2.75-3.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T18:50:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-night-shift-freshers-healthcare-bpo-upto-32k-ahmedabad-arise-solutions-ahmedabad-0-to-3-years-261026028424"
+  },
+  {
+   "source_job_id": "261026011190",
+   "title": "Walkin Drive-International Voice Process-Night Shift-Ahmedabad-28k ctc",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "1-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T18:30:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-walkin-drive-international-voice-process-night-shift-ahmedabad-28k-ctc-arise-solutions-ahmedabad-0-to-5-years-261026011190"
+  },
+  {
+   "source_job_id": "261026026946",
+   "title": "Freshers-Night Shifts/International Voice Process - Ahmedabad-Upto 30k",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "2.25-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T18:05:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-night-shifts-international-voice-process-ahmedabad-upto-30k-arise-solutions-ahmedabad-0-to-5-years-261026026946"
+  },
+  {
+   "source_job_id": "261026023970",
+   "title": "Field Sales Executive",
+   "company": "Kmspl Services",
+   "location": "Ahmedabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T17:36:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-kmspl-services-ahmedabad-0-to-3-years-261026023970"
+  },
+  {
+   "source_job_id": "261026023865",
+   "title": "Apply-Excellent English Communication/Fresher Candidates-@Ahmedabad",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "60,000-2.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T17:35:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-apply-excellent-english-communication-fresher-candidates-ahmedabad-arise-solutions-ahmedabad-0-to-5-years-261026023865"
+  },
+  {
+   "source_job_id": "261026923771",
+   "title": "Executive - Telecalling/Telesales",
+   "company": "Panacorp Software Solutions",
+   "location": "Ahmedabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T17:34:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-executive-telecalling-telesales-panacorp-software-solutions-ahmedabad-0-to-5-years-261026923771"
+  },
+  {
+   "source_job_id": "261026023469",
+   "title": "International Voice Process-US Night Shift-Fresher-Experiencd-@Ahmedab",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "80,000-2.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T17:32:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-voice-process-us-night-shift-fresher-experiencd-ahmedab-arise-solutions-ahmedabad-0-to-5-years-261026023469"
+  },
+  {
+   "source_job_id": "261026023169",
+   "title": "US Voice Process-Night Shift-Fresher-Experiencd-Upto 30K CTC-@Ahmedabd",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "80,000-2.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T17:30:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-us-voice-process-night-shift-fresher-experiencd-upto-30k-ctc-ahmedabd-arise-solutions-ahmedabad-0-to-5-years-261026023169"
+  },
+  {
+   "source_job_id": "261026014631",
+   "title": "Fresher Hiring | Tele Caller | Calling Executive - Female (Ahmedabad)",
+   "company": "Gautam Consultancy",
+   "location": "Ahmedabad",
+   "salary_text": "50,000-1 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T15:53:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-hiring-tele-caller-calling-executive-female-ahmedabad-gautam-consultancy-ahmedabad-0-to-0-years-261026014631"
+  },
+  {
+   "source_job_id": "261026008833",
+   "title": "Hiring For Fresher- 5 Days Working - US Voice Process @Ahmedabad",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "2.25-3.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T13:11:09+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-fresher-5-days-working-us-voice-process-ahmedabad-arise-solutions-ahmedabad-0-to-5-years-261026008833"
+  },
+  {
+   "source_job_id": "261026007228",
+   "title": "Tele Sales Executive",
+   "company": "Winiyog Fintech",
+   "location": "Ahmedabad",
+   "salary_text": "1.8-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T12:29:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-sales-executive-winiyog-fintech-pvt-ltd-ahmedabad-0-to-3-years-261026007228"
+  },
+  {
+   "source_job_id": "261026003016",
+   "title": "International Chat Proces-Rotational Shift-Experiencd-Fresher-Ahmedaba",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "80,000-2.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T10:30:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-chat-proces-rotational-shift-experiencd-fresher-ahmedaba-arise-solutions-ahmedabad-0-to-5-years-261026003016"
+  },
+  {
+   "source_job_id": "261026002941",
+   "title": "International Chat Proces-Rotational Shift-Experiencd-Fresher-Ahmedaba",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "80,000-2.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T10:28:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-chat-proces-rotational-shift-experiencd-fresher-ahmedaba-arise-solutions-ahmedabad-0-to-5-years-261026002941"
+  },
+  {
+   "source_job_id": "261026001794",
+   "title": "Hiring For customer support executive (Salary UPTO 38K )-Ahmedabad",
+   "company": "Jobdunia Services",
+   "location": "Ahmedabad",
+   "salary_text": "3-4.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T09:37:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-customer-support-executive-salary-upto-38k-ahmedabad-jobdunia-services-gandhinagar-ahmedabad-vadodara-0-to-5-years-261026001794"
+  },
+  {
+   "source_job_id": "251026004622",
+   "title": "Urgent Hiring - Freshers required (Females) - Ahmedabad",
+   "company": "Gautam Consultancy",
+   "location": "Ahmedabad",
+   "salary_text": "50,000-2.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-25T16:33:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-freshers-required-females-ahmedabad-gautam-consultancy-ahmedabad-0-to-0-years-251026004622"
+  },
+  {
+   "source_job_id": "070425010027",
+   "title": "Sales Executive | BDE | Freshers Hiring | 6-8 LPA",
+   "company": "PlanetSpark",
+   "location": "Ahmedabad",
+   "salary_text": "6-8 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-25T11:09:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-bde-freshers-hiring-6-8-lpa-planetspark-bhubaneswar-kolkata-ahmedabad-0-to-3-years-070425010027"
+  },
+  {
+   "source_job_id": "241026006285",
+   "title": "Tele Caller",
+   "company": "SK Finance",
+   "location": "Ahmedabad",
+   "salary_text": "50,000-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T17:27:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-tele-caller-sk-finance-ahmedabad-0-to-2-years-241026006285"
+  },
+  {
+   "source_job_id": "241026008610",
+   "title": "Walk in | Leading Bank | 28TH  OCT | Ahmedabad",
+   "company": "Axis Bank",
+   "location": "Ahmedabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T16:55:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-walk-in-leading-bank-28th-oct-ahmedabad-axis-bank-gandhinagar-ahmedabad-0-to-5-years-241026008610"
+  },
+  {
+   "source_job_id": "241026008158",
+   "title": "Customer Chat Support Executive - Ahmedabad - Upto 4.5 Lpa",
+   "company": "Arise Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "2.75-4.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T16:19:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-chat-support-executive-ahmedabad-upto-4-5-lpa-arise-solutions-ahmedabad-0-to-5-years-241026008158"
+  },
+  {
+   "source_job_id": "200621000537",
+   "title": "Fresher Female Caller / Telecaller Job in Big Company in Ahmedabad",
+   "company": "Highrise Management",
+   "location": "Ahmedabad",
+   "salary_text": "1.25-1.75 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T10:53:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-female-caller-telecaller-in-big-company-in-ahmedabad-highrise-management-ahmedabad-0-to-4-years-200621000537"
+  }
+ ]
+}

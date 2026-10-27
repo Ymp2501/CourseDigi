@@ -1,0 +1,74 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "naufLzxPZg7JCm7fh",
+ "fetched_at": "2026-10-27T03:17:32.000Z",
+ "city": "guwahati",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Guwahati",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0015,
+ "items": [
+  {
+   "source_job_id": "4cd354ebd7771a53",
+   "title": "Hiring: Field Sales Executive – TactByte Technologies Pvt Ltd, Guwahati",
+   "location": "Guwahati",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T11:39:30.922Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4cd354ebd7771a53"
+  },
+  {
+   "source_job_id": "08103d2a4d651cd1",
+   "title": "Field Sales Executive",
+   "company": "Belluga Papers Private Limited",
+   "location": "Guwahati",
+   "salary_text": "₹20,000 - ₹22,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-24T11:30:40.976Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=08103d2a4d651cd1"
+  },
+  {
+   "source_job_id": "fc79fcfa26fcc7d7",
+   "title": "Field Sales Executive (FMCG)",
+   "company": "VEGA FOOD TECH",
+   "location": "Guwahati",
+   "salary_text": "₹19,000 - ₹24,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T05:57:46.254Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=fc79fcfa26fcc7d7"
+  },
+  {
+   "source_job_id": "28854c61af431982",
+   "title": "TeleCaller (Insurance Renewal)",
+   "company": "GODSPEED SUZUKI",
+   "location": "Guwahati",
+   "salary_text": "₹11,500 - ₹14,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T11:30:10.652Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=28854c61af431982"
+  },
+  {
+   "source_job_id": "4ae17c64fada3c2a",
+   "title": "Field Sales Executive",
+   "company": "Jericho Services, Inc.",
+   "location": "Guwahati",
+   "salary_text": "₹12,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-14T08:34:52.060Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=4ae17c64fada3c2a"
+  }
+ ]
+}

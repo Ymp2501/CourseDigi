@@ -1,0 +1,243 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "UwwXM11V1fUJyT8MJ",
+ "fetched_at": "2026-10-27T03:21:25.000Z",
+ "city": "guwahati",
+ "source": "naukri",
+ "query": "telecaller, field sales executive",
+ "location": "Guwahati",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 20,
+  "sort": "f"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.009,
+ "items": [
+  {
+   "source_job_id": "231026017701",
+   "title": "Customer Support Executive",
+   "company": "Good Life Placements Glp",
+   "location": "Guwahati",
+   "salary_text": "3.25-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T12:22:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-good-life-placements-glp-guwahati-varanasi-kolkata-bhopal-dehradun-kanpur-ranchi-jaipur-jammu-0-to-5-years-231026017701"
+  },
+  {
+   "source_job_id": "120125001353",
+   "title": "Sales Executive CTC (6.5-7.5LPA) - Fresher Hiring",
+   "company": "PlanetSpark",
+   "location": "Guwahati",
+   "salary_text": "6.5-7.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T12:31:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-ctc-6-5-7-5lpa-fresher-hiring-planetspark-guwahati-ranchi-raipur-0-to-5-years-120125001353"
+  },
+  {
+   "source_job_id": "131026027109",
+   "title": "Sales Executive",
+   "company": "M/S Gibbon Infrastructures",
+   "location": "Guwahati",
+   "salary_text": "50,000-1 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T14:21:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-m-s-gibbon-infrastructures-guwahati-0-to-1-years-131026027109"
+  },
+  {
+   "source_job_id": "260626018759",
+   "title": "Customer Support Executive",
+   "company": "Good Life Placements Glp",
+   "location": "Guwahati",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-10T13:30:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-good-life-placements-glp-guwahati-agartala-kolkata-siliguri-shillong-kohima-aizawl-gangtok-dimapur-0-to-5-years-260626018759"
+  },
+  {
+   "source_job_id": "091026932510",
+   "title": "Field Sales Executive",
+   "company": "Lenskart",
+   "location": "Guwahati",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T18:20:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-lenskart-solutions-private-limited-guwahati-0-to-5-years-091026932510"
+  },
+  {
+   "source_job_id": "091026930668",
+   "title": "Field Sales Executive",
+   "company": "Lenskart",
+   "location": "Guwahati",
+   "salary_text": "2.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T17:59:56+05:30",
+   "job_url": "https://www.naukri.com/job-listings-field-sales-executive-lenskart-guwahati-bhubaneswar-kolkata-0-to-5-years-091026930668"
+  },
+  {
+   "source_job_id": "081026043262",
+   "title": "Walk-in || English Telecaller Executive",
+   "company": "Nilachal Credit Management",
+   "location": "Guwahati",
+   "salary_text": "1-1.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T18:15:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-english-telecaller-executive-nilachal-credit-management-guwahati-0-to-3-years-081026043262"
+  },
+  {
+   "source_job_id": "071026942623",
+   "title": "Job For Freshers- Guwahati-40k CTC",
+   "company": "Arise Solutions",
+   "location": "Guwahati",
+   "salary_text": "2-4.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:27:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-for-freshers-guwahati-40k-ctc-arise-solutions-guwahati-dispur-ahmedabad-0-to-5-years-071026942623"
+  },
+  {
+   "source_job_id": "071026942592",
+   "title": "Customer Support Executive - Guwahati To Ahmedabad @Up To 38k",
+   "company": "Arise Solutions",
+   "location": "Guwahati",
+   "salary_text": "2.75-4.25 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:26:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-guwahati-to-ahmedabad-up-to-38k-arise-solutions-guwahati-dispur-shillong-0-to-4-years-071026942592"
+  },
+  {
+   "source_job_id": "071026942582",
+   "title": "Customer Support Executive - Guwahati -Upto 50k",
+   "company": "Arise Solutions",
+   "location": "Guwahati",
+   "salary_text": "3-6 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:26:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-guwahati-upto-50k-arise-solutions-guwahati-ahmedabad-0-to-5-years-071026942582"
+  },
+  {
+   "source_job_id": "071026942549",
+   "title": "Fresher Job-Guwahati To Ahmedabad-Excellent Communication",
+   "company": "Arise Solutions",
+   "location": "Guwahati",
+   "salary_text": "2-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:26:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-guwahati-to-ahmedabad-excellent-communication-arise-solutions-guwahati-dispur-ahmedabad-0-to-5-years-071026942549"
+  },
+  {
+   "source_job_id": "071026934975",
+   "title": "Vacancy For Freshers {Various Profiles} @US Shift: Ahd: Up To 30k CTC",
+   "company": "Arise Solutions",
+   "location": "Guwahati",
+   "salary_text": "1.5-3.25 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:42:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-vacancy-for-freshers-various-profiles-us-shift-ahd-up-to-30k-ctc-arise-solutions-guwahati-ahmedabad-mumbai-all-areas-0-to-2-years-071026934975"
+  },
+  {
+   "source_job_id": "071026934300",
+   "title": "Customer Support Executive @Upto 40k CTC: Rotational Shift: Ahmedabad",
+   "company": "Arise Solutions",
+   "location": "Guwahati",
+   "salary_text": "1.5-4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:37:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-upto-40k-ctc-rotational-shift-ahmedabad-arise-solutions-guwahati-ahmedabad-0-to-2-years-071026934300"
+  },
+  {
+   "source_job_id": "071026934287",
+   "title": "Customer Support Executive@ Up To 40k CTC:Ahmedabad#Rotational Shift",
+   "company": "Arise Solutions",
+   "location": "Guwahati",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:37:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-up-to-40k-ctc-ahmedabad-rotational-shift-arise-solutions-guwahati-gandhinagar-ahmedabad-0-to-2-years-071026934287"
+  },
+  {
+   "source_job_id": "071026934285",
+   "title": "Customer Support Executive - Upto 40k CTC: Rotational Shift: Ahmedabad",
+   "company": "Arise Solutions",
+   "location": "Guwahati",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:37:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-upto-40k-ctc-rotational-shift-ahmedabad-arise-solutions-guwahati-0-to-4-years-071026934285"
+  },
+  {
+   "source_job_id": "071026933401",
+   "title": "International Chat Support Executive (Freshers/Experienced)",
+   "company": "Precise Talent Hunt",
+   "location": "Guwahati",
+   "salary_text": "3.25-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:33:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-international-chat-support-executive-freshers-experienced-precise-talent-hunt-guwahati-0-to-5-years-071026933401"
+  },
+  {
+   "source_job_id": "071026933032",
+   "title": "Freshers/Experience_Non Voice_Chat process/International_MNC",
+   "company": "Precise Talent Hunt",
+   "location": "Guwahati",
+   "salary_text": "3.25-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:31:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-experience-non-voice-chat-process-international-mnc-precise-talent-hunt-guwahati-0-to-5-years-071026933032"
+  },
+  {
+   "source_job_id": "071026932621",
+   "title": "Job!!!Freshers/Experience_Non Voice_Leading MNC",
+   "company": "Precise Talent Hunt",
+   "location": "Guwahati",
+   "salary_text": "3.25-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:29:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-experience-non-voice-leading-mnc-precise-talent-hunt-guwahati-0-to-5-years-071026932621"
+  },
+  {
+   "source_job_id": "071026932309",
+   "title": "Freshers/Experience_Non Voice_Interview@Guwahati",
+   "company": "Precise Talent Hunt",
+   "location": "Guwahati",
+   "salary_text": "3.25-4.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:28:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-experience-non-voice-interview-guwahati-precise-talent-hunt-guwahati-0-to-5-years-071026932309"
+  },
+  {
+   "source_job_id": "061026012242",
+   "title": "Hiring For Marketing & Sales Executive | Guwahati | Freshers Apply Now",
+   "company": "Echobooom",
+   "location": "Guwahati",
+   "salary_text": "2.5-4 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T13:23:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-for-marketing-sales-executive-guwahati-freshers-apply-now-echobooom-guwahati-0-to-1-years-061026012242"
+  }
+ ]
+}

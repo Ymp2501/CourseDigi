@@ -1,0 +1,64 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "Rti6zfN2SCOGH86ap",
+ "fetched_at": "2026-10-27T03:17:58Z",
+ "city": "nagpur",
+ "source": "indeed",
+ "query": "title:(fitter or \"CNC operator\" or plumber or \"car mechanic\")",
+ "location": "Nagpur",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "e875763fe278a09f",
+   "title": "Fitter – PEB / Steel Structure",
+   "location": "Nagpur",
+   "salary_text": "₹12,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-26T07:25:24.988Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e875763fe278a09f"
+  },
+  {
+   "source_job_id": "408c701a967927c6",
+   "title": "Fitter",
+   "location": "Nagpur",
+   "salary_text": "₹14,000 - ₹18,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T08:38:25.014Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=408c701a967927c6"
+  },
+  {
+   "source_job_id": "603e6fb477c97f00",
+   "title": "CNC Operator",
+   "company": "r c plasto tanks & pipes nagpur",
+   "location": "Nagpur",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T09:09:55.611Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=603e6fb477c97f00"
+  },
+  {
+   "source_job_id": "2148b7472fa8d2b2",
+   "title": "CNC Operator",
+   "company": "Siddiquis Elite Associate Learning Private Limited",
+   "location": "Nagpur",
+   "salary_text": "₹8,000 - ₹34,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T10:37:48.708Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2148b7472fa8d2b2"
+  }
+ ]
+}

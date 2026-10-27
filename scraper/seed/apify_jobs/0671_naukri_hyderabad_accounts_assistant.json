@@ -1,0 +1,385 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "FBK0fHlbRTN3IRdjW",
+ "fetched_at": "2026-10-27T03:09:00.000Z",
+ "city": "hyderabad",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Hyderabad",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 35,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.015,
+ "items": [
+  {
+   "source_job_id": "191026019692",
+   "title": "Walk-in || Sales Executive",
+   "company": "Srinivasa Sales & Services",
+   "location": "Hyderabad",
+   "salary_text": "2-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-27T00:30:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-srinivasa-sales-services-hyderabad-0-to-5-years-191026019692"
+  },
+  {
+   "source_job_id": "261026027602",
+   "title": "Walk-in || Accounts Executive",
+   "company": "Aadya Informatics",
+   "location": "Hyderabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T18:23:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accounts-executive-aadya-informatics-hyderabad-0-to-1-years-261026027602"
+  },
+  {
+   "source_job_id": "261026010718",
+   "title": "Accountant",
+   "company": "Pradham Microsystems",
+   "location": "Hyderabad",
+   "salary_text": "1.44-2.16 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T14:23:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-pradham-microsystems-hyderabad-0-to-2-years-261026010718"
+  },
+  {
+   "source_job_id": "261026004836",
+   "title": "Walk-in || Account Executive (Night Shift)",
+   "company": "Metrixit Solutions",
+   "location": "Hyderabad",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T11:25:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-night-shift-metrixit-solutions-hyderabad-0-to-0-years-261026004836"
+  },
+  {
+   "source_job_id": "241026002855",
+   "title": "Hiring Alert || Pharmacist || Hyderabad Location",
+   "company": "Scoresoftlabsopc",
+   "location": "Hyderabad",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T10:04:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-alert-pharmacist-hyderabad-location-scoresoftlabsopc-hyderabad-0-to-3-years-241026002855"
+  },
+  {
+   "source_job_id": "221125013958",
+   "title": "Pharmacist",
+   "company": "Apollo Knowledge Ventures Limited",
+   "location": "Hyderabad",
+   "salary_text": "1.5-2.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T17:15:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-apollo-knowledge-ventures-limited-hyderabad-0-to-3-years-221125013958"
+  },
+  {
+   "source_job_id": "231026010953",
+   "title": "Direct Banking Voice Process/ non Voice Process",
+   "company": "Creative Hands HR",
+   "location": "Hyderabad",
+   "salary_text": "2.75-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T09:53:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-direct-banking-voice-process-non-voice-process-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-231026010953"
+  },
+  {
+   "source_job_id": "211026025574",
+   "title": "Pharmacist",
+   "company": "Medicare Galaxy Llp",
+   "location": "Hyderabad",
+   "salary_text": "1.2-2.4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T20:17:19+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-medicare-galaxy-llp-hyderabad-0-to-5-years-211026025574"
+  },
+  {
+   "source_job_id": "201026009255",
+   "title": "Account Executive",
+   "company": "Spartan Technologies",
+   "location": "Hyderabad",
+   "salary_text": "4-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-20T14:54:43+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-spartan-technologies-kochi-vijayawada-hyderabad-mysuru-ahmedabad-chennai-coimbatore-bengaluru-mumbai-all-areas-0-to-5-years-201026009255"
+  },
+  {
+   "source_job_id": "171026015473",
+   "title": "Retail Sales Associate",
+   "company": "Back To Roots Sustainables Llp",
+   "location": "Hyderabad",
+   "salary_text": "2.5-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-17T18:57:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-retail-sales-associate-back-to-roots-sustainables-llp-hyderabad-0-to-5-years-171026015473"
+  },
+  {
+   "source_job_id": "171026009868",
+   "title": "Walk-in || Accountant",
+   "company": "Silver Arrow Holdings",
+   "location": "Hyderabad",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-17T11:15:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-silver-arrow-holdings-hyderabad-0-to-3-years-171026009868"
+  },
+  {
+   "source_job_id": "161026024742",
+   "title": "Pharmacist",
+   "company": "Zota Health Care",
+   "location": "Hyderabad",
+   "experience_text": "0-15 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T17:45:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-zota-health-care-hyderabad-0-to-15-years-161026024742"
+  },
+  {
+   "source_job_id": "161026021742",
+   "title": "Customer Care Executive - Cashier",
+   "company": "Hdfc Bank",
+   "location": "Hyderabad",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T16:37:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-executive-cashier-hdfc-bank-hyderabad-0-to-5-years-161026021742"
+  },
+  {
+   "source_job_id": "161026021696",
+   "title": "Customer Service Assistant",
+   "company": "MARKS & SPENCER (M&S)",
+   "location": "Hyderabad",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T16:35:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-assistant-marks-spencer-m-s-hyderabad-chennai-bengaluru-0-to-4-years-161026021696"
+  },
+  {
+   "source_job_id": "161026020859",
+   "title": "Urgent Hiring Accounts Assistants- Guntur, Tenali",
+   "company": "Bookxpert",
+   "location": "Hyderabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T16:08:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-accounts-assistants-guntur-tenali-bookxpert-guntur-hyderabad-tenali-0-to-3-years-161026020859"
+  },
+  {
+   "source_job_id": "160326017971",
+   "title": "Retail Pharmacist",
+   "company": "Apollo Knowledge Ventures Limited",
+   "location": "Hyderabad",
+   "salary_text": "1.75-2.75 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-10T12:32:50+05:30",
+   "job_url": "https://www.naukri.com/job-listings-retail-pharmacist-apollo-health-resources-hyderabad-chennai-bengaluru-0-to-3-years-160326017971"
+  },
+  {
+   "source_job_id": "101026009715",
+   "title": "Pharmacist",
+   "company": "VCare",
+   "location": "Hyderabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-10T10:33:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-vcare-hyderabad-chennai-bengaluru-0-to-5-years-101026009715"
+  },
+  {
+   "source_job_id": "180526021391",
+   "title": "Cashier--Fashion Retail",
+   "company": "Fraction It Solutions",
+   "location": "Hyderabad",
+   "salary_text": "1.92-3 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T14:02:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-fashion-retail-fraction-it-solutions-hyderabad-0-to-4-years-180526021391"
+  },
+  {
+   "source_job_id": "071026021821",
+   "title": "Account Executive",
+   "company": "Pentawis Innovations",
+   "location": "Hyderabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T13:03:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-pentawis-innovations-hyderabad-pune-delhi-ncr-0-to-3-years-071026021821"
+  },
+  {
+   "source_job_id": "051026028438",
+   "title": "Walk-in || Retail Sales Executive",
+   "company": "H R Creations",
+   "location": "Hyderabad",
+   "salary_text": "2-3.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T16:43:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-retail-sales-executive-h-r-creations-hyderabad-gurugram-jaipur-0-to-2-years-051026028438"
+  },
+  {
+   "source_job_id": "031026007582",
+   "title": "Pharmacist",
+   "company": "HLL Lifecare",
+   "location": "Hyderabad",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-10-03T16:55:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-hll-lifecare-hyderabad-0-to-2-years-031026007582"
+  },
+  {
+   "source_job_id": "021026014044",
+   "title": "Account Executive",
+   "company": "Softworld Technologies Llc",
+   "location": "Hyderabad",
+   "salary_text": "1.25-2.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T22:07:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-softworld-technologies-llc-hyderabad-0-to-0-years-021026014044"
+  },
+  {
+   "source_job_id": "011026019687",
+   "title": "Walk-in || Cashier",
+   "company": "Trupp Ventures",
+   "location": "Hyderabad",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-01T14:02:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-trupp-ventures-hyderabad-0-to-3-years-011026019687"
+  },
+  {
+   "source_job_id": "300926907143",
+   "title": "Pharmacist",
+   "company": "hrindiasolutions.co.in",
+   "location": "Hyderabad",
+   "salary_text": "50,000-3 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Part Time, Permanent",
+   "posted_at": "2026-09-30T11:48:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-hr-india-solutions-hyderabad-0-to-6-years-300926907143"
+  },
+  {
+   "source_job_id": "290926041718",
+   "title": "Immediate Hiring Fresher Sales Executive",
+   "company": "Mdn Edify Education",
+   "location": "Hyderabad",
+   "salary_text": "1.25-2.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T22:33:20+05:30",
+   "job_url": "https://www.naukri.com/job-listings-immediate-hiring-fresher-sales-executive-mdn-edify-education-hyderabad-0-to-1-years-290926041718"
+  },
+  {
+   "source_job_id": "290926040869",
+   "title": "U.S. Accountant",
+   "company": "WorldStone Surfaces",
+   "location": "Hyderabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T20:23:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-u-s-accountant-worldstone-surfaces-hyderabad-0-to-3-years-290926040869"
+  },
+  {
+   "source_job_id": "270925006716",
+   "title": "Walk-in || Cashier /Billing Executive - only For male",
+   "company": "Electronics Mart India",
+   "location": "Hyderabad",
+   "salary_text": "1.5-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T12:33:47+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-billing-executive-only-for-male-electronics-mart-india-hyderabad-0-to-2-years-270925006716"
+  },
+  {
+   "source_job_id": "280926021075",
+   "title": "Junior Accountant",
+   "company": "Eco Solutions",
+   "location": "Hyderabad",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:14:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-accountant-eco-solutions-hyderabad-0-to-5-years-280926021075"
+  },
+  {
+   "source_job_id": "261026505326",
+   "title": "Customer Service Assistant",
+   "company": "MARKS & SPENCER (M&S)",
+   "location": "Hyderabad",
+   "experience_text": "0-9 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T18:03:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-assistant-marks-and-spencer-reliance-india-private-limited-hyderabad-0-to-9-years-261026505326"
+  },
+  {
+   "source_job_id": "161026504771",
+   "title": "HR and Accounting Officer",
+   "company": "Arohak Technologies",
+   "location": "Hyderabad",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T18:14:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-and-accounting-officer-arohak-technologies-private-limited-hyderabad-0-to-2-years-161026504771"
+  },
+  {
+   "source_job_id": "131026501455",
+   "title": "Customer Service Assistant",
+   "company": "MARKS & SPENCER (M&S)",
+   "location": "Hyderabad",
+   "experience_text": "0-9 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-13T17:00:55+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-assistant-marks-and-spencer-reliance-india-private-limited-hyderabad-0-to-9-years-131026501455"
+  },
+  {
+   "source_job_id": "071026503131",
+   "title": "Front Office Associate",
+   "company": "Marriott",
+   "location": "Hyderabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:09:53+05:30",
+   "job_url": "https://www.naukri.com/job-listings-front-office-associate-marriott-hyderabad-0-to-3-years-071026503131"
+  },
+  {
+   "source_job_id": "051026502799",
+   "title": "Barista",
+   "company": "Marriott",
+   "location": "Hyderabad",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T17:47:06+05:30",
+   "job_url": "https://www.naukri.com/job-listings-barista-marriott-hyderabad-0-to-3-years-051026502799"
+  },
+  {
+   "source_job_id": "290926501148",
+   "title": "GOLD APPRAISER Professional",
+   "company": "AU Small Finance Bank",
+   "location": "Hyderabad",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T17:19:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-gold-appraiser-professional-au-financiers-india-limited-warangal-hyderabad-nizamabad-0-to-7-years-290926501148"
+  }
+ ]
+}

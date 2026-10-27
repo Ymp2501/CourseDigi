@@ -1,0 +1,225 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "QglaUCbcMvhQoRgot",
+ "fetched_at": "2026-10-27T03:15:20Z",
+ "city": "ahmedabad",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Ahmedabad",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 20,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.003,
+ "items": [
+  {
+   "source_job_id": "dea1f8384bd3479e",
+   "title": "Field Sales Executive",
+   "company": "Make My Address",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹50,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-25T10:35:00.489Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=dea1f8384bd3479e"
+  },
+  {
+   "source_job_id": "0553674c90e3bb77",
+   "title": "Field Sales Executive",
+   "company": "Codemech Solutions",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T04:51:53.218Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0553674c90e3bb77"
+  },
+  {
+   "source_job_id": "62e9114c476e8437",
+   "title": "Field Sales Executive",
+   "company": "Repair it",
+   "location": "Ahmedabad",
+   "salary_text": "₹18,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T07:43:12.311Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=62e9114c476e8437"
+  },
+  {
+   "source_job_id": "95268c6eab8d7317",
+   "title": "Field Sales Executive",
+   "company": "DevIntelle Consulting Service Pvt Ltd.",
+   "location": "Ahmedabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T08:51:33.208Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=95268c6eab8d7317"
+  },
+  {
+   "source_job_id": "e58092b1bd1d5172",
+   "title": "Field Sales Executive",
+   "company": "BRILLA",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T01:39:51.648Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e58092b1bd1d5172"
+  },
+  {
+   "source_job_id": "c4f5ae0a718ebf01",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics International (P) Ltd.",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-17T11:22:07.036Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c4f5ae0a718ebf01"
+  },
+  {
+   "source_job_id": "456605a6f706695b",
+   "title": "Telecaller Sales Executive",
+   "company": "Smit Consultancy",
+   "location": "Ahmedabad",
+   "salary_text": "₹12,000 - ₹29,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time, Contractual / Temporary",
+   "posted_at": "2026-10-22T11:42:49.926Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=456605a6f706695b"
+  },
+  {
+   "source_job_id": "870bf5f3d0155fc8",
+   "title": "Field Sales Executive",
+   "company": "ARDH Realty Services Pvt. Ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T12:13:03.963Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=870bf5f3d0155fc8"
+  },
+  {
+   "source_job_id": "eae409c44287ed33",
+   "title": "Field Sales Executive",
+   "company": "EIE Instruments Pvt. Ltd.",
+   "location": "Ahmedabad",
+   "salary_text": "₹30,000 - ₹60,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T07:45:32.404Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eae409c44287ed33"
+  },
+  {
+   "source_job_id": "39f6ca61c8241460",
+   "title": "Field Sales Executive",
+   "company": "Vakroo",
+   "location": "Ahmedabad",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T08:54:54.123Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=39f6ca61c8241460"
+  },
+  {
+   "source_job_id": "872a2a2f1396280d",
+   "title": "Field Sales Executive",
+   "company": "ROBOLTA AI TECHNOVATION LLP",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T05:22:54.849Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=872a2a2f1396280d"
+  },
+  {
+   "source_job_id": "664910f056277313",
+   "title": "Field Sales Executive",
+   "company": "SMART WORK MART",
+   "location": "Ahmedabad",
+   "salary_text": "₹25,500 - ₹30,088 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-17T19:14:20.555Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=664910f056277313"
+  },
+  {
+   "source_job_id": "02104360366daeda",
+   "title": "Field Sales Executive",
+   "company": "General Diagnostics international PVT LTD",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹30,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-17T11:43:22.239Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=02104360366daeda"
+  },
+  {
+   "source_job_id": "69a8a435c3cd51b7",
+   "title": "Field Sales Executive",
+   "company": "Silverlume HR Management",
+   "location": "Ahmedabad",
+   "salary_text": "₹300,000 - ₹500,000 a year",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T10:02:06.292Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=69a8a435c3cd51b7"
+  },
+  {
+   "source_job_id": "efeb6c3158bdcb81",
+   "title": "Field Sales Executive",
+   "company": "Arch Realty",
+   "location": "Ahmedabad",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-16T05:57:11.094Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=efeb6c3158bdcb81"
+  },
+  {
+   "source_job_id": "79b41cf20bbaa529",
+   "title": "Field Sales Executive",
+   "location": "Ahmedabad",
+   "salary_text": "₹10,000 - ₹35,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T12:50:55.744Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=79b41cf20bbaa529"
+  },
+  {
+   "source_job_id": "cbda5476627dcfc3",
+   "title": "Field Sales Executive",
+   "company": "Eclat Globlabiz LLP",
+   "location": "Ahmedabad",
+   "salary_text": "₹8,512 - ₹29,718 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-24T10:59:35.352Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cbda5476627dcfc3"
+  },
+  {
+   "source_job_id": "da0069102194e976",
+   "title": "FIELD SALES EXECUTIVE – HOME TEXTILE",
+   "company": "Jindal Texofab ltd",
+   "location": "Ahmedabad",
+   "salary_text": "₹20,000 - ₹30,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T13:55:59.129Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=da0069102194e976"
+  },
+  {
+   "source_job_id": "c026c1cda8438a48",
+   "title": "Field Sales Executive",
+   "company": "SIDHARTH SHUTTERS & ATOMATION",
+   "location": "Ahmedabad",
+   "salary_text": "₹50,000 - ₹70,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T06:00:25.520Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c026c1cda8438a48"
+  },
+  {
+   "source_job_id": "8fc81d84942fbbc0",
+   "title": "Field Sales Executive",
+   "company": "DGkul Academy",
+   "location": "Ahmedabad",
+   "salary_text": "₹18,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T05:50:40.873Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=8fc81d84942fbbc0"
+  }
+ ]
+}

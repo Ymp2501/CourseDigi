@@ -1,0 +1,97 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "r2g7Vq3o6Qe0vJmgO",
+ "fetched_at": "2026-10-27T03:18:34Z",
+ "city": "bhopal",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Bhopal",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 7,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0017,
+ "items": [
+  {
+   "source_job_id": "2080b52bb8eb9445",
+   "title": "Data Entry Operator",
+   "company": "Amanzi logistics",
+   "location": "Bhopal",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "employment_type": "Part-time, Full-time",
+   "posted_at": "2026-10-25T19:15:23.626Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=2080b52bb8eb9445"
+  },
+  {
+   "source_job_id": "61484b5758cdf81c",
+   "title": "Back Office Assistant",
+   "company": "Disha Legal Associates",
+   "location": "Bhopal",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-23T06:31:28.605Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=61484b5758cdf81c"
+  },
+  {
+   "source_job_id": "68835a992deae2a8",
+   "title": "Store Keeper",
+   "company": "Dimensions by vipin chauhan and associates",
+   "location": "Bhopal",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T06:39:06.912Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=68835a992deae2a8"
+  },
+  {
+   "source_job_id": "0b9cdee67d17f443",
+   "title": "Travel Package Executive (Back Office)",
+   "company": "Holiday Royal",
+   "location": "Bhopal",
+   "salary_text": "₹10,000 - ₹15,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T15:47:18.500Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0b9cdee67d17f443"
+  },
+  {
+   "source_job_id": "cdef46452732ea1e",
+   "title": "Back Office Executive- Chunabhatti, Bhopal",
+   "location": "Bhopal",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-21T12:24:31.426Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=cdef46452732ea1e"
+  },
+  {
+   "source_job_id": "53464af90aed7e16",
+   "title": "Urgently Hiring Back office executive",
+   "company": "idroid becance",
+   "location": "Bhopal",
+   "salary_text": "₹10,000 - ₹11,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T06:23:31.237Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=53464af90aed7e16"
+  },
+  {
+   "source_job_id": "9a1a442700d6bbcb",
+   "title": "Back Office Executive",
+   "company": "Rezovate Construction Pvt Ltd",
+   "location": "Bhopal",
+   "salary_text": "₹10,000 - ₹12,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Part-time, Fresher, Full-time",
+   "posted_at": "2026-10-13T07:06:46.545Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=9a1a442700d6bbcb"
+  }
+ ]
+}

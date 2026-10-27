@@ -1,0 +1,122 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "tnG5IOnbayC5ZV5as",
+ "fetched_at": "2026-10-27T03:17:29Z",
+ "city": "ahmedabad",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Ahmedabad",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 40,
+  "sort": "f"
+ },
+ "items_fetched": 9,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0046,
+ "items": [
+  {
+   "source_job_id": "300926027706",
+   "title": "Machine Operator",
+   "company": "Xcess Manpower",
+   "location": "Ahmedabad",
+   "salary_text": "1.5-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T19:37:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machine-operator-xcess-manpower-ahmedabad-0-to-2-years-300926027706"
+  },
+  {
+   "source_job_id": "261026022034",
+   "title": "Iti Fitter",
+   "company": "KK Hr Services",
+   "location": "Ahmedabad",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T17:23:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-kk-hr-services-ahmedabad-0-to-2-years-261026022034"
+  },
+  {
+   "source_job_id": "170625017704",
+   "title": "CNC/ VMC Operator - 20 Positions",
+   "company": "Sai Placement",
+   "location": "Ahmedabad",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-23T11:55:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-vmc-operator-20-positions-sai-placement-sanand-ahmedabad-vadodara-0-to-6-years-170625017704"
+  },
+  {
+   "source_job_id": "211026004850",
+   "title": "Solar Cell Associate/ Technician -  Senior Associate / Lead Associate",
+   "company": "Renew",
+   "location": "Ahmedabad",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T10:46:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-cell-associate-technician-senior-associate-lead-associate-renew-ahmedabad-0-to-6-years-211026004850"
+  },
+  {
+   "source_job_id": "280324010531",
+   "title": "Electrician And Technician",
+   "company": "Prashanti Medical Services And Research Foundation",
+   "location": "Ahmedabad",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-19T10:25:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-electrician-and-technician-prashanti-medical-services-and-research-foundation-ahmedabad-0-to-4-years-280324010531"
+  },
+  {
+   "source_job_id": "151026031668",
+   "title": "Walk-in || mass hiring For My Car Pune",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Ahmedabad",
+   "salary_text": "2.25-3.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T18:27:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mass-hiring-for-my-car-pune-talentcorp-solutions-pune-nashik-pune-ahmedabad-0-to-1-years-151026031668"
+  },
+  {
+   "source_job_id": "061026008681",
+   "title": "Iti Trainee",
+   "company": "Bhakti Management Services",
+   "location": "Ahmedabad",
+   "salary_text": "2-2.75 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T12:16:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-trainee-bhakti-management-services-sanand-ahmedabad-0-to-0-years-061026008681"
+  },
+  {
+   "source_job_id": "300926035769",
+   "title": "Walk-in || Production Jobs in Pune Freshers Hiring at Emitec technologies",
+   "company": "Talentcorp Solutions Pune",
+   "location": "Ahmedabad",
+   "salary_text": "2.25-3.75 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T20:32:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-production-jobs-in-pune-freshers-hiring-at-emitec-technologies-talentcorp-solutions-pune-nashik-pune-ahmedabad-0-to-1-years-300926035769"
+  },
+  {
+   "source_job_id": "300926504466",
+   "title": "Technician",
+   "company": "G4S",
+   "location": "Ahmedabad",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T17:29:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technician-g4s-corporate-services-india-pvt-ltd-jamnagar-ahmedabad-rajkot-surat-vadodara-0-to-1-years-300926504466"
+  }
+ ]
+}

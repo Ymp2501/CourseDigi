@@ -1,0 +1,114 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "gPDYSr3a9waz1imkB",
+ "fetched_at": "2026-10-27T03:09:00.000Z",
+ "city": "pune",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Pune",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 9,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0019,
+ "items": [
+  {
+   "source_job_id": "35dea12fbb5dc7cc",
+   "title": "Marketing and Social Media Executive",
+   "company": "Sunpower india ventures Pvt.Ltd",
+   "location": "Pune",
+   "salary_text": "₹25,000 - ₹40,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T07:12:36.293Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=35dea12fbb5dc7cc"
+  },
+  {
+   "source_job_id": "6ecb3383851463b6",
+   "title": "Social Media Executive",
+   "company": "BHARTIYA JAIN SANGHATANA",
+   "location": "Pune",
+   "salary_text": "₹20,068 - ₹35,793 a month",
+   "employment_type": "Contractual / Temporary",
+   "posted_at": "2026-10-26T12:37:47.843Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6ecb3383851463b6"
+  },
+  {
+   "source_job_id": "e4c4180d42b77cad",
+   "title": "Social Media Executive",
+   "company": "Pinaka Digital Technologies",
+   "location": "Pune",
+   "salary_text": "₹20,000 - ₹50,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-13T15:03:53.569Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=e4c4180d42b77cad"
+  },
+  {
+   "source_job_id": "67dd4817aa7a2b9c",
+   "title": "Social Media Executive",
+   "company": "Creative Crows Technologies",
+   "location": "Pune",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-16T09:18:30.460Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=67dd4817aa7a2b9c"
+  },
+  {
+   "source_job_id": "a579fa6d1d210f46",
+   "title": "Tailor master",
+   "location": "Pune",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-20T08:04:38.357Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a579fa6d1d210f46"
+  },
+  {
+   "source_job_id": "f77140e7512a8dc3",
+   "title": "Social Media Executive",
+   "company": "Armoks media private limited",
+   "location": "Pune",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-15T08:45:44.058Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=f77140e7512a8dc3"
+  },
+  {
+   "source_job_id": "c869c0efd0b5284d",
+   "title": "Social Media Executive",
+   "company": "Aaryans World School",
+   "location": "Pune",
+   "salary_text": "₹9,977 - ₹30,711 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-21T10:18:58.383Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c869c0efd0b5284d"
+  },
+  {
+   "source_job_id": "bebefd7b13132f62",
+   "title": "Social Media Executive & Ads Specialist",
+   "location": "Pune",
+   "salary_text": "₹10,000 - ₹30,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-23T07:59:38.611Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bebefd7b13132f62"
+  },
+  {
+   "source_job_id": "c38bf066d2702d13",
+   "title": "Social Media Executive",
+   "company": "The Keen Kulture",
+   "location": "Pune",
+   "salary_text": "₹5,000 - ₹15,000 a month",
+   "employment_type": "Full-time, Contractual / Temporary, Internship",
+   "posted_at": "2026-10-15T10:44:42.491Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c38bf066d2702d13"
+  }
+ ]
+}

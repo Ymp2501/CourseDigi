@@ -1,0 +1,68 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "dld9ngM5uE0VrTTcN",
+ "fetched_at": "2026-10-27T03:16:34Z",
+ "city": "indore",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Indore",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 50,
+  "sort": "f"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0026,
+ "items": [
+  {
+   "source_job_id": "221026023046",
+   "title": "Account Executive",
+   "company": "Talent Corner Hr Services",
+   "location": "Indore",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T15:26:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-talent-corner-hr-services-indore-0-to-2-years-221026023046"
+  },
+  {
+   "source_job_id": "211026023224",
+   "title": "Junior Accountant",
+   "company": "Rupyz Fintech",
+   "location": "Indore",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T18:11:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-accountant-rupyz-fintech-indore-0-to-3-years-211026023224"
+  },
+  {
+   "source_job_id": "061026013213",
+   "title": "Account Assistant",
+   "company": "BioUrja Group",
+   "location": "Indore",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-06T13:50:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-assistant-biourja-group-indore-0-to-2-years-061026013213"
+  },
+  {
+   "source_job_id": "270926003145",
+   "title": "Solar Sales Executive",
+   "company": "Tronexa Technologies",
+   "location": "Indore",
+   "salary_text": "1-4 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-27T20:35:42+05:30",
+   "job_url": "https://www.naukri.com/job-listings-solar-sales-executive-tronexa-technologies-indore-0-to-6-years-270926003145"
+  }
+ ]
+}

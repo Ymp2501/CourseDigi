@@ -1,0 +1,37 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "xuzgMYQuh0ywfJx1D",
+ "fetched_at": "2026-10-27T03:19:30.000Z",
+ "city": "guwahati",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Guwahati",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0014,
+ "items": [
+  {
+   "source_job_id": "151026505250",
+   "title": "Fitter",
+   "company": "Chemex Global",
+   "location": "Guwahati",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-15T18:31:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fitter-chemex-global-guwahati-0-to-1-years-151026505250"
+  }
+ ]
+}

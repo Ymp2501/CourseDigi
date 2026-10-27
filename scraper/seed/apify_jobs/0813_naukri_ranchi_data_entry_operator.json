@@ -1,0 +1,101 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "EjcGnPakl1YYPMjVp",
+ "fetched_at": "2026-10-27T03:20:36Z",
+ "city": "ranchi",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Ranchi",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 8,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.0042,
+ "items": [
+  {
+   "source_job_id": "221026013394",
+   "title": "Semi Qualified Chartered Accountant",
+   "company": "PMV & Company",
+   "location": "Ranchi",
+   "salary_text": "2.25-2.5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T11:38:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-semi-qualified-chartered-accountant-pmv-company-ranchi-0-to-2-years-221026013394"
+  },
+  {
+   "source_job_id": "031026008976",
+   "title": "Customer Service Advisor",
+   "company": "Talent Acquaintance",
+   "location": "Ranchi",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-03T18:42:28+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-advisor-talent-acquaintance-jamshedpur-ranchi-raipur-0-to-5-years-031026008976"
+  },
+  {
+   "source_job_id": "031026001908",
+   "title": "Customer Relationship Executive",
+   "company": "Talent Acquaintance",
+   "location": "Ranchi",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-03T09:06:51+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-relationship-executive-talent-acquaintance-gwalior-patna-ranchi-0-to-5-years-031026001908"
+  },
+  {
+   "source_job_id": "021026010381",
+   "title": "Customer Care Representative",
+   "company": "Talent Acquaintance",
+   "location": "Ranchi",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T12:40:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-care-representative-talent-acquaintance-udaipur-ranchi-raipur-0-to-5-years-021026010381"
+  },
+  {
+   "source_job_id": "300926033038",
+   "title": "WNS || Chat & Voice || Sal Upto 5LPA",
+   "company": "Humalife Healthcare",
+   "location": "Ranchi",
+   "salary_text": "1-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-30T18:06:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-wns-chat-voice-sal-upto-5lpa-humalife-healthcare-ranchi-ajmer-jaipur-0-to-5-years-300926033038"
+  },
+  {
+   "source_job_id": "290926918387",
+   "title": "Front Office Executive / Telecaller",
+   "company": "Shree Hr Consultancy Services",
+   "location": "Ranchi",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-29T11:49:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-front-office-executive-telecaller-shree-hr-consultancy-services-ranchi-0-to-1-years-290926918387"
+  },
+  {
+   "source_job_id": "280926019791",
+   "title": "Back Office Executive",
+   "company": "Vedika Finance",
+   "location": "Ranchi",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-09-28T17:05:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-back-office-executive-vedika-finance-ranchi-0-to-3-years-280926019791"
+  }
+ ]
+}

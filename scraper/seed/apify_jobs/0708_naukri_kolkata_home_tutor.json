@@ -1,0 +1,290 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "SKG7Sdm3nPhobRIMW",
+ "fetched_at": "2026-10-27T03:21:44Z",
+ "city": "kolkata",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Kolkata",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "261026916384",
+   "title": "Social Media Marketing Intern",
+   "company": "Consultbae",
+   "location": "Kolkata",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T16:27:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-marketing-intern-consultbae-kolkata-0-to-1-years-261026916384"
+  },
+  {
+   "source_job_id": "261026011276",
+   "title": "Online English Tutor - Earn upto 4-5 LPA (Part Time)",
+   "company": "PlanetSpark",
+   "location": "Kolkata",
+   "salary_text": "4-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Part Time, Freelance/Homebased",
+   "posted_at": "2026-10-26T14:42:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-online-english-tutor-earn-upto-4-5-lpa-part-time-planetspark-kolkata-ghaziabad-faridabad-0-to-5-years-261026011276"
+  },
+  {
+   "source_job_id": "261026008145",
+   "title": "Hr Fresher | HR Recruitment",
+   "company": "ASA Hr Management",
+   "location": "Kolkata",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-26T12:52:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hr-fresher-hr-recruitment-asa-hr-management-kolkata-chandigarh-jaipur-0-to-0-years-261026008145"
+  },
+  {
+   "source_job_id": "251026004214",
+   "title": "Social Media Manager",
+   "company": "Marubazu Trading Hub",
+   "location": "Kolkata",
+   "salary_text": "1.8-2.4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-25T13:37:37+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-manager-marubazu-trading-hub-kolkata-0-to-5-years-251026004214"
+  },
+  {
+   "source_job_id": "151026013728",
+   "title": "Senior Resident - Paediatrics",
+   "company": "Manav Sansadhan Vikas Salaahkar",
+   "location": "Kolkata",
+   "salary_text": "8-15 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-24T19:13:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-senior-resident-paediatrics-manav-sansadhan-vikas-salaahkar-kolkata-gangtok-delhi-ncr-0-to-3-years-151026013728"
+  },
+  {
+   "source_job_id": "221026018656",
+   "title": "Process Executive",
+   "company": "Arich Infotech",
+   "location": "Kolkata",
+   "salary_text": "2.5-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-22T13:26:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-process-executive-arich-infotech-kolkata-indore-0-to-1-years-221026018656"
+  },
+  {
+   "source_job_id": "211026005989",
+   "title": "Video Editing And Graphic Designer",
+   "company": "Bigarc Analytica",
+   "location": "Kolkata",
+   "salary_text": "2-5 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T11:21:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-video-editing-and-graphic-designer-bigarc-analytica-kolkata-0-to-2-years-211026005989"
+  },
+  {
+   "source_job_id": "171026014190",
+   "title": "Content Writer",
+   "company": "Minerva Infotech",
+   "location": "Kolkata",
+   "salary_text": "1-1.25 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-17T16:36:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-writer-minerva-infotech-kolkata-0-to-1-years-171026014190"
+  },
+  {
+   "source_job_id": "161026022745",
+   "title": "Business Development Executive",
+   "company": "WriteX",
+   "location": "Kolkata",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-16T17:07:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-business-development-executive-writex-kolkata-0-to-2-years-161026022745"
+  },
+  {
+   "source_job_id": "141026000405",
+   "title": "Hiring HR Recruiter & Recruitment Consultant",
+   "company": "Innov Ultra Business Services",
+   "location": "Kolkata",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-14T01:33:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-hiring-hr-recruiter-recruitment-consultant-innov-ultra-business-services-kolkata-0-to-4-years-141026000405"
+  },
+  {
+   "source_job_id": "071026048482",
+   "title": "Front Office Executive",
+   "company": "Al-Hiraa",
+   "location": "Kolkata",
+   "salary_text": "1.5-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T17:50:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-front-office-executive-al-hiraa-kolkata-0-to-2-years-071026048482"
+  },
+  {
+   "source_job_id": "081026938296",
+   "title": "Social Media Intern",
+   "company": "Stablx",
+   "location": "Kolkata",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T17:21:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-intern-stablx-kolkata-hyderabad-bengaluru-0-to-2-years-081026938296"
+  },
+  {
+   "source_job_id": "081026935215",
+   "title": "Consultant - Marketing",
+   "company": "English For India",
+   "location": "Kolkata",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T16:58:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-consultant-marketing-english-for-india-kolkata-0-to-2-years-081026935215"
+  },
+  {
+   "source_job_id": "081026000409",
+   "title": "Junior Associate ( Female )",
+   "company": "Silifarm Technologies",
+   "location": "Kolkata",
+   "salary_text": "1.75-2.75 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-08T02:44:59+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-associate-female-silifarm-technologies-kolkata-0-to-4-years-081026000409"
+  },
+  {
+   "source_job_id": "071026943891",
+   "title": "Freshers- Blended Process",
+   "company": "Daydream Recruiters",
+   "location": "Kolkata",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:35:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-blended-process-daydream-kolkata-0-to-1-years-071026943891"
+  },
+  {
+   "source_job_id": "071026943623",
+   "title": "Social Media Process - Fresher",
+   "company": "Daydream Recruiters",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:33:40+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-fresher-daydream-kolkata-0-to-5-years-071026943623"
+  },
+  {
+   "source_job_id": "071026943281",
+   "title": "Freshers Blended Process",
+   "company": "Daydream Recruiters",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:31:33+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-blended-process-daydream-kolkata-0-to-5-years-071026943281"
+  },
+  {
+   "source_job_id": "071026943212",
+   "title": "Social Media Process - Fresher",
+   "company": "Daydream Recruiters",
+   "location": "Kolkata",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:31:08+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-process-fresher-daydream-kolkata-0-to-1-years-071026943212"
+  },
+  {
+   "source_job_id": "071026043142",
+   "title": "Content Creator",
+   "company": "EMP Monitor",
+   "location": "Kolkata",
+   "salary_text": "1.25-2 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:30:44+05:30",
+   "job_url": "https://www.naukri.com/job-listings-content-creator-emp-monitor-kolkata-0-to-1-years-071026043142"
+  },
+  {
+   "source_job_id": "071026941941",
+   "title": "Senior Advisor Customer Service Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:23:48+05:30",
+   "job_url": "https://www.naukri.com/job-listings-senior-advisor-customer-service-voice-process-daydream-kolkata-0-to-5-years-071026941941"
+  },
+  {
+   "source_job_id": "071026941407",
+   "title": "Customer Service Blended Advisor",
+   "company": "Daydream Recruiters",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:21:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-blended-advisor-daydream-kolkata-0-to-5-years-071026941407"
+  },
+  {
+   "source_job_id": "071026939672",
+   "title": "Digital Marketing Blended Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:12:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-digital-marketing-blended-process-professional-daydream-kolkata-0-to-5-years-071026939672"
+  },
+  {
+   "source_job_id": "071026939603",
+   "title": "Customer Support Blended Process Professional",
+   "company": "Daydream Recruiters",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T17:11:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-blended-process-professional-daydream-kolkata-0-to-5-years-071026939603"
+  },
+  {
+   "source_job_id": "071026936416",
+   "title": "Freshers - Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Kolkata",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:52:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-freshers-voice-process-daydream-kolkata-0-to-1-years-071026936416"
+  },
+  {
+   "source_job_id": "071026932905",
+   "title": "Senior Advisor Digital Marketing Voice Process",
+   "company": "Daydream Recruiters",
+   "location": "Kolkata",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-07T16:31:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-senior-advisor-digital-marketing-voice-process-daydream-kolkata-0-to-5-years-071026932905"
+  }
+ ]
+}

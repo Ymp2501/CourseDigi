@@ -1,0 +1,77 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "tJpexJ1SvPkaa1hen",
+ "fetched_at": "2026-10-27T03:13:49Z",
+ "city": "indore",
+ "source": "indeed",
+ "query": "title:(\"home tutor\" or \"nursery teacher\" or \"social media executive\" or \"computer hardware technician\" or tailor)",
+ "location": "Indore",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 5,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0015,
+ "items": [
+  {
+   "source_job_id": "21b0e0e6a1f0cdd6",
+   "title": "Social Media Executive",
+   "company": "Write Track Creations Private Limited",
+   "location": "Indore",
+   "salary_text": "₹10,000 - ₹25,000 a month",
+   "employment_type": "Permanent, Part-time, Full-time, Freelance",
+   "posted_at": "2026-10-26T05:41:59.247Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=21b0e0e6a1f0cdd6"
+  },
+  {
+   "source_job_id": "c7bfd46e21b744ae",
+   "title": "Social Media Executive",
+   "company": "MMF Infotech",
+   "location": "Indore",
+   "salary_text": "₹10,000 - ₹18,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-20T06:59:27.727Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=c7bfd46e21b744ae"
+  },
+  {
+   "source_job_id": "caed78e4a309d973",
+   "title": "Social Media Executive",
+   "company": "Syntrum Moderator Pvt Ltd",
+   "location": "Indore",
+   "salary_text": "₹15,000 - ₹25,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-23T12:28:02.929Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=caed78e4a309d973"
+  },
+  {
+   "source_job_id": "6cf295da9273a5b6",
+   "title": "Social Media Executive (Freshers Welcome)",
+   "company": "NewTechFusion Cybertech Pvt Ltd",
+   "location": "Indore",
+   "salary_text": "₹8,000 - ₹12,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-15T08:56:14.549Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6cf295da9273a5b6"
+  },
+  {
+   "source_job_id": "741be1d83f4c6e51",
+   "title": "Social Media Executive – Fresher",
+   "company": "Technotoil",
+   "location": "Indore",
+   "salary_text": "₹8,000 - ₹10,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-19T07:36:22.829Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=741be1d83f4c6e51"
+  }
+ ]
+}

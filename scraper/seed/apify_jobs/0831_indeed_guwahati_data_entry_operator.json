@@ -1,0 +1,35 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "BR01CNQUpqLcKfT7y",
+ "fetched_at": "2026-10-27T03:17:42.000Z",
+ "city": "guwahati",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Guwahati",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0011,
+ "items": [
+  {
+   "source_job_id": "17c7256b7e10abfb",
+   "title": "Back Office Executive",
+   "company": "TGG Technologies Pvt Ltd",
+   "location": "Guwahati",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T07:13:38.476Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=17c7256b7e10abfb"
+  }
+ ]
+}
