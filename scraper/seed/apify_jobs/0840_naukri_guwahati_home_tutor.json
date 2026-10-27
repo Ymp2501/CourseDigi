@@ -1,0 +1,69 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "guzipHp1625irHLaJ",
+ "fetched_at": "2026-10-27T03:22:54.000Z",
+ "city": "guwahati",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Guwahati",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 4,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0026,
+ "items": [
+  {
+   "source_job_id": "091026013675",
+   "title": "Call Center Executive (Call Officer)",
+   "company": "Alankit",
+   "location": "Guwahati",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-09T10:42:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-call-center-executive-call-officer-alankit-guwahati-0-to-5-years-091026013675"
+  },
+  {
+   "source_job_id": "231026502665",
+   "title": "Intern- Finance",
+   "company": "The Hans Foundation (THF)",
+   "location": "Guwahati",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-intern-finance-the-hans-foundation-guwahati-0-to-3-years-231026502665"
+  },
+  {
+   "source_job_id": "211026500881",
+   "title": "Sales Executive",
+   "company": "Trust Systems and Software (TSSIPL)",
+   "location": "Guwahati",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-21T16:09:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-trust-systems-amp-amp-amp-software-i-pvt-ltd-guwahati-0-to-5-years-211026500881"
+  },
+  {
+   "source_job_id": "051026505009",
+   "title": "Social Worker",
+   "company": "Cankids Kidscan",
+   "location": "Guwahati",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T18:51:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-worker-cankids-kidscan-guwahati-0-to-6-years-051026505009"
+  }
+ ]
+}
