@@ -1,0 +1,134 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "z8DZqMD4aY62DffXE",
+ "fetched_at": "2026-10-26T14:22:12.232Z",
+ "city": "indore",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Indore",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 100,
+  "datePosted": "14"
+ },
+ "items_fetched": 11,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0021,
+ "items": [
+  {
+   "source_job_id": "a2c90824846d1a4c",
+   "title": "Data Entry Operator cum Office Assistant",
+   "company": "B.R.Goyal Infrastructure",
+   "location": "Indore",
+   "salary_text": "₹20,000 - ₹22,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T11:00:32.353Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a2c90824846d1a4c"
+  },
+  {
+   "source_job_id": "b0c865bd6955d85c",
+   "title": "Data Entry Operator (DEO)",
+   "location": "Indore",
+   "salary_text": "₹10,000 - ₹14,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T08:43:52.163Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=b0c865bd6955d85c"
+  },
+  {
+   "source_job_id": "d319f5eec3255500",
+   "title": "Back Office Executive",
+   "company": "Task Source",
+   "location": "Indore",
+   "salary_text": "₹10,000 - ₹32,000 a month",
+   "employment_type": "Permanent, Full-time",
+   "posted_at": "2026-10-21T15:30:27.871Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=d319f5eec3255500"
+  },
+  {
+   "source_job_id": "eaeaf9ca41de879a",
+   "title": "Back Office Executive",
+   "company": "Magic Looks Home salon service",
+   "location": "Indore",
+   "salary_text": "₹15,000 - ₹28,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-22T13:47:15.068Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=eaeaf9ca41de879a"
+  },
+  {
+   "source_job_id": "1626492f0cb85b0b",
+   "title": "Back Office Executive",
+   "location": "Indore",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-24T06:45:09.397Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=1626492f0cb85b0b"
+  },
+  {
+   "source_job_id": "bffdb1cffd27e79c",
+   "title": "Back Office Executive",
+   "company": "Junosys Networks Pvt Ltd.",
+   "location": "Indore",
+   "salary_text": "₹15,000 - ₹17,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-14T07:10:24.544Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=bffdb1cffd27e79c"
+  },
+  {
+   "source_job_id": "a04b7ee0b08e6b85",
+   "title": "Back Office Assistant",
+   "location": "Indore",
+   "salary_text": "₹15,000 - ₹20,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Permanent, Fresher, Full-time",
+   "posted_at": "2026-10-15T16:27:46.140Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a04b7ee0b08e6b85"
+  },
+  {
+   "source_job_id": "04d262f4152084d5",
+   "title": "Back Office",
+   "company": "Speed-O-Controls Pvt. Ltd",
+   "location": "Indore",
+   "salary_text": "₹12,000 - ₹15,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T11:03:29.975Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=04d262f4152084d5"
+  },
+  {
+   "source_job_id": "43a61f1db1a99360",
+   "title": "Back Office Executive (2 Months Contract)",
+   "company": "Sumeru Inc",
+   "location": "Indore",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher",
+   "posted_at": "2026-10-23T13:23:57.235Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=43a61f1db1a99360"
+  },
+  {
+   "source_job_id": "0022a3584368264a",
+   "title": "Back Office Executive",
+   "company": "Biyani Automobiles",
+   "location": "Indore",
+   "salary_text": "₹10,000 - ₹22,000 a month",
+   "experience_text": "Fresher",
+   "employment_type": "Fresher, Full-time",
+   "posted_at": "2026-10-17T09:58:35.603Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=0022a3584368264a"
+  },
+  {
+   "source_job_id": "6368a03063cb88c3",
+   "title": "Back Office Executive",
+   "location": "Indore",
+   "salary_text": "₹10,000 - ₹20,000 a month",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-26T10:50:03.142Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=6368a03063cb88c3"
+  }
+ ]
+}

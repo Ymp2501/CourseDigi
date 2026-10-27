@@ -1,0 +1,45 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "WsgG8c7Fus8g0bklm",
+ "fetched_at": "2026-10-26T14:22:18.195Z",
+ "city": "guwahati",
+ "source": "indeed",
+ "query": "title:(electrician or \"solar technician\" or \"EV technician\" or \"telecom technician\")",
+ "location": "Guwahati",
+ "roles": [
+  "electrician",
+  "solar_technician",
+  "ev_technician",
+  "telecom_tower_technician"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 40,
+  "datePosted": "14"
+ },
+ "items_fetched": 2,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0012,
+ "items": [
+  {
+   "source_job_id": "a4c3d220d253878e",
+   "title": "Electrician",
+   "company": "PVR INOX LTD",
+   "location": "Guwahati",
+   "salary_text": "₹18,000 - ₹20,000 a month",
+   "employment_type": "Full-time, Contractual / Temporary",
+   "posted_at": "2026-10-26T08:58:35.331Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=a4c3d220d253878e"
+  },
+  {
+   "source_job_id": "64a13127633a2f42",
+   "title": "ITI Electrician",
+   "company": "Hayat Hospital Private Limited",
+   "location": "Guwahati",
+   "employment_type": "Full-time",
+   "posted_at": "2026-10-13T12:30:13.325Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=64a13127633a2f42"
+  }
+ ]
+}

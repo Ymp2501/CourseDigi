@@ -1,0 +1,59 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "iqauZ8Xx8BsuZttc5",
+ "fetched_at": "2026-10-26T14:22:06.865Z",
+ "city": "varanasi",
+ "source": "naukri",
+ "query": "data entry operator, back office, store keeper",
+ "location": "Varanasi",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 3,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0022,
+ "items": [
+  {
+   "source_job_id": "051026004286",
+   "title": "Customer Service Officer",
+   "company": "Talent Acquaintance",
+   "location": "Varanasi",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-05T11:10:54+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-service-officer-talent-acquaintance-varanasi-ghaziabad-agra-0-to-5-years-051026004286"
+  },
+  {
+   "source_job_id": "021026014362",
+   "title": "Urgent hiring For Back Office Manager",
+   "company": "Vision Enterprises",
+   "location": "Varanasi",
+   "salary_text": "3.75-15.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T23:51:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-urgent-hiring-for-back-office-manager-vision-enterprises-prayagraj-varanasi-lucknow-0-to-5-years-021026014362"
+  },
+  {
+   "source_job_id": "021026010558",
+   "title": "Customer Support Specialist || International BPO ||",
+   "company": "Talent Acquaintance",
+   "location": "Varanasi",
+   "salary_text": "3-5.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-02T13:02:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-specialist-international-bpo-talent-acquaintance-varanasi-vasai-virar-0-to-5-years-021026010558"
+  }
+ ]
+}
