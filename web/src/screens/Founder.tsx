@@ -1,4 +1,4 @@
-// #/founder: "From the founder's desk": the founder's full photo as a taped print beside a short letter on a paper card
+// #/founder: "From the founder's desk": the founder's full photo as a taped print (fixed in place) beside a short letter on a paper card
 // with a handwritten signature (photo on top on phones), then the vision and mission statements. Plain text in both languages (i18n keys founder.*).
 // The handwriting fonts (Caveat, Kalam for Devanagari) are only loaded on this page.
 // Background: a real 3D wooden tabletop (Desk3D) in soft morning light, with nothing on it. While it loads, or without

@@ -1554,7 +1554,7 @@ html[data-hero] .banners { background: transparent; }
 .founder__portrait img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; background: #e8e2d4; }
 @media (min-width: 56rem) {
   .founder__top { grid-template-columns: 22rem 1fr; gap: 3rem; }
-  .founder__portrait { width: 100%; position: sticky; top: 6rem; }
+  .founder__portrait { width: 100%; }
 }
 .letter__tape {
   position: absolute; z-index: 1; left: 50%; top: -0.7rem; width: 5rem; height: 1.4rem; margin-left: -2.5rem; transform: rotate(-4deg);
