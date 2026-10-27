@@ -1,0 +1,162 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "parallel_web_search",
+ "fetched_at": "2026-10-27T13:52:23Z",
+ "city": "agra",
+ "role_hint": "electrician",
+ "query": "electrician jobs in Agra apna | site:myworkapp.in electrician Agra | solar technician jobs Agra workindia jobhai",
+ "page_url": null,
+ "request": {
+  "objective": "Find current electrician, solar technician, EV technician, telecom technician job cards in Agra on job apps apna, workindia, jobhai, myworkapp, broxer (title, employer, salary, experience, posted)",
+  "search_queries": [
+   "electrician jobs in Agra apna",
+   "site:myworkapp.in electrician Agra",
+   "solar technician jobs Agra workindia jobhai"
+  ]
+ },
+ "response": {
+  "search_id": "search_4b7a5c556ab8eb6aae134c10ecbb8d60",
+  "results": [
+   {
+    "url": "https://apna.co/jobs/electrical_maintenance-jobs-in-agra",
+    "title": "Electrical Maintenance Jobs In Agra - 48+ Vacancies in August 2026 | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/jobs/title_electrician-full_time-jobs-in-civil_lines-agra",
+    "title": "Electrician Full Time Jobs In Civil Lines Agra - Latest Vacancies in August 2026 | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.placementindia.com/job-recruiters/pushpanjali-construction-pvt-ltd-agra-1132705-ffid",
+    "title": "Jobs in Pushpanjali Construction Pvt Ltd Agra | ID-1132705-Recruiters in Agra",
+    "publish_date": null
+   },
+   {
+    "url": "https://broxer.com/jobs-in-agra",
+    "title": "Jobs in Agra – 78 Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://broxer.com/indeed-jobs-in-agra",
+    "title": "Indeed Jobs in Agra – 102 Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/jobs/jobs-in-agra",
+    "title": "Jobs In Agra - 5,320+ Vacancies in October 2026 | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/job/agra/sales-manager-solar-735136471",
+    "title": "Sales Manager -Solar in Solarfit Technologies, Panchkuian, Agra | apna.co",
+    "publish_date": "2026-10-22"
+   },
+   {
+    "url": "https://apna.co/jobs/ai-jobs-in-agra",
+    "title": "Ai Jobs In Agra - 259+ Vacancies in October 2026 | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.jobhai.com/",
+    "title": "Job Search - Search Latest Job Vacancies | Find local jobs Online",
+    "publish_date": null
+   },
+   {
+    "url": "https://apnaelectrician.com/careers",
+    "title": "Electrician Jobs in Pune | Apply – Apna Electrician",
+    "publish_date": null
+   }
+  ]
+ },
+ "extracted": {
+  "postings": [
+   {
+    "title": "Electrician",
+    "company": "Pushpanjali Construction Pvt Ltd",
+    "location": "Agra",
+    "experience_text": "1 - 5 yrs",
+    "salary_text": "1.0 Lac/Yr",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "",
+    "job_url": "https://www.placementindia.com/job-recruiters/pushpanjali-construction-pvt-ltd-agra-1132705-ffid#0",
+    "snippet": "",
+    "source_domain": "placementindia.com"
+   },
+   {
+    "title": "Marketing Manager",
+    "company": "Pushpanjali Construction Pvt Ltd",
+    "location": "Agra",
+    "experience_text": "5 - 8 yrs",
+    "salary_text": "9.5 Lac/Yr",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "",
+    "job_url": "https://www.placementindia.com/job-recruiters/pushpanjali-construction-pvt-ltd-agra-1132705-ffid#1",
+    "snippet": "",
+    "source_domain": "placementindia.com"
+   },
+   {
+    "title": "IT Manager",
+    "company": "Pushpanjali Construction Pvt Ltd",
+    "location": "Agra",
+    "experience_text": "5 - 10 yrs",
+    "salary_text": "5.0 Lac/Yr",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "",
+    "job_url": "https://www.placementindia.com/job-recruiters/pushpanjali-construction-pvt-ltd-agra-1132705-ffid#2",
+    "snippet": "",
+    "source_domain": "placementindia.com"
+   },
+   {
+    "title": "Sales Manager - Solar",
+    "company": "Solarfit Technologies",
+    "location": "Agra, Uttar Pradesh, India",
+    "experience_text": "",
+    "salary_text": "INR 25,000 – INR 45,000 / month",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "1 day ago",
+    "job_url": "https://broxer.com/jobs-in-agra#0",
+    "snippet": "",
+    "source_domain": "broxer.com"
+   },
+   {
+    "title": "Sales Manager -Solar",
+    "company": "Solarfit Technologies",
+    "location": "Panchkuian, Agra",
+    "experience_text": "",
+    "salary_text": "",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full Time",
+    "posted_text": "2026-10-22",
+    "job_url": "https://apna.co/job/agra/sales-manager-solar-735136471#0",
+    "snippet": "",
+    "source_domain": "apna.co"
+   },
+   {
+    "title": "Sales Team Leader",
+    "company": "Hindustan Solar Energy",
+    "location": "Agra",
+    "experience_text": "Any experience",
+    "salary_text": "₹12,500 - ₹28,500*",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Part Time, Full Time",
+    "posted_text": "",
+    "job_url": "https://apna.co/job/agra/sales-manager-solar-735136471#1",
+    "snippet": "",
+    "source_domain": "apna.co"
+   }
+  ],
+  "portal_counts": []
+ },
+ "checks": "Extra app-focused search for group 1. Apna electrician/electrical-maintenance listing pages labelled August 2026 (before cutoff) and showing only Ghaziabad/Delhi/Bareilly/Lucknow/Gajraula cards: skipped; no myworkapp/workindia result; generic city totals (apna 5320, broxer 78) not recorded; Swiggy/grocery delivery gig cards and BDE card with truncated employer skipped."
+}

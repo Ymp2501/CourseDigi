@@ -1,0 +1,148 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "parallel_web_search",
+ "fetched_at": "2026-10-27T13:52:23Z",
+ "city": "agra",
+ "role_hint": "accounts_assistant",
+ "query": "accounts assistant jobs Agra | cashier jobs Agra apna | pharmacy assistant vacancy Agra salary",
+ "page_url": null,
+ "request": {
+  "objective": "Find current entry-level accounts assistant, cashier, pharmacy assistant job postings in Agra, Uttar Pradesh, India (title, employer, salary, experience, posted date)",
+  "search_queries": [
+   "accounts assistant jobs Agra",
+   "cashier jobs Agra apna",
+   "pharmacy assistant vacancy Agra salary"
+  ]
+ },
+ "response": {
+  "search_id": "search_2d0256ed013be2a076a5469b38dc2af4",
+  "results": [
+   {
+    "url": "https://in.indeed.com/q-accounts-assistant-l-agra,-uttar-pradesh-jobs.html",
+    "title": "3 Accounts Assistant Jobs and Vacancies in Agra, Uttar Pradesh - 8 July 2026 | Indeed",
+    "publish_date": null
+   },
+   {
+    "url": "https://in.indeed.com/q-accounts-payable-clerk-l-agra-uttar-pradesh-jobs.html",
+    "title": "4 Accounts Payable Clerk Jobs and Vacancies in Agra, Uttar Pradesh - 22 October 2026 | Indeed",
+    "publish_date": null
+   },
+   {
+    "url": "https://in.indeed.com/q-cashier-l-agra,-uttar-pradesh-jobs.html",
+    "title": "3 Cashier Jobs and Vacancies in Agra, Uttar Pradesh - 22 October 2026 | Indeed",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.simplyhired.co.in/job/oYffPBg-bAmshl6ZUkzUl3xJpqpPMAOYAxSsyNTk1_3zlvGSSKwgbw",
+    "title": "Accountant - Arema Technologies | Agra, Uttar Pradesh",
+    "publish_date": null
+   },
+   {
+    "url": "https://in.indeed.com/q-accounts-l-agra,-uttar-pradesh-jobs.html",
+    "title": "25 Accounts Job Vacancies in Agra, Uttar Pradesh | Indeed",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/job/agra/accountant-907795370",
+    "title": "Accountant in S T Green Energy LLP, Shastri Puram, Agra | apna.co",
+    "publish_date": "2026-09-23"
+   },
+   {
+    "url": "http://bfsijob.in/jobs/kotak-mahindra-bank-assistant-acquisition-officer-in-agra-up",
+    "title": "Kotak Bank Hiring Assistant Acquisition Officer in Agra | Apply Bank Jobs Now - BFSI Jobs",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.jobhai.com/jobs-in-agra-cty",
+    "title": "Jobs in Agra: Apply to 937 jobs openings in Agra on Job Hai",
+    "publish_date": "2026-09-09"
+   },
+   {
+    "url": "https://apna.co/job/bengaluru-bangalore/team-member-424192705",
+    "title": "Team Member in Subway, Mahadevapura, Bengaluru/Bangalore | apna.co",
+    "publish_date": "2026-10-23"
+   },
+   {
+    "url": "https://www.capitalplacement.in/current-jobs.htm",
+    "title": "Current Jobs Opening,Latest Current Jobs,Current Job Opportunities",
+    "publish_date": null
+   }
+  ]
+ },
+ "extracted": {
+  "postings": [
+   {
+    "title": "Accounts Payable Executive- Fairmont Agra",
+    "company": "AccorHotel",
+    "location": "Agra, Uttar Pradesh",
+    "experience_text": "",
+    "salary_text": "",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "",
+    "job_url": "https://in.indeed.com/q-accounts-payable-clerk-l-agra-uttar-pradesh-jobs.html#0",
+    "snippet": "",
+    "source_domain": "in.indeed.com"
+   },
+   {
+    "title": "Cashier",
+    "company": "Global Education Institute",
+    "location": "Khandari, Agra, Uttar Pradesh",
+    "experience_text": "Minimum 1-2 years",
+    "salary_text": "",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "",
+    "job_url": "https://in.indeed.com/q-cashier-l-agra,-uttar-pradesh-jobs.html#0",
+    "snippet": "",
+    "source_domain": "in.indeed.com"
+   },
+   {
+    "title": "Accountant",
+    "company": "Arema Technologies",
+    "location": "Sanjay Palace, Agra, Uttar Pradesh",
+    "experience_text": "Freshers and Experienced Candidates Both Can Apply",
+    "salary_text": "From ₹8,000 a month",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full-time",
+    "posted_text": "16 hours ago",
+    "job_url": "https://www.simplyhired.co.in/job/oYffPBg-bAmshl6ZUkzUl3xJpqpPMAOYAxSsyNTk1_3zlvGSSKwgbw#0",
+    "snippet": "",
+    "source_domain": "simplyhired.co.in"
+   },
+   {
+    "title": "Accountant",
+    "company": "S T Green Energy LLP",
+    "location": "Shastri Puram, Agra",
+    "experience_text": "",
+    "salary_text": "₹15,000 - ₹20,000 monthly",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "2026-09-23",
+    "job_url": "https://apna.co/job/agra/accountant-907795370#0",
+    "snippet": "",
+    "source_domain": "apna.co"
+   },
+   {
+    "title": "Assistant Acquisition Officer",
+    "company": "Kotak Mahindra Bank",
+    "location": "Agra, Uttar Pradesh",
+    "experience_text": "Less Than 1 Year",
+    "salary_text": "₹18,000 - ₹24,500 /monthly",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full Time",
+    "posted_text": "",
+    "job_url": "http://bfsijob.in/jobs/kotak-mahindra-bank-assistant-acquisition-officer-in-agra-up#0",
+    "snippet": "",
+    "source_domain": "bfsijob.in"
+   }
+  ],
+  "portal_counts": []
+ },
+ "checks": "Group 5: Indeed accounts-assistant page dated 8 Jul 2026 (before cutoff) skipped; truncated Indeed cards (Jr. Accountant, hospital billing) and jobhai Accountant (employer/location unclear, Achhnera) skipped; Bengaluru/Gurgaon results skipped; no pharmacy-assistant card in Agra."
+}

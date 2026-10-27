@@ -1,0 +1,92 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "parallel_web_search",
+ "fetched_at": "2026-10-27T13:52:23Z",
+ "city": "agra",
+ "role_hint": "home_tutor",
+ "query": "nursery teacher jobs Agra | social media executive jobs Agra apna | tailor computer hardware technician vacancy Agra salary",
+ "page_url": null,
+ "request": {
+  "objective": "Find current entry-level home tutor, nursery teacher, social media executive, computer hardware technician, tailor job postings in Agra, Uttar Pradesh, India (title, employer, salary, experience, posted date)",
+  "search_queries": [
+   "nursery teacher jobs Agra",
+   "social media executive jobs Agra apna",
+   "tailor computer hardware technician vacancy Agra salary"
+  ]
+ },
+ "response": {
+  "search_id": "search_be31d89624988293af9edd598472daa8",
+  "results": [
+   {
+    "url": "https://jobs.urbanpro.com/india/agra/nursery-kg-tutor-jobs",
+    "title": "Nursery-KG Tutor Jobs in Agra, India - Apply Today | UrbanPro",
+    "publish_date": null
+   },
+   {
+    "url": "https://jobs.urbanpro.com/india/agra/class-i-v-tutor-jobs",
+    "title": "Class I-V Tutor Jobs in Agra, India - Apply Today | UrbanPro",
+    "publish_date": null
+   },
+   {
+    "url": "https://jobs.urbanpro.com/india/agra/class-6-tutor-jobs",
+    "title": "Class 6 Tutor Jobs in Agra, India - Apply Today | UrbanPro",
+    "publish_date": null
+   },
+   {
+    "url": "https://jobs.urbanpro.com/india/agra/sikandra/nursery-kg-tutor-jobs",
+    "title": "Nursery-KG Tutor Jobs in Sikandra, Agra - UrbanPro",
+    "publish_date": null
+   },
+   {
+    "url": "https://jobs.urbanpro.com/india/agra/agra-cantt/english-teacher-jobs",
+    "title": "English Teacher Jobs in Agra Cantt, Agra - UrbanPro",
+    "publish_date": null
+   },
+   {
+    "url": "http://schooljob.info/",
+    "title": "Search for school jobs and vacancies in india",
+    "publish_date": null
+   },
+   {
+    "url": "https://in.indeed.com/q-teacher-l-agra,-uttar-pradesh-jobs.html",
+    "title": "11 Teacher Jobs and Vacancies in Agra, Uttar Pradesh - 15 September 2026 | Indeed",
+    "publish_date": null
+   },
+   {
+    "url": "https://myinternships.in/jobs/jobs-in-agra",
+    "title": "Jobs in Agra 2026 — Latest Openings & Vacancies",
+    "publish_date": null
+   },
+   {
+    "url": "https://in.indeed.com/l-bodla,-agra,-uttar-pradesh-jobs.html",
+    "title": "600 Job Vacancies in Bodla, Agra, Uttar Pradesh | Indeed",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.jobhai.com/jobs-in-agra-cty",
+    "title": "Jobs in Agra: Apply to 937 jobs openings in Agra on Job Hai",
+    "publish_date": "2026-09-09"
+   }
+  ]
+ },
+ "extracted": {
+  "postings": [
+   {
+    "title": "Lady Teacher (Classes Nursery to 8th)",
+    "company": "St Thomas Jr High School",
+    "location": "Agra, Uttar Pradesh",
+    "experience_text": "",
+    "salary_text": "",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "2026-10-18",
+    "job_url": "http://schooljob.info/#0",
+    "snippet": "",
+    "source_domain": "schooljob.info"
+   }
+  ],
+  "portal_counts": []
+ },
+ "checks": "Group 6: UrbanPro tutor-marketplace leads (student names) skipped as freelance tutor marketplace; Bareilly/Lucknow/Dehradun schooljob.info cards skipped; Indeed teacher/Bodla pages show no complete card; no social media, hardware technician or tailor card for Agra."
+}

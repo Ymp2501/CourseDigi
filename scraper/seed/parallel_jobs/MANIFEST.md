@@ -166,3 +166,13 @@ format and rules as run 1 (files `0039`-`0064`). The tool's top-level `session_i
 | 0062_delhi_tailor.json | delhi | tailor | 10 | 24 | 3 |
 | 0063_mumbai_tailor.json | mumbai | tailor | 10 | 15 | 2 |
 | 0064_bengaluru_tailor.json | bengaluru | tailor | 10 | 22 | 4 |
+
+## Agra (added 2026-10-27, `web-job-collector` subagent + tools/parallel_to_seed.py)
+
+Agra had no Apify runs in the 2026-10-26 refresh, so it was searched with the Parallel Search MCP instead:
+10 searches (the 6 role groups of the refresh plan, plus one job-app search for the 4 thin groups), files
+0065-0074, **37 cards**, newest 2026-10-26. Same copying rules as above; in addition, pages or cards dated before
+2026-08-28 were skipped. `response` keeps only the result URL / title / date (no excerpts). Skipped on purpose:
+other towns (Mathura, Bharatpur, Firozabad, Noida ...), Quikr cards "posted by Individual", UrbanPro tutor leads,
+government notices and gig-earning claims. No fitter, CNC, plumber, mechanic, solar/EV/telecom technician,
+pharmacy assistant, tailor or hardware-technician card was found for Agra.

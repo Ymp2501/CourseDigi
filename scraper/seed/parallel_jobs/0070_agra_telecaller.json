@@ -1,0 +1,253 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "parallel_web_search",
+ "fetched_at": "2026-10-27T13:52:23Z",
+ "city": "agra",
+ "role_hint": "telecaller",
+ "query": "telecaller jobs Agra fresher | field sales executive jobs Agra apna | telecaller vacancy Agra salary",
+ "page_url": null,
+ "request": {
+  "objective": "Find current entry-level telecaller and field sales executive job postings in Agra, Uttar Pradesh, India (title, employer, salary, experience, posted date)",
+  "search_queries": [
+   "telecaller jobs Agra fresher",
+   "field sales executive jobs Agra apna",
+   "telecaller vacancy Agra salary"
+  ]
+ },
+ "response": {
+  "search_id": "search_b3630996977636437093758c717086c8",
+  "results": [
+   {
+    "url": "https://broxer.com/jobs/field-sales-executive-95vfrk",
+    "title": "Field Sales Executive in Agra at Bharti Airtel ltd · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/job/agra/telecaller-623216964",
+    "title": "Telecaller in Aspire Work Solution, Idgah Colony, Agra | apna.co",
+    "publish_date": "2026-10-22"
+   },
+   {
+    "url": "https://apna.co/job/agra/sales-executive-223645992",
+    "title": "Sales Executive in Neuvar Consulting, Panchkuian, Agra | apna.co",
+    "publish_date": "2026-10-22"
+   },
+   {
+    "url": "https://apna.co/job/agra/telecaller-inbound-575112751",
+    "title": "Telecaller Inbound in Rishi Ayurveda, Panchkuian, Agra | apna.co",
+    "publish_date": "2026-10-21"
+   },
+   {
+    "url": "https://apna.co/job/agra/telecaller-outbound-296570765",
+    "title": "Telecaller Outbound in Omniz India, Sikandra, Agra | apna.co",
+    "publish_date": "2026-10-21"
+   },
+   {
+    "url": "https://broxer.com/jobs/telesales-executive-xcr6y7",
+    "title": "Telesales Executive in Agra · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.jobhai.com/jobs-in-agra-cty",
+    "title": "Jobs in Agra: Apply to 937 jobs openings in Agra on Job Hai",
+    "publish_date": "2026-09-09"
+   },
+   {
+    "url": "https://apna.co/job/agra/territory-sales-executive-fmcg-22263985",
+    "title": "Territory Sales Executive (FMCG) in Girvana Foods And Agro Industries Private Limited, Panchkuian, Agra | apna.co",
+    "publish_date": "2026-10-26"
+   },
+   {
+    "url": "https://broxer.com/jobs-in-agra",
+    "title": "Jobs in Agra – 78 Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://in.indeed.com/q-virasat-group-jobs.html",
+    "title": "13 Virasat Group Jobs and Vacancies - 25 October 2026 | Indeed",
+    "publish_date": null
+   }
+  ]
+ },
+ "extracted": {
+  "postings": [
+   {
+    "title": "Field Sales Executive",
+    "company": "Bharti Airtel ltd",
+    "location": "Agra, Uttar Pradesh, India",
+    "experience_text": "1+ yrs",
+    "salary_text": "INR 16,300 – INR 20,300 / month",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full Time",
+    "posted_text": "3 weeks ago",
+    "job_url": "https://broxer.com/jobs/field-sales-executive-95vfrk#0",
+    "snippet": "",
+    "source_domain": "broxer.com"
+   },
+   {
+    "title": "Telecaller",
+    "company": "Aspire Work Solution",
+    "location": "Idgah Colony, Agra",
+    "experience_text": "Any experience",
+    "salary_text": "15,000 - 22,500 INR",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full Time",
+    "posted_text": "2026-10-22",
+    "job_url": "https://apna.co/job/agra/telecaller-623216964#0",
+    "snippet": "",
+    "source_domain": "apna.co"
+   },
+   {
+    "title": "Field Sales Executive",
+    "company": "Solarize Eco Solutions",
+    "location": "Taj Ganj, Agra",
+    "experience_text": "Any experience",
+    "salary_text": "₹10,000 - ₹45,000*",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full Time",
+    "posted_text": "",
+    "job_url": "https://apna.co/job/agra/telecaller-623216964#1",
+    "snippet": "",
+    "source_domain": "apna.co"
+   },
+   {
+    "title": "Sales Executive",
+    "company": "Neuvar Consulting",
+    "location": "Panchkuian, Agra",
+    "experience_text": "",
+    "salary_text": "",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "2026-10-22",
+    "job_url": "https://apna.co/job/agra/sales-executive-223645992#0",
+    "snippet": "",
+    "source_domain": "apna.co"
+   },
+   {
+    "title": "Field Sales Executive",
+    "company": "Ascend Bizcap",
+    "location": "Agra",
+    "experience_text": "",
+    "salary_text": "₹13,000 - ₹27,000*",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full Time",
+    "posted_text": "",
+    "job_url": "https://apna.co/job/agra/sales-executive-223645992#1",
+    "snippet": "",
+    "source_domain": "apna.co"
+   },
+   {
+    "title": "Telecaller Inbound",
+    "company": "Rishi Ayurveda",
+    "location": "Panchkuian, Agra",
+    "experience_text": "",
+    "salary_text": "10,000 - 17,000 INR",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "2026-10-21",
+    "job_url": "https://apna.co/job/agra/telecaller-inbound-575112751#0",
+    "snippet": "",
+    "source_domain": "apna.co"
+   },
+   {
+    "title": "Telecaller Outbound",
+    "company": "Omniz India",
+    "location": "Sikandra, Agra",
+    "experience_text": "",
+    "salary_text": "9,000 - 15,000 INR",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "2026-10-21",
+    "job_url": "https://apna.co/job/agra/telecaller-outbound-296570765#0",
+    "snippet": "",
+    "source_domain": "apna.co"
+   },
+   {
+    "title": "Telesales Executive",
+    "company": "USH Education Private Limited",
+    "location": "Agra, Uttar Pradesh, India",
+    "experience_text": "",
+    "salary_text": "INR 15,000 – INR 20,000 / month",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full Time",
+    "posted_text": "3 weeks ago",
+    "job_url": "https://broxer.com/jobs/telesales-executive-xcr6y7#0",
+    "snippet": "",
+    "source_domain": "broxer.com"
+   },
+   {
+    "title": "Telecaller",
+    "company": "Dignity Security And Manpower",
+    "location": "Adan Bagh Extension, Agra",
+    "experience_text": "",
+    "salary_text": "₹ 15,000 - 25,000 per month",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full Time",
+    "posted_text": "4 days ago",
+    "job_url": "https://www.jobhai.com/jobs-in-agra-cty#0",
+    "snippet": "",
+    "source_domain": "jobhai.com"
+   },
+   {
+    "title": "Territory Sales Executive (FMCG)",
+    "company": "Girvana Foods And Agro Industries Private Limited",
+    "location": "Panchkuian, Agra",
+    "experience_text": "Min. 3 years",
+    "salary_text": "₹17,000 - ₹20,000 fixed + avg incentives ₹10,000",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full Time",
+    "posted_text": "2026-10-26",
+    "job_url": "https://apna.co/job/agra/territory-sales-executive-fmcg-22263985#0",
+    "snippet": "",
+    "source_domain": "apna.co"
+   },
+   {
+    "title": "Field Sales Executive",
+    "company": "Ascend Bizcap",
+    "location": "Agra, Uttar Pradesh, India",
+    "experience_text": "",
+    "salary_text": "INR 13,000 – INR 17,000 / month",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "2 days ago",
+    "job_url": "https://broxer.com/jobs-in-agra#0",
+    "snippet": "",
+    "source_domain": "broxer.com"
+   },
+   {
+    "title": "Sales Executive / Telecaller / Client Handling Executive",
+    "company": "G.R Virasat Group",
+    "location": "Agra, Uttar Pradesh",
+    "experience_text": "Fresher & Experienced Both",
+    "salary_text": "",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full-Time",
+    "posted_text": "",
+    "job_url": "https://in.indeed.com/q-virasat-group-jobs.html#0",
+    "snippet": "",
+    "source_domain": "in.indeed.com"
+   }
+  ],
+  "portal_counts": [
+   {
+    "domain": "jobhai.com",
+    "count": 67,
+    "text": "Field Sales Jobs in Agra (67)",
+    "role_id": "field_sales_executive"
+   }
+  ]
+ },
+ "checks": "Group 4: Bharatpur cards (JFS Services, Smart Sun Power, Paytm, Ascend Bizcap Bharatpur) skipped; Hyderabad telecaller result skipped; Telecalling Executive card with truncated employer and jobhai back-office card without title skipped; generic city totals (jobhai 937, broxer 78) not recorded; Solarize FSE copied once."
+}

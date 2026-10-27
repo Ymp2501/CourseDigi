@@ -1,0 +1,127 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "parallel_web_search",
+ "fetched_at": "2026-10-27T13:52:23Z",
+ "city": "agra",
+ "role_hint": "accounts_assistant",
+ "query": "cashier jobs in Agra apna | site:myworkapp.in accountant Agra | pharmacy assistant jobs Agra workindia jobhai",
+ "page_url": null,
+ "request": {
+  "objective": "Find current accounts assistant, cashier, pharmacy assistant job cards in Agra on job apps apna, workindia, jobhai, myworkapp, broxer (title, employer, salary, experience, posted)",
+  "search_queries": [
+   "cashier jobs in Agra apna",
+   "site:myworkapp.in accountant Agra",
+   "pharmacy assistant jobs Agra workindia jobhai"
+  ]
+ },
+ "response": {
+  "search_id": "search_5bb8fe5370c58ed7405261ee717eef36",
+  "results": [
+   {
+    "url": "https://broxer.com/retail-jobs-in-agra",
+    "title": "Retail Jobs in Agra – 10K+ Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://broxer.com/jobs-in-agra",
+    "title": "Jobs in Agra – 78 Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/job/agra/accountant-516766800",
+    "title": "Accountant in Divine Tradecorp Exim Private Limited, Civil Lines, Agra | apna.co",
+    "publish_date": "2026-10-22"
+   },
+   {
+    "url": "https://apna.co/job/agra/accountant-907795370",
+    "title": "Accountant in S T Green Energy LLP, Shastri Puram, Agra | apna.co",
+    "publish_date": "2026-09-23"
+   },
+   {
+    "url": "https://apna.co/jobs/pharmacy-hospital-jobs-in-agra",
+    "title": "Pharmacy Hospital Jobs In Agra - 141+ Vacancies in October 2026 | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/job/agra/assistant-account-executive-653473910",
+    "title": "Assistant Account Executive 653473910",
+    "publish_date": "2026-10-22"
+   },
+   {
+    "url": "https://apna.co/jobs/accounts_finance-jobs-in-agra",
+    "title": "Accounts Finance Jobs In Agra - 678+ Vacancies in August 2026 | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://broxer.com/indeed-jobs-in-agra",
+    "title": "Indeed Jobs in Agra – 102 Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/job/agra/asst-operations-manager-female-204225952",
+    "title": "Asst.Operations Manager(Female) in Medicure Organic, New Agra Colony, Agra | apna.co",
+    "publish_date": "2026-08-21"
+   },
+   {
+    "url": "https://apna.co/jobs/title_accountant-jobs-in-agra",
+    "title": "Accountant Jobs In Agra - 163+ Vacancies in August 2026 | apna.co",
+    "publish_date": null
+   }
+  ]
+ },
+ "extracted": {
+  "postings": [
+   {
+    "title": "Accounts Manager",
+    "company": "Bachoomal Sons",
+    "location": "Agra, Uttar Pradesh, India",
+    "experience_text": "",
+    "salary_text": "INR 30,000 – INR 40,000 / month",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "2 weeks ago",
+    "job_url": "https://broxer.com/retail-jobs-in-agra#0",
+    "snippet": "",
+    "source_domain": "broxer.com"
+   },
+   {
+    "title": "Accountant",
+    "company": "Divine Tradecorp Exim Private Limited",
+    "location": "Chatta Bazar, Agra Civil Lines, Agra",
+    "experience_text": "Min. 3 years",
+    "salary_text": "22,000 - 27,000 INR",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full Time",
+    "posted_text": "2026-10-22",
+    "job_url": "https://apna.co/job/agra/accountant-516766800#0",
+    "snippet": "",
+    "source_domain": "apna.co"
+   },
+   {
+    "title": "Assistant Account Executive",
+    "company": "Ashtvinayak Retails Private Limited",
+    "location": "Rohta, Agra",
+    "experience_text": "Any experience",
+    "salary_text": "",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full Time",
+    "posted_text": "2026-10-22",
+    "job_url": "https://apna.co/job/agra/assistant-account-executive-653473910#0",
+    "snippet": "",
+    "source_domain": "apna.co"
+   }
+  ],
+  "portal_counts": [
+   {
+    "domain": "apna.co",
+    "count": 141,
+    "text": "Pharmacy Hospital Jobs In Agra - 141+ Vacancies in October 2026",
+    "role_id": "pharmacy_assistant"
+   }
+  ]
+ },
+ "checks": "Extra app-focused search for group 5: S T Green Energy card already in the main group-5 file (not repeated); Medicure Organic page dated 2026-08-21 (before cutoff, last date passed) skipped; apna accounts/accountant listing pages labelled August 2026 skipped (incl. their counts); Gorakhpur/Lucknow/Delhi/Pune broxer cards and Swiggy delivery gig skipped; no myworkapp result."
+}

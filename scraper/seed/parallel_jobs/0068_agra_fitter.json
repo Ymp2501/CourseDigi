@@ -1,0 +1,77 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "parallel_web_search",
+ "fetched_at": "2026-10-27T13:52:23Z",
+ "city": "agra",
+ "role_hint": "fitter",
+ "query": "car mechanic jobs in Agra apna | site:myworkapp.in mechanic Agra | fitter plumber jobs Agra workindia jobhai",
+ "page_url": null,
+ "request": {
+  "objective": "Find current fitter, CNC operator, plumber, car mechanic job cards in Agra on job apps apna, workindia, jobhai, myworkapp, broxer (title, employer, salary, experience, posted)",
+  "search_queries": [
+   "car mechanic jobs in Agra apna",
+   "site:myworkapp.in mechanic Agra",
+   "fitter plumber jobs Agra workindia jobhai"
+  ]
+ },
+ "response": {
+  "search_id": "search_e3e51beaf85144266c0fcec4d4347e5a",
+  "results": [
+   {
+    "url": "https://www.quikr.com/jobs/iti-diesel-mechanic+agra+zwqxj4157493934",
+    "title": "Iti Diesel Mechanic 2026-27 Job Vacancy, Agra - QuikrJobs",
+    "publish_date": "2026-10-12"
+   },
+   {
+    "url": "https://apna.co/jobs/role_cnc_machine_operator-jobs-in-agra",
+    "title": "Role Cnc Machine Operator Jobs In Agra - 147+ Vacancies in August 2026 | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/jobs/vmc_operator-jobs-in-agra",
+    "title": "Vmc Operator Jobs In Agra - Latest Vacancies in August 2026 | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/jobs/iti_turner-freshers-jobs-in-agra",
+    "title": "Iti Turner Freshers Jobs In Agra - Latest Vacancies in August 2026 | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://broxer.com/jobs-in-agra",
+    "title": "Jobs in Agra – 78 Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://broxer.com/car-mechanic-that-comes-to-you-me-jobs",
+    "title": "Car Mechanic That Comes To You Me Jobs – 3 Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://broxer.com/indeed-jobs-in-agra",
+    "title": "Indeed Jobs in Agra – 102 Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://broxer.com/me-car-mechanic-jobs-in-shop",
+    "title": "Me Car Mechanic Jobs in Shop – 2 Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://broxer.com/part-work-agra-jobs-in-time",
+    "title": "Part Work Agra Jobs in Time – 306 Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://broxer.com/auto-repair-me-jobs",
+    "title": "Auto Repair Me Jobs – 2 Openings · Broxer",
+    "publish_date": null
+   }
+  ]
+ },
+ "extracted": {
+  "postings": [],
+  "portal_counts": []
+ },
+ "checks": "Extra app-focused search for group 2: no usable Agra card. quikr Agra mechanic/fitter cards posted by Individual; apna CNC/VMC/ITI-turner Agra pages labelled August 2026 (before cutoff) and showing Ghaziabad cards; broxer car-mechanic pages list Ahmedabad/Dubai/UK/Coimbatore/Mumbai; broxer Agra 'Delivery Boy 36k-54k' gig claim skipped."
+}

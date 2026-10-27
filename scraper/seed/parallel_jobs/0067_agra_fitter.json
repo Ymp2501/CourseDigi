@@ -1,0 +1,92 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "parallel_web_search",
+ "fetched_at": "2026-10-27T13:52:23Z",
+ "city": "agra",
+ "role_hint": "fitter",
+ "query": "fitter CNC operator jobs Agra | plumber jobs Agra apna | car mechanic vacancy Agra salary",
+ "page_url": null,
+ "request": {
+  "objective": "Find current entry-level fitter, CNC operator, plumber, car mechanic job postings in Agra, Uttar Pradesh, India (title, employer, salary, experience, posted date)",
+  "search_queries": [
+   "fitter CNC operator jobs Agra",
+   "plumber jobs Agra apna",
+   "car mechanic vacancy Agra salary"
+  ]
+ },
+ "response": {
+  "search_id": "search_891486f0adadd3d73b1050a9f44ab54d",
+  "results": [
+   {
+    "url": "https://www.quikr.com/jobs/iti-diesel-mechanic+agra+zwqxj4157493934",
+    "title": "Iti Diesel Mechanic 2026-27 Job Vacancy, Agra - QuikrJobs",
+    "publish_date": "2026-10-12"
+   },
+   {
+    "url": "https://apna.co/job/greater-noida/fabrication-fitter-772503078",
+    "title": "Fabrication Fitter in A.K. Hi-Tech Engineers, Surajpur, Greater Noida | apna.co",
+    "publish_date": "2026-10-19"
+   },
+   {
+    "url": "https://apna.co/jobs/vmc_operator-jobs-in-agra",
+    "title": "Vmc Operator Jobs In Agra - Latest Vacancies in August 2026 | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.diecastingindia.com/jobs.html",
+    "title": "We are showcasing",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/job/manesar/fitter-980861435",
+    "title": "Fitter in Lakshaya Engineers & Contractors, Banskushla Gurgaon, Manesar | apna.co",
+    "publish_date": "2026-10-22"
+   },
+   {
+    "url": "https://www.dsgroup.com/careers/search",
+    "title": "dsgroup.com",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/jobs/title_fitter_technician-jobs-in-durgapur",
+    "title": "Fitter Technician Jobs In Durgapur - Latest Vacancies in October 2026 | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.dsgroup.com/careers/current-openings",
+    "title": "Latest Job Openings & Career Growth | DS Group",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.itijobsbeta.com/2026/09/ncrtc-recruitment-2026-permanent-job.html",
+    "title": "NCRTC Recruitment 2026 Permanent Job for ITI and Diploma",
+    "publish_date": "2026-09-11"
+   },
+   {
+    "url": "https://www.jobhai.com/cnc-machine-operator-jobs-in-jaipur-cjrl",
+    "title": "3 CNC Machine Operator Jobs in Jaipur",
+    "publish_date": null
+   }
+  ]
+ },
+ "extracted": {
+  "postings": [
+   {
+    "title": "Area Sales Manager Agra",
+    "company": "DS Group (Dharampal Satyapal Foods)",
+    "location": "Agra, Uttar Pradesh",
+    "experience_text": "5-9 years",
+    "salary_text": "",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full time",
+    "posted_text": "2026-10-13",
+    "job_url": "https://www.dsgroup.com/careers/current-openings#0",
+    "snippet": "",
+    "source_domain": "dsgroup.com"
+   }
+  ],
+  "portal_counts": []
+ },
+ "checks": "Group 2 (fitter, CNC, plumber, car mechanic): quikr Agra ITI Fitter / Moulder / Mechanic cards are 'Posted by Individual' (skipped); quikr Bike mechanic and AutoCAD cards show no location (skipped); apna VMC page labelled August 2026 (skipped, no count); Greater Noida, Manesar, Aligarh, Durgapur, Jaipur, Udaipur cards and NCRTC govt notice skipped; DS Group Agra card copied once."
+}

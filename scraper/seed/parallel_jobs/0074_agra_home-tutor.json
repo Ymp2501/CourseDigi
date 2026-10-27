@@ -1,0 +1,92 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "parallel_web_search",
+ "fetched_at": "2026-10-27T13:52:23Z",
+ "city": "agra",
+ "role_hint": "home_tutor",
+ "query": "tailor jobs in Agra apna | site:myworkapp.in teacher Agra | social media executive jobs Agra broxer jobhai",
+ "page_url": null,
+ "request": {
+  "objective": "Find current nursery teacher, tutor, social media executive, computer hardware technician, tailor job cards in Agra on job apps apna, workindia, jobhai, myworkapp, broxer (title, employer, salary, experience, posted)",
+  "search_queries": [
+   "tailor jobs in Agra apna",
+   "site:myworkapp.in teacher Agra",
+   "social media executive jobs Agra broxer jobhai"
+  ]
+ },
+ "response": {
+  "search_id": "search_39b8f7ebafa6ddbcf8e226e11faf550e",
+  "results": [
+   {
+    "url": "https://broxer.com/jobs-in-agra",
+    "title": "Jobs in Agra – 78 Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/jobs/teaching-and-freshers-jobs-in-agra",
+    "title": "Teaching Freshers Jobs In Agra - 23+ Vacancies in October 2026 | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/job/agra/teachers-pre-primary-to-grade-xii-school-coordinat-588591219",
+    "title": "Teachers (Pre-Primary To Grade XII) & School Coordinator / Vice Principal in Dujoy Energyy Private Limited, Shastri Puram, Agra | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://in.jobsora.com/jobs-teacher-agra-district",
+    "title": "Urgent! Teacher jobs in Agra District - August 2026 - 22 current vacancies | Jobsora",
+    "publish_date": null
+   },
+   {
+    "url": "https://broxer.com/indeed-jobs-in-agra",
+    "title": "Indeed Jobs in Agra – 102 Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/jobs/teaching-and-full-time-jobs-in-agra",
+    "title": "Teaching Full Time Jobs In Agra - 33+ Vacancies in October 2026 | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://broxer.com/content-writing-jobs-in-agra",
+    "title": "Content & Writing Jobs in Agra – 0 Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://broxer.com/design-jobs-in-agra",
+    "title": "Design Jobs in Agra – 6 Openings · Broxer",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.workindia.in/teacher-jobs-in-agra",
+    "title": "301 Moved Permanently",
+    "publish_date": null
+   },
+   {
+    "url": "https://broxer.com/software-development-jobs-in-agra",
+    "title": "Software Development Jobs in Agra – 0 Openings · Broxer",
+    "publish_date": null
+   }
+  ]
+ },
+ "extracted": {
+  "postings": [
+   {
+    "title": "Inventory Management Executive",
+    "company": "Prakash Agricultural Industries Pvt Ltd",
+    "location": "Agra, Uttar Pradesh, India",
+    "experience_text": "",
+    "salary_text": "INR 10,000 – INR 15,000 / month",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "2 days ago",
+    "job_url": "https://broxer.com/jobs-in-agra#0",
+    "snippet": "",
+    "source_domain": "broxer.com"
+   }
+  ],
+  "portal_counts": []
+ },
+ "checks": "Extra app-focused search for group 6: Dujoy/Shri Ram International School teacher card has last date 7 Aug 2026 (expired) and Kiraoli address, skipped; jobsora page labelled August 2026 skipped; WorkIndia teacher cards posted 21/6/2026 and 3/2 (stale) skipped; apna teaching listing pages show only Lucknow/Ghaziabad/Delhi cards (teaching counts not for a searched role, not recorded); broxer Editor card without employer and Zepto delivery skipped."
+}

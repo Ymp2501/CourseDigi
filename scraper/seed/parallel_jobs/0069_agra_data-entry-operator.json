@@ -1,0 +1,176 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "parallel_web_search",
+ "fetched_at": "2026-10-27T13:52:23Z",
+ "city": "agra",
+ "role_hint": "data_entry_operator",
+ "query": "data entry operator jobs Agra | back office jobs Agra apna | store keeper vacancy Agra salary",
+ "page_url": null,
+ "request": {
+  "objective": "Find current entry-level data entry operator, back office, store keeper job postings in Agra, Uttar Pradesh, India (title, employer, salary, experience, posted date)",
+  "search_queries": [
+   "data entry operator jobs Agra",
+   "back office jobs Agra apna",
+   "store keeper vacancy Agra salary"
+  ]
+ },
+ "response": {
+  "search_id": "search_1c58994a34d4060bee71bfe8776d616d",
+  "results": [
+   {
+    "url": "https://in.indeed.com/q-operator-l-agra,-uttar-pradesh-jobs.html",
+    "title": "11 Operator Jobs and Vacancies in Agra, Uttar Pradesh - 20 October 2026 | Indeed",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.corpzop.com/jobs/data-entry-operator-full-time-agra-uttar-pradesh",
+    "title": "Urgent hiring Data entry Operator in Agra - Join Private Bank - CorpZop",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.simplyhired.co.in/job/N409OdhBpBspT5UKhw0fz9dz1IzXy_Pt49GcnqKJmvpyiw4uCwO_wA",
+    "title": "Data Entry Operator (DEO) - CBSL Group | Agra, Uttar Pradesh",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/job/agra/data-entry-operator-717756937",
+    "title": "Data Entry Operator in Inforfic Infotech, Rakabganj, Agra | apna.co",
+    "publish_date": null
+   },
+   {
+    "url": "https://in.indeed.com/q-store-keeper,back-office,office-assistant-l-agra,-uttar-pradesh-jobs.html",
+    "title": "15 Store Keeper,back Office,office Assistant Jobs and Vacancies in Agra, Uttar Pradesh - 4 September 2026 | Indeed",
+    "publish_date": null
+   },
+   {
+    "url": "https://in.indeed.com/q-data-entry-clerk-l-agra-uttar-pradesh-jobs.html",
+    "title": "9 Data Entry Clerk Jobs and Vacancies in Agra, Uttar Pradesh - 20 October 2026 | Indeed",
+    "publish_date": null
+   },
+   {
+    "url": "https://in.indeed.com/q-data-entry-clerk-l-agra,-uttar-pradesh-jobs.html",
+    "title": "9 Data Entry Clerk Jobs and Vacancies in Agra, Uttar Pradesh - 20 October 2026 | Indeed",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.corpzop.com/jobs/computer-operator-data-entry-executive-job-in-agra",
+    "title": "Computer Operator Job in Agra | Data Entry Executive | Part-Time Job - CorpZop",
+    "publish_date": null
+   },
+   {
+    "url": "https://in.indeed.com/q-data-entry-operator-l-agra,-uttar-pradesh-jobs.html",
+    "title": "Data entry operator jobs in Agra, Uttar Pradesh",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/jobs/apna_mart-jobs",
+    "title": "Apna Mart Jobs - Latest Vacancies in September 2026 | apna.co",
+    "publish_date": null
+   }
+  ]
+ },
+ "extracted": {
+  "postings": [
+   {
+    "title": "Data entry operator",
+    "company": "Sankalp Manpower Services",
+    "location": "Agra, Uttar Pradesh",
+    "experience_text": "",
+    "salary_text": "₹10,731.20 - ₹31,490.56 a month",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Part-time, Full-time",
+    "posted_text": "",
+    "job_url": "https://in.indeed.com/q-operator-l-agra,-uttar-pradesh-jobs.html#0",
+    "snippet": "",
+    "source_domain": "in.indeed.com"
+   },
+   {
+    "title": "Data Entry Operator (Full-time) - Agra",
+    "company": "Private sector bank (name not shown)",
+    "location": "Agra, Uttar Pradesh, IN",
+    "experience_text": "Fresher Jobs",
+    "salary_text": "₹10,000 - ₹14,600 /monthly",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full Time",
+    "posted_text": "",
+    "job_url": "https://www.corpzop.com/jobs/data-entry-operator-full-time-agra-uttar-pradesh#0",
+    "snippet": "",
+    "source_domain": "corpzop.com"
+   },
+   {
+    "title": "Data Entry Operator (DEO)",
+    "company": "CBSL Group",
+    "location": "Agra District Court, Civil Lines, Agra, Uttar Pradesh",
+    "experience_text": "",
+    "salary_text": "Up to ₹7,500 a month",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full-time",
+    "posted_text": "1 day ago",
+    "job_url": "https://www.simplyhired.co.in/job/N409OdhBpBspT5UKhw0fz9dz1IzXy_Pt49GcnqKJmvpyiw4uCwO_wA#0",
+    "snippet": "",
+    "source_domain": "simplyhired.co.in"
+   },
+   {
+    "title": "Data Entry Operator",
+    "company": "Inforfic Infotech",
+    "location": "Rakabganj, Agra",
+    "experience_text": "Any experience",
+    "salary_text": "₹8,000 - ₹10,000 monthly",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full Time",
+    "posted_text": "",
+    "job_url": "https://apna.co/job/agra/data-entry-operator-717756937#0",
+    "snippet": "",
+    "source_domain": "apna.co"
+   },
+   {
+    "title": "SAP Data Entry Operator",
+    "company": "",
+    "location": "Sanjay Place, Agra, Uttar Pradesh",
+    "experience_text": "Min. Experience : 3 to 5…",
+    "salary_text": "",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "",
+    "job_url": "https://in.indeed.com/q-store-keeper,back-office,office-assistant-l-agra,-uttar-pradesh-jobs.html#0",
+    "snippet": "",
+    "source_domain": "in.indeed.com"
+   },
+   {
+    "title": "Back Office Executive",
+    "company": "Raghunandan Money",
+    "location": "Sanjay Place, Agra, Uttar Pradesh",
+    "experience_text": "",
+    "salary_text": "",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "",
+    "posted_text": "",
+    "job_url": "https://in.indeed.com/q-store-keeper,back-office,office-assistant-l-agra,-uttar-pradesh-jobs.html#1",
+    "snippet": "",
+    "source_domain": "in.indeed.com"
+   },
+   {
+    "title": "Computer Operator / Data Entry Executive Job in Agra - Part time",
+    "company": "",
+    "location": "Agra, Uttar Pradesh, India",
+    "experience_text": "1 to 3 Years",
+    "salary_text": "₹7,000 - ₹9,000 /monthly",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full Time",
+    "posted_text": "",
+    "job_url": "https://www.corpzop.com/jobs/computer-operator-data-entry-executive-job-in-agra#0",
+    "snippet": "",
+    "source_domain": "corpzop.com"
+   }
+  ],
+  "portal_counts": []
+ },
+ "checks": "Group 3: Indeed data-entry-clerk pages repeat the Sankalp card (copied once); zap media Data Entry Executive (no location) and a Computer Operator snippet without employer skipped; Apna Mart Hugli/Asansol skipped; CorpZop employers unnamed in excerpt."
+}

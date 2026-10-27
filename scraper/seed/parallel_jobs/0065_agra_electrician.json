@@ -1,0 +1,92 @@
+{
+ "format": "coursedigi.firecrawl_jobs.v1",
+ "tool": "parallel_web_search",
+ "fetched_at": "2026-10-27T13:52:23Z",
+ "city": "agra",
+ "role_hint": "electrician",
+ "query": "electrician jobs Agra fresher | solar technician EV technician jobs Agra apna | telecom technician vacancy Agra salary",
+ "page_url": null,
+ "request": {
+  "objective": "Find current entry-level electrician, solar technician, EV technician, telecom technician job postings in Agra, Uttar Pradesh, India (title, employer, salary, experience, posted date)",
+  "search_queries": [
+   "electrician jobs Agra fresher",
+   "solar technician EV technician jobs Agra apna",
+   "telecom technician vacancy Agra salary"
+  ]
+ },
+ "response": {
+  "search_id": "search_483e72a42dd222447fa9b427bafb4041",
+  "results": [
+   {
+    "url": "https://ncrtc.in/wp-content/uploads/2026/09/322026VacancyNoticeforOnM.pdf",
+    "title": "NCRTC Vacancy Notice No. 32/2026 (O&M staff)",
+    "publish_date": "2026-09-09"
+   },
+   {
+    "url": "https://applynear.com/jobs/in/agra",
+    "title": "29 Jobs in Agra | ApplyNear",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.unojobs.com/in/jobs/fresher-electrical-engineer-jobs-in-ahmedabad",
+    "title": "Fresher Electrical Engineer Jobs in Ahmedabad 2026 — Live…",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.olx.in/uttar-pradesh_g2001176/jobs_c4",
+    "title": "24126 Jobs in Uttar Pradesh: Latest Job Vacancies & Openings | OLX",
+    "publish_date": null
+   },
+   {
+    "url": "https://apna.co/job/hyderabad-region/experienced-real-estate-telecaller-511791164",
+    "title": "EXPERIENCED REAL ESTATE TELECALLER in Vistara Prime (OPC) Private Limited, Kukatpally, Hyderabad Region | apna.co",
+    "publish_date": "2026-10-26"
+   },
+   {
+    "url": "https://www.irecsolarcareermap.org/",
+    "title": "Home | Solar Career Map",
+    "publish_date": "2015-08-07"
+   },
+   {
+    "url": "https://upmetrorail.com/operations",
+    "title": "Uttar Pradesh Metro Rail Corporation - Official Website of UPMRC",
+    "publish_date": null
+   },
+   {
+    "url": "https://in.indeed.com/q-talent-l-agra,-uttar-pradesh-jobs.html",
+    "title": "23 Talent Jobs and Vacancies in Agra, Uttar Pradesh - 12 July 2026 | Indeed",
+    "publish_date": null
+   },
+   {
+    "url": "https://www.indeed.com/q-ev-solar-jobs-jobs.html",
+    "title": "Ev Solar Jobs, Employment | Indeed",
+    "publish_date": null
+   },
+   {
+    "url": "https://in.indeed.com/q-shiv-technoligies-jobs.html",
+    "title": "1 Shiv Technoligies Jobs and Vacancies - 23 October 2026 | Indeed",
+    "publish_date": null
+   }
+  ]
+ },
+ "extracted": {
+  "postings": [
+   {
+    "title": "Web Developer",
+    "company": "Shiv Technoligies",
+    "location": "Agra, Uttar Pradesh",
+    "experience_text": "Total work: 1 year (Preferred)",
+    "salary_text": "₹9,000 - ₹25,000 a month",
+    "education_text": "",
+    "skills_listed": [],
+    "employment_type": "Full-time, Part-time, Permanent, Fresher, Internship, Freelance, Volunteer",
+    "posted_text": "",
+    "job_url": "https://in.indeed.com/q-shiv-technoligies-jobs.html#0",
+    "snippet": "",
+    "source_domain": "in.indeed.com"
+   }
+  ],
+  "portal_counts": []
+ },
+ "checks": "Group 1 (electrician, solar, EV, telecom technician): no electrician/solar/EV/telecom card for Agra in the excerpts; skipped NCRTC govt notice, UPMRC tenders, Indeed Agra page dated 12 Jul 2026 (before 2026-08-28), Ahmedabad/US/Hyderabad/Lucknow/Noida/Kanpur pages, ApplyNear generic city total; kept 1 other-role Agra card."
+}
