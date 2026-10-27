@@ -153,6 +153,8 @@ The website's 30-day job window ends on the newest date in the data, but only wh
    with the same location / salary / PII rules as the earlier hand-made files (see the script's docstring).
    Employers that look like a private person's name are listed as `check:`; drop them with `--drop ID`.
 3. `import-apify-seed && parse && tag && export`, copy the exports to `exports/`, and add the runs to MANIFEST.md.
+4. Update the home page's built-in numbers: `cd ../backend && .venv/bin/coursedigi-backend site-stats` (writes
+   `web/src/data/site-stats.json`; the backend test `test_site_stats.py` fails until you do), then commit it.
 
 ## Firecrawl job collection (paid API, disabled by default)
 

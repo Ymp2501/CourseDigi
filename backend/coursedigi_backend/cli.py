@@ -201,6 +201,18 @@ def recommend_cmd(
     sys.stdout.write("\n")
 
 
+@app.command("site-stats")
+def site_stats_cmd(
+    out: Optional[Path] = typer.Option(None, help="Output file (default: web/src/data/site-stats.json)."),
+) -> None:
+    """Rewrite the home page's built-in numbers from the data in the repository (in-memory SQLite, no DB needed).
+    Run it after updating shared/ or scraper/exports/; tests/test_site_stats.py fails until you do."""
+    from .site_stats import SITE_STATS_FILE, write
+
+    stats = write(out or SITE_STATS_FILE)
+    typer.echo(json.dumps(stats))
+
+
 @app.command("examples")
 def examples_cmd(
     out: Path = typer.Option(Path(__file__).resolve().parent.parent / "examples", help="Output directory."),

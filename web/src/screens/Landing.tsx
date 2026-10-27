@@ -14,14 +14,14 @@ import { useHeroFlag } from '../components/PageHero';
 import { Link } from '../lib/router';
 import { reducedMotion, useLive, useReveal } from '../lib/useReveal';
 import { getFields, getStats, isMockApi, type FieldSummary, type SiteStats } from '../api';
+import snapshotStats from '../data/site-stats.json';
 
 // Stats panel: live numbers from GET /stats (hybrid mode). Until they arrive (the free API host sleeps and can take
 // up to a minute to wake), and in mock mode, this snapshot of the real numbers shows, so the panel is never empty.
-// Refresh it from GET /stats when the data changes a lot (last: 2026-10-08).
+// The snapshot is generated from the data in the repository (`coursedigi-backend site-stats` writes
+// src/data/site-stats.json; a back-end test fails while it is out of date), so it is always the real size.
 const STAT_KEYS = ['courses', 'skills', 'jobCities', 'jobPosts'] as const;
-const SNAPSHOT_STATS: SiteStats = {
-  courses: 586, freeCourses: 431, paidCourses: 155, hindiCourses: 216, skills: 210, roles: 80, fields: 24, jobCities: 21, jobPosts: 3080,
-};
+const SNAPSHOT_STATS: SiteStats = snapshotStats;
 /** Keep asking while the API wakes up: a few tries a few seconds apart, then give up quietly. */
 async function patiently<T>(load: () => Promise<T>, tries = 6): Promise<T> {
   for (let i = 1; ; i++) {
