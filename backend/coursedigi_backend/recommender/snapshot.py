@@ -221,6 +221,18 @@ class Snapshot:
         dates = [d for j in self.jobs for d in (j.posted_on, j.seen_on, j.listed_on) if d is not None]
         dates += [d for days in self.job_counts.values() for d, _ in days]
         self.jobs_through: dt.date | None = max(dates) if dates else None
+        # ... and per city: each city's window ends on ITS newest date, so one city collected a day later (or a few
+        # cards dated the day they were found) never shifts every other city's window
+        by_city: dict[str, dt.date] = {}
+        for j in self.jobs:
+            for d in (j.posted_on, j.seen_on, j.listed_on):
+                if d is not None and d > by_city.get(j.city_id, dt.date.min):
+                    by_city[j.city_id] = d
+        for (c, _r), days in self.job_counts.items():
+            for d, _n in days:
+                if d > by_city.get(c, dt.date.min):
+                    by_city[c] = d
+        self.jobs_through_by_city: dict[str, dt.date] = by_city
         self.courses_by_skill: dict[str, list[CourseDef]] = defaultdict(list)
         for c in sorted(self.courses.values(), key=lambda c: c.id):
             for s in c.skills:

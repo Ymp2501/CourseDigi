@@ -262,16 +262,20 @@ function RoleJobs({ role, city, cityId }: { role: RoleMatch; city: City | null; 
   return (
     <>
       <JobCount as="h3" n={n} city={name} days={30} asOf={role.jobsAsOf ?? new Date().toISOString().slice(0, 10)} />
-      {n > 0 && <p className="muted jobbox__sample">{t('jobs.sample')}</p>}
-      {jobs.length > 0 && (
+      {jobs.length > 0 ? (
         <ul className="jobbox__list">
           {jobs.slice(0, 3).map((j) => <li key={j.id}><JobCard job={j} /></li>)}
         </ul>
+      ) : (
+        // no post cards to show: say it is a sample and point to the job sites and the Jobs page instead
+        <>
+          {n > 0 && <p className="muted jobbox__sample">{t('jobs.sample')}</p>}
+          <SearchLinks links={role.searchLinks ?? []} />
+          <Link className="text-link" to={`/jobs?city=${encodeURIComponent(cityId)}&role=${encodeURIComponent(role.roleId)}`}>
+            {t('jobs.openPage')} <ArrowRight />
+          </Link>
+        </>
       )}
-      <SearchLinks links={role.searchLinks ?? []} />
-      <Link className="text-link" to={`/jobs?city=${encodeURIComponent(cityId)}&role=${encodeURIComponent(role.roleId)}`}>
-        {t('jobs.openPage')} <ArrowRight />
-      </Link>
     </>
   );
 }

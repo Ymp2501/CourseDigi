@@ -483,3 +483,20 @@ def test_handmade_job_order():
     snap = Snapshot(skills={}, roles={}, courses={}, cities={},
                     jobs=(j("a", dt.date(2026, 9, 1)), j("b", dt.date(2026, 9, 3), False), j("c", dt.date(2026, 9, 3))))
     assert [x.id for x in snap.jobs] == ["c", "b", "a"]  # newest first; posted before seen on the same day
+
+
+def test_each_city_has_its_own_window(snap):
+    """A city collected a day later must not shift another city's 30-day window (2026-10-27: a few Agra cards
+    dated the day they were found had moved every city's window and dropped their oldest day)."""
+    from dataclasses import replace
+
+    d = dt.date
+    counts = {("jaipur", "data_entry"): ((d(2026, 9, 26), 5), (d(2026, 10, 26), 1)),
+              ("lucknow", "data_entry"): ((d(2026, 9, 26), 7), (d(2026, 10, 27), 2))}
+    s2 = replace(snap, jobs=(), job_counts=counts)
+    today = d(2026, 10, 28)
+    assert catalog.window_end(s2, today, "jaipur") == d(2026, 10, 26)
+    assert catalog.window_end(s2, today, "lucknow") == d(2026, 10, 27)
+    got = catalog.post_counts(s2, today)
+    assert got[("jaipur", "data_entry")] == 6  # 26 Sep is still inside Jaipur's window (26 Sep .. 26 Oct)
+    assert got[("lucknow", "data_entry")] == 2  # 26 Sep is outside Lucknow's (27 Sep .. 27 Oct)

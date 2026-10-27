@@ -1044,7 +1044,7 @@ def recommend(
             "fit": e.fit,
             "recentJobs": jobs,
             "jobsCount": jobs_count,
-            "jobsAsOf": window_end(snap, today).isoformat(),
+            "jobsAsOf": window_end(snap, today, area.home.id).isoformat(),
             "searchLinks": search_links(cfg.job_search_links, role_search_phrase(e.role), area.home.name.en),
         })
     notes: list[Bi] = []
