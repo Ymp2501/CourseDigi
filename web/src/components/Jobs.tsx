@@ -48,14 +48,13 @@ export function SearchLinks({ links }: { links: SearchLink[] }) {
 }
 
 /**
- * "14 job posts found in Jaipur in the 30 days up to 3 Oct" with the number drawn large — the number appears once.
- * `asOf` (YYYY-MM-DD) is the window's last day: today, or the last job-collection date when that is earlier, so the
- * sentence stays true as the data ages. (The sentence is translated as a whole; we only wrap the {n} part.)
+ * "14 job posts found in Jaipur in the last 30 days" with the number drawn large — the number appears once.
+ * (The sentence is translated as a whole; we only wrap the {n} part.)
  */
-export function JobCount({ n, city, days, asOf, as: H = 'h2', id }: { n: number; city: string; days: number; asOf: string; as?: 'h2' | 'h3'; id?: string }) {
-  const { t, num, date } = useI18n();
-  if (!n) return <H id={id} className="jobbox__head">{t('jobs.none.body', { city, date: date(asOf) })}</H>;
-  const [a, b = ''] = t('jobs.found', { n: '\u0001', city, days, date: date(asOf) }).split('\u0001');
+export function JobCount({ n, city, days, as: H = 'h2', id }: { n: number; city: string; days: number; as?: 'h2' | 'h3'; id?: string }) {
+  const { t, num } = useI18n();
+  if (!n) return <H id={id} className="jobbox__head">{t('jobs.none.body', { city })}</H>;
+  const [a, b = ''] = t('jobs.found', { n: '\u0001', city, days }).split('\u0001');
   return <H id={id} className="jobbox__head">{a}<span className="jobbox__n">{num(n)}</span>{b}</H>;
 }
 

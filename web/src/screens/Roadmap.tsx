@@ -198,10 +198,10 @@ function RoadmapView({ plan }: { plan: JobPlan }) {
           <strong>{pick(selected.title)}.</strong> {pick(selected.reason)}
         </p>
         {selected.fit === 'stretch' && <p className="jobbox__flag"><Chip tone="warn">{t('roadmap.stretch')}</Chip></p>}
+        {/* the longer view (the whole collection period, ~90 days) */}
+        <p className="jobbox__demand muted">{pick(selected.demand)}</p>
         {/* posts in the last 30 days: the count, then those posts as cards */}
         {hasJobs && <RoleJobs role={selected} city={city.data ?? null} cityId={answers.cityId!} />}
-        {/* the longer view (the whole collection period, ~90 days), kept apart at the bottom */}
-        <p className="jobbox__demand muted">{pick(selected.demand)}</p>
       </div>
       {hasJobs && <SafetyNote />}
     </>
@@ -261,7 +261,7 @@ function RoleJobs({ role, city, cityId }: { role: RoleMatch; city: City | null; 
   const name = city ? pick(city.name) : jobs[0] ? pick(jobs[0].cityName) : '';
   return (
     <>
-      <JobCount as="h3" n={n} city={name} days={30} asOf={role.jobsAsOf ?? new Date().toISOString().slice(0, 10)} />
+      <JobCount as="h3" n={n} city={name} days={30} />
       {jobs.length > 0 ? (
         <ul className="jobbox__list">
           {jobs.slice(0, 3).map((j) => <li key={j.id}><JobCard job={j} /></li>)}
