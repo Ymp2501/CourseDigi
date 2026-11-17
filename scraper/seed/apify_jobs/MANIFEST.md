@@ -486,6 +486,8 @@ plainly a private person's name were dropped by hand (`--drop`), counted in `ite
 
 | city | board | runs | items fetched | items kept in file | newest post |
 |---|---|---|---|---|---|
+| agra | indeed | 6 | 4 | 4 | 2026-11-15 |
+| agra | naukri | 6 | 117 | 115 | 2026-11-17 |
 | ahmedabad | indeed | 6 | 116 | 115 | 2026-10-26 |
 | ahmedabad | naukri | 6 | 146 | 145 | 2026-10-26 |
 | bengaluru | indeed | 6 | 115 | 115 | 2026-10-26 |
@@ -769,29 +771,41 @@ plainly a private person's name were dropped by hand (`--drop`), counted in `ite
 | 0838_naukri_guwahati_telecaller.json | UwwXM11V1fUJyT8MJ | guwahati | naukri | 20 | 20 | $0.0090 |
 | 0839_naukri_guwahati_accounts_assistant.json | FV1NezYS1mJvwThoJ | guwahati | naukri | 3 | 3 | $0.0022 |
 | 0840_naukri_guwahati_home_tutor.json | guzipHp1625irHLaJ | guwahati | naukri | 4 | 4 | $0.0026 |
+| 0841_indeed_agra_electrician.json | eGUyVxoHWqtHkR4db | agra | indeed | 1 | 1 | $0.0011 |
+| 0842_indeed_agra_fitter.json | NJ1rdNXP276WIghDE | agra | indeed | 0 | 0 | $0.0010 |
+| 0843_indeed_agra_data_entry_operator.json | lvlMLcC2jwbBaytdU | agra | indeed | 1 | 1 | $0.0011 |
+| 0844_indeed_agra_telecaller.json | CvYnUva7Nnp9SAZ1h | agra | indeed | 0 | 0 | $0.0010 |
+| 0845_indeed_agra_accounts_assistant.json | Z9UQOFR4Ul6PeE4Gi | agra | indeed | 1 | 1 | $0.0011 |
+| 0846_indeed_agra_home_tutor.json | cD4SW3x9DDMG1T4yq | agra | indeed | 1 | 1 | $0.0011 |
+| 0847_naukri_agra_electrician.json | JEtYgIrfShfTQoNGa | agra | naukri | 30 | 29 | $0.0130 |
+| 0848_naukri_agra_fitter.json | Y5oGhRkOsuZMu70Cd | agra | naukri | 30 | 29 | $0.0130 |
+| 0849_naukri_agra_data_entry_operator.json | 4TN4sox0hQoNpRNGo | agra | naukri | 2 | 2 | $0.0018 |
+| 0850_naukri_agra_telecaller.json | fI5geWwqpiFahXhxB | agra | naukri | 20 | 20 | $0.0090 |
+| 0851_naukri_agra_accounts_assistant.json | FCfK9YLimVaaO0bgH | agra | naukri | 25 | 25 | $0.0110 |
+| 0852_naukri_agra_home_tutor.json | UOJJovqvaGPxWMlLU | agra | naukri | 10 | 10 | $0.0050 |
 | 0743 re-run (verification, no seed file) | DrI2N5iMDAb5j1YVw | bhopal | naukri | 31 | 0 | $0.0134 |
 
-Runs with a seed file: **240** of 252 planned.
+Runs with a seed file: **252** of 252 planned.
 
-Not collected (12): 0841_indeed_agra_electrician.json, 0842_indeed_agra_fitter.json, 0843_indeed_agra_data_entry_operator.json, 0844_indeed_agra_telecaller.json, 0845_indeed_agra_accounts_assistant.json, 0846_indeed_agra_home_tutor.json, 0847_naukri_agra_electrician.json, 0848_naukri_agra_fitter.json, 0849_naukri_agra_data_entry_operator.json, 0850_naukri_agra_telecaller.json, 0851_naukri_agra_accounts_assistant.json, 0852_naukri_agra_home_tutor.json
-
-Estimated spend for this refresh: **$1.501** ($1.487 in the seed files, $0.0134 for the verification run).
+Estimated spend for this refresh: **$1.560** ($1.546 in the seed files, $0.0134 for the verification run).
 
 ### Notes on this refresh
 
-* **Stopped by Apify's monthly cap.** The 12 Agra runs (0841-0852) were refused with "Monthly usage hard
-  limit exceeded" and were never started, so Agra still carries its 2026-10-02 listings. Collect them
-  when the cap resets; the plan entries are unchanged and the file names are free.
+* **Agra came three weeks later.** Apify's monthly usage cap stopped the 12 Agra runs (0841-0852) on
+  2026-10-27; they were collected on 2026-11-17, once the cap reset, with the plan's own inputs. So Agra's
+  ads are dated up to 2026-11-14 while the other 20 cities stop at 2026-10-26. The export keeps roughly
+  three months, so this cost no other city anything: `job_listings.csv` went 4,848 -> 4,859 rows, Agra
+  38 -> 74, and four cities moved by one row through de-duplication.
 * **Naukri widens the search when a city has nothing.** For a city + role with no fresher ads, the actor
   returns ads from all over India instead of an empty list. Clearest in `0743_naukri_bhopal_accounts_assistant`
-  (50 items, none in Bhopal) and `0811_naukri_ranchi_electrician`. A second Bhopal run with the same input
-  behaved the same way, so it is the actor, not the input. Those items are kept as collected and carry
-  `location: "(outside the city)"`; `parse` drops them (`not_target_city`, 899 items in this rebuild).
+  (50 items, none in Bhopal), `0811_naukri_ranchi_electrician`, and the Agra runs `0847` (electrician) and
+  `0848` (fitter), where all 29 kept items each are from other cities. A second Bhopal run with the same
+  input behaved the same way, so it is the actor, not the input. Those items are kept as collected and
+  carry `location: "(outside the city)"`; `parse` drops them (`not_target_city`).
 * **Naukri ads with no date.** Internship ads sometimes have `createdDate: 0`, which the converter turns
-  into `posted_at: 1970-01-01` (37 items in 17 files, including files from the earlier sections). They are
-  outside the export window, so none reach `job_listings.csv` - checked after the rebuild.
-* Two runs returned an empty dataset for a real search (`0805`, `0810`, `0830`): the seed files are
-  present with `"items": []`.
+  into `posted_at: 1970-01-01` (37 items in 17 files). They are outside the export window, so none reach
+  `job_listings.csv` - checked after each rebuild.
+* Three runs returned an empty dataset for a real search (`0805`, `0810`, `0830`), as did the Agra Indeed
+  runs `0842` and `0844`: the seed files are present with `"items": []`. Indeed has very little in Agra -
+  6 runs returned 4 ads in total.
 * Rebuild after this refresh: `import-firecrawl-seed`, `import-apify-seed`, `parse`, `tag`, `export`.
-  `job_listings.csv` went from 3,859 to 4,827 rows; every city except Agra now has postings from 2026-10-26
-  (Varanasi 2026-10-24). The exporter dropped 5 rows for PII and 14 for a bad URL.
