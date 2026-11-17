@@ -1,7 +1,7 @@
 # CourseDigi
 
 CourseDigi gives low-income Indian job-seekers a personalised roadmap of courses
-toward realistic entry-level jobs, based on what employers in their city ask for.
+toward realistic, entry-level jobs, based on what employers in their city ask for.
 
 | Folder | What it is | Docs |
 |---|---|---|
