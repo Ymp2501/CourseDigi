@@ -1,5 +1,6 @@
 // #/founder: "From the founder's desk": the founder's full photo as a taped print (fixed in place) beside a short letter on a paper card
-// with a handwritten signature (photo on top on phones), then the vision and mission statements. Plain text in both languages (i18n keys founder.*).
+// with a handwritten signature (photo on top on phones), then the co-founder's letter laid out the same way (photo on the right
+// on wide screens), then the vision and mission statements. Plain text in both languages (i18n keys founder.*).
 // The handwriting fonts (Caveat, Kalam for Devanagari) are only loaded on this page.
 // Background: a real 3D wooden tabletop (Desk3D) in soft morning light, with nothing on it. While it loads, or without
 // WebGL, a drawn CSS wood shows instead.
@@ -10,6 +11,8 @@ import { Eyebrow } from '../components/Bits';
 import { Desk3D } from '../components/Desk3D';
 import photo640 from '../assets/founder-640.webp';
 import photo1024 from '../assets/founder-1024.webp';
+import coPhoto640 from '../assets/cofounder-640.webp';
+import coPhoto1024 from '../assets/cofounder-1024.webp';
 
 const FONTS_ID = 'founder-fonts';
 
@@ -64,6 +67,43 @@ export default function Founder() {
           </footer>
         </article>
         </div>
+
+        {/* The co-founder's letter: the same taped photo + paper letter, photo on the right on wide screens. */}
+        <section className="founder__top founder__top--co" aria-labelledby="co-title">
+        <figure className="founder__portrait">
+          <span className="letter__tape" aria-hidden="true" />
+          <img
+            src={coPhoto1024}
+            srcSet={`${coPhoto640} 640w, ${coPhoto1024} 1024w`}
+            sizes="(min-width: 56rem) 22rem, min(82vw, 20rem)"
+            width="1024"
+            height="1536"
+            alt={t('cofounder.name')}
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+        <article className="letter">
+          <h2 id="co-title" className="founder__h letter__title">{t('cofounder.title')}</h2>
+          <p>{t('cofounder.p1')}</p>
+          <p>{t('cofounder.p2')}</p>
+          <p>{t('cofounder.p3')}</p>
+          <p>{t('cofounder.hopeLead')}</p>
+          <ul className="letter__hopes">
+            {(['h1', 'h2', 'h3'] as const).map((k) => (
+              <li key={k}>
+                <strong>{t(`cofounder.${k}`)}</strong>
+                <span> {t(`cofounder.${k}b`)}</span>
+              </li>
+            ))}
+          </ul>
+          <p>{t('cofounder.close')}</p>
+          <footer className="letter__sign">
+            <span className="letter__hand">{t('cofounder.name')}</span>
+            <span className="letter__role">{t('cofounder.role')}</span>
+          </footer>
+        </article>
+        </section>
 
         <div className="founder__more">
           <section className="founder__card founder__card--vision" aria-labelledby="f-vision">
