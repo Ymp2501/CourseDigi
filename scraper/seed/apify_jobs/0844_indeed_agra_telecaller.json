@@ -1,0 +1,23 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "CvYnUva7Nnp9SAZ1h",
+ "fetched_at": "2026-11-17T07:08:10Z",
+ "city": "agra",
+ "source": "indeed",
+ "query": "title:(telecaller or \"field sales executive\")",
+ "location": "Agra",
+ "roles": [
+  "telecaller",
+  "field_sales_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 20,
+  "datePosted": "14"
+ },
+ "items_fetched": 0,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.001,
+ "items": []
+}

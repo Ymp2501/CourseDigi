@@ -1,0 +1,34 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "lvlMLcC2jwbBaytdU",
+ "fetched_at": "2026-11-17T07:07:40Z",
+ "city": "agra",
+ "source": "indeed",
+ "query": "title:(\"data entry operator\" or \"back office\" or \"store keeper\")",
+ "location": "Agra",
+ "roles": [
+  "data_entry_operator",
+  "back_office_executive",
+  "inventory_executive"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0011,
+ "items": [
+  {
+   "source_job_id": "80587fa0f31cd7ba",
+   "title": "Computer Operator / Data Entry Operator",
+   "company": "Gopi Krishna Saree House",
+   "location": "UP (outside the city)",
+   "employment_type": "Full-time",
+   "posted_at": "2026-11-15T11:14:41.554Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=80587fa0f31cd7ba"
+  }
+ ]
+}

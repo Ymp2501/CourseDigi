@@ -1,0 +1,132 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "UOJJovqvaGPxWMlLU",
+ "fetched_at": "2026-11-17T07:12:00Z",
+ "city": "agra",
+ "source": "naukri",
+ "query": "home tutor, nursery teacher, social media executive, computer hardware technician, tailor",
+ "location": "Agra",
+ "roles": [
+  "home_tutor",
+  "preschool_teacher",
+  "social_media_executive",
+  "hardware_technician",
+  "tailor"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 10,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.005,
+ "items": [
+  {
+   "source_job_id": "131126024617",
+   "title": "Operations Executive",
+   "company": "GVK Emergency Management and Research Institute (GVK EMRI)",
+   "location": "Agra",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-13T15:39:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-operations-executive-gvk-emergency-management-and-research-institute-gvk-emri-varanasi-kanpur-agra-0-to-4-years-131126024617"
+  },
+  {
+   "source_job_id": "121126012368",
+   "title": "Walk-in || Executive/Senior/Lead Talent Acquisition",
+   "company": "Taj Consultancy Service",
+   "location": "Agra",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-12T12:14:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-executive-senior-lead-talent-acquisition-taj-consultancy-service-agra-0-to-5-years-121126012368"
+  },
+  {
+   "source_job_id": "111126033589",
+   "title": "Teacher",
+   "company": "Sherry Schools",
+   "location": "Agra",
+   "salary_text": "1.8-2.4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-11T19:06:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-teacher-sherry-schools-agra-0-to-3-years-111126033589"
+  },
+  {
+   "source_job_id": "101126013251",
+   "title": "Influencer Marketing Executive",
+   "company": "People Mint Hr Consulting",
+   "location": "Agra",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-10T17:52:16+05:30",
+   "job_url": "https://www.naukri.com/job-listings-influencer-marketing-executive-people-mint-hr-consulting-agra-0-to-4-years-101126013251"
+  },
+  {
+   "source_job_id": "021126025908",
+   "title": "Sales Executive",
+   "company": "Manisha Enterprises",
+   "location": "Agra",
+   "salary_text": "1-1.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-02T23:12:45+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-manisha-enterprises-agra-0-to-3-years-021126025908"
+  },
+  {
+   "source_job_id": "301026023511",
+   "title": "Executive Content Writer",
+   "company": "People Mint Hr Consulting",
+   "location": "Agra",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-30T16:17:02+05:30",
+   "job_url": "https://www.naukri.com/job-listings-executive-content-writer-people-mint-hr-consulting-agra-0-to-1-years-301026023511"
+  },
+  {
+   "source_job_id": "061126503188",
+   "title": "Academic Mentor",
+   "company": "Bharti Airtel Foundation",
+   "location": "Agra",
+   "experience_text": "0-10 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-06T17:02:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-academic-mentor-satya-bharti-foundation-prayagraj-varanasi-ghaziabad-kanpur-lucknow-agra-0-to-10-years-061126503188"
+  },
+  {
+   "source_job_id": "291026501335",
+   "title": "Social Media Manager",
+   "company": "Expertbells Consulting",
+   "location": "Agra",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-10-29T16:29:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-manager-expertbells-consulting-private-limited-agra-0-to-7-years-291026501335"
+  },
+  {
+   "source_job_id": "291026501315",
+   "title": "Social Media Intern",
+   "company": "Expertbells Consulting",
+   "location": "Agra",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-intern-expertbells-consulting-private-limited-agra-0-to-1-years-291026501315"
+  },
+  {
+   "source_job_id": "261026503049",
+   "title": "Social Media Intern",
+   "company": "Expertbells Consulting",
+   "location": "Agra",
+   "salary_text": "Unpaid",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-social-media-intern-expertbells-consulting-private-limited-agra-0-to-1-years-261026503049"
+  }
+ ]
+}

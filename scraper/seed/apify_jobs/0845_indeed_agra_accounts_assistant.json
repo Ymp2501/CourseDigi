@@ -1,0 +1,33 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/indeed-jobs-scraper",
+ "run_id": "Z9UQOFR4Ul6PeE4Gi",
+ "fetched_at": "2026-11-17T07:08:40Z",
+ "city": "agra",
+ "source": "indeed",
+ "query": "title:(\"accounts assistant\" or cashier or \"pharmacy assistant\")",
+ "location": "Agra",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "country": "in",
+  "limit": 30,
+  "datePosted": "14"
+ },
+ "items_fetched": 1,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.0011,
+ "items": [
+  {
+   "source_job_id": "ead7b50f3a284571",
+   "title": "Accounts Assistant",
+   "company": "IHCL",
+   "location": "RJ (outside the city)",
+   "posted_at": "2026-11-13T06:00:00.000Z",
+   "job_url": "https://in.indeed.com/viewjob?jk=ead7b50f3a284571"
+  }
+ ]
+}

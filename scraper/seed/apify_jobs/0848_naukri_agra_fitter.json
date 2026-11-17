@@ -1,0 +1,333 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "Y5oGhRkOsuZMu70Cd",
+ "fetched_at": "2026-11-17T07:10:20Z",
+ "city": "agra",
+ "source": "naukri",
+ "query": "fitter, CNC operator, plumber, car mechanic",
+ "location": "Agra",
+ "roles": [
+  "fitter",
+  "cnc_operator",
+  "plumber",
+  "four_wheeler_technician"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 30,
+  "sort": "f"
+ },
+ "items_fetched": 30,
+ "items_dropped_pii": 1,
+ "cost_usd_est": 0.013,
+ "items": [
+  {
+   "source_job_id": "171126018077",
+   "title": "Walk-in || Cnc Operator",
+   "company": "Roots Group of Companies",
+   "location": "(outside the city)",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T12:36:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-operator-roots-group-of-companies-coimbatore-0-to-5-years-171126018077"
+  },
+  {
+   "source_job_id": "171126016307",
+   "title": "CNC Operator cum Programmer & Setter",
+   "company": "Job Junction India",
+   "location": "(outside the city)",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T11:58:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-operator-programmer-setter-junction-india-bengaluru-0-to-0-years-171126016307"
+  },
+  {
+   "source_job_id": "171126013226",
+   "title": "Diploma / ITI / B.E- Electrical, Mechanical, Instrumentation- Rajkot",
+   "company": "Human Resource Society",
+   "location": "(outside the city)",
+   "salary_text": "1.75-3.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-11-17T11:00:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-diploma-iti-b-e-electrical-mechanical-instrumentation-rajkot-human-resource-society-rajkot-0-to-5-years-171126013226"
+  },
+  {
+   "source_job_id": "171126012439",
+   "title": "ITI / Diploma / B.E - Mechanical, Electrical, Instrumental- Gandhinagr",
+   "company": "Human Resource Society",
+   "location": "(outside the city)",
+   "salary_text": "2.25-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-11-17T10:42:13+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-diploma-b-e-mechanical-electrical-instrumental-gandhinagr-human-resource-society-gandhinagar-0-to-5-years-171126012439"
+  },
+  {
+   "source_job_id": "171126011760",
+   "title": "Diploma /ITI Freshers",
+   "company": "Amrutha Business Solution",
+   "location": "(outside the city)",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T10:24:23+05:30",
+   "job_url": "https://www.naukri.com/job-listings-diploma-iti-freshers-amrutha-business-solution-chennai-0-to-2-years-171126011760"
+  },
+  {
+   "source_job_id": "171126009194",
+   "title": "Vacuum Forming Machine Operator",
+   "company": "Pinnacle Industries",
+   "location": "(outside the city)",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T09:22:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-vacuum-forming-machine-operator-pinnacle-industries-pune-0-to-3-years-171126009194"
+  },
+  {
+   "source_job_id": "161126001079",
+   "title": "CNC Turning / VMC Operator",
+   "company": "Nethra Engineering",
+   "location": "(outside the city)",
+   "salary_text": "1.75-4.25 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T00:30:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-turning-vmc-operator-nethra-engineering-tiruchirappalli-coimbatore-0-to-6-years-161126001079"
+  },
+  {
+   "source_job_id": "161126013379",
+   "title": "Technician",
+   "company": "Talntworx Technologies Chennai",
+   "location": "(outside the city)",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T15:36:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-technician-talntworx-technologies-chennai-oragadam-0-to-5-years-161126013379"
+  },
+  {
+   "source_job_id": "161126011196",
+   "title": "Assembly Fitter",
+   "company": "Jaguar Equipments",
+   "location": "(outside the city)",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T14:44:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-assembly-fitter-jaguar-equipments-pune-0-to-3-years-161126011196"
+  },
+  {
+   "source_job_id": "161126010612",
+   "title": "Iti Electrician",
+   "company": "Adler Robotics",
+   "location": "(outside the city)",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T14:25:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-electrician-adler-robotics-faridabad-0-to-1-years-161126010612"
+  },
+  {
+   "source_job_id": "161126009899",
+   "title": "Assistant Engineer",
+   "company": "Poweron Automations",
+   "location": "(outside the city)",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T13:58:03+05:30",
+   "job_url": "https://www.naukri.com/job-listings-assistant-engineer-poweron-automations-chennai-0-to-3-years-161126009899"
+  },
+  {
+   "source_job_id": "161126009058",
+   "title": "ITI Fitter - Job Opening",
+   "company": "BroachcutterMagnetic",
+   "location": "(outside the city)",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-11-16T13:25:35+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-opening-broachcuttermagnetic-mumbai-0-to-3-years-161126009058"
+  },
+  {
+   "source_job_id": "161126008982",
+   "title": "UAE Jobs Dubai WALK IN Interviews Immediate Hiring",
+   "company": "Tornado Group",
+   "location": "(outside the city)",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T13:23:05+05:30",
+   "job_url": "https://www.naukri.com/job-listings-uae-jobs-dubai-walk-in-interviews-immediate-hiring-tornado-group-deoria-gopalganj-0-to-7-years-161126008982"
+  },
+  {
+   "source_job_id": "161126008745",
+   "title": "UAE Jobs Dubai WALK IN Interviews Immediate Hiring",
+   "company": "Tornado Group",
+   "location": "(outside the city)",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T13:15:58+05:30",
+   "job_url": "https://www.naukri.com/job-listings-uae-jobs-dubai-walk-in-interviews-immediate-hiring-tornado-group-gopalganj-0-to-7-years-161126008745"
+  },
+  {
+   "source_job_id": "161126006779",
+   "title": "UAE Jobs Dubai WALK IN Interviews Immediate Hiring",
+   "company": "Tornado Group",
+   "location": "(outside the city)",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T12:24:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-uae-jobs-dubai-walk-in-interviews-immediate-hiring-tornado-group-chitarpur-0-to-7-years-161126006779"
+  },
+  {
+   "source_job_id": "161126006146",
+   "title": "UAE Jobs Dubai WALK IN Interviews Immediate Hiring",
+   "company": "Tornado Group",
+   "location": "(outside the city)",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T12:08:26+05:30",
+   "job_url": "https://www.naukri.com/job-listings-uae-jobs-dubai-walk-in-interviews-immediate-hiring-tornado-group-jamshedpur-0-to-7-years-161126006146"
+  },
+  {
+   "source_job_id": "161126001248",
+   "title": "Iti Fitter",
+   "company": "Renviko Technologies",
+   "location": "(outside the city)",
+   "salary_text": "1.08-2.16 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T08:42:41+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-fitter-renviko-technologies-kadapa-0-to-1-years-161126001248"
+  },
+  {
+   "source_job_id": "151126004338",
+   "title": "CNC Milling Operator and CNC Milling Setter cum Operator- Aerospace",
+   "company": "Bloat Services",
+   "location": "(outside the city)",
+   "salary_text": "2-7 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-15T21:06:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cnc-milling-operator-and-cnc-milling-setter-operator-aerospace-bloat-services-hyderabad-0-to-5-years-151126004338"
+  },
+  {
+   "source_job_id": "151126004102",
+   "title": "Fitter Technician",
+   "company": "Next Learn Technologies",
+   "location": "(outside the city)",
+   "salary_text": "1.5-3.75 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-15T19:20:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fitter-technician-next-learn-technologies-guntur-0-to-4-years-151126004102"
+  },
+  {
+   "source_job_id": "151126004087",
+   "title": "Welder",
+   "company": "Next Learn Technologies",
+   "location": "(outside the city)",
+   "salary_text": "1.5-3.75 Lacs",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-15T19:15:22+05:30",
+   "job_url": "https://www.naukri.com/job-listings-welder-next-learn-technologies-guntur-0-to-4-years-151126004087"
+  },
+  {
+   "source_job_id": "151126003743",
+   "title": "Fresher / Picker / Packer / Store Assistant / Helper / CNC Operator",
+   "company": "Nexgen Techsoft Consulting Services",
+   "location": "(outside the city)",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-15T17:10:24+05:30",
+   "job_url": "https://www.naukri.com/job-listings-fresher-picker-packer-store-assistant-helper-cnc-operator-nexgen-techsoft-consulting-services-chennai-coimbatore-ranipet-0-to-3-years-151126003743"
+  },
+  {
+   "source_job_id": "141126014520",
+   "title": "ITI Freshers",
+   "company": "Reflections Interior Products",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-14T18:05:36+05:30",
+   "job_url": "https://www.naukri.com/job-listings-iti-freshers-reflections-interior-products-bengaluru-0-to-2-years-141126014520"
+  },
+  {
+   "source_job_id": "120326035308",
+   "title": "Mechanical Technician",
+   "company": "Primo Automation Systems",
+   "location": "(outside the city)",
+   "salary_text": "2-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-14T16:17:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-mechanical-technician-primo-automation-systems-chennai-0-to-2-years-120326035308"
+  },
+  {
+   "source_job_id": "010826007520",
+   "title": "Internship - ITI Mechanical Engineer / Technician",
+   "company": "Sky Gold",
+   "location": "(outside the city)",
+   "salary_text": "15,000",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "1970-01-01T05:30:00+05:30",
+   "job_url": "https://www.naukri.com/job-listings-internship-iti-mechanical-engineer-technician-sky-gold-navi-mumbai-0-to-1-years-010826007520"
+  },
+  {
+   "source_job_id": "141126012926",
+   "title": "Vacancy For 10, 12, ITI and Diploma - Fitter/ Welder/ Electrician/mech",
+   "company": "Layam",
+   "location": "(outside the city)",
+   "salary_text": "50,000-2.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-14T16:02:46+05:30",
+   "job_url": "https://www.naukri.com/job-listings-vacancy-for-10-12-iti-and-diploma-fitter-welder-electrician-mech-layam-nuh-alwar-tijara-0-to-0-years-141126012926"
+  },
+  {
+   "source_job_id": "141126012883",
+   "title": "Trainee To Engineer - Plant Maintenance - ITI  Fitter - Chennai",
+   "company": "BVR People Consulting",
+   "location": "(outside the city)",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Temporary/Contractual",
+   "posted_at": "2026-11-14T15:59:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-trainee-to-engineer-plant-maintenance-iti-fitter-chennai-bvr-people-consulting-poonamallee-chennai-0-to-5-years-141126012883"
+  },
+  {
+   "source_job_id": "141126012731",
+   "title": "Plumber",
+   "company": "Sterling Wilson",
+   "location": "(outside the city)",
+   "salary_text": "3.75-4 Lacs",
+   "experience_text": "0-6 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-14T15:48:07+05:30",
+   "job_url": "https://www.naukri.com/job-listings-plumber-sterling-wilson-chennai-0-to-6-years-141126012731"
+  },
+  {
+   "source_job_id": "141126012635",
+   "title": "Machine Operator",
+   "company": "Sharp Hrd Services",
+   "location": "(outside the city)",
+   "salary_text": "50,000-2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-14T15:40:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machine-operator-sharp-hrd-services-vapi-0-to-2-years-141126012635"
+  },
+  {
+   "source_job_id": "141126012302",
+   "title": "Machine Operator",
+   "company": "Rudrali Hi Tech Tools",
+   "location": "(outside the city)",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-14T15:15:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-machine-operator-rudrali-hi-tech-tools-pune-0-to-4-years-141126012302"
+  }
+ ]
+}

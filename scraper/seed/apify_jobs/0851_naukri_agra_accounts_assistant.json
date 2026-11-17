@@ -1,0 +1,299 @@
+{
+ "format": "coursedigi.apify_jobs.v1",
+ "actor": "valig/naukri-jobs-scraper",
+ "run_id": "FCfK9YLimVaaO0bgH",
+ "fetched_at": "2026-11-17T07:12:00Z",
+ "city": "agra",
+ "source": "naukri",
+ "query": "accounts assistant, cashier, pharmacy assistant",
+ "location": "Agra",
+ "roles": [
+  "accounts_assistant",
+  "cashier_billing",
+  "pharmacy_assistant"
+ ],
+ "filters": {
+  "jobAge": "30",
+  "experience": 0,
+  "limit": 25,
+  "sort": "f"
+ },
+ "items_fetched": 25,
+ "items_dropped_pii": 0,
+ "cost_usd_est": 0.011,
+ "items": [
+  {
+   "source_job_id": "171126018030",
+   "title": "Junior Accountant",
+   "company": "Beyond360 Publicity",
+   "location": "(outside the city)",
+   "salary_text": "2-2.5 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T12:35:31+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-accountant-beyond360-publicity-ahmedabad-0-to-3-years-171126018030"
+  },
+  {
+   "source_job_id": "290426028755",
+   "title": "Sales Executive-Truck & Bus",
+   "company": "Aakash Motors Udaipur",
+   "location": "(outside the city)",
+   "salary_text": "2-3.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T12:27:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-sales-executive-truck-bus-aakash-motors-udaipur-ajmer-0-to-5-years-290426028755"
+  },
+  {
+   "source_job_id": "171126017189",
+   "title": "Guest Relation Officer",
+   "company": "Stemz Global Dmcc",
+   "location": "(outside the city)",
+   "salary_text": "2-2.75 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T12:17:10+05:30",
+   "job_url": "https://www.naukri.com/job-listings-guest-relation-officer-stemz-global-dmcc-hyderabad-0-to-2-years-171126017189"
+  },
+  {
+   "source_job_id": "171126016486",
+   "title": "Account Executive",
+   "company": "Cholan Tours",
+   "location": "(outside the city)",
+   "salary_text": "3.5-4 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T12:01:21+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-cholan-tours-tiruchirappalli-0-to-1-years-171126016486"
+  },
+  {
+   "source_job_id": "030826023993",
+   "title": "Pharmacist",
+   "company": "Zota Health Care",
+   "location": "(outside the city)",
+   "salary_text": "1.25-4.25 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T11:35:30+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-zota-health-care-ernakulam-aluva-0-to-5-years-030826023993"
+  },
+  {
+   "source_job_id": "171126014943",
+   "title": "Executive - Finance",
+   "company": "Torrent Power",
+   "location": "(outside the city)",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T11:26:14+05:30",
+   "job_url": "https://www.naukri.com/job-listings-executive-finance-torrent-power-limited-ahmedabad-0-to-3-years-171126014943"
+  },
+  {
+   "source_job_id": "230926019494",
+   "title": "Account Executive Male",
+   "company": " Virunthu Foods Pvt Ltd",
+   "location": "(outside the city)",
+   "salary_text": "3-4 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T11:15:32+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-male-virunthu-foods-pvt-ltd-hyderabad-0-to-5-years-230926019494"
+  },
+  {
+   "source_job_id": "231026020656",
+   "title": "Cashier",
+   "company": "Manpowergroup Services India",
+   "location": "(outside the city)",
+   "salary_text": "2.75-3.25 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T11:02:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-cashier-manpowergroup-services-india-chennai-0-to-0-years-231026020656"
+  },
+  {
+   "source_job_id": "090525024053",
+   "title": "Customer Support Executive",
+   "company": "I Way Solutions",
+   "location": "(outside the city)",
+   "salary_text": "2-4 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T10:04:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-customer-support-executive-i-way-solutions-mohali-chandigarh-kharar-0-to-3-years-090525024053"
+  },
+  {
+   "source_job_id": "251125020258",
+   "title": "Chat Support Executive",
+   "company": "I Way Solutions",
+   "location": "(outside the city)",
+   "salary_text": "3-4.25 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T10:04:17+05:30",
+   "job_url": "https://www.naukri.com/job-listings-chat-support-executive-i-way-solutions-mohali-chandigarh-panchkula-0-to-3-years-251125020258"
+  },
+  {
+   "source_job_id": "171126009267",
+   "title": "Opening For Bpharm, Mpharm, Pharmacist, DPharm, Pharm D Graduates",
+   "company": "Achievers Spot",
+   "location": "(outside the city)",
+   "salary_text": "3.25-4.75 Lacs",
+   "experience_text": "0 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T09:32:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-opening-for-bpharm-mpharm-pharmacist-dpharm-pharm-d-graduates-achievers-spot-thanjavur-chennai-kanchipuram-0-to-0-years-171126009267"
+  },
+  {
+   "source_job_id": "171126009222",
+   "title": "Billing Executive",
+   "company": "Rama Medicare",
+   "location": "(outside the city)",
+   "salary_text": "1.5-3.75 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T09:26:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-billing-executive-rama-medicare-kanpur-0-to-5-years-171126009222"
+  },
+  {
+   "source_job_id": "171126009159",
+   "title": "Account Executive",
+   "company": "Swaranjali Speech Hearing Clinic",
+   "location": "(outside the city)",
+   "salary_text": "1.75-2.5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-17T09:18:52+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-swaranjali-speech-hearing-clinic-lucknow-0-to-5-years-171126009159"
+  },
+  {
+   "source_job_id": "161126025715",
+   "title": "Account Executive",
+   "company": "ATR Body Builders",
+   "location": "(outside the city)",
+   "salary_text": "1.56-2.4 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T23:11:39+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-atr-body-builders-coimbatore-0-to-2-years-161126025715"
+  },
+  {
+   "source_job_id": "161126025445",
+   "title": "Junior Accountant",
+   "company": "Desimeter Design & Build Llp",
+   "location": "(outside the city)",
+   "salary_text": "1.8-3 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T22:35:18+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-accountant-desimeter-design-build-llp-hyderabad-0-to-2-years-161126025445"
+  },
+  {
+   "source_job_id": "161126024174",
+   "title": "Account Executive",
+   "company": "Techtronicus",
+   "location": "(outside the city)",
+   "salary_text": "1.2-1.44 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T19:46:12+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-techtronicus-pune-0-to-2-years-161126024174"
+  },
+  {
+   "source_job_id": "161126023180",
+   "title": "Account Executive",
+   "company": "Shivcloud",
+   "location": "(outside the city)",
+   "salary_text": "1.08-1.8 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T18:50:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-account-executive-shivcloud-sitarganj-0-to-1-years-161126023180"
+  },
+  {
+   "source_job_id": "161126021287",
+   "title": "Walk-in || Accountant",
+   "company": "Theme Engineering Services",
+   "location": "(outside the city)",
+   "salary_text": "2.25-2.5 Lacs",
+   "experience_text": "0-1 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T18:24:01+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-theme-engineering-services-jaipur-0-to-1-years-161126021287"
+  },
+  {
+   "source_job_id": "050126009476",
+   "title": "Pharmacist",
+   "company": "DMart",
+   "location": "(outside the city)",
+   "salary_text": "2-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T16:35:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pharmacist-dmart-nashik-0-to-5-years-050126009476"
+  },
+  {
+   "source_job_id": "210926003811",
+   "title": "Accountant",
+   "company": "Durga Webtel Services",
+   "location": "(outside the city)",
+   "salary_text": "3-5 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T16:22:15+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-durga-webtel-services-new-delhi-0-to-5-years-210926003811"
+  },
+  {
+   "source_job_id": "161126015498",
+   "title": "Pro Accountant",
+   "company": "Synmac Consultants Pvt. Ltd.",
+   "location": "(outside the city)",
+   "salary_text": "80,000-2 Lacs",
+   "experience_text": "0-5 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T16:07:49+05:30",
+   "job_url": "https://www.naukri.com/job-listings-pro-accountant-synmac-consultants-pvt-ltd-chennai-bengaluru-delhi-ncr-0-to-5-years-161126015498"
+  },
+  {
+   "source_job_id": "161126014883",
+   "title": "QSR Staff  Full Time or Part time  Job",
+   "company": "Eclearnix Edtech",
+   "location": "(outside the city)",
+   "salary_text": "60,000-1.2 Lacs",
+   "experience_text": "0-2 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T16:03:29+05:30",
+   "job_url": "https://www.naukri.com/job-listings-qsr-staff-full-time-or-part-time-eclearnix-edtech-coimbatore-0-to-2-years-161126014883"
+  },
+  {
+   "source_job_id": "161126013206",
+   "title": "Walk-in || Junior Accountant",
+   "company": "Clarion Talentforge",
+   "location": "(outside the city)",
+   "salary_text": "1-3 Lacs",
+   "experience_text": "0-3 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T15:32:25+05:30",
+   "job_url": "https://www.naukri.com/job-listings-junior-accountant-clarion-talentforge-hyderabad-0-to-3-years-161126013206"
+  },
+  {
+   "source_job_id": "161126009588",
+   "title": "Walk-in || Accountant",
+   "company": "A K Associates",
+   "location": "(outside the city)",
+   "salary_text": "50,000",
+   "experience_text": "0-7 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T14:53:57+05:30",
+   "job_url": "https://www.naukri.com/job-listings-accountant-a-k-associates-chennai-0-to-7-years-161126009588"
+  },
+  {
+   "source_job_id": "161126010640",
+   "title": "Walk-in || Teller - Mega Drive",
+   "company": "IDFC FIRST Bank",
+   "location": "(outside the city)",
+   "experience_text": "0-4 Yrs",
+   "employment_type": "Full Time, Permanent",
+   "posted_at": "2026-11-16T14:26:27+05:30",
+   "job_url": "https://www.naukri.com/job-listings-teller-mega-drive-idfc-first-bank-navi-mumbai-0-to-4-years-161126010640"
+  }
+ ]
+}
