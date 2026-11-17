@@ -24,6 +24,7 @@ import { ErrorState, StateView, errorMessageKey } from '../components/StateView'
 import { Skeleton } from '../components/Skeleton';
 import { FieldError } from '../components/Form';
 import { Road, Tabs, totalCostText } from '../components/RoadParts';
+import { SkillVideoList } from '../components/SkillVideo';
 import { useAccount } from '../store/account';
 
 const SkillRoadmap = lazyRetry(() => import('./SkillRoadmap'));
@@ -158,6 +159,7 @@ function RoadmapView({ plan }: { plan: JobPlan }) {
           </div>
         </div>
       </details>
+      <SkillVideoList skills={r.gap.need} />
       <div className="rm-next">
         {isGuest ? (
           <>

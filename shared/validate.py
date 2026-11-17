@@ -20,6 +20,8 @@ Checks (errors -> exit code 1):
   * paid courses that name a free alternative carry why_paid; the alternative exists
   * the same keyword is not used by two different skills
   * cities.json keeps every id/record of web/src/api/mock/fixtures/cities.json unchanged
+  * videos/skill_videos.yaml (CONTRACT.md §3b): exactly one valid video per skill, no repeated video,
+    and web/src/data/skill-videos.json is up to date (run shared/export_skill_videos.py)
 Warnings (reported, exit code unaffected):
   * a role's required skill is not taught by any recommendable course
     (non-null cost_inr, total_hours, languages, device and >= 1 skill)
@@ -47,6 +49,9 @@ LIFE_FILE = "courses_life.yaml"  # life-skill courses: may have fields: []
 P_ADMIN_OVERRIDES = os.path.join(HERE, "curated", "admin_overrides.yaml")  # optional (published admin edits)
 P_CITIES = os.path.join(HERE, "reference", "cities.json")
 P_FIXTURE = os.path.join(REPO, "web", "src", "api", "mock", "fixtures", "cities.json")
+P_VIDEOS = os.path.join(HERE, "videos", "skill_videos.yaml")
+P_VIDEOS_WEB = os.path.join(REPO, "web", "src", "data", "skill-videos.json")
+YT_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
 
 ID_RE = re.compile(r"^[a-z][a-z0-9_]*$")
 DEVANAGARI = re.compile(r"[ऀ-ॿ]")
@@ -625,6 +630,67 @@ def validate_cities():
     return cities
 
 
+def validate_videos(skills):
+    """CONTRACT.md §3b: one free YouTube video per skill (extra help, never a course)."""
+    if not os.path.exists(P_VIDEOS):
+        err("missing file shared/videos/skill_videos.yaml")
+        return 0
+    doc = load_yaml(P_VIDEOS) or {}
+    if not isinstance(doc, dict) or doc.get("version") != 1:
+        err("skill_videos.yaml: version must be 1")
+        return 0
+    if not DATE_RE.match(str(doc.get("checked_at") or "")):
+        err("skill_videos.yaml: checked_at must be YYYY-MM-DD")
+    videos = doc.get("videos")
+    if not isinstance(videos, list):
+        err("skill_videos.yaml: videos must be a list")
+        return 0
+    seen_skill, seen_id = set(), {}
+    for i, v in enumerate(videos):
+        where = f"skill_videos[{i}]"
+        if not isinstance(v, dict):
+            err(f"{where}: must be a mapping")
+            continue
+        sid = v.get("skill")
+        if sid not in skills:
+            err(f"{where}: unknown skill {sid!r}")
+        elif sid in seen_skill:
+            err(f"{where}: second video for skill {sid} (one per skill)")
+        seen_skill.add(sid)
+        yid = v.get("youtube_id")
+        if not isinstance(yid, str) or not YT_ID_RE.match(yid):
+            err(f"{where} ({sid}): youtube_id must be an 11-character YouTube id")
+        elif yid in seen_id:
+            err(f"{where} ({sid}): same video as {seen_id[yid]}")
+        else:
+            seen_id[yid] = sid
+        for k in ("title", "channel"):
+            if not isinstance(v.get(k), str) or not v[k].strip():
+                err(f"{where} ({sid}): {k} is required")
+        if v.get("language") not in LANGS:
+            err(f"{where} ({sid}): language must be one of {sorted(LANGS)}")
+        for k in ("minutes", "views"):
+            if not isinstance(v.get(k), int) or isinstance(v.get(k), bool) or v[k] < 1:
+                err(f"{where} ({sid}): {k} must be a positive integer")
+        if v.get("likes") is not None and (not isinstance(v["likes"], int) or v["likes"] < 0):
+            err(f"{where} ({sid}): likes must be a non-negative integer or null")
+        if not DATE_RE.match(str(v.get("published") or "")):
+            err(f"{where} ({sid}): published must be YYYY-MM-DD")
+    missing = sorted(set(skills) - seen_skill)
+    if missing:
+        err(f"skill_videos.yaml: no video for {len(missing)} skill(s): {missing[:10]}")
+    sys.path.insert(0, HERE)
+    from export_skill_videos import render  # noqa: E402  (same folder)
+    try:
+        with open(P_VIDEOS_WEB, encoding="utf-8") as f:
+            current = f.read()
+    except FileNotFoundError:
+        current = None
+    if current != render(doc):
+        err("web/src/data/skill-videos.json is out of date: run python3 shared/export_skill_videos.py")
+    return len(videos)
+
+
 # ---------------------------------------------------------------- report
 def coverage(fields, roles, courses, skills):
     teachers = defaultdict(list)
@@ -684,6 +750,7 @@ def main():
         courses_doc = {**courses_doc, "courses": merged + list(by_id.values())}
     courses = validate_courses(courses_doc, skills, fields, frozenset(empty_fields_ok))
     cities = validate_cities()
+    n_videos = validate_videos(skills)
     rows, teachers = coverage(fields, roles, courses, skills)
     top = sorted(teachers, key=lambda s: (-len(teachers[s]), s))[:TOP_DEPTH_SKILLS]
     for cid, c in courses.items():
@@ -712,7 +779,7 @@ def main():
         print(f"courses with skill_depth: {with_depth}/{len(courses)}")
     print(f"fields={len(fields)} roles={len(roles)} skills={len(skills)} onboarding_skills={onb} "
           f"courses={total} recommendable={rec} free={free} hindi={hindi} verified={ver} "
-          f"({(100 * ver // total) if total else 0}%) cities={len(cities)}")
+          f"({(100 * ver // total) if total else 0}%) cities={len(cities)} skill_videos={n_videos}")
     if warnings:
         print(f"\n{len(warnings)} warning(s):")
         for w in warnings if not quiet else warnings[:20]:

@@ -13,6 +13,7 @@ shared/curated/courses_life.yaml life-skill courses (money, digital life, govt s
 shared/curated/courses_skills2.yaml courses for the second "Learn a skill" batch (trades, digital; same format)
 shared/curated/courses_emerging.yaml courses for emerging fields (AI, cloud, cyber, EV, solar, drones, ...; many paid certificates; same format)
 shared/reference/cities.json    cities                  (ids identical to web/src/api/mock/fixtures/cities.json)
+shared/videos/skill_videos.yaml one free YouTube video per skill (extra help, no certificate; §3b)
 shared/validate.py              checks every cross-reference below; must pass in CI/tests
 
 scraper  --export-->  scraper/exports/courses.jsonl        scraped course catalog (normalised)
@@ -195,6 +196,34 @@ duplicate ids across files), and any curated record overrides a scraped record w
 `id` or the same normalised `url`.
 The recommender only recommends courses with non-null `cost_inr`, `total_hours`,
 `languages`, `device` and at least one skill; others are stored but marked incomplete.
+
+## 3b. `videos/skill_videos.yaml` (one free YouTube video per skill)
+
+Extra help only: a video is **not** a course, never gives a certificate, is never recommended as a
+step and never counts toward a roadmap. The web app shows it beside a skill as "free video — no
+certificate". It is kept out of `curated/` because every file there is loaded as courses.
+
+```yaml
+version: 1
+checked_at: "2026-11-17"        # day every entry below was opened on YouTube
+videos:                          # exactly one entry per skill in taxonomy/skills.yaml
+  - skill: excel_basic           # skill id (required, unique)
+    youtube_id: OX-iyb-21tk      # 11-char YouTube video id (required); link = https://www.youtube.com/watch?v=<id>
+    title: "Excel Tutorial For Beginners in Hindi | ..."   # as shown on YouTube
+    channel: Rishabh Mishra
+    language: hi                 # hi (Hindi / Hinglish) | en
+    minutes: 76                  # length, rounded
+    views: 10563870              # snapshot on checked_at (used only to explain the pick)
+    likes: 302584                # null when the channel hides likes
+    published: "2022-12-23"
+```
+
+How a video is picked: one per skill, Hindi first; a single well-watched, well-liked video from a
+teaching channel (not a short, not an advert, not a "buy my course" pitch); public and playable
+when checked. `shared/export_skill_videos.py` writes the web copy
+`web/src/data/skill-videos.json`: the videos plus, per field, the skills its roles need (most-needed
+first), used by the "add-on" column beside a field's course list. `validate.py` fails if the copy is
+stale, so re-run the script after editing skill_videos.yaml, skills.yaml or roles.yaml.
 
 ## 4. `exports/skill_demand.csv`
 
