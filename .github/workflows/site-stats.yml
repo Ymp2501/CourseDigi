@@ -1,0 +1,63 @@
+# Keeps the website's generated data files in step with the data, so nobody has to remember to rerun them.
+#
+# When a push changes the course data (shared/), the job exports (scraper/exports/) or the code that counts them,
+# this rebuilds:
+#   * web/src/data/site-stats.json   - the home page's "By the numbers" snapshot (coursedigi-backend site-stats)
+#   * web/src/data/skill-videos.json - the free add-on videos (shared/export_skill_videos.py)
+# and commits them if they changed. That commit touches web/, so Vercel deploys it like any other push.
+#
+# The live numbers themselves come from the API (GET /stats), which Render redeploys on every push anyway; the
+# snapshot is what visitors see while the free API host wakes up.
+name: Update generated site data
+
+on:
+  push:
+    # Both names: the default branch is being renamed to main.
+    branches: [main, claude/trusting-galileo-1o3dgf]
+    paths:
+      - "shared/**"
+      - "scraper/exports/**"
+      - "backend/coursedigi_backend/**"
+      - ".github/workflows/site-stats.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-data-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: backend/pyproject.toml
+
+      - name: Install the back end
+        run: pip install -e ./backend
+
+      - name: Rebuild the generated files
+        run: |
+          coursedigi-backend site-stats
+          python shared/export_skill_videos.py
+
+      - name: Commit them if they changed
+        run: |
+          files="web/src/data/site-stats.json web/src/data/skill-videos.json"
+          if git diff --quiet -- $files; then
+            echo "Generated files are already up to date."
+            exit 0
+          fi
+          git diff --stat -- $files
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $files
+          git commit -m "Update generated site data (home page numbers, skill videos)"
+          git push
