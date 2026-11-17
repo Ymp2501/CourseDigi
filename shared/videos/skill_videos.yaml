@@ -1,0 +1,1899 @@
+# CourseDigi — one free YouTube video per skill (extra help, NOT a course and NOT a certificate).
+# Format: shared/CONTRACT.md §3b. One entry per skill in taxonomy/skills.yaml, in the same order.
+# Picked by: searching YouTube (Hindi first) for each skill, preferring a single well-watched, well-liked
+# video from a teaching channel; then every pick was opened on YouTube on checked_at to confirm it is
+# public and playable and to read its views/likes. views/likes are a snapshot from that day.
+# The site shows these as "free video — no certificate"; the recommender never uses them.
+version: 1
+checked_at: '2026-11-17'
+videos:
+- skill: computer_basics
+  youtube_id: m2rTyhaFIOY
+  title: 'Computer Class Day #1 - कंप्यूटर कैसे चलाते हैं - Basic Computer Course in Hindi'
+  channel: EasyTech Class
+  language: hi
+  minutes: 14
+  views: 15560661
+  likes: 555167
+  published: '2023-02-04'
+- skill: smartphone_internet
+  youtube_id: WP5t1A7MVkM
+  title: How To Use Mobile | Mobile Chalana Sikhe | Mobile Kaise Chalaye| मोबाइल चलाना सीखें
+  channel: Mithilesh Online Classes
+  language: hi
+  minutes: 18
+  views: 277887
+  likes: 3171
+  published: '2025-03-31'
+- skill: internet_email
+  youtube_id: 3WHbxSJc18A
+  title: How to Use Internet, Browser, Gmail?Advance Internet Surfing Tips 2023. Computer Fundamental Part 7
+  channel: Complete Technology
+  language: hi
+  minutes: 59
+  views: 125151
+  likes: 4444
+  published: '2023-03-13'
+- skill: typing_english
+  youtube_id: 1Sa1NLgd_NE
+  title: English Typing Full Course | English Typing Class | Free Touch Typing Lessons | Tech Avi
+  channel: Tech Avi
+  language: hi
+  minutes: 57
+  views: 122475
+  likes: 3229
+  published: '2026-03-19'
+- skill: typing_hindi
+  youtube_id: bQhsyFcxADA
+  title: Hindi Typing Complete Course | हिंदी टाइपिंग कैसे सीखे | Hindi typing kaise kare | Hindi Typing
+  channel: GULAB GURU
+  language: hi
+  minutes: 46
+  views: 1011440
+  likes: 17709
+  published: '2024-05-01'
+- skill: basic_maths
+  youtube_id: X98-TJRMZRk
+  title: All Calculation Tricks in One Video | Master Addition, Subtraction, Multiplication, Square/Cube Root
+  channel: Adda247 Bank Exams
+  language: hi
+  minutes: 118
+  views: 7137988
+  likes: 244030
+  published: '2023-10-09'
+- skill: digital_payments
+  youtube_id: 51TM2IwzzIg
+  title: UPI ID Kya Hai? Google Pay, Phonepe, Paytm में UPI ID Kaise Banate Hain?
+  channel: Aapka Paisa
+  language: hi
+  minutes: 8
+  views: 930030
+  likes: 13128
+  published: '2021-12-22'
+- skill: cyber_safety
+  youtube_id: NBQm8hLhLcs
+  title: The Dark Reality of Cyber Crime | Best Ways to Protect Yourself | Ft. Amit Dubey | By Ankit Sir
+  channel: Ankit Inspires India
+  language: hi
+  minutes: 77
+  views: 452123
+  likes: 8444
+  published: '2026-05-31'
+- skill: personal_finance
+  youtube_id: MVd0SOappiQ
+  title: 'My First Salary Mistakes: What NOT to Do With Your Money! | Ankur Warikoo Hindi'
+  channel: warikoo
+  language: hi
+  minutes: 18
+  views: 758922
+  likes: 23084
+  published: '2024-05-08'
+- skill: government_eservices
+  youtube_id: 1hWXhQQ0VHE
+  title: सरकार के 7 Apps जो सबके पास होना चाहिए - Govt free 7 Apps for indian 2025 | Govt new update 2026
+  channel: Sarkari DNA
+  language: hi
+  minutes: 16
+  views: 681072
+  likes: 16048
+  published: '2026-06-09'
+- skill: driving_two_wheeler
+  youtube_id: Caf7R3ahIjI
+  title: बाइक चलाना कैसे सीखें हिंदी में | Bike Chalana Sikhe By Surendra Khilery
+  channel: Bishnoi Driving School 2.0
+  language: hi
+  minutes: 4
+  views: 4430183
+  likes: 117020
+  published: '2020-11-14'
+- skill: map_navigation
+  youtube_id: nfYLyYtmzW0
+  title: google map se rasta kaise dekhe | google map kaise use kare | map se rasta kaise dekhe
+  channel: Manish4u
+  language: hi
+  minutes: 8
+  views: 1290742
+  likes: 21834
+  published: '2026-04-17'
+- skill: ai_tools_basics
+  youtube_id: xiYYCkQO13g
+  title: 15 AI Tools Every Student & Professional Must Use in 2026
+  channel: Pavan Lalwani
+  language: hi
+  minutes: 16
+  views: 197802
+  likes: 4872
+  published: '2026-05-28'
+- skill: english_basic
+  youtube_id: Rq8XU4gj-Gg
+  title: रोज बोले जाने वाले छोटे छोटे अंग्रेजी वाक्य | 60+ Daily Use Small English Sentences | Spoken English
+  channel: Gadekar Shiva
+  language: hi
+  minutes: 11
+  views: 13415139
+  likes: 326774
+  published: '2023-07-28'
+- skill: spoken_english
+  youtube_id: AQt-q_6iGXw
+  title: अंग्रेजी में कैसे बात करें, 100 Daily Use English Sentences for Office, EnglishConnection by Kanchan
+  channel: English Connection
+  language: hi
+  minutes: 12
+  views: 284966
+  likes: 10003
+  published: '2023-07-31'
+- skill: english_fluent
+  youtube_id: aQI29Rsc2qA
+  title: 💥1000 English Sentence/English Speaking Full Course/English Speaking Practice/ Mrs. English Teacher
+  channel: Mrs English Teacher
+  language: hi
+  minutes: 123
+  views: 1213526
+  likes: 17876
+  published: '2025-06-19'
+- skill: english_writing
+  youtube_id: EpMBXIr3WCE
+  title: English Writing | Zero से अंग्रेजी कैसे सीखे। English Writing Practice रोज करके Skills Improvement
+  channel: Spoken English Guru
+  language: hi
+  minutes: 19
+  views: 1619470
+  likes: 46606
+  published: '2019-05-09'
+- skill: hindi_communication
+  youtube_id: YTHz3KdhmQY
+  title: हिंदी पढ़ना कैसे सीखे l how to read hindi l Hindi padhna kaise sikhe l Hindi for beginners
+  channel: Genius Shiksha
+  language: hi
+  minutes: 18
+  views: 6474398
+  likes: 222966
+  published: '2021-07-15'
+- skill: workplace_communication
+  youtube_id: I3LcSMYPGsA
+  title: 7 SMART Tips for Effective COMMUNICATION | by Him eesh Madaan
+  channel: Him-eesh Madaan
+  language: hi
+  minutes: 13
+  views: 2196795
+  likes: 76825
+  published: '2023-04-01'
+- skill: customer_handling
+  youtube_id: hmm5KoKpX0M
+  title: अलग अलग तरह के Customers को Handle कैसे करें | Customer Handling | How to increase Sales
+  channel: 'Rajkumar Sharma : Business Coach'
+  language: hi
+  minutes: 13
+  views: 199051
+  likes: 5480
+  published: '2023-06-10'
+- skill: telephone_etiquette
+  youtube_id: tbykzdC6DOU
+  title: How to talk with a customer over phone? | Hindi Version, Inbound & Outbound
+  channel: TeamLease Services Limited
+  language: hi
+  minutes: 5
+  views: 678652
+  likes: 15633
+  published: '2018-11-27'
+- skill: email_etiquette
+  youtube_id: VE9wAMP3jWo
+  title: 5 Steps - How To Write A Perfect Email? Tips For Effective Communication & Email Writing Skills
+  channel: Learnex - English lessons through Hindi
+  language: hi
+  minutes: 12
+  views: 2719983
+  likes: 74157
+  published: '2021-06-11'
+- skill: teamwork
+  youtube_id: ulLdi4va5Bs
+  title: Improve Your Teamwork Skills In Hindi | Team के साथ Work करने की कला
+  channel: Jeeto Success
+  language: hi
+  minutes: 5
+  views: 105751
+  likes: 2227
+  published: '2021-06-19'
+- skill: time_management
+  youtube_id: 7ax4Tb5G1P4
+  title: 10 Time Management Frameworks for Productivity | Warikoo Hindi
+  channel: warikoo
+  language: hi
+  minutes: 25
+  views: 1021647
+  likes: 37919
+  published: '2023-09-23'
+- skill: problem_solving
+  youtube_id: AKciJ4nwFwQ
+  title: Think Deeply & Clearly | Problem Solving Session By Sandeep Maheshwari in Hindi
+  channel: Sandeep Maheshwari
+  language: hi
+  minutes: 11
+  views: 1973139
+  likes: 90650
+  published: '2023-05-31'
+- skill: interview_skills
+  youtube_id: Qv2Pd0ylToY
+  title: 'How to write Resume Effectively? : Job Interview Tips in Hindi by Him-eesh'
+  channel: Him-eesh Madaan
+  language: hi
+  minutes: 21
+  views: 3228633
+  likes: 75746
+  published: '2017-03-20'
+- skill: grooming_etiquette
+  youtube_id: qoWoypTZ_5Y
+  title: 9 Grooming Tips For Attractive Personality | Personality Development Video in Hindi by Dr. Shikha
+  channel: Dr. Shikha Sharma Rishi
+  language: hi
+  minutes: 13
+  views: 346005
+  likes: 12949
+  published: '2021-08-04'
+- skill: team_supervision
+  youtube_id: 665-7NhmUyA
+  title: अपने Team को Inspire करो Control नहीं | Business Strategy
+  channel: Gurukul Business School
+  language: hi
+  minutes: 8
+  views: 240176
+  likes: 4011
+  published: '2024-03-13'
+- skill: ms_word
+  youtube_id: YHSLkNzLuqc
+  title: Microsoft Word Tutorial (हिंदी) - Complete MS-Word Tutorial for Beginners
+  channel: Learn More
+  language: hi
+  minutes: 226
+  views: 10474375
+  likes: 287076
+  published: '2020-03-19'
+- skill: ms_powerpoint
+  youtube_id: L2kW-Bh9fjc
+  title: MS PowerPoint in Just 30 minutes - PowerPoint User Should Know - Complete PowerPoint Hindi
+  channel: mybigguide
+  language: hi
+  minutes: 33
+  views: 6126295
+  likes: 134699
+  published: '2019-07-23'
+- skill: excel_basic
+  youtube_id: OX-iyb-21tk
+  title: Excel Tutorial For Beginners in Hindi | Complete Microsoft Excel Tutorial (Basic To Advance)
+  channel: Rishabh Mishra
+  language: hi
+  minutes: 76
+  views: 10563870
+  likes: 302584
+  published: '2022-12-23'
+- skill: excel_advanced
+  youtube_id: kQzB01D4-9M
+  title: 12 Most Useful Excel Formulas and Functions | Excel Formulas in Hindi
+  channel: Deepak EduWorld
+  language: hi
+  minutes: 47
+  views: 2380128
+  likes: 73979
+  published: '2023-08-18'
+- skill: google_workspace
+  youtube_id: 8TpSEyTR8Jk
+  title: Google Sheet Full Tutorial in Hindi - Every excel user should know What is google sheet?
+  channel: Learn More
+  language: hi
+  minutes: 84
+  views: 3116229
+  likes: 73858
+  published: '2020-01-30'
+- skill: data_entry
+  youtube_id: EId7CEs10DE
+  title: 'Data Entry using Form in Microsoft Excel | Data Entry in Excel #data_entry_in_excel'
+  channel: Computer Gyan
+  language: hi
+  minutes: 12
+  views: 4517154
+  likes: 111388
+  published: '2022-03-16'
+- skill: records_management
+  youtube_id: rUbdCdStAjk
+  title: What is Filing and indexing | types of filing and indexing | advantage of filing and indexing
+  channel: Study With Mitesh
+  language: hi
+  minutes: 6
+  views: 48069
+  likes: 740
+  published: '2021-10-24'
+- skill: mis_reporting
+  youtube_id: dCI2ANY6rTc
+  title: Excel - MIS Report | How to Create MIS Report in Excel | MIS Report in Excel
+  channel: Computer Gyan
+  language: hi
+  minutes: 14
+  views: 1103656
+  likes: 29950
+  published: '2022-07-09'
+- skill: power_bi
+  youtube_id: 6cV3OwFrOkk
+  title: Power Bi tutorial for Beginners | Power BI Dashboard Project in Hindi | Power Bi Course 2023
+  channel: Rishabh Mishra
+  language: hi
+  minutes: 45
+  views: 4778680
+  likes: 105956
+  published: '2023-02-24'
+- skill: sql_basics
+  youtube_id: hlGoQC332VM
+  title: SQL - Complete Course in 3 Hours | SQL One Shot using MySQL
+  channel: Apna College
+  language: hi
+  minutes: 196
+  views: 22601981
+  likes: 301904
+  published: '2023-08-18'
+- skill: data_analysis
+  youtube_id: VaSjiJMrq24
+  title: Data Analytics FULL Course for Beginners to Pro in 29 HOURS - 2025 Edition
+  channel: WsCube Tech
+  language: hi
+  minutes: 1754
+  views: 10958047
+  likes: 263908
+  published: '2024-01-07'
+- skill: statistics_basics
+  youtube_id: 7V5jtI-ihm0
+  title: Tutorial 1- What Is Statistics And What Are Its Types In Hindi?
+  channel: Krish Naik Hindi
+  language: hi
+  minutes: 16
+  views: 306858
+  likes: 6301
+  published: '2022-02-09'
+- skill: python_basics
+  youtube_id: UrsmFxEIp5k
+  title: Python Tutorial For Beginners in Hindi | Complete Python Course 🔥
+  channel: CodeWithHarry
+  language: hi
+  minutes: 654
+  views: 26252902
+  likes: 475785
+  published: '2024-06-15'
+- skill: java_basics
+  youtube_id: UmnCZ7-9yDY
+  title: Java Tutorial for Beginners | Learn Java in 2 Hours
+  channel: Apna College
+  language: hi
+  minutes: 125
+  views: 10516298
+  likes: 197148
+  published: '2021-07-03'
+- skill: html_css
+  youtube_id: HcOc7P5BMi4
+  title: HTML Tutorial for Beginners | Complete HTML with Notes & Code
+  channel: Apna College
+  language: hi
+  minutes: 126
+  views: 33690405
+  likes: 573310
+  published: '2022-03-22'
+- skill: javascript_basics
+  youtube_id: hKB-YGF14SY
+  title: JavaScript Tutorial In Hindi
+  channel: CodeWithHarry
+  language: hi
+  minutes: 224
+  views: 7584648
+  likes: 203230
+  published: '2020-05-16'
+- skill: react_basics
+  youtube_id: RGKi6LSPDLU
+  title: React Tutorial in Hindi 🔥🔥
+  channel: CodeWithHarry
+  language: hi
+  minutes: 133
+  views: 4185651
+  likes: 81949
+  published: '2021-04-14'
+- skill: php_wordpress
+  youtube_id: WK4olrpvW9A
+  title: 'Ultimate WordPress Tutorial 2025: Build Your Site in Just 40 Minutes! 🔥'
+  channel: CodeWithHarry
+  language: hi
+  minutes: 42
+  views: 1079346
+  likes: 22492
+  published: '2024-11-15'
+- skill: git_basics
+  youtube_id: Ez8F0nW6S-w
+  title: Complete Git and GitHub Tutorial for Beginners
+  channel: Apna College
+  language: hi
+  minutes: 74
+  views: 8855047
+  likes: 157886
+  published: '2023-08-24'
+- skill: manual_testing
+  youtube_id: NIkTGnmMU_c
+  title: Manual Testing Complete Tutorial In Hindi
+  channel: CodeStudio
+  language: hi
+  minutes: 635
+  views: 166947
+  likes: 3155
+  published: '2023-06-26'
+- skill: bug_tracking
+  youtube_id: OWAZ0hRmKTg
+  title: Bug Report कैसे करे JIRA Mein | JIRA Bug Report with Template
+  channel: TheTestingAcademy Hindi
+  language: hi
+  minutes: 7
+  views: 64773
+  likes: 1206
+  published: '2022-05-17'
+- skill: automation_testing
+  youtube_id: Stn3Oww92FM
+  title: Selenium webdriver with Java -Session#1 Basics
+  channel: CodeStudio
+  language: hi
+  minutes: 10
+  views: 157901
+  likes: 1556
+  published: '2021-10-09'
+- skill: api_testing
+  youtube_id: 379p47DCgdg
+  title: Postman - API Testing Tool in Hindi Session#01- Basics of API testing
+  channel: CodeStudio
+  language: hi
+  minutes: 32
+  views: 108743
+  likes: 1425
+  published: '2022-12-03'
+- skill: hardware_basics
+  youtube_id: 5yr_QN6Wm_w
+  title: Computer Hardware Free Master Class 2026🔥. Computer Hardware and Troubleshooting Course in Hindi.
+  channel: Complete Technology
+  language: hi
+  minutes: 90
+  views: 201031
+  likes: 6558
+  published: '2026-02-21'
+- skill: it_troubleshooting
+  youtube_id: nBpoZOo9RfQ
+  title: Top 15 computer problems with solution | Top 15 common pc issues with solutions
+  channel: Lovejot Bhardwaj
+  language: hi
+  minutes: 16
+  views: 303127
+  likes: 6015
+  published: '2021-08-26'
+- skill: networking_basics
+  youtube_id: z_CU-IeOEzU
+  title: Networking For Beginners (2026)- IP Mac Subnet Switch Router DHCP DNS Gateway Firewall NAT DMZ
+  channel: IT k Funde
+  language: hi
+  minutes: 24
+  views: 876155
+  likes: 21286
+  published: '2025-03-18'
+- skill: linux_basics
+  youtube_id: _tCY-c-sPZc
+  title: Linux Tutorial For Beginners in Hindi
+  channel: CodeWithHarry
+  language: hi
+  minutes: 63
+  views: 3743719
+  likes: 93495
+  published: '2019-06-26'
+- skill: cloud_basics
+  youtube_id: 8LEHFsmZwJg
+  title: What is Cloud Computing With Full Information? – [Hindi] – Quick Support
+  channel: Quick Support
+  language: hi
+  minutes: 9
+  views: 870695
+  likes: 27271
+  published: '2021-03-15'
+- skill: tally_prime
+  youtube_id: hkS0IeBkpQc
+  title: Complete Tally Prime Course | Master Tally Prime Course in Just 17 Hours
+  channel: Happy Learny
+  language: hi
+  minutes: 989
+  views: 4214765
+  likes: 98191
+  published: '2024-05-08'
+- skill: gst_basics
+  youtube_id: EAlBB7ffrI4
+  title: What is GST | What is GST Return | What is GSTR1, GSTR2A, GSTR2B and GSTR3B | SGST, CGST, IGST
+  channel: Happy Learny
+  language: hi
+  minutes: 41
+  views: 1896995
+  likes: 60424
+  published: '2023-12-20'
+- skill: tds_payroll
+  youtube_id: baNTfC-uiXQ
+  title: Payroll Statutory Compliance Explained | PF, PT, TDS, LWF in Hindi
+  channel: HR Payroll & Excel Academy
+  language: hi
+  minutes: 3
+  views: 20329
+  likes: 408
+  published: '2025-07-14'
+- skill: crm_basics
+  youtube_id: 19k7M0EYQnw
+  title: CRM Kya Hai? How to Use Customer Relationship Management Software? Live Demo
+  channel: Let's Go Digital
+  language: hi
+  minutes: 14
+  views: 154290
+  likes: 2628
+  published: '2024-05-31'
+- skill: social_media_marketing
+  youtube_id: 0UY-PZB6oGA
+  title: How to Do Organic Social Media Marketing Strategically for Business in 2025 | Ashutosh Kumar
+  channel: Ashutosh Kumar
+  language: hi
+  minutes: 14
+  views: 568849
+  likes: 13470
+  published: '2025-02-28'
+- skill: digital_marketing_basics
+  youtube_id: ZucOiqzRznA
+  title: Digital Marketing in 5 Minutes | Digital Marketing for Beginners in Hindi
+  channel: Saddam Kassim
+  language: hi
+  minutes: 6
+  views: 1276700
+  likes: 28907
+  published: '2024-06-19'
+- skill: seo_basics
+  youtube_id: tqL5OOTycMo
+  title: 'SEO Practical Full Course 2025: Learn On Page SEO, Off Page SEO & Technical SEO in 10 Hours'
+  channel: WsCube Tech
+  language: hi
+  minutes: 642
+  views: 2144531
+  likes: 43284
+  published: '2024-08-18'
+- skill: paid_ads
+  youtube_id: qT17dkjl5ls
+  title: Facebook Ads For Beginners | Learn Fb Ads In 30 Min || Hindi
+  channel: Digital Marketing Guruji
+  language: hi
+  minutes: 27
+  views: 477647
+  likes: 11154
+  published: '2024-08-24'
+- skill: content_writing
+  youtube_id: ZI8Zx2FmAy8
+  title: Content Writing Tutorial for Beginners | Content Writing Full Course
+  channel: Saddam Kassim
+  language: hi
+  minutes: 28
+  views: 1391630
+  likes: 48311
+  published: '2024-05-21'
+- skill: canva_design
+  youtube_id: 6IrqN2diTmY
+  title: How to Create Catchy Social Media Posts in Minutes with Canva AI
+  channel: WsCube Tech
+  language: hi
+  minutes: 24
+  views: 311376
+  likes: 5799
+  published: '2025-10-04'
+- skill: graphic_design
+  youtube_id: 90Zaa8dH4SU
+  title: Full Graphic Design Premium Crash Course for Beginners in Hindi (0 to Hero)
+  channel: Shruti Rajput
+  language: hi
+  minutes: 321
+  views: 877200
+  likes: 28338
+  published: '2025-03-07'
+- skill: dtp_publishing
+  youtube_id: NwnKylrSL2E
+  title: DTP (Desktop Publishing) Introduction, Software, Uses, Printing, Types of Printing, Offset Printing
+  channel: Sarkar Study Waves Education
+  language: hi
+  minutes: 15
+  views: 111861
+  likes: null
+  published: '2022-03-08'
+- skill: video_editing
+  youtube_id: fL-0G-2b3Sg
+  title: CapCut Video Editing Tutorial | No Watermark | Free | Hindi
+  channel: Tausif Khalid
+  language: hi
+  minutes: 103
+  views: 2808744
+  likes: 87267
+  published: '2024-02-03'
+- skill: motion_graphics
+  youtube_id: m7chxLKYKpQ
+  title: Motion Graphics Full Course on Mobile 🔥 Alight Motion Video Editing Full Course 📱
+  channel: Expertize Yt
+  language: hi
+  minutes: 46
+  views: 349538
+  likes: 10492
+  published: '2025-05-08'
+- skill: ecommerce_catalog
+  youtube_id: p6-hQo91low
+  title: Amazon Product Listing Kaise Kare? | Amazon Seller Central Complete Listing Tutorial 2026
+  channel: Rishi Ecommerce
+  language: hi
+  minutes: 19
+  views: 75467
+  likes: 615
+  published: '2026-09-12'
+- skill: autocad
+  youtube_id: yE-2V6-9bEk
+  title: AutoCAD Tutorial in Hindi for Beginners - 1 | ऑटोकैड सीखें हिंदी भाषा में | ऑटोकैड इन हिंदी
+  channel: AutoCAD in Hindi
+  language: hi
+  minutes: 16
+  views: 1615109
+  likes: 23537
+  published: '2018-07-24'
+- skill: sales_talk
+  youtube_id: 6a_ETt_NUzg
+  title: Sales Communication Mastery under 25 minutes | Hindi | Coach Animesh
+  channel: Coach Animesh
+  language: hi
+  minutes: 22
+  views: 1356666
+  likes: 45704
+  published: '2025-12-05'
+- skill: lead_generation
+  youtube_id: l388eiLOV08
+  title: Sales Closing & Follow Up कैसे करें in Hindi ll Sales and Follow up tips | Deepak Bajaj
+  channel: DEEPAK BAJAJ
+  language: hi
+  minutes: 14
+  views: 377650
+  likes: 21392
+  published: '2018-12-27'
+- skill: entrepreneurship_basics
+  youtube_id: USQODi2_wGQ
+  title: How to start a Business | Business start karne ka tarika by CA Rahul Malodia
+  channel: CA Rahul Malodia
+  language: hi
+  minutes: 13
+  views: 1925328
+  likes: 61732
+  published: '2021-09-11'
+- skill: telecalling
+  youtube_id: Sx-7Xc1G_No
+  title: फोन पर कस्टमर से कैसे बात करें | How to Talk to Customers in Call Center | Telecaller Job
+  channel: Dheeru Talks
+  language: hi
+  minutes: 7
+  views: 84212
+  likes: 845
+  published: '2023-11-27'
+- skill: retail_store_ops
+  youtube_id: h-xD-nv0yiw
+  title: Store Manager Duties And Responsibilities In Hindi | Store Manager Ka Kaam Kya Hota Hai
+  channel: Focus Locus
+  language: hi
+  minutes: 5
+  views: 345991
+  likes: 6409
+  published: '2020-02-23'
+- skill: pos_billing
+  youtube_id: Isl962j31_E
+  title: How to Use Aronium Free Billing Software for Your Retail Shop 2024
+  channel: Sumit Gorai
+  language: hi
+  minutes: 36
+  views: 128313
+  likes: 1916
+  published: '2024-04-02'
+- skill: cash_handling
+  youtube_id: 8LFICQhN-RQ
+  title: Full Cashier job training hindi | cashier job training | what is Cashier skills role responsibility
+  channel: Akhlak in UK 🇬🇧
+  language: hi
+  minutes: 6
+  views: 171060
+  likes: 3825
+  published: '2021-08-17'
+- skill: inventory_management
+  youtube_id: VmX_1XeoFS8
+  title: Create Stock Management System in Excel | Step by Step Inventory Management | Computer Tech Academy
+  channel: Computer Tech Academy
+  language: hi
+  minutes: 21
+  views: 391156
+  likes: 2767
+  published: '2026-10-09'
+- skill: accounting_basics
+  youtube_id: dFc-BUe506s
+  title: Complete Practical Accountant Course |Accounting, GST, TDS, Tally, Final Accounts | With Certificate
+  channel: Accounts Advice
+  language: hi
+  minutes: 226
+  views: 1279615
+  likes: 35880
+  published: '2026-05-30'
+- skill: banking_operations
+  youtube_id: BEtrBZ1c6iU
+  title: बैंक वाले KYC क्यों मांगते है क्या होता है | bank me kyc kyo lete he | KYC kya hoti he | KYC Update
+  channel: TechNik
+  language: hi
+  minutes: 5
+  views: 322550
+  likes: 3544
+  published: '2024-12-01'
+- skill: insurance_basics
+  youtube_id: B4qe5HIaPcM
+  title: How to Sell Life Insurance in Hindi | Insurance Policy Kaise Beche | Insurance Sales Training
+  channel: Amit Tyagi
+  language: hi
+  minutes: 14
+  views: 329893
+  likes: 8533
+  published: '2022-04-12'
+- skill: mutual_fund_basics
+  youtube_id: 8A3s9WP_7l4
+  title: Mutual Funds Explained by Dhruv Rathee (Hindi) | Learn everything on Investments in 2020!
+  channel: Dhruv Rathee
+  language: hi
+  minutes: 14
+  views: 7750616
+  likes: 281232
+  published: '2018-08-04'
+- skill: loan_products
+  youtube_id: sFgxnlw3PJM
+  title: Types Of Bank Loan| Bank लोन कितने प्रकार के होते है।Easy explained In Hindil
+  channel: FINFLEET
+  language: hi
+  minutes: 6
+  views: 200116
+  likes: 3632
+  published: '2022-01-17'
+- skill: warehouse_ops
+  youtube_id: LQZihWOQRBQ
+  title: Warehouse Executive ka Kaam Kya Hota hai? Warehouse Executive Work
+  channel: Your Growth
+  language: hi
+  minutes: 6
+  views: 163804
+  likes: 2090
+  published: '2023-09-27'
+- skill: forklift_safety
+  youtube_id: 4-CPHknUsvI
+  title: Do's & Don'ts of Forklift operation in hindi | Forklift Safety | HSE STUDY GUIDE
+  channel: HSE STUDY GUIDE
+  language: hi
+  minutes: 5
+  views: 32372
+  likes: 620
+  published: '2020-08-22'
+- skill: delivery_ops
+  youtube_id: xan27rvKbzo
+  title: 🚚 Delivery Boy Training 2026 | Customer Call, Cancel, Flipkart, Myntra & PhonePe Delivery Full Guide
+  channel: Delivery Boy Abhishek
+  language: hi
+  minutes: 15
+  views: 58142
+  likes: 1297
+  published: '2026-01-02'
+- skill: supply_chain_basics
+  youtube_id: zX34ud2_Zm4
+  title: '#1 SUPPLY CHAIN MANAGEMENT IN HINDI | Meaning & Concept | Supply Chain | BBA/MBA/Mcom | ppt'
+  channel: Sonu Singh - PPT wale
+  language: hi
+  minutes: 12
+  views: 686502
+  likes: 17765
+  published: '2020-04-18'
+- skill: first_aid
+  youtube_id: fwoz2ETqRWc
+  title: CPR Procedure Step by Step in Hindi | CPR Kaise Dete Hain | CPR Training, Guidelines & Full Form
+  channel: Varsha Nursing Academy
+  language: hi
+  minutes: 23
+  views: 766649
+  likes: 18169
+  published: '2025-06-20'
+- skill: patient_care
+  youtube_id: vBqGSlJdAVA
+  title: Patient care taker | Patient care job | Free Job in india | Free patient care job in mumbai
+  channel: Kaamwali Academy
+  language: hi
+  minutes: 4
+  views: 288555
+  likes: 4910
+  published: '2021-12-04'
+- skill: infection_control
+  youtube_id: 4qyAIvlOAgE
+  title: Biomedical Waste Management in Hindi | Biomedical Waste Management in Nursing
+  channel: GS Medical Academy
+  language: hi
+  minutes: 17
+  views: 290497
+  likes: 5003
+  published: '2024-02-02'
+- skill: elderly_care
+  youtube_id: eznqvAp6BYw
+  title: How to take care of Bedridden Patient care at Home | Taking care of Elderly Parents | Bed Sores
+  channel: Seema Dhawan
+  language: hi
+  minutes: 7
+  views: 23216
+  likes: 640
+  published: '2020-07-26'
+- skill: phlebotomy
+  youtube_id: EDHIJrfMk2s
+  title: Blood Collection | Blood Collection Practical | Blood Test | Medical Knowledge | Hospital Procedure
+  channel: Indian Medical Lecture💉
+  language: hi
+  minutes: 5
+  views: 2460631
+  likes: 48827
+  published: '2023-05-03'
+- skill: lab_basics
+  youtube_id: m00qL1UEwkk
+  title: Lab Technician | BSC MLT | phlebotomy | Interview Questions and Answers | in Hindi | in English
+  channel: Paramedical Vigyan
+  language: hi
+  minutes: 16
+  views: 337912
+  likes: 8637
+  published: '2022-04-12'
+- skill: pharmacy_dispensing
+  youtube_id: SU9_PcswHQU
+  title: दवाईयां केसे पहचाने | Medicine Identification | Medicine | Medicine Knowledge | Treatment | Doctor
+  channel: Indian Medical Lecture💉
+  language: hi
+  minutes: 14
+  views: 5844045
+  likes: 159790
+  published: '2023-12-03'
+- skill: medical_terminology
+  youtube_id: zCnufAv1ktw
+  title: Introduction to Anatomy and Physiology in Hindi | History of Anatomy & Physiology | Manisha Ma'am
+  channel: MLT Education Point
+  language: hi
+  minutes: 41
+  views: 2919231
+  likes: 65888
+  published: '2023-11-05'
+- skill: medical_coding
+  youtube_id: rw_duYLU4AA
+  title: How Medical Billing works(HINDI), Medical Billing process flow, medical coding and billing jobs
+  channel: medical billing
+  language: hi
+  minutes: 9
+  views: 163797
+  likes: 3124
+  published: '2021-06-03'
+- skill: nutrition_basics
+  youtube_id: JvMpJvjVlng
+  title: पोषण क्या है | Poshan kya hai | What is Nutrition | पोषण की आवश्यकता | पोषण की उपयोगिता |जीवविज्ञान
+  channel: Biology ScienceSK
+  language: hi
+  minutes: 5
+  views: 485073
+  likes: 5576
+  published: '2020-04-17'
+- skill: health_hygiene
+  youtube_id: sJUI_FnFoLg
+  title: Module 6 Nutrition, Health and Sanitation_Hindi
+  channel: NCERT OFFICIAL
+  language: hi
+  minutes: 7
+  views: 154343
+  likes: 1995
+  published: '2020-09-25'
+- skill: teaching_kids
+  youtube_id: fhUSIrDxTvw
+  title: How Children Learn? Child Psychology. Interesting Moments by Dr. Vikas Divyakirti
+  channel: Drishti IAS
+  language: hi
+  minutes: 7
+  views: 2096516
+  likes: 45512
+  published: '2022-02-13'
+- skill: child_development
+  youtube_id: psU-K5HSiH4
+  title: बाल विकास -अभिवृद्धि व विकास | Concept of Growth and Development | Psychology by Dheer Singh Dhabhai
+  channel: Dheer Singh Dhabhai
+  language: hi
+  minutes: 46
+  views: 941162
+  likes: 35811
+  published: '2020-12-06'
+- skill: ecce_methods
+  youtube_id: 0GPBUPua7wk
+  title: Pre-School Education
+  channel: NCERT OFFICIAL
+  language: hi
+  minutes: 27
+  views: 163510
+  likes: 3940
+  published: '2019-08-26'
+- skill: lesson_planning
+  youtube_id: SIkvSpIhm3I
+  title: What is Lesson Plan? पाठ योजना क्या है?
+  channel: Learn to Know (Dr. Pawan Mishra)
+  language: hi
+  minutes: 16
+  views: 118945
+  likes: 2001
+  published: '2023-05-10'
+- skill: subject_tutoring
+  youtube_id: 38TjUXEL6-4
+  title: home tuition kaise padhaye|home tuition demo class|home tuition tips|home tuition tips in hindi
+  channel: Aaiye Gyan Badaye:Online Learning Videos
+  language: hi
+  minutes: 9
+  views: 180188
+  likes: 4189
+  published: '2021-03-09'
+- skill: digital_teaching
+  youtube_id: zVS22UCxE3o
+  title: Online Class कैसे पढ़ाते है I Online I online coaching kaise padhaye Ibacho ko tuition kaise padhaye
+  channel: Rise With Abhilasha
+  language: hi
+  minutes: 10
+  views: 264192
+  likes: 3986
+  published: '2023-10-23'
+- skill: hotel_front_office
+  youtube_id: Tm1cFQLV9NU
+  title: Front Office Job after Hotel Management| Reception में करो आराम वाली Job😁| Hotel Management Career|
+  channel: Vicky The Hotelier
+  language: hi
+  minutes: 9
+  views: 150913
+  likes: 4489
+  published: '2022-12-29'
+- skill: food_beverage_service
+  youtube_id: sI62FkQal9E
+  title: Types of Table Service II American, Silver, Gueridon ,English, Russian, French Service.
+  channel: HotelManagement Guru
+  language: hi
+  minutes: 7
+  views: 583006
+  likes: 20095
+  published: '2020-01-23'
+- skill: food_production
+  youtube_id: 4-RYdJTOgdc
+  title: पांच चीजें किचन हेल्पर को पता होनी चाहिए ? 05 Things Kitchen Helper Should Know | Kitchen Helper
+  channel: Chef Dheeraj Bhandari(Billionaire Chef Media Pvt)
+  language: hi
+  minutes: 5
+  views: 76417
+  likes: 1832
+  published: '2023-04-26'
+- skill: food_safety
+  youtube_id: AMKe994FXME
+  title: Food Safety & Hygiene Training Video in Hindi Level-1
+  channel: foodsafetysolutions1
+  language: hi
+  minutes: 37
+  views: 178760
+  likes: 2037
+  published: '2013-08-13'
+- skill: housekeeping
+  youtube_id: efF04V5sNoY
+  title: 'Housekeeping Room Cleaning Process || #Room_Cleaning || #Housekeeping_Training #Hotel_Management ||'
+  channel: Kamlesh Singh Mehta
+  language: hi
+  minutes: 6
+  views: 45312
+  likes: 727
+  published: '2020-03-23'
+- skill: tourism_guiding
+  youtube_id: 0PNjFIYqLEU
+  title: टूरिस्ट गाइड कैसे बनें? || How to become a tourist guide? || Learn Hindi With Dr.USP
+  channel: Hindi Highway
+  language: hi
+  minutes: 5
+  views: 88571
+  likes: 2409
+  published: '2019-03-10'
+- skill: electrical_wiring
+  youtube_id: rgLxv4t6cdQ
+  title: ▶️ all in one electric house wiring / इस साल की सबसे बेस्ट इलेक्ट्रिक वायरिंग की वीडियो 100% wiring
+  channel: electric science trick
+  language: hi
+  minutes: 37
+  views: 4607749
+  likes: 84354
+  published: '2023-01-18'
+- skill: electrical_safety
+  youtube_id: zRHtJLFJf78
+  title: All About Electrical Safety | Electrical Injuries | Shock Severity | Hazard & Protection | RCCB/ELCB
+  channel: HSE STUDY GUIDE
+  language: hi
+  minutes: 17
+  views: 285845
+  likes: 5149
+  published: '2022-06-28'
+- skill: motor_industrial_electrical
+  youtube_id: DM1At1bx_8Y
+  title: Electric Motor Types and Their Uses Hindi - Electrical Interview Questions
+  channel: Electrical Dost
+  language: hi
+  minutes: 7
+  views: 1378366
+  likes: 36386
+  published: '2020-01-13'
+- skill: plc_basics
+  youtube_id: Z2aI8eJq0Jk
+  title: What is RLC, PLC, SCADA, HMI, VFD Training | Electrical Industrial Automation
+  channel: Electrical Dost
+  language: hi
+  minutes: 14
+  views: 891531
+  likes: 25389
+  published: '2024-09-23'
+- skill: solar_installation
+  youtube_id: 1kaJe7jJqL4
+  title: Solar Installation Training in Hindi सोलर पैनल लगाना सीखो और लाखों महीना कमाओ
+  channel: TUSIYA TECH
+  language: hi
+  minutes: 17
+  views: 166801
+  likes: 2925
+  published: '2024-07-15'
+- skill: electronics_basics
+  youtube_id: 4sBgu_tUpiI
+  title: Basic electronics Guide to components in Hindi
+  channel: Electronics Defined
+  language: hi
+  minutes: 19
+  views: 3222980
+  likes: 70090
+  published: '2017-09-13'
+- skill: electronics_repair
+  youtube_id: OmL0vxMex-I
+  title: सोल्डरिंग करना सीखें! 🛠️ Soldering करने का सही तरीका | How to Solder Perfectly Step by Step
+  channel: Technical Jugaad Hindi
+  language: hi
+  minutes: 13
+  views: 348827
+  likes: 4650
+  published: '2025-12-23'
+- skill: ac_refrigeration
+  youtube_id: G_qkt1JlYWk
+  title: Free Fridge Repairing Course Practical || Refrigeration Cycle in hindi कूलिंग सिस्टम प्रैक्टिकल
+  channel: MI TECHNICAL
+  language: hi
+  minutes: 19
+  views: 1234698
+  likes: 15672
+  published: '2024-02-03'
+- skill: home_appliance_repair
+  youtube_id: k5Es6ixrCG8
+  title: इलेक्ट्रिक समान का रिपेयरिंग सीखो जिंदगी भर होगी कमाई ही कमाई! Multi Skill Academy Repairing Course
+  channel: Khabre Bharat
+  language: hi
+  minutes: 18
+  views: 165774
+  likes: 2060
+  published: '2026-08-06'
+- skill: cctv_installation
+  youtube_id: J0oza_tmJ7c
+  title: How to install cctv camera step by step (2025) - DVR CCTV camera installation process India in Hindi
+  channel: Tech GPT
+  language: hi
+  minutes: 21
+  views: 1050853
+  likes: 11876
+  published: '2025-07-26'
+- skill: workplace_safety
+  youtube_id: HSS0h9J54XE
+  title: Workplace Safety Rules in Hindi | Safety Rules at Workplace | Company Safety Rules in Hindi
+  channel: Safety Jankari
+  language: hi
+  minutes: 6
+  views: 718013
+  likes: 13540
+  published: '2022-03-18'
+- skill: fire_safety
+  youtube_id: UlKS_A7Xg1E
+  title: Complete Fire Safety | Fire Triangle | Types of Fire & Fire Extinguishers | Method of Extinguishment
+  channel: HSE STUDY GUIDE
+  language: hi
+  minutes: 17
+  views: 1399902
+  likes: 25274
+  published: '2021-06-20'
+- skill: engineering_drawing
+  youtube_id: u4Ku-ZABzzo
+  title: how to read engineering drawing - इंजीनियरिंग ड्राइंग कैसे पढ़ना सीखें -? GD&T - VIDEO 1
+  channel: CNC CAD CAM ACADEMY of SIGMA YOUTH ENGINEERS
+  language: hi
+  minutes: 16
+  views: 304388
+  likes: null
+  published: '2022-04-21'
+- skill: measuring_instruments
+  youtube_id: HmFmIbWvApc
+  title: How to Use Mechanical Measuring Instruments | Micrometer, Vernier, Height Gauge
+  channel: AYT India Academy
+  language: hi
+  minutes: 28
+  views: 351623
+  likes: 6920
+  published: '2022-05-01'
+- skill: fitting_benchwork
+  youtube_id: Mmq-vXnf5es
+  title: Fitter Practical Jobs//Hacksawing // Marking Media// Marking Jenny Caliper // Marking Method (Hindi)
+  channel: ITI TECHNICAL ZONE
+  language: hi
+  minutes: 7
+  views: 37258
+  likes: 648
+  published: '2023-09-23'
+- skill: machining
+  youtube_id: 6ywet90pKNg
+  title: Lathe Machine Parts in Hindi
+  channel: Gear Institute Mechanical Engineering Videos
+  language: hi
+  minutes: 5
+  views: 377758
+  likes: 8007
+  published: '2022-12-13'
+- skill: cnc_operation
+  youtube_id: C3IVW2K-Yrs
+  title: How to operate cnc machine - cnc machine programming - complete cnc machine setting
+  channel: CNC CAD CAM ACADEMY of SIGMA YOUTH ENGINEERS
+  language: hi
+  minutes: 33
+  views: 224585
+  likes: null
+  published: '2025-01-28'
+- skill: cnc_programming
+  youtube_id: RCie2GrL6JM
+  title: cnc programming - complete cnc programming video in 3 hours - all cnc programming chaptervise 1 -8
+  channel: CNC CAD CAM ACADEMY of SIGMA YOUTH ENGINEERS
+  language: hi
+  minutes: 193
+  views: 1324783
+  likes: 19942
+  published: '2023-03-29'
+- skill: welding
+  youtube_id: xH9VcamQl48
+  title: आर्क वेल्डिंग मारना सीखे | वेल्डिंग के काम करना सीखें | welding kise kahate hain
+  channel: Mechanical Technician
+  language: hi
+  minutes: 14
+  views: 501286
+  likes: 7042
+  published: '2025-05-29'
+- skill: quality_inspection
+  youtube_id: ElLwRsLAhv8
+  title: 7 Quality Control Tools | 7 QC TOOLS | 7 Basic Quality Tools or Problem Solving Tools (हिंदी में)
+  channel: AYT India Academy
+  language: hi
+  minutes: 16
+  views: 1177079
+  likes: 22575
+  published: '2020-04-15'
+- skill: lean_5s
+  youtube_id: gZH4vP1U60g
+  title: 5S kya hota hai || What is 5S
+  channel: Gear Institute Mechanical Engineering Videos
+  language: hi
+  minutes: 10
+  views: 811717
+  likes: 13633
+  published: '2023-02-08'
+- skill: machine_operation
+  youtube_id: hTewrflcsTQ
+  title: 'how to learn cnc machine opreting | cnc opretor trening | how to learn cnc | #ekcncstudy'
+  channel: EK CNC Study
+  language: hi
+  minutes: 8
+  views: 1488840
+  likes: 21769
+  published: '2023-10-04'
+- skill: two_wheeler_service
+  youtube_id: uDzDtt9HAkg
+  title: बाइक की सर्विसिंग में क्या-क्या काम कराना चाहिए? | What should be done while servicing the Bike?
+  channel: MECHANICAL TECH HINDI
+  language: hi
+  minutes: 15
+  views: 663139
+  likes: 22660
+  published: '2020-10-06'
+- skill: four_wheeler_service
+  youtube_id: rUlDdaFCqN8
+  title: Maruti Suzuki Swift Car full service By Mukesh Chandra Gond
+  channel: Tiwari car cure
+  language: hi
+  minutes: 30
+  views: 646443
+  likes: 9804
+  published: '2025-07-25'
+- skill: auto_electrical
+  youtube_id: lW6ywoDIgZ0
+  title: 🔧 Vehicle Electrical Wiring Explained in Hindi | आसान भाषा में पूरी वायरिंग समझो! ⚡#ElectricalWiring
+  channel: Hi-Tech Automotive Skills Development Academy
+  language: hi
+  minutes: 11
+  views: 60132
+  likes: 1865
+  published: '2025-07-19'
+- skill: ev_basics
+  youtube_id: SvapQgNrKSw
+  title: How Electric Cars Work ?|⚡ Electric Cars काम कैसे करते हे ? ⚡ | Tech Baba
+  channel: Tech Baba
+  language: hi
+  minutes: 6
+  views: 174291
+  likes: 2498
+  published: '2021-11-06'
+- skill: plumbing
+  youtube_id: IPumLcWGxzo
+  title: Complete Information Of Toilet PVC Plumbing Installation|PVC SWR Pipe|Toilet Seat
+  channel: Technical sonu Tech
+  language: hi
+  minutes: 27
+  views: 218965
+  likes: 2750
+  published: '2024-07-10'
+- skill: construction_basics
+  youtube_id: aqcR22J9iic
+  title: चुनाई काम कैसे सीखते है || नया मिस्त्री काम कैसे सीखे || 9 इंच दीवार कैसे बनाए || साहुल कैसे देखें
+  channel: Raj house construction
+  language: hi
+  minutes: 8
+  views: 92633
+  likes: 1309
+  published: '2023-11-17'
+- skill: site_supervision
+  youtube_id: QqTbAC_2Mlg
+  title: Roles & Responsibilities of Site Supervisor | Difference between Site Engineer & Site Supervisor
+  channel: Technical Civil
+  language: hi
+  minutes: 9
+  views: 250584
+  likes: 6131
+  published: '2022-09-29'
+- skill: quantity_estimation
+  youtube_id: jQNwUINusck
+  title: Learn Complete Quantity Survey & Rate Analysis | Complete Quantity Survey Tutorial Step By Step
+  channel: The Institute of Construction Managment
+  language: hi
+  minutes: 63
+  views: 168067
+  likes: 5320
+  published: '2023-11-03'
+- skill: mobile_repair
+  youtube_id: WM22n-V-jCA
+  title: 🔥Complete Mobile Hardware & Repairing Course | Learn Mobile Repair Step by Step in Hindi Smartphone
+  channel: Tech World - Ajit Prasad
+  language: hi
+  minutes: 62
+  views: 491197
+  likes: 13104
+  published: '2025-02-23'
+- skill: mobile_software
+  youtube_id: YTmpPFd8_Hs
+  title: BASIC TO ADVANCE SOFTWARE CLASS-1
+  channel: Pankaj Kushwaha
+  language: hi
+  minutes: 24
+  views: 236715
+  likes: 7689
+  published: '2022-12-14'
+- skill: fibre_splicing
+  youtube_id: fCX7U2oCWes
+  title: Fiber Optic cable splicing (in Hindi) Fujikura 28S || ऑप्टिकल फाइबर वायर का कनेक्शन कैसे करें |
+  channel: Experimental Mind
+  language: hi
+  minutes: 17
+  views: 1287781
+  likes: 13149
+  published: '2021-12-25'
+- skill: telecom_field
+  youtube_id: CQeE8Fn4ok0
+  title: Telecom Tower || Basic information on Telecom site || Telecom equipment ||Urdu & Hindi.
+  channel: Telecommunications Training portal
+  language: hi
+  minutes: 13
+  views: 44844
+  likes: 1010
+  published: '2023-10-25'
+- skill: broadband_installation
+  youtube_id: KpDgz5ot3Pk
+  title: Wifi Router Reset And Setup | Router Configuration Step By Step In Hindi
+  channel: Tech Gyan Expert
+  language: hi
+  minutes: 5
+  views: 501357
+  likes: 3671
+  published: '2022-10-26'
+- skill: beauty_basics
+  youtube_id: -tcAtirwvXQ
+  title: 30 Days Beautician Course|Class-1|Threading|Theory In Hindi
+  channel: Beauty Collection
+  language: hi
+  minutes: 7
+  views: 613646
+  likes: 16192
+  published: '2020-10-02'
+- skill: makeup
+  youtube_id: pERA_0f79TM
+  title: STEP BY STEP MAKEUP TUTORIAL 4 BEGINNERS | EASIEST EYESHADOW LOOK | शुरूआत से फ़ुल मेकअप करना सीखें।
+  channel: JYOTII SETHI
+  language: hi
+  minutes: 21
+  views: 17278798
+  likes: 461912
+  published: '2020-04-10'
+- skill: hair_styling
+  youtube_id: yDdW3htBxjY
+  title: Simple Haircut Training Step By Step Tutorial Video 2024 | Sahil Barber
+  channel: Sahil Barber
+  language: hi
+  minutes: 13
+  views: 455292
+  likes: 15979
+  published: '2024-04-12'
+- skill: mehndi
+  youtube_id: -EgZdQ60wB8
+  title: easy top Arabic mehndi design-wedding Eid 2025
+  channel: Sana's Mehndi Creations
+  language: hi
+  minutes: 6
+  views: 13469388
+  likes: 46732
+  published: '2025-03-30'
+- skill: tailoring
+  youtube_id: X_fPdnfPWWc
+  title: Blouse Cutting and Stitching|Simple Blouse Cutting and Stitching Easy Tutorial
+  channel: Stitch & Style by Tanu
+  language: hi
+  minutes: 17
+  views: 16119376
+  likes: 124090
+  published: '2020-07-07'
+- skill: sewing_machine_operation
+  youtube_id: 3JtvCvo0kwY
+  title: Jack Industrial Sewing Machine - how to use jack sewing machine || sewing machine
+  channel: Silai Machine Wale
+  language: hi
+  minutes: 6
+  views: 430659
+  likes: 4887
+  published: '2022-08-09'
+- skill: pattern_making
+  youtube_id: lduTJwi5cL8
+  title: Learn Basic Bodice | Complete Step by Step Guide
+  channel: Skillinabox
+  language: hi
+  minutes: 29
+  views: 78198
+  likes: 3343
+  published: '2026-07-26'
+- skill: embroidery
+  youtube_id: Nyz3r_g2VpE
+  title: Basic Hand Embroidery stitches 🪡 Day 1 हाथ की कढ़ाई के टाके दिन 1🪡Art&Craft by Shebi class 1
+  channel: Art&Craft by Shebi
+  language: hi
+  minutes: 12
+  views: 988657
+  likes: 21113
+  published: '2024-09-01'
+- skill: garment_quality
+  youtube_id: q2EzGuee6WQ
+  title: Clock wise garment checking process
+  channel: Umesh chandra Shukla
+  language: hi
+  minutes: 8
+  views: 34732
+  likes: 538
+  published: '2022-04-09'
+- skill: dairy_management
+  youtube_id: wt-16zEXoZ8
+  title: Feeding management of dairy Farm | गाय भैंस का आहार प्रबन्धन कैसे करें ?
+  channel: Dairy Ustaad
+  language: hi
+  minutes: 9
+  views: 55617
+  likes: 1605
+  published: '2024-04-13'
+- skill: poultry
+  youtube_id: hfjXfClNIHw
+  title: Poultry Business Kaise Shuru Karein? Step By Step Guide!
+  channel: Animesh Kumar
+  language: hi
+  minutes: 18
+  views: 162851
+  likes: 4260
+  published: '2025-07-10'
+- skill: agri_inputs
+  youtube_id: FIRexJWXpi0
+  title: खाद बीज की दुकान खोलने की संपूर्ण जानकारी khad beej ki dukan kaise khole, Cost, Profit l Kisan Seva
+  channel: Kishan seva
+  language: hi
+  minutes: 10
+  views: 526429
+  likes: 6882
+  published: '2023-05-02'
+- skill: crop_advisory
+  youtube_id: Lz__w_IL4sI
+  title: SOIL HEALTH CARD | मृदा स्वास्थ्य कार्ड- क्या है? महत्व और फायदें | Importance of SOIL HEALTH CARD
+  channel: Farming Tech [Mayur Patel]
+  language: hi
+  minutes: 3
+  views: 16874
+  likes: 248
+  published: '2019-10-01'
+- skill: security_guarding
+  youtube_id: YM3fzzE4IwQ
+  title: Basic Training Of Security Guard | What Is Security Guard | Security Guard ka Kham kay hota hay
+  channel: C.S.S Security Service
+  language: hi
+  minutes: 18
+  views: 503686
+  likes: 8372
+  published: '2023-11-21'
+- skill: reception_skills
+  youtube_id: XmLrK1CqqUw
+  title: Receptionist Job में क्या काम होता हैं? Receptionist Job Description
+  channel: Career Bhai
+  language: hi
+  minutes: 6
+  views: 210441
+  likes: 4533
+  published: '2023-08-14'
+- skill: office_admin
+  youtube_id: Bk4t23wbCAE
+  title: office administrator | office administrator job | course | roles responsibilities qualities
+  channel: Concept Clear Centre
+  language: hi
+  minutes: 3
+  views: 129266
+  likes: 1792
+  published: '2023-03-05'
+- skill: recruitment_basics
+  youtube_id: TRiaoxuy9Ps
+  title: Difference Between HR Recruiter and HR Executive | Human Resources Jobs Explained in Hindi
+  channel: Career Bhai
+  language: hi
+  minutes: 7
+  views: 118004
+  likes: 1970
+  published: '2022-09-06'
+- skill: study_skills
+  youtube_id: lDMGWlNlljY
+  title: How to Study SMART ?🤯| 5 Secret Study Tips to Increase Your Marks| Prashant Kirad
+  channel: ExpHub - Prashant Kirad
+  language: hi
+  minutes: 12
+  views: 15519464
+  likes: 639146
+  published: '2024-02-25'
+- skill: aptitude_reasoning
+  youtube_id: -ubiA8gyY08
+  title: Reasoning for All Competitive Exams | 15 Days Challenge | Basic to Advanced Reasoning | Rojgar 360°
+  channel: Rojgar with Ankit
+  language: hi
+  minutes: 65
+  views: 159366
+  likes: 11008
+  published: '2026-11-16'
+- skill: school_maths
+  youtube_id: 3mZPT0faW2o
+  title: Class 10th Maths वास्तविक संख्याएँ ✅ गणित की पहली क्लास 🔥 Topper बनने की शुरुआत ✅ 2025-26 Session
+  channel: GYANODAY KE GURU JI
+  language: hi
+  minutes: 77
+  views: 1425253
+  likes: 56831
+  published: '2025-04-07'
+- skill: school_science
+  youtube_id: 6tU2ffdSFS0
+  title: Complete SCIENCE in 1 Shot || MAHA REVISION || Paper यही से आएगा !! 🔥
+  channel: PW Class 10 - UDAAN
+  language: hi
+  minutes: 542
+  views: 2114575
+  likes: 49862
+  published: '2024-02-29'
+- skill: academic_writing
+  youtube_id: yltyRufw9Sk
+  title: Essay Writing | Essay Writing UPSC/Railway/SSC | How To Write An Essay | Format/Tips/Method/Tricks
+  channel: Dear Sir
+  language: hi
+  minutes: 21
+  views: 5352645
+  likes: 148646
+  published: '2022-08-15'
+- skill: research_basics
+  youtube_id: VUCicpiNdMI
+  title: Research Methodology | Data
+  channel: Study Lovers Kapil Gangwani
+  language: hi
+  minutes: 11
+  views: 1037031
+  likes: 20505
+  published: '2023-11-14'
+- skill: public_speaking
+  youtube_id: Ss1XWRfdM-0
+  title: How to be a Great Speaker? By Sandeep Maheshwari I Hindi
+  channel: Sandeep Maheshwari
+  language: hi
+  minutes: 16
+  views: 2322829
+  likes: 71266
+  published: '2017-11-06'
+- skill: emotional_intelligence
+  youtube_id: K_mv715gOMI
+  title: Emotional Intelligence by Daniel Goleman Audiobook | Book Summary in Hindi
+  channel: Readers Books Club
+  language: hi
+  minutes: 16
+  views: 877830
+  likes: 38376
+  published: '2021-03-16'
+- skill: scratch_coding
+  youtube_id: dXqWJZpS5hg
+  title: 1. Scratch Tutorial in Hindi - Introduction
+  channel: Kalateet Kaushal
+  language: hi
+  minutes: 8
+  views: 777687
+  likes: 7481
+  published: '2019-05-23'
+- skill: arduino_basics
+  youtube_id: qWxGIH0y06c
+  title: What is Arduino with Full Information? – [Hindi] – Quick Support
+  channel: Quick Support
+  language: hi
+  minutes: 12
+  views: 651145
+  likes: 16622
+  published: '2022-09-08'
+- skill: beekeeping
+  youtube_id: zMZ6IBCQCm8
+  title: How to Earn Money from Beekeeping? | Ep.2 Jobs Zara Hatke | Dhruv Rathee
+  channel: Dhruv Rathee
+  language: hi
+  minutes: 16
+  views: 2858776
+  likes: 124402
+  published: '2023-02-11'
+- skill: fish_farming
+  youtube_id: xooTEk0E1WI
+  title: मछली पालन की विस्तार से जानकारी ।। Detail Information Of Fish Farming।। Pond Liner Fish Farming
+  channel: omprakash ausar
+  language: hi
+  minutes: 37
+  views: 1181939
+  likes: 18153
+  published: '2022-08-05'
+- skill: gardening_nursery
+  youtube_id: rEHWrUUHr40
+  title: प्लांट नर्सरी वाले पौधे कैसे तैयार करते है ? How Plants Are Grown in Nurseries?
+  channel: Delhi Dudes
+  language: hi
+  minutes: 11
+  views: 221009
+  likes: 4061
+  published: '2020-12-05'
+- skill: hydroponics
+  youtube_id: t9hFpGTuCYk
+  title: Hydroponics तकनीक काम कैसे करती है? | Farming without Soil Explained in Hindi
+  channel: Factified हिंदी
+  language: hi
+  minutes: 9
+  views: 81266
+  likes: 1989
+  published: '2022-03-09'
+- skill: house_painting
+  youtube_id: 5PBIMcX61Wg
+  title: House Painting Work full Process | Wall Putty Kaise Kare | Primer kaise Lagaye | paint Kaise Kare
+  channel: Mytalent Painting work
+  language: hi
+  minutes: 15
+  views: 3593153
+  likes: 61023
+  published: '2023-11-09'
+- skill: carpentry
+  youtube_id: _8MeciyJBzM
+  title: furniture work kaise sikhen ? | new carpenter | इस वीडियो के बाद आप काम जरूर सीख जाएंगे गारंटी है
+  channel: Vishal furniture
+  language: hi
+  minutes: 8
+  views: 277306
+  likes: 8867
+  published: '2022-03-19'
+- skill: nail_art
+  youtube_id: YMNjUe1zl10
+  title: Day 1 learn free 💅 Gel Nail Extensions tutorial in हिन्दी product knowledge
+  channel: NITU KOHLI ACADEMY (International Artist)
+  language: hi
+  minutes: 14
+  views: 533712
+  likes: 17294
+  published: '2024-02-29'
+- skill: massage_therapy
+  youtube_id: NN3-sS66BPQ
+  title: बॉडी को रिलेक्स रखती है यह मसाज, जानें सही तरीके || Stress Relief Massage Techniques
+  channel: The Beauty Mantra
+  language: hi
+  minutes: 11
+  views: 83762
+  likes: 592
+  published: '2020-07-30'
+- skill: soap_candle_making
+  youtube_id: _G4s-9X_ics
+  title: FREE CANDLE MAKING COURSE 2025| FREE Candle Making Course For Beginners in Hindi
+  channel: SOSA Candles Hindi
+  language: hi
+  minutes: 74
+  views: 580802
+  likes: 21191
+  published: '2024-03-21'
+- skill: drone_pilot
+  youtube_id: 1Q-cue8UcpM
+  title: How to fly drone for beginners | learn drone fly in hindi | how to fly dji mini 3 pro
+  channel: Dronie Indian
+  language: hi
+  minutes: 6
+  views: 311268
+  likes: 4477
+  published: '2024-01-07'
+- skill: interior_design
+  youtube_id: 6_QDSyTkQY8
+  title: Interior Designing Course for Beginners | Video - 1 | Interior Designing Tutorial
+  channel: PTS CAD EXPERT
+  language: hi
+  minutes: 8
+  views: 203341
+  likes: 4453
+  published: '2023-03-11'
+- skill: pest_control
+  youtube_id: MoQ84buR4Fo
+  title: '#PestControl | Comercial Pest Control | Step by step Full Training by | Abhay saxena.'
+  channel: The Training Times
+  language: hi
+  minutes: 16
+  views: 68692
+  likes: 1191
+  published: '2020-06-15'
+- skill: pet_grooming
+  youtube_id: 4ReMJbtyB4E
+  title: How to be professional for grooming your dog at home?
+  channel: Pomtoy Anurag
+  language: hi
+  minutes: 6
+  views: 168129
+  likes: 3148
+  published: '2020-10-20'
+- skill: ui_ux_design
+  youtube_id: truRwcI7-kg
+  title: UI/UX Design Full Course for Beginners 2025 | Lets Uncover
+  channel: Lets Uncover
+  language: hi
+  minutes: 188
+  views: 535554
+  likes: 13441
+  published: '2025-05-06'
+- skill: cybersecurity_basics
+  youtube_id: v3iUx2SNspY
+  title: Cyber Security Full Course for Beginners in 11 Hours - 2025 Edition
+  channel: WsCube Cyber Security
+  language: hi
+  minutes: 705
+  views: 2056750
+  likes: 60329
+  published: '2024-08-03'
+- skill: freelancing
+  youtube_id: jmB2GhM60so
+  title: Freelancing क्या है? | What is Freelancing in Hindi? | Earn With Freelance | Freelancing Explained
+  channel: Deepak TechTimes
+  language: hi
+  minutes: 4
+  views: 1129155
+  likes: 20589
+  published: '2022-10-06'
+- skill: translation
+  youtube_id: sEsxp0KcjVw
+  title: Translation | Translation Trick | Translation Hindi to English | Learn English Speaking/Spoken/Fluen
+  channel: Dear Sir
+  language: hi
+  minutes: 23
+  views: 1262507
+  likes: 50451
+  published: '2020-05-10'
+- skill: android_app_dev
+  youtube_id: mXjZQX3UzOs
+  title: Android Development Tutorial For Beginners In Hindi (With Notes) 🔥
+  channel: CodeWithHarry
+  language: hi
+  minutes: 703
+  views: 5687616
+  likes: 185206
+  published: '2021-03-06'
+- skill: ai_ml_basics
+  youtube_id: D1eL1EnxXXQ
+  title: AI Complete OneShot Course for Beginners | Learn AI & ML Fundamentals from Scratch
+  channel: Apna College
+  language: hi
+  minutes: 66
+  views: 5629969
+  likes: 121398
+  published: '2025-10-13'
+- skill: photography
+  youtube_id: b429dUMpQAs
+  title: Phone Photography & Videography 45min MASTERCLASS in Hindi Photo Editing,Sound Recording Included!!
+  channel: Photography Educators
+  language: hi
+  minutes: 41
+  views: 338868
+  likes: 10671
+  published: '2021-07-22'
+- skill: blender_3d
+  youtube_id: BgLYKrjgskU
+  title: Blender 3D Hindi/Urdu Full Course (Beginner to Advanced)
+  channel: Nafay 3D
+  language: hi
+  minutes: 363
+  views: 781943
+  likes: 18083
+  published: '2025-07-06'
+- skill: technical_writing
+  youtube_id: BO7j-X87rM8
+  title: What is Technical Writing? Skills Needed to Become Technical Writer | Tutorial with Examples, Tips
+  channel: WsCube Tech
+  language: hi
+  minutes: 10
+  views: 153848
+  likes: 2419
+  published: '2021-09-25'
+- skill: virtual_assistant
+  youtube_id: XXbLZA8AXag
+  title: Virtual Assistant कैसे बने ? Without Experience | Free Courses | Work From Home Job!
+  channel: Skillsiya
+  language: hi
+  minutes: 10
+  views: 109556
+  likes: 3458
+  published: '2021-08-22'
+- skill: printing_3d
+  youtube_id: U94Qg0AIjcA
+  title: Learn 3D Printing(Step by Step)(Hindi)
+  channel: 3DPrintingMonk
+  language: hi
+  minutes: 9
+  views: 93869
+  likes: 1648
+  published: '2024-08-14'
+- skill: stock_market_basics
+  youtube_id: Xn7KWR9EOGQ
+  title: Basics of Stock Market For Beginners Lecture 1 By CA Rachana Phadke Ranade
+  channel: CA Rachana Phadke Ranade
+  language: hi
+  minutes: 95
+  views: 32748912
+  likes: 766376
+  published: '2019-02-12'
+- skill: tax_filing_itr
+  youtube_id: SNpjZ_wW7lQ
+  title: How to file ITR AY2025-26? ITR filling TUTORIAL for SALARIED EMPLOYEES | Income Tax Return | ITR 1
+  channel: Labour Law Advisor
+  language: hi
+  minutes: 19
+  views: 2605550
+  likes: 51042
+  published: '2023-07-13'
+- skill: legal_rights
+  youtube_id: zegNSupqcC4
+  title: '25 Legal Rights Every Indian Should Know: Must-Know Important Laws of India | StudyIQ Judiciary'
+  channel: StudyIQ Judiciary
+  language: hi
+  minutes: 23
+  views: 869696
+  likes: 19711
+  published: '2023-07-03'
+- skill: mental_health
+  youtube_id: Nlz8yKG0ySU
+  title: Emotional well being and mental health (Hindi)
+  channel: NCERT OFFICIAL
+  language: hi
+  minutes: 5
+  views: 424362
+  likes: 7725
+  published: '2020-08-06'
+- skill: yoga_fitness
+  youtube_id: Wj0Egd0AcJ8
+  title: 10 Min Full Body Morning Yoga Routine | Fit Tak
+  channel: Fit Tak
+  language: hi
+  minutes: 11
+  views: 4339961
+  likes: 73992
+  published: '2019-08-01'
+- skill: disaster_preparedness
+  youtube_id: PUP6LTYjMow
+  title: Earthquake आने पर ऐसे बचाएं अपनी जान, NDRF Expert से जानें बचाव का तरीक़ा | News18 India
+  channel: News18 India
+  language: hi
+  minutes: 8
+  views: 107152
+  likes: 1076
+  published: '2023-03-22'
+- skill: road_safety
+  youtube_id: BVjUabjx-00
+  title: Top 10 Road Safety Rules in India | Road Safety Rules in Hindi | Indian Road Safety Rules
+  channel: Safety Jankari
+  language: hi
+  minutes: 7
+  views: 72047
+  likes: 918
+  published: '2024-01-29'
+- skill: sign_language
+  youtube_id: OK7ppVdau8M
+  title: Learn Indian Sign language "BASIC 25 WORDS" Part I
+  channel: BUMPER CLAP
+  language: hi
+  minutes: 7
+  views: 638136
+  likes: 17562
+  published: '2014-06-09'
+- skill: diabetes_awareness
+  youtube_id: 9xXtveueEzs
+  title: Diabetes diet plan (Hindi) || Indian || Veg and Non veg || Diabetes food || 1mg
+  channel: Tata 1mg
+  language: hi
+  minutes: 4
+  views: 4628614
+  likes: 55361
+  published: '2019-11-01'
+- skill: self_defence
+  youtube_id: 9m-x64bKfR4
+  title: Self Defence Techniques for girls by Delhi Police Part 1
+  channel: PIB India
+  language: hi
+  minutes: 20
+  views: 4181144
+  likes: 127996
+  published: '2015-08-05'
+- skill: parenting
+  youtube_id: p4buJ5Q4mNc
+  title: Guidelines for Positive Parenting (Hindi) | Riri Trivedi | Wellness Space
+  channel: Dr. Riri G Trivedi Parenting & Mental Health India
+  language: hi
+  minutes: 14
+  views: 187061
+  likes: 5443
+  published: '2024-08-24'
+- skill: baby_care
+  youtube_id: qcfiqO8ligc
+  title: Pregnancy, Breastfeeding Education, Parenting Tips & Indian Doctors - Dr. Madhavi Bharadwaj Podcast
+  channel: Apprisers
+  language: hi
+  minutes: 53
+  views: 152095
+  likes: 2057
+  published: '2024-08-03'

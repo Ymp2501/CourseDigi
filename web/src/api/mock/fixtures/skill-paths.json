@@ -4,44 +4,46 @@
   {
    "id": "mock-sheets-phone",
    "title": {
-    "en": "Spreadsheets on your phone (Google Sheets)",
-    "hi": "फ़ोन पर स्प्रेडशीट (Google Sheets)"
+    "hi": "Google Workspace ट्रेनिंग (शीट, डॉक्स, फ़ॉर्म)",
+    "en": "Google Workspace training (Sheets, Docs, Forms)"
    },
-   "provider": "Skill India Digital Hub",
-   "url": "https://www.skillindiadigital.gov.in/",
+   "provider": "Google",
+   "url": "https://support.google.com/a/users/answer/9282959",
    "costInr": 0,
    "totalHours": 5,
    "languages": [
-    "hi",
     "en"
    ],
-   "device": "phone",
+   "device": "computer",
    "credential": {
-    "en": "Certificate of completion",
-    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट"
+    "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
+    "en": "No certificate (learning only)"
    },
-   "recognition": "completion",
+   "recognition": "industry",
    "prerequisites": [],
    "skills": []
   },
   {
    "id": "mock-excel-formulas",
    "title": {
-    "en": "Excel formulas, tables and charts",
-    "hi": "Excel फ़ॉर्मूले, टेबल और चार्ट"
+    "hi": "एक्सेल इंटरमीडिएट (लुकअप, पिवट टेबल)",
+    "en": "Excel Intermediate (lookups, pivot tables)"
    },
-   "provider": "Skill India Digital Hub",
-   "url": "https://www.skillindiadigital.gov.in/",
+   "provider": "Great Learning Academy",
+   "url": "https://www.mygreatlearning.com/academy/learn-for-free/courses/excel-for-intermediate-level",
    "costInr": 0,
-   "totalHours": 15,
+   "costNote": {
+    "hi": "कोर्स मुफ़्त; सर्टिफ़िकेट के लिए फ़ीस लगती है",
+    "en": "Course content free; the certificate needs a fee"
+   },
+   "totalHours": 6,
    "languages": [
-    "hi",
     "en"
    ],
    "device": "computer",
    "credential": {
-    "en": "Certificate of completion",
-    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट"
+    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट",
+    "en": "Certificate of completion"
    },
    "recognition": "completion",
    "prerequisites": [],
@@ -50,120 +52,136 @@
   {
    "id": "mock-excel-nielit",
    "title": {
-    "en": "Spreadsheet skills with a NIELIT certificate",
-    "hi": "NIELIT सर्टिफ़िकेट के साथ स्प्रेडशीट कोर्स"
+    "hi": "AI के साथ एडवांस्ड एक्सेल - हिंदी में (इंटर्नशाला ट्रेनिंग्स)",
+    "en": "Advanced Excel with AI - in Hindi (Internshala Trainings)"
    },
-   "provider": "NIELIT",
-   "url": "https://www.nielit.gov.in/",
-   "costInr": 1500,
-   "totalHours": 30,
+   "provider": "Internshala Trainings (with IIT Madras Pravartak, NSDC)",
+   "url": "https://trainings.internshala.com/excel-course-hindi/",
+   "costInr": 1999,
+   "costType": "one_time",
+   "costEstimate": true,
+   "costNote": {
+    "hi": "लिस्ट कीमत ₹1,999 (सर्च में ऑफ़र कीमत ₹999 दिखी; कीमत अक्सर बदलती है)",
+    "en": "List price ₹1,999 (search listing showed an offer price of ₹999; prices change often)"
+   },
+   "totalHours": 40,
    "languages": [
     "hi",
     "en"
    ],
    "device": "computer",
    "credential": {
-    "en": "NIELIT certificate after an exam",
-    "hi": "परीक्षा के बाद NIELIT सर्टिफ़िकेट"
+    "hi": "इंटर्नशाला सर्टिफ़िकेट + NSDC/स्किल इंडिया सर्टिफ़िकेट (फ़ाइनल टेस्ट पास करने पर)",
+    "en": "Internshala certificate + NSDC/Skill India certificate (pass the final test)"
    },
-   "recognition": "government",
+   "recognition": "industry",
    "prerequisites": [],
    "skills": [],
-   "costType": "per_exam",
-   "costEstimate": true,
    "whyPaid": {
-    "en": "A government certificate that many offices ask for.",
-    "hi": "सरकारी सर्टिफ़िकेट, जो कई दफ़्तर माँगते हैं।"
+    "hi": "हिंदी में कोर्स, प्रैक्टिस प्रोजेक्ट और सर्टिफ़िकेट के साथ। मुफ़्त कोर्स सिर्फ़ अंग्रेज़ी में है।",
+    "en": "A Hindi course with practice projects and a certificate. The free course is in English only."
    },
    "freeAlternativeId": "excel-coursera"
   },
   {
    "id": "mock-english-daily",
    "title": {
-    "en": "English for everyday conversations",
-    "hi": "रोज़ की बातचीत के लिए अंग्रेज़ी"
+    "hi": "अंग्रेज़ी कौशल का परिचय",
+    "en": "Introduction to English Skills"
    },
-   "provider": "SWAYAM",
-   "url": "https://swayam.gov.in/",
+   "provider": "Skill India Digital Hub (Quest Alliance)",
+   "url": "https://www.skillindiadigital.gov.in/courses/detail/f5ebf053-3561-4ad4-9123-4d130e239173",
    "costInr": 0,
-   "totalHours": 25,
-   "languages": [
-    "hi",
-    "en"
-   ],
-   "device": "phone",
-   "credential": {
-    "en": "Certificate of completion",
-    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट"
+   "costNote": {
+    "hi": "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)",
+    "en": "Free on Skill India Digital Hub (free registration)"
    },
-   "recognition": "completion",
-   "prerequisites": [],
-   "skills": []
-  },
-  {
-   "id": "mock-english-interview",
-   "title": {
-    "en": "Speaking English at work and in interviews",
-    "hi": "काम और इंटरव्यू में अंग्रेज़ी बोलना"
-   },
-   "provider": "Skill India Digital Hub",
-   "url": "https://www.skillindiadigital.gov.in/",
-   "costInr": 0,
    "totalHours": 20,
    "languages": [
-    "hi",
     "en"
    ],
    "device": "phone",
    "credential": {
-    "en": "Skill India certificate after assessment",
-    "hi": "जाँच के बाद स्किल इंडिया सर्टिफ़िकेट"
+    "hi": "भागीदारी प्रमाणपत्र (स्किल इंडिया डिजिटल हब)",
+    "en": "Certificate of Participation (Skill India Digital Hub)"
    },
    "recognition": "government",
    "prerequisites": [],
    "skills": []
   },
   {
-   "id": "mock-upi-safety",
+   "id": "mock-english-interview",
    "title": {
-    "en": "Using UPI and online banking safely",
-    "hi": "UPI और ऑनलाइन बैंकिंग सुरक्षित तरीके से"
+    "hi": "कार्यस्थल के लिए अंग्रेज़ी",
+    "en": "English for the Workplace"
    },
-   "provider": "SWAYAM",
-   "url": "https://swayam.gov.in/",
+   "provider": "FutureLearn (British Council)",
+   "url": "https://www.futurelearn.com/courses/workplace-english",
    "costInr": 0,
-   "totalHours": 6,
+   "costNote": {
+    "hi": "सीमित समय के लिए मुफ़्त; पूरा एक्सेस + सर्टिफिकेट पेड (कीमत USD में, US$244.99/साल) — रुपये में नहीं बदली",
+    "en": "Free limited access; unlimited access + certificate is a paid upgrade priced in USD (US$244.99/year shown) — not converted"
+   },
+   "totalHours": 8,
    "languages": [
-    "hi",
     "en"
    ],
    "device": "phone",
    "credential": {
-    "en": "Certificate of completion",
-    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट"
+    "hi": "फ्यूचरलर्न सर्टिफिकेट (पेड अपग्रेड; 90% स्टेप और सभी असेसमेंट पूरे करें)",
+    "en": "FutureLearn certificate (paid upgrade; complete 90% of steps and all assessments)"
    },
    "recognition": "completion",
    "prerequisites": [],
    "skills": []
   },
   {
+   "id": "mock-upi-safety",
+   "title": {
+    "hi": "पैसा और आप – हिंदी में बुनियादी वित्तीय शिक्षा",
+    "en": "Paisa Aur Aap – basic financial education in Hindi"
+   },
+   "provider": "NISM (National Institute of Securities Markets, set up by SEBI)",
+   "url": "https://online.nism.ac.in/module/Paisa%20Aur%20Aap%20Basic%20Financial%20Education%20in%20Hindi.html",
+   "costInr": 0,
+   "costNote": {
+    "hi": "मुफ़्त; NISM ई-लर्निंग साइट पर रजिस्टर करें। 1 महीने तक एक्सेस",
+    "en": "Free; register on the NISM e-learning site. Access for 1 month"
+   },
+   "totalHours": 6,
+   "languages": [
+    "hi"
+   ],
+   "device": "phone",
+   "credential": {
+    "hi": "NISM पूरा करने का सर्टिफ़िकेट (असेसमेंट टेस्ट के बाद)",
+    "en": "NISM completion certificate (after an assessment test)"
+   },
+   "recognition": "government",
+   "prerequisites": [],
+   "skills": []
+  },
+  {
    "id": "mock-digital-finance",
    "title": {
-    "en": "Digital finance literacy (with certificate)",
-    "hi": "डिजिटल वित्तीय साक्षरता (सर्टिफ़िकेट के साथ)"
+    "hi": "भारत के लिए वित्तीय साक्षरता कोर्स",
+    "en": "Financial Literacy Course for Bharat"
    },
-   "provider": "Skill India Digital Hub",
-   "url": "https://www.skillindiadigital.gov.in/",
+   "provider": "NISM (National Institute of Securities Markets, set up by SEBI)",
+   "url": "https://online.nism.ac.in/module/Financial%20Literacy%20Course%20for%20Bharat.html",
    "costInr": 0,
-   "totalHours": 15,
+   "costNote": {
+    "hi": "मुफ़्त (₹0); 6 महीने तक एक्सेस",
+    "en": "Free (₹0); access for 6 months"
+   },
+   "totalHours": 22,
    "languages": [
-    "hi",
     "en"
    ],
    "device": "phone",
    "credential": {
-    "en": "Government certificate after an online test",
-    "hi": "ऑनलाइन टेस्ट के बाद सरकारी सर्टिफ़िकेट"
+    "hi": "NISM पूरा करने का सर्टिफ़िकेट",
+    "en": "NISM completion certificate"
    },
    "recognition": "government",
    "prerequisites": [],
@@ -172,20 +190,24 @@
   {
    "id": "mock-electric-safety",
    "title": {
-    "en": "Electrical safety and basic tools",
-    "hi": "बिजली से सुरक्षा और बुनियादी औज़ार"
+    "hi": "इलेक्ट्रिकल ट्रेड का परिचय",
+    "en": "Introduction to the Electrical Trade"
    },
-   "provider": "Skill India Digital Hub",
-   "url": "https://www.skillindiadigital.gov.in/",
+   "provider": "Alison (publisher: USAID)",
+   "url": "https://alison.com/course/introduction-to-the-electrical-trade-revised",
    "costInr": 0,
-   "totalHours": 10,
+   "costNote": {
+    "hi": "एलिसन पर सीखना मुफ़्त (विज्ञापन के साथ); सर्टिफिकेट डाउनलोड पेड (कीमत बदलती है)",
+    "en": "Free to learn on Alison (ad-supported); certificate/diploma download is paid (price varies)"
+   },
+   "totalHours": 2.2,
    "languages": [
-    "hi"
+    "en"
    ],
    "device": "phone",
    "credential": {
-    "en": "Certificate of completion",
-    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट"
+    "hi": "एलिसन सर्टिफिकेट (CPD-मान्यता प्राप्त कोर्स; डाउनलोड पेड)",
+    "en": "Alison certificate (CPD-accredited course; paid download)"
    },
    "recognition": "completion",
    "prerequisites": [],
@@ -194,45 +216,50 @@
   {
    "id": "mock-house-wiring",
    "title": {
-    "en": "House wiring step by step",
-    "hi": "घर की वायरिंग, कदम-दर-कदम"
+    "hi": "इलेक्ट्रीशियन ट्रेड ई-बुक, वीडियो और मॉक टेस्ट (मुफ़्त)",
+    "en": "Electrician trade e-books, videos and mock tests (free)"
    },
-   "provider": "Skill India Digital Hub",
-   "url": "https://www.skillindiadigital.gov.in/",
+   "provider": "Bharat Skills (DGT)",
+   "url": "https://bharatskills.gov.in/Home/StudyMaterial?var=WSdYV6aWadK8jUuNKxoBWg%3D%3D&Default=YES",
    "costInr": 0,
-   "totalHours": 40,
+   "totalHours": 150,
    "languages": [
     "hi",
     "en"
    ],
    "device": "phone",
    "credential": {
-    "en": "Certificate of completion",
-    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट"
+    "hi": "कोई सर्टिफ़िकेट नहीं (सिर्फ़ सीखने के लिए)",
+    "en": "No certificate (learning only)"
    },
-   "recognition": "completion",
+   "recognition": "government",
    "prerequisites": [],
    "skills": []
   },
   {
    "id": "mock-mobile-basics",
    "title": {
-    "en": "How a mobile phone works (repair basics)",
-    "hi": "मोबाइल फ़ोन कैसे काम करता है (रिपेयर की शुरुआत)"
+    "hi": "मोबाइल रिपेयरिंग (अंग्रेज़ी)",
+    "en": "Mobile Repairing (English)"
    },
-   "provider": "Skill India Digital Hub",
-   "url": "https://www.skillindiadigital.gov.in/",
-   "costInr": 0,
-   "totalHours": 12,
+   "provider": "Skill India Digital Hub (Telecom Sector Skill Council)",
+   "url": "https://www.skillindiadigital.gov.in/courses/detail/50225429-7095-4388-be7e-935c60a4c7c4",
+   "costInr": 199,
+   "costType": "one_time",
+   "costNote": {
+    "hi": "स्किल इंडिया डिजिटल हब पर ₹199 (24-09-2026 को 'Paid 199' दिखा)",
+    "en": "₹199 on Skill India Digital Hub (shown as 'Paid 199' on 2026-09-24)"
+   },
+   "totalHours": 1,
    "languages": [
-    "hi"
+    "en"
    ],
    "device": "phone",
    "credential": {
-    "en": "Certificate of completion",
-    "hi": "कोर्स पूरा करने का सर्टिफ़िकेट"
+    "hi": "भागीदारी प्रमाणपत्र (स्किल इंडिया डिजिटल हब)",
+    "en": "Certificate of Participation (Skill India Digital Hub)"
    },
-   "recognition": "completion",
+   "recognition": "government",
    "prerequisites": [],
    "skills": []
   }

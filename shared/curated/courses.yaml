@@ -34,7 +34,9 @@ courses:
   - id: "nielit_ccc"
     title: {en: "Course on Computer Concepts (CCC)", hi: "कंप्यूटर कॉन्सेप्ट्स कोर्स (CCC)"}
     provider: "NIELIT"
-    url: "https://www.nielit.in/content/course-computer-concepts-ccc"
+    url: "https://student.nielit.gov.in/"
+    link_kind: portal
+    link_hint: {en: "Register on NIELIT's student portal and choose \"Course on Computer Concepts (CCC)\" to apply for the exam. You can prepare on your own or at a NIELIT-approved institute.", hi: "NIELIT के स्टूडेंट पोर्टल पर रजिस्टर करें और CCC परीक्षा के लिए \"Course on Computer Concepts (CCC)\" चुनें। तैयारी ख़ुद कर सकते हैं या किसी NIELIT-मान्य संस्थान से।"}
     cost_inr: 500
     cost_note: {en: "Exam fee about ₹500 if you self-study (plus small processing charges); coaching at an institute costs ₹2,000–3,500 extra and is optional", hi: "ख़ुद पढ़ें तो परीक्षा फ़ीस लगभग ₹500 (थोड़ा प्रोसेसिंग चार्ज अलग); इंस्टिट्यूट की कोचिंग ₹2,000–3,500 अलग और वैकल्पिक"}
     cost_type: "per_exam"
@@ -53,10 +55,10 @@ courses:
     why_paid: {en: "A government certificate that many job ads (and all government computer-operator jobs) ask for by name.", hi: "सरकारी सर्टिफ़िकेट जो कई नौकरी विज्ञापनों (और सभी सरकारी कंप्यूटर ऑपरेटर नौकरियों) में नाम लेकर माँगा जाता है।"}
     level: 1
     source: "curated"
-    source_url: "https://www.nielit.in/content/course-computer-concepts-ccc"
+    source_url: "https://student.nielit.gov.in/"
     verified: true
     verified_at: "2026-09-24"
-    notes: "Verified via search: 80 hours (25 theory, 5 tutorial, 50 practical), exam fee ₹500. Hindi exam option is from prior knowledge."
+    notes: "2026-11-17 link fix: nielit.in now has an expired security certificate and the old CCC pages on nielit.gov.in return Page Not Found, so the link is NIELIT's student portal (where the CCC exam is applied for), with a link_hint. Verified via search: 80 hours (25 theory, 5 tutorial, 50 practical), exam fee ₹500. Hindi exam option is from prior knowledge."
   - id: "nielit_bcc"
     title: {en: "Basic Computer Course (BCC)", hi: "बेसिक कंप्यूटर कोर्स (BCC)"}
     provider: "NIELIT"
@@ -626,7 +628,7 @@ courses:
   - id: "google_workspace_training"
     title: {en: "Google Workspace training (Sheets, Docs, Forms)", hi: "Google Workspace ट्रेनिंग (शीट, डॉक्स, फ़ॉर्म)"}
     provider: "Google"
-    url: "https://support.google.com/a/users/answer/9282958"
+    url: "https://support.google.com/a/users/answer/9282959"
     cost_inr: 0
     cost_note: null
     total_hours: 5
@@ -643,10 +645,10 @@ courses:
     why_paid: null
     level: 1
     source: "curated"
-    source_url: "https://support.google.com/a/users/answer/9282958"
-    verified: false
-    verified_at: null
-    notes: "From prior knowledge: Google's free 'Learning Center' guides. URL not verified this session; hours estimated."
+    source_url: "https://support.google.com/a/users/answer/9282959"
+    verified: true
+    verified_at: "2026-11-17"
+    notes: "2026-11-17: the old link (answer/9282958) opened Google Drive training; now the Google Sheets training and help page (answer/9282959), checked in a browser. From prior knowledge: Google's free 'Learning Center' guides. URL not verified this session; hours estimated."
   - id: "cisco_computer_hardware_basics"
     title: {en: "Computer Hardware Basics", hi: "कंप्यूटर हार्डवेयर की बुनियादी बातें"}
     provider: "Cisco Networking Academy"

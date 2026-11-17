@@ -4,6 +4,7 @@ import { useRef, type ReactNode } from 'react';
 import { useI18n } from '../i18n';
 import { Link, navigate, useLocation } from '../lib/router';
 import { usePaged } from '../lib/usePaged';
+import { useMedia } from '../lib/useMedia';
 import * as api from '../api';
 import { ApiError, type FieldCourseFilters, type FieldCourses as Page } from '../api';
 import { PageHero } from '../components/PageHero';
@@ -16,6 +17,7 @@ import { FieldError } from '../components/Form';
 import { RoadmapCta } from '../components/RoadmapCta';
 import { Skeleton } from '../components/Skeleton';
 import { NightArt, fieldMotif } from '../components/NightArt';
+import { FieldVideos } from '../components/SkillVideo';
 
 const PAGE = 20;
 const FILTERS = [['free', 'fields.filter.free'], ['hi', 'fields.filter.hindi'], ['phone', 'fields.filter.phone']] as const;
@@ -25,6 +27,7 @@ export default function FieldCourses({ params }: { params: Record<string, string
   const { t, pick, num } = useI18n();
   const { path, query } = useLocation();
   const fieldId = params.fieldId;
+  const wide = useMedia('(min-width: 64rem)');
   const on = (k: FilterKey) => query.get(k) === '1';
   const filters: FieldCourseFilters = { free: on('free') || undefined, lang: on('hi') ? 'hi' : undefined, device: on('phone') ? 'phone' : undefined, limit: PAGE };
   const heads = useRef<Array<HTMLHeadingElement | null>>([]);
@@ -120,7 +123,19 @@ export default function FieldCourses({ params }: { params: Record<string, string
         <p className="skill-link" data-rv="">
           <Link className="text-link" to={`/skills?group=${encodeURIComponent(fieldId)}`}>{t('skills.fromField')} <ArrowRight /></Link>
         </p>
-        {body}
+        {wide ? (
+          <div className="fc">
+            <div className="fc__main">{body}</div>
+            <aside className="fc__side" aria-label={t('videos.addonTitle')}>
+              <FieldVideos fieldId={fieldId} />
+            </aside>
+          </div>
+        ) : (
+          <>
+            <FieldVideos fieldId={fieldId} folded />
+            {body}
+          </>
+        )}
       </div>
     </>
   );

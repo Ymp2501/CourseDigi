@@ -1203,6 +1203,32 @@ fieldset[disabled] .choice { opacity: 0.6; cursor: not-allowed; }
 .about .h4:first-child { margin-top: 0; }
 .linklist { list-style: none; padding: 0; margin: 0 0 var(--s1); }
 .linklist .text-link { min-height: 2.75rem; }
+/* Free YouTube video per skill (extra help, no certificate) */
+.vbox { margin: var(--s4) 0 var(--s3); }
+.vbox .h4 { margin: 0 0 var(--s1); }
+.vcard { padding: var(--s2) var(--s3); border: 1px solid var(--line); border-radius: var(--r-card-sm); background: var(--surface); }
+.vcard__chips { margin: 0 0 var(--s1); }
+.vcard__title, .vlist__title {
+  margin: 0 0 0.25rem; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.vcard__meta { display: block; margin: 0 0 var(--s1); color: var(--muted); font-size: 0.9375rem; }
+.vcard .text-link, .vlist .text-link { min-height: 2.75rem; }
+.vlist { list-style: none; padding: 0; margin: var(--s2) 0 0; display: grid; gap: var(--s2); }
+.vlist__item { display: grid; gap: 0.125rem; padding: var(--s2) var(--s3); border: 1px solid var(--line); border-radius: var(--r-card-sm); background: var(--surface); }
+.vlist__item .vlist__title { font-weight: 400; }
+/* Field course list: the video add-on sits in its own column beside the courses (wide) or as a folded bar (phone) */
+.addon__eyebrow { margin: 0 0 0.25rem; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.addon__title { margin: 0 0 var(--s1); }
+.addon__help { margin: 0; }
+.addon__more { margin-top: var(--s2); min-height: 2.75rem; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; }
+.addon--folded { margin: var(--s2) 0; }
+.addon__sum { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.addon__sum .addon__eyebrow { margin: 0; }
+.fc { display: grid; grid-template-columns: minmax(0, 1fr) 21rem; gap: var(--s4) var(--s5); align-items: start; }
+.fc__main .card-grid { margin-top: 0; grid-template-columns: 1fr 1fr; }
+@media (min-width: 96rem) { .fc__main .card-grid { grid-template-columns: repeat(3, 1fr); } }
+.fc__side { position: sticky; top: 5rem; max-height: calc(100vh - 6rem); overflow-y: auto; padding: var(--s3); border: 1px dashed var(--line-strong); border-radius: var(--r-card-sm); }
 /* My plans */
 .plans { display: grid; gap: var(--s3); }
 .plan { margin: 0; }

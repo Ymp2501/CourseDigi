@@ -19,6 +19,7 @@ import { Skeleton } from '../components/Skeleton';
 import { Road, Tabs, totalCostText } from '../components/RoadParts';
 import { useAccount } from '../store/account';
 import { useBudgetLabel } from '../components/BudgetSlider';
+import { SkillVideo } from '../components/SkillVideo';
 
 const NO_PROGRESS: ProgressData = { courses: [] };
 
@@ -122,6 +123,7 @@ export default function SkillRoadmapView({ plan }: { plan: SkillPlan }) {
         ) : (
           <p className="muted">{t('skillPath.usedNone', { area: pick(r.skill.group.title) })}</p>
         )}
+        <SkillVideo skillId={r.skill.id} />
         <p className="muted">{t('skillPath.noPromise')}</p>
         <Link className="text-link" to={jobPlan ? `/plans/${encodeURIComponent(jobPlan.id)}` : '/onboarding/qualification?new=1'}>
           {t(jobPlan ? 'skillPath.openJobPlan' : 'skillPath.makeJobPlan')} <ArrowRight />

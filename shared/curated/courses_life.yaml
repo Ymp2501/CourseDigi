@@ -180,8 +180,8 @@ courses:
     url: "https://www.skillindiadigital.gov.in/courses/detail/5aa6d06f-8afc-43a3-80cf-321eb757b946"
     cost_inr: 0
     cost_note: {en: "Free on Skill India Digital Hub (free registration)", hi: "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)"}
-    total_hours: null
-    languages: null
+    total_hours: 1.5
+    languages: ["en"]
     device: "phone"
     mode: "online"
     credential: {en: "Certificate type not confirmed", hi: "सर्टिफ़िकेट का प्रकार पक्का नहीं"}
@@ -195,16 +195,16 @@ courses:
     level: 1
     source: "web_search:www.skillindiadigital.gov.in"
     source_url: "https://www.skillindiadigital.gov.in/courses/detail/5aa6d06f-8afc-43a3-80cf-321eb757b946"
-    verified: false
-    verified_at: null
-    notes: "Found via web search only (search summary: course covers Aadhaar, BHIM UPI, e-Hospital, UMANG, DigiLocker, MyGov, SWAYAM so learners can use government services). The page is a JavaScript app that did not render for us - title, hours, language and certificate need checking. Not recommendable until hours/language are filled."
+    verified: true
+    verified_at: "2026-11-17"
+    notes: "Checked 2026-11-17 on Skill India Digital (course page and its course-details API): title \"Digital India\", free, English, 1.5 hours, Certificate of Participation, published and open for enrolment."
   - id: "life_sidh_microsoft_digital_literacy_hi"
     title: {en: "Microsoft Digital Literacy – Hindi", hi: "माइक्रोसॉफ्ट डिजिटल साक्षरता – हिंदी"}
     provider: "Skill India Digital Hub (Microsoft)"
     url: "https://www.skillindiadigital.gov.in/courses/detail/870bb14b-f8b7-4227-bd9e-fdc8748949e6"
     cost_inr: 0
     cost_note: {en: "Free on Skill India Digital Hub (free registration)", hi: "स्किल इंडिया डिजिटल हब पर मुफ़्त (मुफ़्त रजिस्ट्रेशन)"}
-    total_hours: null
+    total_hours: 10
     languages: ["hi"]
     device: "computer"
     mode: "online"
@@ -219,9 +219,9 @@ courses:
     level: 1
     source: "web_search:www.skillindiadigital.gov.in"
     source_url: "https://www.skillindiadigital.gov.in/courses/detail/870bb14b-f8b7-4227-bd9e-fdc8748949e6"
-    verified: false
-    verified_at: null
-    notes: "Found via web search only: Hindi, Certificate of Participation, self-paced assessment; teaches using devices, software and the internet. Hours not found (null). Skill tags follow Microsoft's Digital Literacy curriculum (computers, internet, online safety) - check on the page."
+    verified: true
+    verified_at: "2026-11-17"
+    notes: "Checked 2026-11-17 on Skill India Digital (course page and its course-details API): \"Microsoft Digital Literacy - Hindi\", free, Hindi, 10 hours, Certificate of Participation, published and open for enrolment."
   - id: "life_isea_cyber_hygiene"
     title: {en: "Cyber Hygiene Practices – self-learning course (ISEA, MeitY)", hi: "साइबर हाइजीन प्रैक्टिस – स्व-अध्ययन कोर्स (ISEA, MeitY)"}
     provider: "ISEA – MeitY / C-DAC"
