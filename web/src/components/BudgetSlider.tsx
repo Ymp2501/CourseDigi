@@ -5,7 +5,10 @@ import { useI18n } from '../i18n';
 import { BUDGET_STOPS, budgetIndex, budgetInr, isBudget } from '../lib/budget';
 import { FieldError } from './Form';
 
-const TICKS = [0, 4, 7, 9, BUDGET_STOPS.length - 1]; // Free · ₹2,000 · ₹5,000 · ₹10,000 · ₹20,000+ (no limit)
+// Labels under the slider: Free · ₹2,000 · ₹5,000 · ₹10,000 · ₹15,000 · ₹20,000+ (no limit). Tapping one jumps there.
+const stopAt = (inr: number) => BUDGET_STOPS.indexOf(String(inr));
+const TICKS = [0, stopAt(2000), stopAt(5000), stopAt(10000), stopAt(15000), BUDGET_STOPS.length - 1];
+const WIDE_ONLY = new Set([stopAt(2000), stopAt(15000)]); // hidden on narrow phones so labels don't overlap
 
 /** "₹0: free courses only", "Up to ₹5,000", "No limit (…)": also used in the answer summaries. */
 export function useBudgetLabel() {
@@ -61,7 +64,7 @@ export function BudgetSlider({ legend, hint, name, value, onChange, error }: {
           />
           <div className="budget__ticks" aria-hidden="true">
             {TICKS.map((i) => (
-              <button key={i} type="button" tabIndex={-1} className={`budget__tick ${i === idx ? 'is-on' : ''} ${i === 9 ? 'budget__tick--wide' : ''}`} style={{ ['--t' as string]: i / last }} onClick={() => onChange(BUDGET_STOPS[i])}>
+              <button key={i} type="button" tabIndex={-1} className={`budget__tick ${i === idx ? 'is-on' : ''} ${WIDE_ONLY.has(i) ? 'budget__tick--wide' : ''}`} style={{ ['--t' as string]: i / last }} onClick={() => onChange(BUDGET_STOPS[i])}>
                 {tick(i)}
               </button>
             ))}
