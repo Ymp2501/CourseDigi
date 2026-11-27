@@ -13,4 +13,4 @@ services:
     autoDeploy: true
     envVars:
       - key: CORS_ORIGINS          # the website address(es) allowed to call the API, comma-separated
-        value: https://coursedigi.vercel.app
+        value: https://coursedigi.in,https://www.coursedigi.in,https://coursedigi.vercel.app

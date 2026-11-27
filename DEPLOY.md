@@ -23,7 +23,7 @@ after that waits ~30–50 seconds while it wakes up.
 2. In the Render dashboard: **New +** (top right) → **Blueprint**.
 3. Pick the **CourseDigi** repo. Render reads `render.yaml` and shows one service, `coursedigi-api`,
    on the **Free** plan. If it asks for a Blueprint name, type `coursedigi`.
-4. (`CORS_ORIGINS` is already set to `https://coursedigi.vercel.app` in `render.yaml`. If your Vercel address is different, change it there or in the service's Environment tab.) Older versions asked for:
+4. (`CORS_ORIGINS` is already set to `https://coursedigi.in,https://www.coursedigi.in,https://coursedigi.vercel.app` in `render.yaml`. If your Vercel address is different, change it there or in the service's Environment tab.) Older versions asked for:
 
    | Variable | What to type |
    |---|---|
