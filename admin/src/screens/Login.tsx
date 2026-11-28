@@ -13,7 +13,7 @@ export function Login({ onSignedIn, notice }: { onSignedIn: (m: Me) => void; not
   const userRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
-    document.title = 'Sign in · CourseDigi Admin';
+    document.title = 'Sign in · Raasta Admin';
     userRef.current?.focus();
   }, []);
 
@@ -44,10 +44,10 @@ export function Login({ onSignedIn, notice }: { onSignedIn: (m: Me) => void; not
 
   return (
     <main className="login">
-      <p className="login__mark" aria-hidden="true">CourseDigi</p>
+      <p className="login__mark" aria-hidden="true">Raasta</p>
       <div className="login__card">
         <span className="login__logo" aria-hidden="true"><Spark /></span>
-        <span className="eyebrow"><span className="eyebrow__dot" aria-hidden="true" />CourseDigi Admin</span>
+        <span className="eyebrow"><span className="eyebrow__dot" aria-hidden="true" />Raasta Admin</span>
         <h1>Sign in</h1>
         <p className="login__lead">Course records, demand data and the recommender, for the site owner.</p>
         {notice && !error && <p className="alert alert--info" role="status">{notice}</p>}

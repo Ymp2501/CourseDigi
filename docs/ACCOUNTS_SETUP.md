@@ -31,12 +31,12 @@ row; nobody else can, even with the website's public key.
 1. **Authentication → Sign In / Providers → Email**: make sure *Email* is enabled. Set **Email OTP length = 6** and
    **Email OTP expiration = 600** seconds (10 minutes).
 2. **Authentication → Email Templates**. Edit **both** "Confirm signup" and "Magic Link" so the email shows the code
-   (the website asks for a code, not a link). Subject: `Your CourseDigi code`. Body:
+   (the website asks for a code, not a link). Subject: `Your Raasta code`. Body:
 
    ```html
-   <h2>Your CourseDigi code</h2>
+   <h2>Your Raasta code</h2>
    <p style="font-size:28px;font-weight:bold;letter-spacing:6px">{{ .Token }}</p>
-   <p>Type this code on the CourseDigi website to sign in. It works for 10 minutes.</p>
+   <p>Type this code on the Raasta website to sign in. It works for 10 minutes.</p>
    <p>Didn't ask for it? Just ignore this email.</p>
    ```
 3. **Authentication → URL Configuration**: Site URL = `https://coursedigi.vercel.app`.
@@ -50,7 +50,7 @@ Before inviting real users, connect a proper sender (**Authentication → Emails
 - Both need you to prove you own the "from" address. Best: a domain of your own (≈ ₹500–800 a year for a `.in`,
   worth buying together with the final name decision), added to Resend/Brevo by following their DNS steps.
 - Put the SMTP host, port, username and password they give you into Supabase's SMTP settings, sender name
-  `CourseDigi`.
+  `Raasta`.
 
 ## 5. Copy the two public values
 
@@ -79,7 +79,7 @@ After the deploy, "Save progress online (sign in)" appears in the Menu and on th
 
 ## Research group (the 1- and 3-month follow-ups)
 
-Only people who tick *"Help improve CourseDigi: you may email me after 1 and 3 months…"* are in it (off by default,
+Only people who tick *"Help improve Raasta: you may email me after 1 and 3 months…"* are in it (off by default,
 can be turned off any time on their account page). To see them, run this in the **SQL Editor** (never in the website):
 
 ```sql

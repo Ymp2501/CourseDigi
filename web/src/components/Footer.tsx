@@ -69,7 +69,7 @@ export function Footer({ full }: { full?: boolean }) {
           <p className="footer__small">{t(cloudEnabled ? 'footer.noteAcct' : 'footer.note')}</p>
         </div>
       </div>
-      <p className="footer__mark" aria-hidden="true" data-px="">CourseDigi</p>
+      <p className="footer__mark" aria-hidden="true" data-px="">Raasta</p>
     </footer>
   );
 }

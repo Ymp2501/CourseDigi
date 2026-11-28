@@ -48,7 +48,7 @@ export function CourseMore({ course, children }: { course: Facts; children?: Rea
   );
 }
 
-/** "Open course ↗" — the spoken name says whose site it opens and that it leaves CourseDigi.
+/** "Open course ↗" — the spoken name says whose site it opens and that it leaves Raasta.
  * Portal links (no page for this one course, e.g. Skill India) say "Go to the website" plus what to do there. */
 export function OpenCourse({ course, className }: { course: Pick<Course, 'url' | 'provider' | 'linkKind' | 'linkHint'>; className?: string }) {
   const { t, pick } = useI18n();

@@ -14,7 +14,7 @@ export function PageTitle({ children, className }: { children: ReactNode; classN
 
   useEffect(() => {
     const text = ref.current?.textContent?.trim();
-    if (text) document.title = `${text} · CourseDigi`;
+    if (text) document.title = `${text} · Raasta`;
   });
 
   return (

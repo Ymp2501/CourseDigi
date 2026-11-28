@@ -39,7 +39,7 @@ export function Header() {
       <div className="shell header__row">
         <Link to="/" className="brand" aria-label={t('header.home')}>
           <Spark className="brand__mark" />
-          <span className="brand__name">CourseDigi</span>
+          <span className="brand__name">Raasta</span>
         </Link>
         <nav className="header__nav" aria-label={t('nav.label')}>
           {nav.map(([to, key]) => (

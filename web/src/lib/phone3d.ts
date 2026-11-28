@@ -328,7 +328,7 @@ export function createPhone(host: HTMLElement, texts: PhoneTexts, opts: PhoneOpt
       g.fillStyle = MARIGOLD;
       g.fillText('✦', 22, y);
       g.fillStyle = INK;
-      g.fillText('CourseDigi', 40, y);
+      g.fillText('Raasta', 40, y);
     };
     const option = (x: number, y: number, label: string, pick: number) => {
       rr(g, x + 22, y, 256, 50, 14);

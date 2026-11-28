@@ -1,7 +1,7 @@
 // Job pieces shared by the Jobs page and the roadmap: the safety note, the one-line search links, the count
 // headline and the card. We don't republish job-board ads: we say how many posts we found and link to searches on
 // the job sites; only official / employer listings are shown in full. Never phone numbers or emails (the API sends
-// none), and every outside link says plainly (to screen readers too) that it leaves CourseDigi.
+// none), and every outside link says plainly (to screen readers too) that it leaves Raasta.
 import { useI18n } from '../i18n';
 import type { JobListing, SearchLink } from '../api';
 import { Shield } from './Icons';

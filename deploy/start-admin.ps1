@@ -1,4 +1,4 @@
-# CourseDigi admin on your own Windows laptop - one command, everything on this computer only.
+# Raasta admin on your own Windows laptop - one command, everything on this computer only.
 # Run it by double-clicking start-admin.bat in the repo folder (or: powershell -ExecutionPolicy Bypass -File deploy\start-admin.ps1).
 # First run: installs what it needs (~5 minutes) and asks you to choose your admin password.
 # Every run: loads the latest data from this folder, then opens http://localhost:8000/admin/ .

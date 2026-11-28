@@ -1,4 +1,4 @@
-# Deploying CourseDigi (free)
+# Deploying Raasta (free)
 
 | Piece | Where it runs | Cost |
 |---|---|---|
@@ -19,9 +19,9 @@ after that waits ~30–50 seconds while it wakes up.
 ## Part 1 – Put the API on Render (about 10 minutes)
 
 1. Go to <https://render.com> → **Get Started** → **Sign up with GitHub**. Allow Render to access the
-   `CourseDigi` repository (you can choose "Only select repositories" → `CourseDigi`).
+   `Raasta` repository (you can choose "Only select repositories" → `Raasta`).
 2. In the Render dashboard: **New +** (top right) → **Blueprint**.
-3. Pick the **CourseDigi** repo. Render reads `render.yaml` and shows one service, `coursedigi-api`,
+3. Pick the **Raasta** repo. Render reads `render.yaml` and shows one service, `coursedigi-api`,
    on the **Free** plan. If it asks for a Blueprint name, type `coursedigi`.
 4. (`CORS_ORIGINS` is already set to `https://coursedigi.in,https://www.coursedigi.in,https://coursedigi.vercel.app` in `render.yaml`. If your Vercel address is different, change it there or in the service's Environment tab.) Older versions asked for:
 
@@ -65,7 +65,7 @@ browser's address bar exactly (https, no trailing slash). Change it under the se
    `git clone -b claude/trusting-galileo-1o3dgf https://github.com/Ymp2501/CourseDigi.git CourseDigi`
    (if the repo is private, a GitHub sign-in window pops up – sign in)
    (later, to get updates: `cd CourseDigi` then `git pull`).
-3. Open the `CourseDigi` folder in File Explorer and **double-click `start-admin.bat`**.
+3. Open the `Raasta` folder in File Explorer and **double-click `start-admin.bat`**.
    - First time: it installs everything (~5–10 minutes), then asks for your admin username (Enter =
      AdminVardaan) and password (typed twice, invisible while typing).
    - Every time: your browser opens **http://localhost:8000/admin/**. Keep the black window open while you

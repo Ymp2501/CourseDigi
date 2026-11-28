@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>CourseDigi launch guide</title>
+<title>Raasta launch guide</title>
 <style>
   @page { size: A4; margin: 18mm 16mm 18mm 16mm;
-    @bottom-left { content: "CourseDigi · launch guide"; font: 8pt Inter, sans-serif; color: #8a93a6; }
+    @bottom-left { content: "Raasta · launch guide"; font: 8pt Inter, sans-serif; color: #8a93a6; }
     @bottom-right { content: counter(page); font: 8pt Inter, sans-serif; color: #8a93a6; } }
   @page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
   :root {
@@ -87,15 +87,15 @@
 <!-- ============ COVER ============ -->
 <section class="cover">
   <svg class="star" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#ffb020"/><path fill="#070b1a" transform="translate(7 7) scale(.708)" d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/></svg>
-  <h1>Making CourseDigi live<br><span class="amber">on coursedigi.in</span></h1>
+  <h1>Making Raasta live<br><span class="amber">on raasta.in</span></h1>
   <p class="sub">A step-by-step guide: from buying the domain to letting learners create an account with their email and a 6-digit code.</p>
   <div class="map">
-    <div><b>GoDaddy</b>Owns the name coursedigi.in and its DNS (the address book).</div>
-    <div><b>Vercel</b>Shows the website at https://coursedigi.in.</div>
+    <div><b>GoDaddy</b>Owns the name raasta.in and its DNS (the address book).</div>
+    <div><b>Vercel</b>Shows the website at https://raasta.in.</div>
     <div><b>Render</b>Runs the backend that builds roadmaps and the Jobs page.</div>
-    <div><b>Zoho Mail</b>Your inbox for support@coursedigi.in.</div>
+    <div><b>Zoho Mail</b>Your inbox for support@raasta.in.</div>
     <div><b>Supabase</b>Stores learner accounts and checks the login codes.</div>
-    <div><b>Resend</b>Delivers the login-code emails from no-reply@coursedigi.in.</div>
+    <div><b>Resend</b>Delivers the login-code emails from no-reply@raasta.in.</div>
   </div>
   <div class="bottom">Prepared for Vardaan Potdar · November 2026 · Dashboards change their menus now and then. If a button has a slightly different name, look for the closest match, or send Claude a screenshot.</div>
 </section>
@@ -105,33 +105,35 @@
   <h2>Contents</h2>
   <ul class="toc">
     <li><span class="n">0</span><span class="t">Before you start</span><span class="m">10 min</span></li>
-    <li><span class="n">1</span><span class="t">Buy coursedigi.in on GoDaddy</span><span class="m">10 min</span></li>
-    <li><span class="n">2</span><span class="t">Put the website on coursedigi.in (Vercel)</span><span class="m">15 min + up to 1 h waiting</span></li>
+    <li><span class="n">1</span><span class="t">Buy raasta.in on GoDaddy</span><span class="m">10 min</span></li>
+    <li><span class="n">2</span><span class="t">Put the website on raasta.in (Vercel)</span><span class="m">15 min + up to 1 h waiting</span></li>
     <li><span class="n">3</span><span class="t">Let the backend accept the new address (Claude + Render)</span><span class="m">10 min</span></li>
-    <li><span class="n">4</span><span class="t">Create support@coursedigi.in (Zoho Mail)</span><span class="m">30 min + waiting</span></li>
+    <li><span class="n">4</span><span class="t">Create support@raasta.in (Zoho Mail)</span><span class="m">30 min + waiting</span></li>
     <li><span class="n">5</span><span class="t">Create the accounts database (Supabase)</span><span class="m">20 min</span></li>
-    <li><span class="n">6</span><span class="t">Send login codes from no-reply@coursedigi.in (Resend)</span><span class="m">20 min + waiting</span></li>
+    <li><span class="n">6</span><span class="t">Send login codes from no-reply@raasta.in (Resend)</span><span class="m">20 min + waiting</span></li>
     <li><span class="n">7</span><span class="t">Switch on "Sign in" on the website</span><span class="m">10 min</span></li>
     <li><span class="n">8</span><span class="t">Test everything before you announce</span><span class="m">20 min</span></li>
     <li><span class="n">9</span><span class="t">After launch: keeping it running</span><span class="m">ongoing</span></li>
     <li><span class="n">A</span><span class="t">All DNS records in one table</span><span class="m">reference</span></li>
     <li><span class="n">B</span><span class="t">When something goes wrong</span><span class="m">reference</span></li>
-    <li><span class="n">C</span><span class="t">The message to send Claude</span><span class="m">copy-paste</span></li>
+    <li><span class="n">C</span><span class="t">The messages to send Claude</span><span class="m">copy-paste</span></li>
   </ul>
 
   <div class="part-head" style="margin-top:18pt"><span class="part-no">0</span><h2>Before you start</h2></div>
 
   <h3>What you will have at the end</h3>
   <div class="flow">
-    <div>Learner types<br><b>coursedigi.in</b></div><span>→</span>
+    <div>Learner types<br><b>raasta.in</b></div><span>→</span>
     <div>GoDaddy DNS points to<br><b>Vercel</b> (website)</div><span>→</span>
     <div>Website asks<br><b>Render</b> (roadmaps, jobs)</div><span>→</span>
     <div>"Sign in": <b>Supabase</b> makes a code,<br><b>Resend</b> emails it</div>
   </div>
-  <p>Questions from learners or business owners go to <b>support@coursedigi.in</b>, which arrives in <b>Zoho Mail</b>.</p>
+  <p>Questions from learners or business owners go to <b>support@raasta.in</b>, which arrives in <b>Zoho Mail</b>.</p>
 
   <h3>The order matters</h3>
   <p>Do the parts in order. Each part only needs the ones before it. You can stop between parts: nothing breaks the current site (coursedigi.vercel.app) until you are ready. A good plan is <b>Parts 1–4 on one day</b>, then <b>Parts 5–8 the next day</b>, because DNS changes sometimes need a few hours to spread.</p>
+
+  <div class="tip"><b class="lbl">"raasta.in" is an example</b>This guide writes <b>raasta.in</b> everywhere, because that's the name you plan to buy. If it's taken and you buy a different one (for example <code>raasta.co.in</code> or <code>getraasta.in</code>), read your domain wherever the guide says raasta.in. That includes the email addresses, like support@ and no-reply@.</div>
 
   <div class="warn"><b class="lbl">You are under 18: ask a parent or guardian to own the accounts</b>
     GoDaddy, Supabase, Zoho and Resend usually require account holders to be 18 or older, and GoDaddy needs a payment card. Have a parent create these accounts with their details and card, and do the clicking together. Use a shared password manager so you both have access.</div>
@@ -140,7 +142,7 @@
   <table>
     <thead><tr><th>Service</th><th>What for</th><th>Cost</th><th>Have it?</th></tr></thead>
     <tbody>
-      <tr><td>GoDaddy</td><td>Owns coursedigi.in</td><td>About ₹500–900 first year; check the renewal price</td><td>New</td></tr>
+      <tr><td>GoDaddy</td><td>Owns raasta.in</td><td>About ₹500–900 first year; check the renewal price</td><td>New</td></tr>
       <tr><td>Vercel</td><td>Website hosting</td><td>Free</td><td>Yes</td></tr>
       <tr><td>Render</td><td>Backend hosting</td><td>Free</td><td>Yes</td></tr>
       <tr><td>Zoho Mail</td><td>support@ inbox</td><td>Free plan (up to 5 users)</td><td>New</td></tr>
@@ -159,17 +161,17 @@
     <p style="margin-top:5pt"><b>Safe to send to Claude:</b> the Supabase <b>Project URL</b> and the Supabase <b>publishable / anon key</b>. Both are designed to be public; every visitor's browser sees them.</p></div>
 
   <div class="tip"><b class="lbl">GoDaddy's "Name" box: the most common mistake</b>
-    When you add a DNS record at GoDaddy, the <b>Name</b> box takes only the part <i>before</i> coursedigi.in. Type <code>@</code> for the domain itself, <code>www</code> for www.coursedigi.in, <code>_dmarc</code> for _dmarc.coursedigi.in, and so on. GoDaddy adds ".coursedigi.in" itself. If you type the full name, you get <code>www.coursedigi.in.coursedigi.in</code> and nothing works.</div>
+    When you add a DNS record at GoDaddy, the <b>Name</b> box takes only the part <i>before</i> raasta.in. Type <code>@</code> for the domain itself, <code>www</code> for www.raasta.in, <code>_dmarc</code> for _dmarc.raasta.in, and so on. GoDaddy adds ".raasta.in" itself. If you type the full name, you get <code>www.raasta.in.raasta.in</code> and nothing works.</div>
 </section>
 
 <!-- ============ PART 1 ============ -->
 <section class="part">
-  <div class="part-head"><span class="part-no">1</span><h2>Buy coursedigi.in on GoDaddy</h2></div>
+  <div class="part-head"><span class="part-no">1</span><h2>Buy raasta.in on GoDaddy</h2></div>
   <p class="part-meta">About 10 minutes. Done by: you (or a parent).</p>
 
   <ol class="steps">
-    <li data-n="1">Go to <b>godaddy.com</b>, type <code>coursedigi.in</code> in the search box, and press search.</li>
-    <li data-n="2">If it shows as available, click <b>Add to cart</b>. If it is taken, stop and talk to Claude about a different name. Don't buy a look-alike in a hurry.</li>
+    <li data-n="1">Go to <b>godaddy.com</b>, type <code>raasta.in</code> in the search box, and press search.</li>
+    <li data-n="2">If it shows as available, click <b>Add to cart</b>. If it is taken, GoDaddy suggests other endings. Good options are <code>raasta.co.in</code>, <code>getraasta.in</code> or <code>myraasta.in</code>. Check with Claude before buying a different one, and avoid names with hyphens or numbers: they're hard to say out loud and easy to mistype.</li>
     <li data-n="3">Choose <b>1 year</b> (or 2 if the price is good). Before you pay, find the <b>renewal price</b>. It's often much higher than the first-year deal.</li>
     <li data-n="4">GoDaddy offers many extras at checkout. Use this table:
       <table>
@@ -182,27 +184,27 @@
           <tr><td>Auto-renew</td><td><b>Yes</b></td><td>If the domain lapses, the website <i>and</i> email stop working.</td></tr>
         </tbody>
       </table></li>
-    <li data-n="5">Pay. Then sign in and go to <span class="where">your name (top right) → My Products → Domains → coursedigi.in → DNS</span>. This is the <b>DNS page</b>. You will come back here many times, so bookmark it.</li>
+    <li data-n="5">Pay. Then sign in and go to <span class="where">your name (top right) → My Products → Domains → raasta.in → DNS</span>. This is the <b>DNS page</b>. You will come back here many times, so bookmark it.</li>
     <li data-n="6">Look at the table on the DNS page. There is usually an <b>A</b> record with Name <code>@</code> and Data "Parked", and a <b>CNAME</b> with Name <code>www</code>. You will change both in Part 2. <b>Never touch</b> the records of type <b>NS</b> or <b>SOA</b>, or anything named <code>_domainconnect</code>.</li>
   </ol>
 
-  <div class="ok"><b class="lbl">Done when</b>You own coursedigi.in and can see its DNS page.</div>
+  <div class="ok"><b class="lbl">Done when</b>You own raasta.in and can see its DNS page.</div>
 </section>
 
 <!-- ============ PART 2 ============ -->
 <section class="part">
-  <div class="part-head"><span class="part-no">2</span><h2>Put the website on coursedigi.in (Vercel)</h2></div>
+  <div class="part-head"><span class="part-no">2</span><h2>Put the website on raasta.in (Vercel)</h2></div>
   <p class="part-meta">About 15 minutes, then up to an hour of waiting. Done by: you.</p>
 
   <h3>In Vercel</h3>
   <ol class="steps">
     <li data-n="7">Go to <b>vercel.com</b> → sign in → click the <b>CourseDigi project</b> (the one that is coursedigi.vercel.app).</li>
     <li data-n="8">Click <span class="where">Settings</span> (top bar) → <span class="where">Domains</span> (left side).</li>
-    <li data-n="9">Type <code>coursedigi.in</code> → <b>Add</b>. If Vercel offers to also add <code>www.coursedigi.in</code> and <b>redirect www to coursedigi.in</b>, accept. If it doesn't offer, add <code>www.coursedigi.in</code> yourself and set it to redirect to <code>coursedigi.in</code>.</li>
+    <li data-n="9">Type <code>raasta.in</code> → <b>Add</b>. If Vercel offers to also add <code>www.raasta.in</code> and <b>redirect www to raasta.in</b>, accept. If it doesn't offer, add <code>www.raasta.in</code> yourself and set it to redirect to <code>raasta.in</code>.</li>
     <li data-n="10">Vercel shows both domains with a red <b>"Invalid Configuration"</b> and tells you which records to add. Usually:
       <ul>
-        <li>for <b>coursedigi.in</b>: an <b>A</b> record, Name <code>@</code>, an IP number (for example <code>76.76.21.21</code>);</li>
-        <li>for <b>www.coursedigi.in</b>: a <b>CNAME</b> record, Name <code>www</code>, a value like <code>cname.vercel-dns.com</code>.</li>
+        <li>for <b>raasta.in</b>: an <b>A</b> record, Name <code>@</code>, an IP number (for example <code>76.76.21.21</code>);</li>
+        <li>for <b>www.raasta.in</b>: a <b>CNAME</b> record, Name <code>www</code>, a value like <code>cname.vercel-dns.com</code>.</li>
       </ul>
       <b>Copy the exact values your Vercel screen shows.</b> They can be different for each project. If Vercel offers a "Nameservers" method, <b>don't use it</b>. Stay with the A and CNAME records, so all your records stay in one place at GoDaddy.</li>
   </ol>
@@ -217,48 +219,43 @@
   <h3>Wait, then check</h3>
   <ol class="steps">
     <li data-n="14">Go back to Vercel → Domains and refresh every few minutes. When both lines turn <b>green ("Valid Configuration")</b>, Vercel creates the free HTTPS certificate by itself, usually within 5–30 minutes.</li>
-    <li data-n="15">On your phone, open <b>https://coursedigi.in</b> and <b>https://www.coursedigi.in</b>. Both should show CourseDigi with the padlock, and the www one should jump to coursedigi.in.</li>
-    <li data-n="16"><b>Optional:</b> since nobody uses the old address, you can point it to the new one. In Vercel → Domains, click <b>Edit</b> next to <code>coursedigi.vercel.app</code>. If it offers <b>Redirect to</b>, pick <code>coursedigi.in</code>. If it doesn't offer that, leave it; it does no harm.</li>
+    <li data-n="15">On your phone, open <b>https://raasta.in</b> and <b>https://www.raasta.in</b>. Both should show Raasta with the padlock, and the www one should jump to raasta.in.</li>
+    <li data-n="16"><b>Optional:</b> since nobody uses the old address, you can point it to the new one. In Vercel → Domains, click <b>Edit</b> next to <code>coursedigi.vercel.app</code>. If it offers <b>Redirect to</b>, pick <code>raasta.in</code>. If it doesn't offer that, leave it; it does no harm.</li>
   </ol>
 
   <div class="warn"><b class="lbl">The site opens, but roadmaps or the Jobs page fail</b>That's expected until Part 3 is done. The backend doesn't accept requests from the new address yet.</div>
-  <div class="ok"><b class="lbl">Done when</b>https://coursedigi.in shows the site with a padlock.</div>
+  <div class="ok"><b class="lbl">Done when</b>https://raasta.in shows the site with a padlock.</div>
 </section>
 
 <!-- ============ PART 3 ============ -->
 <section class="part">
   <div class="part-head"><span class="part-no">3</span><h2>Let the backend accept the new address</h2></div>
-  <p class="part-meta">About 10 minutes. Done by: Claude, then a quick check by you.</p>
+  <p class="part-meta">About 10 minutes. Done by: you in Render, then Claude.</p>
 
-  <p>For safety, the backend on Render only answers requests from website addresses on its allow-list (setting <code>CORS_ORIGINS</code>). Right now that list only has <code>https://coursedigi.vercel.app</code>.</p>
+  <p>For safety, the backend on Render only answers requests from website addresses on its allow-list (setting <code>CORS_ORIGINS</code>). Your Render service <b>doesn't</b> copy this setting from the code, so you change it in Render's dashboard.</p>
 
   <ol class="steps">
-    <li data-n="17">Send Claude <b>message 1</b> from Appendix C. Claude will:
-      <ul>
-        <li>add <code>https://coursedigi.in</code> and <code>https://www.coursedigi.in</code> to the allow-list in <code>render.yaml</code>;</li>
-        <li>change the progress-reminder link and the setup notes to the new address;</li>
-        <li>push. Render redeploys by itself in about 5 minutes.</li>
-      </ul></li>
-    <li data-n="18">Check that Render picked it up: <span class="where">dashboard.render.com → coursedigi-api → Environment</span>. <code>CORS_ORIGINS</code> should list the new addresses. If it still shows only the old one, click <b>Edit</b> and set it to:
-      <div class="copy">https://coursedigi.in,https://www.coursedigi.in,https://coursedigi.vercel.app</div>
-      (no spaces, no slash at the end) → <b>Save</b>. Render restarts the service.</li>
-    <li data-n="19">Open <code>https://coursedigi-api.onrender.com/health</code> in your browser (use your real Render address if it's different). The page shows <code>"cors_origins"</code>, and coursedigi.in should be in it. The first load can take up to a minute if the free server was asleep.</li>
-    <li data-n="20">On https://coursedigi.in, build a roadmap and open the Jobs page. Both should work now.</li>
+    <li data-n="17">Go to <span class="where">dashboard.render.com → coursedigi-api → Environment → Edit</span>. (The service keeps its old internal name; visitors never see it.)</li>
+    <li data-n="18">Replace the value of <code>CORS_ORIGINS</code> with:
+      <div class="copy">https://raasta.in,https://www.raasta.in,https://coursedigi.vercel.app</div>
+      Use no spaces and no slash at the end. If you bought a different domain, put yours instead of raasta.in. Click <b>Save, rebuild and deploy</b> (not "Save only"), and wait until the <b>Events</b> tab shows "Deploy live", about 3–5 minutes. Then send Claude <b>message 1</b> from Appendix C, so the reminder link and the setup notes switch to the new address.</li>
+    <li data-n="19">Open <code>https://coursedigi-api.onrender.com/health</code> in your browser (use your real Render address if it's different). The page shows <code>"cors_origins"</code>, and raasta.in should be in it. The first load can take up to a minute if the free server was asleep.</li>
+    <li data-n="20">On https://raasta.in, build a roadmap and open the Jobs page. Both should work now.</li>
   </ol>
-  <div class="ok"><b class="lbl">Done when</b>Roadmaps and the Jobs page work on https://coursedigi.in.</div>
+  <div class="ok"><b class="lbl">Done when</b>Roadmaps and the Jobs page work on https://raasta.in.</div>
 </section>
 
 <!-- ============ PART 4 ============ -->
 <section class="part">
-  <div class="part-head"><span class="part-no">4</span><h2>Create support@coursedigi.in (Zoho Mail)</h2></div>
+  <div class="part-head"><span class="part-no">4</span><h2>Create support@raasta.in (Zoho Mail)</h2></div>
   <p class="part-meta">About 30 minutes, plus waiting for DNS. Done by: you.</p>
 
   <h3>Create the account</h3>
   <ol class="steps">
     <li data-n="21">Go to <b>zoho.in/mail</b> (the India site) → <b>Pricing</b>.</li>
     <li data-n="22">Scroll to the very bottom and find the <b>Forever Free Plan</b> → <b>Sign up</b>. Zoho shows the paid plans first, so look carefully. If you can't find a free plan at all, the cheapest paid plan ("Mail Lite") costs about ₹60 a month per user; tell Claude before paying.</li>
-    <li data-n="23">Choose <b>"Sign up with a domain I already own"</b> → type <code>coursedigi.in</code>.</li>
-    <li data-n="24">Create your own login, for example <code>vardaan@coursedigi.in</code>. Don't use "support" here; support@ comes in step 34. Verify with the phone OTP.</li>
+    <li data-n="23">Choose <b>"Sign up with a domain I already own"</b> → type <code>raasta.in</code>.</li>
+    <li data-n="24">Create your own login, for example <code>vardaan@raasta.in</code>. Don't use "support" here; support@ comes in step 34. Verify with the phone OTP.</li>
   </ol>
 
   <h3>Prove you own the domain</h3>
@@ -282,20 +279,20 @@
   <ol class="steps">
     <li data-n="30"><b>SPF:</b> GoDaddy → Add New Record → <b>TXT</b> → Name <code>@</code> → Value <code>v=spf1 include:zohomail.in ~all</code> → Save. If Zoho shows a different SPF value, use Zoho's.
       <div class="stop" style="margin:5pt 0 0"><b>Only one SPF record may exist at <code>@</code>.</b> If GoDaddy already has a TXT starting with <code>v=spf1</code>, edit that one instead of adding a second.</div></li>
-    <li data-n="31"><b>DKIM:</b> in Zoho go to <span class="where">Admin Console → Domains → coursedigi.in → Email Configuration → DKIM → Add</span> → selector <code>zmail</code> → Zoho shows a long key. In GoDaddy: <b>TXT</b> → Name <code>zmail._domainkey</code> → Value: the long key → Save. Back in Zoho, click <b>Verify</b>.</li>
-    <li data-n="32"><b>DMARC:</b> GoDaddy → <b>TXT</b> → Name <code>_dmarc</code> → Value <code>v=DMARC1; p=none; rua=mailto:vardaan@coursedigi.in</code> → Save.</li>
+    <li data-n="31"><b>DKIM:</b> in Zoho go to <span class="where">Admin Console → Domains → raasta.in → Email Configuration → DKIM → Add</span> → selector <code>zmail</code> → Zoho shows a long key. In GoDaddy: <b>TXT</b> → Name <code>zmail._domainkey</code> → Value: the long key → Save. Back in Zoho, click <b>Verify</b>.</li>
+    <li data-n="32"><b>DMARC:</b> GoDaddy → <b>TXT</b> → Name <code>_dmarc</code> → Value <code>v=DMARC1; p=none; rua=mailto:vardaan@raasta.in</code> → Save.</li>
     <li data-n="33">In Zoho's setup screen, click <b>Verify</b> next to MX, SPF and DKIM until all show green ticks.</li>
   </ol>
 
   <h3>Create support@ and test</h3>
   <ol class="steps">
-    <li data-n="34"><span class="where">Zoho Admin Console → Users → (you) → Email alias → Add</span> → <code>support</code> → Save. Mail sent to support@coursedigi.in now lands in your inbox, and when you write an email you can choose <b>From: support@coursedigi.in</b>.
+    <li data-n="34"><span class="where">Zoho Admin Console → Users → (you) → Email alias → Add</span> → <code>support</code> → Save. Mail sent to support@raasta.in now lands in your inbox, and when you write an email you can choose <b>From: support@raasta.in</b>.
       <ul><li>If your partner should also get support mail: create a <b>Group</b> named <code>support</code> instead, and add you both. Each person needs their own Zoho user; the free plan allows 5.</li></ul></li>
-    <li data-n="35">From your personal Gmail, send a test to <b>support@coursedigi.in</b>. It should arrive in Zoho within a couple of minutes.</li>
+    <li data-n="35">From your personal Gmail, send a test to <b>support@raasta.in</b>. It should arrive in Zoho within a couple of minutes.</li>
     <li data-n="36">Reply from Zoho as support@. In Gmail, open the reply → <b>⋮ → Show original</b>. <b>SPF, DKIM and DMARC should all say PASS.</b></li>
     <li data-n="37">Install the <b>Zoho Mail</b> app on your phone and sign in. The free plan can't be added to the Gmail app or Outlook, so the app is how you'll see new mail.</li>
   </ol>
-  <div class="ok"><b class="lbl">Done when</b>A test email to support@coursedigi.in arrives, and your reply shows SPF, DKIM and DMARC = PASS.</div>
+  <div class="ok"><b class="lbl">Done when</b>A test email to support@raasta.in arrives, and your reply shows SPF, DKIM and DMARC = PASS.</div>
 </section>
 
 <!-- ============ PART 5 ============ -->
@@ -310,7 +307,7 @@
     <li data-n="38">Go to <b>supabase.com</b> → <b>Start your project</b> → sign up.</li>
     <li data-n="39"><b>New project</b>:
       <ul>
-        <li>Name: <code>coursedigi</code></li>
+        <li>Name: <code>raasta</code></li>
         <li>Database password: click <b>Generate</b> and save it in your password manager. <b>Never paste it in a chat.</b></li>
         <li>Region: <b>South Asia (Mumbai)</b>, so learners' data stays in India.</li>
         <li>Plan: <b>Free</b>.</li>
@@ -334,37 +331,37 @@
         <li>Leave <b>Confirm email</b> on.</li>
       </ul> → Save.</li>
     <li data-n="44"><span class="where">Authentication → Emails → Templates</span>. Edit <b>both</b> "Confirm signup" and "Magic Link", because new learners get the first and returning learners the second. In each one:
-      <ul><li>Subject: <code>Your CourseDigi code</code></li><li>Body: replace everything with:</li></ul>
-      <div class="copy">&lt;h2&gt;Your CourseDigi code&lt;/h2&gt;
+      <ul><li>Subject: <code>Your Raasta code</code></li><li>Body: replace everything with:</li></ul>
+      <div class="copy">&lt;h2&gt;Your Raasta code&lt;/h2&gt;
 &lt;p style="font-size:28px;font-weight:bold;letter-spacing:6px"&gt;{{ .Token }}&lt;/p&gt;
-&lt;p&gt;Type this code on the CourseDigi website to sign in. It works for 10 minutes.&lt;/p&gt;
+&lt;p&gt;Type this code on the Raasta website to sign in. It works for 10 minutes.&lt;/p&gt;
 &lt;p&gt;Didn't ask for it? Just ignore this email.&lt;/p&gt;
-&lt;p style="color:#888"&gt;CourseDigi · coursedigi.in · support@coursedigi.in&lt;/p&gt;</div>
+&lt;p style="color:#888"&gt;Raasta · raasta.in · support@raasta.in&lt;/p&gt;</div>
       Save each template. <code>{{ .Token }}</code> is where Supabase puts the 6-digit code, so type it exactly like that.</li>
     <li data-n="45"><span class="where">Authentication → URL Configuration</span>:
       <ul>
-        <li><b>Site URL</b>: <code>https://coursedigi.in</code></li>
-        <li><b>Redirect URLs</b> → Add: <code>https://coursedigi.in/**</code> and <code>https://www.coursedigi.in/**</code></li>
+        <li><b>Site URL</b>: <code>https://raasta.in</code></li>
+        <li><b>Redirect URLs</b> → Add: <code>https://raasta.in/**</code> and <code>https://www.raasta.in/**</code></li>
       </ul> → Save.</li>
   </ol>
 
   <div class="warn"><b class="lbl">Don't invite anyone yet</b>Supabase's built-in email sender is for testing only. It sends just a few emails per hour, often to spam. Part 6 replaces it.</div>
-  <div class="ok"><b class="lbl">Done when</b>The project exists in Mumbai, the SQL ran with "Success", OTP length is 6, both templates show the code, and the Site URL is https://coursedigi.in.</div>
+  <div class="ok"><b class="lbl">Done when</b>The project exists in Mumbai, the SQL ran with "Success", OTP length is 6, both templates show the code, and the Site URL is https://raasta.in.</div>
 </section>
 
 <!-- ============ PART 6 ============ -->
 <section class="part">
-  <div class="part-head"><span class="part-no">6</span><h2>Send login codes from no-reply@coursedigi.in (Resend)</h2></div>
+  <div class="part-head"><span class="part-no">6</span><h2>Send login codes from no-reply@raasta.in (Resend)</h2></div>
   <p class="part-meta">About 20 minutes, plus waiting for DNS. Done by: you.</p>
 
   <p>Why a separate service? Zoho's free plan is a mailbox for <i>people</i>. It doesn't let other apps send mail through it. Login codes need an <b>automatic sender</b> that delivers fast and stays out of spam. Resend's free plan (100 emails a day, 3,000 a month) is plenty for launch, and Supabase plugs straight into it.</p>
 
-  <div class="tip"><b class="lbl">What about the Gmail method from before?</b>Sending through your Gmail with an app password works, but the codes then come from a personal @gmail.com address and are capped by Gmail. Now that you own coursedigi.in, codes from <b>no-reply@coursedigi.in</b> look trustworthy and are less likely to be marked as spam. If you already set up Gmail in Supabase, this part replaces it.</div>
+  <div class="tip"><b class="lbl">What about the Gmail method from before?</b>Sending through your Gmail with an app password works, but the codes then come from a personal @gmail.com address and are capped by Gmail. Now that you own raasta.in, codes from <b>no-reply@raasta.in</b> look trustworthy and are less likely to be marked as spam. If you already set up Gmail in Supabase, this part replaces it.</div>
 
   <h3>Add your domain to Resend</h3>
   <ol class="steps">
     <li data-n="46">Go to <b>resend.com</b> → sign up.</li>
-    <li data-n="47"><span class="where">Domains → Add Domain</span> → type <code>coursedigi.in</code>. If it asks for a region, pick the one closest to India that it offers.</li>
+    <li data-n="47"><span class="where">Domains → Add Domain</span> → type <code>raasta.in</code>. If it asks for a region, pick the one closest to India that it offers.</li>
     <li data-n="48">Resend shows about 3 DNS records. Usually:
       <table><thead><tr><th>Type</th><th>Name (type this in GoDaddy)</th><th>Value</th></tr></thead>
       <tbody>
@@ -372,7 +369,7 @@
         <tr><td>MX</td><td><code>send</code></td><td><code>feedback-smtp.&lt;region&gt;.amazonses.com</code>, priority 10</td></tr>
         <tr><td>TXT</td><td><code>send</code></td><td><code>v=spf1 include:amazonses.com ~all</code></td></tr>
       </tbody></table>
-      Copy the exact values from <i>your</i> Resend screen. Resend may show the Name as <code>send.coursedigi.in</code>, but in GoDaddy you type only <code>send</code> (see the Name-box tip in Part 0).</li>
+      Copy the exact values from <i>your</i> Resend screen. Resend may show the Name as <code>send.raasta.in</code>, but in GoDaddy you type only <code>send</code> (see the Name-box tip in Part 0).</li>
     <li data-n="49">Add each record in GoDaddy DNS → <b>Add New Record</b>.
       <ul><li>These sit on <code>send</code>, not on <code>@</code>, so they <b>don't clash</b> with Zoho's MX and SPF records. Don't change Zoho's records.</li></ul></li>
     <li data-n="50">Back in Resend, click <b>Verify DNS Records</b>. It can take from a few minutes to a few hours. Wait until the domain shows <b>Verified</b>.</li>
@@ -380,11 +377,11 @@
 
   <h3>Connect Resend to Supabase</h3>
   <ol class="steps">
-    <li data-n="51">Resend → <span class="where">API Keys → Create API Key</span> → Name <code>supabase-login-codes</code> → Permission <b>Sending access</b> → Domain <code>coursedigi.in</code> → Create. <b>Copy the key now</b>: Resend shows it only once. <b>Don't paste it anywhere except step 52.</b></li>
+    <li data-n="51">Resend → <span class="where">API Keys → Create API Key</span> → Name <code>supabase-login-codes</code> → Permission <b>Sending access</b> → Domain <code>raasta.in</code> → Create. <b>Copy the key now</b>: Resend shows it only once. <b>Don't paste it anywhere except step 52.</b></li>
     <li data-n="52">Supabase → <span class="where">Authentication → Emails → SMTP Settings</span> → switch on <b>Enable custom SMTP</b> and fill in:
       <table><tbody>
-        <tr><td>Sender email</td><td><code>no-reply@coursedigi.in</code></td></tr>
-        <tr><td>Sender name</td><td><code>CourseDigi</code></td></tr>
+        <tr><td>Sender email</td><td><code>no-reply@raasta.in</code></td></tr>
+        <tr><td>Sender name</td><td><code>Raasta</code></td></tr>
         <tr><td>Host</td><td><code>smtp.resend.com</code></td></tr>
         <tr><td>Port</td><td><code>465</code></td></tr>
         <tr><td>Username</td><td><code>resend</code></td></tr>
@@ -392,7 +389,7 @@
       </tbody></table> → Save.</li>
     <li data-n="53"><span class="where">Authentication → Rate Limits</span> → set <b>emails sent per hour</b> to about <b>30</b> → Save. This keeps a bot that spams the sign-in form from using up Resend's 100-a-day free limit in one go. Raise it when you have more users.</li>
   </ol>
-  <div class="ok"><b class="lbl">Done when</b>Resend shows coursedigi.in as Verified and Supabase's custom SMTP is saved.</div>
+  <div class="ok"><b class="lbl">Done when</b>Resend shows raasta.in as Verified and Supabase's custom SMTP is saved.</div>
 </section>
 
 <!-- ============ PART 7 ============ -->
@@ -414,9 +411,9 @@
         <tr><td><code>VITE_SUPABASE_ANON_KEY</code></td><td>the publishable / anon key</td></tr>
       </tbody></table>
       Tick <b>Production</b> and <b>Preview</b> → Save → <span class="where">Deployments → ⋯ on the latest → Redeploy</span>. The variables only take effect after a redeploy.</li>
-    <li data-n="57">Open https://coursedigi.in → <b>Menu</b>. You should now see <b>"Save progress online (sign in)"</b>.</li>
+    <li data-n="57">Open https://raasta.in → <b>Menu</b>. You should now see <b>"Save progress online (sign in)"</b>.</li>
   </ol>
-  <div class="ok"><b class="lbl">Done when</b>The sign-in option appears in the Menu on coursedigi.in.</div>
+  <div class="ok"><b class="lbl">Done when</b>The sign-in option appears in the Menu on raasta.in.</div>
 
   <!-- ============ PART 8 ============ -->
   <div class="part-head" style="margin-top:20pt"><span class="part-no">8</span><h2>Test everything before you announce</h2></div>
@@ -424,7 +421,7 @@
 
   <h3>Website</h3>
   <ul class="check">
-    <li>https://coursedigi.in opens with a padlock; www.coursedigi.in jumps to it.</li>
+    <li>https://raasta.in opens with a padlock; www.raasta.in jumps to it.</li>
     <li>You can build a roadmap from start to finish, in English and in Hindi.</li>
     <li>The Jobs page shows job posts for your city.</li>
     <li>The Founder page and the home-page numbers look right.</li>
@@ -432,7 +429,7 @@
   <h3>Sign-in with an email code</h3>
   <ul class="check">
     <li>Menu → Save progress online → a <b>new</b> email address → tick the agreement → <b>Send me a code</b>.</li>
-    <li>The email arrives within a minute, <b>from CourseDigi &lt;no-reply@coursedigi.in&gt;</b>, in the Inbox (not Spam), and shows a 6-digit code.</li>
+    <li>The email arrives within a minute, <b>from Raasta &lt;no-reply@raasta.in&gt;</b>, in the Inbox (not Spam), and shows a 6-digit code.</li>
     <li>Typing the code shows "Saved online".</li>
     <li>On a second device, signing in with the same email brings back the same plans and progress.</li>
     <li>A wrong code shows an error; a code older than 10 minutes is refused.</li>
@@ -442,10 +439,10 @@
   </ul>
   <h3>Support email</h3>
   <ul class="check">
-    <li>Mail to support@coursedigi.in arrives in Zoho, and replies show SPF/DKIM/DMARC = PASS.</li>
-    <li>support@coursedigi.in appears on the site (footer / privacy page). Ask Claude, message 3.</li>
+    <li>Mail to support@raasta.in arrives in Zoho, and replies show SPF/DKIM/DMARC = PASS.</li>
+    <li>support@raasta.in appears on the site (footer / privacy page). Ask Claude, message 3.</li>
   </ul>
-  <div class="ok"><b class="lbl">Ready to launch</b>When every box above is ticked, share https://coursedigi.in publicly.</div>
+  <div class="ok"><b class="lbl">Ready to launch</b>When every box above is ticked, share https://raasta.in publicly.</div>
 </section>
 
 <!-- ============ PART 9 ============ -->
@@ -466,17 +463,17 @@
 
   <h3>Nice to have, when you have time</h3>
   <ul>
-    <li><b>Link previews:</b> make WhatsApp and LinkedIn show a title and picture when someone shares coursedigi.in. Ask Claude, who will show you the preview image first.</li>
-    <li><b>Google Search Console</b> (search.google.com/search-console): add coursedigi.in and verify with one more TXT record in GoDaddy. It shows whether Google lists the site and what people search for.</li>
+    <li><b>Link previews:</b> make WhatsApp and LinkedIn show a title and picture when someone shares raasta.in. Ask Claude, who will show you the preview image first.</li>
+    <li><b>Google Search Console</b> (search.google.com/search-console): add raasta.in and verify with one more TXT record in GoDaddy. It shows whether Google lists the site and what people search for.</li>
     <li><b>Bot protection on sign-in:</b> if you see strange sign-up emails in Supabase, ask Claude to add a CAPTCHA (Supabase supports Cloudflare Turnstile for free).</li>
-    <li><b>Privacy page review:</b> the site asks for parental consent under 18 and lets people delete their account. Ask Claude to re-read the privacy text once accounts are live, so it names support@coursedigi.in as the contact for data requests (India's DPDP Act expects one).</li>
+    <li><b>Privacy page review:</b> the site asks for parental consent under 18 and lets people delete their account. Ask Claude to re-read the privacy text once accounts are live, so it names support@raasta.in as the contact for data requests (India's DPDP Act expects one).</li>
   </ul>
 </section>
 
 <!-- ============ APPENDIX A ============ -->
 <section class="part">
   <div class="part-head"><span class="part-no">A</span><h2>All DNS records in one table</h2></div>
-  <p>When everything is done, GoDaddy's DNS page for coursedigi.in should contain these records (plus GoDaddy's own NS, SOA and <code>_domainconnect</code> ones, which you leave alone). Values in <i>italics</i> come from the service's screen. Always copy those, never type them from memory.</p>
+  <p>When everything is done, GoDaddy's DNS page for raasta.in should contain these records (plus GoDaddy's own NS, SOA and <code>_domainconnect</code> ones, which you leave alone). Values in <i>italics</i> come from the service's screen. Always copy those, never type them from memory.</p>
   <table>
     <thead><tr><th>For</th><th>Type</th><th>Name</th><th>Value</th><th>Priority</th></tr></thead>
     <tbody>
@@ -488,7 +485,7 @@
       <tr><td>Zoho: receive mail</td><td>MX</td><td><code>@</code></td><td><code>mx3.zoho.in</code></td><td>50</td></tr>
       <tr><td>Zoho: SPF</td><td>TXT</td><td><code>@</code></td><td><code>v=spf1 include:zohomail.in ~all</code></td><td></td></tr>
       <tr><td>Zoho: DKIM</td><td>TXT</td><td><code>zmail._domainkey</code></td><td><i>long key from Zoho</i></td><td></td></tr>
-      <tr><td>DMARC</td><td>TXT</td><td><code>_dmarc</code></td><td><code>v=DMARC1; p=none; rua=mailto:vardaan@coursedigi.in</code></td><td></td></tr>
+      <tr><td>DMARC</td><td>TXT</td><td><code>_dmarc</code></td><td><code>v=DMARC1; p=none; rua=mailto:vardaan@raasta.in</code></td><td></td></tr>
       <tr><td>Resend: DKIM</td><td>TXT</td><td><code>resend._domainkey</code></td><td><i>long key from Resend</i></td><td></td></tr>
       <tr><td>Resend: bounces</td><td>MX</td><td><code>send</code></td><td><i>feedback-smtp.…amazonses.com</i></td><td>10</td></tr>
       <tr><td>Resend: SPF</td><td>TXT</td><td><code>send</code></td><td><code>v=spf1 include:amazonses.com ~all</code></td><td></td></tr>
@@ -501,7 +498,7 @@
       <li>Exactly <b>one</b> SPF (TXT starting <code>v=spf1</code>) at <code>@</code>, and one at <code>send</code>. Several TXT records at <code>@</code> are fine (Zoho, Google), but only one of them may start with <code>v=spf1</code>.</li>
       <li>Exactly <b>one</b> DMARC record (<code>_dmarc</code>).</li>
     </ul></div>
-  <p class="small">You can check what the world sees at <b>dnschecker.org</b>: type the full name (e.g. <code>coursedigi.in</code> or <code>_dmarc.coursedigi.in</code>), choose the record type, and look for green ticks.</p>
+  <p class="small">You can check what the world sees at <b>dnschecker.org</b>: type the full name (e.g. <code>raasta.in</code> or <code>_dmarc.raasta.in</code>), choose the record type, and look for green ticks.</p>
 </section>
 
 <!-- ============ APPENDIX B ============ -->
@@ -514,7 +511,7 @@
       <tr><td>"Not secure" / certificate error</td><td>Vercel hasn't finished the certificate</td><td>Wait 30 minutes after Vercel turns green.</td></tr>
       <tr><td>Site opens, but roadmaps or Jobs fail</td><td>The backend allow-list doesn't have the new address</td><td>Part 3, steps 18–19.</td></tr>
       <tr><td>First load takes a minute</td><td>Render's free server was asleep</td><td>Normal on the free plan (Part 9).</td></tr>
-      <tr><td>Mail to support@ doesn't arrive</td><td>An old MX record is left, or the MX values are mistyped</td><td>Steps 28–29; check with dnschecker.org (MX for coursedigi.in).</td></tr>
+      <tr><td>Mail to support@ doesn't arrive</td><td>An old MX record is left, or the MX values are mistyped</td><td>Steps 28–29; check with dnschecker.org (MX for raasta.in).</td></tr>
       <tr><td>Your replies land in spam</td><td>SPF or DKIM missing or doubled</td><td>Steps 30–31; Appendix A rules.</td></tr>
       <tr><td>Resend stays "Pending"</td><td>A record was typed with the full name, or not yet spread</td><td>Use Name <code>send</code> / <code>resend._domainkey</code>; wait a few hours.</td></tr>
       <tr><td>No "Sign in" in the Menu</td><td>The Vercel variables were added but not redeployed, or have a typo</td><td>Step 56: check the names exactly, then Redeploy.</td></tr>
@@ -530,13 +527,12 @@
 <!-- ============ APPENDIX C ============ -->
 <section class="part">
   <div class="part-head"><span class="part-no">C</span><h2>The messages to send Claude</h2></div>
-  <p>Copy these into the CourseDigi chat with Claude when you reach that step.</p>
+  <p>Copy these into the Raasta chat with Claude when you reach that step.</p>
 
-  <h3>Message 1: after Part 2 (the site opens on coursedigi.in)</h3>
-  <div class="copy">coursedigi.in is live on Vercel. Please:
-1. add https://coursedigi.in and https://www.coursedigi.in to CORS_ORIGINS in render.yaml (keep the vercel.app one for now) and push;
-2. change the progress-reminder link and the setup docs (DEPLOY.md, docs/ACCOUNTS_SETUP.md) from coursedigi.vercel.app to coursedigi.in;
-3. tell me when Render has redeployed so I can test roadmaps and the Jobs page.</div>
+  <h3>Message 1: after Part 3 (the site opens on raasta.in, Render updated)</h3>
+  <div class="copy">raasta.in is live on Vercel, and I've put https://raasta.in,https://www.raasta.in,https://coursedigi.vercel.app into CORS_ORIGINS on Render. Please:
+1. put the same addresses in render.yaml so the code matches Render;
+2. change the progress-reminder link and the setup docs (DEPLOY.md, docs/ACCOUNTS_SETUP.md) from coursedigi.vercel.app to raasta.in.</div>
 
   <h3>Message 2: in Part 7 (switch on sign-in)</h3>
   <div class="copy">Supabase is set up (Mumbai, schema run, OTP length 6, templates done, Resend SMTP connected).
@@ -546,10 +542,10 @@ Publishable key: sb_publishable_______________   (or the anon key, eyJ...)</div>
   <p class="small">Only these two values. Never the secret / service_role key, the database password or the Resend API key.</p>
 
   <h3>Message 3: after Part 4 (support@ works)</h3>
-  <div class="copy">support@coursedigi.in works (tested, SPF/DKIM/DMARC pass). Please add it to the site footer and the privacy page as the contact address, and show me the change before you push.</div>
+  <div class="copy">support@raasta.in works (tested, SPF/DKIM/DMARC pass). Please add it to the site footer and the privacy page as the contact address, and show me the change before you push.</div>
 
   <h3>Optional: after launch</h3>
-  <div class="copy">The site is live on coursedigi.in. Please add link previews (title, description and a preview image) for WhatsApp and LinkedIn. Show me the image before pushing.</div>
+  <div class="copy">The site is live on raasta.in. Please add link previews (title, description and a preview image) for WhatsApp and LinkedIn. Show me the image before pushing.</div>
 
   <div class="ok" style="margin-top:16pt"><b class="lbl">That's it</b>Domain → website → backend → support email → accounts database → login-code sender → switch on → test. Do one part at a time and tick the "Done when" box before moving on.</div>
 </section>

@@ -76,7 +76,7 @@ export default function Landing() {
     <>
       <section className="lhero dark">
         <Aurora kind="hero" />
-        <p className="lhero__mark" aria-hidden="true" data-px="">CourseDigi</p>
+        <p className="lhero__mark" aria-hidden="true" data-px="">Raasta</p>
         <div className="shell lhero__grid">
           <div className="lhero__main">
             <div data-rv=""><Eyebrow>{t('landing.eyebrow')}</Eyebrow></div>

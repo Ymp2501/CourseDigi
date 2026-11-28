@@ -24,7 +24,7 @@
     "yes": "Yes"
   },
   "header": {
-    "home": "CourseDigi home page",
+    "home": "Raasta home page",
     "menu": "Menu",
     "switchLang": "भाषा बदलकर हिन्दी करें",
     "langFailed": "Couldn't change the language. Check your internet and try again."
@@ -189,7 +189,7 @@
       "jobPosts": "job posts in the last 30 days"
     },
     "card": {
-      "label": "What CourseDigi offers",
+      "label": "What Raasta offers",
       "prev": "Previous",
       "next": "Next",
       "city": {
@@ -270,7 +270,7 @@
   "course": {
     "more": "More details",
     "open": "Open course",
-    "openSr": "on the {provider} website (leaves CourseDigi)",
+    "openSr": "on the {provider} website (leaves Raasta)",
     "openPortal": "Go to the website"
   },
   "cta": {
@@ -303,7 +303,7 @@
     "seenOne": "Seen 1 day ago",
     "seenMany": "Seen {n} days ago",
     "view": "View post",
-    "viewSr": "on {domain} (leaves CourseDigi)",
+    "viewSr": "on {domain} (leaves Raasta)",
     "roleLabel": "Job",
     "allRoles": "All jobs",
     "found": "{n} job posts found in {city} in the last {days} days",
@@ -311,7 +311,7 @@
     "openPage": "More on the Jobs page",
     "pickForLinks": "Choose a field of work or a job above to get quick links for searching the job sites.",
     "searchHead": "Search:",
-    "leaves": "(leaves CourseDigi)",
+    "leaves": "(leaves Raasta)",
     "source": {
       "official": "Official: {name}",
       "employer": "Employer's own site ({domain})",
@@ -718,7 +718,7 @@
       "label": "Year of birth",
       "hint": "4 digits, like 2004",
       "badFormat": "Write the year in 4 digits, like 2004.",
-      "tooYoung": "CourseDigi is for people aged {age} and above.",
+      "tooYoung": "Raasta is for people aged {age} and above.",
       "tooOld": "Please check the year once more."
     },
     "exists": {
@@ -748,14 +748,14 @@
   "privacy": {
     "title": "Your information — in plain words",
     "lead": "Please read this before creating your account. There's no sign-in: your account is saved only on this phone.",
-    "leadReadOnly": "How CourseDigi looks after your information.",
+    "leadReadOnly": "How Raasta looks after your information.",
     "what": {
       "title": "What is saved",
       "body": "Your year of birth, your answers (studies, skills, city and so on), the job you choose, how far you've got in each course, and your job-search answers. We never ask for your name, phone number, email, address or Aadhaar."
     },
     "where": {
       "title": "Where it is saved",
-      "body": "Only on this phone, in this browser. We (CourseDigi) do not keep a copy.",
+      "body": "Only on this phone, in this browser. We (Raasta) do not keep a copy.",
       "bodyAcct": "On this phone, in this browser. If you choose to make an online account (optional), a copy is also kept in your account so you can use it on another phone. Nobody else can see it."
     },
     "internetOn": {
@@ -791,7 +791,7 @@
   "settings": {
     "eyebrow": "My data",
     "title": "Your data on this phone",
-    "lead": "Everything CourseDigi saved about you is on this page. It's only on this phone, in this browser — we don't have a copy.",
+    "lead": "Everything Raasta saved about you is on this page. It's only on this phone, in this browser — we don't have a copy.",
     "details": "Your details",
     "yob": "Year of birth",
     "created": "Saved on this phone since",
@@ -820,7 +820,7 @@
     },
     "plans": "Saved plans",
     "noJobPlan": "You haven't made a job plan yet.",
-    "leadAcct": "Everything CourseDigi saved about you is on this page. It is on this phone and in your online account; only you can see it."
+    "leadAcct": "Everything Raasta saved about you is on this page. It is on this phone and in your online account; only you can see it."
   },
   "cost": {
     "total": "₹{amount} total",
@@ -1019,16 +1019,16 @@
     "title": "From the founder's desk",
     "p1": "Not long ago, I watched a neighbour try to work out what to do next. They wanted a better job and were ready to put in the effort. But every search turned up hundreds of courses: free ones, paid ones, government ones. Nobody could tell them which of these would actually lead to work. In the end they didn't start any of them. They didn't lack effort. They just couldn't see the next step.",
     "p2": "That stayed with me. There are more free courses in India today than ever, and thousands of job posts in every city. The pieces exist; nobody joins them up.",
-    "p3": "So I kept asking myself one question: what if the next step could be made obvious? Not with a lecture, and not with a sales pitch, but with the kind of honest advice you'd get from someone who has looked at the jobs around you and knows which courses really help. In September 2026, that question became CourseDigi.",
+    "p3": "So I kept asking myself one question: what if the next step could be made obvious? Not with a lecture, and not with a sales pitch, but with the kind of honest advice you'd get from someone who has looked at the jobs around you and knows which courses really help. In September 2026, that question became Raasta.",
     "hopeLead": "I hope that when you finish using it, you feel three things:",
     "h1": "“I know my next step.”",
     "h1b": "A clear path instead of confusion.",
     "h2": "“I can do this.”",
     "h2b": "A good job is within reach, even without much money or English.",
     "h3": "“Someone made this for people like me.”",
-    "close": "CourseDigi is new and still growing. If it helps even one person stop feeling stuck the way my neighbour did, it will have been worth building.",
+    "close": "Raasta is new and still growing. If it helps even one person stop feeling stuck the way my neighbour did, it will have been worth building.",
     "name": "Vardaan Potdar",
-    "role": "Founder, CourseDigi",
+    "role": "Founder, Raasta",
     "visionLabel": "Our vision",
     "vision": "An India where no one stays stuck because they couldn't see the next step: where anyone, in any city and in any language, can find a clear path from where they are to work they're proud of.",
     "missionLabel": "Our mission",
@@ -1038,17 +1038,17 @@
     "title": "From the co-founder's desk",
     "p1": "When Vardaan first told me his idea, I liked it straight away. But I also had a lot of questions. Who exactly is this for? What does someone with very little money, a basic phone and not much English really need? And how do we make sure every course we suggest leads to real work, not just another certificate?",
     "p2": "We spent weeks on those questions. We looked at the jobs being posted in cities across India, and at the hundreds of courses that claim to help people get them. Slowly, Vardaan's idea became something simpler and clearer: start with the jobs people can actually get near them, see which skills those jobs ask for, and pick the few courses that teach exactly those skills, free ones first, in Hindi wherever possible.",
-    "p3": "My part was helping turn a good idea into a clear plan. Vardaan saw the problem. Together we worked out how to solve it in a way that is honest, easy to use and made for the people who need it most. In September 2026, that plan became CourseDigi.",
-    "hopeLead": "I hope that when you use CourseDigi, you feel three things:",
+    "p3": "My part was helping turn a good idea into a clear plan. Vardaan saw the problem. Together we worked out how to solve it in a way that is honest, easy to use and made for the people who need it most. In September 2026, that plan became Raasta.",
+    "hopeLead": "I hope that when you use Raasta, you feel three things:",
     "h1": "“This is honest with me.”",
     "h1b": "No false promises, just the courses that really help and what they cost.",
     "h2": "“This was easy.”",
     "h2b": "Simple words, your language, and it works on your phone.",
     "h3": "“I'm not doing this alone.”",
     "h3b": "Someone has already done the searching, so you can spend your time learning.",
-    "close": "CourseDigi is new, and we are still learning from every person who uses it. If it saves you from wasting time on the wrong course and brings you one step closer to a job you want, it will have done its work.",
+    "close": "Raasta is new, and we are still learning from every person who uses it. If it saves you from wasting time on the wrong course and brings you one step closer to a job you want, it will have done its work.",
     "name": "Aradhya Tibrewalla",
-    "role": "Co-founder, CourseDigi"
+    "role": "Co-founder, Raasta"
   },
   "gamify": {
     "streakTitle": "Study streak",
@@ -1119,8 +1119,8 @@
     "remindTime": "Reminder time",
     "remindIcs": "Add to my calendar",
     "remindGoogle": "Add to Google Calendar",
-    "remindNote": "Remove it any time from your calendar app. CourseDigi can't send notifications itself yet.",
-    "remindEvent": "Study time – CourseDigi 📚",
+    "remindNote": "Remove it any time from your calendar app. Raasta can't send notifications itself yet.",
+    "remindEvent": "Study time – Raasta 📚",
     "remindEventBody": "Keep your streak going! Open your progress page and tap “I studied today”.",
     "nice": "Nice!",
     "cel": {
@@ -1143,15 +1143,15 @@
     "offBody": "For now, your plans and progress are saved on this phone only.",
     "lead": "Sign in with just your email. No password.",
     "w1": "Keep your roadmap, progress and streak if you change or lose your phone.",
-    "w2": "Use CourseDigi on more than one phone or computer.",
+    "w2": "Use Raasta on more than one phone or computer.",
     "w3": "Your data stays private: only you can see it.",
     "emailLabel": "Your email",
     "emailHint": "We'll send a 6-digit code to this email. We never show it to anyone or send you ads.",
-    "consent": "I agree to CourseDigi saving my email, plans and progress in my online account (see “How we look after your data”).",
-    "consentParent": "I am under 18, and my parent or guardian agrees to CourseDigi saving my email, plans and progress in an online account.",
+    "consent": "I agree to Raasta saving my email, plans and progress in my online account (see “How we look after your data”).",
+    "consentParent": "I am under 18, and my parent or guardian agrees to Raasta saving my email, plans and progress in an online account.",
     "needConsent": "Please tick the box to agree first.",
     "needParent": "Please ask your parent or guardian, then tick the box.",
-    "research": "Help improve CourseDigi: you may email me after 1 and 3 months to ask how my job search went.",
+    "research": "Help improve Raasta: you may email me after 1 and 3 months to ask how my job search went.",
     "researchHint": "Optional. Your answers are linked to your roadmap only to learn what works; you can turn this off any time.",
     "sendCode": "Send me a code",
     "noPassword": "New here? This also creates your account.",
@@ -1188,7 +1188,7 @@
     "free": "Free video",
     "noCert": "No certificate",
     "watch": "Watch on YouTube",
-    "watchSr": "by {channel}, on YouTube (leaves CourseDigi)",
+    "watchSr": "by {channel}, on YouTube (leaves Raasta)",
     "minutes": "{n} min",
     "hours": "about {n} hours",
     "views": "{n}+ views",

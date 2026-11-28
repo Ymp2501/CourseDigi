@@ -25,11 +25,11 @@ export default function SettingsScreen() {
 
 /** Saves the JSON as a file. Works offline; no server involved. */
 function downloadJson(data: LocalData) {
-  const file = { app: 'CourseDigi', exportedAt: new Date().toISOString(), storageKey: api.PROFILE_KEY, ...data };
+  const file = { app: 'Raasta', exportedAt: new Date().toISOString(), storageKey: api.PROFILE_KEY, ...data };
   const url = URL.createObjectURL(new Blob([JSON.stringify(file, null, 2)], { type: 'application/json' }));
   const a = document.createElement('a');
   a.href = url;
-  a.download = `coursedigi-my-data-${new Date().toISOString().slice(0, 10)}.json`;
+  a.download = `raasta-my-data-${new Date().toISOString().slice(0, 10)}.json`;
   document.body.appendChild(a);
   a.click();
   a.remove();

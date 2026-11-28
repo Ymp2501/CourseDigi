@@ -12,7 +12,7 @@ import typer
 from .config import DataPaths, database_url
 from .db import make_engine, make_sessionmaker, session_scope
 
-app = typer.Typer(help="CourseDigi back end: database, loaders, recommender API.", no_args_is_help=True)
+app = typer.Typer(help="Raasta back end: database, loaders, recommender API.", no_args_is_help=True)
 db_app = typer.Typer(help="Database migrations (Alembic).", no_args_is_help=True)
 load_app = typer.Typer(help="Load shared/ data and scraper exports into the database (idempotent).", no_args_is_help=True)
 app.add_typer(db_app, name="db")

@@ -84,7 +84,7 @@ function Shell({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
   useEffect(() => {
     main.current?.querySelector('h1')?.focus();
     const item = NAV.find((n) => n.path === loc.path);
-    document.title = `${item ? item.label : 'Not found'} · CourseDigi Admin`;
+    document.title = `${item ? item.label : 'Not found'} · Raasta Admin`;
   }, [loc.path]);
 
   const logout = async () => {
@@ -114,7 +114,7 @@ function Shell({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
       <header className="side">
         <a className="brand" href="#/">
           <span className="brand__mark" aria-hidden="true"><Spark /></span>
-          <span className="brand__name">CourseDigi</span> <span className="brand__tag">Admin</span>
+          <span className="brand__name">Raasta</span> <span className="brand__tag">Admin</span>
         </a>
         <nav className="nav" aria-label="Admin sections">
           <ul>
@@ -141,7 +141,7 @@ function Shell({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
             <MetaCtx.Provider value={meta.data}>{page}</MetaCtx.Provider>
           )}
         </div>
-        <p className="content__mark" aria-hidden="true">CourseDigi</p>
+        <p className="content__mark" aria-hidden="true">Raasta</p>
       </main>
     </div>
   );

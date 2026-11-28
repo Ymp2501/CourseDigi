@@ -21,8 +21,8 @@ export function downloadIcs(hhmm: string, title: string, body: string): void {
   const { start, end } = nextAt(hhmm);
   const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z');
   const ics = [
-    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//CourseDigi//Study reminder//EN', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
-    `UID:study-${stamp}@coursedigi`, `DTSTAMP:${stamp}`, `DTSTART:${start}`, `DTEND:${end}`, 'RRULE:FREQ=DAILY',
+    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Raasta//Study reminder//EN', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
+    `UID:study-${stamp}@raasta`, `DTSTAMP:${stamp}`, `DTSTART:${start}`, `DTEND:${end}`, 'RRULE:FREQ=DAILY',
     `SUMMARY:${icsText(title)}`, `DESCRIPTION:${icsText(`${body}\n${SITE}`)}`, `URL:${SITE}`,
     'BEGIN:VALARM', 'TRIGGER:PT0M', 'ACTION:DISPLAY', `DESCRIPTION:${icsText(title)}`, 'END:VALARM',
     'END:VEVENT', 'END:VCALENDAR',
@@ -30,7 +30,7 @@ export function downloadIcs(hhmm: string, title: string, body: string): void {
   const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
   const a = document.createElement('a');
   a.href = url;
-  a.download = 'coursedigi-study-reminder.ics';
+  a.download = 'raasta-study-reminder.ics';
   document.body.appendChild(a);
   a.click();
   a.remove();

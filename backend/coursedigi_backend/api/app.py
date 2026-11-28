@@ -49,7 +49,7 @@ def create_app(
     cache = SnapshotCache(session_factory, cfg)
 
     app = FastAPI(
-        title="CourseDigi recommendation API",
+        title="Raasta recommendation API",
         version=__version__,
         description="Shapes match web/src/api/types.ts. Auth/progress endpoints are 501 stubs in v1.",
     )
