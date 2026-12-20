@@ -1,7 +1,9 @@
 // #/skills?group= — "Learn a skill": every skill we can make a learning path for, grouped by area (popular first),
 // searchable in Hindi or English. Each skill shows "N courses · M free" (+ a Hindi badge) and opens its questions.
 // ?group=<id> (from a field's course page) shows that area only, with a way to see all. No profile needed to browse.
-import { useState } from 'react';
+// When no skill matches what was typed ("pandas", "vlookup"), the same text is searched as a smaller topic: free
+// lessons and our courses that mention it (components/TopicBox).
+import { useEffect, useState } from 'react';
 import { useI18n } from '../i18n';
 import { useSession } from '../store/session';
 import { useAsync } from '../lib/useAsync';
@@ -15,12 +17,14 @@ import { TextField } from '../components/Form';
 import { ErrorState, StateView } from '../components/StateView';
 import { Skeleton } from '../components/Skeleton';
 import { JobSwitch } from '../components/FlowSwitch';
+import { TopicResults } from '../components/TopicBox';
 
 export default function Skills() {
   const { t, pick, num } = useI18n();
   const { query } = useLocation();
   const cat = useAsync(loadSkillCatalog, []);
   const [q, setQ] = useState('');
+  const topicQ = useDebounced(q.trim(), 350);
   const all = cat.data?.groups ?? [];
   const only = all.find((g) => g.id === query.get('group'));
   const needle = normText(q);
@@ -68,11 +72,20 @@ export default function Skills() {
             </section>
           ))
         ) : (
-          <StateView
-            kind="empty" page={false} showHome={false}
-            title={t('skills.none.title', { q })} body={t('skills.none.body')}
-            actions={<Pill variant="light" onClick={() => setQ('')}>{t('skills.clear')}</Pill>}
-          />
+          <>
+            <StateView
+              kind="empty" page={false} showHome={false}
+              title={t('skills.none.title', { q })} body={t('skills.none.body')}
+              actions={<Pill variant="light" onClick={() => setQ('')}>{t('skills.clear')}</Pill>}
+            />
+            {topicQ.length >= 2 && normText(topicQ) === needle && (
+              <section className="topic topic--fallback" aria-labelledby="topic-fallback">
+                <p className="addon__eyebrow">{t('topic.eyebrow')}</p>
+                <h2 className="topic__title" id="topic-fallback">{t('topic.skillsFallback', { q: topicQ })}</h2>
+                <TopicResults text={topicQ} />
+              </section>
+            )}
+          </>
         )}
       </>
     );
@@ -95,4 +108,14 @@ function BackToWant() {
   const { query } = useLocation();
   if (status === 'none' || query.get('from') !== 'want') return null;
   return <Link to={`/onboarding/want${query.get('new') ? '?new=1' : ''}`} className="back back--dark"><ArrowLeft /><span>{t('common.back')}</span></Link>;
+}
+
+/** `value`, once it has stopped changing for `ms` (so the topic search doesn't run on every key press). */
+function useDebounced(value: string, ms: number): string {
+  const [v, setV] = useState(value);
+  useEffect(() => {
+    const id = window.setTimeout(() => setV(value), ms);
+    return () => window.clearTimeout(id);
+  }, [value, ms]);
+  return v;
 }

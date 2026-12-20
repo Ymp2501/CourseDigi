@@ -1,0 +1,4145 @@
+{
+ "_comment": "Generated from shared/taxonomy/subskills.yaml by shared/export_subskills.py - do not edit by hand.",
+ "subskills": {
+  "computer_basics": [
+   [
+    "Folders and files",
+    "फ़ोल्डर और फ़ाइलें"
+   ],
+   [
+    "Copy paste shortcuts",
+    "कॉपी-पेस्ट शॉर्टकट"
+   ],
+   [
+    "Installing software",
+    "सॉफ़्टवेयर इंस्टॉल करना"
+   ],
+   [
+    "Printing a document",
+    "डॉक्यूमेंट प्रिंट करना"
+   ],
+   [
+    "Using a pen drive",
+    "पेन ड्राइव चलाना"
+   ]
+  ],
+  "smartphone_internet": [
+   [
+    "WhatsApp",
+    "व्हाट्सऐप"
+   ],
+   [
+    "Google search",
+    "गूगल सर्च"
+   ],
+   [
+    "Filling online forms",
+    "ऑनलाइन फ़ॉर्म भरना"
+   ],
+   [
+    "Freeing phone storage",
+    "फ़ोन की स्टोरेज ख़ाली करना"
+   ],
+   [
+    "Google Lens",
+    "गूगल लेंस"
+   ]
+  ],
+  "internet_email": [
+   [
+    "Gmail account",
+    "जीमेल अकाउंट"
+   ],
+   [
+    "Email attachments",
+    "ईमेल में फ़ाइल भेजना"
+   ],
+   [
+    "Google Drive",
+    "गूगल ड्राइव"
+   ],
+   [
+    "Downloading files",
+    "फ़ाइलें डाउनलोड करना"
+   ]
+  ],
+  "typing_english": [
+   [
+    "Home row keys",
+    "होम रो कीज़"
+   ],
+   [
+    "Typing speed",
+    "टाइपिंग स्पीड"
+   ],
+   [
+    "Typing test practice",
+    "टाइपिंग टेस्ट प्रैक्टिस"
+   ],
+   [
+    "Number keys",
+    "नंबर कीज़"
+   ]
+  ],
+  "typing_hindi": [
+   [
+    "Kruti Dev",
+    "कृतिदेव"
+   ],
+   [
+    "Mangal font",
+    "मंगल फ़ॉन्ट"
+   ],
+   [
+    "Inscript keyboard",
+    "इनस्क्रिप्ट कीबोर्ड"
+   ],
+   [
+    "Google Hindi input",
+    "गूगल हिंदी इनपुट"
+   ]
+  ],
+  "basic_maths": [
+   [
+    "Percentage",
+    "प्रतिशत"
+   ],
+   [
+    "Profit and loss",
+    "लाभ और हानि"
+   ],
+   [
+    "Simple interest",
+    "साधारण ब्याज"
+   ],
+   [
+    "Ratio",
+    "अनुपात"
+   ],
+   [
+    "Area and units",
+    "क्षेत्रफल और इकाइयाँ"
+   ]
+  ],
+  "digital_payments": [
+   [
+    "UPI PIN",
+    "UPI पिन"
+   ],
+   [
+    "QR code payment",
+    "QR कोड से पेमेंट"
+   ],
+   [
+    "Checking bank balance",
+    "बैंक बैलेंस देखना"
+   ],
+   [
+    "Refund for failed payment",
+    "फ़ेल पेमेंट का रिफ़ंड"
+   ]
+  ],
+  "cyber_safety": [
+   [
+    "OTP fraud",
+    "OTP फ़्रॉड"
+   ],
+   [
+    "Strong passwords",
+    "मज़बूत पासवर्ड"
+   ],
+   [
+    "Phishing links",
+    "फ़िशिंग लिंक"
+   ],
+   [
+    "Reporting cyber fraud 1930",
+    "साइबर फ़्रॉड की शिकायत 1930"
+   ]
+  ],
+  "personal_finance": [
+   [
+    "Monthly budget",
+    "महीने का बजट"
+   ],
+   [
+    "Emergency fund",
+    "इमरजेंसी फ़ंड"
+   ],
+   [
+    "Credit score",
+    "क्रेडिट स्कोर"
+   ],
+   [
+    "Recurring deposit",
+    "रेकरिंग डिपॉज़िट"
+   ]
+  ],
+  "government_eservices": [
+   [
+    "DigiLocker",
+    "डिजीलॉकर"
+   ],
+   [
+    "Aadhaar update",
+    "आधार अपडेट"
+   ],
+   [
+    "e-Shram card",
+    "ई-श्रम कार्ड"
+   ],
+   [
+    "Ayushman card",
+    "आयुष्मान कार्ड"
+   ],
+   [
+    "PAN card apply",
+    "पैन कार्ड आवेदन"
+   ]
+  ],
+  "driving_two_wheeler": [
+   [
+    "Learner licence test",
+    "लर्नर लाइसेंस टेस्ट"
+   ],
+   [
+    "Traffic signs",
+    "ट्रैफ़िक साइन"
+   ],
+   [
+    "Gear and clutch",
+    "गियर और क्लच"
+   ],
+   [
+    "Riding in traffic",
+    "ट्रैफ़िक में चलाना"
+   ]
+  ],
+  "map_navigation": [
+   [
+    "Google Maps directions",
+    "गूगल मैप्स से रास्ता"
+   ],
+   [
+    "Sharing live location",
+    "लाइव लोकेशन भेजना"
+   ],
+   [
+    "Finding an address",
+    "पता ढूँढना"
+   ],
+   [
+    "Saving places",
+    "जगहें सेव करना"
+   ]
+  ],
+  "ai_tools_basics": [
+   [
+    "ChatGPT prompts",
+    "ChatGPT प्रॉम्प्ट"
+   ],
+   [
+    "Gemini",
+    "Gemini"
+   ],
+   [
+    "AI for emails",
+    "AI से ईमेल लिखना"
+   ],
+   [
+    "AI for Excel",
+    "AI से एक्सेल का काम"
+   ]
+  ],
+  "english_basic": [
+   [
+    "Alphabet and phonics",
+    "वर्णमाला और उच्चारण"
+   ],
+   [
+    "Tenses",
+    "टेंस (काल)"
+   ],
+   [
+    "Daily use words",
+    "रोज़ के शब्द"
+   ],
+   [
+    "Reading simple sentences",
+    "आसान वाक्य पढ़ना"
+   ]
+  ],
+  "spoken_english": [
+   [
+    "Self introduction",
+    "अपना परिचय"
+   ],
+   [
+    "Daily use sentences",
+    "रोज़ बोले जाने वाले वाक्य"
+   ],
+   [
+    "Pronunciation",
+    "उच्चारण"
+   ],
+   [
+    "Speaking without fear",
+    "बिना डर के बोलना"
+   ]
+  ],
+  "english_fluent": [
+   [
+    "Neutral accent",
+    "न्यूट्रल एक्सेंट"
+   ],
+   [
+    "Advanced vocabulary",
+    "एडवांस शब्दावली"
+   ],
+   [
+    "Listening practice",
+    "सुनने की प्रैक्टिस"
+   ],
+   [
+    "Phrasal verbs",
+    "फ़्रेज़ल वर्ब्स"
+   ]
+  ],
+  "english_writing": [
+   [
+    "Grammar basics",
+    "ग्रामर की बुनियाद"
+   ],
+   [
+    "Formal letter",
+    "औपचारिक पत्र"
+   ],
+   [
+    "Punctuation",
+    "विराम चिह्न"
+   ],
+   [
+    "Report writing",
+    "रिपोर्ट लिखना"
+   ]
+  ],
+  "hindi_communication": [
+   [
+    "Hindi grammar",
+    "हिंदी व्याकरण"
+   ],
+   [
+    "Formal letter in Hindi",
+    "हिंदी में औपचारिक पत्र"
+   ],
+   [
+    "Hindi spelling",
+    "हिंदी वर्तनी"
+   ],
+   [
+    "Speaking clearly",
+    "साफ़ बोलना"
+   ]
+  ],
+  "workplace_communication": [
+   [
+    "Talking to your boss",
+    "बॉस से बात करना"
+   ],
+   [
+    "Giving work updates",
+    "काम की जानकारी देना"
+   ],
+   [
+    "Saying no politely",
+    "विनम्रता से मना करना"
+   ],
+   [
+    "Meeting manners",
+    "मीटिंग के तौर-तरीक़े"
+   ]
+  ],
+  "customer_handling": [
+   [
+    "Handling complaints",
+    "शिकायतें सँभालना"
+   ],
+   [
+    "Angry customers",
+    "नाराज़ ग्राहक"
+   ],
+   [
+    "Greeting customers",
+    "ग्राहक का स्वागत"
+   ],
+   [
+    "Follow-up",
+    "फ़ॉलो-अप"
+   ]
+  ],
+  "telephone_etiquette": [
+   [
+    "Opening and closing a call",
+    "कॉल शुरू और ख़त्म करना"
+   ],
+   [
+    "Putting a call on hold",
+    "कॉल होल्ड पर रखना"
+   ],
+   [
+    "Call transfer",
+    "कॉल ट्रांसफ़र"
+   ],
+   [
+    "Taking messages",
+    "संदेश लिखना"
+   ]
+  ],
+  "email_etiquette": [
+   [
+    "Subject line",
+    "सब्जेक्ट लाइन"
+   ],
+   [
+    "Leave application email",
+    "छुट्टी का ईमेल"
+   ],
+   [
+    "CC and BCC",
+    "CC और BCC"
+   ],
+   [
+    "Replying to complaints",
+    "शिकायत का जवाब"
+   ]
+  ],
+  "teamwork": [
+   [
+    "Sharing work",
+    "काम बाँटना"
+   ],
+   [
+    "Handling disagreements",
+    "मतभेद सुलझाना"
+   ],
+   [
+    "Helping teammates",
+    "साथियों की मदद"
+   ],
+   [
+    "Team meetings",
+    "टीम मीटिंग"
+   ]
+  ],
+  "time_management": [
+   [
+    "To-do list",
+    "काम की सूची"
+   ],
+   [
+    "Prioritising tasks",
+    "ज़रूरी काम पहले"
+   ],
+   [
+    "Stopping procrastination",
+    "टालमटोल छोड़ना"
+   ],
+   [
+    "Planning your day",
+    "दिन की योजना"
+   ]
+  ],
+  "problem_solving": [
+   [
+    "Finding the root cause",
+    "असली वजह ढूँढना"
+   ],
+   [
+    "Decision making",
+    "फ़ैसला लेना"
+   ],
+   [
+    "Thinking of options",
+    "विकल्प सोचना"
+   ],
+   [
+    "Learning from mistakes",
+    "ग़लतियों से सीखना"
+   ]
+  ],
+  "interview_skills": [
+   [
+    "Resume format",
+    "रिज़्यूमे फ़ॉर्मैट"
+   ],
+   [
+    "Tell me about yourself",
+    "अपने बारे में बताइए"
+   ],
+   [
+    "Common interview questions",
+    "आम इंटरव्यू सवाल"
+   ],
+   [
+    "Online interview",
+    "ऑनलाइन इंटरव्यू"
+   ],
+   [
+    "Talking about salary",
+    "सैलरी की बात"
+   ]
+  ],
+  "grooming_etiquette": [
+   [
+    "Dress code",
+    "ड्रेस कोड"
+   ],
+   [
+    "Body language",
+    "बॉडी लैंग्वेज"
+   ],
+   [
+    "Personal hygiene",
+    "निजी साफ़-सफ़ाई"
+   ],
+   [
+    "Office manners",
+    "ऑफ़िस के तौर-तरीक़े"
+   ]
+  ],
+  "team_supervision": [
+   [
+    "Giving instructions",
+    "निर्देश देना"
+   ],
+   [
+    "Shift planning",
+    "शिफ़्ट प्लानिंग"
+   ],
+   [
+    "Giving feedback",
+    "फ़ीडबैक देना"
+   ],
+   [
+    "Handling conflict",
+    "झगड़ा सुलझाना"
+   ]
+  ],
+  "ms_word": [
+   [
+    "Formatting text",
+    "टेक्स्ट फ़ॉर्मैट करना"
+   ],
+   [
+    "Tables in Word",
+    "Word में टेबल"
+   ],
+   [
+    "Mail merge",
+    "मेल मर्ज"
+   ],
+   [
+    "Page setup and printing",
+    "पेज सेटअप और प्रिंट"
+   ],
+   [
+    "Resume in Word",
+    "Word में रिज़्यूमे"
+   ]
+  ],
+  "ms_powerpoint": [
+   [
+    "Slide design",
+    "स्लाइड डिज़ाइन"
+   ],
+   [
+    "Animations and transitions",
+    "एनिमेशन और ट्रांज़िशन"
+   ],
+   [
+    "Charts in slides",
+    "स्लाइड में चार्ट"
+   ],
+   [
+    "Presenting slides",
+    "स्लाइड दिखाकर बोलना"
+   ]
+  ],
+  "excel_basic": [
+   [
+    "SUM and AVERAGE",
+    "SUM और AVERAGE"
+   ],
+   [
+    "IF formula",
+    "IF फ़ॉर्मूला"
+   ],
+   [
+    "Sort and filter",
+    "सॉर्ट और फ़िल्टर"
+   ],
+   [
+    "Charts in Excel",
+    "एक्सेल में चार्ट"
+   ],
+   [
+    "Printing a sheet",
+    "शीट प्रिंट करना"
+   ]
+  ],
+  "excel_advanced": [
+   [
+    "VLOOKUP",
+    "VLOOKUP"
+   ],
+   [
+    "XLOOKUP",
+    "XLOOKUP"
+   ],
+   [
+    "Pivot tables",
+    "पिवट टेबल"
+   ],
+   [
+    "Conditional formatting",
+    "कंडीशनल फ़ॉर्मैटिंग"
+   ],
+   [
+    "Macros",
+    "मैक्रो"
+   ]
+  ],
+  "google_workspace": [
+   [
+    "Google Forms",
+    "गूगल फ़ॉर्म"
+   ],
+   [
+    "Google Sheets formulas",
+    "गूगल शीट्स फ़ॉर्मूले"
+   ],
+   [
+    "Sharing files",
+    "फ़ाइलें शेयर करना"
+   ],
+   [
+    "Google Docs",
+    "गूगल डॉक्स"
+   ]
+  ],
+  "data_entry": [
+   [
+    "Typing accuracy",
+    "सही टाइपिंग"
+   ],
+   [
+    "Data entry in Excel",
+    "एक्सेल में डेटा एंट्री"
+   ],
+   [
+    "Form filling",
+    "फ़ॉर्म भरना"
+   ],
+   [
+    "Checking errors",
+    "ग़लतियाँ जाँचना"
+   ]
+  ],
+  "records_management": [
+   [
+    "File naming",
+    "फ़ाइल का नाम रखना"
+   ],
+   [
+    "Scanning documents",
+    "डॉक्यूमेंट स्कैन करना"
+   ],
+   [
+    "Keeping registers",
+    "रजिस्टर रखना"
+   ],
+   [
+    "Folder system",
+    "फ़ोल्डर व्यवस्था"
+   ]
+  ],
+  "mis_reporting": [
+   [
+    "Daily MIS report",
+    "रोज़ की MIS रिपोर्ट"
+   ],
+   [
+    "Pivot table reports",
+    "पिवट टेबल रिपोर्ट"
+   ],
+   [
+    "Dashboard in Excel",
+    "एक्सेल में डैशबोर्ड"
+   ],
+   [
+    "Data cleaning",
+    "डेटा साफ़ करना"
+   ]
+  ],
+  "power_bi": [
+   [
+    "Power Query",
+    "Power Query"
+   ],
+   [
+    "DAX",
+    "DAX"
+   ],
+   [
+    "Charts and visuals",
+    "चार्ट और विज़ुअल"
+   ],
+   [
+    "Tableau",
+    "Tableau"
+   ]
+  ],
+  "sql_basics": [
+   [
+    "SELECT and WHERE",
+    "SELECT और WHERE"
+   ],
+   [
+    "JOIN",
+    "JOIN"
+   ],
+   [
+    "GROUP BY",
+    "GROUP BY"
+   ],
+   [
+    "MySQL",
+    "MySQL"
+   ],
+   [
+    "Subqueries",
+    "सबक्वेरी"
+   ]
+  ],
+  "data_analysis": [
+   [
+    "Pandas",
+    "Pandas"
+   ],
+   [
+    "Data cleaning",
+    "डेटा साफ़ करना"
+   ],
+   [
+    "Charts and graphs",
+    "चार्ट और ग्राफ़"
+   ],
+   [
+    "Data analysis in Excel",
+    "एक्सेल से डेटा एनालिसिस"
+   ]
+  ],
+  "statistics_basics": [
+   [
+    "Mean median mode",
+    "माध्य, माध्यिका, बहुलक"
+   ],
+   [
+    "Standard deviation",
+    "मानक विचलन"
+   ],
+   [
+    "Probability",
+    "प्रायिकता"
+   ],
+   [
+    "Correlation",
+    "सहसंबंध"
+   ]
+  ],
+  "python_basics": [
+   [
+    "Pandas",
+    "Pandas"
+   ],
+   [
+    "NumPy",
+    "NumPy"
+   ],
+   [
+    "Loops",
+    "लूप"
+   ],
+   [
+    "Functions",
+    "फ़ंक्शन"
+   ],
+   [
+    "Lists and dictionaries",
+    "लिस्ट और डिक्शनरी"
+   ]
+  ],
+  "java_basics": [
+   [
+    "OOP concepts",
+    "OOP कॉन्सेप्ट"
+   ],
+   [
+    "Loops",
+    "लूप"
+   ],
+   [
+    "Arrays",
+    "ऐरे"
+   ],
+   [
+    "Exception handling",
+    "एक्सेप्शन हैंडलिंग"
+   ],
+   [
+    "Collections",
+    "कलेक्शन्स"
+   ]
+  ],
+  "html_css": [
+   [
+    "Flexbox",
+    "Flexbox"
+   ],
+   [
+    "HTML forms",
+    "HTML फ़ॉर्म"
+   ],
+   [
+    "Responsive design",
+    "रिस्पॉन्सिव डिज़ाइन"
+   ],
+   [
+    "CSS Grid",
+    "CSS ग्रिड"
+   ]
+  ],
+  "javascript_basics": [
+   [
+    "DOM",
+    "DOM"
+   ],
+   [
+    "Functions",
+    "फ़ंक्शन"
+   ],
+   [
+    "Arrays",
+    "ऐरे"
+   ],
+   [
+    "Fetch API",
+    "Fetch API"
+   ],
+   [
+    "Events",
+    "इवेंट्स"
+   ]
+  ],
+  "react_basics": [
+   [
+    "Components",
+    "कंपोनेंट"
+   ],
+   [
+    "useState",
+    "useState"
+   ],
+   [
+    "useEffect",
+    "useEffect"
+   ],
+   [
+    "Props",
+    "Props"
+   ],
+   [
+    "React Router",
+    "React Router"
+   ]
+  ],
+  "php_wordpress": [
+   [
+    "WordPress themes",
+    "वर्डप्रेस थीम"
+   ],
+   [
+    "Elementor",
+    "Elementor"
+   ],
+   [
+    "WordPress plugins",
+    "वर्डप्रेस प्लगइन"
+   ],
+   [
+    "PHP forms",
+    "PHP फ़ॉर्म"
+   ],
+   [
+    "MySQL with PHP",
+    "PHP के साथ MySQL"
+   ]
+  ],
+  "git_basics": [
+   [
+    "git commit",
+    "git commit"
+   ],
+   [
+    "Branches",
+    "ब्रांच"
+   ],
+   [
+    "Pushing to GitHub",
+    "GitHub पर पुश करना"
+   ],
+   [
+    "Pull requests",
+    "पुल रिक्वेस्ट"
+   ]
+  ],
+  "manual_testing": [
+   [
+    "Test cases",
+    "टेस्ट केस"
+   ],
+   [
+    "Bug report",
+    "बग रिपोर्ट"
+   ],
+   [
+    "SDLC and STLC",
+    "SDLC और STLC"
+   ],
+   [
+    "Regression testing",
+    "रिग्रेशन टेस्टिंग"
+   ]
+  ],
+  "bug_tracking": [
+   [
+    "Jira",
+    "Jira"
+   ],
+   [
+    "Bug life cycle",
+    "बग लाइफ़ साइकिल"
+   ],
+   [
+    "Severity and priority",
+    "सीवियरिटी और प्रायोरिटी"
+   ],
+   [
+    "Writing a bug ticket",
+    "बग टिकट लिखना"
+   ]
+  ],
+  "automation_testing": [
+   [
+    "Selenium WebDriver",
+    "Selenium WebDriver"
+   ],
+   [
+    "XPath locators",
+    "XPath लोकेटर"
+   ],
+   [
+    "TestNG",
+    "TestNG"
+   ],
+   [
+    "Page Object Model",
+    "पेज ऑब्जेक्ट मॉडल"
+   ]
+  ],
+  "api_testing": [
+   [
+    "Postman",
+    "Postman"
+   ],
+   [
+    "GET and POST",
+    "GET और POST"
+   ],
+   [
+    "Status codes",
+    "स्टेटस कोड"
+   ],
+   [
+    "JSON",
+    "JSON"
+   ]
+  ],
+  "hardware_basics": [
+   [
+    "Computer parts",
+    "कंप्यूटर के पार्ट्स"
+   ],
+   [
+    "Assembling a PC",
+    "PC जोड़ना"
+   ],
+   [
+    "Printer problems",
+    "प्रिंटर की ख़राबी"
+   ],
+   [
+    "RAM and SSD upgrade",
+    "RAM और SSD बदलना"
+   ]
+  ],
+  "it_troubleshooting": [
+   [
+    "Installing Windows",
+    "विंडोज़ इंस्टॉल करना"
+   ],
+   [
+    "Fixing a slow computer",
+    "धीमा कंप्यूटर ठीक करना"
+   ],
+   [
+    "Blue screen error",
+    "ब्लू स्क्रीन एरर"
+   ],
+   [
+    "Software installation",
+    "सॉफ़्टवेयर इंस्टॉल करना"
+   ]
+  ],
+  "networking_basics": [
+   [
+    "IP address",
+    "IP एड्रेस"
+   ],
+   [
+    "Router setup",
+    "राउटर सेटअप"
+   ],
+   [
+    "LAN cable crimping",
+    "LAN केबल क्रिम्पिंग"
+   ],
+   [
+    "Subnetting",
+    "सबनेटिंग"
+   ],
+   [
+    "CCNA",
+    "CCNA"
+   ]
+  ],
+  "linux_basics": [
+   [
+    "Linux commands",
+    "लिनक्स कमांड"
+   ],
+   [
+    "File permissions",
+    "फ़ाइल परमिशन"
+   ],
+   [
+    "Shell scripting",
+    "शेल स्क्रिप्टिंग"
+   ],
+   [
+    "Ubuntu",
+    "Ubuntu"
+   ]
+  ],
+  "cloud_basics": [
+   [
+    "AWS EC2",
+    "AWS EC2"
+   ],
+   [
+    "AWS S3",
+    "AWS S3"
+   ],
+   [
+    "Azure basics",
+    "Azure की बुनियाद"
+   ],
+   [
+    "Cloud practitioner exam",
+    "क्लाउड प्रैक्टिशनर परीक्षा"
+   ]
+  ],
+  "tally_prime": [
+   [
+    "Voucher entry",
+    "वाउचर एंट्री"
+   ],
+   [
+    "Creating ledgers",
+    "लेजर बनाना"
+   ],
+   [
+    "GST in Tally",
+    "Tally में GST"
+   ],
+   [
+    "Balance sheet",
+    "बैलेंस शीट"
+   ],
+   [
+    "Bank reconciliation",
+    "बैंक रीकंसीलिएशन"
+   ]
+  ],
+  "gst_basics": [
+   [
+    "GST invoice",
+    "GST इनवॉइस"
+   ],
+   [
+    "GSTR-1 and GSTR-3B",
+    "GSTR-1 और GSTR-3B"
+   ],
+   [
+    "E-way bill",
+    "ई-वे बिल"
+   ],
+   [
+    "Input tax credit",
+    "इनपुट टैक्स क्रेडिट"
+   ]
+  ],
+  "tds_payroll": [
+   [
+    "Salary slip",
+    "सैलरी स्लिप"
+   ],
+   [
+    "PF and ESI",
+    "PF और ESI"
+   ],
+   [
+    "TDS on salary",
+    "सैलरी पर TDS"
+   ],
+   [
+    "Payroll in Excel",
+    "एक्सेल में पेरोल"
+   ]
+  ],
+  "crm_basics": [
+   [
+    "Zoho CRM",
+    "Zoho CRM"
+   ],
+   [
+    "Salesforce",
+    "Salesforce"
+   ],
+   [
+    "Ticketing tools",
+    "टिकटिंग टूल"
+   ],
+   [
+    "Freshdesk",
+    "Freshdesk"
+   ]
+  ],
+  "social_media_marketing": [
+   [
+    "Instagram reels",
+    "इंस्टाग्राम रील्स"
+   ],
+   [
+    "Facebook page",
+    "फ़ेसबुक पेज"
+   ],
+   [
+    "Growing a YouTube channel",
+    "यूट्यूब चैनल बढ़ाना"
+   ],
+   [
+    "Content calendar",
+    "कंटेंट कैलेंडर"
+   ],
+   [
+    "Hashtags",
+    "हैशटैग"
+   ]
+  ],
+  "digital_marketing_basics": [
+   [
+    "Email marketing",
+    "ईमेल मार्केटिंग"
+   ],
+   [
+    "Google Analytics",
+    "गूगल एनालिटिक्स"
+   ],
+   [
+    "Google Business Profile",
+    "गूगल बिज़नेस प्रोफ़ाइल"
+   ],
+   [
+    "WhatsApp marketing",
+    "व्हाट्सऐप मार्केटिंग"
+   ]
+  ],
+  "seo_basics": [
+   [
+    "Keyword research",
+    "कीवर्ड रिसर्च"
+   ],
+   [
+    "On-page SEO",
+    "ऑन-पेज SEO"
+   ],
+   [
+    "Backlinks",
+    "बैकलिंक"
+   ],
+   [
+    "Local SEO",
+    "लोकल SEO"
+   ]
+  ],
+  "paid_ads": [
+   [
+    "Google Ads",
+    "गूगल ऐड्स"
+   ],
+   [
+    "Facebook ads",
+    "फ़ेसबुक ऐड्स"
+   ],
+   [
+    "Ad budget",
+    "ऐड का बजट"
+   ],
+   [
+    "Audience targeting",
+    "ऑडियंस टार्गेटिंग"
+   ]
+  ],
+  "content_writing": [
+   [
+    "Blog writing",
+    "ब्लॉग लिखना"
+   ],
+   [
+    "Copywriting",
+    "कॉपीराइटिंग"
+   ],
+   [
+    "Product descriptions",
+    "प्रोडक्ट का विवरण"
+   ],
+   [
+    "Hindi content writing",
+    "हिंदी कंटेंट लेखन"
+   ]
+  ],
+  "canva_design": [
+   [
+    "Instagram post",
+    "इंस्टाग्राम पोस्ट"
+   ],
+   [
+    "Poster design",
+    "पोस्टर डिज़ाइन"
+   ],
+   [
+    "Canva video",
+    "Canva वीडियो"
+   ],
+   [
+    "Visiting card",
+    "विज़िटिंग कार्ड"
+   ]
+  ],
+  "graphic_design": [
+   [
+    "Photoshop",
+    "Photoshop"
+   ],
+   [
+    "CorelDRAW",
+    "CorelDRAW"
+   ],
+   [
+    "Illustrator",
+    "Illustrator"
+   ],
+   [
+    "Logo design",
+    "लोगो डिज़ाइन"
+   ],
+   [
+    "Colour theory",
+    "रंगों का मेल"
+   ]
+  ],
+  "dtp_publishing": [
+   [
+    "Flex banner design",
+    "फ़्लेक्स बैनर डिज़ाइन"
+   ],
+   [
+    "Visiting card",
+    "विज़िटिंग कार्ड"
+   ],
+   [
+    "PageMaker",
+    "PageMaker"
+   ],
+   [
+    "Wedding card design",
+    "शादी कार्ड डिज़ाइन"
+   ]
+  ],
+  "video_editing": [
+   [
+    "Premiere Pro",
+    "Premiere Pro"
+   ],
+   [
+    "CapCut",
+    "CapCut"
+   ],
+   [
+    "Editing reels",
+    "रील्स एडिटिंग"
+   ],
+   [
+    "Colour grading",
+    "कलर ग्रेडिंग"
+   ],
+   [
+    "DaVinci Resolve",
+    "DaVinci Resolve"
+   ]
+  ],
+  "motion_graphics": [
+   [
+    "After Effects",
+    "After Effects"
+   ],
+   [
+    "Text animation",
+    "टेक्स्ट एनिमेशन"
+   ],
+   [
+    "Logo animation",
+    "लोगो एनिमेशन"
+   ],
+   [
+    "Keyframes",
+    "कीफ़्रेम"
+   ]
+  ],
+  "ecommerce_catalog": [
+   [
+    "Amazon seller listing",
+    "अमेज़न सेलर लिस्टिंग"
+   ],
+   [
+    "Flipkart seller panel",
+    "फ़्लिपकार्ट सेलर पैनल"
+   ],
+   [
+    "Meesho seller",
+    "मीशो सेलर"
+   ],
+   [
+    "Product photos",
+    "प्रोडक्ट फ़ोटो"
+   ]
+  ],
+  "autocad": [
+   [
+    "2D drawing",
+    "2D ड्रॉइंग"
+   ],
+   [
+    "House plan",
+    "घर का नक़्शा"
+   ],
+   [
+    "Dimensions",
+    "डाइमेंशन"
+   ],
+   [
+    "3D modelling",
+    "3D मॉडलिंग"
+   ],
+   [
+    "Layers",
+    "लेयर"
+   ]
+  ],
+  "sales_talk": [
+   [
+    "Closing a sale",
+    "सेल पक्की करना"
+   ],
+   [
+    "Handling objections",
+    "आपत्तियों का जवाब"
+   ],
+   [
+    "Product pitch",
+    "प्रोडक्ट के बारे में बताना"
+   ],
+   [
+    "Upselling",
+    "ज़्यादा बेचना (अपसेल)"
+   ]
+  ],
+  "lead_generation": [
+   [
+    "Cold calling",
+    "कोल्ड कॉलिंग"
+   ],
+   [
+    "Leads from LinkedIn",
+    "लिंक्डइन से लीड"
+   ],
+   [
+    "Follow-up messages",
+    "फ़ॉलो-अप संदेश"
+   ],
+   [
+    "Lead list in Excel",
+    "एक्सेल में लीड लिस्ट"
+   ]
+  ],
+  "entrepreneurship_basics": [
+   [
+    "Business plan",
+    "बिज़नेस प्लान"
+   ],
+   [
+    "Pricing",
+    "दाम तय करना"
+   ],
+   [
+    "Udyam registration",
+    "उद्यम रजिस्ट्रेशन"
+   ],
+   [
+    "Mudra loan",
+    "मुद्रा लोन"
+   ],
+   [
+    "Marketing your shop",
+    "दुकान की मार्केटिंग"
+   ]
+  ],
+  "telecalling": [
+   [
+    "Call script",
+    "कॉल स्क्रिप्ट"
+   ],
+   [
+    "Outbound calling",
+    "आउटबाउंड कॉल"
+   ],
+   [
+    "Handling rejection",
+    "मना सुनना"
+   ],
+   [
+    "Voice and tone",
+    "आवाज़ और लहजा"
+   ]
+  ],
+  "retail_store_ops": [
+   [
+    "Visual merchandising",
+    "विज़ुअल मर्चेंडाइज़िंग"
+   ],
+   [
+    "Stock display",
+    "सामान सजाना"
+   ],
+   [
+    "Customer service in store",
+    "दुकान में ग्राहक सेवा"
+   ],
+   [
+    "Opening and closing the store",
+    "दुकान खोलना और बंद करना"
+   ]
+  ],
+  "pos_billing": [
+   [
+    "Billing software",
+    "बिलिंग सॉफ़्टवेयर"
+   ],
+   [
+    "Barcode scanner",
+    "बारकोड स्कैनर"
+   ],
+   [
+    "Returns and exchange",
+    "वापसी और बदलाव"
+   ],
+   [
+    "Card and UPI at the counter",
+    "काउंटर पर कार्ड और UPI"
+   ]
+  ],
+  "cash_handling": [
+   [
+    "Counting notes",
+    "नोट गिनना"
+   ],
+   [
+    "Spotting fake notes",
+    "नक़ली नोट पहचानना"
+   ],
+   [
+    "Cash closing",
+    "कैश मिलान"
+   ],
+   [
+    "Giving change",
+    "छुट्टे देना"
+   ]
+  ],
+  "inventory_management": [
+   [
+    "Stock register",
+    "स्टॉक रजिस्टर"
+   ],
+   [
+    "FIFO",
+    "FIFO"
+   ],
+   [
+    "Stock in Excel",
+    "एक्सेल में स्टॉक"
+   ],
+   [
+    "Reorder level",
+    "रीऑर्डर लेवल"
+   ]
+  ],
+  "accounting_basics": [
+   [
+    "Journal entries",
+    "जर्नल एंट्री"
+   ],
+   [
+    "Debit and credit",
+    "डेबिट और क्रेडिट"
+   ],
+   [
+    "Trial balance",
+    "ट्रायल बैलेंस"
+   ],
+   [
+    "Profit and loss account",
+    "लाभ-हानि खाता"
+   ]
+  ],
+  "banking_operations": [
+   [
+    "KYC documents",
+    "KYC दस्तावेज़"
+   ],
+   [
+    "Account opening",
+    "खाता खोलना"
+   ],
+   [
+    "NEFT and RTGS",
+    "NEFT और RTGS"
+   ],
+   [
+    "Cheque clearing",
+    "चेक क्लियरिंग"
+   ]
+  ],
+  "insurance_basics": [
+   [
+    "Life insurance",
+    "जीवन बीमा"
+   ],
+   [
+    "Health insurance",
+    "स्वास्थ्य बीमा"
+   ],
+   [
+    "Insurance claim process",
+    "बीमा क्लेम कैसे करें"
+   ],
+   [
+    "IRDAI agent exam",
+    "IRDAI एजेंट परीक्षा"
+   ]
+  ],
+  "mutual_fund_basics": [
+   [
+    "SIP",
+    "SIP"
+   ],
+   [
+    "NAV",
+    "NAV"
+   ],
+   [
+    "NISM exam",
+    "NISM परीक्षा"
+   ],
+   [
+    "Equity and debt funds",
+    "इक्विटी और डेट फ़ंड"
+   ]
+  ],
+  "loan_products": [
+   [
+    "EMI calculation",
+    "EMI का हिसाब"
+   ],
+   [
+    "Home loan",
+    "होम लोन"
+   ],
+   [
+    "Microfinance",
+    "माइक्रोफ़ाइनेंस"
+   ],
+   [
+    "CIBIL score",
+    "सिबिल स्कोर"
+   ]
+  ],
+  "warehouse_ops": [
+   [
+    "Picking and packing",
+    "पिकिंग और पैकिंग"
+   ],
+   [
+    "Barcode scanning",
+    "बारकोड स्कैन"
+   ],
+   [
+    "Dispatch",
+    "डिस्पैच"
+   ],
+   [
+    "WMS software",
+    "WMS सॉफ़्टवेयर"
+   ]
+  ],
+  "forklift_safety": [
+   [
+    "Forklift driving",
+    "फ़ोर्कलिफ़्ट चलाना"
+   ],
+   [
+    "Pallet truck",
+    "पैलेट ट्रक"
+   ],
+   [
+    "Load safety",
+    "लोड की सुरक्षा"
+   ],
+   [
+    "Daily checks",
+    "रोज़ की जाँच"
+   ]
+  ],
+  "delivery_ops": [
+   [
+    "Using the delivery app",
+    "डिलीवरी ऐप चलाना"
+   ],
+   [
+    "Cash on delivery",
+    "कैश ऑन डिलीवरी"
+   ],
+   [
+    "Route planning",
+    "रास्ता तय करना"
+   ],
+   [
+    "Proof of delivery",
+    "डिलीवरी का सबूत"
+   ]
+  ],
+  "supply_chain_basics": [
+   [
+    "Purchase order",
+    "पर्चेज़ ऑर्डर"
+   ],
+   [
+    "Vendor management",
+    "वेंडर मैनेजमेंट"
+   ],
+   [
+    "Logistics",
+    "लॉजिस्टिक्स"
+   ],
+   [
+    "SAP MM",
+    "SAP MM"
+   ]
+  ],
+  "first_aid": [
+   [
+    "CPR",
+    "CPR"
+   ],
+   [
+    "Stopping bleeding",
+    "ख़ून रोकना"
+   ],
+   [
+    "First aid for burns",
+    "जलने पर प्राथमिक उपचार"
+   ],
+   [
+    "Choking",
+    "गले में कुछ अटकना"
+   ],
+   [
+    "First aid for snake bite",
+    "साँप काटने पर उपचार"
+   ]
+  ],
+  "patient_care": [
+   [
+    "Checking BP and pulse",
+    "BP और नब्ज़ देखना"
+   ],
+   [
+    "Bed bath",
+    "बिस्तर पर नहलाना"
+   ],
+   [
+    "Moving a patient",
+    "मरीज़ को उठाना-हिलाना"
+   ],
+   [
+    "Feeding a patient",
+    "मरीज़ को खाना खिलाना"
+   ]
+  ],
+  "infection_control": [
+   [
+    "Hand hygiene",
+    "हाथों की सफ़ाई"
+   ],
+   [
+    "Using PPE",
+    "PPE पहनना"
+   ],
+   [
+    "Biomedical waste colours",
+    "बायोमेडिकल कचरे के रंग"
+   ],
+   [
+    "Sterilisation",
+    "स्टरलाइज़ेशन"
+   ]
+  ],
+  "elderly_care": [
+   [
+    "Preventing bedsores",
+    "बेडसोर से बचाव"
+   ],
+   [
+    "Medicine reminders",
+    "दवा याद दिलाना"
+   ],
+   [
+    "Preventing falls",
+    "गिरने से बचाव"
+   ],
+   [
+    "Dementia care",
+    "डिमेंशिया की देखभाल"
+   ]
+  ],
+  "phlebotomy": [
+   [
+    "Venipuncture",
+    "नस से ख़ून निकालना"
+   ],
+   [
+    "Blood tube colours",
+    "ख़ून की ट्यूब के रंग"
+   ],
+   [
+    "Sample labelling",
+    "सैंपल पर लेबल"
+   ],
+   [
+    "Needle safety",
+    "सुई से सुरक्षा"
+   ]
+  ],
+  "lab_basics": [
+   [
+    "Using a microscope",
+    "माइक्रोस्कोप चलाना"
+   ],
+   [
+    "Centrifuge",
+    "सेंट्रीफ़्यूज"
+   ],
+   [
+    "Common blood tests",
+    "ख़ून की आम जाँचें"
+   ],
+   [
+    "Sample storage",
+    "सैंपल रखना"
+   ]
+  ],
+  "pharmacy_dispensing": [
+   [
+    "Medicine names",
+    "दवाओं के नाम"
+   ],
+   [
+    "Reading prescriptions",
+    "पर्ची पढ़ना"
+   ],
+   [
+    "Storing medicines",
+    "दवाएँ रखना"
+   ],
+   [
+    "Checking expiry",
+    "एक्सपायरी जाँचना"
+   ]
+  ],
+  "medical_terminology": [
+   [
+    "Body systems",
+    "शरीर के तंत्र"
+   ],
+   [
+    "Medical abbreviations",
+    "मेडिकल शॉर्ट फ़ॉर्म"
+   ],
+   [
+    "Prefixes and suffixes",
+    "उपसर्ग और प्रत्यय"
+   ],
+   [
+    "Human anatomy",
+    "मानव शरीर रचना"
+   ]
+  ],
+  "medical_coding": [
+   [
+    "ICD-10",
+    "ICD-10"
+   ],
+   [
+    "CPT codes",
+    "CPT कोड"
+   ],
+   [
+    "Medical billing",
+    "मेडिकल बिलिंग"
+   ],
+   [
+    "CPC exam",
+    "CPC परीक्षा"
+   ]
+  ],
+  "nutrition_basics": [
+   [
+    "Balanced diet",
+    "संतुलित आहार"
+   ],
+   [
+    "Protein foods",
+    "प्रोटीन वाला खाना"
+   ],
+   [
+    "Vitamins and minerals",
+    "विटामिन और खनिज"
+   ],
+   [
+    "Food for diabetes",
+    "डायबिटीज़ में खाना"
+   ]
+  ],
+  "health_hygiene": [
+   [
+    "Hand washing",
+    "हाथ धोना"
+   ],
+   [
+    "Safe drinking water",
+    "साफ़ पीने का पानी"
+   ],
+   [
+    "Preventing dengue and malaria",
+    "डेंगू और मलेरिया से बचाव"
+   ],
+   [
+    "Menstrual hygiene",
+    "माहवारी स्वच्छता"
+   ]
+  ],
+  "teaching_kids": [
+   [
+    "Teaching with games",
+    "खेल से पढ़ाना"
+   ],
+   [
+    "Phonics",
+    "फ़ोनिक्स"
+   ],
+   [
+    "Storytelling",
+    "कहानी सुनाना"
+   ],
+   [
+    "Handling naughty kids",
+    "शरारती बच्चों को सँभालना"
+   ]
+  ],
+  "child_development": [
+   [
+    "Stages of child growth",
+    "बच्चे के विकास के चरण"
+   ],
+   [
+    "Piaget theory",
+    "पियाजे का सिद्धांत"
+   ],
+   [
+    "Learning disabilities",
+    "सीखने में कठिनाई"
+   ],
+   [
+    "CTET child development",
+    "CTET बाल विकास"
+   ]
+  ],
+  "ecce_methods": [
+   [
+    "Play-way method",
+    "खेल-खेल में पढ़ाई"
+   ],
+   [
+    "Montessori",
+    "मोंटेसरी"
+   ],
+   [
+    "Rhymes and songs",
+    "कविताएँ और गीत"
+   ],
+   [
+    "Art and craft for kids",
+    "बच्चों के लिए कला-शिल्प"
+   ]
+  ],
+  "lesson_planning": [
+   [
+    "Lesson plan format",
+    "पाठ योजना का प्रारूप"
+   ],
+   [
+    "Classroom management",
+    "कक्षा प्रबंधन"
+   ],
+   [
+    "Teaching aids",
+    "शिक्षण सामग्री"
+   ],
+   [
+    "Assessment",
+    "मूल्यांकन"
+   ]
+  ],
+  "subject_tutoring": [
+   [
+    "Teaching maths",
+    "गणित पढ़ाना"
+   ],
+   [
+    "Teaching English",
+    "अंग्रेज़ी पढ़ाना"
+   ],
+   [
+    "Starting home tuition",
+    "होम ट्यूशन शुरू करना"
+   ],
+   [
+    "Explaining doubts",
+    "शंकाएँ समझाना"
+   ]
+  ],
+  "digital_teaching": [
+   [
+    "Google Classroom",
+    "गूगल क्लासरूम"
+   ],
+   [
+    "Zoom classes",
+    "ज़ूम क्लास"
+   ],
+   [
+    "Smart board",
+    "स्मार्ट बोर्ड"
+   ],
+   [
+    "Recording video lessons",
+    "वीडियो लेसन रिकॉर्ड करना"
+   ]
+  ],
+  "hotel_front_office": [
+   [
+    "Check-in and check-out",
+    "चेक-इन और चेक-आउट"
+   ],
+   [
+    "Room reservation",
+    "कमरे की बुकिंग"
+   ],
+   [
+    "Hotel software (PMS)",
+    "होटल सॉफ़्टवेयर (PMS)"
+   ],
+   [
+    "Guest complaints",
+    "मेहमानों की शिकायत"
+   ]
+  ],
+  "food_beverage_service": [
+   [
+    "Table setting",
+    "टेबल सजाना"
+   ],
+   [
+    "Taking orders",
+    "ऑर्डर लेना"
+   ],
+   [
+    "Napkin folding",
+    "नैपकिन फ़ोल्डिंग"
+   ],
+   [
+    "Serving drinks",
+    "ड्रिंक्स परोसना"
+   ]
+  ],
+  "food_production": [
+   [
+    "Knife skills",
+    "चाकू से काटने का तरीक़ा"
+   ],
+   [
+    "Indian curries",
+    "भारतीय करी"
+   ],
+   [
+    "Baking",
+    "बेकिंग"
+   ],
+   [
+    "Chinese cooking",
+    "चाइनीज़ खाना"
+   ],
+   [
+    "Kitchen hygiene",
+    "रसोई की सफ़ाई"
+   ]
+  ],
+  "food_safety": [
+   [
+    "FSSAI licence",
+    "FSSAI लाइसेंस"
+   ],
+   [
+    "Food storage temperature",
+    "खाना रखने का तापमान"
+   ],
+   [
+    "Hygiene in the kitchen",
+    "रसोई में सफ़ाई"
+   ],
+   [
+    "Cross contamination",
+    "क्रॉस कंटैमिनेशन"
+   ]
+  ],
+  "housekeeping": [
+   [
+    "Room cleaning",
+    "कमरे की सफ़ाई"
+   ],
+   [
+    "Bed making",
+    "बिस्तर लगाना"
+   ],
+   [
+    "Cleaning chemicals",
+    "सफ़ाई के केमिकल"
+   ],
+   [
+    "Laundry",
+    "लॉन्ड्री"
+   ]
+  ],
+  "tourism_guiding": [
+   [
+    "Ticket booking",
+    "टिकट बुकिंग"
+   ],
+   [
+    "Tour packages",
+    "टूर पैकेज"
+   ],
+   [
+    "Guiding tourists",
+    "पर्यटकों को घुमाना"
+   ],
+   [
+    "Travel agency work",
+    "ट्रैवल एजेंसी का काम"
+   ]
+  ],
+  "electrical_wiring": [
+   [
+    "House wiring",
+    "घर की वायरिंग"
+   ],
+   [
+    "Switch board",
+    "स्विच बोर्ड"
+   ],
+   [
+    "MCB and DB",
+    "MCB और DB"
+   ],
+   [
+    "Staircase wiring",
+    "सीढ़ी की वायरिंग"
+   ],
+   [
+    "Inverter wiring",
+    "इन्वर्टर वायरिंग"
+   ]
+  ],
+  "electrical_safety": [
+   [
+    "Earthing",
+    "अर्थिंग"
+   ],
+   [
+    "First aid for electric shock",
+    "करंट लगने पर उपचार"
+   ],
+   [
+    "ELCB and RCCB",
+    "ELCB और RCCB"
+   ],
+   [
+    "Lockout tagout",
+    "लॉकआउट-टैगआउट"
+   ]
+  ],
+  "motor_industrial_electrical": [
+   [
+    "Star delta starter",
+    "स्टार डेल्टा स्टार्टर"
+   ],
+   [
+    "DOL starter",
+    "DOL स्टार्टर"
+   ],
+   [
+    "Motor rewinding",
+    "मोटर वाइंडिंग"
+   ],
+   [
+    "Control panel wiring",
+    "कंट्रोल पैनल वायरिंग"
+   ]
+  ],
+  "plc_basics": [
+   [
+    "Ladder logic",
+    "लैडर लॉजिक"
+   ],
+   [
+    "Siemens PLC",
+    "सीमेंस PLC"
+   ],
+   [
+    "SCADA",
+    "SCADA"
+   ],
+   [
+    "Sensors",
+    "सेंसर"
+   ]
+  ],
+  "solar_installation": [
+   [
+    "Installing solar panels",
+    "सोलर पैनल लगाना"
+   ],
+   [
+    "Solar inverter",
+    "सोलर इन्वर्टर"
+   ],
+   [
+    "On-grid and off-grid",
+    "ऑन-ग्रिड और ऑफ़-ग्रिड"
+   ],
+   [
+    "Rooftop solar subsidy",
+    "रूफ़टॉप सोलर सब्सिडी"
+   ]
+  ],
+  "electronics_basics": [
+   [
+    "Using a multimeter",
+    "मल्टीमीटर चलाना"
+   ],
+   [
+    "Resistor colour code",
+    "रेज़िस्टर कलर कोड"
+   ],
+   [
+    "Capacitor and diode",
+    "कैपेसिटर और डायोड"
+   ],
+   [
+    "Transistor",
+    "ट्रांज़िस्टर"
+   ]
+  ],
+  "electronics_repair": [
+   [
+    "Soldering",
+    "सोल्डरिंग"
+   ],
+   [
+    "SMPS repair",
+    "SMPS रिपेयर"
+   ],
+   [
+    "LED TV repair",
+    "LED TV रिपेयर"
+   ],
+   [
+    "Finding faults",
+    "ख़राबी ढूँढना"
+   ]
+  ],
+  "ac_refrigeration": [
+   [
+    "Gas charging",
+    "गैस चार्जिंग"
+   ],
+   [
+    "Split AC installation",
+    "स्प्लिट AC लगाना"
+   ],
+   [
+    "Fridge repair",
+    "फ़्रिज रिपेयर"
+   ],
+   [
+    "Inverter AC",
+    "इन्वर्टर AC"
+   ],
+   [
+    "Compressor",
+    "कंप्रेसर"
+   ]
+  ],
+  "home_appliance_repair": [
+   [
+    "Washing machine repair",
+    "वॉशिंग मशीन रिपेयर"
+   ],
+   [
+    "RO purifier service",
+    "RO प्यूरिफ़ायर सर्विस"
+   ],
+   [
+    "Mixer grinder repair",
+    "मिक्सर ग्राइंडर रिपेयर"
+   ],
+   [
+    "Ceiling fan repair",
+    "पंखा रिपेयर"
+   ],
+   [
+    "Geyser repair",
+    "गीज़र रिपेयर"
+   ]
+  ],
+  "cctv_installation": [
+   [
+    "DVR setup",
+    "DVR सेटअप"
+   ],
+   [
+    "IP camera",
+    "IP कैमरा"
+   ],
+   [
+    "Viewing CCTV on mobile",
+    "मोबाइल पर CCTV देखना"
+   ],
+   [
+    "CCTV cabling",
+    "CCTV केबलिंग"
+   ]
+  ],
+  "workplace_safety": [
+   [
+    "PPE",
+    "PPE"
+   ],
+   [
+    "Safety signs",
+    "सुरक्षा चिह्न"
+   ],
+   [
+    "Working at height",
+    "ऊँचाई पर काम"
+   ],
+   [
+    "Reporting accidents",
+    "दुर्घटना की रिपोर्ट"
+   ]
+  ],
+  "fire_safety": [
+   [
+    "Using a fire extinguisher",
+    "अग्निशामक यंत्र चलाना"
+   ],
+   [
+    "Types of fire",
+    "आग के प्रकार"
+   ],
+   [
+    "Evacuation drill",
+    "निकासी अभ्यास"
+   ],
+   [
+    "Fire alarm system",
+    "फ़ायर अलार्म सिस्टम"
+   ]
+  ],
+  "engineering_drawing": [
+   [
+    "Orthographic projection",
+    "ऑर्थोग्राफ़िक प्रोजेक्शन"
+   ],
+   [
+    "Isometric view",
+    "आइसोमेट्रिक व्यू"
+   ],
+   [
+    "Drawing symbols",
+    "ड्रॉइंग के चिह्न"
+   ],
+   [
+    "GD&T",
+    "GD&T"
+   ]
+  ],
+  "measuring_instruments": [
+   [
+    "Vernier caliper",
+    "वर्नियर कैलिपर"
+   ],
+   [
+    "Micrometer",
+    "माइक्रोमीटर"
+   ],
+   [
+    "Dial gauge",
+    "डायल गेज"
+   ],
+   [
+    "Least count",
+    "अल्पतमांक (लीस्ट काउंट)"
+   ]
+  ],
+  "fitting_benchwork": [
+   [
+    "Filing",
+    "फ़ाइलिंग (रेती)"
+   ],
+   [
+    "Drilling",
+    "ड्रिलिंग"
+   ],
+   [
+    "Tapping and threading",
+    "टैपिंग और थ्रेडिंग"
+   ],
+   [
+    "Marking",
+    "मार्किंग"
+   ]
+  ],
+  "machining": [
+   [
+    "Lathe machine",
+    "लेथ मशीन"
+   ],
+   [
+    "Milling machine",
+    "मिलिंग मशीन"
+   ],
+   [
+    "Grinding",
+    "ग्राइंडिंग"
+   ],
+   [
+    "Cutting tools",
+    "कटिंग टूल"
+   ]
+  ],
+  "cnc_operation": [
+   [
+    "CNC setting",
+    "CNC सेटिंग"
+   ],
+   [
+    "Tool offset",
+    "टूल ऑफ़सेट"
+   ],
+   [
+    "VMC operation",
+    "VMC चलाना"
+   ],
+   [
+    "Work offset",
+    "वर्क ऑफ़सेट"
+   ]
+  ],
+  "cnc_programming": [
+   [
+    "G-code",
+    "G-कोड"
+   ],
+   [
+    "M-code",
+    "M-कोड"
+   ],
+   [
+    "Turning program",
+    "टर्निंग प्रोग्राम"
+   ],
+   [
+    "Fanuc",
+    "Fanuc"
+   ]
+  ],
+  "welding": [
+   [
+    "Arc welding",
+    "आर्क वेल्डिंग"
+   ],
+   [
+    "MIG welding",
+    "MIG वेल्डिंग"
+   ],
+   [
+    "TIG welding",
+    "TIG वेल्डिंग"
+   ],
+   [
+    "Gas cutting",
+    "गैस कटिंग"
+   ],
+   [
+    "Welding safety",
+    "वेल्डिंग में सुरक्षा"
+   ]
+  ],
+  "quality_inspection": [
+   [
+    "7 QC tools",
+    "7 QC टूल"
+   ],
+   [
+    "Inspection report",
+    "निरीक्षण रिपोर्ट"
+   ],
+   [
+    "Gauges",
+    "गेज"
+   ],
+   [
+    "ISO 9001",
+    "ISO 9001"
+   ]
+  ],
+  "lean_5s": [
+   [
+    "5S steps",
+    "5S के चरण"
+   ],
+   [
+    "Kaizen",
+    "काइज़ेन"
+   ],
+   [
+    "Poka-yoke",
+    "पोका-योके"
+   ],
+   [
+    "Reducing waste",
+    "बर्बादी कम करना"
+   ]
+  ],
+  "machine_operation": [
+   [
+    "Power press",
+    "पावर प्रेस"
+   ],
+   [
+    "Injection moulding",
+    "इंजेक्शन मोल्डिंग"
+   ],
+   [
+    "Assembly line work",
+    "असेंबली लाइन का काम"
+   ],
+   [
+    "Machine safety",
+    "मशीन पर सुरक्षा"
+   ]
+  ],
+  "two_wheeler_service": [
+   [
+    "Bike general service",
+    "बाइक की जनरल सर्विस"
+   ],
+   [
+    "Carburettor cleaning",
+    "कार्बोरेटर सफ़ाई"
+   ],
+   [
+    "Clutch plate",
+    "क्लच प्लेट"
+   ],
+   [
+    "Brake repair",
+    "ब्रेक रिपेयर"
+   ],
+   [
+    "Scooter service",
+    "स्कूटी सर्विस"
+   ]
+  ],
+  "four_wheeler_service": [
+   [
+    "Car general service",
+    "कार की जनरल सर्विस"
+   ],
+   [
+    "Engine oil change",
+    "इंजन ऑयल बदलना"
+   ],
+   [
+    "Brake pads",
+    "ब्रेक पैड"
+   ],
+   [
+    "Car scanner (OBD)",
+    "कार स्कैनर (OBD)"
+   ]
+  ],
+  "auto_electrical": [
+   [
+    "Battery and alternator",
+    "बैटरी और अल्टरनेटर"
+   ],
+   [
+    "Self starter",
+    "सेल्फ़ स्टार्टर"
+   ],
+   [
+    "Car wiring",
+    "कार की वायरिंग"
+   ],
+   [
+    "Headlight wiring",
+    "हेडलाइट वायरिंग"
+   ]
+  ],
+  "ev_basics": [
+   [
+    "EV battery",
+    "EV बैटरी"
+   ],
+   [
+    "BMS",
+    "BMS"
+   ],
+   [
+    "E-rickshaw repair",
+    "ई-रिक्शा रिपेयर"
+   ],
+   [
+    "EV charging",
+    "EV चार्जिंग"
+   ],
+   [
+    "Hub motor",
+    "हब मोटर"
+   ]
+  ],
+  "plumbing": [
+   [
+    "Pipe fitting",
+    "पाइप फ़िटिंग"
+   ],
+   [
+    "Bathroom fitting",
+    "बाथरूम फ़िटिंग"
+   ],
+   [
+    "Fixing leaks",
+    "लीकेज ठीक करना"
+   ],
+   [
+    "CPVC and PVC pipes",
+    "CPVC और PVC पाइप"
+   ]
+  ],
+  "construction_basics": [
+   [
+    "Brick masonry",
+    "ईंट की चिनाई"
+   ],
+   [
+    "Bar bending",
+    "सरिया बाँधना (बार बेंडिंग)"
+   ],
+   [
+    "Shuttering",
+    "शटरिंग"
+   ],
+   [
+    "Plastering",
+    "प्लास्टर"
+   ],
+   [
+    "Tile fixing",
+    "टाइल लगाना"
+   ]
+  ],
+  "site_supervision": [
+   [
+    "Reading site drawings",
+    "साइट ड्रॉइंग पढ़ना"
+   ],
+   [
+    "Concrete mix",
+    "कंक्रीट का मिश्रण"
+   ],
+   [
+    "Daily progress report",
+    "रोज़ की प्रगति रिपोर्ट"
+   ],
+   [
+    "Managing labour",
+    "मज़दूरों का प्रबंधन"
+   ]
+  ],
+  "quantity_estimation": [
+   [
+    "BOQ",
+    "BOQ"
+   ],
+   [
+    "Brickwork estimate",
+    "ईंट के काम का अनुमान"
+   ],
+   [
+    "Steel estimate (BBS)",
+    "सरिया का अनुमान (BBS)"
+   ],
+   [
+    "Rate analysis",
+    "रेट एनालिसिस"
+   ]
+  ],
+  "mobile_repair": [
+   [
+    "Charging problem",
+    "चार्जिंग की ख़राबी"
+   ],
+   [
+    "Changing the display",
+    "डिस्प्ले बदलना"
+   ],
+   [
+    "Mobile soldering",
+    "मोबाइल सोल्डरिंग"
+   ],
+   [
+    "Mobile circuit diagram",
+    "मोबाइल सर्किट डायग्राम"
+   ]
+  ],
+  "mobile_software": [
+   [
+    "Flashing firmware",
+    "फ़र्मवेयर फ़्लैश करना"
+   ],
+   [
+    "Software update",
+    "सॉफ़्टवेयर अपडेट"
+   ],
+   [
+    "Data backup and transfer",
+    "डेटा बैकअप और ट्रांसफ़र"
+   ],
+   [
+    "Virus and app problems",
+    "वायरस और ऐप की समस्याएँ"
+   ]
+  ],
+  "fibre_splicing": [
+   [
+    "Splicing machine",
+    "स्प्लाइसिंग मशीन"
+   ],
+   [
+    "OTDR",
+    "OTDR"
+   ],
+   [
+    "FTTH connection",
+    "FTTH कनेक्शन"
+   ],
+   [
+    "Fibre cable types",
+    "फ़ाइबर केबल के प्रकार"
+   ]
+  ],
+  "telecom_field": [
+   [
+    "Tower climbing safety",
+    "टावर पर चढ़ने की सुरक्षा"
+   ],
+   [
+    "BTS",
+    "BTS"
+   ],
+   [
+    "Antenna alignment",
+    "एंटीना अलाइनमेंट"
+   ],
+   [
+    "Power backup at site",
+    "साइट पर पावर बैकअप"
+   ]
+  ],
+  "broadband_installation": [
+   [
+    "Wi-Fi router setup",
+    "वाई-फ़ाई राउटर सेटअप"
+   ],
+   [
+    "ONT setup",
+    "ONT सेटअप"
+   ],
+   [
+    "Fixing slow internet",
+    "धीमा इंटरनेट ठीक करना"
+   ],
+   [
+    "LAN cable",
+    "LAN केबल"
+   ]
+  ],
+  "beauty_basics": [
+   [
+    "Facial steps",
+    "फ़ेशियल के चरण"
+   ],
+   [
+    "Threading",
+    "थ्रेडिंग"
+   ],
+   [
+    "Waxing",
+    "वैक्सिंग"
+   ],
+   [
+    "Pedicure and manicure",
+    "पेडिक्योर और मैनिक्योर"
+   ],
+   [
+    "Bleach",
+    "ब्लीच"
+   ]
+  ],
+  "makeup": [
+   [
+    "Bridal makeup",
+    "दुल्हन का मेकअप"
+   ],
+   [
+    "Party makeup",
+    "पार्टी मेकअप"
+   ],
+   [
+    "Eye makeup",
+    "आँखों का मेकअप"
+   ],
+   [
+    "Base and foundation",
+    "बेस और फ़ाउंडेशन"
+   ]
+  ],
+  "hair_styling": [
+   [
+    "Women's haircut",
+    "महिलाओं का हेयरकट"
+   ],
+   [
+    "Men's haircut",
+    "पुरुषों का हेयरकट"
+   ],
+   [
+    "Hair colour",
+    "बालों का रंग"
+   ],
+   [
+    "Hair spa",
+    "हेयर स्पा"
+   ],
+   [
+    "Bridal hairstyle",
+    "दुल्हन का हेयरस्टाइल"
+   ]
+  ],
+  "mehndi": [
+   [
+    "Arabic mehndi",
+    "अरबी मेहंदी"
+   ],
+   [
+    "Bridal mehndi",
+    "दुल्हन की मेहंदी"
+   ],
+   [
+    "Making mehndi cones",
+    "मेहंदी कोन बनाना"
+   ],
+   [
+    "Easy mehndi for beginners",
+    "शुरुआत के लिए आसान मेहंदी"
+   ]
+  ],
+  "tailoring": [
+   [
+    "Blouse cutting",
+    "ब्लाउज़ कटिंग"
+   ],
+   [
+    "Kurti stitching",
+    "कुर्ती सिलाई"
+   ],
+   [
+    "Taking measurements",
+    "नाप लेना"
+   ],
+   [
+    "Salwar suit",
+    "सलवार सूट"
+   ],
+   [
+    "Alterations",
+    "कपड़े छोटे-बड़े करना"
+   ]
+  ],
+  "sewing_machine_operation": [
+   [
+    "Threading an industrial machine",
+    "इंडस्ट्रियल मशीन में धागा डालना"
+   ],
+   [
+    "Overlock machine",
+    "ओवरलॉक मशीन"
+   ],
+   [
+    "Straight stitching",
+    "सीधी सिलाई"
+   ],
+   [
+    "Machine maintenance",
+    "मशीन की देखभाल"
+   ]
+  ],
+  "pattern_making": [
+   [
+    "Basic block pattern",
+    "बेसिक ब्लॉक पैटर्न"
+   ],
+   [
+    "Pattern grading",
+    "पैटर्न ग्रेडिंग"
+   ],
+   [
+    "Fashion sketching",
+    "फ़ैशन स्केचिंग"
+   ],
+   [
+    "Draping",
+    "ड्रेपिंग"
+   ]
+  ],
+  "embroidery": [
+   [
+    "Aari work",
+    "आरी वर्क"
+   ],
+   [
+    "Zari work",
+    "ज़री वर्क"
+   ],
+   [
+    "Hand embroidery stitches",
+    "हाथ की कढ़ाई के टाँके"
+   ],
+   [
+    "Machine embroidery",
+    "मशीन कढ़ाई"
+   ]
+  ],
+  "garment_quality": [
+   [
+    "Measurement check",
+    "नाप की जाँच"
+   ],
+   [
+    "Stitching defects",
+    "सिलाई की ख़राबियाँ"
+   ],
+   [
+    "AQL",
+    "AQL"
+   ],
+   [
+    "Ironing and packing",
+    "प्रेस और पैकिंग"
+   ]
+  ],
+  "dairy_management": [
+   [
+    "Cattle feed",
+    "गाय-भैंस का चारा"
+   ],
+   [
+    "Increasing milk yield",
+    "दूध बढ़ाना"
+   ],
+   [
+    "Animal diseases",
+    "पशु रोग"
+   ],
+   [
+    "Artificial insemination",
+    "कृत्रिम गर्भाधान"
+   ]
+  ],
+  "poultry": [
+   [
+    "Broiler farming",
+    "ब्रॉयलर पालन"
+   ],
+   [
+    "Layer farming",
+    "लेयर (अंडा) पालन"
+   ],
+   [
+    "Poultry vaccination",
+    "मुर्ग़ियों का टीकाकरण"
+   ],
+   [
+    "Poultry shed",
+    "पोल्ट्री शेड"
+   ]
+  ],
+  "agri_inputs": [
+   [
+    "Types of fertiliser",
+    "खाद के प्रकार"
+   ],
+   [
+    "Pesticide safety",
+    "कीटनाशक की सुरक्षा"
+   ],
+   [
+    "Seed varieties",
+    "बीज की क़िस्में"
+   ],
+   [
+    "Dealer licence",
+    "डीलर लाइसेंस"
+   ]
+  ],
+  "crop_advisory": [
+   [
+    "Soil testing",
+    "मिट्टी की जाँच"
+   ],
+   [
+    "Organic farming",
+    "जैविक खेती"
+   ],
+   [
+    "Drip irrigation",
+    "ड्रिप सिंचाई"
+   ],
+   [
+    "Crop diseases",
+    "फ़सल के रोग"
+   ]
+  ],
+  "security_guarding": [
+   [
+    "Access control",
+    "आने-जाने पर नियंत्रण"
+   ],
+   [
+    "Patrolling",
+    "गश्त"
+   ],
+   [
+    "Visitor register",
+    "आगंतुक रजिस्टर"
+   ],
+   [
+    "Handling emergencies",
+    "आपात स्थिति सँभालना"
+   ]
+  ],
+  "reception_skills": [
+   [
+    "Greeting visitors",
+    "आगंतुकों का स्वागत"
+   ],
+   [
+    "Handling phone calls",
+    "फ़ोन कॉल सँभालना"
+   ],
+   [
+    "Booking appointments",
+    "अपॉइंटमेंट बुक करना"
+   ],
+   [
+    "Front desk software",
+    "फ़्रंट डेस्क सॉफ़्टवेयर"
+   ]
+  ],
+  "office_admin": [
+   [
+    "Petty cash",
+    "पेटी कैश"
+   ],
+   [
+    "Vendor follow-up",
+    "वेंडर फ़ॉलो-अप"
+   ],
+   [
+    "Office supplies",
+    "ऑफ़िस का सामान"
+   ],
+   [
+    "Attendance records",
+    "हाज़िरी का रिकॉर्ड"
+   ]
+  ],
+  "recruitment_basics": [
+   [
+    "Resume search on Naukri",
+    "Naukri पर रिज़्यूमे खोजना"
+   ],
+   [
+    "Screening calls",
+    "स्क्रीनिंग कॉल"
+   ],
+   [
+    "Writing a job description",
+    "जॉब डिस्क्रिप्शन लिखना"
+   ],
+   [
+    "Boolean search",
+    "बूलियन सर्च"
+   ]
+  ],
+  "study_skills": [
+   [
+    "Making notes",
+    "नोट्स बनाना"
+   ],
+   [
+    "Memory techniques",
+    "याद करने के तरीक़े"
+   ],
+   [
+    "Exam timetable",
+    "परीक्षा की समय-सारणी"
+   ],
+   [
+    "Focus and concentration",
+    "ध्यान लगाना"
+   ]
+  ],
+  "aptitude_reasoning": [
+   [
+    "Number series",
+    "संख्या श्रृंखला"
+   ],
+   [
+    "Blood relations",
+    "रक्त संबंध"
+   ],
+   [
+    "Time and work",
+    "समय और काम"
+   ],
+   [
+    "Coding-decoding",
+    "कोडिंग-डिकोडिंग"
+   ],
+   [
+    "Syllogism",
+    "न्याय निगमन (सिलॉजिज़्म)"
+   ]
+  ],
+  "school_maths": [
+   [
+    "Algebra",
+    "बीजगणित"
+   ],
+   [
+    "Trigonometry",
+    "त्रिकोणमिति"
+   ],
+   [
+    "Quadratic equations",
+    "द्विघात समीकरण"
+   ],
+   [
+    "Geometry",
+    "ज्यामिति"
+   ]
+  ],
+  "school_science": [
+   [
+    "Chemical reactions",
+    "रासायनिक अभिक्रियाएँ"
+   ],
+   [
+    "Electricity",
+    "विद्युत"
+   ],
+   [
+    "Reflection and refraction of light",
+    "प्रकाश का परावर्तन और अपवर्तन"
+   ],
+   [
+    "Life processes",
+    "जैव प्रक्रम"
+   ]
+  ],
+  "academic_writing": [
+   [
+    "Essay structure",
+    "निबंध का ढाँचा"
+   ],
+   [
+    "Paraphrasing",
+    "अपने शब्दों में लिखना"
+   ],
+   [
+    "Citations",
+    "संदर्भ देना (साइटेशन)"
+   ],
+   [
+    "Argument writing",
+    "तर्क वाला लेखन"
+   ]
+  ],
+  "research_basics": [
+   [
+    "Survey with Google Forms",
+    "गूगल फ़ॉर्म से सर्वे"
+   ],
+   [
+    "Questionnaire design",
+    "प्रश्नावली बनाना"
+   ],
+   [
+    "Literature review",
+    "साहित्य समीक्षा"
+   ],
+   [
+    "APA referencing",
+    "APA संदर्भ"
+   ]
+  ],
+  "public_speaking": [
+   [
+    "Stage fear",
+    "मंच का डर"
+   ],
+   [
+    "Speech structure",
+    "भाषण का ढाँचा"
+   ],
+   [
+    "Voice modulation",
+    "आवाज़ का उतार-चढ़ाव"
+   ],
+   [
+    "Anchoring",
+    "एंकरिंग"
+   ]
+  ],
+  "emotional_intelligence": [
+   [
+    "Managing anger",
+    "ग़ुस्सा सँभालना"
+   ],
+   [
+    "Empathy",
+    "सहानुभूति"
+   ],
+   [
+    "Self-awareness",
+    "ख़ुद को समझना"
+   ],
+   [
+    "Handling criticism",
+    "आलोचना सँभालना"
+   ]
+  ],
+  "scratch_coding": [
+   [
+    "Making games in Scratch",
+    "Scratch में गेम बनाना"
+   ],
+   [
+    "Sprites and motion",
+    "स्प्राइट और मोशन"
+   ],
+   [
+    "Loops in Scratch",
+    "Scratch में लूप"
+   ],
+   [
+    "Scratch animation",
+    "Scratch एनिमेशन"
+   ]
+  ],
+  "arduino_basics": [
+   [
+    "LED blink",
+    "LED ब्लिंक"
+   ],
+   [
+    "Sensors with Arduino",
+    "Arduino के साथ सेंसर"
+   ],
+   [
+    "Arduino coding",
+    "Arduino कोडिंग"
+   ],
+   [
+    "Servo motor",
+    "सर्वो मोटर"
+   ]
+  ],
+  "beekeeping": [
+   [
+    "Bee box",
+    "मधुमक्खी का बक्सा"
+   ],
+   [
+    "Honey extraction",
+    "शहद निकालना"
+   ],
+   [
+    "Bee diseases",
+    "मधुमक्खियों के रोग"
+   ],
+   [
+    "Selling honey",
+    "शहद बेचना"
+   ]
+  ],
+  "fish_farming": [
+   [
+    "Pond preparation",
+    "तालाब तैयार करना"
+   ],
+   [
+    "Biofloc",
+    "बायोफ़्लॉक"
+   ],
+   [
+    "Fish feed",
+    "मछली का दाना"
+   ],
+   [
+    "Fish seed",
+    "मछली के बीज"
+   ]
+  ],
+  "gardening_nursery": [
+   [
+    "Grafting",
+    "ग्राफ़्टिंग"
+   ],
+   [
+    "Potting mix",
+    "गमले की मिट्टी"
+   ],
+   [
+    "Plant propagation",
+    "पौधे तैयार करना"
+   ],
+   [
+    "Making compost",
+    "खाद बनाना"
+   ]
+  ],
+  "hydroponics": [
+   [
+    "NFT system",
+    "NFT सिस्टम"
+   ],
+   [
+    "Nutrient solution",
+    "पोषक घोल"
+   ],
+   [
+    "pH and EC",
+    "pH और EC"
+   ],
+   [
+    "Growing lettuce",
+    "लेट्यूस उगाना"
+   ]
+  ],
+  "house_painting": [
+   [
+    "Wall putty",
+    "वॉल पुट्टी"
+   ],
+   [
+    "Primer and paint",
+    "प्राइमर और पेंट"
+   ],
+   [
+    "Texture painting",
+    "टेक्सचर पेंटिंग"
+   ],
+   [
+    "Spray painting",
+    "स्प्रे पेंटिंग"
+   ]
+  ],
+  "carpentry": [
+   [
+    "Wood joints",
+    "लकड़ी के जोड़"
+   ],
+   [
+    "Furniture making",
+    "फ़र्नीचर बनाना"
+   ],
+   [
+    "Modular kitchen",
+    "मॉड्यूलर किचन"
+   ],
+   [
+    "Power tools",
+    "पावर टूल"
+   ]
+  ],
+  "nail_art": [
+   [
+    "Gel nail extensions",
+    "जेल नेल एक्सटेंशन"
+   ],
+   [
+    "Acrylic nails",
+    "एक्रिलिक नेल्स"
+   ],
+   [
+    "Nail art designs",
+    "नेल आर्ट डिज़ाइन"
+   ],
+   [
+    "Nail care",
+    "नाखूनों की देखभाल"
+   ]
+  ],
+  "massage_therapy": [
+   [
+    "Swedish massage",
+    "स्वीडिश मसाज"
+   ],
+   [
+    "Head massage",
+    "सिर की मालिश"
+   ],
+   [
+    "Foot reflexology",
+    "पैरों की रिफ़्लेक्सोलॉजी"
+   ],
+   [
+    "Ayurvedic massage",
+    "आयुर्वेदिक मालिश"
+   ]
+  ],
+  "soap_candle_making": [
+   [
+    "Melt and pour soap",
+    "मेल्ट एंड पोर साबुन"
+   ],
+   [
+    "Cold process soap",
+    "कोल्ड प्रोसेस साबुन"
+   ],
+   [
+    "Scented candles",
+    "ख़ुशबूदार मोमबत्ती"
+   ],
+   [
+    "Packing and selling",
+    "पैकिंग और बिक्री"
+   ]
+  ],
+  "drone_pilot": [
+   [
+    "DGCA drone rules",
+    "DGCA ड्रोन नियम"
+   ],
+   [
+    "Drone flying practice",
+    "ड्रोन उड़ाने का अभ्यास"
+   ],
+   [
+    "Spraying drone for farms",
+    "खेती में स्प्रे ड्रोन"
+   ],
+   [
+    "Drone photography",
+    "ड्रोन फ़ोटोग्राफ़ी"
+   ]
+  ],
+  "interior_design": [
+   [
+    "Colour schemes",
+    "रंगों का मेल"
+   ],
+   [
+    "Room layout",
+    "कमरे की बनावट"
+   ],
+   [
+    "SketchUp",
+    "SketchUp"
+   ],
+   [
+    "False ceiling",
+    "फ़ॉल्स सीलिंग"
+   ]
+  ],
+  "pest_control": [
+   [
+    "Termite control",
+    "दीमक नियंत्रण"
+   ],
+   [
+    "Cockroach control",
+    "कॉकरोच नियंत्रण"
+   ],
+   [
+    "Spraying safely",
+    "सुरक्षित छिड़काव"
+   ],
+   [
+    "Rodent control",
+    "चूहे नियंत्रण"
+   ]
+  ],
+  "pet_grooming": [
+   [
+    "Bathing a dog",
+    "कुत्ते को नहलाना"
+   ],
+   [
+    "Nail trimming",
+    "नाखून काटना"
+   ],
+   [
+    "Dog haircut",
+    "कुत्ते के बाल काटना"
+   ],
+   [
+    "First aid for pets",
+    "पालतू जानवरों का प्राथमिक उपचार"
+   ]
+  ],
+  "ui_ux_design": [
+   [
+    "Figma",
+    "Figma"
+   ],
+   [
+    "Wireframes",
+    "वायरफ़्रेम"
+   ],
+   [
+    "User research",
+    "यूज़र रिसर्च"
+   ],
+   [
+    "Prototyping",
+    "प्रोटोटाइप"
+   ],
+   [
+    "Design system",
+    "डिज़ाइन सिस्टम"
+   ]
+  ],
+  "cybersecurity_basics": [
+   [
+    "Ethical hacking",
+    "एथिकल हैकिंग"
+   ],
+   [
+    "Kali Linux",
+    "Kali Linux"
+   ],
+   [
+    "Network security",
+    "नेटवर्क सुरक्षा"
+   ],
+   [
+    "SOC analyst",
+    "SOC एनालिस्ट"
+   ]
+  ],
+  "freelancing": [
+   [
+    "Fiverr gig",
+    "Fiverr गिग"
+   ],
+   [
+    "Upwork proposal",
+    "Upwork प्रपोज़ल"
+   ],
+   [
+    "Portfolio",
+    "पोर्टफ़ोलियो"
+   ],
+   [
+    "Pricing your work",
+    "अपने काम का दाम"
+   ]
+  ],
+  "translation": [
+   [
+    "Hindi to English translation",
+    "हिंदी से अंग्रेज़ी अनुवाद"
+   ],
+   [
+    "English to Hindi translation",
+    "अंग्रेज़ी से हिंदी अनुवाद"
+   ],
+   [
+    "Translation tools",
+    "अनुवाद के टूल"
+   ],
+   [
+    "Subtitling",
+    "सबटाइटल बनाना"
+   ]
+  ],
+  "android_app_dev": [
+   [
+    "Kotlin",
+    "Kotlin"
+   ],
+   [
+    "Android Studio",
+    "Android Studio"
+   ],
+   [
+    "Jetpack Compose",
+    "Jetpack Compose"
+   ],
+   [
+    "Firebase",
+    "Firebase"
+   ],
+   [
+    "Flutter",
+    "Flutter"
+   ]
+  ],
+  "ai_ml_basics": [
+   [
+    "Linear regression",
+    "लीनियर रिग्रेशन"
+   ],
+   [
+    "Scikit-learn",
+    "Scikit-learn"
+   ],
+   [
+    "Neural networks",
+    "न्यूरल नेटवर्क"
+   ],
+   [
+    "Prompt engineering",
+    "प्रॉम्प्ट इंजीनियरिंग"
+   ]
+  ],
+  "photography": [
+   [
+    "Mobile photography",
+    "मोबाइल फ़ोटोग्राफ़ी"
+   ],
+   [
+    "Camera settings",
+    "कैमरा सेटिंग"
+   ],
+   [
+    "Lightroom editing",
+    "Lightroom एडिटिंग"
+   ],
+   [
+    "Product photography",
+    "प्रोडक्ट फ़ोटोग्राफ़ी"
+   ],
+   [
+    "Portrait photography",
+    "पोर्ट्रेट फ़ोटोग्राफ़ी"
+   ]
+  ],
+  "blender_3d": [
+   [
+    "Modelling in Blender",
+    "Blender में मॉडलिंग"
+   ],
+   [
+    "Texturing",
+    "टेक्सचरिंग"
+   ],
+   [
+    "Animation in Blender",
+    "Blender में एनिमेशन"
+   ],
+   [
+    "Rendering",
+    "रेंडरिंग"
+   ]
+  ],
+  "technical_writing": [
+   [
+    "User manual",
+    "यूज़र मैनुअल"
+   ],
+   [
+    "Writing an SOP",
+    "SOP लिखना"
+   ],
+   [
+    "Documentation tools",
+    "डॉक्यूमेंटेशन टूल"
+   ],
+   [
+    "Writing clear steps",
+    "स्टेप साफ़ लिखना"
+   ]
+  ],
+  "virtual_assistant": [
+   [
+    "Calendar management",
+    "कैलेंडर सँभालना"
+   ],
+   [
+    "Email management",
+    "ईमेल सँभालना"
+   ],
+   [
+    "Online research",
+    "ऑनलाइन रिसर्च"
+   ],
+   [
+    "Finding VA clients",
+    "VA के क्लाइंट ढूँढना"
+   ]
+  ],
+  "printing_3d": [
+   [
+    "3D printer setup",
+    "3D प्रिंटर सेटअप"
+   ],
+   [
+    "Slicing software (Cura)",
+    "स्लाइसिंग सॉफ़्टवेयर (Cura)"
+   ],
+   [
+    "PLA filament",
+    "PLA फ़िलामेंट"
+   ],
+   [
+    "Tinkercad",
+    "Tinkercad"
+   ]
+  ],
+  "stock_market_basics": [
+   [
+    "Demat account",
+    "डीमैट अकाउंट"
+   ],
+   [
+    "Candlestick charts",
+    "कैंडलस्टिक चार्ट"
+   ],
+   [
+    "Nifty and Sensex",
+    "निफ़्टी और सेंसेक्स"
+   ],
+   [
+    "Avoiding stock scams",
+    "शेयर घोटालों से बचना"
+   ]
+  ],
+  "tax_filing_itr": [
+   [
+    "Filing ITR-1",
+    "ITR-1 भरना"
+   ],
+   [
+    "Form 16",
+    "फ़ॉर्म 16"
+   ],
+   [
+    "New and old tax regime",
+    "नई और पुरानी टैक्स व्यवस्था"
+   ],
+   [
+    "Tax refund",
+    "टैक्स रिफ़ंड"
+   ]
+  ],
+  "legal_rights": [
+   [
+    "RTI application",
+    "RTI आवेदन"
+   ],
+   [
+    "Consumer complaint",
+    "उपभोक्ता शिकायत"
+   ],
+   [
+    "Labour rights",
+    "मज़दूरों के अधिकार"
+   ],
+   [
+    "Free legal aid",
+    "मुफ़्त क़ानूनी सहायता"
+   ]
+  ],
+  "mental_health": [
+   [
+    "Managing stress",
+    "तनाव सँभालना"
+   ],
+   [
+    "Sleep habits",
+    "नींद की आदतें"
+   ],
+   [
+    "Breathing exercises",
+    "साँस के अभ्यास"
+   ],
+   [
+    "Talking about feelings",
+    "भावनाओं के बारे में बात करना"
+   ]
+  ],
+  "yoga_fitness": [
+   [
+    "Surya namaskar",
+    "सूर्य नमस्कार"
+   ],
+   [
+    "Pranayama",
+    "प्राणायाम"
+   ],
+   [
+    "Home workout",
+    "घर पर कसरत"
+   ],
+   [
+    "Yoga for back pain",
+    "कमर दर्द के लिए योग"
+   ]
+  ],
+  "disaster_preparedness": [
+   [
+    "Flood safety",
+    "बाढ़ में सुरक्षा"
+   ],
+   [
+    "Earthquake safety",
+    "भूकंप में सुरक्षा"
+   ],
+   [
+    "Emergency kit",
+    "आपातकालीन किट"
+   ],
+   [
+    "Emergency numbers",
+    "आपातकालीन नंबर"
+   ]
+  ],
+  "road_safety": [
+   [
+    "Traffic signs",
+    "ट्रैफ़िक साइन"
+   ],
+   [
+    "Helmet and seatbelt",
+    "हेलमेट और सीट बेल्ट"
+   ],
+   [
+    "Traffic challan rules",
+    "ट्रैफ़िक चालान के नियम"
+   ],
+   [
+    "Helping accident victims",
+    "दुर्घटना में घायल की मदद"
+   ]
+  ],
+  "sign_language": [
+   [
+    "ISL alphabet",
+    "ISL वर्णमाला"
+   ],
+   [
+    "ISL numbers",
+    "ISL में अंक"
+   ],
+   [
+    "Everyday signs",
+    "रोज़ के इशारे"
+   ],
+   [
+    "Greetings in ISL",
+    "ISL में अभिवादन"
+   ]
+  ],
+  "diabetes_awareness": [
+   [
+    "Testing blood sugar",
+    "शुगर जाँचना"
+   ],
+   [
+    "Food for diabetes",
+    "डायबिटीज़ में खाना"
+   ],
+   [
+    "Foot care",
+    "पैरों की देखभाल"
+   ],
+   [
+    "Signs of low sugar",
+    "शुगर कम होने के लक्षण"
+   ]
+  ],
+  "self_defence": [
+   [
+    "Escaping a wrist grab",
+    "कलाई छुड़ाना"
+   ],
+   [
+    "Basic strikes",
+    "बुनियादी वार"
+   ],
+   [
+    "Safety apps",
+    "सुरक्षा ऐप"
+   ],
+   [
+    "Staying alert",
+    "सतर्क रहना"
+   ]
+  ],
+  "parenting": [
+   [
+    "Positive discipline",
+    "प्यार से अनुशासन"
+   ],
+   [
+    "Screen time",
+    "स्क्रीन टाइम"
+   ],
+   [
+    "Talking to teenagers",
+    "किशोरों से बात करना"
+   ],
+   [
+    "Helping with homework",
+    "होमवर्क में मदद"
+   ]
+  ],
+  "baby_care": [
+   [
+    "Breastfeeding",
+    "स्तनपान"
+   ],
+   [
+    "Baby vaccination chart",
+    "बच्चे के टीकों का चार्ट"
+   ],
+   [
+    "Bathing a baby",
+    "बच्चे को नहलाना"
+   ],
+   [
+    "Food in pregnancy",
+    "गर्भावस्था में खाना"
+   ]
+  ]
+ },
+ "searchWords": {
+  "computer_basics": "computer",
+  "smartphone_internet": "smartphone",
+  "internet_email": "email",
+  "typing_english": "typing",
+  "typing_hindi": "Hindi typing",
+  "basic_maths": "maths",
+  "digital_payments": "UPI",
+  "cyber_safety": "cyber safety",
+  "personal_finance": "personal finance",
+  "government_eservices": "online",
+  "driving_two_wheeler": "bike",
+  "map_navigation": "Google Maps",
+  "ai_tools_basics": "AI",
+  "english_basic": "English",
+  "spoken_english": "spoken English",
+  "english_fluent": "English",
+  "english_writing": "English",
+  "hindi_communication": "Hindi",
+  "workplace_communication": "communication",
+  "customer_handling": "customer service",
+  "telephone_etiquette": "phone etiquette",
+  "email_etiquette": "email",
+  "teamwork": "teamwork",
+  "time_management": "time management",
+  "problem_solving": "problem solving",
+  "interview_skills": "interview",
+  "grooming_etiquette": "grooming",
+  "team_supervision": "supervisor",
+  "ms_word": "MS Word",
+  "ms_powerpoint": "PowerPoint",
+  "excel_basic": "Excel",
+  "excel_advanced": "Excel",
+  "google_workspace": "Google",
+  "data_entry": "data entry",
+  "records_management": "office",
+  "mis_reporting": "MIS",
+  "power_bi": "Power BI",
+  "sql_basics": "SQL",
+  "data_analysis": "data analysis",
+  "statistics_basics": "statistics",
+  "python_basics": "Python",
+  "java_basics": "Java",
+  "html_css": "HTML CSS",
+  "javascript_basics": "JavaScript",
+  "react_basics": "React",
+  "php_wordpress": "WordPress",
+  "git_basics": "Git",
+  "manual_testing": "software testing",
+  "bug_tracking": "Jira",
+  "automation_testing": "Selenium",
+  "api_testing": "API testing",
+  "hardware_basics": "computer hardware",
+  "it_troubleshooting": "computer",
+  "networking_basics": "networking",
+  "linux_basics": "Linux",
+  "cloud_basics": "cloud",
+  "tally_prime": "Tally Prime",
+  "gst_basics": "GST",
+  "tds_payroll": "payroll",
+  "crm_basics": "CRM",
+  "social_media_marketing": "social media marketing",
+  "digital_marketing_basics": "digital marketing",
+  "seo_basics": "SEO",
+  "paid_ads": "ads",
+  "content_writing": "content writing",
+  "canva_design": "Canva",
+  "graphic_design": "graphic design",
+  "dtp_publishing": "DTP",
+  "video_editing": "video editing",
+  "motion_graphics": "After Effects",
+  "ecommerce_catalog": "ecommerce seller",
+  "autocad": "AutoCAD",
+  "sales_talk": "sales",
+  "lead_generation": "lead generation",
+  "entrepreneurship_basics": "small business",
+  "telecalling": "telecalling",
+  "retail_store_ops": "retail store",
+  "pos_billing": "billing",
+  "cash_handling": "cashier",
+  "inventory_management": "inventory",
+  "accounting_basics": "accounting",
+  "banking_operations": "banking",
+  "insurance_basics": "insurance",
+  "mutual_fund_basics": "mutual fund",
+  "loan_products": "loan",
+  "warehouse_ops": "warehouse",
+  "forklift_safety": "forklift",
+  "delivery_ops": "delivery",
+  "supply_chain_basics": "supply chain",
+  "first_aid": "first aid",
+  "patient_care": "patient care",
+  "infection_control": "infection control",
+  "elderly_care": "elderly care",
+  "phlebotomy": "phlebotomy",
+  "lab_basics": "lab technician",
+  "pharmacy_dispensing": "pharmacy",
+  "medical_terminology": "medical terminology",
+  "medical_coding": "medical coding",
+  "nutrition_basics": "nutrition",
+  "health_hygiene": "health",
+  "teaching_kids": "teaching kids",
+  "child_development": "child development",
+  "ecce_methods": "preschool teaching",
+  "lesson_planning": "teaching",
+  "subject_tutoring": "tuition",
+  "digital_teaching": "online teaching",
+  "hotel_front_office": "hotel front office",
+  "food_beverage_service": "restaurant service",
+  "food_production": "cooking",
+  "food_safety": "food safety",
+  "housekeeping": "housekeeping",
+  "tourism_guiding": "tourism",
+  "electrical_wiring": "electrical wiring",
+  "electrical_safety": "electrical",
+  "motor_industrial_electrical": "motor",
+  "plc_basics": "PLC",
+  "solar_installation": "solar",
+  "electronics_basics": "electronics",
+  "electronics_repair": "electronics repair",
+  "ac_refrigeration": "AC repair",
+  "home_appliance_repair": "appliance repair",
+  "cctv_installation": "CCTV",
+  "workplace_safety": "safety",
+  "fire_safety": "fire safety",
+  "engineering_drawing": "engineering drawing",
+  "measuring_instruments": "measuring instruments",
+  "fitting_benchwork": "fitter",
+  "machining": "machining",
+  "cnc_operation": "CNC",
+  "cnc_programming": "CNC",
+  "welding": "welding",
+  "quality_inspection": "quality control",
+  "lean_5s": "lean manufacturing",
+  "machine_operation": "machine operator",
+  "two_wheeler_service": "bike repair",
+  "four_wheeler_service": "car repair",
+  "auto_electrical": "auto electrical",
+  "ev_basics": "electric vehicle",
+  "plumbing": "plumbing",
+  "construction_basics": "construction",
+  "site_supervision": "site engineer",
+  "quantity_estimation": "estimation",
+  "mobile_repair": "mobile repairing",
+  "mobile_software": "mobile software",
+  "fibre_splicing": "fibre",
+  "telecom_field": "telecom",
+  "broadband_installation": "broadband",
+  "beauty_basics": "beauty parlour",
+  "makeup": "makeup",
+  "hair_styling": "hair",
+  "mehndi": "mehndi",
+  "tailoring": "tailoring",
+  "sewing_machine_operation": "sewing machine",
+  "pattern_making": "pattern making",
+  "embroidery": "embroidery",
+  "garment_quality": "garment",
+  "dairy_management": "dairy farming",
+  "poultry": "poultry",
+  "agri_inputs": "agriculture",
+  "crop_advisory": "farming",
+  "security_guarding": "security guard",
+  "reception_skills": "receptionist",
+  "office_admin": "office admin",
+  "recruitment_basics": "recruiter",
+  "study_skills": "study",
+  "aptitude_reasoning": "reasoning",
+  "school_maths": "class 10 maths",
+  "school_science": "class 10 science",
+  "academic_writing": "writing",
+  "research_basics": "research",
+  "public_speaking": "public speaking",
+  "emotional_intelligence": "emotional intelligence",
+  "scratch_coding": "Scratch",
+  "arduino_basics": "Arduino",
+  "beekeeping": "beekeeping",
+  "fish_farming": "fish farming",
+  "gardening_nursery": "gardening",
+  "hydroponics": "hydroponics",
+  "house_painting": "painting",
+  "carpentry": "carpentry",
+  "nail_art": "nail art",
+  "massage_therapy": "massage",
+  "soap_candle_making": "handmade",
+  "drone_pilot": "drone",
+  "interior_design": "interior design",
+  "pest_control": "pest control",
+  "pet_grooming": "pet",
+  "ui_ux_design": "UI UX",
+  "cybersecurity_basics": "cyber security",
+  "freelancing": "freelancing",
+  "translation": "translation",
+  "android_app_dev": "Android",
+  "ai_ml_basics": "machine learning",
+  "photography": "photography",
+  "blender_3d": "Blender",
+  "technical_writing": "technical writing",
+  "virtual_assistant": "virtual assistant",
+  "printing_3d": "3D printing",
+  "stock_market_basics": "stock market",
+  "tax_filing_itr": "income tax",
+  "legal_rights": "rights",
+  "mental_health": "mental health",
+  "yoga_fitness": "yoga",
+  "disaster_preparedness": "disaster",
+  "road_safety": "road safety",
+  "sign_language": "Indian sign language",
+  "diabetes_awareness": "diabetes",
+  "self_defence": "self defence",
+  "parenting": "parenting",
+  "baby_care": "baby care"
+ }
+}

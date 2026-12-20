@@ -2,6 +2,7 @@
 // the job roadmap, plus a small level chip per step (Basic / Intermediate / Advanced), "Added first because you
 // need it", "What you'll be able to do" and "Where this skill is used" (links to job posts — never a promise of a
 // job). Phones: tabs Path · About this skill · My answers. Wider: the path, "About" at the side, answers folded.
+// Below the path: "Learn just one part of <skill>" (components/TopicBox) for one smaller topic, like Pandas.
 import { useI18n } from '../i18n';
 import { useSession } from '../store/session';
 import { useAsync } from '../lib/useAsync';
@@ -20,6 +21,7 @@ import { Road, Tabs, totalCostText } from '../components/RoadParts';
 import { useAccount } from '../store/account';
 import { useBudgetLabel } from '../components/BudgetSlider';
 import { SkillVideo } from '../components/SkillVideo';
+import { TopicBox } from '../components/TopicBox';
 
 const NO_PROGRESS: ProgressData = { courses: [] };
 
@@ -93,6 +95,7 @@ export default function SkillRoadmapView({ plan }: { plan: SkillPlan }) {
           </>
         )}
       </div>
+      <TopicBox skill={{ id: r.skill.id, name: r.skill.label }} />
     </>
   );
 
