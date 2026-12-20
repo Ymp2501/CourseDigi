@@ -325,8 +325,7 @@ export function createPhone(host: HTMLElement, texts: PhoneTexts, opts: PhoneOpt
 
     const brand = (y: number) => {
       font(g, 15, 800);
-      g.fillStyle = MARIGOLD;
-      g.fillText('✦', 22, y);
+      drawHand(g, 20, y - 14, 18, MARIGOLD);
       g.fillStyle = INK;
       g.fillText('Raasta', 40, y);
     };
@@ -742,4 +741,28 @@ export function createPhone(host: HTMLElement, texts: PhoneTexts, opts: PhoneOpt
       renderer.domElement.remove();
     },
   };
+}
+
+/** The Raasta hand logo (components/Icons.tsx RaastaHand) drawn on a canvas: shapes filled, the cuts erased. */
+function drawHand(g: CanvasRenderingContext2D, x: number, y: number, size: number, color: string) {
+  const k = size / 48;
+  const rects: Array<[number, number, number, number, number]> = [
+    [3.5, 17.2, 7, 17.6, 1.6], [9, 14.6, 17, 22.6, 6.4], [21, 14.6, 23.5, 7.2, 3.6],
+    [21, 21.6, 11.4, 5.6, 2.8], [21, 26.6, 10.6, 5.6, 2.8], [20, 31.6, 9.4, 5.6, 2.8],
+  ];
+  const c = document.createElement('canvas');
+  c.width = c.height = Math.ceil(size * 4);
+  const h = c.getContext('2d')!;
+  h.scale((k * c.width) / size, (k * c.width) / size);
+  h.fillStyle = color;
+  for (const [rx, ry, rw, rh, r] of rects) {
+    h.beginPath();
+    h.roundRect(rx, ry, rw, rh, r);
+    h.fill();
+  }
+  h.globalCompositeOperation = 'destination-out';
+  h.lineWidth = 1.5;
+  h.lineCap = 'round';
+  h.stroke(new Path2D('M10.2 16.6V35.4M23.4 21.9H32.2M23.2 26.9H31.4M22.4 31.9H29.4M10.2 27.4C11.2 21.4 17.2 18.6 24.4 19.6'));
+  g.drawImage(c, x, y, size, size);
 }

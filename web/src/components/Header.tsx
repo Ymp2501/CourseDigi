@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useI18n } from '../i18n';
 import { Link, useLocation } from '../lib/router';
-import { Menu as MenuIcon, Spark } from './Icons';
+import { Menu as MenuIcon, RaastaHand } from './Icons';
 import { Menu } from './Menu';
 import { LangSwitch } from './LangSwitch';
 import { useSession } from '../store/session';
@@ -38,7 +38,7 @@ export function Header() {
     <header className="header dark">
       <div className="shell header__row">
         <Link to="/" className="brand" aria-label={t('header.home')}>
-          <Spark className="brand__mark" />
+          <RaastaHand className="brand__mark" />
           <span className="brand__name">Raasta</span>
         </Link>
         <nav className="header__nav" aria-label={t('nav.label')}>

@@ -6,6 +6,7 @@
 // cumulative classes (is-1 … is-8) on the stage and CSS transitions animate between them. It runs only while ≥40% on
 // screen, the tab is visible and it isn't paused (button, remembered for the session); the mouse tilts the scene.
 // Reduced motion: the finished roadmap is shown still. The picture is aria-hidden; captions are real text.
+import { RaastaHand } from './Icons';
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { useI18n } from '../i18n';
 import { reducedMotion } from '../lib/useReveal';
@@ -135,7 +136,7 @@ export function Showcase3D() {
               <div className="s3d__screen">
                 {/* questions */}
                 <div className="s3d__qs">
-                  <div className="s3d__brand"><span>✦</span> Raasta</div>
+                  <div className="s3d__brand"><span><RaastaHand /></span> Raasta</div>
                   <div className="s3d__prog"><span /></div>
                   <p className="s3d__qtitle">{t('landing.show.q1')}</p>
                   {[t('landing.show.a1'), t('landing.show.a2'), t('landing.show.a3')].map((a, i) => (
@@ -150,7 +151,7 @@ export function Showcase3D() {
                 </div>
                 {/* roadmap screen */}
                 <div className="s3d__rm">
-                  <div className="s3d__brand"><span>✦</span> Raasta</div>
+                  <div className="s3d__brand"><span><RaastaHand /></span> Raasta</div>
                   <p className="s3d__rmtitle">{t('landing.show.roadmap')}</p>
                   <p className="s3d__rmsub">{t('landing.show.roadmapSub')}</p>
                   <div className="s3d__ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" /><circle className="s3d__ringv" cx="18" cy="18" r="15" /></svg><b>{t('landing.show.ready')}</b></div>

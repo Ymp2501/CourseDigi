@@ -4,6 +4,7 @@ import { createPortal } from 'react-dom';
 import { useI18n } from '../i18n';
 import { prettyCode } from '../lib/orgs';
 import { Pill } from './PillButton';
+import { RaastaHand } from './Icons';
 
 interface Props {
   firstName: string;
@@ -17,7 +18,7 @@ function CardFace({ firstName, cardCode, orgName, orgCity }: Props) {
   return (
     <div className="rcard">
       <div className="rcard__top">
-        <span className="rcard__brand"><span aria-hidden="true">✦</span> Raasta</span>
+        <span className="rcard__brand"><RaastaHand /> Raasta</span>
         <span className="rcard__kind">{t('card.face.title')}</span>
       </div>
       <p className="rcard__name">{firstName}</p>

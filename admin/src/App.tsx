@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import { api, ApiError, setSessionExpiredHandler } from './api';
-import { Book, Chart, Flask, Grid, LogOut, People, Shield, Spark } from './components/Icons';
+import { Book, Chart, Flask, Grid, LogOut, People, Shield, RaastaHand } from './components/Icons';
 import { ErrorBox, Loading, PageHead, ToastProvider, useToast } from './components/ui';
 import { useAsync } from './hooks';
 import { useLoc } from './router';
@@ -113,7 +113,7 @@ function Shell({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
       <a className="skip" href="#main" onClick={(e) => { e.preventDefault(); main.current?.focus(); }}>Skip to content</a>
       <header className="side">
         <a className="brand" href="#/">
-          <span className="brand__mark" aria-hidden="true"><Spark /></span>
+          <span className="brand__mark" aria-hidden="true"><RaastaHand /></span>
           <span className="brand__name">Raasta</span> <span className="brand__tag">Admin</span>
         </a>
         <nav className="nav" aria-label="Admin sections">

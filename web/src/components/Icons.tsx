@@ -1,5 +1,5 @@
 // Inline SVG icons (1em, currentColor). Decorative by default: aria-hidden.
-import type { SVGProps } from 'react';
+import { useId, type SVGProps } from 'react';
 
 type P = SVGProps<SVGSVGElement>;
 const base = { width: '1em', height: '1em', 'aria-hidden': true, focusable: false } as const;
@@ -10,6 +10,31 @@ export const Spark = (p: P) => (
     <path fill="currentColor" d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z" />
   </svg>
 );
+/** The Raasta logo: a hand pointing the way ("raasta dikhana"). One colour (currentColor); the cuts between the
+ * fingers, thumb and cuff are a mask, so it works on any background. Same drawing as docs/brand/raasta-hand.svg. */
+export function RaastaHand(p: P) {
+  const id = `rh${useId().replace(/:/g, '')}`;
+  return (
+    <svg viewBox="0 0 48 48" {...base} {...p}>
+      <mask id={id}>
+        <g fill="#fff">
+          <rect x="3.5" y="17.2" width="7" height="17.6" rx="1.6" />
+          <rect x="9" y="14.6" width="17" height="22.6" rx="6.4" />
+          <rect x="21" y="14.6" width="23.5" height="7.2" rx="3.6" />
+          <rect x="21" y="21.6" width="11.4" height="5.6" rx="2.8" />
+          <rect x="21" y="26.6" width="10.6" height="5.6" rx="2.8" />
+          <rect x="20" y="31.6" width="9.4" height="5.6" rx="2.8" />
+        </g>
+        <g fill="none" stroke="#000" strokeWidth="1.5" strokeLinecap="round">
+          <path d="M10.2 16.6V35.4" />
+          <path d="M23.4 21.9H32.2M23.2 26.9H31.4M22.4 31.9H29.4" />
+          <path d="M10.2 27.4C11.2 21.4 17.2 18.6 24.4 19.6" />
+        </g>
+      </mask>
+      <rect width="48" height="48" fill="currentColor" mask={`url(#${id})`} />
+    </svg>
+  );
+}
 export const ArrowRight = (p: P) => (
   <svg viewBox="0 0 24 24" {...base} {...stroke} {...p}><path d="M5 12h14M13 6l6 6-6 6" /></svg>
 );
