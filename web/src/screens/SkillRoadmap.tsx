@@ -88,7 +88,7 @@ export default function SkillRoadmapView({ plan }: { plan: SkillPlan }) {
           <p>{t('roadmap.guestTrack')}</p>
         ) : (
           <>
-            <p><strong>{t('roadmap.trackTitle')}</strong> {t(account.user ? 'skillPath.trackBodyAcct' : 'skillPath.trackBody')}</p>
+            <p><strong>{t('roadmap.trackTitle')}</strong> {t(account.user || account.card ? 'skillPath.trackBodyAcct' : 'skillPath.trackBody')}</p>
             <PillLink to="/progress" arrow>{t('roadmap.trackCta')}</PillLink>
           </>
         )}

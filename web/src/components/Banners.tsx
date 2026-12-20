@@ -1,6 +1,9 @@
 import { useI18n } from '../i18n';
 import { useOnline } from '../lib/useOnline';
 import { useSession } from '../store/session';
+import { useAccount } from '../store/account';
+import { navigate } from '../lib/router';
+import { prettyCode } from '../lib/orgs';
 import { useFlash } from '../store/flash';
 import { X } from './Icons';
 
@@ -29,6 +32,27 @@ export function GuestBanner() {
       <p className="banner banner--guest">
         <strong>{t('guest.title')}</strong> {t('guest.body')}
       </p>
+    </div>
+  );
+}
+
+/** Organisation staff helping a learner on this device: always visible, with the way back. */
+export function HelpingBanner() {
+  const { t } = useI18n();
+  const acc = useAccount();
+  if (!acc.helping || !acc.card) return null;
+  const finish = async () => {
+    await acc.cardSignOut();
+    navigate('/org');
+  };
+  return (
+    <div className="shell">
+      <div className="banner banner--helping" role="region" aria-label={t('help.region')}>
+        <span>
+          <strong>{t('help.title', { name: acc.card.firstName })}</strong> {t('help.body', { code: prettyCode(acc.card.cardCode) })}
+        </span>
+        <button type="button" className="pill pill--dark banner__action" onClick={finish}>{t('help.finish')}</button>
+      </div>
     </div>
   );
 }

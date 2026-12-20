@@ -97,7 +97,7 @@ function SettingsView() {
 
   return (
     <>
-    <PageHero narrow eyebrow={t('settings.eyebrow')} title={t('settings.title')} lead={t(account.user ? 'settings.leadAcct' : 'settings.lead')} />
+    <PageHero narrow eyebrow={t('settings.eyebrow')} title={t('settings.title')} lead={t(account.user || account.card ? 'settings.leadAcct' : 'settings.lead')} />
     <section className="shell narrow page">
 
       <section className="card card--soft" aria-labelledby="s-details">

@@ -57,9 +57,23 @@ function classify(e: unknown): CloudError {
 }
 
 // ---- Supabase ----
+type Sb = import('@supabase/supabase-js').SupabaseClient;
+let sbClient: Promise<Sb> | null = null;
+/** The one Supabase client (also used by lib/orgs.ts). Only for real Supabase builds (not the dev stand-in). */
+export function supabase(): Promise<Sb> {
+  sbClient ??= import('@supabase/supabase-js')
+    .then(({ createClient }) => createClient(URL_!, KEY!, { auth: { persistSession: true, storageKey: 'cd.auth', detectSessionInUrl: false } }))
+    .catch((e) => {
+      sbClient = null;
+      throw e;
+    });
+  return sbClient;
+}
+/** The dev stand-in is on (VITE_SUPABASE_URL=fake, dev server only). */
+export const fakeCloudOn = FAKE;
+
 async function supabaseCloud(): Promise<Cloud> {
-  const { createClient } = await import('@supabase/supabase-js');
-  const sb = createClient(URL_!, KEY!, { auth: { persistSession: true, storageKey: 'cd.auth', detectSessionInUrl: false } });
+  const sb = await supabase();
   const me = async () => {
     const { data } = await sb.auth.getSession();
     const u = data.session?.user;

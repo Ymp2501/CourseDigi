@@ -23,6 +23,8 @@ them (you can do the clicking together).
 1. Left menu → **SQL Editor** → *New query*.
 2. Open `supabase/schema.sql` from this repository, copy **all** of it, paste, press **Run**. You should see "Success".
 
+Then do the same with `supabase/orgs.sql` (organisations and Raasta cards, see `docs/ORGANISATIONS_SETUP.md`).
+
 This makes one private row per learner. Row Level Security means each person can only ever read or change their own
 row; nobody else can, even with the website's public key.
 

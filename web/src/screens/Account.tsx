@@ -24,16 +24,28 @@ export default function Account() {
     <section className="shell narrow page account">
       <Eyebrow>{t('account.eyebrow')}</Eyebrow>
       <PageTitle>{t(acc.user ? 'account.titleIn' : 'account.title')}</PageTitle>
-      {!acc.ready ? <p className="muted">{t('state.loading.title')}</p> : acc.user ? <SignedIn /> : <SignIn />}
+      {!acc.ready ? (
+        <p className="muted">{t('state.loading.title')}</p>
+      ) : acc.helping ? (
+        <div className="card stack"><p>{t('card.helpingNote', { name: acc.card!.firstName })}</p><PillLink to="/org" arrow>{t('help.backToOrg')}</PillLink></div>
+      ) : acc.card ? (
+        <div className="card stack"><p>{t('account.cardUser')}</p><PillLink to="/card" arrow>{t('menu.card')}</PillLink></div>
+      ) : acc.user ? (
+        <SignedIn />
+      ) : (
+        <EmailSignIn />
+      )}
     </section>
   );
 }
 
-function SignIn() {
+/** Email + 6-digit code. `staff`: organisation staff signing in to the organisation page (their own consent, no
+ * research question, no parent agreement: staff are adults working for the organisation). */
+export function EmailSignIn({ staff = false }: { staff?: boolean }) {
   const { t } = useI18n();
   const acc = useAccount();
   const session = useSession();
-  const minor = !!session.profile && isMinor(session.profile.yearOfBirth);
+  const minor = !staff && !!session.profile && isMinor(session.profile.yearOfBirth);
   const [step, setStep] = useState<'email' | 'code'>('email');
   const [email, setEmail] = useState('');
   const [code, setCode] = useState('');
@@ -77,7 +89,7 @@ function SignIn() {
     if (!/^\d{6}$/.test(code.trim())) return setErr(t('account.err.bad_code'));
     setBusy(true);
     try {
-      await acc.verify(email, code, { consent, research });
+      await acc.verify(email, code, { consent, research: staff ? false : research });
     } catch (x) {
       setErr(why(x));
     } finally {
@@ -114,23 +126,29 @@ function SignIn() {
 
   return (
     <>
-      <p className="lead">{t('account.lead')}</p>
-      <ul className="account__why">
-        {(['w1', 'w2', 'w3'] as const).map((k) => <li key={k}>{t(`account.${k}`)}</li>)}
-      </ul>
+      {!staff && (
+        <>
+          <p className="lead">{t('account.lead')}</p>
+          <ul className="account__why">
+            {(['w1', 'w2', 'w3'] as const).map((k) => <li key={k}>{t(`account.${k}`)}</li>)}
+          </ul>
+        </>
+      )}
       <form className="card stack account__card" noValidate onSubmit={send}>
         <TextField label={t('account.emailLabel')} hint={t('account.emailHint')} type="email" inputMode="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />
         <label className="choice">
           <input type="checkbox" checked={consent} onChange={(e) => { setConsent(e.target.checked); setErr(undefined); }} />
-          <span className="choice__text"><span className="choice__label">{t(minor ? 'account.consentParent' : 'account.consent')}</span></span>
+          <span className="choice__text"><span className="choice__label">{t(staff ? 'org.staffConsent' : minor ? 'account.consentParent' : 'account.consent')}</span></span>
         </label>
-        <label className="choice">
-          <input type="checkbox" checked={research} onChange={(e) => setResearch(e.target.checked)} />
-          <span className="choice__text">
-            <span className="choice__label">{t('account.research')}</span>
-            <span className="choice__hint">{t('account.researchHint')}</span>
-          </span>
-        </label>
+        {!staff && (
+          <label className="choice">
+            <input type="checkbox" checked={research} onChange={(e) => setResearch(e.target.checked)} />
+            <span className="choice__text">
+              <span className="choice__label">{t('account.research')}</span>
+              <span className="choice__hint">{t('account.researchHint')}</span>
+            </span>
+          </label>
+        )}
         {err && <div role="alert"><FieldError>{err}</FieldError></div>}
         <Pill type="submit" arrow block disabled={busy}>{t('account.sendCode')}</Pill>
         <p className="muted">{t('account.noPassword')}</p>

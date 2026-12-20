@@ -13,7 +13,8 @@ export interface Location {
 // under reduced motion.
 const listeners = new Set<() => void>();
 let hash = typeof location === 'undefined' ? '' : location.hash;
-type VTDoc = Document & { startViewTransition?: (cb: () => Promise<void>) => unknown };
+type VT = { ready?: Promise<void>; finished?: Promise<void> };
+type VTDoc = Document & { startViewTransition?: (cb: () => Promise<void>) => VT | undefined };
 export const hasViewTransitions = typeof document !== 'undefined' && !!(document as VTDoc).startViewTransition;
 
 function onHash() {
@@ -27,10 +28,13 @@ function onHash() {
   const d = document as VTDoc;
   if (pathChanged && d.startViewTransition && !reducedMotion() && document.visibilityState === 'visible') {
     // resolve after React has rendered the new screen (sync store update → microtask render)
-    d.startViewTransition(() => {
+    const vt = d.startViewTransition(() => {
       commit();
       return new Promise((r) => setTimeout(r, 30));
     });
+    // A second page change during the fade skips this one; the browser then rejects these promises. Harmless.
+    vt?.ready?.catch(() => undefined);
+    vt?.finished?.catch(() => undefined);
   } else commit();
 }
 if (typeof window !== 'undefined') window.addEventListener('hashchange', onHash);

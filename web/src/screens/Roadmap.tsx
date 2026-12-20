@@ -168,7 +168,7 @@ function RoadmapView({ plan }: { plan: JobPlan }) {
           </>
         ) : (
           <>
-            <p><strong>{t('roadmap.trackTitle')}</strong> {t(account.user ? 'roadmap.trackBodyAcct' : 'roadmap.trackBody')}</p>
+            <p><strong>{t('roadmap.trackTitle')}</strong> {t(account.user || account.card ? 'roadmap.trackBodyAcct' : 'roadmap.trackBody')}</p>
             <PillLink to="/progress" arrow>{t('roadmap.trackCta')}</PillLink>
           </>
         )}

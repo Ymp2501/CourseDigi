@@ -318,7 +318,7 @@
   <h3>Create the table (one copy-paste)</h3>
   <ol class="steps">
     <li data-n="41">Left menu → <span class="where">SQL Editor → New query</span>.</li>
-    <li data-n="42">Open the file <code>supabase/schema.sql</code> from the CourseDigi repository on GitHub → click <b>Raw</b> → select all → copy. Paste it into the SQL Editor → <b>Run</b>. You should see <b>"Success. No rows returned"</b>.
+    <li data-n="42">Open the file <code>supabase/schema.sql</code> from the CourseDigi repository on GitHub → click <b>Raw</b> → select all → copy. Paste it into the SQL Editor → <b>Run</b>. You should see <b>"Success. No rows returned"</b>. Then do the same with <code>supabase/orgs.sql</code> (organisations and Raasta cards): New query → paste → Run → "Success".
       <p class="small" style="margin-top:3pt">This creates one private row per learner. "Row Level Security" means each person can only read or change their own row, even though the website's key is public.</p></li>
   </ol>
 
@@ -457,6 +457,7 @@
       <tr><td>Resend (free)</td><td>100 emails a day. Past that, codes stop sending until the next day.</td><td>Check <b>Resend → Emails</b> weekly. If you regularly pass about 70 a day, upgrade or ask Claude about alternatives.</td></tr>
       <tr><td>Zoho (free)</td><td>Unused free accounts can be switched off.</td><td>Log in at least once a month; keep the app installed.</td></tr>
       <tr><td>GoDaddy</td><td>The domain expires after the paid period.</td><td>Keep auto-renew on and the card up to date. Note the renewal date in your calendar.</td></tr>
+      <tr><td>Organisations</td><td>New organisations wait as "pending" until you approve them.</td><td>Check new ones every few days: steps in <code>docs/ORGANISATIONS_SETUP.md</code> (look up the registration number, then set status to approved in Table Editor → orgs).</td></tr>
       <tr><td>Job data</td><td>Job posts age out of the 30-day window.</td><td>Refresh the job data every few weeks (ask Claude).</td></tr>
     </tbody>
   </table>

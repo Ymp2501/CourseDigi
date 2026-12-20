@@ -1763,3 +1763,50 @@ html[data-hero] .banners { background: transparent; }
   .founder__top--co { grid-template-columns: 1fr 22rem; }
   .founder__top--co .founder__portrait { order: 2; transform: rotate(1.5deg); }
 }
+
+/* ---------- Raasta card, organisations (screens/Card.tsx, CardNew.tsx, Org.tsx) ---------- */
+.banner--helping { background: var(--marigold); color: var(--on-marigold); align-items: center; flex-wrap: wrap; }
+.banner--helping .banner__action, .banner--helping .banner__action:hover { background: #0b1220; color: #ffffff; border-color: #0b1220; box-shadow: none; flex: none; }
+.entry__card { margin-top: var(--s5); }
+.narrow-block { max-width: 40rem; }
+.field--code .input { font-size: 1.5rem; letter-spacing: 0.2em; text-transform: uppercase; font-variant-numeric: tabular-nums; max-width: 14rem; }
+.field--pin .input { font-size: 1.5rem; letter-spacing: 0.5em; max-width: 9rem; }
+
+.rcard {
+  position: relative; overflow: hidden; max-width: 23rem; aspect-ratio: 1.586; padding: 1.1rem 1.25rem;
+  border-radius: 1rem; background: linear-gradient(140deg, #0e1533, #070b1a 60%); color: #fff;
+  box-shadow: 0 18px 40px -18px rgba(47, 107, 255, 0.7), 0 0 0 1px rgba(143, 180, 255, 0.3);
+  display: flex; flex-direction: column;
+}
+.rcard::after { content: ''; position: absolute; right: -3rem; top: -3rem; width: 9rem; height: 9rem; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 176, 32, 0.45), transparent); }
+.rcard__top { display: flex; justify-content: space-between; align-items: center; font-size: 0.875rem; }
+.rcard__brand { font-weight: 700; font-size: 1.05rem; }
+.rcard__brand span { color: var(--marigold); }
+.rcard__kind { color: #b4c0e6; }
+.rcard__name { margin: auto 0 0.2rem; font-size: 1.4rem; font-weight: 600; }
+.rcard__label { margin: 0; color: #b4c0e6; font-size: 0.8rem; }
+.rcard__code { margin: 0; font-size: 2rem; font-weight: 700; letter-spacing: 0.12em; color: var(--marigold); font-variant-numeric: tabular-nums; }
+.rcard__org { margin: 0.25rem 0 0; font-size: 0.9rem; }
+.rcard__how { margin: 0.35rem 0 0; font-size: 0.7rem; line-height: 1.35; color: #b4c0e6; }
+.print-root { display: none; }
+@media print {
+  body.print-card > *:not(.print-root) { display: none !important; }
+  body.print-card { background: #fff !important; }
+  body.print-card .print-root { display: flex !important; flex-direction: column; gap: 1cm; padding: 1cm; }
+  body.print-card .rcard { width: 8.56cm; max-width: none; box-shadow: none; border: 1px solid #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+.orgpick__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.org__stats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; max-width: 36rem; }
+.org__stats li { display: flex; flex-direction: column; padding: 0.75rem 1rem; border-radius: var(--r-card-sm); background: var(--surface); }
+.org__stats b { font-size: 1.75rem; line-height: 1.1; }
+.org__stats span { color: var(--muted); font-size: 0.9rem; }
+.org__search { flex: 1 1 16rem; margin: 0; }
+.org__learners, .org__staff { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
+.org__learner { margin: 0; display: flex; flex-direction: column; gap: 0.35rem; }
+.org__learner > p { margin: 0; }
+.org__lhead { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; flex-wrap: wrap; }
+.org__lhead p { margin: 0; }
+.org__staff .card { margin: 0; }
+.org__terms { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.35rem; }
+.org__readaloud { padding: 0.75rem 1rem; border-left: 4px solid var(--marigold); background: var(--surface); border-radius: 0.5rem; }

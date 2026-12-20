@@ -136,7 +136,7 @@ function ProgressView() {
       </div>
       {studyErr && <div role="alert"><FieldError>{studyErr}</FieldError></div>}
       <BadgeGrid log={progress.study} />
-      {account.enabled && !account.user && (
+      {account.enabled && !account.user && !account.card && (
         <div className="card card--soft stack save-online">
           <h2 className="h3">☁️ {t('account.cardTitle')}</h2>
           <p>{t('account.cardBody')}</p>

@@ -46,7 +46,16 @@ export function Menu({ onClose }: { onClose(): void }) {
   // Everyone also gets the browse pages (learn a skill, courses by field, recent jobs).
   const browse: Array<[string, string]> = [['/skills', 'menu.skills'], ['/fields', 'menu.courses'], ['/jobs', 'menu.jobs']];
   const account = useAccount();
-  const accountLink: Array<[string, string]> = account.enabled ? [['/account', account.user ? 'menu.account' : 'menu.signIn']] : [];
+  // Online copy: email account, or a Raasta card (people without email). Organisations have their own page.
+  const accountLink: Array<[string, string]> = !account.enabled
+    ? []
+    : account.helping
+      ? [['/org', 'menu.org']]
+      : account.card
+        ? [['/card', 'menu.card']]
+        : account.user
+          ? [['/account', 'menu.account'], ['/org', 'menu.org']]
+          : [['/account', 'menu.signIn'], ['/card', 'menu.cardSignIn'], ['/org', 'menu.org']];
   const links: Array<[string, string]> =
     session.status === 'adult'
       ? [['/plans', 'menu.plans'], ['/progress', 'menu.progress'], ...browse, ['/settings', 'menu.settings'], ['/privacy', 'menu.privacy'], ['/founder', 'footer.founder']]

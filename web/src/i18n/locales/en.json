@@ -42,7 +42,10 @@
     "plans": "My plans",
     "skills": "Learn a skill",
     "signIn": "Save progress online (sign in)",
-    "account": "My online account"
+    "account": "My online account",
+    "card": "My Raasta card",
+    "cardSignIn": "Sign in with a Raasta card",
+    "org": "For organisations"
   },
   "nav": {
     "label": "Browse",
@@ -329,7 +332,9 @@
     "title": "Are you looking for a job in the next 12 months?",
     "help": "Choose your answer so we can show you the right information.",
     "yes": "Yes, I want a job",
-    "no": "No, I'm still studying"
+    "no": "No, I'm still studying",
+    "cardLead": "No phone number or email? An organisation helping you? Get a Raasta card.",
+    "withOrg": "Get a Raasta card"
   },
   "education": {
     "title": "Still studying? Learn a useful skill alongside",
@@ -785,7 +790,7 @@
     "agreeParent": "We agree — create my account",
     "guestHint": "Can't ask a parent or guardian right now? Continue as a guest: you'll still see your roadmap, but nothing is saved and it disappears when you close this tab.",
     "accountTitle": "If you make an online account (optional)",
-    "accountBody": "We save your email, your answers, plans and course progress in your account (stored with Supabase, in Mumbai, India), so you can use them on any phone. Only you can see your data. You can sign out (it is removed from that phone) or delete the account and everything in it at any time from “My online account”. Under 18: only with a parent or guardian's agreement. If you tick the research box, we may email you after 1 and 3 months; nothing else, ever.",
+    "accountBody": "We save your email, your answers, plans and course progress in your account (stored with Supabase, in Mumbai, India), so you can use them on any phone. Only you can see your data. You can sign out (it is removed from that phone) or delete the account and everything in it at any time from “My online account”. Under 18: only with a parent or guardian's agreement. If you tick the research box, we may email you after 1 and 3 months; nothing else, ever. With a Raasta card instead of an email, we keep your first name, year of birth, plans and progress; if you choose an organisation that helps you, it can see your plans and progress too, until you leave it.",
     "leadAcct": "Later, you can choose to also save it online with just your email."
   },
   "settings": {
@@ -1180,7 +1185,8 @@
       "too_many": "Too many tries. Please wait a minute and try again.",
       "offline": "You're offline. Connect to the internet and try again.",
       "server": "Something went wrong on our side. Please try again."
-    }
+    },
+    "cardUser": "You're signed in with a Raasta card on this phone."
   },
   "videos": {
     "title": "Free video to learn more",
@@ -1201,5 +1207,271 @@
     "addonHelp": "Extra information beside the courses: one popular free video for each skill these jobs need. Videos give no certificate and do not count as courses.",
     "addonMore": "Show {n} more videos",
     "addonFewer": "Show fewer videos"
+  },
+  "help": {
+    "region": "Helping a learner",
+    "title": "You're helping {name}.",
+    "body": "Everything you fill in now is saved to their Raasta card ({code}).",
+    "finish": "Finish",
+    "backToOrg": "Back to the organisation page"
+  },
+  "card": {
+    "eyebrow": "Raasta card",
+    "title": "Sign in with your Raasta card",
+    "titleIn": "Your Raasta card",
+    "lead": "Your card has a 6-letter code. Type it with your 4-digit PIN to see your plans on any phone or computer.",
+    "codeLabel": "Card code",
+    "codeHint": "Like K7Q-3M9. It's printed on your card.",
+    "pinLabel": "PIN (4 digits)",
+    "keepQ": "This phone already has a profile saved. Is it yours?",
+    "keep": {
+      "keep": "Yes, it's mine: add it to my card",
+      "drop": "No: remove it from this phone first"
+    },
+    "signIn": "Sign in",
+    "forgot": "Forgot your PIN? Ask the organisation that helps you to set a new one.",
+    "noCard": "No card yet?",
+    "noCardBody": "You don't need a phone number or email. You can pick the organisation that helps you.",
+    "getOne": "Get a Raasta card",
+    "err": {
+      "code": "Please type the 6-letter code from your card.",
+      "pin": "Please type your 4-digit PIN.",
+      "keep": "Please choose what to do with the profile on this phone."
+    },
+    "emailUser": "You're signed in with your email, so your progress is already saved online. You don't need a card.",
+    "helpingNote": "You're helping {name} on this phone. Finish helping before using a card.",
+    "face": {
+      "title": "Raasta card",
+      "code": "Card code",
+      "how": "To sign in: raasta.in → Menu → Sign in with a Raasta card. Your PIN is secret: never write it on the card."
+    },
+    "print": "Print the card",
+    "saved": "Your plans and progress are saved to this card.",
+    "orgTitle": "Your organisation",
+    "orgSees": "{org} can see your plans and progress, to help you.",
+    "leave": "Leave this organisation",
+    "leaveYes": "Yes, leave {org}",
+    "join": "Join an organisation",
+    "joinConsent": "{org} will see your plans and progress. You can leave at any time.",
+    "joinYes": "Join",
+    "noOrg": "You're not with any organisation. Only you can see your plans.",
+    "toPlans": "My plans",
+    "outConfirm": "Sign out? Your plans are removed from this phone but stay on your card.",
+    "signOut": "Sign out",
+    "delete": "Delete my card",
+    "deleteConfirm": "Delete your card and everything saved on it? This can't be undone.",
+    "deleteYes": "Yes, delete"
+  },
+  "cardNew": {
+    "title": "Get a Raasta card",
+    "lead": "A Raasta card keeps your plans and progress safe, without a phone number or email. Use it on any phone or computer.",
+    "firstProfile": "First, a few quick steps on this phone: your year of birth and how we look after your data. Then you'll come back here.",
+    "startProfile": "Start",
+    "haveCard": "You already have a Raasta card on this phone.",
+    "orgQ": "Is an organisation (an NGO, skill centre or group) helping you?",
+    "org": {
+      "yes": "Yes",
+      "no": "No, just me"
+    },
+    "nameLabel": "First name",
+    "nameHint": "Only your first name or a nickname. Not your full name.",
+    "pinLabel": "Choose a 4-digit PIN",
+    "pinHint": "Pick 4 numbers you will remember. Not 1234, and not your birthday.",
+    "pin2Label": "Type the PIN again",
+    "agree": "I agree to Raasta keeping my first name, year of birth, plans and progress with this card.",
+    "agreeOrg": "I agree to Raasta keeping my first name, year of birth, plans and progress with this card, and to {org} seeing them.",
+    "agreeHint": "You can leave the organisation or delete your card at any time.",
+    "guardian": "I am under 18, and my parent or guardian agrees.",
+    "submit": "Make my card",
+    "privacy": "We don't ask for your phone number, email, address or Aadhaar.",
+    "err": {
+      "orgQ": "Please answer: is an organisation helping you?",
+      "pickOrg": "Please find and choose your organisation.",
+      "pinMatch": "The two PINs are not the same.",
+      "agree": "Please tick the box to agree."
+    },
+    "doneTitle": "Your card is ready, {name}!",
+    "doneLead": "Print it or write down the code. You'll need the code and your PIN to sign in on another phone.",
+    "rememberTitle": "Remember your PIN",
+    "rememberBody": "Don't write your PIN on the card and don't tell anyone. If you forget it, your organisation can set a new one.",
+    "toPlans": "Go to my plans",
+    "toQuestions": "Now make your roadmap"
+  },
+  "org": {
+    "eyebrow": "For organisations",
+    "title": "Raasta for organisations",
+    "lead": "NGOs, skill centres, self-help groups and schools can use Raasta with the people they help, even people without a phone or email.",
+    "why": {
+      "w1": "People join by choosing your organisation's name, or your staff add them.",
+      "w2": "See each person's job goal, the courses they started and finished, and jobs they got.",
+      "w3": "Help people on your centre's phone or computer: everything is saved to their own Raasta card.",
+      "w4": "Download a report for your funders. Free to use."
+    },
+    "signInTitle": "Staff sign in with their email",
+    "staffConsent": "I agree to Raasta keeping my email to sign me in, and I will use learners' information only to help them.",
+    "cardFirst": "You're signed in with a Raasta card. Sign out of the card first to use the organisation page.",
+    "signedInAs": "Signed in as {email}",
+    "switch": "Your organisations",
+    "registerAnother": "Register another organisation",
+    "status": {
+      "pending": "Waiting for approval",
+      "pendingBody": "Thank you! The Raasta team checks every organisation before it can see learners, usually within 2 working days. Check this page again soon.",
+      "suspended": "This organisation is paused",
+      "suspendedBody": "The Raasta team has paused this organisation, so it can't see learners right now. Please contact the Raasta team."
+    },
+    "reg": {
+      "title": "Register your organisation",
+      "lead": "You'll be its admin. Learners can find it by name only after the Raasta team approves it.",
+      "name": "Organisation name",
+      "kind": "Type of organisation",
+      "city": "City or town",
+      "contact": "Contact person",
+      "contactHint": "Who the Raasta team can talk to about this organisation.",
+      "phone": "Office phone number",
+      "optional": "Optional",
+      "regId": "Registration number",
+      "regIdHint": "Optional, but it helps us approve you faster (for example your NGO Darpan ID).",
+      "about": "What does your organisation do?",
+      "aboutHint": "Optional. One or two lines.",
+      "submit": "Register",
+      "err": {
+        "fill": "Please fill in the name, city and contact person.",
+        "agree": "Please tick the box to agree."
+      }
+    },
+    "terms": {
+      "title": "Our promise to learners",
+      "t1": "We use learners' information only to help them learn and find work.",
+      "t2": "We never sell it, share it, or use it to sell them anything.",
+      "t3": "We don't ask learners for money to use Raasta.",
+      "t4": "Before adding someone, we explain this to them in their language, and get a parent's or guardian's agreement if they are under 18.",
+      "t5": "We remove people who leave us, and remove staff who leave.",
+      "agree": "We agree to these rules."
+    },
+    "kind": {
+      "ngo": "NGO / trust",
+      "skill_centre": "Skill or training centre",
+      "shg": "Self-help group",
+      "school": "School or college",
+      "csr": "Company (CSR)",
+      "govt": "Government programme",
+      "other": "Other"
+    },
+    "role": {
+      "admin": "Admin",
+      "staff": "Staff"
+    },
+    "roleDesc": {
+      "admin": "Can also invite and remove staff",
+      "staff": "Can see, add and help learners"
+    },
+    "stats": {
+      "learners": "learners",
+      "finished": "courses finished",
+      "jobs": "got a job"
+    },
+    "tabs": "Organisation sections",
+    "tab": {
+      "learners": "Learners",
+      "add": "Add a learner",
+      "staff": "Staff"
+    },
+    "learnersLead": "Everyone who chose your organisation or was added by your staff.",
+    "search": "Find by name or card code",
+    "download": "Download report (Excel / CSV)",
+    "empty": "No learners yet. Tell people to choose your organisation's name when they get a Raasta card, or add them yourself.",
+    "age": "age {n}",
+    "goal": "Goal: {role}",
+    "noGoal": "No job goal chosen yet",
+    "chip": {
+      "started": "{n} started",
+      "finished": "{n} finished",
+      "job": "Job: {role}"
+    },
+    "joinedSelf": "Joined by themselves on {date}",
+    "addedBy": "Added by {email} on {date}",
+    "updated": "updated {date}",
+    "help": "Help on this device",
+    "resetPin": "New PIN",
+    "remove": "Remove from list",
+    "newPin": "New PIN for {name}",
+    "newPinHint": "Let them choose 4 numbers they will remember.",
+    "savePin": "Save PIN",
+    "pinDone": "PIN changed. They can sign in with the new PIN now.",
+    "removeConfirm": "Remove {name} from your list? Their card and plans stay theirs; you just won't see them any more.",
+    "removeYes": "Yes, remove",
+    "add": {
+      "lead": "For someone who isn't using a phone themselves. They get their own Raasta card; then you answer the questions together on this device.",
+      "year": "Year of birth",
+      "pin": "PIN chosen by the learner",
+      "pinHint": "Ask them to choose 4 numbers and type them in themselves if they can.",
+      "readTitle": "Read this to them, in their language",
+      "readText": "Raasta will keep your first name, year of birth, your plans and your progress. {org} will see them, to help you. Nobody else will. You can ask us to stop or delete everything at any time.",
+      "readTick": "I read this to them and they agreed.",
+      "guardian": "They are under 18, and their parent or guardian agreed.",
+      "submit": "Add and start helping",
+      "err": {
+        "read": "Please read the text to them and tick the box."
+      }
+    },
+    "staff": {
+      "lead": "People who can see and help your learners. Invite them by email; they get access the first time they sign in on this page.",
+      "you": "you",
+      "pending": "invited, hasn't signed in yet",
+      "cancel": "Cancel invitation",
+      "remove": "Remove",
+      "email": "Email address",
+      "emailHint": "They sign in on this page with this email.",
+      "roleQ": "What can they do?",
+      "invite": "Invite"
+    },
+    "csv": {
+      "name": "First name",
+      "card": "Card code",
+      "birthYear": "Year of birth",
+      "age": "Age",
+      "joined": "Joined on",
+      "joinedBy": "Joined by",
+      "goal": "Job goal",
+      "plans": "Plans",
+      "started": "Courses in progress",
+      "finished": "Courses finished",
+      "stopped": "Courses stopped",
+      "studyDays": "Days studied",
+      "interview": "Got an interview",
+      "job": "Got a job",
+      "jobRole": "Job",
+      "salary": "Monthly salary (Rs)",
+      "updated": "Last update"
+    },
+    "pick": {
+      "label": "Organisation name",
+      "hint": "Type part of the name or the city.",
+      "none": "No organisation found. Check the spelling, or ask the organisation if it has registered on Raasta.",
+      "results": "Organisations found",
+      "chosen": "You chose",
+      "change": "Choose a different one"
+    },
+    "err": {
+      "bad_card": "The card code or PIN is wrong.",
+      "locked": "Too many wrong PINs. Wait 15 minutes, or ask your organisation to set a new PIN.",
+      "bad_pin": "Please choose 4 numbers that are hard to guess (not 1234 or 0000).",
+      "bad_name": "Please type a first name.",
+      "bad_year": "Please check the year of birth. Raasta is for people aged 14 and above.",
+      "need_guardian": "Under 18: a parent or guardian needs to agree first.",
+      "bad_org": "That organisation can't be chosen right now.",
+      "too_many": "Too many tries just now. Please wait a few minutes.",
+      "bad_session": "You were signed out. Please sign in again.",
+      "not_member": "You're not part of this organisation.",
+      "not_admin": "Only an admin can do this.",
+      "org_not_approved": "This organisation is waiting for approval.",
+      "not_found": "That person is no longer on your list.",
+      "bad_email": "That email address doesn't look right.",
+      "last_admin": "The organisation needs at least one admin.",
+      "forbidden": "Only the learner can do this, with their own card.",
+      "not_signed_in": "Please sign in first.",
+      "offline": "No internet connection. Please try again.",
+      "server": "Something went wrong. Please try again."
+    }
   }
 }

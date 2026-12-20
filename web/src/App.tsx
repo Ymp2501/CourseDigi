@@ -4,7 +4,7 @@ import { useFlash } from './store/flash';
 import { useI18n } from './i18n';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
-import { FlashBanner, GuestBanner, OfflineBanner } from './components/Banners';
+import { FlashBanner, GuestBanner, HelpingBanner, OfflineBanner } from './components/Banners';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { lazyRetry } from './lib/lazyRetry';
 import { StateView } from './components/StateView';
@@ -38,6 +38,9 @@ const ROUTES: Array<[string, Screen, { footer?: boolean }?]> = [
   ['/jobs', lazyRetry(() => import('./screens/Jobs')), { footer: true }],
   ['/founder', lazyRetry(() => import('./screens/Founder')), { footer: true }],
   ['/account', lazyRetry(() => import('./screens/Account')), { footer: true }],
+  ['/card', lazyRetry(() => import('./screens/Card')), { footer: true }],
+  ['/card/new', lazyRetry(() => import('./screens/CardNew')), { footer: true }],
+  ['/org', lazyRetry(() => import('./screens/Org')), { footer: true }],
 ];
 const NotFound = lazyRetry(() => import('./screens/NotFound'));
 
@@ -85,6 +88,7 @@ export default function App() {
         <FlashBanner />
         <OfflineBanner />
         <GuestBanner />
+        <HelpingBanner />
       </div>
       <main id="main" tabIndex={-1} className="main">
         {/* key=path: a fresh boundary + fresh screen state on every route. */}
