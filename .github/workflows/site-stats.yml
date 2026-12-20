@@ -4,6 +4,7 @@
 # this rebuilds:
 #   * web/src/data/site-stats.json   - the home page's "By the numbers" snapshot (coursedigi-backend site-stats)
 #   * web/src/data/skill-videos.json - the free add-on videos (shared/export_skill_videos.py)
+#   * web/src/data/subskills.json + course-index.json - the "Learn one topic" box (shared/export_subskills.py)
 # and commits them if they changed. That commit touches web/, so Vercel deploys it like any other push.
 #
 # The live numbers themselves come from the API (GET /stats), which Render redeploys on every push anyway; the
@@ -47,10 +48,11 @@ jobs:
         run: |
           coursedigi-backend site-stats
           python shared/export_skill_videos.py
+          python shared/export_subskills.py
 
       - name: Commit them if they changed
         run: |
-          files="web/src/data/site-stats.json web/src/data/skill-videos.json"
+          files="web/src/data/site-stats.json web/src/data/skill-videos.json web/src/data/subskills.json web/src/data/course-index.json"
           if git diff --quiet -- $files; then
             echo "Generated files are already up to date."
             exit 0
@@ -59,5 +61,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add $files
-          git commit -m "Update generated site data (home page numbers, skill videos)"
+          git commit -m "Update generated site data (home page numbers, skill videos, topic search)"
           git push

@@ -22,6 +22,8 @@ Checks (errors -> exit code 1):
   * cities.json keeps every id/record of web/src/api/mock/fixtures/cities.json unchanged
   * videos/skill_videos.yaml (CONTRACT.md §3b): exactly one valid video per skill, no repeated video,
     and web/src/data/skill-videos.json is up to date (run shared/export_skill_videos.py)
+  * taxonomy/subskills.yaml (CONTRACT.md §1b): 3-6 short bilingual topics for every skill, none repeated within
+    a skill, and web/src/data/subskills.json + course-index.json are up to date (run shared/export_subskills.py)
 Warnings (reported, exit code unaffected):
   * a role's required skill is not taught by any recommendable course
     (non-null cost_inr, total_hours, languages, device and >= 1 skill)
@@ -51,6 +53,11 @@ P_CITIES = os.path.join(HERE, "reference", "cities.json")
 P_FIXTURE = os.path.join(REPO, "web", "src", "api", "mock", "fixtures", "cities.json")
 P_VIDEOS = os.path.join(HERE, "videos", "skill_videos.yaml")
 P_VIDEOS_WEB = os.path.join(REPO, "web", "src", "data", "skill-videos.json")
+P_SUBSKILLS = os.path.join(HERE, "taxonomy", "subskills.yaml")
+P_SUBSKILLS_WEB = os.path.join(REPO, "web", "src", "data", "subskills.json")
+P_COURSE_INDEX_WEB = os.path.join(REPO, "web", "src", "data", "course-index.json")
+SUBSKILLS_PER_SKILL = (3, 6)
+SUBSKILL_MAX_LEN = 40  # they are chips on a phone
 YT_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
 
 ID_RE = re.compile(r"^[a-z][a-z0-9_]*$")
@@ -692,6 +699,75 @@ def validate_videos(skills):
 
 
 # ---------------------------------------------------------------- report
+def validate_subskills(skills):
+    """CONTRACT.md §1b: a few smaller topics per skill for the website's "Learn one topic" box."""
+    if not os.path.exists(P_SUBSKILLS):
+        err("missing file shared/taxonomy/subskills.yaml")
+        return 0
+    doc = load_yaml(P_SUBSKILLS) or {}
+    if not isinstance(doc, dict) or doc.get("version") != 1:
+        err("subskills.yaml: version must be 1")
+        return 0
+    subs = doc.get("subskills")
+    if not isinstance(subs, dict):
+        err("subskills.yaml: subskills must be a mapping {skill_id: [[en, hi], ...]}")
+        return 0
+    lo, hi_max = SUBSKILLS_PER_SKILL
+    n = 0
+    for sid, items in subs.items():
+        where = f"subskills.{sid}"
+        if sid not in skills:
+            err(f"{where}: unknown skill")
+        if not isinstance(items, list) or not lo <= len(items) <= hi_max:
+            err(f"{where}: needs a list of {lo}-{hi_max} topics")
+            continue
+        seen = set()
+        for j, e in enumerate(items):
+            if not (isinstance(e, list) and len(e) == 2 and all(isinstance(x, str) and x.strip() for x in e)):
+                err(f"{where}[{j}]: must be [\"English name\", \"Hindi name\"]")
+                continue
+            en, hi = e
+            n += 1
+            if en.strip().lower() in seen:
+                err(f"{where}[{j}]: {en!r} is listed twice")
+            seen.add(en.strip().lower())
+            if en.strip().lower() == (skills.get(sid) or {}).get("name", {}).get("en", "").strip().lower():
+                err(f"{where}[{j}]: {en!r} is the skill itself, not a smaller topic")
+            if max(len(en), len(hi)) > SUBSKILL_MAX_LEN:
+                err(f"{where}[{j}]: {en!r} is longer than {SUBSKILL_MAX_LEN} characters (it is a chip on a phone)")
+            if hi != en and not DEVANAGARI.search(hi):
+                err(f"{where}[{j}]: Hindi name {hi!r} has no Devanagari (repeat the English name only for brand names)")
+    missing = sorted(set(skills) - set(subs))
+    if missing:
+        err(f"subskills.yaml: no topics for {len(missing)} skill(s): {missing[:10]}")
+    words = doc.get("search_words")
+    if not isinstance(words, dict):
+        err("subskills.yaml: search_words must be a mapping {skill_id: \"short English word\"}")
+        words = {}
+    for sid, w in words.items():
+        if sid not in skills:
+            err(f"search_words.{sid}: unknown skill")
+        if not isinstance(w, str) or not w.strip() or len(w) > 30 or DEVANAGARI.search(w):
+            err(f"search_words.{sid}: needs a short English search word (at most 30 characters)")
+    missing = sorted(set(skills) - set(words))
+    if missing:
+        err(f"subskills.yaml: no search word for {len(missing)} skill(s): {missing[:10]}")
+    sys.path.insert(0, HERE)
+    from export_subskills import load_catalogue, render_index, render_subskills  # noqa: E402  (same folder)
+    for path, want, name in (
+        (P_SUBSKILLS_WEB, render_subskills(doc), "subskills.json"),
+        (P_COURSE_INDEX_WEB, render_index(load_yaml(P_SKILLS) or {}, load_catalogue()), "course-index.json"),
+    ):
+        try:
+            with open(path, encoding="utf-8") as f:
+                current = f.read()
+        except FileNotFoundError:
+            current = None
+        if current != want:
+            err(f"web/src/data/{name} is out of date: run python3 shared/export_subskills.py")
+    return n
+
+
 def coverage(fields, roles, courses, skills):
     teachers = defaultdict(list)
     for cid, c in courses.items():
@@ -751,6 +827,7 @@ def main():
     courses = validate_courses(courses_doc, skills, fields, frozenset(empty_fields_ok))
     cities = validate_cities()
     n_videos = validate_videos(skills)
+    n_subskills = validate_subskills(skills)
     rows, teachers = coverage(fields, roles, courses, skills)
     top = sorted(teachers, key=lambda s: (-len(teachers[s]), s))[:TOP_DEPTH_SKILLS]
     for cid, c in courses.items():
@@ -779,7 +856,8 @@ def main():
         print(f"courses with skill_depth: {with_depth}/{len(courses)}")
     print(f"fields={len(fields)} roles={len(roles)} skills={len(skills)} onboarding_skills={onb} "
           f"courses={total} recommendable={rec} free={free} hindi={hindi} verified={ver} "
-          f"({(100 * ver // total) if total else 0}%) cities={len(cities)} skill_videos={n_videos}")
+          f"({(100 * ver // total) if total else 0}%) cities={len(cities)} skill_videos={n_videos} "
+          f"subskills={n_subskills}")
     if warnings:
         print(f"\n{len(warnings)} warning(s):")
         for w in warnings if not quiet else warnings[:20]:

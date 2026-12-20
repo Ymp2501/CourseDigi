@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useI18n } from '../i18n';
 import type { Bilingual, SkillRef } from '../api';
 import data from '../data/skill-videos.json';
+import { sharedSkillId } from '../lib/skillAliases';
 
 export interface SkillVideoData {
   skillName: Bilingual;
@@ -19,22 +20,9 @@ const VIDEOS = data.videos as Record<string, SkillVideoData>;
 /** fieldId → skill ids its jobs need, most-needed first (only skills with a video). */
 const FIELD_SKILLS = data.fields as Record<string, string[]>;
 
-/** The built-in mock data (src/api/mock) still uses a few older, broader skill ids; point them at the
- *  matching shared skill so the mock site shows the same videos as the real back end. */
-const MOCK_ALIASES: Record<string, string> = {
-  digital_payments_safety: 'digital_payments',
-  excel: 'excel_basic',
-  typing: 'typing_english',
-  tally: 'tally_prime',
-  tally_gst: 'tally_prime',
-  wiring: 'electrical_wiring',
-  solar: 'solar_installation',
-  ms_office: 'ms_word',
-  testing_basics: 'manual_testing',
-};
-
+/** The mock site's older skill ids show the same videos as the real back end (see lib/skillAliases). */
 export function videoForSkill(skillId: string): SkillVideoData | undefined {
-  return VIDEOS[skillId] ?? VIDEOS[MOCK_ALIASES[skillId] ?? ''];
+  return VIDEOS[skillId] ?? VIDEOS[sharedSkillId(skillId)];
 }
 
 export const youtubeUrl = (v: SkillVideoData) => `https://www.youtube.com/watch?v=${encodeURIComponent(v.youtubeId)}`;

@@ -7,6 +7,7 @@ format, change it here first.
 ```
 shared/taxonomy/skills.yaml     skill taxonomy          (hand-maintained)
 shared/taxonomy/roles.yaml      fields + target roles   (hand-maintained)
+shared/taxonomy/subskills.yaml  a few smaller topics per skill, for the website's topic box (§1b)
 shared/curated/courses.yaml     hand-verified courses   (hand-maintained)
 shared/curated/courses_web.yaml courses found/verified via Firecrawl + Parallel Search (same format)
 shared/curated/courses_life.yaml life-skill courses (money, digital life, govt services, English, health, small business; same format)
@@ -55,6 +56,33 @@ group exists, each skill's group is known, and `can_do` (when present) is a list
 Keywords are matched case-insensitively on word boundaries after whitespace
 normalisation. Multi-word keywords match as phrases. Keep them specific enough to avoid
 false positives (e.g. not "office" alone).
+
+## 1b. `subskills.yaml` (smaller topics inside a skill)
+
+Suggestions for the website's "Learn one topic" box (a skill page and the skills list): "Pandas" inside
+Python, "VLOOKUP" inside Advanced Excel, "Blouse cutting" inside Tailoring. They are **not** skills: the
+recommender, job tagging and plans never use them. Tapping one searches our own courses for it and
+offers free YouTube lessons (no certificate).
+
+```yaml
+version: 1
+subskills:                       # every skill id in skills.yaml, 3-6 topics each
+  python_basics: [["Pandas", "Pandas"], ["Loops", "लूप"], ["Lists and dictionaries", "लिस्ट और डिक्शनरी"]]
+search_words:                    # every skill id: one short English word for YouTube searches
+  python_basics: "Python"        # "Loops" on the Python page searches "Loops Python in Hindi"
+```
+
+Each topic is `["English name", "Hindi name"]`, at most 40 characters (a chip on a phone), not repeated
+within its skill and not the skill itself. The Hindi name is in Devanagari; it may repeat the English
+name only for a brand or tool name people search in English ("Pandas", "Figma"). The English name is
+what the website searches for, so use the words a learner would type. The website adds the skill's
+search word to a topic when it opens YouTube lessons, unless the topic already contains one of its words.
+
+`shared/export_subskills.py` writes the web copies: `web/src/data/subskills.json` (the topics) and
+`web/src/data/course-index.json` (every recommendable course of `curated/*.yaml` after
+`admin_overrides.yaml`, in the §5 course JSON shape plus `words`: distinct words of the course's notes
+that can say what it covers). `validate.py` fails if either copy is stale; the site-data GitHub workflow
+re-runs the script on every push that changes `shared/`.
 
 ## 2. `roles.yaml`
 

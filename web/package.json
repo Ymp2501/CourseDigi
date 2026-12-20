@@ -12,7 +12,8 @@
     "test:migration": "node scripts/test-migration.mjs",
     "test:streak": "node scripts/test-streak.mjs",
     "test:merge": "node scripts/test-merge.mjs",
-    "test:paid": "node scripts/test-paid.mjs"
+    "test:paid": "node scripts/test-paid.mjs",
+    "test:topics": "node scripts/test-topics.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.117.3",
