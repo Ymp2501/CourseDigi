@@ -9,6 +9,7 @@ import { useI18n } from '../i18n';
 import { PageTitle } from '../components/PageTitle';
 import { Eyebrow } from '../components/Bits';
 import { Desk3D } from '../components/Desk3D';
+import { RaastaHand } from '../components/Icons';
 import photo640 from '../assets/founder-640.webp';
 import photo1024 from '../assets/founder-1024.webp';
 import coPhoto640 from '../assets/cofounder-640.webp';
@@ -46,6 +47,8 @@ export default function Founder() {
             alt={t('founder.name')}
             decoding="async"
           />
+          {/* the hand (our logo) points at the letter beside the photo */}
+          <figcaption className="founder__caption"><span>{t('founder.name')}</span><RaastaHand /></figcaption>
         </figure>
         <article className="letter">
           <p>{t('founder.p1')}</p>
