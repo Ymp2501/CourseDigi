@@ -51,19 +51,7 @@ export default function Founder() {
           <figcaption className="founder__caption"><span>{t('founder.name')}</span><RaastaHand /></figcaption>
         </figure>
         <article className="letter">
-          <p>{t('founder.p1')}</p>
-          <p>{t('founder.p2')}</p>
-          <p>{t('founder.p3')}</p>
-          <p>{t('founder.hopeLead')}</p>
-          <ul className="letter__hopes">
-            {(['h1', 'h2', 'h3'] as const).map((k) => (
-              <li key={k}>
-                <strong>{t(`founder.${k}`)}</strong>
-                {k !== 'h3' && <span> {t(`founder.${k}b`)}</span>}
-              </li>
-            ))}
-          </ul>
-          <p>{t('founder.close')}</p>
+          {(['p1', 'p2', 'p3', 'p4', 'p5', 'p6'] as const).map((k) => <p key={k}>{t(`founder.${k}`)}</p>)}
           <footer className="letter__sign">
             <span className="letter__hand">{t('founder.name')}</span>
             <span className="letter__role">{t('founder.role')}</span>
